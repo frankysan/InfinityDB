@@ -626,10 +626,14 @@ def test_extended_profiles_render_when_scrolled_into_view(
         for index in (0, count // 2, count - 1, 0):
             profile = profiles.nth(index)
             heading = headings.nth(index)
+            # Scroll the containment box before querying its deferred descendants.
+            profile.scroll_into_view_if_needed()
             heading.scroll_into_view_if_needed()
             assert heading.text_content() == expected[index]
-            assert heading.evaluate(
-                "node => node.checkVisibility({contentVisibilityAuto: true})"
+            page.wait_for_function(
+                "node => node.checkVisibility({contentVisibilityAuto: true})",
+                arg=heading.element_handle(),
+                timeout=10000,
             )
             assert profile.locator(".unit-extended-statline dd").count() == 9
             assert profile.locator(".unit-extended-capability-section").is_visible()
