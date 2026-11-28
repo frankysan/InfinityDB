@@ -113,7 +113,7 @@ def test_review_local_report(
         page.locator("#snapshot-report").set_input_files({
             "name": "invalid.json", "mimeType": "application/json", "buffer": b"{}",
         })
-        page.wait_for_function("document.querySelector('#snapshot-status').textContent.includes('Invalid')")
+        page.locator("#snapshot-status").filter(has_text="Invalid").wait_for(state="visible")
         assert page.locator("#snapshot-review").is_hidden()
         assert page.locator(".snapshot-change").count() == 0
         assert not errors, errors
