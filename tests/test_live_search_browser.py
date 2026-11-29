@@ -181,6 +181,69 @@ def test_live_full_search_results(app: Any, chrome: Any) -> None:
         page.close()
 
 
+def test_existing_vocabularies_are_projected(app: Any, chrome: Any) -> None:
+    page = chrome.new_page(viewport={"width": 390, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    try:
+        page.goto(f"{ORIGIN}/glossary")
+        entries = page.evaluate("async () => (await (await fetch('/api/glossary')).json()).items")
+        by_id = {entry["id"]: entry for entry in entries}
+        expected = {
+            "Automatic Skill": "skill-type:automatic",
+            "Deployment Skill": "skill-type:deployment-skill",
+            "Basic Short Skill": "skill-type:basic-short-skill",
+            "Short Skill": "skill-type:short-skill",
+            "Long Skill": "skill-type:long-skill",
+            "ARO Skill": "skill-type:aro",
+            "Light Infantry": "troop-type:li", "MI": "troop-type:mi",
+            "Heavy Infantry": "troop-type:hi", "REM": "troop-type:rem",
+            "TAG": "troop-type:tag", "Warband": "troop-type:wb",
+            "Skirmisher": "troop-type:sk", "Vehicle": "troop-type:vh",
+            "Garrison Troopers": "classification:garrison-troops",
+            "Line Troopers": "classification:line-troops",
+            "Specially Trained Troopers": "classification:spec-trained-troops",
+            "Veteran Troopers": "classification:veteran-troops",
+            "Elite Troopers": "classification:elite-troops",
+            "Headquarters Troopers": "classification:headquarters-troops",
+            "Mechanized Troopers": "classification:mechanized-troops",
+            "Support Troopers": "classification:support-troops",
+            "Mercenary Troopers": "classification:mercenary-troops",
+            "Character": "classification:character",
+            "Circular Template": "template:circular-template",
+            "Large Teardrop Template": "template:large-teardrop-template",
+            "Small Teardrop Template": "template:small-teardrop-template",
+            "Wildcard": "rule:fireteam-general",
+            "Fireteam Bonuses": "rule:fireteam-level-bonuses",
+        }
+        for query, identifier in expected.items():
+            entry = by_id[identifier]
+            results = page.evaluate(
+                """async q => (await (await fetch('/api/search?q='
+                    + encodeURIComponent(q))).json()).items""", query,
+            )
+            assert any(
+                item["href"] == entry.get("related_href", entry["href"])
+                and item["name"] == entry["name"]
+                and item.get("share_state") == entry.get("share_state")
+                for item in results
+            ), query
+            if entry["embedded"]:
+                assert entry["citations"], query
+        assert "12 cm / 4.7″" in by_id["template:circular-template"]["description"]
+        assert "26 cm / 10.2″" in by_id["template:large-teardrop-template"]["description"]
+        assert "21.2 cm / 8.3″" in by_id["template:small-teardrop-template"]["description"]
+        page.locator("#troop-type-li").get_by_role("link", name="View matching Units").click()
+        page.wait_for_url("**/units?s=*")
+        page.locator("#table-container").wait_for(state="visible")
+        assert page.url.startswith(f"{ORIGIN}/units?s=v1.u.")
+        assert page.evaluate("""async () => {
+            const { readShareState } = await import('/static/share-state.js');
+            return readShareState('units').params.get('troop_type');
+        }""") == "li"
+    finally:
+        page.close()
+
+
 def test_expanded_vocabulary_is_searchable_and_linked(app: Any, chrome: Any) -> None:
     page = chrome.new_page(viewport={"width": 390, "height": 900})
     route_browser_page(page, app, ORIGIN)

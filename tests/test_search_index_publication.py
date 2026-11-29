@@ -56,6 +56,8 @@ def test_search_projection_pilot(
         "mimetism", "activate console", "Dragões", "dragoes", "combi rifle",
         "spec-ops", "PanOceania", "breaker", "hacker", "casevac", "civevac",
         "armour", "martial arts", "MSV", "msv", "a", "!!!", "", "no-such-result-987654",
+        "Short Skill", "LI", "Light Infantry", "Specially Trained Troopers",
+        "Circular Template", "Teardrop Template", "Wildcard", "Fireteam Bonuses",
     ]
     legacy_times, indexed_times = [], []
     with (

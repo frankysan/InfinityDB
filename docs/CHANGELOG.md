@@ -15,6 +15,8 @@ are not retroactively relabeled.
 - Added NOT to the Unit Explorer's advanced categorical filters, alongside AND and OR.
 - Expanded the Glossary and global search with Fireteam terminology, including Duo,
   Haris, Core, Fireteam Leader, Fireteam Level and Fireteams Chart.
+- Made Skill types, Troop Types, Trooper Classifications, Template types and
+  Fireteam rules searchable, with links to their relevant reference or Unit filters.
 - Added official Template dimensions, measured Teardrop widths and estimated geometry to General Rules.
   Circular Template dimensions are shared with scenario descriptions and maps.
 
@@ -25,6 +27,9 @@ are not retroactively relabeled.
   preserve the selected operators.
 - **Data processing:** Added six source-backed N5 Fireteam terms to the Glossary
   and global search.
+- **Data processing + Web backend + Web frontend:** Projected existing Skill
+  types, Army filter vocabularies, Templates and Fireteam references into
+  Glossary and search, including contextual links and reviewed aliases.
 - **Data processing + Web frontend:** Published official Template dimensions,
   separately identified physical Teardrop width measurements and estimated broad-end geometry.
 - **Data processing + Web backend + Web frontend:** Unified Circular Template

@@ -2,7 +2,7 @@ import { getGlossary } from "./api.js";
 import { appendMaintainedText } from "./maintained-text.js";
 import { rulesCitationList } from "./rules-reference.js";
 import { silhouetteReferenceSet } from "./silhouette-diagrams.js";
-import { readShareState, writeShareState } from "./share-state.js";
+import { readShareState, shareStateHref, writeShareState } from "./share-state.js";
 import { createPanelSwitcher, referenceLoadMessage } from "./view-components.js";
 
 const byId = (id) => document.getElementById(id);
@@ -65,6 +65,17 @@ function entryNode(item) {
   description.className = "glossary-description";
   appendMaintainedText(description, item.description_tokens, item.description);
   article.append(header, description);
+
+  if (item.related_href) {
+    const context = document.createElement("p");
+    const link = document.createElement("a");
+    link.href = item.share_state
+      ? shareStateHref(item.related_href, item.share_state.schema, item.share_state.values)
+      : item.related_href;
+    link.textContent = item.share_state ? "View matching Units" : "View reference";
+    context.append(link);
+    article.append(context);
+  }
 
   if (item.embedded && Array.isArray(item.citations)) {
     article.append(rulesCitationList(item.citations, {

@@ -32,7 +32,7 @@ Use these links to jump directly to a workstream:
 
 - [ ] **Data processing + Web backend + Web frontend:** Expand vocabulary
   coverage using the [search vocabulary audit](search-vocabulary-audit.md).
-  - [ ] Project existing Skill types, Troop Types, Trooper Classifications,
+  - [x] Project existing Skill types, Troop Types, Trooper Classifications,
     Fireteam rules and Template concepts through their canonical identities
     and valid contextual destinations.
   - [ ] Curate source-backed fundamental N5 Game terms; use aliases or

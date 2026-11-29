@@ -90,6 +90,16 @@ sources of mechanics. Reviewed source-cited Weapon examples link through the
 same canonical Weapon routes; an unavailable example retains its exact source
 section as readable text rather than a broken link.
 
+Skill types project the existing current Core declaration vocabulary (not
+annex-local variants) and its source
+citations into Glossary and search. Troop Types and Trooper Classifications
+project actual Army filter identities with the corresponding Unit Profile help,
+source aliases and a Unit Explorer share-state destination. Template entries
+derive their official dimensions from Template Weapons and Equipment and link
+to that rule. The Fireteam general and level records participate directly in
+search using the existing Fireteams overview destination; related terms can
+resolve through reviewed aliases. No additional top-level catalogs are created.
+
 Other finite vocabularies may use the same model when a player-facing catalog would add little
 value. Do not promote a vocabulary to a top-level domain merely because it has typed identities.
 

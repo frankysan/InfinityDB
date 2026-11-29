@@ -3995,6 +3995,7 @@
             "id": "trait:direct-template",
             "kind": "trait",
             "name": "Direct Template",
+            "aliases": ["Direct Template Weapon", "Direct Template Weapons"],
             "summary": "Uses Direct Template rules, firing the indicated Template.",
             "composition": {
                 "role": "definition"
@@ -4145,6 +4146,7 @@
             "id": "trait:impact-template",
             "kind": "trait",
             "name": "Impact Template",
+            "aliases": ["Impact Template Weapon", "Impact Template Weapons"],
             "summary": "Places the indicated Template at the point of impact.",
             "composition": {
                 "role": "definition"
@@ -25201,7 +25203,15 @@
             },
             "aliases": [
                 "Fireteams: Basic Rules",
-                "General Rules of Fireteams"
+                "General Rules of Fireteams",
+                "Fireteam Member",
+                "Fireteam Integrity",
+                "Fireteam Creation",
+                "Fireteam Order",
+                "Fireteam ARO",
+                "Fireteam Leader Token",
+                "Fireteam Composition",
+                "Wildcard"
             ],
             "facts": {
                 "category": "fireteam-general",
@@ -25228,6 +25238,7 @@
                 ],
                 "rules": [
                     "The Army's Fireteams Chart determines how many Fireteams of each Type may exist and which Troopers or options may form them.",
+                    "A Wildcard is eligible to join any Fireteam in its Army's chart, up to the maximum number of that Unit allowed in each Fireteam. Chart-specific conditions still apply.",
                     "Members must observe Coherency with the Fireteam Leader, belong to the same Combat Group, and a Trooper cannot simultaneously belong to more than one Fireteam.",
                     "Spending a Regular Order on a Fireteam member makes that Trooper the Fireteam Leader and activates the other members of the Fireteam.",
                     "Army-chart conditions and notes can modify or override the general Fireteam rules. The Type does not change when members leave or are lost; minimum size and other composition conditions normally apply when creating the Fireteam, except where a rule such as [[skill:ft-master|FT Master]] requires otherwise.",
@@ -30330,6 +30341,7 @@
             "id": "rule:template-weapons-and-equipment",
             "kind": "rule",
             "name": "Template Weapons and Equipment",
+            "aliases": ["Template Weapon", "Template Weapons"],
             "summary": "Templates establish an Area of Effect for an Attack. [[trait:direct-template|Direct Templates]] normally hit without an Attack Roll; [[trait:impact-template|Impact Templates]] require one. Main Target, placement, cancellation and scenery conditions determine which game elements can be affected.",
             "composition": {
                 "role": "definition"
