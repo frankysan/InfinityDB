@@ -28,6 +28,25 @@ Use these links to jump directly to a workstream:
 
 ## Active development
 
+### Search and Glossary coverage
+
+- [ ] **Data processing + Web backend + Web frontend:** Expand vocabulary
+  coverage using the [search vocabulary audit](search-vocabulary-audit.md).
+  - [ ] Project existing Skill types, Troop Types, Trooper Classifications,
+    Fireteam rules and Template concepts through their canonical identities
+    and valid contextual destinations.
+  - [ ] Curate source-backed fundamental N5 Game terms; use aliases or
+    existing definitions where appropriate.
+  - [ ] Add reviewed aliases and prioritize exact alias/name matches ahead
+    of incidental substring matches, preserving deterministic search parity.
+  - [ ] Extend search to publication-aware Scenario destinations and review
+    ITS terminology with appropriate season applicability.
+  - [ ] Review informal and historical candidates separately; publish only
+    supported definitions and aliases with clear provenance.
+  - [ ] Validate affected published search/Glossary results and live
+    suggestions, then retire the bounded audit after transferring lasting
+    contracts to their canonical owners.
+
 ### External source clarifications
 
 **Project domain:** Data processing

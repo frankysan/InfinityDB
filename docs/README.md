@@ -83,6 +83,8 @@ These files intentionally retain reviewed evidence that is useful beyond one rel
 
 - `rules-semantics.md` — audited rules meaning that already has a concrete InfinityDB consumer.
 - `rules-research.md` — verified source findings retained for possible future product/model work.
+- [search-vocabulary-audit.md](search-vocabulary-audit.md) — bounded search coverage evidence
+  supporting open Glossary/search work; retire after the findings are dispositioned.
 - [official-source-clarifications.md](official-source-clarifications.md) — canonical,
   stable-ID register of unresolved and locally reconciled rules, Army, Wiki, FAQ
   and scenario discrepancies requiring possible official rulings or source
