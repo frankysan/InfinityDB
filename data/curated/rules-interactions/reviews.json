@@ -122,6 +122,48 @@
       "note": "Canonical embedded game-term identity; this definition introduces no additional authored rules interaction beyond the scoped terminology itself."
     },
     {
+      "recordId": "term:core",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
+      "recordId": "term:duo",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
+      "recordId": "term:fireteam-leader",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
+      "recordId": "term:fireteam-level",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
+      "recordId": "term:fireteams-chart",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
+      "recordId": "term:haris",
+      "targetRelease": "1.3.1",
+      "status": "reviewed",
+      "reviewedOn": "2026-11-29",
+      "note": "Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges."
+    },
+    {
       "recordId": "term:fto",
       "targetRelease": "0.10.0",
       "status": "reviewed",

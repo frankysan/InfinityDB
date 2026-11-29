@@ -31,7 +31,7 @@ review. `declaration-category` projection records are excluded.
 
 - **0.7.0 primary catalog: 182/182 complete (100.0%), 0 pending.**
 - Primary domains: Skill **95/95**; Equipment **30/30**; Trait **33/33**; State **24/24**.
-- Supporting semantic identities: **235/235** complete, **0** pending.
+- Supporting semantic identities: **241/241** complete, **0** pending.
 - Current authored outgoing relations: **518**.
 - Explicitly tracked future/deferred interactions: **111**.
 
@@ -1368,6 +1368,23 @@ review. `declaration-category` projection records are excluded.
 - [x] **Vanilla** (`term:vanilla`) — reviewed: Descriptive terminology only; no additional authored gameplay interaction.
   - outgoing: none
 - [x] **WYSIWYG** (`term:wysiwyg`) — reviewed: Descriptive terminology only; no additional authored gameplay interaction.
+  - outgoing: none
+
+### 1.3.1
+
+#### Term (6/6)
+
+- [x] **Core** (`term:core`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
+  - outgoing: none
+- [x] **Duo** (`term:duo`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
+  - outgoing: none
+- [x] **Fireteam Leader** (`term:fireteam-leader`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
+  - outgoing: none
+- [x] **Fireteam Level** (`term:fireteam-level`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
+  - outgoing: none
+- [x] **Fireteams Chart** (`term:fireteams-chart`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
+  - outgoing: none
+- [x] **Haris** (`term:haris`) — reviewed: Source-reviewed N5.3 Fireteam terminology; explanatory references point to the existing canonical Fireteam rules without introducing new authored interaction edges.
   - outgoing: none
 
 ## Future interaction queue

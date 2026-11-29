@@ -27,6 +27,8 @@ def test_multi_selection_query_preserves_legacy_and_canonical_values() -> None:
         "skill", "weapon",
     )
     assert _unit_query("skill_id=1,2")["and_filters"] == ()
+    assert _unit_query("not_filters=skill&matching_scope=profile")["not_filters"] == ("skill",)
+    assert _unit_query("skill_id=1,2")["not_filters"] == ()
     assert _unit_query("and_filters=troop_type,classification")["and_filters"] == (
         "classification", "troop_type",
     )
@@ -45,6 +47,10 @@ def test_multi_selection_query_preserves_legacy_and_canonical_values() -> None:
         "and_filters=skill,skill",
         "and_filters=not",
         "and_filters=skill&and_filters=weapon",
+        "not_filters=skill",
+        "not_filters=skill,skill&matching_scope=profile",
+        "not_filters=unknown&matching_scope=profile",
+        "not_filters=skill&and_filters=skill&matching_scope=profile",
     ],
 )
 def test_multi_selection_rejects_invalid_queries(query: str) -> None:

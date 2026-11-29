@@ -154,7 +154,7 @@ def test_unit_multiselect_legacy_invalid_and_empty_links(
             page.goto(f"{origin}/units?skill_id={identifier}", wait_until="domcontentloaded")
             page.locator(".unit-multi-chip").first.wait_for(state="attached")
             assert page.locator(".unit-multi-chip").count() == 1
-            assert page.locator('.unit-multi-mode input[role="switch"]').first.is_checked()
+            assert page.locator(".unit-multi-mode").first.text_content() == "OR"
             page.reload(wait_until="domcontentloaded")
             page.locator(".unit-multi-chip").first.wait_for(state="attached")
             assert page.locator(".unit-multi-chip").count() == 1
@@ -244,7 +244,7 @@ def test_contextual_counts_accessible_loading_and_failure(
 
 
 @pytest.mark.parametrize("width", [1280, 390])
-def test_and_or_switch_preserves_share_state(
+def test_and_or_not_toggle_preserves_share_state(
     app: Any, origin: str, browser: Any, width: int,
 ) -> None:
     page = browser.new_page(
@@ -256,43 +256,47 @@ def test_and_or_switch_preserves_share_state(
     try:
         page.goto(f"{origin}/units", wait_until="domcontentloaded")
         page.locator(".unit-multi-option").first.wait_for(state="attached")
-        switches = page.locator('.unit-multi-mode input[role="switch"]')
+        switches = page.locator('.unit-multi-mode')
         assert switches.count() == 6
         assert all(switch.is_enabled() for switch in switches.all())
-        assert all(not switch.is_checked() for switch in switches.all())
-        assert switches.first.locator("xpath=..").text_content().strip() == "ANDOR"
+        assert all(switch.text_content() == "AND" for switch in switches.all())
         page.locator(".advanced-filters > summary").click()
         control = page.locator(".unit-multi-select").first
         toggle = switches.first
-        toggle.check()
-        assert toggle.is_checked()
-        toggle.uncheck()
+        toggle.click()
+        assert toggle.text_content() == "OR"
+        toggle.click()
+        assert toggle.text_content() == "NOT"
+        toggle.click()
+        assert toggle.text_content() == "AND"
         control.locator("summary").click()
         options = control.locator(".unit-multi-option:not([hidden]) input")
         options.nth(0).check()
         assert toggle.is_enabled()
-        toggle.check()
-        assert toggle.is_checked()
+        toggle.click()
+        assert toggle.text_content() == "OR"
+        toggle.click()
+        assert toggle.text_content() == "NOT"
         options.nth(1).check()
-        assert toggle.is_checked()
+        assert toggle.text_content() == "NOT"
         assert page.evaluate("""async () => {
             const { readShareState } = await import('/static/share-state.js');
-            return readShareState('units').params.get('and_filters');
-        }""") == "equipment,weapon,troop_type,classification,characteristic"
+            return readShareState('units').params.get('not_filters');
+        }""") == "skill"
         page.reload(wait_until="domcontentloaded")
         page.locator(".unit-multi-option").first.wait_for(state="attached")
-        toggle = page.locator('.unit-multi-mode input[role="switch"]').first
-        assert toggle.is_checked()
+        toggle = page.locator('.unit-multi-mode').first
+        assert toggle.text_content() == "NOT"
         page.go_back(wait_until="domcontentloaded")
         page.wait_for_function(
             "() => document.querySelectorAll('.unit-multi-chip').length === 1"
         )
-        assert toggle.is_checked()
+        assert toggle.text_content() == "NOT"
         assert toggle.is_enabled()
         page.goto(f"{origin}/units", wait_until="domcontentloaded")
         page.locator(".unit-multi-option").first.wait_for(state="attached")
-        toggle = page.locator('.unit-multi-mode input[role="switch"]').first
-        assert not toggle.is_checked()
+        toggle = page.locator('.unit-multi-mode').first
+        assert toggle.text_content() == "AND"
         assert toggle.is_enabled()
     finally:
         page.close()

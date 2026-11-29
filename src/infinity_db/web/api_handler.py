@@ -446,6 +446,7 @@ def _unit_query(query: str, *, allow_view: bool = False) -> dict:
             "extended",
             "counts",
             "and_filters",
+            "not_filters",
             "matching_scope",
             "cache_bust",
         } and not (allow_view and key == "view"):
@@ -499,7 +500,16 @@ def _unit_query(query: str, *, allow_view: bool = False) -> dict:
         raise ValueError("Invalid AND filter selection")
     if len(and_keys) != len(set(and_keys)):
         raise ValueError("Duplicate AND filter selection")
+    not_filters = params.get("not_filters", [""])[0]
+    not_keys = not_filters.split(",") if not_filters else []
+    if (
+        len(not_filters) > 128 or any(key not in allowed_and for key in not_keys)
+        or len(not_keys) != len(set(not_keys)) or set(not_keys).intersection(and_keys)
+    ):
+        raise ValueError("Invalid NOT filter selection")
     matching_scope = params.get("matching_scope", [""])[0]
+    if not_keys and not matching_scope:
+        raise ValueError("NOT filters require a matching scope")
     if matching_scope not in {"", "profile", "loadout", "unit"}:
         raise ValueError("Invalid matching scope")
     prospective_only = params.get("counts", [""])[0] == "prospective"
@@ -507,6 +517,7 @@ def _unit_query(query: str, *, allow_view: bool = False) -> dict:
         raise ValueError("Prospective-only counts require a matching scope")
     return {
         "and_filters": tuple(sorted(and_keys)),
+        "not_filters": tuple(sorted(not_keys)),
         "matching_scope": matching_scope or None,
         "army_id": _domain_filter_identifier(params, "army_id"),
         "declared_faction_id": declared_faction_id,

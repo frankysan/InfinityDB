@@ -181,7 +181,7 @@ function hasActiveFilters() {
     || state.points || state.pointsMin || state.pointsMax
     || state.swc || state.swcMin || state.swcMax
     || optionalUnitPreferenceDifferences().length > 0
-    || state.andFilters !== ALL_AND_FILTERS || state.matchingScope !== "profile";
+    || state.andFilters !== ALL_AND_FILTERS || state.notFilters || state.matchingScope !== "profile";
 }
 
 function domainFilterIdentifier(value) {
@@ -372,6 +372,7 @@ function readLocation() {
     andFilters: params.has("and_filters")
       ? normalizeAndFilters(params.get("and_filters") || "")
       : source === "none" ? ALL_AND_FILTERS : "",
+    notFilters: normalizeAndFilters(params.get("not_filters") || ""),
     ava: avaExact,
     avaMin: avaExact ? "" : integerFilterValue(avaMin, { max: 99 }),
     avaMax: avaExact ? "" : integerFilterValue(avaMax, { max: 99 }),
@@ -405,6 +406,7 @@ function writeLocation(replace = false) {
   if (state.classification) params.set("classification", state.classification);
   if (state.characteristic) params.set("characteristic", state.characteristic);
   if (state.andFilters) params.set("and_filters", state.andFilters);
+  if (state.notFilters) params.set("not_filters", state.notFilters);
   if (state.matchingScope) params.set("matching_scope", state.matchingScope);
   if (state.ava) params.set("ava", state.ava);
   if (state.avaMin) params.set("ava_min", state.avaMin);
@@ -428,7 +430,8 @@ function syncFilters() {
   renderMatchingScope();
   for (const [key, control] of Object.entries(multiControls)) control.setValue(state[key]);
   for (const [key, name] of AND_FILTER_KEYS) {
-    multiControls[key].setMode(state.andFilters.split(",").includes(name) ? "and" : "or");
+    multiControls[key].setMode(state.notFilters.split(",").includes(name) ? "not"
+      : state.andFilters.split(",").includes(name) ? "and" : "or");
   }
   elements.specialist.value = state.specialist;
   elements.extended.checked = state.extended;
@@ -753,8 +756,11 @@ function applyFilters() {
     equipmentId: multiControls.equipmentId.value(), weaponId: multiControls.weaponId.value(),
     troopType: multiControls.troopType.value(), classification: multiControls.classification.value(),
     characteristic: multiControls.characteristic.value(),
-    matchingScope: elements.matchingScope.value,
+    matchingScope: elements.matchingScope.value || (Object.values(multiControls)
+      .some((control) => control.mode() === "not") ? "profile" : ""),
     andFilters: AND_FILTER_KEYS.filter(([key]) => multiControls[key].mode() === "and")
+      .map(([, name]) => name).join(","),
+    notFilters: AND_FILTER_KEYS.filter(([key]) => multiControls[key].mode() === "not")
       .map(([, name]) => name).join(","),
     ava: avaExactFilterValue(elements.ava.value),
     avaMin: numericRangeStateValue(
@@ -802,7 +808,7 @@ function clearFilters() {
     ...state, armyId: "", declaredFactionId: "", search: "", offset: 0,
     skillId: "", specialist: "", equipmentId: "", weaponId: "",
     troopType: "", classification: "", characteristic: "", andFilters: ALL_AND_FILTERS,
-    matchingScope: "profile",
+    matchingScope: "profile", notFilters: "",
     ava: "", avaMin: "", avaMax: "", points: "", pointsMin: "", pointsMax: "",
     swc: "", swcMin: "", swcMax: "",
     ...optionalUnitFilters(),

@@ -3794,6 +3794,7 @@ class Database:
         _equipment_characteristic_ids: tuple[int, ...] = (),
         include_usage_counts: bool = False,
         and_filters: tuple[str, ...] = (),
+        not_filters: tuple[str, ...] = (),
         matching_scope: str | None = None,
         include_raw_usage_counts: bool = True,
     ) -> dict[str, Any]:
@@ -3833,6 +3834,14 @@ class Database:
             or any(type(key) is not str or key not in allowed_and_filters for key in and_filters)
         ):
             raise ValueError("Invalid AND filter selection")
+        if (
+            not isinstance(not_filters, tuple)
+            or any(type(key) is not str or key not in allowed_and_filters for key in not_filters)
+            or set(not_filters).intersection(and_filters)
+        ):
+            raise ValueError("Invalid NOT filter selection")
+        if not_filters and matching_scope is None:
+            raise ValueError("NOT filters require a matching scope")
         selected_catalog_refs = {
             "skills": self._selected_filter_refs(skill_id),
             "equipment": self._selected_filter_refs(equipment_id),
@@ -4166,6 +4175,13 @@ class Database:
                     ("characteristics", "characteristic"),
                 ) if public in and_filters
             )
+            not_modes = frozenset(
+                catalog for catalog, public in (
+                    ("skills", "skill"), ("equipment", "equipment"), ("weapons", "weapon"),
+                    ("troop_types", "troop_type"), ("classifications", "classification"),
+                    ("characteristics", "characteristic"),
+                ) if public in not_filters
+            )
             allowed_occurrences: set[tuple[int, int, int]] = set()
             for group in grouped:
                 for occurrence in group["army_occurrences"]:
@@ -4205,7 +4221,7 @@ class Database:
                     )
                 ]
             scoped_matches, prospective_counts = evaluate_unit_filter_contexts(
-                candidates, selected, scope_modes, matching_scope,
+                candidates, selected, scope_modes, matching_scope, not_categories=not_modes,
             )
             if has_numeric_filters or any(selected.values()):
                 matching_requirements = []
@@ -4228,7 +4244,7 @@ class Database:
                 grouped = filtered_groups
             if include_usage_counts:
                 for catalog, counts in prospective_counts.items():
-                    base = counts.pop("__or_base__", 0)
+                    base = counts.pop("__or_base__", 0) + counts.pop("__not_base__", 0)
                     if catalog in {"skills", "equipment", "weapons"}:
                         option_keys = {
                             str(item_id)
@@ -4333,7 +4349,9 @@ class Database:
             matched = [
                 context for context in candidates
                 if context.logical_id in visible_ids
-                and matches_selected(context.properties, selected, scope_modes)
+                and matches_selected(
+                    context.properties, selected, scope_modes, not_categories=not_modes,
+                )
             ]
             evidence = self._unit_list_matching_context_labels(matched, army_names)
             for item in items:

@@ -417,9 +417,10 @@ General Rule rather than embedding a separate Skill list in UI code.
 ### Unit Explorer categorical filter controls
 
 Provide the six categorical filters as consistent searchable multi-select
-disclosures with independent, always-operable AND/OR switches, clear selected
-chips and accessible **prospective matching-Unit** counts. Keep AND/OR labels
-adjacent to each switch; fresh views default to AND. A separate global scope
+disclosures with independent, always-operable AND/OR/NOT toggles, clear selected
+chips and accessible **prospective matching-Unit** counts. Each toggle displays
+its current operator and cycles AND → OR → NOT → AND; fresh views default to AND.
+A separate global scope
 selector offers **Same profile** (fresh default), **Same loadout** and
 **Anywhere in Unit** in narrow-to-broad order. Explain that Included models
 can contribute only through source-backed links, that profile alternatives

@@ -94,6 +94,36 @@ def test_anywhere_unit_merges_reviewed_source_representations_but_not_other_unit
     assert matches(representations, (1, 2), "loadout")[0] == {}
 
 
+@pytest.mark.parametrize("scope", ["profile", "loadout", "unit"])
+def test_not_matches_and_prospective_counts(scope: str) -> None:
+    candidates = [
+        context(1, 10, 1, 100, 1, 1),
+        context(1, 10, 2, 101, 2, 2),
+        context(2, 10, 1, 100, 1, 2),
+        context(3, 10, 1, 100, 1, 3),
+    ]
+    modes = frozenset({"skills"})
+    selected = {"skills": (frozenset({("skills", 1)}),)}
+    current, counts = evaluate(candidates, selected, frozenset(), scope, not_categories=modes)
+    assert set(current) == ({2, 3} if scope == "unit" else {1, 2, 3})
+    for value in (2, 3, 4):
+        next_selection = {"skills": (*selected["skills"], frozenset({("skills", value)}))}
+        next_matches, _ = evaluate(
+            candidates, next_selection, frozenset(), scope, not_categories=modes,
+        )
+        assert (
+            counts["skills"].get("__not_base__", 0) + counts["skills"].get(str(value), 0)
+        ) == len(next_matches)
+    assert not matches_selected(
+        candidates[0].properties, selected, frozenset(), not_categories=modes,
+    )
+    assert matches_selected(
+        candidates[1].properties, selected, frozenset(), not_categories=modes,
+    )
+    unknown = {"skills": (frozenset(),)}
+    assert not evaluate(candidates, unknown, frozenset(), scope, not_categories=modes)[0]
+
+
 def test_prospective_counts_match_reselection_and_deduplicate() -> None:
     candidates = [
         context(1, 101, 1, 100, None, 1, 2),

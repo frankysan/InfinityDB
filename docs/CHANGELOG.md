@@ -8,6 +8,22 @@ meaningful release outcomes rather than detailed implementation history. New or 
 entries use the project-domain labels defined in `docs/project-domains.md`; historical release notes
 are not retroactively relabeled.
 
+## [1.3.1] - Unreleased
+
+### Player summary
+
+- Added NOT to the Unit Explorer's advanced categorical filters, alongside AND and OR.
+- Expanded the Glossary and global search with Fireteam terminology, including Duo,
+  Haris, Core, Fireteam Leader, Fireteam Level and Fireteams Chart.
+
+### Added
+
+- **Web frontend + Web backend:** Added scope-aware NOT matching and prospective
+  exclusion counts for all six Unit Explorer categorical filters. Shared links
+  preserve the selected operators.
+- **Data processing:** Added six source-backed N5 Fireteam terms to the Glossary
+  and global search.
+
 ## [1.3.0] - 2026-11-28
 
 ### Player summary

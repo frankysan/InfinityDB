@@ -190,7 +190,7 @@ With the legacy matcher, AVA/Points/SWC constrains an Army/profile-group/loadout
 an unrelated alternative option. Explicit matching scopes are defined below.
 
 An explicit `matching_scope` selects one of three nested source-backed
-contexts, independently of each categorical AND/OR switch:
+contexts, independently of each categorical AND/OR/NOT switch:
 
 - `profile` (**Same profile**, fresh-view default): all AND criteria must occur
   on one exact Army/source-Unit/group/profile occurrence and its compatible
@@ -248,9 +248,10 @@ that same logical Unit, but cannot make a different Unit eligible.
 
 Fresh Unit Explorer views default to `matching_scope=profile` and **AND within
 each categorical filter** and **AND between filters**. Each of six categorical
-filters has its own independent AND/OR switch. AND requires all selected
+filters has its own independent AND/OR/NOT toggle. AND requires all selected
 choices in one evaluated context at the chosen scope; OR requires any of its
-choices, without double-counting Units. Different categories still combine
+choices; NOT requires none of its choices. An empty selection imposes no
+restriction. Different categories still combine
 with AND. Shared URLs without `matching_scope` retain the legacy matcher and
 show a compatibility selector until an explicit scope is chosen. Historical
 links without `and_filters` retain legacy OR-within-category selection. Sorting,
@@ -282,7 +283,10 @@ accepts `profile`, `loadout`, or `unit`; omission preserves legacy behavior.
 Share-state v1 appends the new field after `and_filters`, keeping all historical
 field indices and tokens valid without a version bump. An application catalog
 choice may match through any of its valid source IDs, but distinct AND
-choices must share the selected matching scope. NOT/exclusion is unsupported.
+choices must share the selected matching scope. The optional `not_filters`
+parameter accepts the same category names, must not overlap `and_filters`,
+and requires an explicit scope. Share-state v1 appends it after `matching_scope`.
+Unknown exclusion identifiers fail closed.
 
 Presentation-encoded Equipment selections resolve through their source
 Characteristics and respect the same profile-group/loadout context in combined
@@ -302,7 +306,7 @@ population** interpretation, including the prior context-specific and raw
 Unit-wide behavior. It is not the number of results after selecting an option;
 existing API callers remain compatible. `prospective_counts` drives the scoped
 player-facing menus. An **unselected** option has exactly the result `total`
-after selecting it under current AND/OR and matching scope; a **selected**
+after selecting it under current AND/OR/NOT and matching scope; a **selected**
 option displays the current `total`. Both result membership and prospective
 counts use one shared scope evaluator and an indexed source occurrence graph,
 not separate database queries for each menu option. Explicit scoped browser

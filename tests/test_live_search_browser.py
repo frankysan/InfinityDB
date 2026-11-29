@@ -197,6 +197,9 @@ def test_expanded_vocabulary_is_searchable_and_linked(app: Any, chrome: Any) -> 
             "WYSIWYG": "term:wysiwyg", "Linkable": "fireteam-term:linkable",
             "Pure Fireteam": "fireteam-term:pure-fireteam",
             "Order monkey": "term:cheerleader",
+            "Duo": "term:duo", "Haris": "term:haris", "Core": "term:core",
+            "Fireteam Leader": "term:fireteam-leader", "Fireteam Level": "term:fireteam-level",
+            "Fireteams Chart": "term:fireteams-chart",
         }
         for query, identity in terms.items():
             entry = by_id[identity]

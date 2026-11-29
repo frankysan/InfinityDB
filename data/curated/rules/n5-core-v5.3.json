@@ -2127,6 +2127,201 @@
             }
         },
         {
+            "id": "term:duo",
+            "kind": "term",
+            "name": "Duo",
+            "aliases": [
+                "DUO Fireteam",
+                "Fireteam Duo"
+            ],
+            "summary": "A Fireteam type formed with two Troopers. The Army's Fireteams Chart specifies eligible members and the number of teams allowed. See [[rule:fireteam-general|Fireteams]] for creation and integrity rules.",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 132,
+                    "section": "Fireteams: Basic Rules"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
+            "id": "term:haris",
+            "kind": "term",
+            "name": "Haris",
+            "aliases": [
+                "Haris Fireteam",
+                "Fireteam Haris"
+            ],
+            "summary": "A Fireteam type formed with three Troopers. Its type is not determined anew when members leave; check the Army's Fireteams Chart and [[rule:fireteam-general|Fireteams]] for exceptions and integrity rules.",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 132,
+                    "section": "Fireteams: Basic Rules"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
+            "id": "term:core",
+            "kind": "term",
+            "name": "Core",
+            "aliases": [
+                "Core Fireteam",
+                "Fireteam Core"
+            ],
+            "summary": "A Fireteam type formed with three to five Troopers. Member count at formation is distinct from [[term:fireteam-level|Fireteam Level]]. The Army's Fireteams Chart specifies allowed teams and exceptions.",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 132,
+                    "section": "Fireteams: Basic Rules"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
+            "id": "term:fireteam-leader",
+            "kind": "term",
+            "name": "Fireteam Leader",
+            "aliases": [
+                "Team Leader"
+            ],
+            "summary": "The member leading a Fireteam Order. Spending a Regular Order on a member makes that Trooper the Leader and activates the Fireteam. Other members follow the applicable Fireteam Order rules. See [[rule:fireteam-general|Fireteams]].",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 134,
+                    "section": "Fireteam Integrity and Fireteam Order"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
+            "id": "term:fireteam-level",
+            "kind": "term",
+            "name": "Fireteam Level",
+            "aliases": [
+                "Fireteam Levels"
+            ],
+            "summary": "The level determining a Fireteam's cumulative bonuses, based on the number of members from the same Unit or treated as equivalent by the Fireteams Chart. Level is distinct from Fireteam type and total size. See [[rule:fireteam-level-bonuses|Fireteam Level and Bonuses]].",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 135,
+                    "section": "Fireteam Bonuses"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
+            "id": "term:fireteams-chart",
+            "kind": "term",
+            "name": "Fireteams Chart",
+            "aliases": [
+                "Fireteam Chart"
+            ],
+            "summary": "An Army-specific chart defining permitted Fireteam types, numbers, eligible Troopers and special composition conditions. Its specific rules may override the [[rule:fireteam-general|general Fireteam rules]].",
+            "composition": {
+                "role": "definition"
+            },
+            "scope": {
+                "game": "N5",
+                "seasons": [
+                    "current"
+                ]
+            },
+            "facts": {
+                "scope": "fireteam"
+            },
+            "citations": [
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 133,
+                    "section": "Fireteams Chart"
+                }
+            ],
+            "review": {
+                "status": "reviewed",
+                "reviewedOn": "2026-11-29"
+            }
+        },
+        {
             "id": "term:victory-points",
             "kind": "term",
             "name": "Victory Points",

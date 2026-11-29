@@ -59,7 +59,7 @@ its application metrics.
   with incomplete historical coverage explicitly disclosed.
 - Accepts voluntary error reports through a shared anonymous form.
 - Browses Units across Armies with name search, pagination, six categorical
-  multi-select filters, independent AND/OR choices, and a matching scope:
+  multi-select filters, independent AND/OR/NOT choices, and a matching scope:
   **Same profile**, **Same loadout** or **Anywhere in Unit**. Prospective
   option counts show how many logical Units would match after selecting each
   choice, alongside numeric ranges and optional availability. Filter state is
