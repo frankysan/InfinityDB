@@ -10,6 +10,11 @@ from infinity_db.publication_registry import PublicationRegistry
 from infinity_db.rules_database import RulesDatabase
 from infinity_db.scenario_geometry import MarkerElement, marker_diameter_mm, parse_scenario_geometry
 from infinity_db.scenario_skill_identity import consolidate_family, consolidate_scenario_actions
+from infinity_db.template_dimensions import (
+    CIRCULAR_TEMPLATE_DIAMETER_CM,
+    CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
+    CIRCULAR_TEMPLATE_RADIUS_INCHES,
+)
 
 
 def _scenario_slug(record: dict[str, Any]) -> str:
@@ -838,6 +843,15 @@ class ScenarioCatalog:
                 "configuration_id": configuration_id,
                 "configuration_army_points": deepcopy(configuration_points),
                 "geometry": deepcopy(configuration["geometry"]),
+                **({"circular_template": {
+                    "diameter_cm": CIRCULAR_TEMPLATE_DIAMETER_CM,
+                    "diameter_inches": CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
+                }} if any(
+                    element.get("kind") == "circle"
+                    and element.get("style") == "influence"
+                    and element.get("radius") == CIRCULAR_TEMPLATE_RADIUS_INCHES
+                    for element in configuration["geometry"]["elements"]
+                ) else {}),
                 "marker_dimensions": _marker_dimensions(
                     configuration["geometry"],
                     self._marker_size_source(

@@ -30342,6 +30342,32 @@
             },
             "facts": {
                 "category": "basic-rule",
+                "templateDimensions": [
+                    {
+                        "name": "Circular Template",
+                        "dimension": "diameter",
+                        "sizeRef": "circular-template"
+                    },
+                    {
+                        "name": "Large Teardrop Template",
+                        "dimension": "length",
+                        "millimeters": 260,
+                        "inches": 10.2,
+                        "measuredWidthMillimeters": 104.65,
+                        "estimatedNominalWidthMillimeters": 105,
+                        "estimatedHeadShape": "near-circular"
+                    },
+                    {
+                        "name": "Small Teardrop Template",
+                        "dimension": "length",
+                        "millimeters": 212,
+                        "inches": 8.3,
+                        "measuredWidthMillimeters": 59.68,
+                        "estimatedNominalWidthMillimeters": 60,
+                        "estimatedHeadShape": "elliptical",
+                        "estimatedHeadLengthMillimeters": [75, 80]
+                    }
+                ],
                 "requirements": [
                     "Designate a valid Main Target under the chosen Attack's rules. If that Main Target is outside the template's Area of Effect, the Attack fails and the template affects no game element."
                 ],

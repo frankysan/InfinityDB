@@ -254,6 +254,9 @@ Style and marker types are stable semantic identities. Annotations
 reference/measure maintained semantic geometry, not alternative
 gameplay coordinates. `scenario_geometry.py` owns validation; the
 renderer projects the semantic coordinates without reading PDF artwork.
+Circle radii may reference `"circular-template"`, resolved to the shared
+official physical diameter divided by twice 25.4 mm per inch. Curated
+publication materializes the numeric radius for API compatibility.
 
 Rendered measurement text carries the canonical inch value in
 `data-distance-inches` or `data-distance-size-inches`, separate from the user-facing display unit.

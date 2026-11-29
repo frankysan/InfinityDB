@@ -2364,15 +2364,40 @@ independently against each target. One Dodge Roll is compared separately against
 each incoming Impact Template Attack. Targetless and Speculative Attack retain
 their expressly scoped placement exceptions.
 
-**Physical template dimensions (distinct from rules text):** The canonical
-Circular Template has an exact **12 cm diameter**, provided as a physical
-template specification rather than a numeric dimension explicitly stated in
-the reviewed rules. This is the basis for InfinityDB's Circular Template
-size labels and fixed map footprints (6 cm radius, converted using
-25.4 mm per physical inch), not a quotation from an ITS or N5 PDF. The Small
-and Large Teardrop Templates have no independently established exact
-outline dimensions here; do not infer their length, width or area from
-their names or schematic depictions.
+**Physical template dimensions (distinct from gameplay distance conversion):**
+The official [template illustration](https://assets.corvusbelli.net/wiki/dual-types-of-templates-1024.jpg)
+on Wiki revision 3880 labels the Circular Template as 12 cm / 4.7″ diameter,
+the Large Teardrop as 26 cm / 10.2″ long, and the Small Teardrop as
+21.2 cm / 8.3″ long. The canonical rule publishes these printed pairs in
+`facts.templateDimensions`. The Circular Template uses a shared physical
+specification in `template_dimensions.py`; the rule's `sizeRef` and scenario
+text and footprint references all resolve to that specification. Show the
+official label rather than applying the gameplay 2.5 cm-per-inch conversion.
+The 6 cm Circular Template radius remains the fixed map-footprint basis,
+using 25.4 mm per physical inch.
+
+The official illustration does not specify Teardrop widths or exact outlines.
+The separately labelled InfinityDB estimates use manually sampled outlines
+from the official illustration and two maintainer photographs of acrylic
+templates against a centimeter grid (2026-11-29). Perspective correction used
+grid intersections; approximate least-squares circle and ellipse fits used
+points around the broad ends. Scaling the illustration by its printed lengths
+gives approximately 106 mm width for the Large Teardrop and 61 mm for the Small.
+The Small Teardrop broad-end ellipse fit gives approximately 61 × 74 mm
+in the illustration and 60 × 79 mm in the photograph. A circular head fits
+the Large Teardrop reasonably well in the illustration; the Small Teardrop
+is distinctly elongated. Subsequent digital-caliper photographs supplied by
+the maintainer (2026-11-29, `Large Teardrop 2.jpg` and `Small Teardrop 2.jpg`)
+show maximum widths of 104.65 mm and 59.68 mm, respectively. These specimen
+measurements supersede the image-based width estimates; likely nominal
+widths are 105 mm and 60 mm. The Small Teardrop longitudinal ellipse diameter
+remains an image-derived estimate of 75–80 mm. A 60 × 80 mm ellipse is a
+plausible nominal model, not a confirmed design specification. Caliper
+readings are observations of individual specimens, not manufacturing
+tolerances or official geometry.
+Straight tapered sides and rounded tips are observable, but exact tangent
+points, tip radii and outline dimensions are not established. Do not use
+the estimates for automated coverage or legality decisions.
 
 The [V1S-034 follow-up](https://github.com/frankysan/InfinityDB/blob/add22806258f0d7616fe251e6d77485939de4ce3/docs/v1.0-source-coverage-audit.md#template-and-base-ammunition-follow-up-v1s-034-2026-11-04)
 records exact source members and pending source/API/browser acceptance.

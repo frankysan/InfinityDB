@@ -15,6 +15,12 @@ from infinity_db.scenario_definition import (
     ScenarioDefinitionError,
     parse_scenario_definition_record,
 )
+from infinity_db.template_dimensions import (
+    CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
+    CIRCULAR_TEMPLATE_DIAMETER_MM,
+    CIRCULAR_TEMPLATE_RADIUS_INCHES,
+    CIRCULAR_TEMPLATE_REF,
+)
 
 CURATED_FORMAT = "InfinityDB curated reference"
 CURATED_FORMAT_VERSION = 23
@@ -3351,6 +3357,29 @@ def load_curated_document(
             raise ValueError(f"{context}: 'facts.sourceNotes' must be non-empty strings")
         facts = record.get("facts")
         if isinstance(facts, dict):
+            if "templateDimensions" in facts:
+                if record["id"] != "rule:template-weapons-and-equipment":
+                    raise ValueError(
+                        f"{context}: only Template Weapons and Equipment owns dimensions"
+                    )
+                templates = facts["templateDimensions"]
+                if not isinstance(templates, list) or any(
+                    not isinstance(template, dict) for template in templates
+                ):
+                    raise ValueError(f"{context}: templateDimensions must be an array of objects")
+                for template in templates:
+                    if "sizeRef" not in template:
+                        continue
+                    if (
+                        template["sizeRef"] != CIRCULAR_TEMPLATE_REF
+                        or template.get("name") != "Circular Template"
+                        or template.get("dimension") != "diameter"
+                        or "millimeters" in template or "inches" in template
+                    ):
+                        raise ValueError(f"{context}: invalid Circular Template size reference")
+                    template.pop("sizeRef")
+                    template["millimeters"] = CIRCULAR_TEMPLATE_DIAMETER_MM
+                    template["inches"] = CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL
             clarifications = facts.get("clarifications")
             if clarifications is not None and (
                 not isinstance(clarifications, list)
@@ -3589,6 +3618,14 @@ def load_curated_document(
                 parse_scenario_definition_record(record, definitions=document)
             except ScenarioDefinitionError as exc:
                 raise ValueError(f"{context}: {exc}") from exc
+            # Preserve the numeric-radius publication contract after source validation.
+            for configuration in record["facts"].get("configurations", []):
+                for element in configuration["geometry"].get("elements", []):
+                    if (
+                        element.get("kind") == "circle"
+                        and element.get("radius") == CIRCULAR_TEMPLATE_REF
+                    ):
+                        element["radius"] = CIRCULAR_TEMPLATE_RADIUS_INCHES
         if record["kind"] == "training":
             facts = record.get("facts", {})
             if composition_role == "definition":

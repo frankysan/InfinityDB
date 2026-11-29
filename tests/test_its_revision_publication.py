@@ -528,6 +528,19 @@ def test_neutralization_six_sizes_controlled_antennas_and_revision_isolation(
             e["radius"] == pytest.approx(60 / 25.4)
             for e in elements.values() if e["kind"] == "circle"
         )
+        assert item["placement"]["circular_template"] == {
+            "diameter_cm": 12, "diameter_inches": 4.7,
+        }
+        physical_distances = [
+            token
+            for rule in item["special_rules"]
+            for tokens in rule.get("paragraph_tokens", [])
+            for token in tokens
+            if token.get("physical_inches") is not None
+        ]
+        assert physical_distances == [
+            {"type": "distance", "centimeters": 12, "physical_inches": 4.7, "positive_sign": False}
+        ]
         markers = {m["marker_type"]: m for m in item["placement"]["marker_dimensions"]}
         assert {key: (m["count"], m["diameter_mm"]) for key, m in markers.items()} == {
             "antenna": (4, 40), "tech-coffin": (2, 40),

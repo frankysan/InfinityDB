@@ -78,6 +78,21 @@ def test_template_procedures_and_source_identity_reach_api() -> None:
             ("Direct" if slug == "direct-template" else "Impact") + " Template (",
         ]
     shared = current["rule:template-weapons-and-equipment"]["facts"]
+    dimensions = shared["templateDimensions"]
+    assert [(row["name"], row["dimension"], row["millimeters"], row["inches"])
+            for row in dimensions] == [
+        ("Circular Template", "diameter", 120, 4.7),
+        ("Large Teardrop Template", "length", 260, 10.2),
+        ("Small Teardrop Template", "length", 212, 8.3),
+    ]
+    assert "measuredWidthMillimeters" not in dimensions[0]
+    assert dimensions[1]["measuredWidthMillimeters"] == 104.65
+    assert dimensions[1]["estimatedNominalWidthMillimeters"] == 105
+    assert dimensions[1]["estimatedHeadShape"] == "near-circular"
+    assert dimensions[2]["measuredWidthMillimeters"] == 59.68
+    assert dimensions[2]["estimatedNominalWidthMillimeters"] == 60
+    assert dimensions[2]["estimatedHeadShape"] == "elliptical"
+    assert dimensions[2]["estimatedHeadLengthMillimeters"] == [75, 80]
     text = " ".join(shared["requirements"] + shared["effects"] + shared["restrictions"])
     for phrase in ("affects no game element", "neither a PS value nor an imposed condition",
                    "Other shots", "cancelled shot", "Disposable", "every Trooper",
@@ -98,7 +113,11 @@ def test_template_catalogs_links_and_conditional_prose(browser: Any, width: int)
     browse(browser, width, "rules", "template-weapons-and-equipment",
            "rule:template-weapons-and-equipment",
            ("affects no game element", "neither a PS value nor an imposed condition",
-            "Other shots", "every Trooper", "Critical", "Blast Focus"),
+            "Other shots", "every Trooper", "Critical", "Blast Focus",
+            "Template types and dimensions", "12 cm / 4.7″ diameter",
+            "26 cm / 10.2″ length", "21.2 cm / 8.3″ length",
+            "104.65 mm measured width", "59.68 mm measured width",
+            "not official outline specifications", "elliptical", "75–80 mm"),
            ("/traits/direct-template", "/traits/impact-template"))
     browse(browser, width, "traits", "direct-template", "trait:direct-template",
            ("cannot fire around corners", "normally unopposed", "One unopposed",

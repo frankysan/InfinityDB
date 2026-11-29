@@ -241,12 +241,14 @@ function mapCard(item) {
   figure.append(heading, image);
   // The current ITS influence circles represent fixed Circular Template areas.
   // Player-placed templates have no map footprint and state their size in the rules.
-  if ((item.placement?.geometry?.elements || []).some(
-    (element) => element.kind === "circle" && element.style === "influence"
-  )) {
+  const template = item.placement?.circular_template;
+  if (template) {
     const note = document.createElement("p");
     note.className = "scenario-map-placement-note";
-    note.textContent = "Circular Template areas: 12 cm in diameter, drawn to scale.";
+    const reference = document.createElement("a");
+    reference.href = "/rules/template-weapons-and-equipment";
+    reference.textContent = "Circular Template";
+    note.append(reference, ` areas: ${template.diameter_cm} cm / ${template.diameter_inches}″ in diameter, drawn to scale.`);
     figure.append(note);
   }
   if (["critical-intervention", "last-launch"].includes(item.slug)) {

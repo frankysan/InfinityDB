@@ -15,6 +15,8 @@ are not retroactively relabeled.
 - Added NOT to the Unit Explorer's advanced categorical filters, alongside AND and OR.
 - Expanded the Glossary and global search with Fireteam terminology, including Duo,
   Haris, Core, Fireteam Leader, Fireteam Level and Fireteams Chart.
+- Added official Template dimensions, measured Teardrop widths and estimated geometry to General Rules.
+  Circular Template dimensions are shared with scenario descriptions and maps.
 
 ### Added
 
@@ -23,6 +25,11 @@ are not retroactively relabeled.
   preserve the selected operators.
 - **Data processing:** Added six source-backed N5 Fireteam terms to the Glossary
   and global search.
+- **Data processing + Web frontend:** Published official Template dimensions,
+  separately identified physical Teardrop width measurements and estimated broad-end geometry.
+- **Data processing + Web backend + Web frontend:** Unified Circular Template
+  dimensions in General Rules, scenario text and map footprints; scenario labels
+  use the official physical size rather than the gameplay distance conversion.
 
 ## [1.3.0] - 2026-11-28
 

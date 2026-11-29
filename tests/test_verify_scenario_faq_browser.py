@@ -3565,6 +3565,43 @@ def test_reference_source_lines_remain_distinct_across_themes(
 
 
 @pytest.mark.parametrize("width", [1440, 390])
+def test_circular_template_physical_dimensions_follow_units(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    try:
+        page.goto(
+            f"{ORIGIN}/scenarios/neutralization?army_points=300&collection=its-18",
+            wait_until="domcontentloaded",
+        )
+        diameter = page.locator('.maintained-distance[data-physical-inches="4.7"]')
+        diameter.wait_for(state="visible", timeout=30000)
+        note = page.locator(".scenario-map-placement-note").filter(
+            has_text="Circular Template areas",
+        )
+        assert "12 cm / 4.7″" in note.inner_text()
+        assert note.locator("a").get_attribute("href") == "/rules/template-weapons-and-equipment"
+        for unit, expected in (("cm", "12 cm"), ("in", '4.7"')):
+            page.evaluate(
+                """unit => {
+                    const toggle = document.getElementById("distance-unit-toggle");
+                    toggle.checked = unit === "in";
+                    toggle.dispatchEvent(new Event("change", { bubbles: true }));
+                }""", unit,
+            )
+            assert diameter.inner_text() == expected
+            svg = _rendered_scenario_image(page)
+            circles = [node for node in svg.iter() if node.get("data-region-shape") == "circle"]
+            assert len(circles) == 4
+            assert all(float(node.get("r", "nan")) == pytest.approx(60 / 25.4)
+                       for node in circles)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", [1440, 390])
 def test_core_scenario_marker_sizes_are_visible_and_physically_fixed(
     scenario_app: Callable[..., Any], chrome: Any, width: int,
 ) -> None:
