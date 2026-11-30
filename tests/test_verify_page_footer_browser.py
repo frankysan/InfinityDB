@@ -1,4 +1,4 @@
-"""Chromium acceptance for the floating, session-collapsible accuracy notice."""
+"""Chromium acceptance for the floating, temporarily collapsible accuracy notice."""
 
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ def chrome() -> Iterator[Any]:
 
 @pytest.mark.parametrize("width,height", [(1440, 900), (390, 640), (320, 540)])
 @pytest.mark.parametrize("theme", ["light", "dark"])
-def test_accuracy_notice_floats_and_remembers_session_toggle(
+def test_accuracy_notice_floats_and_remembers_manual_toggle(
     app: Any, chrome: Any, width: int, height: int, theme: str,
 ) -> None:
     page = chrome.new_page(viewport={"width": width, "height": height}, has_touch=True)
@@ -98,7 +98,8 @@ def test_accuracy_notice_floats_and_remembers_session_toggle(
         assert closed is not None
         assert 43 <= closed["width"] <= 45 and 43 <= closed["height"] <= 45
         page.wait_for_function(
-            "() => sessionStorage.getItem('infinitydb-accuracy-notice-collapsed') === 'true'"
+            "() => Number(localStorage.getItem('infinitydb-accuracy-notice-collapsed-until'))"
+            " > Date.now()"
         )
 
         # Soft navigation replaces main; the icon and its state must survive.
@@ -108,7 +109,7 @@ def test_accuracy_notice_floats_and_remembers_session_toggle(
         summary.press("Space")
         assert details.evaluate("(node) => node.open")
         page.wait_for_function(
-            "() => sessionStorage.getItem('infinitydb-accuracy-notice-collapsed') === 'false'"
+            "() => localStorage.getItem('infinitydb-accuracy-notice-collapsed-until') === null"
         )
         page.reload(wait_until="domcontentloaded")
         assert details.evaluate("(node) => node.open")
@@ -148,7 +149,8 @@ def test_accuracy_notice_touch_activation_and_keyboard_reopen(
             "Toggle InfinityDB accuracy and independence notice"
         )
         page.wait_for_function(
-            "() => sessionStorage.getItem('infinitydb-accuracy-notice-collapsed') === 'true'"
+            "() => Number(localStorage.getItem('infinitydb-accuracy-notice-collapsed-until'))"
+            " > Date.now()"
         )
 
         # The native disclosure persists across soft navigation and remains
@@ -168,3 +170,46 @@ def test_accuracy_notice_touch_activation_and_keyboard_reopen(
         assert not errors, errors
     finally:
         page.close()
+
+
+def test_accuracy_notice_expiry_across_tabs_and_reloads(app: Any, chrome: Any) -> None:
+    context = chrome.new_context()
+    page = context.new_page()
+    route_browser_page(page, app, ORIGIN)
+    key = "infinitydb-accuracy-notice-collapsed-until"
+    duration = 2 * 60 * 60 * 1000
+    try:
+        page.clock.install()
+        page.goto(f"{ORIGIN}/", wait_until="domcontentloaded")
+        details = page.locator("main .page-footer-notice")
+        assert details.evaluate("(node) => node.open")
+        details.locator("summary").click()
+        expiry = page.evaluate("(key) => Number(localStorage.getItem(key))", key)
+        assert 0 < expiry - page.evaluate("() => Date.now()") <= duration
+        assert not details.evaluate("(node) => node.open")
+
+        other = context.new_page()
+        route_browser_page(other, app, ORIGIN)
+        other.goto(f"{ORIGIN}/about", wait_until="domcontentloaded")
+        assert not other.locator("main .page-footer-notice").evaluate("(node) => node.open")
+        other.close()
+
+        page.clock.fast_forward(duration - 60_000)
+        page.reload(wait_until="domcontentloaded")
+        assert not details.evaluate("(node) => node.open")
+        assert page.evaluate("(key) => Number(localStorage.getItem(key))", key) == expiry
+        page.clock.fast_forward(60_000)
+        page.wait_for_function("() => document.querySelector('.page-footer-notice').open")
+        page.reload(wait_until="domcontentloaded")
+        assert details.evaluate("(node) => node.open")
+        details.locator("summary").click()
+        assert page.evaluate("(key) => Number(localStorage.getItem(key))", key) > expiry
+
+        other = context.new_page()
+        route_browser_page(other, app, ORIGIN)
+        other.goto(f"{ORIGIN}/about", wait_until="domcontentloaded")
+        other.locator("main .page-footer-notice summary").click()
+        page.wait_for_function("() => document.querySelector('.page-footer-notice').open")
+        assert page.evaluate("(key) => localStorage.getItem(key)", key) is None
+    finally:
+        context.close()

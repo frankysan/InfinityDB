@@ -500,15 +500,17 @@ highlight the summary on hover/focus and use a normal cursor on its expanded con
 
 The accuracy and independence notice is a **floating, viewport-bottom
 section** in the shared page shell, rather than an ordinary footer row.
-It starts **expanded** in each new browsing session, reiterating InfinityDB's
+It starts **expanded** unless a manual dismissal is still active, reiterating InfinityDB's
 non-commercial, non-affiliated status and potential inaccuracies, and links to
 the existing About/attribution page. Native `details`/`summary` permits
 keyboard/touch collapse to a **44px icon-only control** that remains reachable
 at the bottom corner. The open panel is viewport-bounded, adapts to narrow
 widths, and leaves scroll clearance at the end of the document. A collapse
-choice persists only in the current tab's session storage, including soft
-navigation and reload; it is not a cookie, permanent dismissal, or consent
-control. When session storage is disabled, the native disclosure still works.
+choice persists for two hours from manual collapse in browser-local storage,
+including soft navigation, reload and new tabs/windows in the same browser profile.
+It returns to expanded at expiry without renewing the dismissal on navigation.
+Manual reopening cancels the dismissal. It is not a cookie, permanent dismissal,
+or consent control. Without storage, the native disclosure still works in the current page.
 Keep visible focus and accessible expanded/collapsed state, avoid obscuring
 mobile navigation or other fixed controls. Both the ordinary footer and the
 expanded notice offer the same error-reporting dialog with an optional page

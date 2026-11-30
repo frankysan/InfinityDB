@@ -20,6 +20,8 @@ are not retroactively relabeled.
 - Added official Template dimensions, measured Teardrop widths and estimated geometry to General Rules.
   Circular Template dimensions are shared with scenario descriptions and maps.
 - Improved mobile search and form readability to reduce unintended focus zoom.
+- The accuracy and independence notice stays collapsed for two hours after manual dismissal,
+  including across tabs and browser reopening.
 
 ### Added
 
@@ -42,6 +44,8 @@ are not retroactively relabeled.
 - **Web frontend:** Keep editable text fields, dropdowns and textareas at least
   16 CSS pixels on narrow and touch layouts to reduce unintended focus zoom
   without restricting manual zoom.
+- **Web frontend:** Persist manual accuracy notice dismissal for two hours across
+  tabs and reloads, restoring the expanded default at expiry.
 
 ## [1.3.0] - 2026-11-28
 
