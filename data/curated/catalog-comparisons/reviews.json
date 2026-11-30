@@ -1169,9 +1169,70 @@
         "semantic:skill:request-specball",
         "semantic:skill:request-speedball"
       ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:bs-attack",
+        "semantic:skill:cc-attack"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:bs-attack",
+        "semantic:skill:intuitive-attack"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:bs-attack",
+        "semantic:skill:speculative-attack"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:bs-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3350907c45f6d14b76eb536e0faec22ceb2a426100817370a355719f0b6a397c",
+      "reason": "Reviewed N5.3 file pages 39–40, 48–49, 51–52, 75 and 118, and FAQ v0.1 file page 2. Compare CC Attack, Intuitive Attack, Speculative Attack and Triangulated Fire. Preserve ordinary LoF with explicit eligible-item exceptions, applicable Attribute, single firing point and ammunition choice, declared Burst distribution, maximum Range, opposition and shooting into CC. Guided is a profile-qualified Active Turn exception requiring Targeted, eligible modes and trajectory, with B1, Range and five-attack limits, Dodge/Reset responses and PH/WIP weapon exclusions; review exact Guided variants with their catalog/expansion identities later. FAQ confirms BS Attack Roll/Label MOD applicability for specialized Skills, subject to their own restrictions and no +1 SD on Long Skills. Forward Observer and Suppressive Fire are target-marking and reactive setup respectively, not ordinary damaging attack equivalents."
+    },
+    "semantic:skill:cc-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30df432a49b145153832370582bc4c30f45f882c32cafe784171f3f81a6c277e",
+      "reason": "Reviewed N5.3 file pages 39–40, 51–52 and 75, with prior specialization evidence. BS Attack is the ordinary ranged contrast. Preserve Silhouette contact, CC Trait, declared Burst allocation, applicable CC MODs, Coup de Grâce exceptions for Dogged/NWI, active/reactive multi-Trooper Burst eligibility, contact limits and Engaged restrictions. Guard and Berserk provide specific reach/approach exceptions; their existing pair covers those specialized mechanics. Martial Arts and Natural Born Warrior modify resolution, not ordinary attack choice. Retain SRC-032 legacy Damage notation without inferring PS or Wounds."
+    },
+    "semantic:skill:intuitive-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad3796fff134d8da0a96c8f046af1066aa6edef5c7645eac398de973e1bf9159",
+      "reason": "Reviewed N5.3 file pages 39, 48–49 and 75, FAQ v0.1 file pages 2–4 and curated Spanish p.48 clarification. Compare ordinary BS Attack and Speculative Attack. Preserve matching Trait, protected-target requirement, single unmodified WIP Roll as Attack Roll, B1, eligible opposition, failed retry limit, Main Target-only Critical, and Deployable placement CAMO exception and Disposable expenditure. Discover is normally a prerequisite for attacking protected Markers rather than an equivalent attack, and placement is a separate application; do not imply general bypass of Total Cover or a second attack Roll. FAQ permits applicable BS Attack MODs subject to this Skill's explicit restrictions."
+    },
+    "semantic:skill:speculative-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "543148ebb94cfd0755efad81cf063516699906cbcaa60f63c3e52ba7459e8b56",
+      "reason": "Reviewed N5.3 file pages 39, 48–49 and 75 and FAQ v0.1 file page 2. Compare ordinary BS Attack and Intuitive Attack. Preserve matching Trait, valid trajectory, B1, -6 plus Range MODs, other negative Roll MOD exclusions, Main Target inside eligible Circular Template, horizontal legal impact point, affected Trooper ARO identification and measurement to impact point. Unlike Intuitive Attack, it does not inherently permit attacking undiscovered Markers. Guided is a distinct profile-qualified BS Attack variant; assess exact variant identity and Targeted interaction separately."
+    },
+    "semantic:skill:triangulated-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b999076043720c0e82a148f148055223e81fd2e4a1327f6dbbfc81414c1ee2a6",
+      "reason": "Reviewed N5.3 file pages 39, 75 and 118 and FAQ v0.1 file page 2. Retain ordinary BS Attack comparison. Preserve Long Skill cost, mandatory LoF, maximum Range, both positive and negative Roll MOD exclusions, normal Burst MODs, and no +1 SD on Long Skills. Speculative and Intuitive Attack instead relax specified targeting restrictions and have fixed B1; ordinary BS Attack comparisons distinguish these alternative procedures without constructing a clique. Marksmanship and X Visor modify narrower sources of MODs rather than providing this full alternative declaration; review those modifiers separately."
+    },
+    "semantic:skill:bs-11": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "432cb47cec47d5ca8b1457a09fa9a941ead13674c09b9cb9542cf47dccb2349b",
+      "reason": "Reviewed N5.3 file pages 39 and 75 and exact curated source-variant mapping. BS=11 replaces the applicable Attribute value only when using the corresponding Skill; it is not an additive MOD or a new attack procedure. Retain parent Skill requirements and resolution. The BS Attack/CC Attack family comparison covers the functional distinction without duplicate value-specific pairs."
+    },
+    "semantic:skill:bs-12": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "6bcd4e67ee397eb45fd793619103a4f4f284389883d5dd4cc5f1b244e7da7bec",
+      "reason": "Reviewed N5.3 file pages 39 and 75 and exact curated source-variant mapping. BS=12 replaces the applicable Attribute value only when using the corresponding Skill; it is not an additive MOD or a new attack procedure. Retain parent Skill requirements and resolution. The BS Attack/CC Attack family comparison covers the functional distinction without duplicate value-specific pairs."
+    },
+    "semantic:skill:cc-21": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "ecd263f43fe75bf1968576fadebcfcfb3a0de301db861f8d066759399c5d8530",
+      "reason": "Reviewed N5.3 file pages 51 and 75 and exact curated source-variant mapping. CC=21 replaces the applicable Attribute value only when using the corresponding Skill; it is not an additive MOD or a new attack procedure. Retain parent Skill requirements and resolution. The BS Attack/CC Attack family comparison covers the functional distinction without duplicate value-specific pairs."
+    },
     "semantic:skill:berserk": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3a86ca54039ecc3bcddc48e48767bcc6aeb1041b0b204153b4c9019a0f7239b2",
@@ -5040,6 +5101,75 @@
             187
           ],
           "section": "Sepsitor and Weapon Chart: Sepsitor / Sepsitor Plus"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:bs-attack|semantic:skill:cc-attack": {
+      "status": "accepted",
+      "fingerprint": "414e64d055eb9a6c3107949ad1405ba1ed36c3a8ea26a474543f7ac9f7d7fc3c",
+      "reason": "Compare the two ordinary Attack declarations rather than their individual weapon or Attribute variants. Contact exceptions and specialized attack methods are separately governed.",
+      "description": "Both are Short Skills or AROs used with eligible weapons, Skills or Equipment. BS Attack normally requires Line of Fire and uses the weapon's applicable ranged Attribute and MODs; CC Attack normally requires Silhouette contact and uses the CC Attribute and close-combat MODs. Multiple allies in contact can increase CC Burst, whereas shooting into their close combat risks hitting them.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            40,
+            51,
+            52
+          ],
+          "section": "BS Attack, shooting into CC and CC Attack"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:bs-attack|semantic:skill:intuitive-attack": {
+      "status": "accepted",
+      "fingerprint": "4ee0b8f24faa3af496b6adfe5127a76a96c6a150962eed0fc87865a014e5ade7",
+      "reason": "Contrast ordinary ranged targeting with the narrowly permitted protected-target alternative. The FAQ confirms BS Attack MOD applicability subject to the specialized Skill's own limits and the Long Skill Special Dice restriction.",
+      "description": "Ordinary BS Attack is a Short Skill or ARO using the selected item's attack profile and applicable MODs. Intuitive Attack is a Long Skill requiring the matching weapon Trait and a target protected by Zero Visibility or a State normally requiring Discover. It resolves at Burst 1 with one unmodified WIP Roll and cannot be retried against the same target after failure until the user's next Active Turn.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            49,
+            75
+          ],
+          "section": "BS Attack, Intuitive Attack and MODs"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "BS Attack MODs and Long Skills"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:bs-attack|semantic:skill:speculative-attack": {
+      "status": "accepted",
+      "fingerprint": "9c03b15f613a8325c4aba2942ca0669dcf46323706877666c19a6f7130b3a1da",
+      "reason": "Contrast normal ranged targeting with an indirect attack requiring the corresponding weapon Trait and valid trajectory. Do not equate ignoring Cover Roll MODs with ignoring all effects of scenery.",
+      "description": "Ordinary BS Attack is a Short Skill or ARO, normally requiring Line of Fire and using the selected item's Burst and applicable MODs. Speculative Attack is a Long Skill using a weapon with the matching Trait and a valid trajectory. It can attack outside Line of Fire at Burst 1, applying -6 and Range MODs but not ordinary negative MODs such as Mimetism or Partial Cover. Eligible Circular Templates can use an offset impact point that still affects the Main Target.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            48,
+            75
+          ],
+          "section": "BS Attack, Speculative Attack and MODs"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "BS Attack MODs and Long Skills"
         }
       ],
       "reviewedOn": "2026-11-30"

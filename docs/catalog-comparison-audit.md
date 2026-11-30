@@ -866,6 +866,34 @@ decisions or orphan reviews. Next review ordinary attack mechanics,
 including CC Attack, BS Attack, their specialized alternatives and
 related attack MODs.
 
+### Systematic checkpoint 18 — Ordinary and specialized attack methods
+
+Completed BS Attack, CC Attack, Intuitive Attack, Speculative Attack,
+Triangulated Fire, and the three supporting Attribute-replacement variants
+BS=11, BS=12 and CC=21. Accepted BS Attack/CC Attack, BS Attack/Intuitive
+Attack and BS Attack/Speculative Attack; retained Intuitive/Speculative
+Attack and BS Attack/Triangulated Fire. No duplicate value-specific pairs.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 39–40, 48–49, 51–52, 75 and 118, and FAQ file pages 2–4.
+Preserve contact versus LoF, eligible-item exceptions, Attribute selection,
+Burst and ammunition declarations, shooting into CC, Coup de Grâce,
+multi-Trooper CC bonuses, protected-target and trajectory requirements,
+specialized MOD scope, retry limits, Main Target and template placement.
+The FAQ confirms applicability of BS Attack MODs to qualifying Skills,
+subject to their specific restrictions and the Long Skill +1 SD exclusion.
+Preserve SRC-032. Guided is a profile-qualified BS Attack variant; defer
+its exact catalog/expansion identities and Targeted interaction to the
+applicable variant review. No runtime or curated rule changes.
+
+Report: `local/research/catalog-comparisons/systematic-18-final.json`
+(summary lines 49562–49595): 170 candidates, 158 accepted, twelve
+rejected; 137 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,548 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review attack MOD Skills and Equipment, including Marksmanship,
+X Visor and Surprise Attack, then reactive fire and related Traits.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
