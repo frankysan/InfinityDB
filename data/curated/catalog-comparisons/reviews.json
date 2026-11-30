@@ -1190,9 +1190,45 @@
         "semantic:skill:bs-attack",
         "semantic:skill:speculative-attack"
       ]
+    },
+    {
+      "facet": "attack-modifiers",
+      "endpoints": [
+        "semantic:skill:mimetism",
+        "semantic:skill:surprise-attack"
+      ]
+    },
+    {
+      "facet": "attack-modifiers",
+      "endpoints": [
+        "semantic:skill:combat-instinct",
+        "semantic:skill:surprise-attack"
+      ]
+    },
+    {
+      "facet": "attack-modifiers",
+      "endpoints": [
+        "semantic:equipment:multispectral-visor",
+        "semantic:skill:marksmanship"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:marksmanship": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "baed5a3d6b6320d6ee961cfa5205371f2d314b99932cf082473679f9d2997150",
+      "reason": "Reviewed N5.3 file pages 100, 119, 125 and 127 and prior BS Attack and FAQ MOD evidence. X-Visor and Multispectral Visor compare distinct accuracy improvements. Preserve automatic application only with qualifying BS Attack, negative BS MODs from Partial Cover and Nanoscreen only, no removal of their Saving Roll benefits, and shared Albedo, White Noise and Reflective countermeasures with Multispectral Visor. Do not equate Marksmanship with unrestricted LoF, general MOD immunity or Triangulated Fire's separate Long Skill declaration."
+    },
+    "semantic:equipment:x-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0409564950b57028aeeab236be3717b2dd0e097acb7074b3b34a99dfbb9a1a6b",
+      "reason": "Reviewed N5.3 file pages 100, 125 and 127 with prior attack and Range evidence. Retain Marksmanship comparison: improves negative Range MODs from -3 to 0 and -6 to -3 for BS Weapons, Special Skills, Equipment and Common Skills with Range bands, including Discover and Suppressive Fire. Does not remove unrelated Cover or Mimetism penalties, grant LoF or extend maximum Range. Triangulated Fire is a separate Long Skill, not an automatic Range-band adjustment."
+    },
+    "semantic:skill:surprise-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b2e022d69f0be11854575a8c9e2a2c61ab2d04b58bb05fdd71288a322be58b4b",
+      "reason": "Reviewed N5.3 file pages 88, 102, 114, 125 and FAQ v0.1 file page 3, with prior CC and detection countermeasure evidence. Compare Mimetism's defensive opponent MOD and Combat Instinct's direct counter. Preserve eligible Marker or Hidden Deployment at Order start, Active Turn CC, BS or Comms Attack, targeted opponents' Face to Face ARO Rolls only, listed magnitude or Attribute restriction, non-cumulative same-user modifiers and separately applied multiple attackers' modifiers, and return to Marker form before reuse. Sixth Sense, Biometric Visor, MSV3 and Natural Born Warrior have their own countermeasure scopes; retain existing countermeasure comparisons rather than duplicating every pair. Do not infer immunity to unrelated MODs or automatic availability of Surprise Attack solely from Marker status."
+    },
     "semantic:skill:bs-attack": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3350907c45f6d14b76eb536e0faec22ceb2a426100817370a355719f0b6a397c",
@@ -1825,13 +1861,13 @@
     },
     "semantic:equipment:multispectral-visor": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f3c4cc7f2f1c3700da1458bc4307014772d43510d45c8ceff7d8630ae27e82ca",
-      "reason": "Reviewed N5.3 file pages 77, 102, 111–112, 119–120 and 125, curated level definitions and the FAQ Sixth Sense/MSV1 ruling. Biometric Visor and Sensor are meaningful detection contrasts; Mimetism and Albedo are mechanical opposition, and Marksmanship addresses Cover rather than concealment or visibility. Preserve level-specific MODs, MSV3 Active-Turn targeting versus revelation, ordinary cancellation, and conditional Sixth Sense/MSV1 interaction. Surprise Attack distinctions belong to the same grouped presentation."
+      "fingerprint": "634067a6168f59d83175692c1b9193e4d872985f3e127bf7071c4c6c987c95c3",
+      "reason": "Reviewed N5.3 file pages 77, 102, 111–112, 119–120 and 125, curated level definitions and the FAQ Sixth Sense/MSV1 ruling. Biometric Visor and Sensor are meaningful detection contrasts; Mimetism and Albedo are mechanical opposition, and Marksmanship addresses Cover rather than concealment or visibility. Preserve level-specific MODs, MSV3 Active-Turn targeting versus revelation, ordinary cancellation, and conditional Sixth Sense/MSV1 interaction. Surprise Attack distinctions belong to the same grouped presentation. Also reviewed the Marksmanship accuracy comparison against file pages 100, 119 and 125: distinct MOD sources with shared Albedo, White Noise and Reflective countermeasures."
     },
     "semantic:skill:combat-instinct": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "dd37e7edb0d9d985bde706dee665e706606b95d3f986c25d927fb66a7f702f65",
-      "reason": "Reviewed N5.3 file pages 88, 111–112, 119–120 and 125 and curated ARO eligibility distinctions. Sixth Sense and Biometric Visor cover Stealth suppression and broader versus conditional Surprise Attack protection; MSV3 also has conditional protection, already represented through the Visor comparison. 360º Visor provides ordinary facing coverage rather than negating Stealth. Preserve normal reaction requirements and do not infer general MOD immunity or LoF."
+      "fingerprint": "14321c3c1006e2982694f6c6ee4373b0e05c016a81077a642fcca480082fc866",
+      "reason": "Reviewed N5.3 file pages 88, 111–112, 119–120 and 125 and curated ARO eligibility distinctions. Sixth Sense and Biometric Visor cover Stealth suppression and broader versus conditional Surprise Attack protection; MSV3 also has conditional protection, already represented through the Visor comparison. 360º Visor provides ordinary facing coverage rather than negating Stealth. Preserve normal reaction requirements and do not infer general MOD immunity or LoF. Added direct Surprise Attack counter comparison against file pages 88 and 114 and FAQ v0.1 file page 3; do not infer ARO eligibility or stacking."
     },
     "semantic:skill:discover": {
       "status": "reviewed-with-comparisons",
@@ -1840,8 +1876,8 @@
     },
     "semantic:skill:mimetism": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "21767b34c0aeedce1b63ddd5b47d4f3e1740e8e6fcb822bf1235bed6b3e7c10a",
-      "reason": "Reviewed N5.3 file pages 87, 100, 102, 111, 119 and 125. Camouflage and Albedo distinguish protected Markers and selective enemy penalties from general defensive MODs. Nanoscreen adds a distinct Saving Roll bonus and differs in Attack scope and countermeasures. Multispectral Visor is a direct mechanical counter, not an alternative; Sensor bypasses the MOD for its area declaration. Preserve -3/-6 variant, Discover scope and CC exclusion."
+      "fingerprint": "d16a746ca856484c3a82c212b33be8c8ee149187a999991bce4bce6719131cb1",
+      "reason": "Reviewed N5.3 file pages 87, 100, 102, 111, 119 and 125. Camouflage and Albedo distinguish protected Markers and selective enemy penalties from general defensive MODs. Nanoscreen adds a distinct Saving Roll bonus and differs in Attack scope and countermeasures. Multispectral Visor is a direct mechanical counter, not an alternative; Sensor bypasses the MOD for its area declaration. Preserve -3/-6 variant, Discover scope and CC exclusion. Added Surprise Attack comparison against file pages 102 and 114 and FAQ v0.1 file page 3: defensive targeting penalties versus a conditional Active Turn attack's opponent ARO penalty."
     },
     "semantic:skill:sensor": {
       "status": "reviewed-with-comparisons",
@@ -5170,6 +5206,72 @@
             2
           ],
           "section": "BS Attack MODs and Long Skills"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:multispectral-visor|semantic:skill:marksmanship": {
+      "status": "accepted",
+      "fingerprint": "b7cfc60fb61d0f0d364bc5f9c59f5c580ed9c5af8aadd923b526b2f7a5d3a762",
+      "reason": "Compare accuracy improvements addressing distinct sources of penalties, retaining the level-specific exceptions and shared countermeasures.",
+      "description": "Both improve ranged accuracy by addressing particular negative MODs. Marksmanship ignores the BS penalties from Partial Cover and Nanoscreen, while Multispectral Visors reduce Mimetism and Visibility Zone penalties according to their Level and permit otherwise restricted Line of Fire. Both are affected by Albedo, White Noise and Reflective.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100,
+            119,
+            125
+          ],
+          "section": "Marksmanship, Albedo and Multispectral Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:combat-instinct|semantic:skill:surprise-attack": {
+      "status": "accepted",
+      "fingerprint": "ed52c5c838009e16755223198f4a743cf689c8ea8e40316f96a47846e65df9e5",
+      "reason": "Direct counter relationship, not interchangeable Skills. Preserve ordinary reaction eligibility and separately applied attackers' MODs.",
+      "description": "Surprise Attack imposes a negative MOD on a target's opposing ARO Roll when an eligible attacker starts the Order in Marker form or Hidden Deployment. Combat Instinct ignores those Surprise Attack MODs and also counters Stealth, but does not itself grant an ARO or ignore unrelated attack penalties.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88,
+            114
+          ],
+          "section": "Combat Instinct and Surprise Attack"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Surprise Attack MODs from multiple Troopers"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:mimetism|semantic:skill:surprise-attack": {
+      "status": "accepted",
+      "fingerprint": "053bf6e4b1e7faf9c12fe2358d86b33955065c4cb082f1798ec289287beae55d",
+      "reason": "Contrast two opponent-facing MOD mechanisms with different declaration and timing scopes; neither replaces the other.",
+      "description": "Both impose profile-listed negative MODs on opponents. Mimetism penalizes Discover and BS Attacks requiring Line of Fire against its user, in either Turn, but not CC Attacks. Surprise Attack instead penalizes targeted opponents' Face to Face ARO Rolls when its user makes an eligible Active Turn attack starting in Marker form or Hidden Deployment, including CC or Comms Attacks.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            102,
+            114
+          ],
+          "section": "Mimetism and Surprise Attack"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Surprise Attack MODs from multiple Troopers"
         }
       ],
       "reviewedOn": "2026-11-30"

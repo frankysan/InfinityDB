@@ -894,6 +894,30 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review attack MOD Skills and Equipment, including Marksmanship,
 X Visor and Surprise Attack, then reactive fire and related Traits.
 
+### Systematic checkpoint 19 — Attack MODs and countermeasures
+
+Completed Marksmanship, X-Visor and Surprise Attack; refreshed Mimetism,
+Combat Instinct and Multispectral Visor. Retained Marksmanship/X-Visor.
+Accepted Marksmanship/Multispectral Visor, Mimetism/Surprise Attack and
+Combat Instinct/Surprise Attack (a direct counter, not an alternative).
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 88, 100, 102, 114, 119, 125 and 127 and FAQ file page 3.
+Preserve distinct negative MOD sources, unchanged Saving Roll benefits,
+shared Albedo, White Noise and Reflective countermeasures, Visor Levels,
+Range-band scope, and conditional Active Turn Surprise Attack eligibility.
+Surprise Attack applies only to targeted opponents' Face to Face ARO
+Rolls; preserve Attribute-specific and multiple-attacker non-stacking
+rules. Combat Instinct does not independently grant ARO eligibility.
+
+Report: `local/research/catalog-comparisons/systematic-19-verified.json`
+(summary lines 49668–49701): 173 candidates, 161 accepted, twelve
+rejected; 140 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,545 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review reactive fire and related Traits, including Total Reaction,
+Neurocinetics, Enhanced Reaction and Suppressive Fire.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
