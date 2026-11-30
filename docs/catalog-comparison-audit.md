@@ -543,6 +543,32 @@ Report: `local/research/catalog-comparisons/systematic-05-verified.json`
 No missing endpoints, stale decisions or orphan reviews. Mapped catalog
 entries remain pending. Next review the movement group.
 
+### Systematic checkpoint 06: movement
+
+Accepted Move/Climb, Move/Jump, Cautious Movement/Stealth and Climbing
+Plus/Terrain. Distinguish ordinary supported movement, vertical and
+airborne trajectories, full-Order versus automatic ARO suppression,
+and vertical versus matching Terrain-area mobility. Rejected Aerial/
+Terrain as complementary movement and interaction mechanics; retain
+the accepted Aerial/Super-Jump comparison. Existing Climb, Jump,
+Climbing Plus, Super-Jump and Motorcycle/AI Motorcycle comparisons
+remain valid.
+
+Completed semantic item reviews for Move, Cautious Movement, Climb,
+Climbing Plus, Jump, Super-Jump, Terrain, Aerial, Stealth, Motorcycle
+and AI Motorcycle. Evidence: verified English N5.3 and FAQ v0.1 SHA-256
+pins; rulebook file pages 28–29, 32–34, 86, 88, 112–113, 116, 119 and
+125; applicable FAQ and curated variant definitions. Preserve supported
+vaulting, valid endpoints, profile-distance replacement, Jet Propulsion,
+Partial Cover restrictions, mixed-activation Stealth scope (SRC-025)
+and mounted/dismounted profile restrictions.
+
+Report: `local/research/catalog-comparisons/systematic-06-verified.json`
+(summary lines 48271–48301): 130 candidates, 123 accepted, seven rejected;
+39 of 453 semantic entries reviewed, 1,660 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Mapped catalog
+entries remain pending. Next review recovery mechanisms.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -875,9 +875,99 @@
         "semantic:equipment:multispectral-visor",
         "semantic:skill:mimetism"
       ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:climb",
+        "semantic:skill:move"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:jump",
+        "semantic:skill:move"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:cautious-movement",
+        "semantic:skill:stealth"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:climbing-plus",
+        "semantic:skill:terrain"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:aerial",
+        "semantic:skill:terrain"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:ai-motorcycle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4a80e07adb1e2986ad410c44b2627edd2ed38981522849c8fc93d88ca544df23",
+      "reason": "Reviewed N5.3 file pages 119 and 125 and curated mounted/dismounted profile scope. Motorcycle is the direct comparison: identical mounted restrictions with a distinct synchronized Peripheral and Transmutation (Auto) change procedure. Preserve remount contact and State restrictions; general movement enhancements are not alternative equipment profiles."
+    },
+    "semantic:equipment:motorcycle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "620fb6cdb1d53c9fda6232e0b96b29940c2d6df43c2f0d304d9085759b43c58b",
+      "reason": "Reviewed N5.3 file pages 28, 32, 34, 119 and 125. AI Motorcycle is the direct comparison because it inherits mounted restrictions but adds a dismounted Peripheral. Aerial shares some prohibitions but represents a different interaction mechanism, not a vehicle or movement procedure; the underlying Move, Climb and Jump interactions remain mechanical. Do not infer a dismount option or additional MOV from Motorcycle alone."
+    },
+    "semantic:skill:aerial": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1c7057784291fb7d615dd3170f1efe71914375ac780362d6f0d005c91555a33c",
+      "reason": "Reviewed N5.3 file pages 32, 86, 113, 116 and 125 and FAQ Boost ruling. Super-Jump comparison explains movement versus flight-related interaction restrictions; Terrain provides complementary movement effects rather than a second independent flight mode. Motorcycle shares Prone and Cautious Movement restrictions but not the absence of Silhouette contact. Preserve Boost and Guard exceptions and do not infer free airborne travel."
+    },
+    "semantic:skill:cautious-movement": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7e7824a7f1d10c531368071186180b04798711d81caac438f108a7ed94548a0",
+      "reason": "Reviewed N5.3 file pages 28–29, 32 and 112 plus FAQ Stealth and Cautious Movement rulings. Move and Stealth distinguish full-Order ARO suppression with endpoint conditions from ordinary movement and automatic suppression during eligible declarations. Climb and Jump have different geometry and no inherent equivalent ARO suppression. Preserve Hackable Model and Stealth scope, enemy countermeasures, prohibited Troopers and ordinary Deployable triggering."
+    },
+    "semantic:skill:climb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d5779d1c384374d5dc055b6ea5bba9b7cb27fcbb60800e7768863e8b5d191d4c",
+      "reason": "Reviewed N5.3 file pages 28–29, 32–34, 88 and 113 and FAQ vaulting. Move, Jump and Climbing Plus cover normal supported movement, airborne landing and enhanced vertical mobility. Terrain affects matching defined areas rather than giving Climb permission. Preserve profile-specific distance, base support, hanging, native ARO restrictions and Partial Cover including the printed example."
+    },
+    "semantic:skill:climbing-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "87425bd003983e9d7e88fef31b32df484581ae17462d588df08ad9eb98f298a0",
+      "reason": "Reviewed N5.3 file pages 28–34, 88, 113 and 116 and FAQ vaulting. Climb, Super-Jump and Terrain distinguish enhanced declaration economy, airborne versus supported geometry and defined Terrain restrictions. Move benefits directly from this Skill; avoid a redundant pair alongside Climb/Move and Climb/Climbing Plus. Preserve first-Skill and once-per-Order restrictions, vertical support, 360-degree trajectory LoF and eligible AROs."
+    },
+    "semantic:skill:jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "66306e856f6258ef3b45e021fac7d8f45e56516774ba7565f37b9d91dee39f2e",
+      "reason": "Reviewed N5.3 file pages 28–29, 32–34, 88 and 113 and FAQ vaulting/Prone. Move, Climb and Super-Jump distinguish movement geometry, landing, distance and declaration economy. Aerial represents interactions rather than changing ordinary Jump geometry; the existing Aerial/Super-Jump comparison addresses flight. Preserve valid landing, Idle on failure, profile-distance replacement and whole-Order Partial Cover restriction."
+    },
+    "semantic:skill:move": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4701c25890399b5e0ea633118cdde494348cb9c9d9f514a5991c15cc0c6d7506",
+      "reason": "Reviewed N5.3 file pages 28–34, 88, 112–113 and 116 plus FAQ movement. Cautious Movement, Climb and Jump cover the principal alternatives in declaration economy, reaction exposure, and geometry. Climbing Plus and Terrain modify movement, while Stealth modifies ARO generation; their distinct comparisons are grouped rather than duplicating every modifier-to-action pair. Preserve first/second MOV values, support, vaulting and valid endpoint at each declaration."
+    },
+    "semantic:skill:stealth": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "198ae5305402c43ae71566d63e4d1702cb214316b66bb24e514eceb6907316fa",
+      "reason": "Reviewed N5.3 file pages 32, 88 and 111–112 and curated FAQ reconciliations. Cautious Movement is the primary ARO-suppression comparison; Combat Instinct and Sixth Sense directly counter Stealth rather than providing similar movement. Preserve Active Turn scope, eligible declarations, Deployable triggering, contact restrictions, Marker announcement and mixed-activation FAQ (SRC-025)."
+    },
+    "semantic:skill:super-jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0f47fd7137b42946fab2f9d8b9d3843140f982a795b3a478db007d0d1bd1d71b",
+      "reason": "Reviewed N5.3 file pages 28–34, 86, 88, 113 and 116 and FAQ vaulting/Prone. Jump, Climbing Plus and Aerial distinguish enhanced leap declaration and distance, supported vertical movement and flight interactions. Terrain concerns area-specific MOV and restrictions rather than leap mechanics. Preserve once-per-Order first-Skill scope, second MOV, landing, trajectory LoF, and named distance and Jet Propulsion variants including reconciled language wording."
+    },
+    "semantic:skill:terrain": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9f5325dfaf60d59d7aaf6489478f6c6509dbe4fce7216d64f28648db20c1b4a3",
+      "reason": "Reviewed N5.3 file pages 28–34, 86, 88, 113 and 116. Climbing Plus is a meaningful mobility comparison because it addresses vertical surfaces rather than matching Terrain movement restrictions. Aerial is complementary and does not itself grant a MOV bonus; Super-Jump is a declaration and leap-distance enhancement. Preserve matching Terrain choice when deployed, Terrain (Total), first-MOV bonus and applicable Movement declaration."
+    },
     "semantic:equipment:360o-visor": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c94c7941c32cf40a8e89e025695ba0d03d9b4fed51bfada5dcd952a5c8674e9d",
@@ -1020,6 +1110,94 @@
     }
   },
   "pairReviews": {
+    "semantic:skill:aerial|semantic:skill:terrain": {
+      "status": "rejected",
+      "fingerprint": "b49ba16faed94df089e561e9b5d8451bee75e3d698323076ba00e82a168ba5e4",
+      "reason": "Aerial governs interaction with ground-based game elements, not the Terrain movement bonus. Its explicit complementary relationship with Terrain and Super-Jump explains flight; the accepted Aerial/Super-Jump comparison already distinguishes these roles.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            86,
+            116
+          ],
+          "section": "Aerial; Terrain"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:cautious-movement|semantic:skill:stealth": {
+      "status": "accepted",
+      "fingerprint": "030dcc88c2e2384fb3eee281d6a8c9073b7c76783ce8dd7f3f2db53a9cd685a9",
+      "reason": "Both reduce reaction exposure, but Stealth is an automatic modifier to eligible declarations, not a separate movement action. Preserve exceptions for Combat Instinct, Sixth Sense and Deployables.",
+      "description": "Both can reduce enemy ARO opportunities. Cautious Movement spends a Long Skill to move without generating AROs when its endpoint requirements are met. Stealth instead restricts reactions to certain Active-Turn declarations to enemies with LoF, including ordinary Move, and can relax the proximity conditions of Cautious Movement. Combat Instinct and Sixth Sense negate Stealth.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            32,
+            112
+          ],
+          "section": "Cautious Movement; Stealth"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:climbing-plus|semantic:skill:terrain": {
+      "status": "accepted",
+      "fingerprint": "9387e46ccf2479c9db0a61e4455418d0505dbe369b615e20ef73b8bc2ba5e5fa",
+      "reason": "Compare mobility improvements that address different obstacles; Terrain applies to defined Terrain areas, not arbitrary vertical surfaces.",
+      "description": "Both improve movement across obstacles. Climbing Plus permits ordinary movement along vertical surfaces and more flexible Climb declarations. Terrain instead removes movement restrictions in matching Terrain areas and grants a +1-inch bonus to the first MOV value when declaring a Movement Skill there.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88,
+            116
+          ],
+          "section": "Climbing Plus; Terrain"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:climb|semantic:skill:move": {
+      "status": "accepted",
+      "fingerprint": "16287d1a629af2396948663712cf9c15a4acaba856db6c02436cdf3804f7ef79",
+      "reason": "Compare declaration economy, movement support and vertical restrictions; preserve ladder/ramp and Climbing Plus exceptions.",
+      "description": "Move is a Basic Short Skill using the applicable MOV value along a supporting surface, including permitted ladders and vaulting. Climb normally spends a Long Skill to traverse a vertical surface using first MOV +2 inches, subject to profile-specific distance overrides and restrictions on other Skills and Partial Cover.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            28,
+            32,
+            33,
+            88
+          ],
+          "section": "Move; Climb; Climbing Plus"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:jump|semantic:skill:move": {
+      "status": "accepted",
+      "fingerprint": "e87f9e3104cf7e8ac3760c658ca9d0be7a533e8b07a4ba298f73e26fa093a310",
+      "reason": "Compare supported movement versus airborne travel; preserve vaulting, no falling, and Super-Jump variants.",
+      "description": "Move is a Basic Short Skill using the applicable MOV value along a supporting surface, with permitted vaulting. Jump normally spends a Long Skill to cross a gap or obstacle using first MOV +2 inches, subject to profile-specific distance overrides, and requires a valid horizontal landing surface. Jump cancels Prone and prevents Partial Cover benefits for the entire Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            28,
+            29,
+            34,
+            113
+          ],
+          "section": "Move; Jump; Super-Jump"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:equipment:360o-visor|semantic:skill:sixth-sense": {
       "status": "accepted",
       "fingerprint": "c0dbcea493a1384b68185e5e124f74a0c593e8aa783cf49f8cad7201cecff514",
