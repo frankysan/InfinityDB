@@ -942,6 +942,29 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review Hacking infrastructure and Supportware, followed by
 individual Hacking Program effects.
 
+### Systematic checkpoint 21 — Hacking infrastructure and Supportware
+
+Completed Hacker, all four Hacking Device types, Repeater, Deployable
+Repeater, FastPanda, Pitcher, Supportware, Hacking Area and Zone of
+Control. Retained eight existing device and Repeater comparisons. Added
+Hacking Area/Zone of Control to distinguish network reach from local
+geometry and ordinary reaction eligibility.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 20, 54–58, 60, 73, 82, 175 and 186–187; FAQ file pages 2–3.
+Preserve default Program sets versus assigned Programs and Upgrades,
+enemy Repeater access and Firewall restrictions, carried versus placed
+network nodes, placement methods, timing and use counts, and sustained
+Supportware exclusivity and cancellation. Retain SRC-001 and revised
+Pitcher Range bands; no inferred general Upgrade or reaction permission.
+
+Report: `local/research/catalog-comparisons/systematic-21-final.json`
+(summary lines 49702–49735): 174 candidates, 162 accepted, twelve
+rejected; 158 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,527 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review individual Hacking Program effects and relevant States.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

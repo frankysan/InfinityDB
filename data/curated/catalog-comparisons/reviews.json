@@ -1211,9 +1211,76 @@
         "semantic:equipment:multispectral-visor",
         "semantic:skill:marksmanship"
       ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:rule:hacking-area",
+        "semantic:rule:zone-of-control"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "40d78699920583345c3960f1011ccd054db4cbfc154455a0a9e1a6ae81f9f7c3",
+      "reason": "Reviewed N5.3 file pages 54–58 and the curated occurrence parameters. Retain Hacking Device Plus, Killer Hacking Device and EVO Hacking Device comparisons. Baseline grants Carbonite, Spotlight, Total Control and Oblivion; profile-granted Programs and Upgrades are distinct from device defaults. Preserve Comms Equipment restrictions and each Program's own target and declaration requirements. Device possession is not equivalent to general Hacker status."
+    },
+    "semantic:equipment:hacking-device-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2d893a7c4b919afd92edbc96738d402a42a75f141f63df3e93b5f86c4f51cc0a",
+      "reason": "Reviewed N5.3 file pages 54–58 and curated occurrence parameters. Retain Hacking Device and Killer Hacking Device comparisons. Baseline extends the standard four Programs with White Noise and Cybermask, not Trinity or EVO support Programs. Preserve individual Upgrades and unresolved Charontid Upgrade SR-1 scope (SRC-001); do not infer a general Saving Roll penalty."
+    },
+    "semantic:equipment:killer-hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "886b17ebef7736ee596bf7b3214f432eb746624cfcfcf7abf086d5145b579333",
+      "reason": "Reviewed N5.3 file pages 54–58. Retain Hacking Device and Hacking Device Plus comparisons: baseline Trinity and Cybermask, with no standard Hacking Device Programs and only Cybermask shared with Plus. Program-specific targeting and profile Upgrades remain separate. Do not equate Killer designation with immunity to other Hacking Programs."
+    },
+    "semantic:equipment:evo-hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "812b4f8907f1f467f8d600d0808782594832b3159c4a469be3f6d2048f081e84",
+      "reason": "Reviewed N5.3 file pages 54–58 and 60 and prior Enhanced Reaction evidence. Retain standard Hacking Device comparison: Assisted Fire, Enhanced Reaction, Fairy Dust and Controlled Jump form the separate default support-oriented Program set. Individual Upgrades and Program-specific activation, scope and cancellation requirements still apply. Grouped device presentation can distinguish EVO from Plus and Killer without adding redundant pairs."
+    },
+    "semantic:equipment:repeater": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c23d0e186fd2c2840b456fe63b9ae5f3eac179b493a4856b5f47e1f02a303544",
+      "reason": "Reviewed N5.3 file pages 55–57. Retain Deployable Repeater comparison: automatically active carrier Equipment extends allied Hacking Areas; Isolation or Null State disables it, and owner cannot voluntarily switch it off. Enemy Hacker within its ZoC can use it against enemy Hackers with Firewall (-3), subject to Program requirements; non-Hacker target fails Requirements and becomes Idle. React to Hacker if permitted, not to Repeater merely because it is used. Do not infer a Hacker or a Program from the network node itself."
+    },
+    "semantic:equipment:deployable-repeater": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6db441e4f84d6062fd4d3998b3bcaff79114200a612ff10dcca88344da449fa3",
+      "reason": "Reviewed N5.3 file pages 55–57, 73, 82, 175 and 186 and FAQ v0.1 file pages 2–3. Retain Repeater, FastPanda and Pitcher comparisons: independent stationary object with ARM0, BTS0, STR1, S1, ordinary carried Equipment Disposable (3), normally placed in Silhouette contact without a Roll or delivered by Pitcher. Distinguish the launcher's own use count from carried Deployable Repeater Equipment. Apply shared network and enemy-use restrictions, removal on destruction and placement timing. No duplicate delivered-token identity or independent Program access."
+    },
+    "semantic:equipment:fastpanda": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "507c82acaf1b12f510d0b03d15a7031d09a2c8cb2b8759f8f71e06bf4c432133",
+      "reason": "Reviewed N5.3 file pages 55–56, 73, 82, 175 and 186–187. Retain Deployable Repeater and Pitcher comparisons: Disposable (1), Indiscriminate, Perimeter placement fully within user's ZoC via passable route for S1, no Roll and stationary independent object at Conclusion. Preserve ARM0, BTS0, STR1, S1, subsequent shared Repeater effects and destruction. Perimeter here is a deployment method, not Boost movement or detonation."
+    },
+    "semantic:weapon:pitcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "80292c842fc31b7eeb886f9d0194eeb49bafbd333b168c95696a6781a2abe7a6",
+      "reason": "Reviewed N5.3 file pages 73, 82, 175 and 186–187 and FAQ v0.1 file pages 2–3. Retain Deployable Repeater and FastPanda comparisons: Targetless non-lethal ranged BS Attack, B1, Disposable (2), Speculative Attack option, successful Roll places the same independent Repeater Token at Conclusion and failed Roll spends a use. Preserve supported non-vertical placement and occupied-location fallback, revised pinned Range bands rather than historical Wiki chart, and absence of PS, ammunition and Saving Roll. The launcher is not itself a network node."
+    },
+    "semantic:skill:hacker": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "25b298da9b93b061760e6658121c246664de840c67e85a48f639a85bf8f5b0dd",
+      "reason": "Reviewed N5.3 file pages 54–58 and curated Hacker definition. Hacker is the qualifying Special Skill, not an alternative to a Hacking Device or a Repeater. Devices grant baseline Programs; a Hacker may instead have Programs assigned directly and may have profile Upgrades. Preserve Hacker status in Null State, distinct equipment/program availability, ordinary Hacking Area and each Program's requirements. Device-level comparisons capture alternative access sets without duplicating them at the qualification level."
+    },
+    "semantic:rule:supportware": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9a2789da9a42efe9f314ec21f561aff375bb7f81feae091dbeee06247a439824",
+      "reason": "Reviewed N5.3 file pages 55, 58 and 60 and prior Enhanced Reaction review. Supportware is a sustained Program category and shared exclusivity/cancellation rule rather than an alternative Hacking Program. Preserve one sustained Program per Hacker and one benefit per recipient, full cancellation when replaced even across multiple beneficiaries, and cancellation on sustaining Hacker Isolation or Null State. Distinguish initial activation requirements from ongoing scope. Compare individual support Programs in their own review; do not duplicate them as comparisons with the category."
+    },
+    "semantic:rule:hacking-area": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a62fb4a074b1b0e172154bb34fa39e898c5eed1139a515f88fff8019a654bb36",
+      "reason": "Reviewed N5.3 file pages 20, 54–57. Compare Zone of Control: Hacking Area combines own and allied Repeater ZoCs, with restricted enemy Repeater access. Preserve Model-form eligibility, no LoF unless specified, Program-specific Requirements, ARO checks along the active route and via Repeaters, enemy non-Hacker Idle, Firewall and fake HoloMask identity/Repeater restrictions. Being within Hacking Area does not itself permit all ordinary ZoC reactions or attacks against unrevealed Markers."
+    },
+    "semantic:rule:zone-of-control": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5c72d1e03a70ec2595068fd2bb038fffa09f2dbc6f5be0482170b57b273f5bb7",
+      "reason": "Reviewed N5.3 file pages 20 and 55–57. Compare Hacking Area, a program-specific network extension, with ordinary local ZoC geometry: eight inches from Silhouette edge and above/below it. Preserve route checks from active Trooper, start and endpoint, inside versus totally inside, ARO eligibility and specific declaration requirements. Hacking Area does not increase the Trooper's ordinary ZoC. The ZoC Weapon Trait uses this geometry, rather than constituting a separate area."
+    },
     "semantic:skill:total-reaction": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "14eb7c8c6f4739e5e90a96a8818700108322a14263b9cd874997213bfd6f6859",
@@ -5302,6 +5369,25 @@
             3
           ],
           "section": "Surprise Attack MODs from multiple Troopers"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:hacking-area|semantic:rule:zone-of-control": {
+      "status": "accepted",
+      "fingerprint": "da95e1c002946bf3f532b83c11ff18f794953975eca923b3b13e3330e47de07f",
+      "reason": "Distinct area definitions and practical reaction/targeting scope; distinguish ordinary ZoC geometry from network extension and conditional enemy access.",
+      "description": "Zone of Control is the local eight-inch area around a Trooper's Silhouette. A Hacker's Hacking Area includes that area and the Zones of Control of allied Repeaters, extending Hacking Program range and applicable ARO opportunities without increasing the Hacker's ordinary Zone of Control. A Hacker inside an enemy Repeater's Zone of Control can also use it to reach enemy Hackers, subject to Firewall and the Program's own requirements.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            20,
+            55,
+            56,
+            57
+          ],
+          "section": "Zone of Control, Hacking Area and Repeaters"
         }
       ],
       "reviewedOn": "2026-11-30"
