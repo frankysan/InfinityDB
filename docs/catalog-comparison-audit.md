@@ -1061,6 +1061,29 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review triggered Deployable Weapons and automated reactions,
 including Mines, Cybermines, Boost, Perimeter and turrets.
 
+### Systematic checkpoint 26 — Triggered Deployables and automated attacks
+
+Completed Mines, Cybermine, Chest Mine, WildParrot, Crazykoala, Madtraps,
+Armed Turret, Boost, Perimeter and Concealed. Retained six existing
+comparisons; added Armed Turret/Crazykoala to distinguish stationary
+attack declarations from contact-seeking single-use Boost.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 69–70, 72, 74, 82 and 175; FAQ file page 3. Preserve separate
+placement and triggering conditions, Marker and Aerial exclusions,
+template-based Trigger Areas and allied safety, Normal Dodge versus
+Reset, and later Dodge/Guts movement exemptions. Preserve WildParrot
+Non-Lethal Trait and all existing Mine and Armed Turret profile source
+discrepancies, including the separate turret E/Mitter Saving Roll issue.
+
+Report: `local/research/catalog-comparisons/systematic-26-final.json`
+(summary lines 50118–50151): 187 candidates, 175 accepted, twelve
+rejected; 205 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,480 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining persistent deployed support equipment and terrain
+effects, including Dazer and Deployable Cover; then named Mine profiles.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

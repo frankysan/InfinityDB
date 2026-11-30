@@ -1302,9 +1302,66 @@
         "semantic:equipment:deactivator",
         "semantic:skill:activate-disco-ball"
       ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:armed-turret",
+        "semantic:weapon:crazykoala"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:mines": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1903b36a5e277fe135791785ed1d5d99dc6b63543b45df86dd953716d098834b",
+      "reason": "Reviewed N5.3 file pages 69, 72, 74, 82 and 175. Retain Cybermine, Chest Mine and WildParrot comparisons. Shared Mine family: ordinary placement as CAMO (-3) Marker S2, revealed token has separate object profile; preserve unresolved Mine object S0/S1 discrepancy. Trigger area determined by Small Teardrop and excludes Total Cover; enemy Models or Markers declaring or executing Skills can trigger, but never if template affects an ally. Distinguish declaration from later Dodge or failed Guts movement, which do not trigger. Removal on triggering, -3 PH Dodge where applicable; Cybermine uses Reset. Named ammunition profiles require separate review."
+    },
+    "semantic:weapon:cybermine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "645d67d712863894c36c76afa1350f8dd01e6a325503303ad0de1212fd4ee3d1",
+      "reason": "Reviewed N5.3 file pages 72, 74 and 82. Retain Mines comparison; inherits placement and triggering, including ally safety and CAMO placement restrictions. Comms Attack evaded only by Reset at -3 WIP, two BTS Saves at PS5, failed Save causes Stunned or instead IMM-B for Hackable Troopers and Hackers. Preserve separate object profile and Intuitive Attack requirements."
+    },
+    "semantic:weapon:chest-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6bc4b4d006bf84485ede2e2d11e89039577a18c7a13b9f820114deaf83062f49",
+      "reason": "Reviewed N5.3 file page 72. Retain Mines comparison: neither mode uses shared Mine rules. Carried Direct Template BS Mode and CC Weapon mode; CC success in Face to Face affects all enemy Troopers in Silhouette contact, prohibited if an ally is in contact. Shared Disposable (2), bearer unaffected. Do not infer automatic deployment or triggering."
+    },
+    "semantic:weapon:wildparrot": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0957e3ba4ad5434352e1a248168ed81e66271b5db955ea15779eed0033a25426",
+      "reason": "Reviewed N5.3 file pages 69, 72, 74 and 82. Retain Crazykoala and Mines comparisons. Perimeter placement within ZoC by passable path, visible stationary object rather than CAMO Marker; E/M Mine triggering and two BTS/2 Saves, PS7, not Boost. Preserve printed Non-Lethal Trait missing from imported Army Traits, Disposable (1), Intuitive Attack alternative and failed-use expenditure; no same-Order triggering."
+    },
+    "semantic:weapon:crazykoala": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dfe28da1db1c73974dd39cfdda086de33b04426dcb5a32501ccd95a2c7e1701e",
+      "reason": "Reviewed N5.3 file pages 69–70, 74 and 82 and FAQ file page 3. Retain Madtraps and WildParrot comparisons; add Armed Turret. Perimeter no-Roll placement and later Boost triggered by eligible enemy Model acting in device ZoC, passable path, contact and removal. Normal Dodge avoids it; exempt Markers, Aerial Troopers and other Deployables do not trigger. Shock PS5, one ARM Save, Disposable (2); distinct from stationary template and repeated attack mechanisms."
+    },
+    "semantic:weapon:madtraps": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1ca4283bda06bee04a71a19c8e5b404b1c61c05823564152d4e74bf4b0fbf4cd",
+      "reason": "Reviewed N5.3 file pages 69, 74 and 82 and FAQ file page 3. Retain Crazykoala comparison: shared Perimeter placement and Boost mechanism, but Non-Lethal PARA, one PH-6 Save and IMM-A on failure, not Shock damage. Preserve eligible Models, marker and Aerial exclusions, passable path, Normal Dodge and removal; two uses on carrier, not two detonations per deployed object."
+    },
+    "semantic:weapon:armed-turret": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bafcb898dfede04b8ec5fabc6402b822a47078879b744647bffbe4c9360b6729",
+      "reason": "Reviewed N5.3 file pages 69–70, 74 and 82. Compare Crazykoala's single-use Boost with stationary BS/CC attacks against active enemy Models in LoF or contact. Preserve detailed profile, bracketed BS weapon, Total Reaction, 360 Visor, PARA CC Weapon (-3), Disposable (1) Non-Reloadable placement, STR-based removal and no other Deployable activation. Keep unresolved S2 detailed versus S1 summary conflict and separate E/Mitter one versus two Saving Rolls source discrepancy; no new mechanical ruling inferred."
+    },
+    "semantic:trait:boost": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "57c69622c5a0760e08d6657a668cccd6b7b3c8496bc617e34a3c128427042dc9",
+      "reason": "Reviewed N5.3 file pages 69, 72, 82 and 175 and FAQ file page 3. Retain Perimeter comparison: subsequent mandatory triggering, not placement. Eligible enemy Model acts within device ZoC; passable contact path required, detonation and removal; Normal Dodge avoidance. Preserve CAMO and IMP Marker exemptions, Aerial exclusion and Deployable nonactivation. Placement exception does not remove trigger exemptions or grant Intuitive Attack."
+    },
+    "semantic:trait:perimeter": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c1c1c79240bca0eb323cddd20c00b227d0cddbdc2880fe58ed28c833fbb7a9a4",
+      "reason": "Reviewed N5.3 file pages 69, 70, 74, 82 and 175. Retain Boost comparison. Placement totally inside user's ZoC instead of contact, passable path admitting device Silhouette, subsequent static object except item-specific movement such as Boost. Does not itself grant triggering, waive reactive LoF or alter Minelayer conditions. Preserve separate FastPanda, WildParrot and Turret effects."
+    },
+    "semantic:trait:concealed": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5bb9187ca0f644825eb84289759c39d7199b5120da29cf5c9eda80b7c51abcdf",
+      "reason": "Reviewed N5.3 file pages 72 and 175. Concealed uses Camouflaged State effects as specified by item's own rules, S2 for concealing Marker, not necessarily revealed object Silhouette. A shared item Trait rather than a separate Trooper concealment method; preserve Mine delivery exceptions and avoid duplicating Camouflaged State descriptions."
+    },
     "semantic:skill:minelayer": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b428e91152dda47edda0009bd274a1019edbfcce41295d53b6866efdfb9ddadf",
@@ -5871,6 +5928,24 @@
             121
           ],
           "section": "Activate Disco Ball and Deactivator"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:armed-turret|semantic:weapon:crazykoala": {
+      "status": "accepted",
+      "fingerprint": "3439fd3754d1fe3780d32691dda8336f5edb45b9de5d2fbba83cd116a6bc084c",
+      "reason": "Compare stationary automated attacks with one-use contact-seeking detonation; preserve separate Armed Turret profile conflicts.",
+      "description": "Both are Perimeter Deployables that react to eligible enemy Models. An Armed Turret remains stationary and declares BS or CC Attacks against active enemy Models in Line of Fire or Silhouette contact, using its own profile. A Crazykoala instead uses Boost to move into contact with an eligible enemy acting in its Zone of Control and detonates once. A successful Normal Dodge avoids the Crazykoala's attack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            69,
+            70,
+            82
+          ],
+          "section": "Boost, Armed Turret and Perimeter placement"
         }
       ],
       "reviewedOn": "2026-11-30"
