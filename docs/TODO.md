@@ -28,6 +28,15 @@ Use these links to jump directly to a workstream:
 
 ## Active development
 
+### Packaging
+
+- [ ] **Project infrastructure + Deployment:** Complete
+  [GitHub issue #38](https://github.com/frankysan/InfinityDB/issues/38) acceptance.
+  The PEP 639 migration, exact license-file checks, source distribution and
+  installed-wheel smoke passed locally. Verify the disposable application
+  container build and installed license metadata/bytes before closing the issue.
+  See [deferred validation](validation-queue.md#pending-deferred-execution).
+
 ### Search and Glossary coverage
 
 - [ ] **Data processing + Web backend + Web frontend:** Expand vocabulary

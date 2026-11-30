@@ -1,7 +1,10 @@
 """Isolation and destructive-operation boundaries of installed-wheel acceptance."""
 
+import io
 import subprocess
 import sys
+import tarfile
+import zipfile
 from pathlib import Path
 
 import pytest
@@ -11,6 +14,7 @@ from tools.ci.installed_wheel_smoke import (
     clean_environment,
     remove_symbol_assets,
     smoke_wheel,
+    verify_distribution_licenses,
     verify_runtime,
 )
 
@@ -23,6 +27,44 @@ def test_isolated_wheel_smoke_script_still_runs_without_import_path() -> None:
     )
     assert result.returncode == 0, result.stderr
     assert "--work-dir" in result.stdout
+
+
+@pytest.mark.parametrize("defect", [None, "expression", "missing-header", "wheel", "sdist"])
+def test_distribution_license_contract(tmp_path: Path, defect: str | None) -> None:
+    notices = {"LICENSE": b"MIT text", "THIRD_PARTY_NOTICES.md": b"third party notices"}
+    for name, content in notices.items():
+        (tmp_path / name).write_bytes(content)
+    metadata = (
+        b"Metadata-Version: 2.4\n"
+        b"License-Expression: MIT\n"
+        b"License-File: LICENSE\n"
+        b"License-File: THIRD_PARTY_NOTICES.md\n\n"
+    )
+    wheel = tmp_path / "demo.whl"
+    sdist = tmp_path / "demo.tar.gz"
+    wheel_metadata = metadata
+    if defect == "expression":
+        wheel_metadata = metadata.replace(b"MIT", b"BSD-3-Clause")
+    if defect == "missing-header":
+        wheel_metadata = metadata.replace(b"License-File: THIRD_PARTY_NOTICES.md\n", b"")
+    with zipfile.ZipFile(wheel, "w") as archive:
+        archive.writestr("demo.dist-info/METADATA", wheel_metadata)
+        for name, content in notices.items():
+            if defect == "wheel" and name == "THIRD_PARTY_NOTICES.md":
+                continue
+            archive.writestr(f"demo.dist-info/licenses/{name}", content)
+    with tarfile.open(sdist, "w:gz") as archive:
+        for name, content in {"PKG-INFO": metadata, **notices}.items():
+            if defect == "sdist" and name == "LICENSE":
+                content = b"changed"
+            info = tarfile.TarInfo(f"demo/{name}")
+            info.size = len(content)
+            archive.addfile(info, io.BytesIO(content))
+    if defect is None:
+        verify_distribution_licenses(wheel, tmp_path, sdist)
+    else:
+        with pytest.raises(ValueError, match="license"):
+            verify_distribution_licenses(wheel, tmp_path, sdist)
 
 
 def test_smoke_rejects_workspaces_inside_source_checkout(tmp_path: Path) -> None:

@@ -17,6 +17,15 @@ entries.
 4. Mention new unresolved items during handoff. Never reuse an assigned ID:
    increment the next-ID marker when creating a new entry.
 
-**Next ID:** `AI-0026`
+**Next ID:** `AI-0027`
 
 ## Open improvements
+
+- **AI-0026 (proposed):** Review the whole-file `pyproject.toml` fingerprint in
+  `src/infinity_db/build_provenance.py`. The PEP 639 migration for GitHub
+  issue #38 changes packaging metadata without changing database generation,
+  but currently invalidates the complete database build input envelope.
+  Evaluate a conservative semantic fingerprint for build-relevant fields,
+  with tests proving packaging-only changes do not force regeneration and
+  actual builder/dependency changes still invalidate the publication. Preserve
+  compatibility and existing exact provenance until the policy is reviewed.

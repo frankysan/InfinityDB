@@ -747,6 +747,18 @@ def test_full_asset_checks_can_run_against_candidate_branch() -> None:
     assert "github.ref == 'refs/heads/main'" not in workflow
 
 
+def test_pep639_license_files_are_available_to_container_build() -> None:
+    with (ROOT / "pyproject.toml").open("rb") as handle:
+        project = tomllib.load(handle)
+    assert project["project"]["license"] == "MIT"
+    assert set(project["project"]["license-files"]) == {"LICENSE", "THIRD_PARTY_NOTICES.md"}
+    assert "license-files" not in project["tool"]["setuptools"]
+    assert project["build-system"]["requires"] == ["setuptools>=77.0.3"]
+    assert "COPY pyproject.toml README.md LICENSE THIRD_PARTY_NOTICES.md /app/" in _read(
+        "Dockerfile"
+    )
+
+
 def test_wheel_packages_runtime_unit_filter_semantics() -> None:
     with (ROOT / "pyproject.toml").open("rb") as handle:
         project = tomllib.load(handle)

@@ -8,6 +8,18 @@ meaningful release outcomes rather than detailed implementation history. New or 
 entries use the project-domain labels defined in `docs/project-domains.md`; historical release notes
 are not retroactively relabeled.
 
+## [1.4.0] - Unreleased
+
+### Player summary
+
+- No player-facing changes.
+
+### Fixed
+
+- **Project infrastructure + Deployment:** Migrated Python package license metadata to the
+  supported setuptools format and ensured that the MIT license and third-party notices
+  are included in installed packages and application containers.
+
 ## [1.3.1] - 2026-11-30
 
 ### Player summary

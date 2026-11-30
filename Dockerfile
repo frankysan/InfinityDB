@@ -14,7 +14,7 @@ WORKDIR /app
 # sources plus the maintained config, documentation, and curated data needed while building
 # the installed wheel; source snapshots and development artifacts stay out. Runtime
 # databases are copied separately as a validated, versioned runtime bundle.
-COPY pyproject.toml README.md /app/
+COPY pyproject.toml README.md LICENSE THIRD_PARTY_NOTICES.md /app/
 COPY src /app/src
 COPY docs/CHANGELOG.md /app/docs/CHANGELOG.md
 COPY config/catalogs /app/config/catalogs

@@ -40,13 +40,6 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
 
-      - name: Build wheel
+      - name: Build distributions and validate installed wheel outside checkout
         if: steps.merge.outputs.reuse != 'true'
-        run: python -m pip wheel --no-deps --wheel-dir "$RUNNER_TEMP/wheelhouse" .
-
-      - name: Validate installed wheel outside checkout
-        if: steps.merge.outputs.reuse != 'true'
-        run: >-
-          python tools/ci/installed_wheel_smoke.py
-          --wheel "$RUNNER_TEMP"/wheelhouse/*.whl
-          --work-dir "$RUNNER_TEMP/wheel-smoke"
+        run: python tools/ci/installed_wheel_smoke.py --build
