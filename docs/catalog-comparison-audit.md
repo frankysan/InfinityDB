@@ -647,6 +647,37 @@ inventory entries pending. No missing endpoints, stale decisions or
 orphan reviews. Mapped catalog entries remain pending. Next review
 Guts, morale and State-resistance mechanisms.
 
+### Systematic checkpoint 10: Guts, morale and State resistance
+
+Accepted Army Retreat!/Loss of Lieutenant and Isolated/Retreat! State.
+Distinguish army-level situations from personal operational restrictions.
+Rejected Army Retreat!/Retreat! State as a trigger and its consequence,
+not competing procedures. Existing Courage/Religious Troop/Warhorse
+comparisons remain accepted.
+
+Completed seven semantic reviews: Courage, Religious Troop, Warhorse,
+Guts Roll, Army Retreat!, Loss of Lieutenant and Retreat! State. Guts
+Roll has no independent accepted comparison. Isolated State remains
+pending for the broader State-restriction group. Veteran is not a
+current canonical Skill in the curated rules; defer classification and
+scenario-specific usages to their respective reviews.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 16–18, 38, 90, 110, 118, 146, 168 and 170; curated definitions.
+Preserve voluntary versus obligatory Guts success, individual exemptions
+without army-wide cancellation, Warhorse's specific BS Attack (-X)
+protection, replacement Lieutenant eligibility and timing, scenario
+end conditions and the unresolved SRC-028 qualifier. The direct Loss
+of Lieutenant rulebook section is on file page 18; its existing curated
+citations omit this page. Record for source reconciliation.
+
+Report: `local/research/catalog-comparisons/systematic-10-verified.json`
+(summary lines 48766–48799): 146 candidates, 135 accepted, eleven rejected;
+73 of 453 semantic and two of 37 supporting entries reviewed, 1,624
+inventory entries pending. No missing endpoints, stale decisions or
+orphan reviews. Mapped catalog entries remain pending. Next review
+operational restriction and control States.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -1001,9 +1001,65 @@
         "semantic:equipment:nanoscreen",
         "semantic:skill:mimetism"
       ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:rule:army-retreat",
+        "semantic:rule:loss-of-lieutenant"
+      ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:state:isolated",
+        "semantic:state:retreat"
+      ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:rule:army-retreat",
+        "semantic:state:retreat"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:army-retreat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "48842e11a4498dcf3929679ac724a9abf87e8da86116974321fb6d62f84d1580",
+      "reason": "Reviewed N5.3 file pages 16–18, 146, 168 and 170. Loss of Lieutenant is the meaningful army-level comparison; the individual Retreat State is a consequence of this situation, not an alternative. Preserve Tactical Phase threshold, undeployed survivors, scenario-specific end conditions, skipped Impetuous Phase, evacuation, recovery and inability to appoint a replacement Lieutenant during Retreat. Personal exemptions do not cancel the army-wide situation."
+    },
+    "semantic:rule:guts-roll": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "559329f647926fbeee2d550dd5bfecd332c0b8e682d413bfb7809a407da09e49",
+      "reason": "Reviewed N5.3 file pages 38, 90, 110 and 118 and the curated Guts rule including Command Token, Stun and Journalist interactions. Courage and Religious Troop modify the shared Guts procedure and are compared with one another; Dodge is a separate declared Skill/ARO rather than an alternative end-of-Order compulsory withdrawal procedure. Preserve eligibility, voluntary failure, movement priority and distance, Prone, lack of ARO and Deployable triggering, and the explicit exceptions. No independent comparable procedure identified in this group."
+    },
+    "semantic:rule:loss-of-lieutenant": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b774217c75e00dcf10e42694eb8d9b849a836f35cde99bcfa86355c1eca3bcc",
+      "reason": "Reviewed N5.3 file pages 16–18, 118, 146 and 168. Army Retreat is the corresponding army-level situation and also triggers Loss of Lieutenant. Isolated State is a personal condition that can cause Loss of Lieutenant when applied to the Lieutenant, not an alternative army-level procedure. Preserve timing, eligibility of replacement, Warhorse exception and the distinction between canceling Isolation before or after the check. The direct rulebook section is on file page 18."
+    },
+    "semantic:skill:courage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c89c1e0dcf9e2f01918cc6b79f64bc2aef3ba7bde4f4a7bc995a4bc9ac72ed16",
+      "reason": "Reviewed N5.3 file pages 38, 90, 110, 118, 146 and 170. Religious Troop and Warhorse distinguish optional Guts success, obligatory Guts success and broader command/State resistance. Preserve ordinary voluntary failure option, Retreat exemption without Loss of Lieutenant immunity, and specific Stun/Command Token interactions. Foxhole grants Courage rather than defining another Guts modifier."
+    },
+    "semantic:skill:religious-troop": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0212fc11fc81f7f08f7a6071651fc02ff64a73ebae54c54975e2565c4fe144c1",
+      "reason": "Reviewed N5.3 file pages 38, 90, 110, 118, 146 and 170. Courage and Warhorse provide the principal Guts and morale comparisons. Preserve obligatory Guts success, successful WIP to apply failed-Guts effects, voluntary exit restriction during Retreat, Loss of Lieutenant applicability and unresolved SRC-028 qualifier. Do not equate Guts success with immunity to all adverse States."
+    },
+    "semantic:skill:warhorse": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d151979e4ccd87e5108c806d8c1d497b06b268cdc0a4fe430d732a18caffb45",
+      "reason": "Reviewed N5.3 file pages 90, 110, 118, 146, 168 and 170 and curated effects. Courage and Religious Troop share Retreat immunity but affect Guts rather than preserving Regular status in Loss of Lieutenant or preventing Isolation. Preserve the specific BS Attack (-X) protection, not generalized BS MOD immunity. Immunity variants and State-specific protection are distinct incoming-effect mechanisms; Veteran is not a current canonical Skill in this curated corpus."
+    },
+    "semantic:state:retreat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3fdc603c78369a64e080bee1c722692d0594378b34dd18fdaa3e390b2980070c",
+      "reason": "Reviewed N5.3 file pages 118, 146, 168 and 170. Isolated State is a meaningful personal restriction comparison; army-level Retreat is the activation context, not a separate competing State. Preserve declaration restrictions, canceled representations and Fireteams, personal exemptions, permanent personal Command Token exception and army-level recovery. Do not infer Null State or automatic cancellation of Loss of Lieutenant from personal relief."
+    },
     "semantic:equipment:deployable-cover": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "619267bb0fa5b822a035393beb58cf2dd5454777b79a2a00606798ef4fe4469a",
@@ -1346,6 +1402,58 @@
     }
   },
   "pairReviews": {
+    "semantic:rule:army-retreat|semantic:rule:loss-of-lieutenant": {
+      "status": "accepted",
+      "fingerprint": "3340d1e9719c33c5e86cf99e42346e11d4c9cf46d463f1e4746ea7d0e45debfe",
+      "reason": "Both are army-level situations, but Retreat also triggers Loss of Lieutenant and prevents the ordinary replacement procedure. Preserve scenario exceptions and personal exemptions.",
+      "description": "Loss of Lieutenant normally follows the absence of an operational Lieutenant and makes the army's Troopers Irregular until a replacement is appointed, subject to individual exceptions. Army Retreat! instead depends on surviving Army List points at the Tactical Phase check, automatically imposes Loss of Lieutenant, prevents appointing a replacement and imposes additional Retreat restrictions until recovery or the game's applicable ending condition.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            18,
+            146,
+            168
+          ],
+          "section": "Loss of Lieutenant; Retreat!; Isolated State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:isolated|semantic:state:retreat": {
+      "status": "accepted",
+      "fingerprint": "1c7980389b2cf6e90dc4c5f8a1cb37eff739d21a5dafb5a6a49e408449906704",
+      "reason": "Compare personal operational restrictions with distinct activation, allowed declarations, Order and cancellation rules. Neither State is simply a Null State.",
+      "description": "Both restrict a Trooper's operation and Fireteam participation. Isolated prevents receiving Orders from the Order Pool, disables Comms abilities and makes the Trooper Irregular at subsequent Order Counts while it persists. Retreat! State instead limits which Skills can be declared and cancels Marker and holographic States; it follows the army-level Retreat! situation and can be permanently lifted for that Trooper with a Command Token.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            146,
+            168,
+            170
+          ],
+          "section": "Retreat!; Isolated State; Retreat! State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:army-retreat|semantic:state:retreat": {
+      "status": "rejected",
+      "fingerprint": "70c71082488c0e6a43aa356d558daf127c7c2b1c80f7ee768e30ba739c520fee",
+      "reason": "Army Retreat! triggers the individual State; these are linked scopes of the same situation, not alternative procedures. Retain the explicit distinction in the owning rule and State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            146,
+            170
+          ],
+          "section": "Retreat!; Retreat! State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:equipment:deployable-cover|semantic:skill:sapper": {
       "status": "accepted",
       "fingerprint": "7baeb20f27dcbf786e8d4434db0344957e2944d0e9e7d78c60f8f3753624e4a7",
