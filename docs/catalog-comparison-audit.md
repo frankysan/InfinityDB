@@ -707,6 +707,34 @@ rejected; 81 of 453 semantic and two of 37 supporting entries reviewed,
 or orphan reviews. Mapped catalog entries remain pending. Next review
 Order access, generation and command continuity.
 
+### Systematic checkpoint 12 — Order economy and command Skills
+
+Completed Lieutenant, Chain of Command, Mnemonica, NCO, Tactical Awareness,
+Strategos, Inspiring Leadership and Counterintelligence, plus the two
+supporting Strategos Levels. Retained four existing accepted comparisons
+and added Inspiring Leadership/Strategos. Distinguish Order generation,
+personal conversion, pooled conversion and Coordinated Order expenditure
+from command succession. Counterintelligence has no independent comparable
+countermeasure in this group; the Strategos Levels need no duplicate
+comparisons beyond the family and existing Level distinctions.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 11, 16–18, 76, 87, 90, 99, 103–104, 113, 115, 118, 128–129,
+146 and 168; curated definitions and prior relevant evidence. Preserve
+Chain of Command trigger and eligibility, Mnemonica host and transfer
+exceptions, NCO cross-group expenditure and Isolation restrictions,
+Tactical Awareness late deployment, discrete Strategos Levels, Inspiring
+Leadership's separate Fireteam Coherency requirement, and the precise
+Counterintelligence Strategic Use scope. Preserve SRC-031's unresolved
+English double negative at Lieutenant Order Count and SRC-028.
+
+Report: `local/research/catalog-comparisons/systematic-12-verified.json`
+(summary lines 48829–48862): 148 candidates, 137 accepted, eleven
+rejected; 89 of 453 semantic and four of 37 supporting entries reviewed,
+1,606 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Next review the Order types, Training, Order Pool,
+Impetuous activation and Command Token procedures.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

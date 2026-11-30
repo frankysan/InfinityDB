@@ -1029,9 +1029,66 @@
         "semantic:state:immobilized-b",
         "semantic:state:stunned"
       ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:skill:inspiring-leadership",
+        "semantic:skill:strategos"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:chain-of-command": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "60753169c44e7e1022e36e63ac9eafb3ac9292b64343bc70281366704a552931",
+      "reason": "Reviewed N5.3 file pages 16–18, 87, 99 and 103. Mnemonica is the meaningful command-continuity comparison: the Chain of Command user replaces an Isolated or Null Lieutenant during the Loss of Lieutenant check, without transferring additional Lieutenant abilities. Preserve deployed Model/Marker and non-Isolated/non-Null user requirements, no reversion when the former Lieutenant recovers, and Non Specialist profile qualification. Do not extend this trigger to every cause of Loss of Lieutenant or equate it with ordinary end-of-Turn appointment."
+    },
+    "semantic:skill:counterintelligence": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a091824b6bcfe72ec863ef9936e2bdbca5d18803b7f0b93b4e9ef77feaf9b220",
+      "reason": "Reviewed N5.3 file pages 90 and 128–129 and curated Strategic Use conditions. Counterintelligence modifies two specific opponent first-Turn restrictions: two removed Regular Orders become one, or a one-token spending cap becomes two. Preserve the more-than-ten Regular/Irregular/Tactical Orders prerequisite and excluded off-table/Hidden Deployment contributions. Strategos, NCO and Tactical Awareness reallocate or generate Orders rather than countering an opposing Strategic Use. No independent comparable countermeasure identified in this command group."
+    },
+    "semantic:skill:inspiring-leadership": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "add3f92e580440d13cd9e2d127b5d80910b4949ebe746fd1da571b81de109695",
+      "reason": "Reviewed N5.3 file pages 99, 113, 118, 128 and 146. Strategos is the principal Lieutenant-dependent Order-economy comparison. Preserve Coordinated Order including the user without extra Order or Command Token, on-table non-Null Lieutenant conditions, Regular Training for Order-providing Troopers, Courage exception for Religious Troop, army-wide Retreat immunity, and immediate applicability on appointment. The all-Regular Fireteam Coherency bonus separately requires Regular Training listed on each Unit Profile; preserve non-cumulative +2 inch bonus. Warhorse and Courage provide personal resilience, not equivalent army-wide command effects; retain SRC-028."
+    },
+    "semantic:skill:lieutenant": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7d8dc1ae6ae13ccba504ec44797fbb6bcaa474c1e3ce50c7b9da43f35201c2f7",
+      "reason": "Reviewed N5.3 file pages 11, 16–18, 87, 99, 103–104, 113 and 115. Tactical Awareness compares additional personal Order types; NCO, Strategos and Inspiring Leadership alter expenditure rather than replace the role. Chain of Command and Mnemonica compare replacement mechanisms with one another. Preserve mandatory unique Lieutenant, eligibility, Initiative WIP disclosure versus private identity, non-Null deployment prerequisite (unresolved SRC-031), timing of Loss of Lieutenant, Skill persistence until replacement, and occurrence-specific +1 Order or +1 Command Token rather than universal extras."
+    },
+    "semantic:skill:mnemonica": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5fa063440fb611568d10c5560c120c54b999b5e6be4e60fe00d5fef4d7019a0b",
+      "reason": "Reviewed N5.3 file pages 18, 87, 99 and 103. Chain of Command is the principal succession comparison. Preserve Null activation rather than mere Isolation, allied deployed Model/Marker host with Cube or REM, replacement WIP, transferred Mnemonica and optional existing Lieutenant status including additional abilities, end-of-Order timing, host disclosure versus private Lieutenant status, original bearer removal, repeat transfer and no Cube classification. Ordinary appointment restrictions do not override Mnemonica's explicit host rules. This is not a healing or enemy-control mechanism."
+    },
+    "semantic:skill:nco": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df350a202ab6649efa9f4edc203caac74470b7d31c743665acb64e99dd9f18db",
+      "reason": "Reviewed N5.3 file pages 11, 17, 99, 104, 113, 115 and 168. Tactical Awareness and Strategos distinguish independent generation and pooled conversion from personal conversion. Preserve any generated Special Lieutenant Orders, cross-Combat Group use, Team Leader Fireteam use, expenditure after Lieutenant enters Null following Order Count, and Isolated NCO restriction. Do not infer extra Order generation or spending a Special Lieutenant Order that was never generated; retain SRC-031 for Order Count."
+    },
+    "semantic:skill:strategos": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3d77bbe19f631efece235ae4b4af18561774c1142cc2c33095bdaef619e50bfb",
+      "reason": "Reviewed N5.3 file pages 76, 99, 104, 113 and 128. NCO and Inspiring Leadership compare personal Tactical conversion and Coordinated Order expenditure with Regular Order conversion. Preserve Lieutenant requirement, exact discrete Levels, two reserved Troopers and their Peripherals instead of one, conversion of any Special Lieutenant Orders at Order Count to the Lieutenant's group, and Level 2 free Executive transfer. Do not imply additional Order generation, unrestricted group transfer or cumulative Levels. Preserve SRC-031 for Lieutenant Order eligibility."
+    },
+    "semantic:skill:strategos-l1": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9e8f1772b675b99d1a170de6011005e93f7b4ecaa560901e17f24ed590cd9ad4",
+      "reason": "Reviewed N5.3 file pages 76, 104, 113 and 128 and the curated discrete Level definition. Level 1 provides the reserve and pooled conversion effects; Level 2 explicitly includes those and adds a free Executive transfer. The family comparisons with NCO and Inspiring Leadership cover the independent functional alternatives; the Level distinction belongs in the existing Level presentation. No additional independent comparison for this parameterized Level."
+    },
+    "semantic:skill:strategos-l2": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "6c5f18ee7c378eb45540d3bcaac7104d65163f3798abda6e3e14f28366ddae61",
+      "reason": "Reviewed N5.3 file pages 76, 104, 113 and 128 and the curated discrete Level definition. Level 2 explicitly grants the same reserve and conversion effects as Level 1 plus a free Tactical Phase Executive transfer of one Trooper and its Peripherals. Preserve Lieutenant requirement and Combat Group constraints. The family comparisons cover independent alternatives; do not duplicate them or the existing Level presentation. No additional independent comparison for this parameterized Level."
+    },
+    "semantic:skill:tactical-awareness": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43513840088693b31cb245615ef0b839373f01eb6227f72bfd6e5b7115ebce3f",
+      "reason": "Reviewed N5.3 file pages 11, 17, 99, 104 and 115. Lieutenant and NCO distinguish special command Order generation and conversion of existing Special Lieutenant Orders from an additional Tactical Order. Preserve Training Order in addition, on-table Model/Marker Order Count timing, explicit later arrival during Orders Phase, personal expenditure and Team Leader Fireteam activation. Distinguish from Impetuous Phase activation without Order expenditure and ordinary Training-based contribution; retain the Lieutenant Order SRC-031 qualification."
+    },
     "semantic:state:disconnected": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "cd74021d73f9276accb2a10e9bfb9f4e2dbca8f37c6dd8c6194e3be16d81dc68",
@@ -1449,6 +1506,24 @@
     }
   },
   "pairReviews": {
+    "semantic:skill:inspiring-leadership|semantic:skill:strategos": {
+      "status": "accepted",
+      "fingerprint": "68c37f72e73f5dac363e97046f70516c4bd938aa2fd6e11849ea4a2a3440ae0f",
+      "reason": "Distinct ways for the Lieutenant to improve army-level Order economy; keep exact Strategos levels and Inspiring Leadership conditions separate.",
+      "description": "Both give the Lieutenant additional ways to use Special Lieutenant Orders. Inspiring Leadership allows one to activate a Coordinated Order including the Lieutenant without the normal Command Token cost, and grants army-wide Training and morale benefits while its conditions are met. Strategos instead converts Special Lieutenant Orders into Regular Orders for the Lieutenant's Combat Group at Order Count, allows an extra deployment reserve, and at Level 2 permits a free Combat Group transfer.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            99,
+            113,
+            128
+          ],
+          "section": "Inspiring Leadership; Strategos Levels 1 and 2; Command Tokens"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:state:immobilized-b|semantic:state:stunned": {
       "status": "accepted",
       "fingerprint": "b22ed4dc940a76719faff0334081dde45fc600f6eeaa67da755ddce242476ac7",
