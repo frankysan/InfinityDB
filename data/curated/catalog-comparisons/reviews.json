@@ -1309,9 +1309,38 @@
         "semantic:weapon:armed-turret",
         "semantic:weapon:crazykoala"
       ]
+    },
+    {
+      "facet": "persistent-terrain",
+      "endpoints": [
+        "semantic:equipment:dazer",
+        "semantic:equipment:deployable-cover"
+      ]
+    },
+    {
+      "facet": "persistent-terrain",
+      "endpoints": [
+        "semantic:equipment:dazer",
+        "semantic:rule:difficult-terrain"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:dazer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a59ebe7bf0f1a7d55787a9e620dfa497e551fb4f15a13433d3d1fe6049bf69d",
+      "reason": "Reviewed N5.3 file pages 82, 116, 121–122, 143–144 and 186. Compare Deployable Cover and Difficult Terrain. Disposable (3), ordinary contact placement at Order Conclusion; ZoC is the effect area, not Perimeter placement. Infinite-height Difficult Terrain persists until removal, with explicit Terrain (Total) exemption and movement bonus. Preserve detailed-profile S0 versus chart S1 discrepancy (RR-AW-OBJECT-002); do not infer a resolved object Silhouette or a named Terrain Type."
+    },
+    "semantic:rule:difficult-terrain": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b81e21cfd34286daeec3d0de52152da0af10a2b485d1263f4cbe5eb4db07af02",
+      "reason": "Reviewed N5.3 file pages 116, 121 and 143–144. Dazer creates the characteristic during play, whereas the general optional rule describes agreed areas; preserve contact ending movement for the remainder of the Order and later -1 inch to both MOV values or the Skill's movement value. Matching Terrain Skills bypass movement restrictions; Dazer specifies Terrain (Total). Difficult Movement is an alias, not a second rule."
+    },
+    "semantic:rule:special-terrain": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "84fd83487d0d3c33475524b0c506b6bc9ccea8f77d21f7aaa248b9de1b108599",
+      "reason": "Reviewed N5.3 file pages 116, 121 and 143–144 and curated area-type facts. This is the optional pre-game configuration umbrella for Terrain Type plus one or more additional characteristics, not an alternative to Difficult Terrain, Saturation or Visibility Conditions. Keep Dazer comparison at the Difficult Terrain characteristic; Terrain Special Skill is an actor-specific countermeasure, not another zone. Preserve agreed boundaries, default infinite height and illustrative scenery combinations."
+    },
     "semantic:weapon:mines": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1903b36a5e277fe135791785ed1d5d99dc6b63543b45df86dd953716d098834b",
@@ -2069,8 +2098,8 @@
     },
     "semantic:equipment:deployable-cover": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "619267bb0fa5b822a035393beb58cf2dd5454777b79a2a00606798ef4fe4469a",
-      "reason": "Reviewed N5.3 file pages 41, 111, 122, 125 and 161 and FAQ prohibition on placing or ending movement on Deployable Cover. Nanoscreen and Sapper distinguish personal modifiers and fixed personal fortification from a placed scenery element. Preserve ordinary contact/obscuration, selected Cutting Foam or Vitroferro effects, defense cap, no stacking of Cover bonuses, Deactivator removal and taller-Trooper movement exception."
+      "fingerprint": "e17fa6245d334f2710214a4943d976527f6c9f7ab399873c32230097f0fd3ac4",
+      "reason": "Reviewed N5.3 file pages 41, 82, 111, 121–122, 125 and 161 and FAQ file page 3. Retain Nanoscreen and Sapper; add Dazer to distinguish persistent Perimeter-placed scenery from a contact-placed Difficult Terrain generator. Preserve ordinary contact/obscuration, selected Cutting Foam or Vitroferro effects, defense cap, no stacking of Cover bonuses, Deactivator removal, taller-Trooper movement exception and FAQ prohibition on placing or ending movement on Deployable Cover."
     },
     "semantic:equipment:ecm": {
       "status": "reviewed-no-comparison",
@@ -5946,6 +5975,44 @@
             82
           ],
           "section": "Boost, Armed Turret and Perimeter placement"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:dazer|semantic:equipment:deployable-cover": {
+      "status": "accepted",
+      "fingerprint": "9716de98a3caee49a4e4b8de43144c53c15d0132f20536684d28c5fcf346e68e",
+      "reason": "Compare persistent equipment that changes the battlefield, distinguishing area effects from placed scenery and placement from effect range.",
+      "description": "Both place persistent equipment that changes the battlefield. Dazer is placed in Silhouette contact and creates Difficult Terrain of infinite height within its own Zone of Control; Terrain (Total) users ignore it and gain their Terrain bonus. Deployable Cover uses Perimeter placement and creates an S3 scenery element with variant-specific Partial Cover effects, rather than a movement-restricting zone. A successful Deactivator Attack can remove either.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            82,
+            121,
+            122,
+            144
+          ],
+          "section": "Place Deployable, Dazer, Deployable Cover and Difficult Terrain"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:dazer|semantic:rule:difficult-terrain": {
+      "status": "accepted",
+      "fingerprint": "7f570c5f0009690054ee7665c8da4d44b3a8ccab70e2b76155032cc9b9f9371b",
+      "reason": "Distinguish a deployable source of the movement restriction from the optional preconfigured battlefield characteristic; preserve the explicit Total exception.",
+      "description": "Difficult Terrain normally describes an agreed battlefield area: entering it ends movement for that Order, and continuing through it in a later Order reduces movement by 1 inch. Dazer creates the same characteristic during play within its own Zone of Control, at infinite height, until removed. Matching Terrain Skills bypass ordinary terrain restrictions; Dazer specifically grants this exemption and the Terrain bonus to Terrain (Total) users.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            116,
+            121,
+            143,
+            144
+          ],
+          "section": "Terrain, Dazer and Difficult Terrain"
         }
       ],
       "reviewedOn": "2026-11-30"

@@ -1084,6 +1084,29 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining persistent deployed support equipment and terrain
 effects, including Dazer and Deployable Cover; then named Mine profiles.
 
+### Systematic checkpoint 27 — Persistent deployed equipment and terrain
+
+Reviewed Dazer, Difficult Terrain and Special Terrain; refreshed Deployable
+Cover and retained the existing Terrain Skill review. Added Dazer/Deployable
+Cover and Dazer/Difficult Terrain to distinguish persistent battlefield
+equipment, physical scenery and the optional terrain characteristic. Special
+Terrain is the configuration umbrella, not a competing effect.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 82, 116, 121–122, 143–144 and 186; FAQ file page 3. Preserve Dazer's
+contact placement versus its Zone of Control effect, infinite height, explicit
+Terrain (Total) exception and unresolved S0/S1 discrepancy
+(RR-AW-OBJECT-002). Preserve Difficult Terrain's contact interruption and
+later movement reduction, ordinary matching Terrain Skill scope, and
+Deployable Cover's variant, removal and movement restrictions.
+
+Report: `local/research/catalog-comparisons/systematic-27-final.json`
+(summary lines 50184–50217): 189 candidates, 177 accepted, twelve
+rejected; 208 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,477 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review named Mine profiles and ammunition-specific differences.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
