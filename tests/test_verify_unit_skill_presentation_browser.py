@@ -370,7 +370,8 @@ def test_reinforcement_parentage_is_developer_mode_only() -> None:
 def test_source_backed_relationship_cohort_is_distinct() -> None:
     root = Path(__file__).resolve().parents[1]
     cohort = _relationship_cohort(root / "data/generated/army.db")
-    assert len(cohort) == len(set(cohort)) == 4
+    # Three Include paths, one Peripheral path, and one Controller-access path.
+    assert len(cohort) == len(set(cohort)) == 5
 
 
 @pytest.mark.usefixtures("chromium_test_slot")
