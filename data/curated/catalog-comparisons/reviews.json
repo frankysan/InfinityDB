@@ -1134,9 +1134,89 @@
         "semantic:rule:peripheral-type:control",
         "semantic:rule:peripheral-type:servant"
       ]
+    },
+    {
+      "facet": "support",
+      "endpoints": [
+        "semantic:skill:remdriver",
+        "semantic:skill:tagcom"
+      ]
+    },
+    {
+      "facet": "support",
+      "endpoints": [
+        "semantic:skill:booty",
+        "semantic:skill:metachemistry"
+      ]
+    },
+    {
+      "facet": "support",
+      "endpoints": [
+        "semantic:skill:morpho-scan",
+        "semantic:skill:transmutation"
+      ]
+    },
+    {
+      "facet": "support",
+      "endpoints": [
+        "semantic:skill:infinity-spec-ops",
+        "semantic:skill:transmutation"
+      ]
+    },
+    {
+      "facet": "support",
+      "endpoints": [
+        "semantic:skill:request-specball",
+        "semantic:skill:request-speedball"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:booty": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d8a547a0f0d29dc233293e50135d40111313ff9786293142acc006916eb2c006",
+      "reason": "Reviewed N5.3 file pages 86–87 and 101. MetaChemistry is the direct randomized deployment-benefit comparison. Preserve optional roll after Model placement, distinct chart and results, additive gear, and chart-specific Troop Type outcomes; do not model random results as guaranteed or as replacements."
+    },
+    "semantic:skill:metachemistry": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bab67cedee0ee3b9cdac5a2804664632dc92981345aae06587c666956ac12ed",
+      "reason": "Reviewed N5.3 file pages 86–87 and 101. Booty is the direct randomized deployment-benefit comparison. Preserve optional single roll immediately after Model placement, distinct chart, Attribute MOD or Special Skill results, and additive Skills; no guaranteed profile upgrade."
+    },
+    "semantic:skill:remdriver": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f0f58aadf14f7faac802a285064cf035050ed7a8a0097690d025667db6d68d6c",
+      "reason": "Reviewed N5.3 file pages 110 and 115. TAGCom is the direct allied machine support comparison. Preserve allocation on the user's deployment to one already-deployed Remote in the same Army List, profile-listed recipient MODs, one Token per Remote, removal at the end of the Order when the owner enters Null. Do not infer reassignment, restoration of removed Tokens or same-Combat-Group requirement from TAGCom."
+    },
+    "semantic:skill:tagcom": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "78e8828aa0316216304f9f61918314ec0ba14fe31c8384f5a5f0d6f9629c91e0",
+      "reason": "Reviewed N5.3 file pages 110 and 115. RemDriver is the direct allied machine support comparison. Preserve on-table non-Null source, all TAGs in the source's Combat Group, profile-listed MODs, different MODs may apply together but identical ones are not cumulative. Do not infer deployment Token assignment or permanent removal upon Null from RemDriver."
+    },
+    "semantic:skill:morpho-scan": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "576a0a46e82058f46d4f8f885a3db731c1a23de870c947db17714a933af6a80d",
+      "reason": "Reviewed N5.3 file pages 103 and 117. Transmutation is the principal in-game Attribute change comparison. Preserve enemy VITA Model in ZoC, not Markers or STR Troopers, no-roll Comms Attack, target Reset at -9 even outside LoF, replacement of MOV, CC, BS and PH rather than additive MODs, and no further use after successful replacement. Mnemonica transfers WIP and identity-related Skills to an allied host, not a comparable self-profile modification."
+    },
+    "semantic:skill:infinity-spec-ops": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eadd7c377d9314fbe8ee30d0778c7a85a62c0ba1765b076e27bfb9306622b655",
+      "reason": "Reviewed N5.3 file pages 98 and 117. Transmutation is the direct profile replacement comparison. Preserve one Trooper per list, one ordinary option plus two different chart choices shared by both profiles, Initial Profile deployment, Enhanced Profile via SpecBall, retained Wounds and applicable States. Request SpecBall is its enabling procedure rather than an independent alternative."
+    },
+    "semantic:skill:transmutation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8f0f4b49eb5b488dae3507bc3fb4a85cef68814969ca6f8b4a3f5e68f6687ecf",
+      "reason": "Reviewed N5.3 file pages 98, 103 and 117 and curated Escape System relationship. Infinity Spec-Ops and Morpho-scan distinguish supply-driven profile replacement and copied Attributes from source-listed variant transitions. Preserve shared VITA/STR and Wounds/applicable States, replacement Model or Token, threshold transition at end of Order, Escape System Eclipse and Possessed cancellation, Hatching representation and triggers, Auto at start of Movement, WIP before Order/ARO and return at States Phase. Escape System is a named related variant representation, not an independent alternative to the family; its earlier comparisons remain valid."
+    },
+    "semantic:skill:request-specball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f80fbc987a264abde0a8d8c56791545ac3fd9fbd8ca959784e2e9ef368b8ae78",
+      "reason": "Reviewed N5.3 file pages 84, 98 and 128 and curated Spanish p.98 clarification. Request Speedball is the direct supply-drop comparison. Preserve one use per game, eligible non-Null Spec-Ops and Active Turn Rounds 2–3, one 55 mm Token with two distinct selected items before PH 15 Combat Jump placement, outside Order sequence, contact restrictions, eligible collector and Marker cancellation, Enhanced Profile and Model at Order end, Wounds/States retained, SpecBot placement, unique non-transferable items, and State Token properties. English Speedball wording in the SpecBall introduction remains a source discrepancy."
+    },
+    "semantic:skill:request-speedball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c06679267191639b9802aa8e173d53174f5939ad6afafe9dc9d69630bed8e504",
+      "reason": "Reviewed N5.3 file pages 84, 98 and 128. Request SpecBall is the direct supply-drop comparison. Preserve two Tokens acquired by Strategic Logistical Use, active-turn drop outside Order sequence, two PH 15 placement Rolls, first chosen and second random chart item, contact restrictions, any eligible allied non-Null collector, Marker cancellation, one carried item per Trooper, single-use/non-transferable items, and Active/Reactive use subject to item-specific restrictions. No inference of Spec-Ops profile transition or round restriction."
+    },
     "semantic:rule:peripheral-type:ancillary": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "a3cb3aedc25ecd75bd0313bba192bfc4bc00cae8e57a0658347540ee796b8edd",
@@ -1764,6 +1844,93 @@
     }
   },
   "pairReviews": {
+    "semantic:skill:booty|semantic:skill:metachemistry": {
+      "status": "accepted",
+      "fingerprint": "9f57375eb8eb4335c603b76681a4928e518157ccb5862a987feb187c99b9691a",
+      "reason": "Distinct, player-relevant functional mechanisms with overlapping outcomes; preserve source-specific triggers, scope and restrictions.",
+      "description": "Both grant a random extra benefit after the Trooper is placed on the table in Model form. Booty rolls on its own chart, primarily granting equipment, weapons or profile bonuses without replacing existing gear; MetaChemistry rolls on a different chart for Attribute MODs or Special Skills, adding any new Skills to the existing ones.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            86,
+            87,
+            101
+          ],
+          "section": "Booty; MetaChemistry"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:infinity-spec-ops|semantic:skill:transmutation": {
+      "status": "accepted",
+      "fingerprint": "7f6c19d5db4f41b33bcfa83281e008f1265e678873d28afbc7b850bca1f8e4ab",
+      "reason": "Distinct, player-relevant functional mechanisms with overlapping outcomes; preserve source-specific triggers, scope and restrictions.",
+      "description": "Both can replace a Trooper's current Unit Profile and Model while retaining Wounds and applicable States. Infinity Spec-Ops customizes both profiles during list creation, starts in its Initial Profile and switches to its Enhanced Profile by collecting a SpecBall. Transmutation switches between listed profiles according to its specific trigger, such as a Wound threshold, movement or a WIP Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            98,
+            117
+          ],
+          "section": "Infinity Spec-Ops; Transmutation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:morpho-scan|semantic:skill:transmutation": {
+      "status": "accepted",
+      "fingerprint": "470cc70fde8dc81c2843638b98d82e135fb4f3301b6647a98484785412f70190",
+      "reason": "Distinct, player-relevant functional mechanisms with overlapping outcomes; preserve source-specific triggers, scope and restrictions.",
+      "description": "Both can change the user's Attributes during play. Morpho-scan copies MOV, CC, BS and PH from an eligible enemy VITA Model in Zone of Control; it is a no-roll Comms Attack that can be opposed by Reset at -9 and cannot be used again after a successful scan. Transmutation instead switches the Trooper to another predefined Unit Profile under its listed variant's conditions, sharing Wounds and applicable States.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            103,
+            117
+          ],
+          "section": "Morpho Scan; Transmutation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:remdriver|semantic:skill:tagcom": {
+      "status": "accepted",
+      "fingerprint": "21c776681705e0d90a84e0caa398b57f35a2095a057f64090159102699741590",
+      "reason": "Distinct, player-relevant functional mechanisms with overlapping outcomes; preserve source-specific triggers, scope and restrictions.",
+      "description": "Both grant profile-listed MODs to allied machines. REMDriver assigns its MODs to one already-deployed Remote when the user deploys; that Remote cannot have more than one REMDriver Token, which is removed when the user enters a Null State. TAGCom benefits all TAGs in the user's Combat Group while the user is deployed and non-Null; different MODs can combine but identical ones do not stack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            110,
+            115
+          ],
+          "section": "Remdriver; TAGCom"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:request-specball|semantic:skill:request-speedball": {
+      "status": "accepted",
+      "fingerprint": "9865a9788b2c9490af5489e888d949bb512bb0f6cf939bda223a873e08b9c486",
+      "reason": "Distinct, player-relevant functional mechanisms with overlapping outcomes; preserve source-specific triggers, scope and restrictions.",
+      "description": "Both call airborne supply drops in the Active Turn using PH 15 Combat Jump placement outside the Order Expenditure Sequence. Request Speedball requires two Speedball Tokens, choosing one item's contents and rolling for the other; eligible allied Troopers can collect single-use items. Request SpecBall instead requires a non-Null Spec-Ops Trooper in Round 2 or 3, drops one Token with two different chosen items, and is limited to once per game; the eligible Spec-Ops collector switches to its Enhanced Profile.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            84,
+            98,
+            128
+          ],
+          "section": "Request Speedball; Request SpecBall; Strategic Use"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:rule:peripheral-type:ancillary|semantic:rule:peripheral-type:synchronized": {
       "status": "accepted",
       "fingerprint": "37b78a21d3381d55a2fb9850d3e14ccd482bf6029d191efca13bde03df176583",

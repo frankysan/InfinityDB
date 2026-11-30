@@ -817,6 +817,31 @@ rejected; 119 of 453 semantic and six of 37 supporting entries reviewed,
 or orphan reviews. Next review support and profile modification Skills,
 including deployment-independent equipment and Attribute modifiers.
 
+### Systematic checkpoint 16 — Support and profile modification
+
+Completed Booty, MetaChemistry, RemDriver, TAGCom, Morpho-scan,
+Infinity Spec-Ops, Transmutation, Request SpecBall and Request Speedball.
+Accepted five comparisons: Booty/MetaChemistry, RemDriver/TAGCom,
+Morpho-scan/Transmutation, Infinity Spec-Ops/Transmutation and
+Request SpecBall/Request Speedball. Preserve the granting relationship
+between Spec-Ops and its supply procedure, and the Escape System
+variant relationship with Transmutation rather than duplicating comparisons.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 84, 86–87, 98, 101, 103, 110, 115, 117 and 128, and curated
+source notes. Distinguish random additive deployment benefits,
+assigned versus Combat Group-wide machine support, copied Attributes
+versus predefined profile changes, shared Wounds and applicable States,
+and the two supply-drop procedures. Preserve the English SpecBall
+introduction wording discrepancy and the variant-specific conditions.
+
+Report: `local/research/catalog-comparisons/systematic-16-verified.json`
+(summary lines 49453–49486): 167 candidates, 155 accepted, twelve
+rejected; 128 of 453 semantic and six of 37 supporting entries reviewed,
+1,565 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Next review Close Combat specialization and
+related attack mechanics.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
