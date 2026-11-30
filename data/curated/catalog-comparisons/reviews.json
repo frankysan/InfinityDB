@@ -910,9 +910,75 @@
         "semantic:skill:aerial",
         "semantic:skill:terrain"
       ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:engineer",
+        "semantic:skill:tech-recovery"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:engineer",
+        "semantic:skill:regeneration"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:equipment:medikit",
+        "semantic:skill:paramedic"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:gizmokit": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "abb87c2c8e7d7ba4832347ebff5aaeecf61327a8bddc3c043f67f9c61621acdc",
+      "reason": "Reviewed N5.3 file pages 91, 115–116 and 123–124, curated PH variants and Remote Presence scope. MediKit and Engineer distinguish target attribute, roll ownership, range and failure. Tech-Recovery extends GizmoKit for eligible non-Unconscious States; Technorganic extends Unconscious target eligibility. These are explicit recovery interactions rather than separate competing equipment. Preserve allied target, any-success/one-Wound rule and Remote Presence exception."
+    },
+    "semantic:equipment:medikit": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bfad23a3bb602ae7ce2c19d6c2a4aa2dd8da6902f9c22b9d5d07c417488deaa",
+      "reason": "Reviewed N5.3 file pages 90, 105, 116 and 123–124 and curated target and PH variants. GizmoKit and Doctor are direct recovery comparisons; Paramedic merely grants this Equipment and is rejected as a separate procedure. Technorganic extends Unconscious eligibility only. Preserve allied VITA target, ranged hit versus contact, any-success/one-Wound rule, failure to Dead, and scenario and target-profile exceptions."
+    },
+    "semantic:skill:doctor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4dab02f79069ec18ed7b35c3a3fc1f46032ba3e581f2963e5df391421984e07c",
+      "reason": "Reviewed N5.3 file pages 90–91, 105, 109, 116 and 123–124 and curated recovery scope. Engineer, MediKit, Paramedic and Regeneration distinguish target, roll owner, delivery and self-recovery. Technorganic extends eligibility rather than defining another active recovery procedure. Preserve Stunned and special recovery exceptions, 2W and ReRoll WIP=X, unresolved SRC-029 and REA-038, delegated contact restrictions and positive-before-negative resolution."
+    },
+    "semantic:skill:engineer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "060cda93576e46c7b3d165991ffea0fd288a5357117395d5426e8a9112329814",
+      "reason": "Reviewed N5.3 file pages 90–91, 109, 115–116 and 123–124 and curated recovery scope. Doctor, GizmoKit, Regeneration and Tech-Recovery distinguish attribute-specific recovery, roll owner, delivery, self-recovery and alternate State cancellation. Preserve repair failure versus no-penalty cancellation, non-Null self-use, Remote Presence, delegated contact and unresolved SRC-029, SRC-034 and REA-038. Technorganic is an eligibility extension, not a separate repair procedure."
+    },
+    "semantic:skill:paramedic": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d0e04426afbd34a278655c1aaee95bb9ce53d15ca1679f1c4d1e52c790d672b",
+      "reason": "Reviewed N5.3 file pages 90, 105 and 124. Doctor is the substantive role comparison: direct WIP recovery versus granted MediKit with target PH and ranged delivery. Paramedic/MediKit is a grant relationship, not another recovery declaration; avoid duplicating the MediKit/GizmoKit contrast. Preserve scenario-specific Specialist Troop rules separately."
+    },
+    "semantic:skill:protheion": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "de28030dcf828ded117803c1cc5ed3b41c7e27c4a68d58fdbc1900c175d8b1ee",
+      "reason": "Reviewed N5.3 file page 109 and FAQ v0.1 excess failed Saving Rolls ruling. Regeneration is the closest self-recovery comparison; Doctor, Engineer and Kits provide externally delivered recovery rather than recovering through inflicted Wounds. Preserve VITA target, contact, Active/Reactive Turn CC Attack or Coup de Grâce, original VITA +2 cap, opponent MOD scope and healing-before-damage sequence."
+    },
+    "semantic:skill:regeneration": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20478f5118366ca5d6c1218e8d47f006f752c92199d59b3d90077ed3c99e16dc",
+      "reason": "Reviewed N5.3 file pages 90–91, 109, 115–116 and 123–124. Doctor and Engineer provide Order-based recovery and Protheion provides combat-based self-recovery. Kits offer ranged delivery but repeat the external-versus-self axis in grouped presentation. Tech-Recovery and Technorganic extend incoming recovery applicability rather than automatic healing. Preserve optional States Phase PH Roll, Wound on failure, Null State activity and profile variants; Dogged and NWI interactions retain their own scope."
+    },
+    "semantic:skill:tech-recovery": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ea93fe64ddd702a0f11ccd6e10964b98c691007ff7ee7c2caf62e23f966cbc88",
+      "reason": "Reviewed N5.3 file pages 91, 115–116 and 123 and curated eligible State definitions. Engineer is the alternative State cancellation procedure, Technorganic the other recovery-eligibility extension. GizmoKit is the delivery method, not an independent equivalent cancellation ability. Preserve allied hit/contact, target PH override, no penalty on failure and explicit exclusion of Unconscious; ordinary GizmoKit repair remains separate."
+    },
+    "semantic:skill:technorganic": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d73c125d8b570d5f9eb8aa3662eef9e98a75c83add6f587847fb61aa067dc059",
+      "reason": "Reviewed N5.3 file pages 90–91, 115–116 and 123–124 and curated target restrictions. Tech-Recovery is the meaningful comparison because both expand eligible incoming recovery but for distinct States. Doctor, Engineer and the Kits are enabled recovery methods rather than substitutes for Technorganic. Preserve the Unconscious-only and VITA/STR scope and normal eligibility after recovery; do not extend unrelated State cancellation."
+    },
     "semantic:equipment:ai-motorcycle": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "4a80e07adb1e2986ad410c44b2627edd2ed38981522849c8fc93d88ca544df23",
@@ -1110,6 +1176,57 @@
     }
   },
   "pairReviews": {
+    "semantic:skill:engineer|semantic:skill:tech-recovery": {
+      "status": "accepted",
+      "fingerprint": "e9dff5087d023dff0f9c5c8647bd8cd1999ce47c75a5df6e824522d66114bdb6",
+      "reason": "Compare alternative cancellation procedures, not general repair; retain direct Engineer contact and unresolved target and reroll qualifications.",
+      "description": "Both can cancel eligible States other than Unconscious without a penalty for a failed cancellation Roll. Engineer uses the Engineer's WIP in Silhouette contact; Tech-Recovery allows an allied GizmoKit to be applied in contact or hit at range, with cancellation resolved using the target's PH. Engineer also independently repairs STR targets.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            115,
+            123
+          ],
+          "section": "Engineer; Tech-Recovery; GizmoKit"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:engineer|semantic:skill:regeneration": {
+      "status": "accepted",
+      "fingerprint": "d9797776dd02368acabae0837b627df9fa21cd103f57d2f803ed730bd112e37e",
+      "reason": "Compare repair of conscious or Unconscious STR targets with automatic self-recovery; distinguish Engineer's separate no-penalty State cancellation.",
+      "description": "Both remove Wounds on a successful Roll and add a Wound on a failed repair or recovery Roll. Engineer uses a Short Skill and the Engineer's WIP in Silhouette contact to repair STR targets, and can separately cancel eligible States. Regeneration is optional self-recovery using the user's PH during the States Phase, even in a Null State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            109
+          ],
+          "section": "Engineer; Regeneration"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:medikit|semantic:skill:paramedic": {
+      "status": "rejected",
+      "fingerprint": "543efa681e4e923ecd1b444676863f93b4e5351d27a3b6238cba8ed64a63952f",
+      "reason": "Paramedic grants MediKit and does not define an independent recovery procedure. Preserve the existing grant relation and Doctor/Paramedic and Doctor/MediKit comparisons.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            105,
+            124
+          ],
+          "section": "Paramedic; MediKit"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:skill:aerial|semantic:skill:terrain": {
       "status": "rejected",
       "fingerprint": "b49ba16faed94df089e561e9b5d8451bee75e3d698323076ba00e82a168ba5e4",

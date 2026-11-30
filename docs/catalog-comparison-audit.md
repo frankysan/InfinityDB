@@ -569,6 +569,29 @@ Report: `local/research/catalog-comparisons/systematic-06-verified.json`
 No missing endpoints, stale decisions or orphan reviews. Mapped catalog
 entries remain pending. Next review recovery mechanisms.
 
+### Systematic checkpoint 07: recovery
+
+Accepted Engineer/Tech-Recovery for alternate State cancellation and
+Engineer/Regeneration for Order-based repair versus States Phase
+self-recovery. Rejected MediKit/Paramedic because Paramedic grants the
+Equipment rather than defining another procedure. Existing eight
+recovery comparisons remain accepted.
+
+Completed semantic item reviews for Doctor, Engineer, Paramedic, MediKit,
+GizmoKit, Regeneration, Tech-Recovery, Technorganic and Protheion.
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 90–91, 105, 109, 115–116 and 123–124, curated definitions and
+the Protheion excess-Saving-Rolls FAQ. Preserve target eligibility,
+roll ownership, repair versus cancellation failure, any-success
+recovery, Remote Presence and Technorganic exceptions, and unresolved
+SRC-029, SRC-034 and REA-038 qualifications.
+
+Report: `local/research/catalog-comparisons/systematic-07-verified.json`
+(summary lines 48361–48391): 133 candidates, 125 accepted, eight rejected;
+48 of 453 semantic entries reviewed, 1,651 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Mapped catalog
+entries remain pending. Next review survival and incapacitation.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
