@@ -735,6 +735,33 @@ rejected; 89 of 453 semantic and four of 37 supporting entries reviewed,
 or orphan reviews. Next review the Order types, Training, Order Pool,
 Impetuous activation and Command Token procedures.
 
+### Systematic checkpoint 13 — Order types and resource procedures
+
+Completed Regular, Irregular, Special Lieutenant and Tactical Orders,
+Order Pool, Command Tokens and Strategic Use, Impetuous, Frenzy and both
+Training classifications. Refreshed Tactical Awareness. Accepted five
+comparisons: Regular/Irregular Orders, Irregular/Tactical Orders,
+Special Lieutenant/Tactical Orders, Impetuous/Tactical Awareness and
+Command Tokens/Order Pool. Group Order-type presentation where useful.
+Frenzy grants Impetuous; Training classifications and Strategic Use do
+not require duplicate independent comparisons.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 10–12, 16–18, 90, 93, 97, 99, 104, 113, 115, 128–130 and 168,
+with previously reviewed command and Retreat evidence and curated
+definitions. Preserve group-local pooling, personal expenditure, Order
+Count eligibility and off-table exceptions, distinct conversion routes,
+Impetuous phase and movement limits, Frenzy trigger, and Command Token
+mode timing and shared match resource. An Isolated Trooper's Irregular
+Order cannot be converted. Preserve SRC-031 and other open source issues.
+
+Report: `local/research/catalog-comparisons/systematic-13-verified.json`
+(summary lines 48999–49032): 153 candidates, 142 accepted, eleven
+rejected; 98 of 453 semantic and six of 37 supporting entries reviewed,
+1,595 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Next review coordinated activation, Combat Groups,
+Fireteams and Peripherals.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

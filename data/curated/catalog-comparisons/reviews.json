@@ -1036,9 +1036,99 @@
         "semantic:skill:inspiring-leadership",
         "semantic:skill:strategos"
       ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:regular-order",
+        "semantic:rule:irregular-order"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:irregular-order",
+        "semantic:rule:tactical-order"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:special-lieutenant-order",
+        "semantic:rule:tactical-order"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:skill:impetuous",
+        "semantic:skill:tactical-awareness"
+      ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:rule:command-tokens",
+        "semantic:rule:order-pool"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:command-token-strategic-use": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "3c9dc94566adfc685ce4761a68ae9cc5b66a3954a84ccb66153a3e446ced9390",
+      "reason": "Reviewed N5.3 file pages 90, 128–129 and curated Strategic Use and Counterintelligence conditions. Strategic, Executive and Operational are expenditure modes of the same match resource rather than independent resources; the general Command Tokens/Order Pool comparison covers the principal distinction. Preserve first-player reserve, second-player first-turn alternatives, more-than-ten threshold and off-table exclusions, Speedball logistical option, one Procedural plus one Logistical limit, timing and Counterintelligence's two specific modifications. No independent comparable procedure beyond this mode."
+    },
+    "semantic:rule:command-tokens": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a7b92d1eedf83d0e44fd6e5a5fb85167a6b5a2b1a8a0e3f24bacf921b05a36b1",
+      "reason": "Reviewed N5.3 file pages 11–12, 90, 99, 113, 128–130 and 168. Order Pool is the useful resource comparison: a limited match resource versus recurring Combat Group activation currency. Preserve four tokens by default, listed Lieutenant modifier, one shared pool across three use modes, timing, repeat expenditure where eligible, no ordinary Reactive Turn use, and specific Strategic, Executive and Operational procedures. Coordinated Orders normally consume both resources; free exceptions do not turn Command Tokens into Orders. Preserve non-convertible Isolated Irregular Orders."
+    },
+    "semantic:rule:irregular-order": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2f40840372bdc9d4f6b8fe8710919429eedd601d598d6258885abec5dc79e150",
+      "reason": "Reviewed N5.3 file pages 11–12, 16–18, 104, 115, 128–129 and 168. Regular Order and Tactical Order distinguish pooled contribution from personal Training contribution and additional or converted personal Orders. Preserve ordinary same-group Regular Order access for Irregular Troopers, on-table non-Null contribution, Open status and group, eligible Command Token conversion for that Turn, Isolation exception, and temporary Irregular status in Loss of Lieutenant. Do not equate Irregular Training with Impetuous."
+    },
+    "semantic:rule:order-pool": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42002d1a9d77c775b3b9daa4e43752065129a82499fc13f7670fd8b166d0b3d7",
+      "reason": "Reviewed N5.3 file pages 10–12, 16–18, 113, 128–129 and 168 and curated source qualifications. Command Tokens distinguish a match-wide resource from the group-specific recurring pool. Preserve only Regular Orders in pool, eligible Model/Marker and non-Null contribution at Order Count, off-table exclusion and private information, group boundaries, flexible repeated expenditure and end-of-Turn loss. NCO, Strategos, Tactical Awareness and Isolated are distinct exceptions or modifiers; no implied transfer of existing Orders between groups. Retain SRC-031."
+    },
+    "semantic:rule:regular-order": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3f62539d3340c8bfcec95013cd68c8823754ffb101855cc052fb714ee725d29d",
+      "reason": "Reviewed N5.3 file pages 10–12, 16–18, 113, 128–129 and 168. Irregular Order is the primary Training-based contrast; the Order Pool is its aggregation, not another type. Preserve pooled same-group spending by eligible Troopers regardless of ordinary Training, on-table non-Null contribution, off-table exception, current-Turn conversion of eligible Irregular Orders, Strategos conversion of Special Lieutenant Orders and Isolated restrictions. Do not equate group membership with current contribution."
+    },
+    "semantic:rule:special-lieutenant-order": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "010478991918dcae4ce48496af5f7cd19dc118d224200765087f0ee4085c79fe",
+      "reason": "Reviewed N5.3 file pages 11, 16–18, 99, 104, 113 and 115. Tactical Order is the useful personal special Order comparison. Preserve Lieutenant-specific generation and default personal use, status and expenditure Open despite private Lieutenant identity, occurrence-specific extra Orders, NCO conversion, Strategos pooled conversion and Inspiring Leadership coordinated use. Retain SRC-031 unresolved English double negative and curated non-Null interpretation; do not imply an absent or Null Lieutenant generates Orders or that previously generated Orders cannot be spent under an applicable rule."
+    },
+    "semantic:rule:tactical-order": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43c165deb2da3646b9a4cd2ba91c2d570b1c3199989bd720155d91ac867a6eea",
+      "reason": "Reviewed N5.3 file pages 11, 17, 99, 104, 113, 115 and 168. Irregular Order and Special Lieutenant Order distinguish Training contribution and command resource from additional or converted Tactical Orders. Preserve outside-pool personal use, applicable advanced/Fireteam uses, Tactical Awareness's explicit late-arrival timing, and NCO's conversion and Isolation restrictions. Impetuous is a free phase-specific activation rather than a Tactical Order; its Skill-level comparison covers that distinction."
+    },
+    "semantic:skill:frenzy": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5611a409d218b5e0707dd8ee9f9ed5990cdb6d72673bcb67dd65e6e23c280fea",
+      "reason": "Reviewed N5.3 file pages 93 and 97 and curated definitions. Frenzy grants Impetuous and Limited Cover in the States Phase after direct qualifying harm, so it is a delayed granting mechanism rather than a second independent free activation procedure. Preserve enemy Wound or Dead trigger, exclusion of Deployable Weapon harm, remainder-of-game duration, Marker cancellation and entry restriction. The Impetuous/Tactical Awareness comparison covers independent activation alternatives. No independent comparison needed."
+    },
+    "semantic:skill:impetuous": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "46b19e38ba68c234e989bf374dd26ecacdca72af2a8479a8e796a6229d712306",
+      "reason": "Reviewed N5.3 file pages 17, 93, 97, 115 and 146. Tactical Awareness compares extra activation opportunities without treating Impetuous Tokens as Orders. Preserve optional activation once in the Impetuous Phase, removal of unused Token, normal Order Expenditure Sequence, listed Skill combinations, movement priorities and exceptions, Prone and Marker restrictions, and skipped Impetuous Phase in Retreat. Frenzy grants this Skill and Limited Cover; it is not an alternative activation mechanic. Do not infer universal Cover denial from Impetuous alone."
+    },
+    "semantic:training:irregular": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "40020ece70f1cb5bc30ed13bdb3ef592cc514fcbc56f709885e4bff1ed897118",
+      "reason": "Reviewed N5.3 file pages 11–12, 17–18, 99, 128 and 168. Training describes the ordinary source of an Irregular Order rather than a separate Order type. The Regular/Irregular Order comparison covers the material distinction; do not duplicate it at the Training classification layer. Preserve personal expenditure, access to eligible same-group Regular Orders, conversion without permanent Training change, Loss of Lieutenant and Isolation qualifications. No separate independent comparison."
+    },
+    "semantic:training:regular": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "1b909e71efaa5042d4da68f316a817f4d8d824257c08c6ac0e31a9c681830f92",
+      "reason": "Reviewed N5.3 file pages 11–12, 17–18, 99, 118 and 168. Training describes the ordinary source of a Regular Order, not a separate resource. The Regular/Irregular Order comparison covers the material distinction; do not duplicate it at the Training classification layer. Preserve eligible on-table non-Null contribution, temporary Training changes and exceptions including Inspiring Leadership and Warhorse, and distinguish Training from Impetuous. No separate independent comparison."
+    },
     "semantic:skill:chain-of-command": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "60753169c44e7e1022e36e63ac9eafb3ac9292b64343bc70281366704a552931",
@@ -1086,8 +1176,8 @@
     },
     "semantic:skill:tactical-awareness": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "43513840088693b31cb245615ef0b839373f01eb6227f72bfd6e5b7115ebce3f",
-      "reason": "Reviewed N5.3 file pages 11, 17, 99, 104 and 115. Lieutenant and NCO distinguish special command Order generation and conversion of existing Special Lieutenant Orders from an additional Tactical Order. Preserve Training Order in addition, on-table Model/Marker Order Count timing, explicit later arrival during Orders Phase, personal expenditure and Team Leader Fireteam activation. Distinguish from Impetuous Phase activation without Order expenditure and ordinary Training-based contribution; retain the Lieutenant Order SRC-031 qualification."
+      "fingerprint": "1ffe54570fc1a4fc1bc2cc05518f54c3d93aeaa97469bdacef984023f970ad59",
+      "reason": "Reviewed N5.3 file pages 11, 17, 97, 99, 104 and 115. Lieutenant and NCO distinguish special command Order generation and conversion of existing Special Lieutenant Orders from an additional Tactical Order. Impetuous distinguishes an optional free phase-specific activation with restricted Skills and movement from a personal Order. Preserve Training Order in addition, on-table Model/Marker Order Count timing, explicit later arrival during Orders Phase, personal expenditure and Team Leader Fireteam activation. Retain the Lieutenant Order SRC-031 qualification."
     },
     "semantic:state:disconnected": {
       "status": "reviewed-with-comparisons",
@@ -1506,6 +1596,104 @@
     }
   },
   "pairReviews": {
+    "semantic:rule:command-tokens|semantic:rule:order-pool": {
+      "status": "accepted",
+      "fingerprint": "ce0eb86280e441760ca672c88e5769fe182b95021a68e9b898ffd65c97881294",
+      "reason": "Distinct complementary resources, not interchangeable activation payments.",
+      "description": "The Order Pool is a Combat Group's supply of Regular Orders, recalculated each Active Turn and spent on eligible Trooper activations. Command Tokens are a limited game-wide player resource, spent on specified Strategic, Executive or Operational effects. A normal Coordinated Order requires both a Command Token and a Regular Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            12,
+            128,
+            129
+          ],
+          "section": "Order Pool; Command Tokens; Coordinated Orders"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:irregular-order|semantic:rule:regular-order": {
+      "status": "accepted",
+      "fingerprint": "e07386c02ea4fe1977390fd7e87bc24391b1e27036305d38b8ddb9e22db366b4",
+      "reason": "Compare Training-based contribution and expenditure, retaining the specific conversion exception.",
+      "description": "A Regular Order enters its Combat Group's Order Pool for any eligible Trooper in that group to spend. An Irregular Order remains with the Trooper that generates it, who may also spend available Regular Orders. A Command Token can convert an eligible Irregular Order into a Regular Order for that Turn, but cannot convert an Isolated Trooper's Irregular Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            12,
+            128,
+            168
+          ],
+          "section": "Types of Orders; Order Pool; Operational Use; Isolated State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:irregular-order|semantic:rule:tactical-order": {
+      "status": "accepted",
+      "fingerprint": "881858c80adb1566f224f33c5a3bc44fb9236392d60669c8f08100dbffc3144a",
+      "reason": "Compare personal Training Order and additional or converted Tactical Order; do not imply interchangeable conversion rules.",
+      "description": "Both remain outside the Regular Order Pool for personal use. An Irregular Order comes from Irregular Training and can normally be converted into a pooled Regular Order using a Command Token. A Tactical Order instead comes from a specific effect such as Tactical Awareness or NCO and may be used for applicable advanced rules, including Fireteam activation by its Team Leader.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            17,
+            104,
+            115,
+            128,
+            168
+          ],
+          "section": "Types of Orders; Order Count; NCO; Tactical Awareness; Operational Use; Isolated"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:special-lieutenant-order|semantic:rule:tactical-order": {
+      "status": "accepted",
+      "fingerprint": "bccd551de776f713d247b6f9bb31ea78c13ac268c03ffc4b62556d413f226277",
+      "reason": "Compare distinct personal Order types and specified reallocation routes; preserve SRC-031.",
+      "description": "Both are kept outside the Regular Order Pool by default. A Special Lieutenant Order is normally reserved for the Lieutenant, with specific rules permitting other uses or conversion. A Tactical Order is personal to its holder and may activate a Fireteam when that holder is its Team Leader. NCO converts existing Special Lieutenant Orders into Tactical Orders; Tactical Awareness generates its own additional Tactical Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            99,
+            104,
+            113,
+            115
+          ],
+          "section": "Types of Orders; Lieutenant; NCO; Strategos; Tactical Awareness"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:impetuous|semantic:skill:tactical-awareness": {
+      "status": "accepted",
+      "fingerprint": "559c63d5db2dc4f50c11b6e280827771e3fec17f09458dab2967fb7fd8493945",
+      "reason": "Compare additional activation opportunities, not identical Order types.",
+      "description": "Both can give their bearer an extra activation opportunity. Impetuous permits one optional activation without spending an Order during the Impetuous Phase, following the normal Order Expenditure Sequence but with restricted Skill combinations and movement. Tactical Awareness instead grants a personal Tactical Order for use during the Orders Phase, including Fireteam activation as Team Leader.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            17,
+            97,
+            115
+          ],
+          "section": "Types of Orders; Game Sequence; Impetuous; Tactical Awareness"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:skill:inspiring-leadership|semantic:skill:strategos": {
       "status": "accepted",
       "fingerprint": "68c37f72e73f5dac363e97046f70516c4bd938aa2fd6e11849ea4a2a3440ae0f",
