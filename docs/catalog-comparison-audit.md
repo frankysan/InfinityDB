@@ -519,6 +519,30 @@ Report: `local/research/catalog-comparisons/systematic-04-final.json`
 No missing endpoints, stale decisions or orphan reviews. Next review
 detection mechanisms and countermeasures.
 
+### Systematic checkpoint 05: detection and countermeasures
+
+Accepted 360º Visor/Sixth Sense (continuous LoF versus attack-directed
+reaction), Biometric Visor/Combat Instinct (conditional versus broader
+Surprise Attack protection), and Multispectral Visor/Sensor (LoF-dependent
+detection improvements versus area revelation). Rejected Multispectral
+Visor/Mimetism as direct mechanical opposition rather than functional
+alternatives. Preserve the existing Albedo/Mimetism, Visor, Discover/Sensor
+and Combat Instinct/Sixth Sense comparisons.
+
+Completed semantic item reviews for 360º Visor, Albedo, Biometric Visor,
+Multispectral Visor, Combat Instinct, Discover, Mimetism, Sensor and Sixth
+Sense. Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook
+file pages 77, 88, 102, 111–112, 119–120 and 125; curated definitions and
+previously reviewed deception State evidence. Retain the MSV3 Active-Turn
+targeting versus revelation distinction, the conditional Sixth Sense/MSV1
+FAQ exception and variant-specific scope.
+
+Report: `local/research/catalog-comparisons/systematic-05-verified.json`
+(summary lines 48116–48146): 125 candidates, 119 accepted, six rejected;
+28 of 453 semantic entries reviewed, 1,671 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Mapped catalog
+entries remain pending. Next review the movement group.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

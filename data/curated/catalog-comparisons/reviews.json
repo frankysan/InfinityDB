@@ -847,9 +847,82 @@
         "semantic:state:holomask",
         "semantic:state:impersonation-2"
       ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:equipment:360o-visor",
+        "semantic:skill:sixth-sense"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:equipment:multispectral-visor",
+        "semantic:skill:sensor"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:equipment:biometric-visor",
+        "semantic:skill:combat-instinct"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:equipment:multispectral-visor",
+        "semantic:skill:mimetism"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:360o-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c94c7941c32cf40a8e89e025695ba0d03d9b4fed51bfada5dcd952a5c8674e9d",
+      "reason": "Reviewed N5.3 file pages 111–112 and 119, plus curated LoF and related detection definitions. Sixth Sense is the substantive facing-coverage comparison: ordinary full-circle LoF versus LoF for attackers only. Combat Instinct negates Stealth without granting a LoF arc; other Visors address visibility penalties or specific concealment States. Marker and movement-specific LoF arcs are distinct contexts."
+    },
+    "semantic:equipment:albedo": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d5067a4c67c55c37a7cecbff9624b9c5405e7be82ed7fcb93a19f45753cad1df",
+      "reason": "Reviewed N5.3 file pages 102, 119 and 125 and curated attacker-eligibility and variant definitions. Mimetism is the corresponding defensive negative MOD comparison, with different attacker scope. Multispectral Visor and Marksmanship are affected enemy abilities, not defensive alternatives. Preserve listed -3/-6 values, LoF-requiring BS Attack and Discover scope, and CC exclusion; do not import historical Albedo State behavior."
+    },
+    "semantic:equipment:biometric-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8991e88d4edef4d40577fe2c32701a76a11447fb65760eb9d5d0ca6fb5742e24",
+      "reason": "Reviewed N5.3 file pages 77, 88, 111–112, 120, 125 and prior Impersonation State evidence. Multispectral Visor and Combat Instinct distinguish the equipment's selective detection and Surprise Attack protection from broader MOD reduction and Surprise Attack immunity. Sensor concerns Camouflage and Hidden Deployment rather than IMP-1; grouped detection presentation can express that distinction without another redundant pair. Preserve direct IMP-1 revelation and conditional LoF/CC Surprise Attack protection."
+    },
+    "semantic:equipment:multispectral-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f3c4cc7f2f1c3700da1458bc4307014772d43510d45c8ceff7d8630ae27e82ca",
+      "reason": "Reviewed N5.3 file pages 77, 102, 111–112, 119–120 and 125, curated level definitions and the FAQ Sixth Sense/MSV1 ruling. Biometric Visor and Sensor are meaningful detection contrasts; Mimetism and Albedo are mechanical opposition, and Marksmanship addresses Cover rather than concealment or visibility. Preserve level-specific MODs, MSV3 Active-Turn targeting versus revelation, ordinary cancellation, and conditional Sixth Sense/MSV1 interaction. Surprise Attack distinctions belong to the same grouped presentation."
+    },
+    "semantic:skill:combat-instinct": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dd37e7edb0d9d985bde706dee665e706606b95d3f986c25d927fb66a7f702f65",
+      "reason": "Reviewed N5.3 file pages 88, 111–112, 119–120 and 125 and curated ARO eligibility distinctions. Sixth Sense and Biometric Visor cover Stealth suppression and broader versus conditional Surprise Attack protection; MSV3 also has conditional protection, already represented through the Visor comparison. 360º Visor provides ordinary facing coverage rather than negating Stealth. Preserve normal reaction requirements and do not infer general MOD immunity or LoF."
+    },
+    "semantic:skill:discover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b760b10d785474ac50ffe6eefa55b586bc532e26e3502cdf24e8e87091381ebf",
+      "reason": "Reviewed N5.3 file pages 77, 111, 120, 125 and prior deception State review. Sensor is the primary alternative detection declaration; Visors improve Discover or permit specific targeting rather than supplying a generic independent detection Skill. Intuitive Attack and MSV3 targeting can bypass a prior Discover in their respective scopes but are attack permissions, not general revelation procedures. Preserve ordinary MODs, repeated-attempt restrictions, target State outcomes and Discover + Attack conditions."
+    },
+    "semantic:skill:mimetism": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8f2c8019ce37851caa266f2d0eb88ea68c1b7f842caca8a2473b2a045229e744",
+      "reason": "Reviewed N5.3 file pages 87, 102, 111, 119 and 125. Camouflage and Albedo distinguish protected Markers and selective enemy penalties from general defensive MODs. Multispectral Visor is a direct mechanical counter, not an alternative; Sensor bypasses the MOD for its area declaration. Other defensive equipment that alters Saving Rolls, Cover or Attack-specific penalties will be reviewed within the corresponding defense group rather than inferred equivalent. Preserve -3/-6 variant and CC exclusion."
+    },
+    "semantic:skill:sensor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bc93402d62bcb39308afe668d7837f30a73b0f61b4c5b4d42f32bcc4583c3c9e",
+      "reason": "Reviewed N5.3 file pages 77, 111, 120, 125 and prior Hidden Deployment and Camouflaged State evidence. Discover and Multispectral Visor distinguish targeted revelation and LoF-dependent equipment from area detection. Biometric Visor addresses a different protected Marker family; Intuitive Attack is an attack procedure, not area revelation. Preserve WIP+6, ZoC, no target/LoF requirement, automatic Discover bonus and prevention of enemy Camouflage re-entry."
+    },
+    "semantic:skill:sixth-sense": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ba0608262bab5da01081d557fb1bcaccbaa658b98531ef5e95f3fbd5e6af21b4",
+      "reason": "Reviewed N5.3 file pages 88, 111–112, 119 and 125 and FAQ Sixth Sense/MSV1 ruling. Combat Instinct and 360º Visor cover Stealth suppression and facing/response distinctions. Multispectral Visor has a distinct visibility effect and explicit combination ruling rather than general equivalent reaction permission. Preserve attack-directed LoF, Engaged exception, conditional zero-visibility reaction and specified Dodge/Reset penalties; ordinary ARO requirements still govern non-attack movement."
+    },
     "semantic:state:camouflaged": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2c5fa12b9162d389dbdf32f11910c20ddfb168459b896a5ca21c077bc7227efa",
@@ -947,6 +1020,75 @@
     }
   },
   "pairReviews": {
+    "semantic:equipment:360o-visor|semantic:skill:sixth-sense": {
+      "status": "accepted",
+      "fingerprint": "c0dbcea493a1384b68185e5e124f74a0c593e8aa783cf49f8cad7201cecff514",
+      "reason": "Compare continuous facing coverage with attack-specific outside-LoF reaction; neither removes every other requirement. Preserve Engaged and visibility conditions.",
+      "description": "Both extend the directions from which a Trooper can respond to threats. A 360º Visor provides a continuous 360° LoF arc. Sixth Sense instead provides a 360° arc specifically for enemies directing Attacks at the user, and grants additional reaction and MOD exceptions; it does not provide unrestricted rear LoF.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            111,
+            112,
+            119
+          ],
+          "section": "Sixth Sense; 360° Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:biometric-visor|semantic:skill:combat-instinct": {
+      "status": "accepted",
+      "fingerprint": "19e0b2ae336daa9fa46da00c9c937a50095680f0d304e081046d4f2704f97b46",
+      "reason": "Distinct breadth of Surprise Attack protection with independently useful secondary benefits. Do not equate conditional equipment protection with unrestricted cancellation of all Attack MODs.",
+      "description": "Both counter Surprise Attack MODs. Combat Instinct ignores those MODs from attackers and makes enemy Stealth ineffective. Biometric Visor instead ignores qualifying Surprise Attacks from Impersonation or Holoecho and improves Discover against Impersonation-1, revealing the Model directly on success.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88,
+            120
+          ],
+          "section": "Combat Instinct; Biometric Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:multispectral-visor|semantic:skill:sensor": {
+      "status": "accepted",
+      "fingerprint": "efa22067cc5830edb67d31b116588859f5b6d4b0657973bfeedb7529e67a928c",
+      "reason": "Sensor and MSV have substantially different detection scope and procedures; MSV3-only effects must not propagate to lower levels.",
+      "description": "Both help detect Camouflaged targets. Sensor can reveal Camouflaged and Hidden Deployment enemies throughout the user's Zone of Control with one WIP+6 Roll without LoF, and improves ordinary Discover against Camouflage Markers. Multispectral Visor instead reduces Mimetism and Visibility Zone penalties according to its Level; Level 3 automatically succeeds at Discover against Camouflaged targets in LoF and permits its own Active-Turn BS Attacks against those Markers without prior Discover.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            77,
+            111,
+            125
+          ],
+          "section": "Discover; Sensor; Multispectral Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:multispectral-visor|semantic:skill:mimetism": {
+      "status": "rejected",
+      "fingerprint": "f86b705f76768bad18852fc740442544fba641f3bc287836c50a1e9cf5a8303f",
+      "reason": "These are opposed effects rather than comparable alternatives: Mimetism imposes eligible MODs and Multispectral Visor reduces them according to level. Existing mechanical countermeasure relations and level definitions provide the appropriate explanation; the Level 3 Marker attack exception is retained separately.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            102,
+            125
+          ],
+          "section": "Mimetism; Multispectral Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:state:camouflaged|semantic:state:holoecho": {
       "status": "accepted",
       "fingerprint": "03065da2fb5cdb8680d294ce79fa88ea4b58316982c9d944cf0662f91cb66d44",
