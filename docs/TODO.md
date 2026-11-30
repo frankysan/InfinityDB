@@ -47,6 +47,19 @@ Use these links to jump directly to a workstream:
     suggestions, then retire the bounded audit after transferring lasting
     contracts to their canonical owners.
 
+- [ ] **Web frontend:** Audit mobile editable controls for unintended focus zoom
+  and keyboard-induced clipping. The shared 16px floor and representative
+  control regression are implemented and pass Chromium. Live-search journeys
+  at desktop and reduced mobile viewport sizes pass Chromium, Firefox, WebKit
+  and Edge (18/18 each). The initial Edge scenario loading timeout did not
+  recur on an unchanged rerun; its underlying cause remains undetermined.
+  The maintainer confirmed the original iOS live-search issue is fixed on
+  2026-11-30; device version and measured viewport scale were not recorded.
+  - [ ] **Optional follow-up (non-blocking for v1.3.1):** Verify iPadOS
+    Safari and Android Chrome/Firefox with the
+    native keyboard, recording viewport scale and visibility before and after
+    focus, selection and navigation; desktop emulation is supplementary only.
+
 ### External source clarifications
 
 **Project domain:** Data processing

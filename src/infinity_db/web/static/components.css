@@ -4172,6 +4172,15 @@ html[data-distance-unit="in"] .unit-extended-statline {
   resize: vertical;
 }
 
+/* Editable controls need legible text before focus on mobile browsers. */
+@media (max-width: 700px), (any-pointer: coarse) {
+  :is(input:not([type]), input[type="text"], input[type="search"],
+      input[type="number"], input[type="email"], input[type="url"],
+      input[type="tel"], input[type="password"], select, textarea) {
+    font-size: max(16px, var(--font-size-base));
+  }
+}
+
 .feedback-context {
   overflow-wrap: anywhere;
 }

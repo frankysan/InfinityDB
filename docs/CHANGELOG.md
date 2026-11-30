@@ -19,6 +19,7 @@ are not retroactively relabeled.
   Fireteam rules searchable, with links to their relevant reference or Unit filters.
 - Added official Template dimensions, measured Teardrop widths and estimated geometry to General Rules.
   Circular Template dimensions are shared with scenario descriptions and maps.
+- Improved mobile search and form readability to reduce unintended focus zoom.
 
 ### Added
 
@@ -35,6 +36,12 @@ are not retroactively relabeled.
 - **Data processing + Web backend + Web frontend:** Unified Circular Template
   dimensions in General Rules, scenario text and map footprints; scenario labels
   use the official physical size rather than the gameplay distance conversion.
+
+### Fixed
+
+- **Web frontend:** Keep editable text fields, dropdowns and textareas at least
+  16 CSS pixels on narrow and touch layouts to reduce unintended focus zoom
+  without restricting manual zoom.
 
 ## [1.3.0] - 2026-11-28
 

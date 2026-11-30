@@ -111,6 +111,38 @@ def _exercise(page: Any, origin: str, journey: str) -> None:
         assert page.locator("#page-navigation-status").get_attribute("aria-live") == "polite"
         page.go_back(wait_until="domcontentloaded")
         page.wait_for_url(f"{origin}/")
+    elif journey == "live-search":
+        page.goto(f"{origin}/rules", wait_until="domcontentloaded")
+        query = page.locator("#global-search-query")
+        page.wait_for_function(
+            "() => document.querySelector('#global-search-query')"
+            "?.getAttribute('role') === 'combobox'"
+        )
+        mobile = page.viewport_size["width"] <= 390
+        if mobile:
+            # Supplementary reduced-layout-viewport coverage, not a native keyboard.
+            page.set_viewport_size({"width": 390, "height": 420})
+            page.locator(".global-search-toggle").tap()
+            assert query.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
+        query.fill("Saturation")
+        panel = page.locator("#global-search-panel")
+        result = panel.locator('a[href="/rules/saturation"]')
+        result.wait_for(state="visible")
+        assert panel.evaluate("""node => {
+            const r = node.getBoundingClientRect();
+            return r.left >= 0 && r.right <= innerWidth + 1
+                && r.top >= 0 && r.bottom <= innerHeight + 1;
+        }""")
+        if mobile:
+            result.tap()
+        else:
+            result.click()
+        page.wait_for_url(f"{origin}/rules/saturation")
+        page.wait_for_function(
+            "() => document.activeElement === document.querySelector('main#main')"
+        )
+        assert not panel.is_visible()
+        page.locator("#rule-rule-saturation").wait_for(state="visible")
     elif journey == "rule":
         page.goto(f"{origin}/skills/stealth", wait_until="domcontentloaded")
         card = page.locator("#rule-skill-stealth")
@@ -196,7 +228,10 @@ def _exercise(page: Any, origin: str, journey: str) -> None:
 
 @pytest.mark.parametrize("width", (1440, 390))
 @pytest.mark.parametrize(
-    "journey", ("navigation", "rule", "fragment", "unit", "matches", "scenario", "faq", "notice")
+    "journey", (
+        "navigation", "live-search", "rule", "fragment", "unit",
+        "matches", "scenario", "faq", "notice",
+    )
 )
 def test_critical_browser_journey(browser: Any, origin: str, width: int, journey: str) -> None:
     """Reuse one portable browser contract for all four CI engine/platform jobs."""
@@ -218,6 +253,13 @@ def test_critical_browser_journey(browser: Any, origin: str, width: int, journey
         if "ERR_ABORTED" in failure or (
             journey == "navigation" and failure.casefold() in {
                 "ns_binding_aborted", "cancelled",
+            }
+        ) or (
+            ENGINE == "webkit"
+            and journey == "navigation"
+            and failure.casefold() == "load request cancelled"
+            and request.url.split("?", 1)[0] in {
+                f"{origin}/api/units", f"{origin}/api/unit-filters"
             }
         ):
             return

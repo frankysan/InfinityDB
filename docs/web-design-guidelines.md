@@ -562,6 +562,15 @@ navigation destinations in new disclosures simply to reduce empty space.
 
 Breakpoints should correspond to layout failure or content need rather than arbitrary device categories.
 
+On narrow layouts and devices with a coarse pointer, text-entry inputs,
+selects and textareas must use at least 16 CSS pixels for text, respecting
+larger user font preferences and excluding switches and sliders,
+to reduce unintended mobile focus zoom. WebKit on iOS is the observed case;
+[Gecko](https://bugzilla.mozilla.org/show_bug.cgi?id=1738696) and
+[Blink](https://chromium.googlesource.com/chromium/src/+/372f342fd9876263d0e04d5376a4b0c578e579f5/third_party/blink/renderer/core/exported/web_view_impl.cc)
+also implement conditional focus zoom. The 16px floor is not a universal
+guarantee against their different heuristics. Preserve native user-controlled viewport zoom.
+
 ### Treat accessibility as part of the component contract
 
 Reusable structures must remain usable with keyboard navigation, visible focus, screen readers, user font scaling, reduced motion where relevant, and non-color-only meaning. A component is not complete if its intended interaction depends on a mouse, a specific viewport width, or a specific color perception.

@@ -38,9 +38,11 @@ def chrome(pooled_chromium_browser: Any) -> Iterator[Any]:
             browser.close()
 
 
-@pytest.mark.parametrize("width", (1440, 768, 390, 320))
-def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
-    page = chrome.new_page(viewport={"width": width, "height": 900})
+@pytest.mark.parametrize(
+    ("width", "has_touch"), ((1440, False), (768, False), (768, True), (390, True), (320, True))
+)
+def test_live_search_navigation(app: Any, chrome: Any, width: int, has_touch: bool) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900}, has_touch=has_touch)
     route_browser_page(page, app, ORIGIN)
     errors: list[str] = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -50,6 +52,9 @@ def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
         if toggle.is_visible():
             toggle.click()
         query = page.locator("#global-search-query")
+        if width <= 700 or has_touch:
+            # iOS Safari auto-zooms focused text inputs below 16 CSS pixels.
+            assert query.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
         panel = page.locator("#global-search-panel")
         options = panel.get_by_role("option")
         query.fill("m")
@@ -98,6 +103,33 @@ def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
         page.wait_for_url(lambda url: url.startswith(f"{ORIGIN}/search?s=v1.s."))
         assert page.locator("#search-query").input_value() == "Dragões"
         assert not errors
+    finally:
+        page.close()
+
+
+def test_mobile_editable_control_font_floor(app: Any, chrome: Any) -> None:
+    page = chrome.new_page(viewport={"width": 390, "height": 844}, has_touch=True)
+    route_browser_page(page, app, ORIGIN)
+    try:
+        for path, selector in (
+            ("/search", "#search-query"),
+            ("/glossary", "#glossary-search"),
+            ("/equipment", "#catalog-search"),
+            ("/orders-aros", "#matrix-search"),
+            ("/units", ".unit-multi-toolbar input"),
+            ("/fireteams", "#fireteam-army"),
+        ):
+            page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
+            control = page.locator(selector).first
+            control.wait_for(state="attached")
+            assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
+        page.goto(f"{ORIGIN}/rules", wait_until="domcontentloaded")
+        page.locator(".page-footer-notice .feedback-open").click()
+        for selector in ("#feedback-category", "#feedback-message"):
+            control = page.locator(selector)
+            control.wait_for(state="visible")
+            assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
+        page.locator("#feedback-close").click()
     finally:
         page.close()
 
@@ -159,6 +191,7 @@ def test_live_full_search_results(app: Any, chrome: Any) -> None:
     try:
         page.goto(f"{ORIGIN}/search")
         query = page.locator("#search-query")
+        assert query.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
         query.fill("Mimetism")
         query.fill("Saturation")
         result = page.locator('#search-list a[href="/rules/saturation"]')
