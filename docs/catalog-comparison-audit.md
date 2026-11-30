@@ -762,6 +762,34 @@ rejected; 98 of 453 semantic and six of 37 supporting entries reviewed,
 or orphan reviews. Next review coordinated activation, Combat Groups,
 Fireteams and Peripherals.
 
+### Systematic checkpoint 14 — Coordinated activation and leadership
+
+Completed Combat Group, Coordinated Orders, Fireteam General, FT Master,
+G: Jumper, Number 2 and Peripheral. Refreshed Chain of Command and Inspiring
+Leadership. Accepted five comparisons: Coordinated Orders/Fireteams,
+Fireteams/Peripheral, G: Jumper/Peripheral, FT Master/Inspiring Leadership
+and Chain of Command/Number 2. Combat Group is a resource ownership and
+list allocation boundary, not a simultaneous activation method.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 10–12, 87, 93, 99, 105–108, 128–136 and applicable FAQ answers.
+Preserve separate activation, target and Burst rules, group accounting,
+Fireteam creation versus continuing integrity, succession timing,
+Coherency bonuses and explicit subtype exceptions.
+
+Source reconciliation required before publication: the Coordinated Orders
+record's general Controller prohibition omits the Ancillary Controller
+exception explicitly stated on rulebook file page 107 and already curated
+under Peripheral and Fireteam General. This checkpoint records the finding
+without changing the rules corpus or publication databases.
+
+Report: `local/research/catalog-comparisons/systematic-14-verified.json`
+(summary lines 49166–49199): 158 candidates, 147 accepted, eleven
+rejected; 105 of 453 semantic and six of 37 supporting entries reviewed,
+1,588 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Next review the five Peripheral types, Cyberplug,
+Fireteam types and Levels, and related supporting terms.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

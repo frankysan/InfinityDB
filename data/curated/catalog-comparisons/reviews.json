@@ -1071,9 +1071,79 @@
         "semantic:rule:command-tokens",
         "semantic:rule:order-pool"
       ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:coordinated-orders",
+        "semantic:rule:fireteam-general"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:fireteam-general",
+        "semantic:skill:peripheral"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:skill:g-jumper",
+        "semantic:skill:peripheral"
+      ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:skill:ft-master",
+        "semantic:skill:inspiring-leadership"
+      ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:skill:chain-of-command",
+        "semantic:skill:number-2"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:combat-group": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "33c88c259cdadd53fdb4f20338b953b0ff5cfad53f347738e2fd86523bb056a5",
+      "reason": "Reviewed N5.3 file pages 10–12, 93, 106, 128 and 133 and curated English/Spanish scope notes. A Combat Group is a list allocation and boundary for pooled Orders, not a simultaneous activation method or a Fireteam. Preserve ten Order-contributing/spending Troopers maximum, distinct Army List capacity, Controller and Peripheral and G: Jumper accounting, group identity as Open Information, separate pools and permitted group transfers including associated Models. No independent comparison; relationships are containment or resource ownership."
+    },
+    "semantic:rule:coordinated-orders": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "37d292582e196b6279fdc0feda47180704595ef1007aa5c7452fc13ee2db0784",
+      "reason": "Reviewed N5.3 file pages 99, 107, 128–135 and FAQ v0.1 Command Module and Stealth answers. Fireteams are the principal simultaneous activation contrast. Preserve normal one Command Token plus shared Regular Order, up to four same-group same-Training participants, same Skill sequence and required common target, Targetless/Deployable exceptions, Spearhead half Burst rounded up versus others B1, CC exception, +1 SD unchanged, individual reactive target selection, Idle for unmet Requirements, off-table participants lose own Order, recovery success handling and Fireteam membership prohibition. Inspiring Leadership provides a specific expenditure exception. The Ancillary Controller exception on p.107 applies while the Peripheral is undeployed, Disconnected or Null; the curated Coordinated Orders entry currently states the general Controller prohibition without that qualification. Record for source reconciliation; do not extend to other Peripheral types."
+    },
+    "semantic:rule:fireteam-general": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fc0aef67453bf31d8ede7b2a965de1d077cba536e78b7a8b956dd3cca9119889",
+      "reason": "Reviewed N5.3 file pages 93, 105–107 and 132–136, with FAQ v0.1 Fireteams and simultaneous activation answers. Coordinated Orders and Peripherals compare different multi-Trooper/Model activation arrangements. Preserve chart priority, same Combat Group, Coherency with Leader, formation versus continuing type, minimum two surviving members, cancellation versus individual departure and rejoin timing, full Leader Burst with bonuses versus other members' Movement/Reset and Idle, ARO majority among reacting members, separate ARO rolls and CC exception, Tactical Order activation via NCO/Tactical Awareness, Number 2 replacement, FT Master bracketed cancellation and conditional Ancillary Controller exception. Fireteam types, Levels and other supporting terms remain separate subsequent review entries."
+    },
+    "semantic:skill:ft-master": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bead9be4980f8c98f0908a62a84d5d60c79036aea5301f73144804b558156015",
+      "reason": "Reviewed N5.3 file pages 93, 99, 133–135 and FAQ v0.1 Fireteam minimum requirements answer. Inspiring Leadership is the direct comparison for Regular Training and Coherency bonuses; preserve FT Master membership and Order Count timing, no Loss of Lieutenant immunity, non-cumulative +2 inch bonus requiring every member's listed Regular Training, and bracketed Unit-specific cancellation if the Master leaves. No implication that generic composition minima remain mandatory after creation."
+    },
+    "semantic:skill:g-jumper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4e343f16d17311c47d6eb004578c58036bb0eea980c3fc04a3b2db0a905ff87f",
+      "reason": "Reviewed N5.3 file pages 10, 93, 106–107 and existing curated wiki support. Peripheral is the primary multi-Model representation comparison. Preserve two or three eligible Proxies, one Trooper and one generated Order, chosen Active Proxy at Order declaration, only one normally active in ARO and other reacting Proxies limited to Dodge/Reset, end-of-Order transfer after Isolation/Null, ineligible Proxy restrictions, casualty when all Proxies are unavailable, and all Proxies moving together between groups. Do not equate selecting a Proxy with breaking Marker/Hidden Deployment or with Controller/Peripheral synchronized activation."
+    },
+    "semantic:skill:number-2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "710357571ce9ac21f6b6b725d6703f770c9c5a4775e86f24fe7c1ba068db2963",
+      "reason": "Reviewed N5.3 file pages 87, 99, 105 and 134. Chain of Command is the analogous army succession mechanism. Preserve membership, Leader entering Isolated or Null State, optional immediate succession, continued Leadership even after former Leader recovers, and restriction to the stated trigger rather than every Fireteam cancellation or departure. Number 2 neither transfers Lieutenant status nor grants immunity to Loss of Lieutenant."
+    },
+    "semantic:skill:peripheral": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "75222f3f825767546dacd908fb3575df1c640fac960e3602b94f44e28f0c4ce4",
+      "reason": "Reviewed N5.3 file pages 10–12, 93, 106–108, 129 and 132–135 and FAQ v0.1 active declaration answer. Fireteams and G: Jumper compare linked activation and single-Trooper multi-Model accounting respectively. Preserve common Controller/Peripheral activation and target choice, Idle on unmet Requirements including restricted Controller, separate AROs with usual shared Skill, one target per reacting enemy, group transfer, deployment timing, Disconnected triggers, Impetuous and Hacking effect propagation, costed individual Victory Points and Null persistence. Do not generalize Coherency, independent activation, targeting or recovery across the five types. Ancillary's conditional Fireteam/Coordinated Order exception and Cyberplug Autonomous behavior are explicit subtype qualifications; subtype entries remain pending."
+    },
     "semantic:rule:command-token-strategic-use": {
       "status": "reviewed-no-comparison",
       "fingerprint": "3c9dc94566adfc685ce4761a68ae9cc5b66a3954a84ccb66153a3e446ced9390",
@@ -1131,8 +1201,8 @@
     },
     "semantic:skill:chain-of-command": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "60753169c44e7e1022e36e63ac9eafb3ac9292b64343bc70281366704a552931",
-      "reason": "Reviewed N5.3 file pages 16–18, 87, 99 and 103. Mnemonica is the meaningful command-continuity comparison: the Chain of Command user replaces an Isolated or Null Lieutenant during the Loss of Lieutenant check, without transferring additional Lieutenant abilities. Preserve deployed Model/Marker and non-Isolated/non-Null user requirements, no reversion when the former Lieutenant recovers, and Non Specialist profile qualification. Do not extend this trigger to every cause of Loss of Lieutenant or equate it with ordinary end-of-Turn appointment."
+      "fingerprint": "f3ee65368058764028f0aad6fa1e7e7866e61716de418c18e769da110740c10d",
+      "reason": "Reviewed N5.3 file pages 16–18, 87, 99 and 103. Mnemonica is the meaningful command-continuity comparison: the Chain of Command user replaces an Isolated or Null Lieutenant during the Loss of Lieutenant check, without transferring additional Lieutenant abilities. Preserve deployed Model/Marker and non-Isolated/non-Null user requirements, no reversion when the former Lieutenant recovers, and Non Specialist profile qualification. Do not extend this trigger to every cause of Loss of Lieutenant or equate it with ordinary end-of-Turn appointment. Also compared Number 2: it replaces a Fireteam Leader on the triggering Isolation/Null event, not an army Lieutenant at the Tactical Phase check (file pages 105 and 134)."
     },
     "semantic:skill:counterintelligence": {
       "status": "reviewed-no-comparison",
@@ -1141,8 +1211,8 @@
     },
     "semantic:skill:inspiring-leadership": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "add3f92e580440d13cd9e2d127b5d80910b4949ebe746fd1da571b81de109695",
-      "reason": "Reviewed N5.3 file pages 99, 113, 118, 128 and 146. Strategos is the principal Lieutenant-dependent Order-economy comparison. Preserve Coordinated Order including the user without extra Order or Command Token, on-table non-Null Lieutenant conditions, Regular Training for Order-providing Troopers, Courage exception for Religious Troop, army-wide Retreat immunity, and immediate applicability on appointment. The all-Regular Fireteam Coherency bonus separately requires Regular Training listed on each Unit Profile; preserve non-cumulative +2 inch bonus. Warhorse and Courage provide personal resilience, not equivalent army-wide command effects; retain SRC-028."
+      "fingerprint": "c7b87fb4c4eff16dbe57033081132853086856cac5d54923b811dd129fc82172",
+      "reason": "Reviewed N5.3 file pages 99, 113, 118, 128 and 146. Strategos is the principal Lieutenant-dependent Order-economy comparison. Preserve Coordinated Order including the user without extra Order or Command Token, on-table non-Null Lieutenant conditions, Regular Training for Order-providing Troopers, Courage exception for Religious Troop, army-wide Retreat immunity, and immediate applicability on appointment. The all-Regular Fireteam Coherency bonus separately requires Regular Training listed on each Unit Profile; preserve non-cumulative +2 inch bonus. Warhorse and Courage provide personal resilience, not equivalent army-wide command effects; retain SRC-028. Also compared FT Master (file page 93): similar Regular Training and listed-Regular Coherency benefits are restricted to its own Fireteam at Order Count; FT Master does not prevent Loss of Lieutenant."
     },
     "semantic:skill:lieutenant": {
       "status": "reviewed-with-comparisons",
@@ -1596,6 +1666,102 @@
     }
   },
   "pairReviews": {
+    "semantic:rule:coordinated-orders|semantic:rule:fireteam-general": {
+      "status": "accepted",
+      "fingerprint": "49bf306c510d46b7d7980ff9f2fe65b024911637db769761553686a90d0c22c0",
+      "reason": "Compare temporary coordinated activation with persistent chart-defined team membership; distinct expenditure, attack ownership and Burst.",
+      "description": "Both activate several Troopers with a single Order. A Coordinated Order normally also costs a Command Token and lets up to four eligible Troopers perform the same Skills together, with restricted Burst. A Fireteam is a persistent, chart-defined group whose Leader normally performs non-Movement, non-Reset Skills at full Burst with applicable bonuses. It also provides bonuses and shared declaration rules in the Reactive Turn.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            129,
+            130,
+            132,
+            133,
+            134,
+            135
+          ],
+          "section": "Coordinated Orders; Fireteams; Fireteam Order; Fireteam ARO"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:fireteam-general|semantic:skill:peripheral": {
+      "status": "accepted",
+      "fingerprint": "ff493c6bb29ea73d1f542dfcd9679025217703e0a50ee0ab5257f9638e61a8e2",
+      "reason": "Compare persistent linked activation systems, distinguishing membership and group capacity, attack ownership and explicit subtype exceptions.",
+      "description": "Both allow multiple Models to activate with one Order and limit each reacting enemy to one activated target. Fireteams link separate eligible Troopers under a changing Leader, use chart-defined membership and grant Fireteam bonuses. A Controller and its Peripherals count as one Trooper for list and Combat Group capacity and normally declare the same Skills with separate targets. Peripheral subtype rules determine exceptions, including when an Ancillary Controller may join a Fireteam.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107,
+            132,
+            133,
+            134,
+            135
+          ],
+          "section": "Peripheral; Fireteam creation, integrity and activation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:g-jumper|semantic:skill:peripheral": {
+      "status": "accepted",
+      "fingerprint": "4d6b56bbaf3f1c42322f059c786abf531834269244b12ea7af92d219f1d6144d",
+      "reason": "Compare multi-Model representation and shared list/Combat Group accounting, not equivalent activation mechanisms.",
+      "description": "Both can represent one Trooper for Combat Group accounting using several Models. G: Jumper uses two or three Proxies, generates one Order, and selects only one Active Proxy at a time; other eligible Proxies can react with Dodge or Reset. A Controller normally activates its Peripherals together with itself using the same Order, subject to the particular Peripheral type's activation and Coherency rules.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            93,
+            106,
+            107
+          ],
+          "section": "G: Jumper; Peripheral"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:ft-master|semantic:skill:inspiring-leadership": {
+      "status": "accepted",
+      "fingerprint": "fa12d8925662fc5bb13ea84977a5f94531f8d16830af04d3162b97fa488d450b",
+      "reason": "Compare Regular Training and Coherency effects at different scopes and timings; preserve the explicit Loss of Lieutenant distinction.",
+      "description": "Both can make Troopers Regular and grant a non-cumulative +2 inch Fireteam Coherency bonus when all members have Regular Training listed in their Unit Profiles. FT Master regularizes its own Fireteam at Order Count and does not prevent Loss of Lieutenant. Inspiring Leadership instead grants Regular Training and other army-wide benefits when its bearer is the on-table, non-Null Lieutenant, including Courage, Retreat immunity and a special Coordinated Order option.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            93,
+            99
+          ],
+          "section": "FT Master; Inspiring Leadership"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:chain-of-command|semantic:skill:number-2": {
+      "status": "accepted",
+      "fingerprint": "ec8f70ef82e6df0a5079a1c6c5a0e11b84fe4f4110946f5cc90a824aa64b72b2",
+      "reason": "Compare succession at army and Fireteam scopes; distinct trigger timing and transferred role.",
+      "description": "Both provide a successor when a leader becomes Isolated or enters a Null State. Chain of Command appoints an eligible user as the army's new Lieutenant at the Loss of Lieutenant check, without additional Lieutenant abilities. Number 2 allows a Fireteam member to replace its incapacitated Fireteam Leader during play, preserving the team rather than appointing an army Lieutenant.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            99,
+            105,
+            134
+          ],
+          "section": "Chain of Command; Lieutenant; Number 2; Fireteam Integrity"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:rule:command-tokens|semantic:rule:order-pool": {
       "status": "accepted",
       "fingerprint": "ce0eb86280e441760ca672c88e5769fe182b95021a68e9b898ffd65c97881294",
