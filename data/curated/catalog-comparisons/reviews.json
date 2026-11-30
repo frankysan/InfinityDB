@@ -1,0 +1,3284 @@
+{
+  "formatVersion": 1,
+  "candidates": [
+    {
+      "facet": "airborne-deployment",
+      "endpoints": [
+        "semantic:skill:combat-jump",
+        "semantic:skill:parachutist"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:dogged",
+        "semantic:skill:no-wound-incapacitation"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:doctor",
+        "semantic:skill:paramedic"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:doctor",
+        "semantic:skill:engineer"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:equipment:gizmokit",
+        "semantic:equipment:medikit"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:climb",
+        "semantic:skill:climbing-plus"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:jump",
+        "semantic:skill:super-jump"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:forward-deployment",
+        "semantic:skill:infiltration"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:skill:camouflage",
+        "semantic:skill:mimetism"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:equipment:holomask",
+        "semantic:equipment:holoprojector"
+      ]
+    },
+    {
+      "facet": "reactive-fire",
+      "endpoints": [
+        "semantic:skill:neurocinetics",
+        "semantic:skill:total-reaction"
+      ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:immobilized-a",
+        "semantic:state:immobilized-b"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:eclipse",
+        "semantic:ammunition:smoke"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:da",
+        "semantic:ammunition:exp"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:da",
+        "semantic:ammunition:t2"
+      ]
+    },
+    {
+      "facet": "templates",
+      "endpoints": [
+        "semantic:trait:direct-template",
+        "semantic:trait:impact-template"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:hacking-device",
+        "semantic:equipment:hacking-device-plus"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:deployable-repeater",
+        "semantic:equipment:fastpanda"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:carbonite",
+        "semantic:hacking-program:oblivion"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:skill:limited-cover",
+        "semantic:skill:no-cover"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:skill:nco",
+        "semantic:skill:tactical-awareness"
+      ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:skill:chain-of-command",
+        "semantic:skill:mnemonica"
+      ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:skill:courage",
+        "semantic:skill:religious-troop"
+      ]
+    },
+    {
+      "facet": "visibility",
+      "endpoints": [
+        "semantic:term:low-visibility-zone",
+        "semantic:term:poor-visibility-zone"
+      ]
+    },
+    {
+      "facet": "fireteams",
+      "endpoints": [
+        "semantic:term:duo",
+        "semantic:term:haris"
+      ]
+    },
+    {
+      "facet": "fireteams",
+      "endpoints": [
+        "semantic:term:core",
+        "semantic:term:haris"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:crazykoala",
+        "semantic:weapon:madtraps"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:cybermine",
+        "semantic:weapon:mines"
+      ]
+    },
+    {
+      "facet": "weapons",
+      "endpoints": [
+        "semantic:weapon:chain-colt",
+        "semantic:weapon:chain-rifle"
+      ]
+    },
+    {
+      "facet": "equipment",
+      "endpoints": [
+        "semantic:equipment:cube",
+        "semantic:equipment:cube-2"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:forward-deployment",
+        "semantic:skill:strategic-deployment"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:impersonation",
+        "semantic:skill:infiltration"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:camouflage",
+        "semantic:skill:hidden-deployment"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:equipment:holoprojector",
+        "semantic:skill:decoy"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:skill:camouflage",
+        "semantic:skill:impersonation"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:equipment:holomask",
+        "semantic:skill:decoy"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:skill:hidden-deployment",
+        "semantic:state:camouflaged"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:state:camouflaged",
+        "semantic:state:hidden-deployment"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:equipment:albedo",
+        "semantic:skill:mimetism"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:skill:discover",
+        "semantic:skill:sensor"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:equipment:biometric-visor",
+        "semantic:equipment:multispectral-visor"
+      ]
+    },
+    {
+      "facet": "detection",
+      "endpoints": [
+        "semantic:skill:combat-instinct",
+        "semantic:skill:sixth-sense"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:climb",
+        "semantic:skill:jump"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:climbing-plus",
+        "semantic:skill:super-jump"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:cautious-movement",
+        "semantic:skill:move"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:equipment:ai-motorcycle",
+        "semantic:equipment:motorcycle"
+      ]
+    },
+    {
+      "facet": "movement",
+      "endpoints": [
+        "semantic:skill:aerial",
+        "semantic:skill:super-jump"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:equipment:medikit",
+        "semantic:skill:doctor"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:equipment:gizmokit",
+        "semantic:skill:engineer"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:doctor",
+        "semantic:skill:regeneration"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:tech-recovery",
+        "semantic:skill:technorganic"
+      ]
+    },
+    {
+      "facet": "recovery",
+      "endpoints": [
+        "semantic:skill:protheion",
+        "semantic:skill:regeneration"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:no-wound-incapacitation",
+        "semantic:skill:remote-presence"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:dogged",
+        "semantic:skill:remote-presence"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:dogged",
+        "semantic:skill:shasvastii"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:explode",
+        "semantic:skill:exrah"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:deployable-cover",
+        "semantic:equipment:nanoscreen"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:nanoscreen",
+        "semantic:skill:sapper"
+      ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:skill:courage",
+        "semantic:skill:warhorse"
+      ]
+    },
+    {
+      "facet": "resolve",
+      "endpoints": [
+        "semantic:skill:religious-troop",
+        "semantic:skill:warhorse"
+      ]
+    },
+    {
+      "facet": "command",
+      "endpoints": [
+        "semantic:skill:nco",
+        "semantic:skill:strategos"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:skill:lieutenant",
+        "semantic:skill:tactical-awareness"
+      ]
+    },
+    {
+      "facet": "reactive-fire",
+      "endpoints": [
+        "semantic:hacking-program:enhanced-reaction",
+        "semantic:skill:total-reaction"
+      ]
+    },
+    {
+      "facet": "reactive-fire",
+      "endpoints": [
+        "semantic:skill:suppressive-fire",
+        "semantic:skill:total-reaction"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:intuitive-attack",
+        "semantic:skill:speculative-attack"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:bs-attack",
+        "semantic:skill:triangulated-fire"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:hacking-program:spotlight",
+        "semantic:skill:forward-observer"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:berserk",
+        "semantic:skill:guard"
+      ]
+    },
+    {
+      "facet": "attack-modifiers",
+      "endpoints": [
+        "semantic:skill:martial-arts",
+        "semantic:skill:natural-born-warrior"
+      ]
+    },
+    {
+      "facet": "attack-modifiers",
+      "endpoints": [
+        "semantic:equipment:x-visor",
+        "semantic:skill:marksmanship"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:hacking-device",
+        "semantic:equipment:killer-hacking-device"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:hacking-device-plus",
+        "semantic:equipment:killer-hacking-device"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:evo-hacking-device",
+        "semantic:equipment:hacking-device"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:deployable-repeater",
+        "semantic:equipment:repeater"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:deployable-repeater",
+        "semantic:weapon:pitcher"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:fastpanda",
+        "semantic:weapon:pitcher"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:oblivion",
+        "semantic:hacking-program:spotlight"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:carbonite",
+        "semantic:hacking-program:trinity"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:equipment:firewall",
+        "semantic:hacking-program:fairy-dust"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:cybermask",
+        "semantic:skill:impersonation"
+      ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:immobilized-b",
+        "semantic:state:isolated"
+      ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:disconnected",
+        "semantic:state:isolated"
+      ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:possessed",
+        "semantic:state:sepsitorized"
+      ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:stunned",
+        "semantic:state:targeted"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:holoecho",
+        "semantic:state:holomask"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:decoy",
+        "semantic:state:holoecho"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:impersonation-1",
+        "semantic:state:impersonation-2"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:camouflaged",
+        "semantic:state:impersonation-2"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:state:dead",
+        "semantic:state:unconscious"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:normal",
+        "semantic:ammunition:shock"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:ap",
+        "semantic:ammunition:da"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:em",
+        "semantic:ammunition:para"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:para",
+        "semantic:ammunition:stun"
+      ]
+    },
+    {
+      "facet": "ammunition",
+      "endpoints": [
+        "semantic:ammunition:exp",
+        "semantic:ammunition:t2"
+      ]
+    },
+    {
+      "facet": "templates",
+      "endpoints": [
+        "semantic:trait:indiscriminate",
+        "semantic:trait:targetless"
+      ]
+    },
+    {
+      "facet": "resources",
+      "endpoints": [
+        "semantic:equipment:baggage",
+        "semantic:skill:reload"
+      ]
+    },
+    {
+      "facet": "resources",
+      "endpoints": [
+        "semantic:trait:disposable-x",
+        "semantic:trait:non-reloadable"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:trait:boost",
+        "semantic:trait:perimeter"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:crazykoala",
+        "semantic:weapon:wildparrot"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:mines",
+        "semantic:weapon:wildparrot"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:chest-mine",
+        "semantic:weapon:mines"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:drop-bears",
+        "semantic:weapon:mine-dispenser"
+      ]
+    },
+    {
+      "facet": "weapons",
+      "endpoints": [
+        "semantic:weapon:chain-colt",
+        "semantic:weapon:nanopulser"
+      ]
+    },
+    {
+      "facet": "weapons",
+      "endpoints": [
+        "semantic:weapon:sepsitor",
+        "semantic:weapon:sepsitor-plus"
+      ]
+    },
+    {
+      "facet": "visibility",
+      "endpoints": [
+        "semantic:term:white-noise-zone",
+        "semantic:term:zero-visibility-zone"
+      ]
+    },
+    {
+      "facet": "visibility",
+      "endpoints": [
+        "semantic:term:poor-visibility-zone",
+        "semantic:term:zero-visibility-zone"
+      ]
+    },
+    {
+      "facet": "visibility",
+      "endpoints": [
+        "semantic:ammunition:smoke",
+        "semantic:hacking-program:white-noise"
+      ]
+    },
+    {
+      "facet": "fireteams",
+      "endpoints": [
+        "semantic:term:core",
+        "semantic:term:duo"
+      ]
+    },
+    {
+      "facet": "fireteams",
+      "endpoints": [
+        "semantic:term:core",
+        "semantic:term:fireteam-level"
+      ]
+    },
+    {
+      "facet": "equipment",
+      "endpoints": [
+        "semantic:equipment:ecm-hacker",
+        "semantic:equipment:firewall"
+      ]
+    },
+    {
+      "facet": "scenario",
+      "endpoints": [
+        "scoped:scenario:domination:skill:hack-consoles",
+        "semantic:skill:activate-disco-ball"
+      ]
+    },
+    {
+      "facet": "delayed-deployment",
+      "endpoints": [
+        "semantic:skill:combat-jump",
+        "semantic:skill:hidden-deployment"
+      ]
+    },
+    {
+      "facet": "delayed-deployment",
+      "endpoints": [
+        "semantic:skill:hidden-deployment",
+        "semantic:skill:parachutist"
+      ]
+    },
+    {
+      "facet": "airborne-deployment",
+      "endpoints": [
+        "semantic:hacking-program:controlled-jump",
+        "semantic:skill:combat-jump"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:infiltration",
+        "semantic:skill:strategic-deployment"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:forward-deployment",
+        "semantic:skill:impersonation"
+      ]
+    },
+    {
+      "facet": "deployment",
+      "endpoints": [
+        "semantic:skill:hidden-deployment",
+        "semantic:skill:infiltration"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:equipment:holomask",
+        "semantic:skill:impersonation"
+      ]
+    },
+    {
+      "facet": "concealment",
+      "endpoints": [
+        "semantic:equipment:holoprojector",
+        "semantic:skill:camouflage"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:camouflaged",
+        "semantic:state:holoecho"
+      ]
+    },
+    {
+      "facet": "deception",
+      "endpoints": [
+        "semantic:state:holomask",
+        "semantic:state:impersonation-2"
+      ]
+    }
+  ],
+  "itemReviews": {
+    "semantic:state:camouflaged": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2c5fa12b9162d389dbdf32f11910c20ddfb168459b896a5ca21c077bc7227efa",
+      "reason": "Reviewed representation, LoF, Attack eligibility, Discover, delayed ARO and cancellation against N5.3 file pages 157–159, 161–164, 166–167 and prior verified Skill evidence. Hidden Deployment, Holoecho and IMP-2 cover the principal State-level contrasts. IMP-1 is the stronger sequential Impersonation State; Decoy can use Camouflaged representations and HoloMask's targetability contrast is covered by the deception group. Preserve Weapon/Equipment Markers, Intuitive Attack and one-use activation qualifications."
+    },
+    "semantic:state:decoy": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2201fa37e75b135abcb971e823888ec615d38fdb35e887478e56d8105075c0be",
+      "reason": "Reviewed N5.3 file pages 157–159, 161–164 and 166 plus prior FAQ Coherency review. Holoecho provides the meaningful replica-state alternative: static deployment replicas versus synchronized movement, renewed replicas and different Coherency. Camouflaged and Impersonation Markers can represent Decoys, so do not equate their effects; HoloMask changes identity rather than replica behavior. Keep the granting Skill comparisons separate."
+    },
+    "semantic:state:hidden-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13cb62716d5d23fb28d68bcc199670b1c805646d459cda5dbd657f03e8eb0c39",
+      "reason": "Reviewed N5.3 file pages 157–159 and 161–166 and prior delayed-deployment research. Camouflaged State is the principal representation, Order availability and revelation contrast. Holoecho can explicitly combine with a recorded hidden position; other visible disguises and replicas are grouped without redundant absence-versus-presence pairs. Preserve recorded position, reactive declaration, explicit detection and permanent cancellation; airborne entry is separately compared at Skill level."
+    },
+    "semantic:state:holoecho": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "95d840eaeda609e5feff19a2b91221113a00300e6a8290570a3d0e4097f8f69c",
+      "reason": "Reviewed N5.3 file pages 157–159 and 161–166 and prior FAQ Coherency review. Decoy, HoloMask and Camouflaged State distinguish static replicas, identity disguise and protected single Marker from synchronized targetable replicas. Impersonation shares the protected-Marker contrast; Hidden Deployment combination is an explicit interaction. Preserve Coherency timing, whole-Order cancellation, Fireteam restrictions and LoF."
+    },
+    "semantic:state:holomask": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "888b68e50032d1cde33365b989fbc7003ab678d29e8d62ea9b7cd081127ffcfc",
+      "reason": "Reviewed N5.3 file pages 157–159 and 162–166. Holoecho and IMP-2 distinguish identity substitution from multiple targets and protected Marker restrictions; Camouflaged State shares the latter axis and IMP-1 has its own sequential Discover distinction. Decoy is separately compared at granting Skill/Equipment level. Preserve the actual profile, permitted imitation, private information, reveal timing and Fireteam compatibility."
+    },
+    "semantic:state:impersonation-1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "09ad78d2c4c5433bbca473ec884547f614e60c88088f0ff78fc754766aed685f",
+      "reason": "Reviewed N5.3 file pages 96, 157–159, 164 and 166–167. IMP-2 is the direct sequential comparison; group with the accepted IMP-2/Camouflaged and IMP-2/HoloMask comparisons rather than repeat the same protected-Marker distinctions. Preserve -3 Discover penalty and transition without Model revelation, the Attack prohibition and IMP-2-only activation scope."
+    },
+    "semantic:state:impersonation-2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1dc3f0c5115936f9e07b2cf46a453f3d9e451886b50cec9100a9c6d39cbdd7b7",
+      "reason": "Reviewed N5.3 file pages 59, 96, 157–159, 162–164 and 166–167. IMP-1, Camouflaged and HoloMask States distinguish sequential protection, single Discover and disguised Model targetability. Holoecho supplies multiple targetable replicas; Decoy can use Impersonation representations; Cybermask is an alternate activation mechanism. Preserve ordinary Discover MODs, Intuitive Attack prohibition and Fireteam restrictions."
+    },
+    "semantic:equipment:holomask": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e149fbeae44b13168b202ceb8b820ed5077448ea70a950878f872985e264621f",
+      "reason": "Reviewed N5.3 file pages 87, 90, 96, 124, 157, 159 and 162–166. Holoprojector and Decoy distinguish identity from positional deception, while Impersonation distinguishes a disguised Model from a protected Marker. Camouflage shares the latter contrast; avoid duplicating it in grouped presentation. Preserve permitted imitated Model restrictions, actual Hacker/Hackable status, and Holoecho combination."
+    },
+    "semantic:equipment:holoprojector": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "99967f2be06e923cafada7afbfa29ea88d74db3f9f529cf8d9bc913c0a343b71",
+      "reason": "Reviewed N5.3 file pages 87, 90, 124, 157, 159 and 161–164, including FAQ Coherency guidance. HoloMask, Decoy and Camouflage distinguish identity disguise, static replicas and protected Markers from mobile targetable replicas. Hidden Deployment combination is an explicit interaction rather than an alternative means of creating false targets. Preserve Coherency, reactivation and NFB conditions."
+    },
+    "semantic:hacking-program:cybermask": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "287eb1d6d564b8f7fb8b33fae3b47c4fa33222aa37f6bb64ecb5244bc21ece53",
+      "reason": "Reviewed N5.3 file pages 59, 87, 96, 157, 164 and 166. Impersonation is the closest functional comparison because both enter Impersonation States; Cybermask grants only IMP-2 in play without deployment permission. Camouflage and HoloMask grant different States, covered through the broader deception group rather than repeating their state distinctions for each activation mechanism. Preserve the Hacker self-target, enemy LoF and NFB conditions."
+    },
+    "semantic:skill:camouflage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df22fa9ac00483218096a385ca97ce5db9ad6f3163cf2b7c5d858a41a28289c4",
+      "reason": "Reviewed N5.3 file pages 59, 87, 90, 96, 124, 157, 159 and 161–166 and FAQ Camouflage (1 Use) ruling. Existing Mimetism, Hidden Deployment and Impersonation comparisons plus Holoprojector cover MODs, absence, protected Markers and multiple false targets. Decoy may combine with Camouflage and HoloMask disguises a Model; avoid repetitive pair prose. Preserve Intuitive Attack exception, Fireteam restrictions, and one-use failed-Infiltration qualification."
+    },
+    "semantic:skill:decoy": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5c4dac295ec1ef7c0236f575667d377b2623726bab99d4e9c035f056fb7ca727",
+      "reason": "Reviewed N5.3 file pages 87, 90, 96, 124, 157, 159 and 161–164 and FAQ deployment Coherency guidance. HoloMask and Holoprojector distinguish static false locations from identity disguise and mobile replicates. Camouflage and Impersonation can supply the representation of Decoys, not the replica mechanism; Hidden Deployment records an undisclosed position. Preserve Decoy (1)/(2), airborne and Infiltration exceptions, and the separate Decoy State review."
+    },
+    "semantic:skill:hidden-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "40c82640e8cadc9340e055c594f891f6eb83b5c0f5177513663de5f06ffd6ae4",
+      "reason": "Reviewed N5.3 file pages 87, 89–90, 95–97, 102, 105, 124, 157, 159 and 161–164 across three checkpoints. Combat Jump, Parachutist and Camouflage cover delayed appearance and absence versus visible concealed representation. Infiltration governs independent placement geometry; Holoecho can explicitly combine with a recorded position, and Decoy produces false targets rather than hiding presence. Do not duplicate the separate State comparison or infer reacquisition. Sensor is a countermeasure, not a concealment alternative."
+    },
+    "semantic:skill:impersonation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "62173fc4274f94874a941c9066957ab2b4c479fe60681d9952db4470ee9f50ad",
+      "reason": "Reviewed N5.3 file pages 59, 87, 92, 96–97, 124, 157, 159 and 164–166 across deployment and deception checkpoints. Forward Deployment and Infiltration distinguish advanced placement; Camouflage, HoloMask and Cybermask distinguish protected Marker, disguised Model and alternate IMP-2 activation. Decoy can use Impersonation Markers; Holoprojector creates multiple targets. Preserve IMP-2-only profiles and separate State distinctions; Strategic Deployment group comparison need not repeat the individual placement contrast."
+    },
+    "semantic:skill:forward-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "253dcb12b7447c2f652cd33e23af67718b91dfd6263234faf6c6c8c67c8af1ef",
+      "reason": "Reviewed initial forward placement against N5.3 file pages 89, 92, 95–97, 102, 105, 112 and 161–162. Infiltration, Impersonation and Strategic Deployment provide meaningful alternatives on placement distance, Roll and group scope. Hidden Deployment conceals an established position, Minelayer places additional objects, and airborne skills postpone entry. Scenario distance overrides and the listed distance variants remain separately scoped."
+    },
+    "semantic:skill:infiltration": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "79749f8fb5db1fdf6a576997367c1ad44f5e80e5f533e145821320c85260cbf5",
+      "reason": "Reviewed placement geometry, Roll and failure effects against N5.3 file pages 92, 95–97, 102, 112 and 161–162 and applicable FAQ. Forward Deployment, Impersonation and Strategic Deployment cover individual and group alternatives; Hidden Deployment, Camouflage and Minelayer concern independent or interacting effects. Preserve fixed-PH and ReRoll PH=X variants and unresolved bare ReRoll SRC-033. Delayed airborne entry is a distinct timing mechanism."
+    },
+    "semantic:skill:strategic-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "46c9f94b2946c0cf496de990bb4a304e03c615d6ee73407a02a03de6a206db9f",
+      "reason": "Reviewed N5.3 file pages 92, 96–97 and 112, neighboring Fireteam and initial deployment concepts. Forward Deployment and Infiltration express fixed-distance individual versus coordinated group positioning and flexible individual placement. A separate Impersonation pair would repeat these distinctions in the proposed grouped presentation. Preserve Team Leader order and scenario-dependent +8-inch condition; do not infer general sharing of other deployment Skills."
+    },
+    "semantic:skill:combat-jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce5844e61f22472d0612b6f23f29327af151741bc6bb25d3ca200ef18f5f2390",
+      "reason": "Reviewed airborne entry and concealed deployment against N5.3 pages 59, 89, 95, 105, 155, 161–162 and FAQ file page 2. Parachutist and Hidden Deployment are useful alternatives for delayed appearance. Explosion is a Combat Jump variant, not another entry method. Controlled Jump is supporting interaction; ordinary forward deployment and infiltration establish positions before play. Optional Reinforcements uses a distinct, N4-origin group procedure; leave its scoped review pending."
+    },
+    "semantic:skill:parachutist": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "19c55387d08aac846916d3f3c441fa020221843222a51fe7cca90503d22a18d9",
+      "reason": "Reviewed delayed entry, recorded concealed positions, and deployment modifiers against N5.3 pages 59, 89, 95, 105, 155, 161–162. Combat Jump and Hidden Deployment provide the material alternatives; Deployment Zone is a variant and Designated Landing Area is a scenario override. Initial forward positioning and optional group reinforcements are distinct procedures."
+    }
+  },
+  "pairReviews": {
+    "semantic:state:camouflaged|semantic:state:holoecho": {
+      "status": "accepted",
+      "fingerprint": "03065da2fb5cdb8680d294ce79fa88ea4b58316982c9d944cf0662f91cb66d44",
+      "reason": "State-level comparison focuses on target eligibility, reactive timing and LoF rather than repeating the granting Skill and Equipment comparison. Both allow delayed AROs but differ in whether unrevealed representations are valid targets.",
+      "description": "Camouflaged Markers have 360° LoF and normally cannot be Attacked before discovery, whereas Holoechoes have 180° LoF and can be targeted as real Troopers for AROs and enemy deployable activation. Both allow a Reactive Trooper to delay an ARO under their respective conditions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            157,
+            158,
+            162,
+            163
+          ],
+          "section": "Camouflaged State; Holoecho State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:holomask|semantic:state:impersonation-2": {
+      "status": "accepted",
+      "fingerprint": "44f61532dbe4ad4455e0b8eee26eee509ba9d75a913fe8bc9181ca1150cbd17a",
+      "reason": "State-level contrast focuses on ordinary Attack eligibility and Fireteam membership. A successful Discover reveals either representation; do not extend the IMP-2 result to IMP-1.",
+      "description": "A successful Discover reveals the real Model in either State. HoloMask leaves a disguised Model that may be Attacked normally and can remain in a Fireteam; Impersonation-2 uses a Marker that normally must be Discovered before an Attack and prevents Fireteam membership.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            164,
+            166
+          ],
+          "section": "HoloMask State; Impersonation State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:holomask|semantic:skill:impersonation": {
+      "status": "accepted",
+      "fingerprint": "64caa5c7355b36d41dd5659637bb3efc1b8d7212804cc865ccf65046ea26c207",
+      "reason": "The distinction is deceptive identity versus protected Marker representation, not equivalent imitation. Preserve HoloMask's permitted model restrictions, real profile and Fireteam compatibility, plus IMP-2-only variants.",
+      "description": "Both disguise a Trooper's identity. HoloMask represents the bearer as another permitted Trooper's Model without gaining that Trooper's abilities or preventing ordinary Attacks. Impersonation uses a Marker with restrictions on Attacks and Silhouette contact until revealed, and also grants advanced deployment options.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            96,
+            124,
+            164,
+            166
+          ],
+          "section": "Impersonation; HoloMask; HoloMask and Impersonation States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:holoprojector|semantic:skill:camouflage": {
+      "status": "accepted",
+      "fingerprint": "f62925dfa066c84bc362b8b42f358bfb93fc5c2e81be098678b2c4e2a55a10a6",
+      "reason": "Compare multiple reactive targets with a concealed single representation. Retain the distinct Decoy interaction, Camouflage (1 Use) and NFB restrictions; avoid claiming all Marker States share the same Attack restrictions.",
+      "description": "Both conceal information about a Trooper. Camouflage replaces its Model with a Marker that normally must be Discovered before being attacked. Holoprojector instead creates mobile holographic replicas that can be targeted and trigger reactions, concealing which representation is the real Trooper.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            124,
+            157,
+            162,
+            163
+          ],
+          "section": "Camouflage; Holoprojector; Camouflaged and Holoecho States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:forward-deployment|semantic:skill:impersonation": {
+      "status": "accepted",
+      "fingerprint": "f2e4f967eae2f768772fa9af36dfb0494262302d26c30bb9531d5334f48eb788",
+      "reason": "Compare bounded extra deployment distance with flexible advanced placement and a riskier enemy Deployment Zone option. Retain the distinct Impersonation State effects and IMP-2-only variants; group with Infiltration and Strategic Deployment rather than repeating overlapping prose.",
+      "description": "Both permit deployment beyond the user's own Deployment Zone. Forward Deployment adds the listed distance without a Roll; Impersonation allows placement outside the enemy Deployment Zone without a Roll, or a WIP Roll to attempt placement inside it, and grants the applicable Impersonation Marker State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            96
+          ],
+          "section": "Forward Deployment; Impersonation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:hidden-deployment|semantic:skill:infiltration": {
+      "status": "rejected",
+      "fingerprint": "9d270bd69a7e0d401bc0bc6f711ae75b9ead6803db40567e2ccdb77f562faf1d",
+      "reason": "The skills govern independent deployment axes: Hidden Deployment conceals a recorded position, while Infiltration expands eligible placement and governs its Roll. The explicit combined-use and failure interaction is more informative than presenting them as functional alternatives. Retain the applicable Infiltration variant and unresolved SRC-033 scope.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            95,
+            97,
+            102,
+            161
+          ],
+          "section": "Hidden Deployment; Infiltration; Minelayer example; Hidden Deployment State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:infiltration|semantic:skill:strategic-deployment": {
+      "status": "accepted",
+      "fingerprint": "b9f3818dbb89736f582cbe0fa4f63233b26c65d671184a594b57ab9e3515b535",
+      "reason": "Individual flexible placement and risk versus coordinated Fireteam placement within a fixed extension are materially different. Preserve scenario bonus conditions and unresolved bare Infiltration ReRoll notation (SRC-033).",
+      "description": "Both permit deployment beyond the user's Deployment Zone. Infiltration allows individual placement anywhere in the player's half and a normally PH-3 attempt into the opposing half outside the enemy Deployment Zone. Strategic Deployment instead lets the user and their Fireteam deploy with Forward Deployment (+4 inches), or +8 inches under the specified scenario or tournament condition, with the user deploying first as Team Leader.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            97,
+            112
+          ],
+          "section": "Forward Deployment; Infiltration; Strategic Deployment"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:controlled-jump|semantic:skill:combat-jump": {
+      "status": "rejected",
+      "fingerprint": "10d2b1f93faff4da4fbb9f4067360ccb551dbea8d46a3fb65872449b600aa50d",
+      "reason": "Controlled Jump is table-wide Supportware modifying Combat Jump PH Rolls, not a way for its user to enter play. It affects both sides, opposing active copies cancel, and the FAQ excludes Speedballs. Retain the existing mechanical relationship rather than duplicating it as an editorial comparison.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            89
+          ],
+          "section": "Controlled Jump; Combat Jump"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Quantronic Combat (Hacking) — Controlled Jump and Speedballs"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:combat-jump|semantic:skill:hidden-deployment": {
+      "status": "accepted",
+      "fingerprint": "23840fd3ea2b27e3c616cece62eb97a843989897e4a70d395745307888981772",
+      "reason": "Both conceal a Trooper's presence before it appears, but Hidden Deployment fixes the position during initial deployment and permits reactive revelation. Compare delayed appearance rather than treating Hidden Deployment as airborne entry; consider grouped presentation with Parachutist.",
+      "description": "Both can keep a Trooper out of sight until it appears on the battlefield. Combat Jump chooses an eligible landing surface during the Active Turn and requires a PH Roll; Hidden Deployment records the position during the Deployment Phase and can reveal the Trooper from that position when it declares an Order or ARO.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            89,
+            95,
+            161,
+            162
+          ],
+          "section": "Combat Jump; Hidden Deployment Skill and State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:hidden-deployment|semantic:skill:parachutist": {
+      "status": "accepted",
+      "fingerprint": "fa14828b392327822ca8c9858998f65804e2fcb1dda075b4f317e019ea072478",
+      "reason": "Compare flexible edge entry without a Roll against a concealed recorded position with reactive revelation. The Deployment Zone variant changes Parachutist's permitted edge; Hidden Deployment may be combined with separately resolved deployment abilities. Group with Combat Jump where useful.",
+      "description": "Both allow a Trooper to appear without an entry Roll. Parachutist chooses an eligible table edge during its Active Turn, whereas Hidden Deployment uses a position recorded during the Deployment Phase and may be revealed in the Reactive Turn. Separate deployment abilities can impose their own Rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            95,
+            105,
+            161,
+            162
+          ],
+          "section": "Parachutist; Hidden Deployment Skill and State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "scoped:scenario:domination:skill:hack-consoles|semantic:skill:activate-disco-ball": {
+      "status": "rejected",
+      "fingerprint": "fc4ea6cc4ed92523932057fbbd5b4a5381a93893c5ff6cb0cfa4fb1fb810a3bf",
+      "reason": "The shared Short Skill and Normal WIP Roll are generic resolution mechanics, not a meaningful functional relationship. Domination's Hack Consoles is a Scenario-labelled objective interaction requiring a Specialist Troop in contact and allows both players to score the same Console; Activate Disco Ball requires a Deactivator and an allied deployed Disco Ball in LoF or ZoC and restores a temporary Eclipse zone. Preserve the scenario scope; do not generalize to other Hack Consoles variants.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            137
+          ],
+          "section": "Domination: Hack Consoles, Specialist Troops and Operational Learning"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            71
+          ],
+          "section": "Activate Disco Ball"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:ap|semantic:ammunition:da": {
+      "status": "accepted",
+      "fingerprint": "f258215b4700086cf6f15a161fa2b0795994c283908bc1594a613e7962ff3045",
+      "reason": "Compare independent damage axes; AP+DA can combine both rather than making them mutually exclusive.",
+      "description": "Both make an otherwise damaging hit harder to survive. AP halves the applicable ARM or BTS Attribute, rounding up, while DA requires two Saving Rolls at the applicable Attribute. Each failed roll causes one Wound; a Critical adds one roll. Combined AP+DA applies both effects.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            67
+          ],
+          "section": "AP, DA and Combined Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:da|semantic:ammunition:exp": {
+      "status": "accepted",
+      "fingerprint": "a54d0c5a597f74a1f13c74ded6edb5a14a51487e841c6b02d68263f13dbc5a1a",
+      "reason": "Parallel damage mechanisms; the additional Critical roll is the same.",
+      "description": "Both multiply the number of Saving Rolls per hit, with each failed Roll causing one Wound. DA requires two rolls and EXP requires three; a Critical adds one extra roll to either.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "DA and EXP Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:da|semantic:ammunition:t2": {
+      "status": "accepted",
+      "fingerprint": "f1c21ebb7aa3e17ed509513b8fe626c1335b217ea2de8fb620b8c6b780b3e2f1",
+      "reason": "Retain the existing English/Spanish T2 Saving Roll Attribute discrepancy; this description does not specify the Attribute.",
+      "description": "Both can inflict two Wounds from a single hit, but DA requires two Saving Rolls that each cause one Wound on failure, while T2 normally requires one Saving Roll that causes two Wounds on failure. A failed extra Critical roll causes one Wound for either.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            67
+          ],
+          "section": "DA and T2 Ammunition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            67
+          ],
+          "section": "Munición T2"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:eclipse|semantic:ammunition:smoke": {
+      "status": "accepted",
+      "fingerprint": "40e8cee8dd489bdb062419932593b1eddb76a06d4f10e25c5b5050e815e24709",
+      "reason": "Contrast visibility and qualifying Face to Face Rolls; the Visor distinction is the principal player-facing difference.",
+      "description": "Both create a temporary Zero Visibility Zone and can oppose qualifying enemy Attacks crossing it. Unlike Smoke, Eclipse blocks Line of Fire even for Multispectral Visors, so those attacks can also be opposed.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            66
+          ],
+          "section": "Eclipse and Smoke Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:em|semantic:ammunition:para": {
+      "status": "accepted",
+      "fingerprint": "d555f002decf1ac34a66f289e3d4ccbcb1a58f0085d9ce9f0a6110449959fc15",
+      "reason": "Compare disabling effects of the ammunition alone, not combined ammunition or weapon-specific traits.",
+      "description": "Both disable targets without directly inflicting Wounds. E/M requires two Saving Rolls using halved BTS and causes Isolated on failure, also causing Immobilized-B for HI, TAGs, REMs and Vehicles. PARA requires one PH-6 Saving Roll per hit and causes Immobilized-A on failure; targets without PH ignore PARA.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "E/M and PARA Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:exp|semantic:ammunition:t2": {
+      "status": "rejected",
+      "fingerprint": "1da266ea988d359c0784ff8c4b8ff8ef773bd53fcd93f27d81691ba3ee985115",
+      "reason": "Redundant as a standalone pair: EXP requires three one-Wound saves per hit; T2 requires one two-Wound save, with a failed extra Critical save causing one Wound for either. The accepted DA/EXP and DA/T2 comparisons already establish the two damage axes. Prefer a DA/EXP/T2 group if published; do not infer a third automatic pair or resolve the English/Spanish T2 Saving Roll Attribute discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            67
+          ],
+          "section": "DA, EXP and T2 Ammunition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            67
+          ],
+          "section": "Munición T2"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:normal|semantic:ammunition:shock": {
+      "status": "accepted",
+      "fingerprint": "fe0c346a4498fc5a30cbbcfe2c08f1cd575768c59269d3b857ce53eca3c5d592",
+      "reason": "The key distinction is the extra effect on VITA 1 targets; applicable Immunity and weapon-specific effects remain separate.",
+      "description": "Both require one Saving Roll per hit and inflict one Wound per failed roll, with an extra roll on a Critical. Shock additionally cancels Unconscious State (including its special variants) if a target with VITA 1 fails a Saving Roll while in or entering that State during the Order, sending it directly to Dead State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65
+          ],
+          "section": "Normal and Shock Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:para|semantic:ammunition:stun": {
+      "status": "accepted",
+      "fingerprint": "677f5ea26e92763d494ed4447690adafddca9e287382f2762c5a2b2b3fd9cf91",
+      "reason": "Compare non-damaging ammunition effects; retain weapon-specific saving attributes and Guts eligibility.",
+      "description": "Both normally require one Saving Roll per hit and disable rather than damage the target. PARA uses PH-6, causes Immobilized-A on failure and has no effect on targets without PH. Stun uses the weapon's applicable Saving Roll, causes Stunned on failure and automatically fails an applicable subsequent Guts Roll unless Courage or equivalent applies.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            65,
+            67
+          ],
+          "section": "PARA and Stun Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:ammunition:smoke|semantic:hacking-program:white-noise": {
+      "status": "accepted",
+      "fingerprint": "9a8ef5309e9825419af47b5816862a3db3c471979bb6af2f5b505d2a887943a7",
+      "reason": "Compare the methods of creating temporary visibility zones, separately from the zone-to-zone comparison.",
+      "description": "Both create temporary circular visibility zones that last until the start of the States Phase. Smoke Ammunition creates a Zero Visibility Zone and its placement Roll can oppose qualifying enemy Attacks. White Noise is an Active Turn Hacking Program that creates a zone selectively blocking Multispectral Visor and Marksmanship users, on a Normal WIP Roll wholly within the user's Hacking Area.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            61,
+            66,
+            144
+          ],
+          "section": "White Noise, Smoke Ammunition and Visibility Conditions"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:ai-motorcycle|semantic:equipment:motorcycle": {
+      "status": "accepted",
+      "fingerprint": "feb93e3c3bf009301e76e453fe348483c40f7e4c5ef655e223f6f2443cb1f049",
+      "reason": "The shared mounted restrictions are a mechanical inheritance, but the AI Motorcycle's separate dismounted Peripheral is a meaningful distinction. Ordinary Motorcycle alone does not grant dismounting.",
+      "description": "Both use the same mounted movement restrictions, including prohibitions on Climb, upward Jump, Prone and Cautious Movement. An AI Motorcycle additionally becomes a Peripheral (Synchronized) Remote when its rider dismounts, using separate mounted and dismounted profiles. Remounting requires contact with the Peripheral and is prohibited while it is Isolated, Immobilized or in a Null State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            119,
+            125
+          ],
+          "section": "AI Motorcycle and Motorcycle"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:albedo|semantic:skill:mimetism": {
+      "status": "accepted",
+      "fingerprint": "65256674d2d6553acb51e5e18d95ec843fbd97d12dec57e391cbbf423102db61",
+      "reason": "Comparable defensive MODs with different attacker eligibility; preserve the distinction from earlier Albedo implementations.",
+      "description": "Both impose their listed negative MOD on enemy Discover and LoF-requiring BS Attack Rolls against the user, but not on CC Attacks. Mimetism applies generally, subject to countermeasures such as Multispectral Visors; Albedo specifically penalizes enemies with Multispectral Visor or Marksmanship.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            102,
+            119,
+            125
+          ],
+          "section": "Mimetism, Albedo and Multispectral Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:baggage|semantic:skill:reload": {
+      "status": "accepted",
+      "fingerprint": "6790973b1be7d96a795a01f813ccaf7143784b34ce1cdf4050bd98d4a3d79ed5",
+      "reason": "Distinguish the enabling Equipment and its separate automatic recovery from the declared Common Skill; these are complementary, not alternatives.",
+      "description": "Both restore expended uses of eligible Disposable items or cancel their Unloaded State. Reload is a no-roll Short Skill or ARO used by an eligible Trooper within an allied non-Null Baggage holder's Zone of Control, limited to one recipient per Order. Baggage also provides automatic recovery to eligible allies in range during the States Phase; Non-Reloadable items are excluded.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            83,
+            120,
+            175
+          ],
+          "section": "Reload, Baggage and Non-Reloadable"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:biometric-visor|semantic:equipment:multispectral-visor": {
+      "status": "accepted",
+      "fingerprint": "190da2c44afe5105e43536c85e0110e495b428d8c1b0dd2c8b9c9b84888a532d",
+      "reason": "Distinct anti-concealment equipment; do not generalize Level 3 effects to all Multispectral Visors.",
+      "description": "Both counter concealment, but Biometric Visor specializes in Impersonation: it ignores the IMP-1 Discover penalty and reveals the Model directly on success. It also counters qualifying Surprise Attacks from Impersonation or Holoecho. Multispectral Visor reduces Mimetism and Visibility Zone penalties according to its Level; Level 3 additionally guarantees successful Discover against Camouflaged targets and counters qualifying Surprise Attacks.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            120,
+            125,
+            166
+          ],
+          "section": "Biometric Visor, Multispectral Visor and Impersonation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:cube|semantic:equipment:cube-2": {
+      "status": "accepted",
+      "fingerprint": "e89b7188751bc6aee33abef3bdcbac1bf800e5b1c10cecd6464cfbccecf687a6",
+      "reason": "Extension, not a second or stacked recovery benefit.",
+      "description": "Both allow Command Token rerolls of failed recovery Rolls when the recovery rule permits Cube rerolls. Cube 2.0 additionally grants +2 to Saving Rolls against Sepsitor and Sepsitor Plus.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            121
+          ],
+          "section": "Cube / Cube 2.0"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:deployable-repeater|semantic:equipment:fastpanda": {
+      "status": "accepted",
+      "fingerprint": "93d08bf760bdcc8ea7c2d291642e6de33595c9259551b7c41cfd077d1f950b51",
+      "reason": "Compare ordinary placement; Pitcher delivery is a distinct mechanism.",
+      "description": "Both deploy stationary Repeaters that extend allied Hackers' Hacking Areas. A Deployable Repeater is normally placed in Silhouette contact, while a FastPanda can be placed entirely within the user's Zone of Control along a passable path.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            56,
+            82,
+            186
+          ],
+          "section": "Repeater, Place Deployable, Perimeter and FastPanda profile"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:deployable-repeater|semantic:equipment:repeater": {
+      "status": "accepted",
+      "fingerprint": "5b21ece69ff33d10bb899d685081c57488af891d46d89962e84d8acc1fb6db7a",
+      "reason": "Distinguish an equipment effect attached to a carrier from an independent placed item granting the same effect.",
+      "description": "Both extend allied Hackers' Hacking Areas through their Zone of Control and follow the same rules for enemy use and Firewall protection. A Repeater is automatically active on its carrier unless disabled by Isolation or a Null State. A Deployable Repeater contains the same equipment but is a separate, destructible Token placed using Place Deployable or delivered by a Pitcher, allowing the network to extend independently of the original carrier.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            56,
+            73,
+            82
+          ],
+          "section": "Hacking Area, Repeater, Deployable Repeater, Pitcher and Place Deployable"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:deployable-repeater|semantic:weapon:pitcher": {
+      "status": "accepted",
+      "fingerprint": "403ff77c69216f6f0ec0b4a4eb40dcc9fbd14a55772d12d99b009478b69008c7",
+      "reason": "A delivery weapon and its resulting equipment are mechanically related but serve different practical roles.",
+      "description": "A Deployable Repeater is the placed Token that extends Hacking Areas. It can normally be placed without a Roll using Place Deployable in Silhouette contact. A Pitcher instead delivers that same kind of Token at a distance using a successful BS Attack Roll against a chosen location; Speculative Attack can permit delivery outside LoF. A failed Pitcher Roll places nothing and expends a use.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            56,
+            73,
+            82,
+            175
+          ],
+          "section": "Speculative Attack, Deployable Repeater, Pitcher, Place Deployable and Disposable"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:ecm-hacker|semantic:equipment:firewall": {
+      "status": "accepted",
+      "fingerprint": "7b7ae2a6eb40ecd727cdd91768f31340e9f54167d765f6d0d5b77f683b96d385",
+      "reason": "Compare different defensive effects without assuming the two are mutually exclusive or treating ECM as a Firewall.",
+      "description": "Both can impose negative MODs on enemy Hacking Rolls. ECM (Hacker) applies its listed MOD to Hacking Programs targeting its owner. Firewall applies its listed WIP MOD to Comms Attacks and additionally grants a fixed +3 to the protected Trooper's Saving Rolls; only one Firewall can be applied at a time.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            122
+          ],
+          "section": "Firewall and ECM"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Firewall from a disabled Hacking Device"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:evo-hacking-device|semantic:equipment:hacking-device": {
+      "status": "accepted",
+      "fingerprint": "a3fe56ced83956446ba31f44463c2699193d818d30503914f3a6b51f7f674e21",
+      "reason": "Contrast disjoint default program sets and tactical roles; individual Upgrades may alter access.",
+      "description": "Both grant access to Hacking Programs, but their default sets serve different purposes. Hacking Device provides Carbonite, Oblivion, Spotlight and Total Control for attacking or controlling enemy Troopers. EVO Hacking Device instead provides Assisted Fire, Controlled Jump, Enhanced Reaction and Fairy Dust for support. Individual profile Upgrades may change the available programs.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            58,
+            123
+          ],
+          "section": "Hacking Device program chart and equipment"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:fastpanda|semantic:weapon:pitcher": {
+      "status": "accepted",
+      "fingerprint": "908c53a434f0fbc77ee05828e37d9ffb8036f02dae1402e7c1bce6091bc5a7a1",
+      "reason": "Compare two remote Repeater deployment methods, not different Hacking Area effects.",
+      "description": "Both establish a separate Repeater on the battlefield. FastPanda uses Place Deployable without a Roll, placing the item wholly within the user's Zone of Control along a passable path. Pitcher fires a Deployable Repeater to a chosen impact point using a BS Attack Roll, with weapon Range bands and an option for Speculative Attack. FastPanda has one use; Pitcher has two and expends a use even if the Roll fails.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            73,
+            82,
+            122,
+            175
+          ],
+          "section": "Pitcher, Perimeter placement, FastPanda and Disposable"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:firewall|semantic:hacking-program:fairy-dust": {
+      "status": "accepted",
+      "fingerprint": "8be6d95cecc4108a784cce57981e45c9417d1b100c8657a27597ff1105263bcd",
+      "reason": "Distinguish a shared defense effect from a sustained program granting that effect; retain one-Firewall and whole-program cancellation rules.",
+      "description": "Firewall is protection against Comms Attacks, imposing its listed negative WIP MOD on the attacker and granting +3 to the defender's Saving Rolls. Fairy Dust is Supportware that grants Firewall (-3) to all Troopers of one selected eligible Troop Type (HI, REM, TAG or VH) in the Hacker's Army List. Its protection ends when the program is canceled, including if one protected Trooper receives replacement Supportware. Multiple Firewalls do not stack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            60
+          ],
+          "section": "Firewall, Supportware and Fairy Dust"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:deployable-cover|semantic:equipment:nanoscreen": {
+      "status": "accepted",
+      "fingerprint": "a3dc3ba51e820e043f2703e240cf09273a3d7bc232e2ca9a7e68cb12ddd7799e",
+      "reason": "Distinguish placed scenery and actual Partial Cover from personal defensive MODs; retain variant restrictions and avoid inferring stacking.",
+      "description": "Both provide protection against ranged attacks. Deployable Cover places a scenery element that can grant Partial Cover when its contact and obscuration requirements are met. Cutting Foam denies its benefits to enemies, while Vitroferro replaces the ordinary Cover MODs with +6 to Saving Rolls, subject to its defense cap. Nanoscreen instead automatically imposes -3 BS and grants +3 to Saving Rolls against eligible BS Attacks on its bearer, without requiring scenery or granting Partial Cover itself.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            122,
+            125
+          ],
+          "section": "Deployable Cover and Nanoscreen"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Restrictions on placement and movement onto Deployable Cover"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:gizmokit|semantic:equipment:medikit": {
+      "status": "accepted",
+      "fingerprint": "c08e83be54021cbcccf9936e73c2848ad9bfca1f385a62a6dfe67b0ea2cd88bb",
+      "reason": "Normal target and failure rules; Technorganic is an Unconscious recovery exception.",
+      "description": "Both can be applied in Silhouette contact or delivered remotely by a successful BS Attack, with recovery resolved by the target's PH Roll. MediKit normally recovers Unconscious VITA Models and kills on failed recovery, whereas GizmoKit repairs STR Models even when conscious and inflicts a Wound on failure.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            123,
+            124,
+            116
+          ],
+          "section": "GizmoKit, MediKit and Technorganic"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:gizmokit|semantic:skill:engineer": {
+      "status": "accepted",
+      "fingerprint": "e1455ea7fcb50232d576140366c4e38ffc45024d8885e2419d09c12e730e68b7",
+      "reason": "Distinguish repair roll ownership, reach and condition cancellation. Preserve unresolved direct target allegiance REA-038, contact wording SRC-034 and ReRoll notation SRC-029; do not extend Tech-Recovery to ordinary GizmoKit.",
+      "description": "Both can remove Wounds from STR targets, with a failed repair Roll inflicting a Wound instead. Engineer uses the Engineer's WIP in Silhouette contact; GizmoKit uses the allied target's PH and may also be fired at range with a successful BS Attack Roll. Engineer can separately cancel eligible States without a penalty for failure; ordinary GizmoKit cannot do this unless another rule, such as Tech-Recovery, permits it. Either can recover Remote Presence from either Unconscious level with one successful repair Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            110,
+            115,
+            123
+          ],
+          "section": "Engineer, Remote Presence, Tech-Recovery and GizmoKit"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:hacking-device-plus|semantic:equipment:killer-hacking-device": {
+      "status": "accepted",
+      "fingerprint": "bcf355511e676333c27899c876973d37590d742da18de418c147bb67f5a983c3",
+      "reason": "Contrast default program sets, common Cybermask and specialization; preserve unresolved unnamed Upgrade scope SRC-001.",
+      "description": "Both grant Cybermask by default. Hacking Device Plus also supplies Carbonite, Oblivion, Spotlight, Total Control and White Noise, offering broader control and support options. Killer Hacking Device instead supplies Trinity, a damaging attack specifically against enemy Hackers. Neither device grants the other's exclusive default programs automatically; profile Upgrades can alter access.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            58,
+            59,
+            61,
+            123
+          ],
+          "section": "Hacking Device program sets, Cybermask and Trinity"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:hacking-device|semantic:equipment:hacking-device-plus": {
+      "status": "accepted",
+      "fingerprint": "28d7d18c97e89024372af9f869494e95f69d97bc6d2d018aae2c52202f0c769c",
+      "reason": "Base access only; no claim that all profile upgrades are shared.",
+      "description": "Both grant Carbonite, Oblivion, Spotlight and Total Control. Hacking Device Plus also grants Cybermask and White Noise by default, although individual Unit Profiles can provide additional Program upgrades.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            58,
+            123
+          ],
+          "section": "Hacking Device chart and Equipment definitions"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:hacking-device|semantic:equipment:killer-hacking-device": {
+      "status": "accepted",
+      "fingerprint": "2c155013206662ce7bbfcecc8f1b4b5be08fd1768b49e56aed621dd4c207513a",
+      "reason": "Contrast distinct default programs without treating Killer as a strict upgrade.",
+      "description": "Hacking Device provides Carbonite, Oblivion, Spotlight and Total Control for imposing States or controlling enemy Troopers. Killer Hacking Device instead provides Trinity for damaging enemy Hackers and Cybermask for entering Impersonation-2 State. Their default program sets do not overlap, although specific profile Upgrades can change access.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            58,
+            123
+          ],
+          "section": "Hacking Device and Killer Hacking Device program sets"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:holomask|semantic:equipment:holoprojector": {
+      "status": "accepted",
+      "fingerprint": "70b14787257c4f348364d00889fd881eb415659e53d3e9aa3735f4cecd265474",
+      "reason": "Disguise versus replicated representations; combined use is expressly permitted.",
+      "description": "Both deceive opponents about a Trooper's identity or position. HoloMask disguises the bearer as another eligible Trooper, while Holoprojector creates additional Holoechoes to conceal which representation is real; their effects can also be combined.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            124,
+            162,
+            163,
+            164
+          ],
+          "section": "HoloMask and Holoprojector; Holoecho and HoloMask States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:holomask|semantic:skill:decoy": {
+      "status": "accepted",
+      "fingerprint": "eca04f0ecd7605dd5674100da5e6981765f278457b41df8ff5485c0d8fd697f2",
+      "reason": "Compare identity deception with deception about position and number, not mutually exclusive mechanics.",
+      "description": "Both conceal information about a Trooper from the enemy. HoloMask disguises the bearer as another eligible Trooper of the same faction or Sectorial Army and Silhouette, without acquiring that Trooper's abilities, and can be regained during play. Decoy instead places one or two static replicas when the user deploys, concealing which representation is real.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            124,
+            159,
+            164
+          ],
+          "section": "Decoy, HoloMask and their States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:holoprojector|semantic:skill:decoy": {
+      "status": "accepted",
+      "fingerprint": "69052ca087e165854c559125c88efbb2331c162011e3341ee7c7e67fe03d9730",
+      "reason": "Compare replicas that remain static versus those that act with the bearer, and regeneration timing; Decoy may also be used with eligible airborne deployment.",
+      "description": "Both create false representations that conceal which one is the real Trooper. Decoy places one or two static replicas when the user deploys. Holoprojector creates up to two holographic decoys that act with the bearer, can trigger enemy AROs and deployables, and can be recreated during play under Holoecho State's activation conditions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            124,
+            159,
+            162,
+            163
+          ],
+          "section": "Decoy, Holoprojector and their States"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Deployment Coherency checks for Decoys and Holoechoes"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:medikit|semantic:skill:doctor": {
+      "status": "accepted",
+      "fingerprint": "bf7a7fc4effcde447ff79ab87ecdcf1fc9df78017c4beffb6ee05766ca87729d",
+      "reason": "Compare ordinary VITA recovery, roll ownership and range without assuming universal Allied-only eligibility for direct Doctor (REA-038) or interpreting unresolved ReRoll notation (SRC-029).",
+      "description": "Both normally recover a VITA Trooper from Unconscious State; a failed recovery Roll sends the target to Dead State. Doctor uses the Doctor's WIP in Silhouette contact, with variants that can change recovery or rerolls. MediKit instead uses the allied target's PH, either through contact or following a successful ranged BS Attack Roll. Several successful MediKit hits in one Order can provide several PH Rolls, but ordinary recovery removes only one Wound if any succeeds.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            124
+          ],
+          "section": "Doctor and MediKit"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:nanoscreen|semantic:skill:sapper": {
+      "status": "accepted",
+      "fingerprint": "a996e0e614b89281c2151a4bfb6d8f7a1b4f44fdf75b87faece685913f8d3f7a",
+      "reason": "Compare personal defensive equipment with a stationary fortified State, rather than treating Nanoscreen as actual Partial Cover.",
+      "description": "Both provide defensive benefits without needing existing protective scenery. Nanoscreen automatically imposes -3 BS and grants +3 to Saving Rolls against eligible BS Attacks, excluding Comms Attacks. Sapper instead allows its user to enter Foxhole State during deployment or by spending a Long Skill, gaining all-direction Partial Cover, Mimetism (-3) and Courage while remaining stationary. Moving requires leaving Foxhole State and losing its benefits.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            111,
+            125,
+            161
+          ],
+          "section": "Sapper, Nanoscreen and Foxhole State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:x-visor|semantic:skill:marksmanship": {
+      "status": "accepted",
+      "fingerprint": "d01c268bcd9091625edcc624006522d04ebc358910e21094582e8a5ee8332767",
+      "reason": "Distinct types of accuracy improvements; neither changes the target's Saving Roll directly. Preserve X-Visor's broader declaration scope and Marksmanship-specific countermeasures.",
+      "description": "Both improve accuracy by reducing particular negative MODs. X-Visor changes Range MODs of -3 to 0 and -6 to -3, including Range-band Skills such as Discover and Suppressive Fire. Marksmanship instead allows the user to ignore the negative BS MODs from Partial Cover and Nanoscreen when declaring BS Attack; it does not remove their Saving Roll benefits.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100,
+            125,
+            127
+          ],
+          "section": "Marksmanship, Nanoscreen and X-Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:carbonite|semantic:hacking-program:oblivion": {
+      "status": "accepted",
+      "fingerprint": "d0e02a5b201d937e43a7c1b447840aeff1548fe3cf90e943978b52a1c39f9c1b",
+      "reason": "Compare base successful-hit resolution, not upgrades or Critical extra rolls.",
+      "description": "Both are Non-Lethal Comms Attacks against enemy Hackable Troopers or Hackers in Hacking Area. Carbonite forces two BTS Saving Rolls at PS 7 and can cause Immobilized-B; Oblivion forces one Saving Roll against halved BTS at PS 4 and can cause Isolated.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            60
+          ],
+          "section": "Carbonite and Oblivion"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:carbonite|semantic:hacking-program:trinity": {
+      "status": "accepted",
+      "fingerprint": "73100ef6aa5bc22078c099fd44befc9f69dc8a0a5ac3e5fbbb7eaab58351b646",
+      "reason": "Compare non-lethal control with damaging anti-Hacker offense, including distinct eligible targets, Burst and Saving Rolls.",
+      "description": "Both are Comms Attacks within the Hacker's Hacking Area. Carbonite targets Hackable enemies or enemy Hackers, with active Burst 2 and two BTS Saving Rolls per hit (PS 7, DA); a failed Save imposes Immobilized-B rather than a Wound. Trinity targets enemy Hackers only, has active Burst 3 and a +3 WIP MOD, and inflicts a Wound per failed BTS Saving Roll (PS 6).",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            61
+          ],
+          "section": "Carbonite and Trinity"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:cybermask|semantic:skill:impersonation": {
+      "status": "accepted",
+      "fingerprint": "2d2a421095e90fa853c3ae1ee2015a744c3ba7c4d0677610f301265b39faa9ca",
+      "reason": "Compare two entry mechanisms for Impersonation States, preserving IMP-2-only profiles and the NFB restriction.",
+      "description": "Both allow a Trooper to use an Impersonation Marker. Cybermask is a no-Roll Long Skill Hacking Program used outside enemy LoF to enter Impersonation-2 during play. Impersonation also grants forward deployment, normally in Impersonation-1, and permits re-entry during play using a Long Skill outside enemy LoF. The IMP-2 profile variant permits only Impersonation-2; Cybermask does not grant the deployment benefits or Impersonation-1.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            96,
+            166
+          ],
+          "section": "Cybermask, Impersonation and Impersonation State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:enhanced-reaction|semantic:skill:total-reaction": {
+      "status": "accepted",
+      "fingerprint": "57880aea80602f6f4dd538ddb874d203a1541d3afefaae701dad70a831052b52",
+      "reason": "Distinguish fixed reactive Burst granted by sustained Supportware from the weapon's full Burst granted by an inherent Skill. Do not assert an unverified combined-effect ruling.",
+      "description": "Both improve reactive fire. Enhanced Reaction is Supportware activated without a Roll by a Hacker on an allied REM within their Hacking Area; it grants Burst 2 in ARO while sustained, even beyond that initial area. Total Reaction is an Automatic Special Skill allowing the bearer to use its weapon's full Burst, including Burst MODs, in a BS Attack ARO against one activated target. It does not depend on a sustaining Hacker.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            60,
+            116
+          ],
+          "section": "Supportware, Enhanced Reaction and Total Reaction"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:oblivion|semantic:hacking-program:spotlight": {
+      "status": "accepted",
+      "fingerprint": "bb530624d7fd34b79edc4d59f738d111d4d51201e9b14e11f059cc1a04b609bb",
+      "reason": "Compare shared AP non-lethal resolution but distinct target eligibility, PS and resulting States.",
+      "description": "Both are non-lethal AP Comms Attacks with active Burst 2, forcing Saving Rolls against halved BTS. Oblivion (PS 4) targets Hackable enemies or enemy Hackers and imposes Isolated State on a failed Save. Spotlight (PS 5) does not require the target to be Hackable and instead imposes Targeted State on a failed Save.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            60
+          ],
+          "section": "Oblivion and Spotlight"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:spotlight|semantic:skill:forward-observer": {
+      "status": "accepted",
+      "fingerprint": "c562d58d950650817c133cdcc0387a7cff87f8f7b995f37c5c36ba21bbc7532c",
+      "reason": "Compare two methods of inflicting Targeted State, especially the different Saving Roll and targeting requirements under N5.3.",
+      "description": "Both are non-lethal WIP-based attacks that can impose Targeted State as a Short Skill or ARO. Forward Observer is a BS Attack requiring LoF and uses its own Range bands; a successful hit imposes Targeted without a Saving Roll. Spotlight instead operates within the Hacker's Hacking Area without requiring LoF or the target to be Hackable, but the target must fail a Saving Roll against halved BTS (PS 5).",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            60,
+            92,
+            171
+          ],
+          "section": "Hacking area, Spotlight, Forward Observer and Targeted State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:aerial|semantic:skill:super-jump": {
+      "status": "accepted",
+      "fingerprint": "0bc65ca3cb83e1b1829f3aa72adfbfc294b7b1ba721d681feb019d24e3c08a90",
+      "reason": "Explicitly distinguish the representation of flight from the movement rules it commonly accompanies; the rulebook explains their complementary roles.",
+      "description": "Aerial and Super-Jump often work together to represent flight, but serve different purposes. Super-Jump improves the Jump declaration and distance; Aerial itself grants no extra movement or jumping distance. Instead, while active it prevents Silhouette contact and Prone or Engaged State, prohibits Cautious Movement and prevents Boost weapons from activating against the user.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            86,
+            113
+          ],
+          "section": "Aerial and Super-Jump"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Aerial and Boost"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:berserk|semantic:skill:guard": {
+      "status": "accepted",
+      "fingerprint": "c5f3a1e51754d0b5043f44455c1ec5d11c19024c49348989fea49d29b4c734b4",
+      "reason": "Both extend the ability to initiate CC beyond initial contact but differ in whether contact must actually be reached; retain Aerial exception and Berserk SD exception.",
+      "description": "Both allow a CC Attack to be declared without starting in Silhouette contact. Berserk combines Move and CC Attack into a Long Skill, allowing movement up to both MOV values combined toward a target in LoF, but the user must actually reach contact or perform Idle. Guard instead permits CC Attack without reaching contact against targets in LoF and Zone of Control, allowing both combatants to use applicable contact-dependent CC effects. Guard cannot target an Aerial Trooper unless it is Unconscious.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            86,
+            95,
+            172
+          ],
+          "section": "Berserk, Aerial, Guard and Unconscious State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:bs-attack|semantic:skill:triangulated-fire": {
+      "status": "accepted",
+      "fingerprint": "18630f0170b15b26fb97be5add41f639643c624f524343b84f5abbe85574c8cf",
+      "reason": "Compare declaration economy and MOD scope; avoid treating Triangulated Fire as a general negation of targeting or maximum-range requirements.",
+      "description": "Both perform a ranged attack using the selected weapon's applicable Attribute and profile. Ordinary BS Attack is a Short Skill or ARO using the applicable Roll MODs. Triangulated Fire instead spends a Long Skill and requires LoF, ignoring both positive and negative Roll MODs while retaining Burst MODs. It cannot extend the weapon beyond its maximum range.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            118
+          ],
+          "section": "BS Attack and Triangulated Fire"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "BS Attack MODs and Long Skills"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:camouflage|semantic:skill:hidden-deployment": {
+      "status": "accepted",
+      "fingerprint": "eb423d68a151c06b0f7cf5eca6e60a04dd59c7294ac36e0c9ed6bb3a8c7019f8",
+      "reason": "Compare concealment methods, not mutually exclusive alternatives; Camouflage (1 Use) has additional limitations.",
+      "description": "Both let a Trooper conceal its Model during deployment. Camouflage places a visible Marker and can normally be regained during play; Hidden Deployment records a private position without placing a Model or Marker, and cannot be regained once revealed. A Trooper with both Skills may reveal as a Camouflaged Marker when emerging from Hidden Deployment under the applicable conditions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            95,
+            157,
+            161,
+            162
+          ],
+          "section": "Camouflage, Hidden Deployment and their States"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Camouflage (1 Use)"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:camouflage|semantic:skill:impersonation": {
+      "status": "accepted",
+      "fingerprint": "f8eb6f962b3b529866735a221cf681ac9e2924dc9a382f0aafee07c7b4c0b0c4",
+      "reason": "Different Marker deception and detection mechanics; preserve IMP-2-only profiles and Camouflage usage limits.",
+      "description": "Both can conceal a Trooper as a Marker that normally must be Discovered before it can be attacked. Camouflaged Markers can be revealed with one successful Discover Roll, applying any Mimetism MOD. Impersonation-1 requires a successful Discover at -3 to become Impersonation-2, followed by another successful Discover to reveal the Model; IMP-2-only profiles start at the latter stage. Impersonation also grants forward deployment options that Camouflage alone does not.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            96,
+            157,
+            166
+          ],
+          "section": "Camouflage, Impersonation and their States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:camouflage|semantic:skill:mimetism": {
+      "status": "accepted",
+      "fingerprint": "9f77e4e153ba9b8a84fe607db32d81804ddb6bc4f25247e892608d30fcc54900",
+      "reason": "Independent abilities rather than an implied automatic pairing; one-use and NFB exceptions remain in definitions.",
+      "description": "Both make a Trooper harder for enemies to engage or identify. Camouflage enables Camouflaged State and its Marker restrictions, whereas Mimetism imposes the listed MOD on eligible enemy BS Attacks and Discover Rolls without itself creating a Marker.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            102,
+            156,
+            157
+          ],
+          "section": "Camouflage, Mimetism and Camouflaged State"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Camouflage (1 Use) and failed Infiltration"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:cautious-movement|semantic:skill:move": {
+      "status": "accepted",
+      "fingerprint": "2cc9d164aee15ea89fff6e07b1fe237d9682ec7517a036f677fbb4f035537493",
+      "reason": "Compare Order economy and ARO exposure; preserve the Stealth exception and Hackable Model scope.",
+      "description": "Both move a Trooper using its MOV Attribute. Move is a Basic Short Skill that can be combined with another eligible Skill, including a second Move, and normally generates eligible enemy AROs. Cautious Movement spends the whole Order for up to the first MOV value, but can suppress enemy AROs when both endpoints meet its LoF, Zone of Control and applicable Hacking Area conditions. Stealth can modify those conditions; some Troopers cannot declare Cautious Movement at all.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            28,
+            32,
+            112
+          ],
+          "section": "Move, Cautious Movement and Stealth"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Stealth and Cautious Movement"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:chain-of-command|semantic:skill:mnemonica": {
+      "status": "accepted",
+      "fingerprint": "cfcfc2ccf63ede6d0c84cc9903055c98da302e545718dbc25879d3e69ba46a06",
+      "reason": "Different timing, host eligibility, trigger, and transferred abilities; Mnemonica also works without Lieutenant.",
+      "description": "Both can preserve command continuity when a Lieutenant becomes unavailable. Chain of Command appoints its eligible user as Lieutenant during the Loss of Lieutenant check, without extra abilities; Mnemonica transfers its user's WIP, Skill and any Lieutenant status with additional abilities to an eligible host at the end of the triggering Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            103
+          ],
+          "section": "Chain of Command and Mnemonica"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:climbing-plus|semantic:skill:super-jump": {
+      "status": "accepted",
+      "fingerprint": "7b631d5312db3f8b303536b3c4a820add738e054aa0b07a87aaf073fe45f98f6",
+      "reason": "Compare enhanced movement by surface contact versus airborne trajectory; retain profile-distance and Jet Propulsion variant scope.",
+      "description": "Both let their user declare the corresponding movement Skill as the first Basic Short Skill of an Order and combine it with another eligible Skill. Climbing Plus also allows movement along vertical surfaces with Move, Dodge or failed Guts Rolls, and permits eligible reactions while hanging. Super-Jump instead improves leaping across gaps or between elevations, requires a valid landing surface and increases the standard Long-Skill Jump distance to first MOV +4 inches.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            32,
+            34,
+            88,
+            113
+          ],
+          "section": "Climb, Jump, Climbing Plus and Super-Jump"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Vaulting while Climbing or Jumping"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:climb|semantic:skill:climbing-plus": {
+      "status": "accepted",
+      "fingerprint": "9496c2eafc9e571cc6bab4f9edbc583a8155d65aa504aee1482ce0a809180491",
+      "reason": "Climbing Plus extends Climb, Move, Dodge and failed-Guts movement; does not remove all cover restrictions.",
+      "description": "Both enable vertical movement. Ordinary Climb is a Long Skill and restricts a Trooper holding onto a vertical surface to Climb, whereas Climbing Plus permits Climb as the first Basic Short Skill and allows normal movement actions and other eligible Skills on vertical surfaces.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            32,
+            33,
+            88
+          ],
+          "section": "Climb and Climbing Plus"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Vaulting while Climbing or Jumping"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:climb|semantic:skill:jump": {
+      "status": "accepted",
+      "fingerprint": "98b021bedb9252b24de3bb25855e2be31ee5091ac20e590e0716d42beccab62e",
+      "reason": "Compare movement geometry, endpoint and restrictions. Profile-specific distances can replace the normal +2-inch allowance.",
+      "description": "Both are Long Skills that normally allow movement up to the first MOV value plus 2 inches without a Roll. Climb requires contact with a vertical surface and allows the Trooper to remain hanging between Orders. Jump crosses gaps or obstacles along a horizontal, vertical, diagonal or curved trajectory, but must reach a valid horizontal landing surface. Jump cancels Prone and denies Partial Cover for the entire Order; Climb also denies Partial Cover while climbing or hanging.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            32,
+            34
+          ],
+          "section": "Climb and Jump"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Vaulting while Climbing or Jumping"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:combat-jump|semantic:skill:parachutist": {
+      "status": "accepted",
+      "fingerprint": "09b149327c97217e0f934dd9fb299944c1e41b8e3dbefb273c9d1c9aa2b66277",
+      "reason": "Parachutist (Deployment Zone) is an exception to the enemy Deployment Zone restriction; Combat Jump has other landing restrictions.",
+      "description": "Both allow a Trooper to remain off-table and enter play during its Active Turn. Combat Jump attempts a PH Roll to land on an eligible horizontal surface, falling back to its own Deployment Zone table edge on failure; Parachutist enters at an eligible table edge without a Roll, normally outside the enemy Deployment Zone.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            89,
+            105
+          ],
+          "section": "Combat Jump and Parachutist"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:combat-instinct|semantic:skill:sixth-sense": {
+      "status": "accepted",
+      "fingerprint": "19dc43ce3a79fb6c58edfccf35d85c5616b1024855b134099a88ee77dfa1ba3e",
+      "reason": "Both defeat Stealth, but their other protections differ; Sixth Sense is not unrestricted 360-degree LoF.",
+      "description": "Both make enemy Stealth ineffective against the user. Combat Instinct also ignores Surprise Attack MODs. Sixth Sense instead permits reactions to attacks directed at the user from outside LoF and removes specified visibility, Dodge and Reset penalties, with exceptions for Immobilized and Isolated States. It does not generally ignore Surprise Attack MODs.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88,
+            111,
+            112
+          ],
+          "section": "Combat Instinct, Sixth Sense and Stealth"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Sixth Sense and Multispectral Visor Level 1"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:courage|semantic:skill:religious-troop": {
+      "status": "accepted",
+      "fingerprint": "4a9641c8ccf0adbdeb919dee106451e0244af27b64226264b04f70018c51ead2",
+      "reason": "Both still obey Loss of Lieutenant; Religious Troop has an additional Retreat exit restriction.",
+      "description": "Both allow Troopers to ignore Retreat and automatically pass Guts Rolls. Courage makes passing optional, while Religious Troop normally forces a pass and requires a successful WIP Roll to apply the effects of failing instead.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            110
+          ],
+          "section": "Courage and Religious Troop"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:courage|semantic:skill:warhorse": {
+      "status": "accepted",
+      "fingerprint": "fd56e4f8f1bdbf85c6b3584d0aef34179dd52b6b404b65ce24da6754dbb516b9",
+      "reason": "Compare distinct resolve effects and preserve the specific BS Attack (-X) protection; Warhorse is not a Guts Roll modifier.",
+      "description": "Both allow a Trooper to ignore Retreat. Courage also lets its bearer choose to pass Guts Rolls automatically, but does not protect against Loss of Lieutenant. Warhorse instead preserves Regular status during Loss of Lieutenant and Retreat, prevents Isolated State, and negates enemy BS Attack (-X) Special Skill MODs. Warhorse does not itself alter Guts Rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            118
+          ],
+          "section": "Courage and Warhorse"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:discover|semantic:skill:sensor": {
+      "status": "accepted",
+      "fingerprint": "07a91350e3c8303aa63de8432b998f2cae2c268b86d98b14e5d7e9b635ad194a",
+      "reason": "Compare ordinary targeted detection with area detection, including Sensor's separate bonus to Discover.",
+      "description": "Both reveal concealed enemy game elements. Discover is a Basic Short Skill or ARO that targets an eligible Marker in LoF and uses a WIP Roll with applicable MODs. Sensor is a Short Skill that simultaneously reveals Camouflaged and Hidden Deployment enemies within the user's Zone of Control on a WIP+6 Roll, without requiring LoF or applying Range or Mimetism MODs. Sensor also improves ordinary Discover against Camouflaged Markers.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            77,
+            111,
+            162
+          ],
+          "section": "Discover, Sensor and Hidden Deployment State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:doctor|semantic:skill:engineer": {
+      "status": "accepted",
+      "fingerprint": "dd606803aa31704569eda39d29168fe2a267b5c15e9d7b65b8b5441c29d349e4",
+      "reason": "The ordinary recovery distinction excludes explicit Technorganic, state-cancellation and other special exceptions.",
+      "description": "Both use the user's WIP Roll in Silhouette contact to recover Troopers. Doctor normally heals Unconscious VITA targets and kills on a failed recovery Roll; Engineer repairs STR targets even when conscious, inflicts a Wound on failed repair and can separately cancel eligible States.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            91,
+            116
+          ],
+          "section": "Doctor, Engineer and Technorganic"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:doctor|semantic:skill:paramedic": {
+      "status": "accepted",
+      "fingerprint": "fca9d770d7ab04cb2b0b25b8a937fcd066e65baaeb829f3d4f29d59778c0af86",
+      "reason": "Paramedic grants Equipment, rather than a second independently declared recovery Skill; explicit exceptions remain in owning records.",
+      "description": "Both provide a way to recover Unconscious VITA Troopers. Doctor normally uses the Doctor's WIP Roll in Silhouette contact, while Paramedic grants a MediKit that can be used in contact or at range and resolves recovery using the target's PH.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            105,
+            124,
+            116
+          ],
+          "section": "Doctor, Paramedic, MediKit and Technorganic"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:doctor|semantic:skill:regeneration": {
+      "status": "accepted",
+      "fingerprint": "8bb7d208ba93806cb6219d6022c84922e60aeb15291e49bf85fa9a8267a8cadf",
+      "reason": "Distinguish ordinary contact recovery from optional self-recovery in the States Phase; separate special Doctor exceptions from ordinary healing.",
+      "description": "Both can remove Wounds and cancel Unconscious State. Doctor normally requires a Short Skill in Silhouette contact with an Unconscious VITA target and uses the Doctor's WIP; failure puts the target in Dead State. Regeneration is optional self-recovery during the States Phase using the bearer's PH, remains active in Null States, and can remove a Wound even without Unconscious State; failure inflicts one additional Wound.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            109
+          ],
+          "section": "Doctor and Regeneration"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:dogged|semantic:skill:no-wound-incapacitation": {
+      "status": "accepted",
+      "fingerprint": "5d7007d0e82fe52c05389df88c791b864ccaacbe6e58904e3075bd89ac68c518",
+      "reason": "Timing and recovery are decisive; both can be bypassed by qualifying Shock effects.",
+      "description": "Both let a Trooper continue acting when entering Unconscious State. Dogged lasts only until that Player Turn's States Phase and prevents healing, while No Wound Incapacitation has no turn-end limit and allows recovery; another Wound while either is active causes death.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            104,
+            65
+          ],
+          "section": "Dogged, No Wound Incapacitation and Shock"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:dogged|semantic:skill:remote-presence": {
+      "status": "accepted",
+      "fingerprint": "52f22288741c5bc6a6d88bbea9b0cc71c19172678fac53652edc60500829db90",
+      "reason": "Compare continued activity versus a repairable second Unconscious level, including their explicit combination. Consider grouped presentation with NWI.",
+      "description": "Both alter the consequences of entering Unconscious State. Dogged lets the user continue acting for the rest of the Player Turn, but prevents healing and results in Dead State at the States Phase or after another Wound. Remote Presence instead gives STR Troopers a second Unconscious level and allows one successful Engineer or GizmoKit repair Roll to recover from either level. A STR Trooper with both Skills may activate Dogged on entering either level, not simply while already Unconscious.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            110
+          ],
+          "section": "Dogged and Remote Presence"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:dogged|semantic:skill:shasvastii": {
+      "status": "accepted",
+      "fingerprint": "44b28cb408ba5c4e1da1c4184da46db781f13b418313512e197f508fb1987869",
+      "reason": "Compare distinct Unconscious-state exceptions: operational activity versus scenario scoring, not equivalent additional Wounds.",
+      "description": "Both change the effects of entering Unconscious State. Dogged temporarily allows the Trooper to continue acting, prevents healing and ends in Dead State. Shasvastii does not restore activity or negate the normal Unconscious restrictions; its Embryo rules instead keep the Trooper counted for Retreat and relevant scenario Victory Point calculations during play, but not for end-of-game Victory Points.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            91,
+            111
+          ],
+          "section": "Dogged and Shasvastii"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:explode|semantic:skill:exrah": {
+      "status": "accepted",
+      "fingerprint": "5905d196e66b8b1f7b698d9feecadf81e256e13b167ef5a3aa507b3a375ace2f",
+      "reason": "Both replace ordinary recoverable incapacitation with death, but Explode has distinct attack timing and exceptions. Do not infer interactions between both Skills on a single profile.",
+      "description": "Both normally send their user to Dead State upon entering Unconscious State instead of leaving them available for recovery. Exrah does so directly without an extra Wound. Explode instead resolves an automatic Direct Template Attack at the end of the Order before removing the user. It does not activate if the user enters Dead State directly or activates Dogged or No Wound Incapacitation on entering Unconscious State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92
+          ],
+          "section": "Explode and Exrah"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:forward-deployment|semantic:skill:infiltration": {
+      "status": "accepted",
+      "fingerprint": "ae8842bbfabdf859496e273301b7ead3796e2e6b42743388a1b0e72d58a26008",
+      "reason": "Do not assume Forward Deployment permits an unlimited area or that Infiltration in the user's half requires a Roll.",
+      "description": "Both allow a Trooper to deploy beyond its own Deployment Zone. Forward Deployment grants the listed extra distance without a Roll, while Infiltration permits deployment anywhere in the player's half and a PH-3 attempt into the opposing half outside the enemy Deployment Zone.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            97
+          ],
+          "section": "Forward Deployment and Infiltration"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Camouflage (1 Use) and failed Infiltration"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:forward-deployment|semantic:skill:strategic-deployment": {
+      "status": "accepted",
+      "fingerprint": "9fa01b14325de22c30f547e9438e305f9b72e43e0798f4f7fcb6e228f8acd48d",
+      "reason": "Although Strategic Deployment grants Forward Deployment mechanically, the contrast between individual and Fireteam-wide deployment is independently useful.",
+      "description": "Both extend deployment beyond the player's Deployment Zone. Forward Deployment applies to its user at the listed distance. Strategic Deployment instead lets its user and their Fireteam deploy as if they had Forward Deployment (+4 inches), provided the user deploys first as Team Leader; this becomes +8 inches when a scenario or tournament rule already grants Forward Deployment (+4 inches) to a member.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            112
+          ],
+          "section": "Forward Deployment and Strategic Deployment"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:hidden-deployment|semantic:state:camouflaged": {
+      "status": "rejected",
+      "fingerprint": "e5ce5876d748775f6006616aae8da691594cf906830bce8790d472fa8e227d08",
+      "reason": "The useful contrast is between the two Skills or the two States. A mixed-level comparison repeats the accepted Camouflage/Hidden Deployment Skill comparison and obscures the distinction between granting a State and being in it. Review Hidden Deployment State versus Camouflaged State separately.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            87,
+            95,
+            157,
+            161,
+            162
+          ],
+          "section": "Camouflage, Hidden Deployment and their States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:impersonation|semantic:skill:infiltration": {
+      "status": "accepted",
+      "fingerprint": "4dd2b52c76e7a9f00c209c5bf920e5c54c19322ad54202820affdd8479304734",
+      "reason": "Preserve profile-specific Infiltration Roll variants, unresolved bare ReRoll notation (SRC-033), and IMP-2-only scope; compare the baseline deployment geometries and Roll requirements.",
+      "description": "Both allow forward deployment with a riskier attempt to deploy farther forward. Infiltration allows deployment in the player's half without a Roll and normally requires PH-3 to deploy in the enemy half, excluding the enemy Deployment Zone. Impersonation allows deployment outside that Zone without a Roll and uses WIP to attempt entry into it, with its applicable Impersonation Marker State. Failure of either attempt places the Trooper as a Model at their own Deployment Zone edge and removes accompanying Deployables.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            96,
+            97
+          ],
+          "section": "Impersonation and Infiltration"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Camouflage (1 Use) and failed Infiltration"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:intuitive-attack|semantic:skill:speculative-attack": {
+      "status": "accepted",
+      "fingerprint": "4ef30d222cd7db4644bb45fa0e2237146f3fa97656a2e889bcd1f10cf7e7eceb",
+      "reason": "Compare the specific weapon Traits, target eligibility, single attack Roll, Burst and MOD treatment. Speculative Attack does not independently grant permission to attack protected Markers.",
+      "description": "Both are Long Skills using a compatible weapon at Burst 1. Intuitive Attack can attack targets protected by Zero Visibility Zones or States requiring Discover, using one unmodified WIP Roll; it also has special Deployable placement rules. Speculative Attack can attack outside LoF along a valid trajectory, using the weapon's applicable Attribute with a -6 MOD and Range MODs, ignoring other negative MODs. Eligible Circular Impact Templates may use an offset impact point.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            49
+          ],
+          "section": "Speculative Attack and Intuitive Attack"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "BS Attack MODs and Long Skills"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:jump|semantic:skill:super-jump": {
+      "status": "accepted",
+      "fingerprint": "1a3569c107dc05ddcc88c5f241d48ea644b75aaccb866da029dc149d46dc52e9",
+      "reason": "Profile distance and Jet Propulsion variants are separate exceptions.",
+      "description": "Both enable leaps over obstacles and gaps. Ordinary Jump is a Long Skill; Super-Jump allows Jump as the first Basic Short Skill, so it can be combined with another eligible Skill, and increases the standard Long-Skill jumping distance from first MOV +2 inches to first MOV +4 inches.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            34,
+            113
+          ],
+          "section": "Jump and Super-Jump"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Vaulting while Climbing or Jumping"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:lieutenant|semantic:skill:tactical-awareness": {
+      "status": "accepted",
+      "fingerprint": "4fec31d1e75e71db3b4eac83d159ea3a2be6bc37331184bd4dcedc9ba67bcf8b",
+      "reason": "Compare additional Order types and eligibility; retain distinct Order generation timing and command responsibilities.",
+      "description": "Both provide an additional Order kept outside the regular Order Pool. Lieutenant identifies the army's commanding officer and grants a Special Lieutenant Order, normally reserved for that Trooper unless another rule reallocates it. Tactical Awareness independently grants a Tactical Order to its bearer, including when placed on the table during the Orders Phase. A Tactical Awareness bearer acting as Team Leader can spend that Order to activate its Fireteam.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            99,
+            115
+          ],
+          "section": "Order types, Lieutenant and Tactical Awareness"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:limited-cover|semantic:skill:no-cover": {
+      "status": "accepted",
+      "fingerprint": "1c785ca4d217d1957c37d76f1ab99ab282e7d64fc7d4547c2345f8fbcb6987b7",
+      "reason": "If both apply, No Cover is the more severe restriction.",
+      "description": "Both restrict the protection granted by Partial Cover. Limited Cover removes the negative BS MOD imposed on attackers but retains other applicable Cover benefits, while No Cover removes all Partial Cover MODs.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100,
+            104
+          ],
+          "section": "Limited Cover and No Cover"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:martial-arts|semantic:skill:natural-born-warrior": {
+      "status": "accepted",
+      "fingerprint": "c4b056e5b0b8605f4c37feea97a76e3db472174bb6f1f53e681212a279813918",
+      "reason": "Compare offensive and defensive CC modifiers. Natural Born Warrior negates negative opponent-imposed MODs rather than canceling the opponent's entire Martial Arts Skill.",
+      "description": "Both improve Close Combat performance. Martial Arts grants Level-specific attack, opponent and Burst or Special Dice MODs. Natural Born Warrior instead ignores negative MODs imposed by the opposing Trooper when both declare opposing CC Attacks in a Face to Face Roll. It does not cancel the opponent's own positive CC, Burst or Special Dice benefits from Martial Arts.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100,
+            103
+          ],
+          "section": "Martial Arts and Natural Born Warrior"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:nco|semantic:skill:strategos": {
+      "status": "accepted",
+      "fingerprint": "32a1ae79e0143d9d8b3e2498ff3322624b6345d72cbb4bb39baacbc27db1924f",
+      "reason": "Compare two distinct reallocations of existing Special Lieutenant Orders, not additional Order generation.",
+      "description": "Both allow Special Lieutenant Orders to be used differently from their normal personal expenditure. NCO converts them into Tactical Orders for the NCO's own use, even across Combat Groups, and may activate a Fireteam as Team Leader. Strategos requires the bearer to be the Lieutenant and converts those Orders into Regular Orders for the Lieutenant's Combat Group at Order Count. Strategos also provides deployment benefits, with Level 2 adding a Combat Group transfer benefit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            11,
+            104,
+            113
+          ],
+          "section": "Order types, NCO and Strategos"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:nco|semantic:skill:tactical-awareness": {
+      "status": "accepted",
+      "fingerprint": "f6d07ab1e6dbd00effecdc5b120ce9ad56371d5b0f4686c6de4a7072f1ee54f3",
+      "reason": "Different source of Orders; NCO does not generate an extra Lieutenant Order.",
+      "description": "Both provide Tactical Orders that can be used by their holder, including to activate a Fireteam when acting as its Leader. NCO converts existing Special Lieutenant Orders, whereas Tactical Awareness generates an additional Tactical Order of its own.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            104,
+            115
+          ],
+          "section": "NCO and Tactical Awareness"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:neurocinetics|semantic:skill:total-reaction": {
+      "status": "accepted",
+      "fingerprint": "d85579e2db7cc186cbbbfdae1b6a1de8a50eeab8991011a2021126662c266840",
+      "reason": "Active-Turn tradeoff distinguishes them.",
+      "description": "Both allow full BS Weapon Burst against a single target in the Reactive Turn. Neurocinetics reduces Active-Turn BS Weapon Burst to 1 and restricts Burst MODs to the Reactive Turn, whereas Total Reaction grants the full-Burst ARO without that Active-Turn penalty.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            104,
+            116
+          ],
+          "section": "Neurocinetics and Total Reaction"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:no-wound-incapacitation|semantic:skill:remote-presence": {
+      "status": "accepted",
+      "fingerprint": "70812a6dc7fe88e7202dcad48f523813979cad4d5822596aeb7c013d6b1a1fa2",
+      "reason": "Compare continued activity with a repairable second Unconscious level. Consider grouped presentation with Dogged.",
+      "description": "Both improve survival after a Trooper reaches Unconscious State, but No Wound Incapacitation lets the user continue acting and remain healable; a further Wound or failed healing Roll sends the user to Dead State. Remote Presence instead gives STR Troopers two Unconscious levels and allows one successful Engineer or GizmoKit repair Roll to recover from either. A STR Trooper with both Skills may activate No Wound Incapacitation on entering either level, not merely while already Unconscious.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            104,
+            110
+          ],
+          "section": "No Wound Incapacitation and Remote Presence"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:protheion|semantic:skill:regeneration": {
+      "status": "accepted",
+      "fingerprint": "03d28680f44ca4bfa3d0edb1b6479e300a476e20b9a7184ad9b20fbe73b30e62",
+      "reason": "Distinct self-recovery mechanisms; preserve the FAQ limit on excess failed Saving Rolls and the original-VITA cap.",
+      "description": "Both allow a Trooper to recover its own Wounds. Regeneration uses an optional PH Roll in the States Phase, removing one Wound on success or adding one on failure. Protheion instead heals through Wounds inflicted in Close Combat against VITA targets or a Coup de Grâce, and can increase the user's VITA up to two points above its original value after existing Wounds are removed. Excess failed Saving Rolls after the target reaches Dead State provide no additional benefit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            109
+          ],
+          "section": "Protheion and Regeneration"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Protheion and excess failed Saving Rolls"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:religious-troop|semantic:skill:warhorse": {
+      "status": "accepted",
+      "fingerprint": "93f9be4e649a0035eb045bceefdf415ab6b5a2cb3a623f654b952a6232ff438c",
+      "reason": "Compare shared Retreat protection with differing Guts and command effects; retain unresolved Religious Troop (Total) qualifier SRC-028 without assigning an effect.",
+      "description": "Both allow the bearer to ignore Retreat. Religious Troop automatically passes Guts Rolls, requiring a successful WIP Roll to apply failed-Guts effects instead, and remains affected by Loss of Lieutenant. Warhorse does not modify Guts Rolls but preserves Regular status during Loss of Lieutenant and Retreat, prevents Isolated State and negates enemy BS Attack (-X) Special Skill MODs.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            110,
+            118
+          ],
+          "section": "Religious Troop and Warhorse"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:suppressive-fire|semantic:skill:total-reaction": {
+      "status": "accepted",
+      "fingerprint": "8c24a3986973a1c442463fa2aae17705646441e2ef93ce0e6bc70c347dd8df23",
+      "reason": "Compare a cancellable weapon-mode State with automatic use of native weapon Burst; do not imply their effects cannot coexist.",
+      "description": "Both allow multiple shots in a BS Attack ARO against one target. Suppressive Fire requires entering a cancellable State with a compatible weapon, using its SF Mode at Burst 3 and a maximum range of 24 inches, while imposing -3 on enemy Face to Face Rolls within that range. Total Reaction instead automatically permits the selected weapon's full Burst with applicable Burst MODs, without requiring entry into Suppressive Fire State or using its range bands.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            85,
+            116,
+            171
+          ],
+          "section": "Suppressive Fire, Total Reaction and Suppressive Fire State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:tech-recovery|semantic:skill:technorganic": {
+      "status": "accepted",
+      "fingerprint": "dfbde2152f9f72355577f167660651272a5fac036bda00ad26a7dbfc1aaab764",
+      "reason": "Compare separate expansions to recovery eligibility rather than treating similar names as equivalent. Tech-Recovery does not cancel Unconscious; Technorganic is limited to that State.",
+      "description": "Both broaden the ways a Trooper can be recovered. Tech-Recovery allows an allied GizmoKit to cancel eligible Engineer-removable States other than Unconscious on the user's PH Roll, with no penalty on failure. Technorganic instead allows Doctor, Engineer, MediKit or GizmoKit to cancel the user's Unconscious State regardless of VITA or STR; it does not extend ordinary healing or repair eligibility outside Unconscious State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            115,
+            116
+          ],
+          "section": "Tech-Recovery and Technorganic"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:camouflaged|semantic:state:hidden-deployment": {
+      "status": "accepted",
+      "fingerprint": "bb30ede2773ac81ac723c51da36d116b197c24a0a2be3454cd292b320ade07f3",
+      "reason": "The State-to-State comparison addresses representation, targeting, Orders and cancellation rather than which Skills grant the States.",
+      "description": "Camouflaged State leaves a Marker on the table that can normally be revealed with Discover. Hidden Deployment State leaves no Model or Marker on the table, withholds the Trooper's Order from the Order Pool, and requires a rule such as Sensor to Discover the concealed Trooper. Hidden Deployment ends when the Trooper declares an Order or ARO and cannot be regained; Camouflaged State can normally be regained under its activation conditions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            157,
+            161,
+            162
+          ],
+          "section": "Camouflaged State and Hidden Deployment State"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Camouflage (1 Use)"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:camouflaged|semantic:state:impersonation-2": {
+      "status": "accepted",
+      "fingerprint": "fe915054d0a7fc3da6d44e8c73cba735e50e57861d532367ea63937a9eaf9e3e",
+      "reason": "Compare single-Discover Marker States rather than deployment skills; distinguish Intuitive Attack eligibility and Mimetism.",
+      "description": "Both represent a Trooper with a Marker that normally must be Discovered before being attacked, and a successful Discover reveals the Model. Discover against Camouflaged Markers applies any Mimetism MOD they possess; Impersonation-2 does not impose the special -3 Discover penalty of Impersonation-1. Intuitive Attack can target a Camouflaged Marker under its requirements, but cannot target an Impersonation Marker.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            49,
+            157,
+            158,
+            166
+          ],
+          "section": "Intuitive Attack, Camouflaged and Impersonation States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:dead|semantic:state:unconscious": {
+      "status": "accepted",
+      "fingerprint": "3561cccd2cc418a8a68eaf7582b79312440eb91ee9cd0bf9adaac1168bc1812c",
+      "reason": "Compare recoverable incapacitation with ordinary irreversible removal; preserve explicit special-rule exceptions.",
+      "description": "Both are Null States that normally prevent Order generation and Victory Point contribution. An Unconscious Trooper remains on the battlefield and in its Combat Group, and can recover by removing enough Wounds. A Dead Trooper is removed from the table and Combat Group and cannot normally recover, unless a mission or scenario specifies otherwise. Special Skills such as Remote Presence can alter the Wound threshold for entering Dead State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            110,
+            159,
+            172
+          ],
+          "section": "Remote Presence, Dead and Unconscious States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:decoy|semantic:state:holoecho": {
+      "status": "accepted",
+      "fingerprint": "8a157b238c4c130d5f043877ca90a736238976b9bb93d699415d41be3cb42b0c",
+      "reason": "Compare behavior of replica representations and cancellation; keep State details distinct from the granting Skill and equipment.",
+      "description": "Both conceal which representation is the real Trooper using up to two replicas. Decoy replicas remain static and may be represented by other Marker States during deployment. Holoecho replicas instead act with the real bearer, maintain Coherency, and count as real Troopers for LoF, ARO and enemy deployable activation. Holoecho State can be regained under its activation conditions; Decoy State is deployment-based.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            159,
+            162,
+            163
+          ],
+          "section": "Decoy and Holoecho States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:disconnected|semantic:state:isolated": {
+      "status": "accepted",
+      "fingerprint": "7810d9953ee01b6c972eaeeb304bb775392f753cc7e928c632855af2e957affb",
+      "reason": "Distinguish a Peripheral-specific Null State from disruption of a Trooper's command and communication capabilities; preserve Cyberplug exception and distinct recovery routes.",
+      "description": "Isolated cuts a Trooper off from its Order Pool and disables Comms-related capabilities, but does not prohibit all Skill declarations. Disconnected is a Null State that prevents a Peripheral from activating or declaring Orders or AROs. Isolation of a Peripheral or its Controller can cause Disconnected, but Cyberplug Peripherals switch to Autonomous instead when their Controller is Isolated or Null. Cancellation of Disconnected depends on its cause; Isolation can be canceled by Reset at WIP -9 or Engineer.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            107,
+            160,
+            168
+          ],
+          "section": "Cyberplug Peripheral, Disconnected and Isolated States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:holoecho|semantic:state:holomask": {
+      "status": "accepted",
+      "fingerprint": "38734e130f730c6e7ce7466c8470d8b17e47aba0ffddbc4ec8a393a71f750299",
+      "reason": "Compare identity deception and positional deception at State level, including their explicitly permitted combination.",
+      "description": "Both conceal information about a Trooper and can be revealed by Discover. HoloMask disguises the bearer as a permitted same-Silhouette Trooper while retaining its real profile. Holoecho creates mobile replicas, concealing the bearer's actual position and providing separate targets for reactions. They can be combined so that the bearer and its replicas represent the same permitted imitated Trooper.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            162,
+            163,
+            164
+          ],
+          "section": "Holoecho and HoloMask States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:immobilized-a|semantic:state:immobilized-b": {
+      "status": "accepted",
+      "fingerprint": "4126bc60039c13a13890074e94f9a3670a273d57b6005996ec81c909e62ce224",
+      "reason": "Different permitted escape Skills; avoid conflating them with the attacks that inflict them.",
+      "description": "Both severely limit declarations and can be canceled by Engineer. Immobilized-A permits Dodge at PH -6, while Immobilized-B permits Reset at WIP -3; a successful qualifying roll of the permitted Skill can cancel the corresponding State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            164,
+            165
+          ],
+          "section": "Immobilized-A and Immobilized-B States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:immobilized-b|semantic:state:isolated": {
+      "status": "accepted",
+      "fingerprint": "dabca3fcbebdfd674cd1188a636d3d4f94e6ee261e528b27396878746b39e0b3",
+      "reason": "Compare declaration restrictions and Order/Comms disruption, including recovery difficulty.",
+      "description": "Both restrict a Trooper and can be canceled by a successful Reset or Engineer. Immobilized-B limits declarations to Reset at WIP -3, but the Trooper continues to contribute Orders. Isolated permits ordinary eligible actions but prevents receiving Order Pool Orders, disables Comms capabilities and makes the Trooper Irregular on subsequent affected turns. Its Reset penalty is WIP -9.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            165,
+            168
+          ],
+          "section": "Immobilized-B and Isolated States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:impersonation-1|semantic:state:impersonation-2": {
+      "status": "accepted",
+      "fingerprint": "ed1ed4ef6cbeec64670726317d98d85579eb4218e7e1db281831a43ffd17abdd",
+      "reason": "Compare sequential protection levels, including the distinct Discover results and eligibility to activate each level.",
+      "description": "Both conceal a Trooper as an Impersonation Marker and prohibit direct Attacks and Intuitive Attack while unrevealed. Discover against IMP-1 has a special -3 MOD; success changes the Marker to IMP-2 without revealing the Model. Discover against IMP-2 has no special Impersonation penalty and success reveals the Model, permitting Discover + Attack. Some profiles and Cybermask grant only IMP-2.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            96,
+            166
+          ],
+          "section": "Cybermask, Impersonation and Impersonation States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:possessed|semantic:state:sepsitorized": {
+      "status": "accepted",
+      "fingerprint": "6a4b8bd1fe92f73767323aaa39804b560b100dd2dcb08125f8279f0fb826b1ad",
+      "reason": "Compare transferred control, profile use, Combat Group membership and reversibility; avoid asserting a general cure for Sepsitorized.",
+      "description": "Both transfer practical control to the opposing player without contributing Orders or Victory Points to either side. Possessed uses the special Possessed Trooper profile and can be canceled by the owner using a Command Token in the Tactical Phase or a successful Total Control program. Sepsitorized removes the Trooper from its original Combat Group, does not replace its profile with the Possessed profile, and has no ordinary cancellation procedure.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            169,
+            170
+          ],
+          "section": "Possessed and Sepsitorized States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:state:stunned|semantic:state:targeted": {
+      "status": "accepted",
+      "fingerprint": "625148b2d4aa1a5fbba6e903f6e161c7927c53273af364784863b4faba04de96",
+      "reason": "Compare restrictions, affected Rolls and duration; retain distinct Doctor/Engineer and Reset recovery routes.",
+      "description": "Both impair a Trooper without necessarily incapacitating it. Stunned prohibits Attacks and penalizes its own Rolls by -3 except Saving Rolls; it ends automatically at the start of the States Phase or can be canceled by Doctor for VITA or Engineer for STR. Targeted instead grants +3 to opposing BS Attack, Comms Attack and Discover Rolls, penalizes the target's Reset by -3 and prevents Cautious Movement and Stealth. It persists until canceled by Reset, Engineer or an applicable rule.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            170,
+            171
+          ],
+          "section": "Stunned and Targeted States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:core|semantic:term:duo": {
+      "status": "accepted",
+      "fingerprint": "526880f94dfb7daa0c401ab9cc27f104b7befd23d57ae14b66d829b0d50e3f27",
+      "reason": "Both are Fireteam types; a grouped Duo/Haris/Core presentation can avoid repeating the same creation and integrity rules.",
+      "description": "Both activate multiple Troopers with a single Regular Order. Duo normally starts with two members, while Core starts with three to five. Army Fireteams Charts determine permitted compositions and exceptions; losing members does not change the original Fireteam type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            132
+          ],
+          "section": "Fireteams: Basic Rules and Fireteam Types"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            4
+          ],
+          "section": "Fireteam type and member loss"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:core|semantic:term:fireteam-level": {
+      "status": "accepted",
+      "fingerprint": "6174e272d7f97138a235b62cdd1a729ae5dff0846e28de3d6537757b05c67c15",
+      "reason": "Distinguish formation type and total membership from composition-based bonus levels; not interchangeable terms.",
+      "description": "Core is a Fireteam type normally formed with three to five members. Fireteam Level instead determines cumulative bonuses from the number of members belonging to the same Unit or treated as equivalent by the Fireteams Chart. A five-member Core can therefore be Level 1 if all members are from different, non-equivalent Units; losing members may change its Level without changing its type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            132,
+            135
+          ],
+          "section": "Fireteam Types and Fireteam Bonuses"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            4
+          ],
+          "section": "Fireteam type and member loss"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:core|semantic:term:haris": {
+      "status": "accepted",
+      "fingerprint": "9b82034bc706f95f6ff87711f6f5b989b8d170ccb9d67a7e445b8cc5b7f71f6f",
+      "reason": "Type does not change just because members leave; avoid inferring Level from type.",
+      "description": "Both are Fireteam types that can be created with three Troopers. Haris is normally created with exactly three, while Core can normally be created with three to five; Army Fireteams Charts determine permitted compositions and exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            132,
+            135
+          ],
+          "section": "Fireteam types and Fireteam Level"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            4
+          ],
+          "section": "Fireteam type and member loss"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:duo|semantic:term:haris": {
+      "status": "accepted",
+      "fingerprint": "f615abba8c9f8d9472db40871fe09247c3589b63d082dbf5e16d04abe902c3d4",
+      "reason": "Eligible compositions and exceptions are owned by the Army's Fireteams Chart.",
+      "description": "Both are Fireteam types that activate multiple Troopers together. Duo normally starts with two members and Haris with three, but losing a member does not turn a Haris into a Duo.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            132
+          ],
+          "section": "Fireteam types"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            4
+          ],
+          "section": "Fireteam type and member loss"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:low-visibility-zone|semantic:term:poor-visibility-zone": {
+      "status": "accepted",
+      "fingerprint": "b734fca8b41da985428f7a80829bc8d1d0df1705d7599bb642d176f78655dde8",
+      "reason": "Only the most restrictive applicable visibility-zone MOD applies.",
+      "description": "Both impose MODs on Rolls for Skills or Equipment requiring Line of Fire from, into or through the zone, except Dodge. Low Visibility applies -3 and Poor Visibility applies -6; overlapping visibility MODs do not stack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            144
+          ],
+          "section": "Visibility Conditions"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:poor-visibility-zone|semantic:term:zero-visibility-zone": {
+      "status": "accepted",
+      "fingerprint": "e39a2afd14b0e9cb5988bd63d98ab5b5793bc34a56da7927565de1d813afb31b",
+      "reason": "Differentiate reduced visibility from normally blocked Line of Fire, including the return-fire exception.",
+      "description": "Poor Visibility allows Line of Fire but imposes a -6 MOD on relevant Rolls, except Dodge. Zero Visibility normally prevents Line of Fire from, into or through the zone; a Trooper targeted by a BS Attack crossing it treats it as Poor Visibility when drawing Line of Fire to the attacker.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            144
+          ],
+          "section": "Visibility Conditions: Poor and Zero Visibility"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:term:white-noise-zone|semantic:term:zero-visibility-zone": {
+      "status": "accepted",
+      "fingerprint": "15293ff55425f2464c948ffa06829def50f69270f5afc4fc36e86a41752f0393",
+      "reason": "Compare zone effects, not their means of creation; retain the explicit Multispectral Visor restriction.",
+      "description": "Zero Visibility normally blocks Line of Fire for Troopers, subject to exceptions such as Multispectral Visors. White Noise instead acts as Zero Visibility only for Troopers with Marksmanship, a Multispectral Visor or other specified Equipment. When a Visor user is attacked through White Noise, their Visor cannot reduce the resulting Poor Visibility MOD.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            66,
+            144
+          ],
+          "section": "Smoke Ammunition and Visibility Conditions: Zero Visibility and White Noise"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:trait:boost|semantic:trait:perimeter": {
+      "status": "accepted",
+      "fingerprint": "b11b74e8ed91a6c2f835a0a73239d59f78e7c03412aa230ea4bb817016cb1fcd",
+      "reason": "Distinguish placement from subsequent triggering; Perimeter does not imply Boost, and the FAQ excludes Aerial Troopers from triggering Boost.",
+      "description": "Perimeter changes where a Deployable may be placed, allowing placement wholly within the user's Zone of Control along a passable path. Boost instead governs an already deployed weapon's reaction to an eligible enemy Model acting within its own Zone of Control: it moves into contact and detonates. Blocked paths and exempt Markers prevent triggering; Aerial Troopers do not trigger it.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            69,
+            82,
+            175
+          ],
+          "section": "Perimeter Weapons, Boost and Place Deployable"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Aerial Troopers and Boost"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:trait:direct-template|semantic:trait:impact-template": {
+      "status": "accepted",
+      "fingerprint": "9c3644224b4d315ef98e73b5ba97d6916295b8c5835d1c83ad0b7eefd6785e68",
+      "reason": "Intuitive Attack, Targetless and Speculative Attack have their own procedures.",
+      "description": "Both affect game elements within a template. Ordinary Direct Template Attacks place the template from the attacker and need no hit Roll, while Impact Template Attacks place it at the point of impact and resolve an Attack Roll separately against each affected target's eligible reaction.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            45,
+            46,
+            47
+          ],
+          "section": "Direct Template and Impact Template Weapons"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            2
+          ],
+          "section": "Direct Template secondary targets and Line of Fire"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:trait:disposable-x|semantic:trait:non-reloadable": {
+      "status": "accepted",
+      "fingerprint": "d02bf2b1bf807b3d9f18be819b42f51579397744330222751340b01c93da8c9d",
+      "reason": "Compare initial limited uses and permanent depletion; the traits can coexist and Non-Reloadable does not itself specify the number of uses.",
+      "description": "Disposable (X) limits an item's uses, which are expended when declared even if the declaration fails or is illegal. Eligible Disposable items can normally recover expended uses through Reload or Baggage; Non-Reloadable prevents such recovery and cancellation of that item's Unloaded State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            83,
+            120,
+            175
+          ],
+          "section": "Disposable, Non-Reloadable, Reload and Baggage"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:trait:indiscriminate|semantic:trait:targetless": {
+      "status": "accepted",
+      "fingerprint": "d08bac38a3069f3c9a745fd30b791ebffd3838321fdae098b24df8a3ecc171be",
+      "reason": "Compare absence of a valid nearby target with absence of a designated enemy target; neither is unrestricted placement or an automatic bypass of Minelayer.",
+      "description": "Both permit use without an ordinary enemy target. Indiscriminate allows use or deployment even with Camouflage and Hiding Markers in the Area of Effect or no valid target nearby. Targetless allows a weapon to fire without designating an enemy target, but still requires Line of Fire to the Active Trooper in the Reactive Turn.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            175
+          ],
+          "section": "Indiscriminate and Targetless"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:chain-colt|semantic:weapon:chain-rifle": {
+      "status": "accepted",
+      "fingerprint": "012eecfa47bd6dcd5f667ab1fee95dda150efb4797e4920226b81238c16e2f72",
+      "reason": "Comparison of printed base weapon profiles, not individual Trooper bonuses.",
+      "description": "Both printed profiles use Normal Ammunition, PS 7, Burst 1 and a single ARM Saving Roll, with Intuitive Attack and Direct Template Traits. The Chain-colt uses the Small Teardrop Template, while the Chain Rifle uses the Large Teardrop Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Weapon Chart: Chain-colt and Chain Rifle"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:chain-colt|semantic:weapon:nanopulser": {
+      "status": "accepted",
+      "fingerprint": "b0b811f27b5a5a4173a01f211fbe721eb90d3f2e04505a21573329a07b9c532d",
+      "reason": "Compare printed base profiles; the different Saving Roll Attribute is a weapon-profile distinction, not a change to Normal Ammunition.",
+      "description": "Both use a Small Teardrop Direct Template, Normal Ammunition, PS 7, Burst 1 and Intuitive Attack. Each hit requires one Saving Roll, using ARM for the Chain-colt and BTS for the Nanopulser.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Weapon Chart: Chain-colt and Nanopulser"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:chest-mine|semantic:weapon:mines": {
+      "status": "accepted",
+      "fingerprint": "f1e548bdafb04d2150f2a5ee33ce75af9bd9b9f3561e60811bc6fbaf9f1d5864",
+      "reason": "The similar name is misleading: Chest Mines explicitly do not apply the shared Mines rule.",
+      "description": "Ordinary Mines are independent Deployable Weapons that trigger automatically under the Mine rules. Chest Mines instead stay with their bearer and are used as a Direct Template Weapon in BS Mode or a CC Weapon in CC Mode. Their two modes share two uses; the CC Mode can affect all enemies in contact if the bearer wins the Face to Face Roll, but cannot be used with an ally in contact.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            72
+          ],
+          "section": "Mines and Chest Mines"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:crazykoala|semantic:weapon:madtraps": {
+      "status": "accepted",
+      "fingerprint": "36f64fe3673fa8ee1f5704f761696584f7791ef7e871da18ac846c79ac12a29d",
+      "reason": "A shared triggering mechanism with distinct ammunition and effects.",
+      "description": "Both are Perimeter Deployables that use Boost to move to an eligible triggering enemy and detonate. Crazykoalas inflict Shock damage, while Madtraps use Non-Lethal PARA Ammunition to cause Immobilized-A on a failed PH-6 Saving Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            69,
+            65,
+            186,
+            187
+          ],
+          "section": "Boost, Shock, PARA and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:crazykoala|semantic:weapon:wildparrot": {
+      "status": "accepted",
+      "fingerprint": "d173f3f4c4c75f2ccbad4748db5eb575f0dcdff1a64bd18b7e55cdd2c51d2cdd",
+      "reason": "Compare shared Perimeter placement with distinct triggering and attack mechanisms; the printed WildParrot Non-Lethal Trait is absent from imported Army Traits.",
+      "description": "Both can be placed within their user's Zone of Control using Perimeter. A Crazykoala uses Boost to move into contact with an eligible triggering enemy Model and inflicts Shock damage. A WildParrot instead remains in place and triggers like an E/M Mine, using a Small Teardrop Template and two BTS/2 Saving Rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            69,
+            72,
+            74,
+            181,
+            186
+          ],
+          "section": "Boost, Mines, WildParrot and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:cybermine|semantic:weapon:mines": {
+      "status": "accepted",
+      "fingerprint": "dd714449180a9d687273218057fa0cd41580aeb88d78d17efb46b9c70bc20890",
+      "reason": "Mines is a family, not a single profile; other Mines retain their own ammunition and Saving Rolls.",
+      "description": "Cybermines follow the shared Mine placement and triggering rules but differ from ordinary Mines in how their attacks are avoided and resolved. Instead of Dodge at PH -3, Cybermines require Reset at WIP -3 and can inflict Stunned, or Immobilized-B on Hackable Troopers and Hackers.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            72,
+            181
+          ],
+          "section": "Mines and Cybermines; Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:drop-bears|semantic:weapon:mine-dispenser": {
+      "status": "accepted",
+      "fingerprint": "af55d2af7e29df7d4681ae38fb12bf83cf23d9ee48b3c00dfa3459d7254c63d0",
+      "reason": "Compare the two delivery weapons, not the deployed Mine's attack profile; preserve Mine Dispenser's Army savingNum discrepancy and its profile-specified Mine type.",
+      "description": "Both can deploy visible Mine Tokens at range on a successful Attack Roll. Drop Bears use PH in BS Mode and also have a Deployable Mode for direct placement, with three shared uses and a Shock Mine profile. Mine Dispensers use BS and inherit only Drop Bears' BS Mode placement rules, with two uses, Double Shot and the Mine type specified on the user's Unit Profile.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            71,
+            72,
+            181
+          ],
+          "section": "Drop Bears, Mine Dispenser and Weapon Chart profiles"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Deployable placement if declared position becomes occupied"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:mines|semantic:weapon:wildparrot": {
+      "status": "accepted",
+      "fingerprint": "fcf8219e62496d2d599f0de4f6816877637a0cf5f52f8ab497c6f72cb987a924",
+      "reason": "Compare WildParrot specifically with the ordinary E/M Mine subtype; other Mine types have different ammunition and effects. The unresolved Mine object S0/S1 discrepancy is not resolved by this comparison.",
+      "description": "A deployed WildParrot follows E/M Mine triggering and attack rules, rather than Boost. Unlike ordinary Mines placed in Silhouette contact as CAMO (-3) Markers, a WildParrot uses Perimeter to deploy within its user's Zone of Control as a visible Token or Model. Its printed E/M profile requires two BTS/2 Saving Rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            72,
+            74,
+            82,
+            181
+          ],
+          "section": "Mines, WildParrot, Place Deployable and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:sepsitor|semantic:weapon:sepsitor-plus": {
+      "status": "accepted",
+      "fingerprint": "ab2060da065b82922e33d281741270f80a6d0ddeb5c5bdebd50f0d998ec8a0d2",
+      "reason": "Compare printed base weapon profiles, retaining the Sepsitor Plus Army omission of the Weapon Chart reference marker.",
+      "description": "Both use a Large Teardrop Direct Template against Troopers with a Cube or equivalent Equipment and cause Sepsitorized State on a failed BTS Saving Roll. Sepsitor has PS 4 and Disposable (2), whereas Sepsitor Plus has PS 3 and no Disposable limit listed.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            73,
+            187
+          ],
+          "section": "Sepsitor and Weapon Chart: Sepsitor / Sepsitor Plus"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    }
+  }
+}

@@ -1,0 +1,638 @@
+# Catalog comparison audit
+
+**Project domains:** Data processing, Web backend, Web frontend
+
+**Status:** Initial candidate discovery and design evidence, 2026-11-30.
+Not a published reference, completed audit or gameplay-relation specification.
+
+## Baseline and distinction
+
+The starting checkout is `dev/v1.4.0` at
+`67358696c98400c32415acf3cabdfd7b131dc4e3`. Use the selected current
+Rules, Army and applicable season publications; see
+[N5 source history](n5-source-history.md) and
+[publication ownership](season-publication-ownership.md).
+
+The existing [interaction checklist](rules-interaction-checklist.md) records
+182 primary items (95 Skills, 30 Equipment, 33 Traits and 24 States), 241
+supporting identities and 518 authored outgoing relations at its recorded
+baseline. These are discovery inputs, not the current comparison denominator.
+That audit measures mechanical interaction coverage, not functional similarity.
+For example, Combat Jump and Parachutist have no direct interaction edge.
+Do not infer a comparison from an interaction edge alone or add a mechanical
+edge to represent editorial similarity.
+
+## Scope and audit method
+
+Inventory the actual current published canonical catalog identities and their
+valid destinations, not only the old interaction checklist. Include Skills,
+Equipment, States, Traits, Ammunition, Hacking Programs, Weapons, General
+Rules, Labels and relevant embedded vocabulary. Evaluate Fireteam and
+scenario concepts within their own publication scope. Evaluate Units and
+Armies separately: their profiles, availability and tactical roles change
+with Army revisions, and they must not be inferred equivalent from names.
+Avoid assuming every item or domain needs a comparison.
+
+1. Generate a deterministic inventory with typed semantic IDs, public slugs,
+   applicability, source citations, family/variant relationships and available
+   structured facts. Include items without a curated definition or destination
+   in the audit disposition, not in unsupported published links.
+2. Assign overlapping functional facets from reviewed facts: purpose,
+   prerequisites, timing, declaration type, targets, resource expenditure,
+   resolution, effects, failure, cancellation, exceptions and scope.
+   Discover candidates across domains using these facets, existing edges,
+   family membership and names as hints. No automatic publication from
+   similarity scores, shared labels or transitive closure.
+3. Review each candidate against both owning definitions and their applicable
+   pinned sources, including relevant FAQ and source discrepancies. Compare
+   material similarities and differences; record exact variant/season limits.
+4. Maintain a compact coverage ledger keyed by identity and candidate set:
+   pending, reviewed with accepted comparisons, reviewed with no useful
+   comparison, rejected candidate (reason), or blocked (evidence missing).
+   Distinguish item review from pair/group review. Record source and endpoint
+   fingerprints so changed evidence reopens affected review without
+   invalidating unrelated work.
+5. Review the strongest player-useful comparisons first. Follow with
+   cross-domain and less obvious functional comparisons, then weapon profiles
+   and remaining low-similarity candidates. Audit each item without requiring
+   exhaustive all-pairs prose or arbitrary quotas.
+6. Before accepting a completed audit, reconcile the denominator with current
+   publication identities, check unresolved candidates and report scope and
+   disposition counts. Retain the detailed reviewed comparison data and
+   compact coverage evidence; retire this bounded discovery document once
+   its findings are dispositioned.
+
+## Inventory and ledger checkpoint
+
+The read-only inventory generator is
+`tools/data/audit_catalog_comparisons.py`. Run it against the complete selected
+database set, for example:
+
+```powershell
+python -m tools.data.audit_catalog_comparisons --output local/research/catalog-comparisons/inventory.json
+```
+
+The tracked candidate/review policy is
+[`reviews.json`](../data/curated/catalog-comparisons/reviews.json).
+Generated reports are local research artifacts, not runtime input. Use a new
+output path for each run. The report retains distinct catalog, semantic,
+supporting, scenario and expansion layers; their counts must not be interpreted
+as counts of unique game concepts. Catalog rows retain resolved semantic links.
+
+The source-pinned run on 2026-11-30 produced 1,699 inventory entries: 316
+catalog, 453 semantic, 37 supporting, 40 scenario and 853 expansion records.
+All 30 initial candidate pairs resolved in that baseline run. The local report is
+`local/research/catalog-comparisons/inventory-source-pinned.json`.
+Endpoint fingerprints include curated definition and citation evidence; where
+granular evidence is unavailable, the selected publication hashes are a
+conservative freshness boundary. FAQ changes may also reopen unrelated reviews.
+The inventory is not evidence that every useful comparison has been discovered.
+
+### First comparative review batch (2026-11-30)
+
+All 30 initial pairs have received source-reviewed editorial descriptions in
+the tracked policy. The review consulted the selected English N5.3 PDF,
+the English FAQ v0.1, the Spanish T2 paragraph and corroborating official
+Wiki passages. The local PDFs were found under `local/data/pdf/`; their
+existing repository pins were used, not independently rehashed in this pass.
+Each accepted pair records its prose, rationale, endpoint fingerprint and
+explicit source ID, one-based **file** page locators, and section. Acceptance
+is an editorial research disposition, not a published feature or a completed
+item-level audit. The proposed runtime data model is still pending.
+
+Eighty additional candidate pairs span deployment, concealment, detection,
+movement, recovery, survival, protection, orders, command, hacking, combat,
+states, Ammunition, Traits, Weapons, Fireteams, and scenario Skills. The
+Hack Consoles candidate uses the Domination-scoped identity rather than a
+nonexistent unscoped semantic ID. Further review must verify whether the
+comparison is genuinely useful within its scenario context.
+
+Continue source review of the expanded candidates and systematic item-level
+coverage, without marking endpoints complete merely because one pair has been
+accepted. Compare Fireteam types as a group when implementing the UI to avoid
+repeating the existing size and Level explanations.
+
+### Second comparative review batch (2026-11-30)
+
+Reviewed five pending deployment/concealment candidates and discovered one
+additional State-to-State candidate, which was also reviewed. Accepted five
+comparisons: Forward Deployment/Strategic Deployment, Impersonation/Infiltration,
+Camouflage/Hidden Deployment, Camouflage/Impersonation, and Camouflaged
+State/Hidden Deployment State. Rejected the mixed Hidden Deployment Skill/
+Camouflaged State pair as redundant with the more precise Skill and State pairs.
+Strategic Deployment is accepted despite its mechanical dependency because
+individual versus Fireteam-wide deployment is a meaningful player distinction.
+
+The English N5.3 and FAQ v0.1 files were independently SHA-256 verified against
+their curated source pins. Review used the English rulebook file pages 87, 92,
+95–97, 112, 157, 161–162 and 166 and the applicable FAQ, retaining the
+Camouflage (1 Use), IMP-2-only and unresolved Infiltration ReRoll (SRC-033)
+qualifications. The two concealment comparisons address different abstraction
+levels; consider their presentation together to avoid redundant prose.
+
+The regenerated report is
+`local/research/catalog-comparisons/review-batch-02-final.json` (summary lines
+46237–46268): 1,699 inventory entries; 111 candidate pairs, 35 accepted,
+one rejected and 75 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review the remaining concealment, detection and movement candidates.
+
+### Third comparative review batch (2026-11-30)
+
+Accepted six pending concealment and detection comparisons: Albedo/Mimetism,
+Biometric Visor/Multispectral Visor, HoloMask/Decoy, Holoprojector/Decoy,
+Combat Instinct/Sixth Sense, and Discover/Sensor. Distinguish identity
+disguise from static and moving replicas, ordinary targeted detection from
+area detection, and attacker-specific MODs from general defensive MODs.
+Keep Visor level and Surprise Attack conditions explicit; Sixth Sense does
+not grant unrestricted 360-degree LoF.
+
+The English N5.3 PDF and FAQ v0.1 again match their curated SHA-256 pins.
+Review consulted rulebook file pages 77, 88, 90, 102, 111–112, 119–120,
+124–125, 159, 162–164 and 166, plus applicable FAQ pages. The regenerated
+report is `local/research/catalog-comparisons/review-batch-03-final.json`
+(summary lines 46362–46393): 1,699 inventory entries; 111 candidate pairs,
+41 accepted, one rejected and 69 pending; no missing endpoints, stale
+decisions or orphan reviews. Item-level coverage remains pending.
+Next review the five pending movement candidates.
+
+### Fourth comparative review batch (2026-11-30)
+
+Accepted five movement comparisons: Climb/Jump, Climbing Plus/Super-Jump,
+Cautious Movement/Move, AI Motorcycle/Motorcycle, and Aerial/Super-Jump.
+Distinguish movement geometry and landing requirements, Order expenditure,
+ARO exposure, mounted profile restrictions and dismounted Peripheral behavior.
+Aerial does not independently grant additional movement: the rulebook explicitly
+describes Super-Jump and Terrain (Total) as representing aerial movement.
+Preserve the Stealth exception, applicable Hacking Area conditions, profile
+distance variants and the named Jet Propulsion variant.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins.
+Review consulted rulebook file pages 28, 32, 34, 86, 88, 112–113, 119 and
+125, and the applicable FAQ on file pages 2–3. The regenerated report is
+`local/research/catalog-comparisons/review-batch-04-final.json` (summary
+lines 46478–46509): 1,699 inventory entries; 111 candidate pairs, 46 accepted,
+one rejected and 64 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review recovery, healing and survival candidates.
+
+### Fifth comparative review batch (2026-11-30)
+
+Accepted five recovery and four survival comparisons: MediKit/Doctor,
+GizmoKit/Engineer, Doctor/Regeneration, Tech-Recovery/Technorganic,
+Protheion/Regeneration, NWI/Remote Presence, Dogged/Remote Presence,
+Dogged/Shasvastii, and Explode/Exrah. Preserve roll ownership, ordinary
+recovery eligibility, failure outcomes and the difference between recovery
+and other State cancellation. Tech-Recovery excludes Unconscious State;
+Technorganic requires it. Consider grouping Dogged, NWI and Remote Presence
+in presentation to avoid repetitive prose. Preserve unresolved source issues
+REA-038, SRC-029 and SRC-034 without inventing target eligibility or MODs.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins.
+Review consulted rulebook file pages 90–92, 104, 109–111, 115–116, 123–124,
+and FAQ file page 3 for the Protheion excess Saving Rolls ruling.
+The regenerated report is `local/research/catalog-comparisons/review-batch-05-final.json`
+(summary lines 46638–46669): 1,699 inventory entries; 111 candidate pairs,
+55 accepted, one rejected and 55 pending, with zero missing endpoints,
+stale decisions or orphan reviews. All item-level coverage remains pending.
+Next review cover, resolve, command and reactive-fire candidates.
+
+### Sixth comparative review batch (2026-11-30)
+
+Accepted eight comparisons across cover, resolve, command, Orders and reactive
+fire: Deployable Cover/Nanoscreen, Nanoscreen/Sapper, Courage/Warhorse,
+Religious Troop/Warhorse, NCO/Strategos, Lieutenant/Tactical Awareness,
+Enhanced Reaction/Total Reaction, and Suppressive Fire/Total Reaction.
+Distinguish actual Partial Cover from personal defensive MODs, stationary
+Foxhole benefits from mobile protection, Guts effects from command resilience,
+and Order reallocation from Order generation. Distinguish sustained fixed
+Burst, a cancellable weapon mode and native weapon Burst; do not infer
+unverified stacking. Preserve the unresolved SRC-028 qualifier.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins.
+Review consulted rulebook file pages 11, 55, 60, 85, 90, 99, 104, 110–111,
+113, 115–116, 118, 122, 125, 161 and 171, with the FAQ's Deployable Cover
+clarification. The regenerated report is
+`local/research/catalog-comparisons/review-batch-06-final.json` (summary
+lines 46786–46817): 1,699 inventory entries; 111 candidate pairs, 63 accepted,
+one rejected and 47 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review attack methods and attack modifiers, followed by hacking.
+
+### Seventh comparative review batch (2026-11-30)
+
+Accepted six attack-method and modifier comparisons: Intuitive Attack/Speculative
+Attack, BS Attack/Triangulated Fire, Spotlight/Forward Observer, Berserk/Guard,
+Martial Arts/Natural Born Warrior, and X-Visor/Marksmanship.
+Distinguish declaration economy, target eligibility, contact and LoF
+requirements, Roll Attributes, Saving Rolls, and the precise scope of MOD
+exceptions. Natural Born Warrior does not cancel the opponent's positive
+Martial Arts benefits. Triangulated Fire ignores positive and negative Roll
+MODs, but retains Burst MODs and maximum-range requirements.
+Preserve the FAQ's Long Skill restrictions on Special Dice and the specific
+Berserk exception; do not extend protected-Marker targeting permissions.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins.
+Review consulted rulebook file pages 39, 48–49, 55, 60, 86, 92, 95, 100,
+103, 118, 125, 127 and 171–172, with the FAQ's BS Attack and Long Skill
+clarification. The regenerated report is
+`local/research/catalog-comparisons/review-batch-07-final.json` (summary
+lines 46906–46937): 1,699 inventory entries; 111 candidate pairs, 69 accepted,
+one rejected and 41 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review hacking-related candidates, followed by ammunition and weapons.
+
+### Eighth comparative review batch (2026-11-30)
+
+Accepted ten hacking comparisons across Hacking Device variants, Repeater
+deployment, offensive Hacking Programs, Firewall/Fairy Dust and
+Cybermask/Impersonation. Distinguish default program access from profile
+Upgrades, carrier-based effects from independent deployables and delivery
+weapons, and shared attack mechanics from different target eligibility and
+resulting States. Preserve SRC-001 without assigning an unsupported Upgrade
+scope. Consider grouped presentation of device program access and Repeater
+deployment methods.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins.
+Review consulted rulebook file pages 48, 55–56, 58–61, 73, 82, 96, 122–123,
+166 and 175. The regenerated report is
+`local/research/catalog-comparisons/review-batch-08-final.json` (summary
+lines 47086–47117): 1,699 inventory entries; 111 candidate pairs, 79 accepted,
+one rejected and 31 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review control, deception and survival States, then ammunition, traits
+and weapon families.
+
+### Ninth comparative review batch (2026-11-30)
+
+Accepted nine State comparisons: Immobilized-B/Isolated, Disconnected/Isolated,
+Possessed/Sepsitorized, Stunned/Targeted, Holoecho/HoloMask, Decoy/Holoecho,
+Impersonation-1/Impersonation-2, Camouflaged/Impersonation-2 and
+Dead/Unconscious. Distinguish declaration limits, Order Pool and Combat Group
+effects, control transfer and cancellation. Preserve the Cyberplug exception
+to Disconnected and the special-rule exceptions to ordinary Dead State.
+State-level descriptions compare representation and effects rather than
+repeating the granting Skill or Equipment's deployment rules.
+
+The English N5.3 PDF matches its curated SHA-256 pin. Review consulted
+rulebook file pages 49, 59, 96, 107, 110, 157–160, 162–166 and 168–172.
+The regenerated report is `local/research/catalog-comparisons/review-batch-09-final.json`
+(summary lines 47246–47277): 1,699 inventory entries; 111 candidate pairs,
+88 accepted, one rejected and 22 pending, with zero missing endpoints,
+stale decisions or orphan reviews. All item-level coverage decisions remain
+pending. Next review ammunition, resource/placement traits, deployables
+and weapons, then remaining visibility, Fireteam, equipment and scenario
+candidates.
+
+### Tenth comparative review batch (2026-11-30)
+
+Accepted four ammunition comparisons: AP/DA, E/M/PARA, Normal/Shock and
+PARA/Stun. Distinguish protection reduction from additional Saving Rolls,
+damage from disabling effects, and the VITA 1 condition of Shock. Combined
+ammunition, weapon-specific traits, Immunity and Guts eligibility remain
+separate. Rejected EXP/T2 as a redundant standalone pair; its meaningful
+difference is covered by the accepted DA/EXP and DA/T2 damage comparisons.
+Consider a single DA/EXP/T2 group instead of an automatic comparison clique.
+Retain the English/Spanish T2 Saving Roll Attribute discrepancy.
+
+The English N5.3 PDF and FAQ v0.1 match their curated SHA-256 pins. Review
+consulted rulebook file pages 63–67, Spanish rulebook file page 67, the FAQ
+and curated T2 source notes. No applicable FAQ amendment to these ammunition
+distinctions was found. The regenerated report is
+`local/research/catalog-comparisons/review-batch-10-final.json` (summary
+lines 47339–47370): 1,699 inventory entries; 111 candidate pairs, 92 accepted,
+two rejected and 17 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review resource and placement traits, followed by deployables and weapons.
+
+### Eleventh comparative review batch (2026-11-30)
+
+Accepted four resource and placement comparisons: Baggage/Reload,
+Disposable/Non-Reloadable, Indiscriminate/Targetless and Boost/Perimeter.
+Distinguish declared recovery from automatic States Phase recovery,
+limited uses from permanent depletion, absence of a valid nearby target
+from absence of a designated target, and placement from later triggering.
+Preserve the Reactive Turn Line of Fire requirement for Targetless and
+the FAQ exception for Aerial Troopers triggering Boost. These are useful
+complementary distinctions, not claims of interchangeable mechanics.
+
+The English N5.3 PDF and FAQ v0.1 hashes remain unchanged. Review consulted
+rulebook file pages 69, 82–83, 120 and 175, and FAQ file page 3.
+The regenerated report is
+`local/research/catalog-comparisons/review-batch-11-final.json` (summary
+lines 47416–47447): 1,699 inventory entries; 111 candidate pairs, 96 accepted,
+two rejected and 13 pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review deployables and weapons, then remaining visibility, Fireteam,
+equipment and scenario candidates.
+
+### Twelfth comparative review batch (2026-11-30)
+
+Accepted six deployable and weapon comparisons: Crazykoala/WildParrot,
+Mines/WildParrot, Chest Mine/Mines, Drop Bears/Mine Dispenser,
+Chain-colt/Nanopulser and Sepsitor/Sepsitor Plus. Distinguish Perimeter
+placement from Boost or Mine triggering, ordinary concealed Mine placement
+from visible tokens, and delivery weapons from the deployed Mine profile.
+Chest Mines explicitly do not use the ordinary Mine rule. Preserve the
+different BS/PH attributes, modes and charge limits of Mine Dispenser
+and Drop Bears. Compare printed weapon profiles without inferring
+individual Trooper bonuses.
+
+Retain the existing WildParrot Non-Lethal Trait, Mine object Silhouette,
+Mine Dispenser saving-number and Sepsitor Plus reference-marker source
+discrepancies. Consider a grouped Chain-colt/Chain Rifle/Nanopulser
+comparison of template size and Saving Roll Attribute; the two existing
+pair descriptions remain individually useful.
+
+The English N5.3 PDF and FAQ v0.1 hashes remain unchanged. Review consulted
+rulebook file pages 69, 71–74, 82, 121, 181 and 186–187, and FAQ file pages
+3–4. The regenerated report is
+`local/research/catalog-comparisons/review-batch-12-final.json` (summary
+lines 47530–47561): 1,699 inventory entries; 111 candidate pairs, 102 accepted,
+two rejected and seven pending, with zero missing endpoints, stale decisions
+or orphan reviews. All item-level coverage decisions remain pending.
+Next review the remaining visibility, Fireteam, equipment and scenario
+candidates before systematic item-level coverage and further discovery.
+
+### Thirteenth comparative review batch, part A (2026-11-30)
+
+Accepted three visibility comparisons: Smoke/White Noise,
+Poor Visibility/Zero Visibility and White Noise Zone/Zero Visibility.
+Separate the methods of creating temporary zones from the zone effects.
+Preserve the selective White Noise effect, the Zero Visibility return-fire
+exception and the restriction on Multispectral Visors reducing White
+Noise MODs. Review consulted English N5.3 PDF file pages 61, 66 and 144.
+
+Following repeated message timeouts, continue in smaller two- or
+three-comparison checkpoints with filtered tool output. The regenerated
+report is `local/research/catalog-comparisons/review-batch-13a-final.json`
+(summary lines 47581–47612): 1,699 inventory entries; 111 candidate pairs,
+105 accepted, two rejected and four pending; no missing endpoints, stale
+decisions or orphan reviews. All item-level coverage decisions remain
+pending. Next review the two remaining Fireteam candidates, then ECM/
+Firewall and the scoped Domination Hack Consoles/Activate Disco Ball
+candidate.
+
+### Thirteenth comparative review batch, part B (2026-11-30)
+
+Accepted Core/Duo and Core/Fireteam Level. Distinguish formation type
+from total membership and composition-based cumulative bonuses.
+A five-member Core of non-equivalent Units may be Level 1, and losing
+members does not change the original type. Prefer a grouped Duo/Haris/Core
+presentation to avoid redundant descriptions of Fireteam creation and
+integrity, while retaining the type-versus-Level comparison.
+
+Evidence: English N5.3 PDF file pages 132 and 135; FAQ v0.1 file page 4.
+Report: `local/research/catalog-comparisons/review-batch-13b-final.json`
+(summary lines 47628–47659): 1,699 inventory entries; 111 candidate pairs,
+107 accepted, two rejected and two pending; no missing endpoints, stale
+decisions or orphan reviews. All item-level coverage decisions remain
+pending. Next review ECM/Firewall and scoped Domination Hack
+Consoles/Activate Disco Ball.
+
+### Thirteenth comparative review batch, part C (2026-11-30)
+
+Accepted ECM (Hacker)/Firewall: distinguish the attack-type-specific
+negative MOD from Firewall's Comms Attack protection and fixed +3
+Saving Roll MOD. Do not infer mutual exclusivity or identify ECM as
+a Firewall. Rejected scoped Domination Hack Consoles/Activate Disco
+Ball: a shared WIP resolution mechanic does not establish a meaningful
+functional comparison. The former is a scenario objective interaction;
+the latter remotely reactivates an allied deployable's Eclipse zone.
+
+Evidence: English N5.3 PDF file pages 55, 71 and 122; FAQ v0.1 file
+page 2; ITS 18 revision 2026.09.11 English PDF file page 137 (the
+measured SHA-256 matches the curated source declaration).
+
+Report: `local/research/catalog-comparisons/review-batch-13c-final.json`
+(summary lines 47673–47704): 1,699 inventory entries; all 111 initial
+candidate pairs reviewed, 108 accepted and three rejected, with no
+pending or stale candidate decisions, missing endpoints or orphan
+reviews. All item-level coverage decisions remain pending. Initial
+candidate review is complete, not the overall catalog audit.
+Next establish systematic item-level coverage and further candidate
+discovery in bounded, persisted checkpoints. Reconcile evidence citations
+and grouped presentation before publishing comparisons.
+
+### Systematic checkpoint 01: delayed appearance
+
+Use the existing inventory and ledger for bounded functional groups. Review the
+canonical definitions, adjacent mechanisms, variant and catalog mappings, and
+existing candidates. Add and resolve meaningful new pairs before taking item
+review fingerprints from a fresh report. Record the item-level rationale only
+for assessed identities, then regenerate and check coverage and integrity.
+
+Combat Jump and Parachutist now have item-level dispositions. In addition to
+their existing comparison, both have accepted comparisons with Hidden
+Deployment: flexible Active Turn entry versus a recorded deployment position
+that can be revealed reactively. Consider presenting these three as a group.
+Controlled Jump/Combat Jump is rejected as a support interaction rather than
+an alternative deployment ability. Preserve Explosion, Deployment Zone and
+scenario-specific Designated Landing Area applicability. Optional Request
+Reinforcements remains separate due to its N4-origin group procedure.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file pages
+59, 89, 95, 105, 155, 161–162 and FAQ file page 2. The curated Controlled Jump
+FAQ locator incorrectly identifies file page 1; retain this for the citation
+reconciliation pass.
+
+The two corresponding catalog rows map to their canonical semantic identities;
+leave them pending until mapped coverage can distinguish inherited comparisons
+from genuinely comparison-free items. The current ledger only counts direct
+candidate endpoints. Hidden Deployment, Controlled Jump, labels and adjacent
+deployment concepts remain pending for their own functional-group reviews.
+
+Report: `local/research/catalog-comparisons/systematic-01-final.json`
+(summary lines 47775–47805): 114 candidates, 110 accepted, four rejected;
+two of 453 semantic entries reviewed, 1,697 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Next review advanced
+deployment and concealment, including Hidden Deployment's remaining relations.
+
+### Systematic checkpoint 02: advanced deployment
+
+Forward Deployment, Infiltration and Strategic Deployment now have item-level
+dispositions. Accepted Forward Deployment/Impersonation and Infiltration/
+Strategic Deployment, distinguishing fixed extra distance, flexible individual
+placement and coordinated Fireteam placement. Reject Hidden Deployment/
+Infiltration as independent placement and concealment axes with an explicit
+combined-use interaction. Minelayer concerns additional objects, not a further
+placement permission. Consider grouping Forward Deployment, Infiltration,
+Impersonation and Strategic Deployment; avoid a redundant Strategic Deployment/
+Impersonation pair. Preserve the unresolved bare Infiltration ReRoll (SRC-033),
+specific profile variants and scenario placement overrides.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file pages
+89, 92, 95–97, 102, 105, 112 and 161–162; applicable FAQ. The three catalog
+mappings resolve to their respective canonical skills but remain pending
+under the mapped-coverage limitation noted above.
+
+Report: `local/research/catalog-comparisons/systematic-02-final.json`
+(summary lines 47867–47897): 117 candidates, 112 accepted, five rejected;
+five of 453 semantic entries reviewed, 1,694 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Next review the
+concealment and deception group, including Hidden Deployment and Impersonation.
+
+### Systematic checkpoint 03: concealment and deception
+
+Accepted HoloMask/Impersonation and Holoprojector/Camouflage: distinguish
+a disguised Model and protected Marker, and mobile targetable replicas
+and a concealed single representation. Reviewed the broader deception
+group rather than creating all possible pairs. Hidden Deployment conceals
+presence; Decoy produces static false positions; Holoprojector creates
+mobile replicas; HoloMask disguises identity; Cybermask grants in-play
+IMP-2 activation. Preserve the explicit combinations, NFB, Coherency,
+one-use Camouflage and deployment exceptions.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 59, 87, 90, 96, 124, 157, 159 and 161–166; relevant FAQ. HoloMask,
+Holoprojector, Cybermask, Camouflage, Decoy, Hidden Deployment and
+Impersonation now have semantic item-level dispositions. State entries
+remain separate; mapped catalog entries remain pending.
+
+Report: `local/research/catalog-comparisons/systematic-03-final.json`
+(summary lines 47932–47962): 119 candidates, 114 accepted, five rejected;
+12 of 453 semantic entries reviewed, 1,687 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Next review
+deception States and the detection/countermeasure group.
+
+### Systematic checkpoint 04: deception States
+
+Reviewed the seven canonical deception States independently of their granting
+Skills, Equipment and Hacking Programs. Accepted Camouflaged/Holoecho for
+target eligibility, LoF and reactive timing, and HoloMask/Impersonation-2
+for disguised Model versus protected Marker and Fireteam membership.
+Preserve existing Decoy/Holoecho, Holoecho/HoloMask, Camouflaged/Hidden
+Deployment, Camouflaged/IMP-2 and IMP-1/IMP-2 comparisons. Group related
+State distinctions rather than generating every possible combination.
+Keep the explicit combination of Hidden Deployment and Holoecho, and
+Decoys represented by Camouflaged or Impersonation Markers, separate from
+comparative similarity.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 157–159 and 161–167, reusing the prior checkpoint's pinned source
+review, and the curated State definitions. Preserve whole-Order
+cancellation, Coherency, Intuitive Attack and scope qualifications.
+
+Report: `local/research/catalog-comparisons/systematic-04-final.json`
+(summary lines 47994–48024): 121 candidates, 116 accepted, five rejected;
+19 of 453 semantic entries reviewed, 1,680 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Next review
+detection mechanisms and countermeasures.
+
+## Initial candidate discovery
+
+The following groups were identified from the existing primary and supporting
+interaction inventory and selected curated records. They are **research
+candidates**, not assertions of equivalence or complete sets of accepted pairs.
+For each group, review the discriminating questions. Do not construct a clique
+of links between every listed member.
+
+| Functional area | Candidate concepts | Distinguishing questions |
+| --- | --- | --- |
+| Airborne deployment | Combat Jump, Parachutist, Controlled Jump | Entry location, roll, failure, variants; distinguish support from alternatives |
+| Advanced deployment | Forward Deployment, Infiltration, Strategic Deployment, Minelayer, Hidden Deployment, Impersonation | Deployment distance, timing, risk, visibility, additional objects |
+| Concealment and deception | Camouflage, Mimetism, Decoy, Holomask, Holoprojector, Impersonation, Hidden Deployment, Cybermask | Marker versus Model, identity, detection, modifiers, reveal conditions |
+| Detection and countermeasures | Discover, Sensor, Biometric Visor, Multispectral Visor, Sixth Sense, Combat Instinct, Albedo | Valid targets, detection rolls, bypassed restrictions versus direct interaction |
+| Movement | Move, Cautious Movement, Climb, Climbing Plus, Jump, Super-Jump, Terrain, Aerial, Motorcycle, AI Motorcycle | Movement geometry, action cost, ARO exposure, terrain and contact restrictions |
+| Recovery | Doctor, Engineer, Paramedic, MediKit, GizmoKit, Regeneration, Tech-Recovery, Technorganic, Protheion | VITA/STR, actor and target, roll, healing, state recovery, failure |
+| Survival | Dogged, No Wound Incapacitation, Remote Presence, Shasvastii, Escape System, Explode, Immunity | Continued action, damage thresholds, healing, scoring, state transition |
+| Cover and protection | Cover, Limited Cover, No Cover, Nanoscreen, Deployable Cover, Sapper, Foxhole, ECM, Firewall, SymbioMate | Source of protection, affected rolls, timing and expendability |
+| Resolve and command | Courage, Religious Troop, Warhorse, Chain of Command, Lieutenant, Mnemonica, Strategos, Inspiring Leadership, Counterintelligence | Guts, Retreat, command continuity, Orders and strategic restrictions |
+| Orders | Regular, Irregular, Impetuous, Tactical Awareness, NCO, Lieutenant, Order Pool, Coordinated Orders | Order generation, eligibility, expenditure and group scope |
+| Reactive fire | Total Reaction, Neurocinetics, Enhanced Reaction, Suppressive Fire, Sixth Sense | Active/reactive distinction, Burst, range and declaration constraints |
+| Attack methods | BS Attack, CC Attack, Intuitive Attack, Speculative Attack, Triangulated Fire, Forward Observer, Guard, Berserk | Targeting, LoF, attributes, roll modifiers, declaration and range |
+| Attack modifiers | Marksmanship, Mimetism, X Visor, MSV, Martial Arts, Natural Born Warrior, Surprise Attack | Actor, opponent, conditional MODs versus ability substitution |
+| Hacking infrastructure | Hacker, Hacking Device, Hacking Device Plus, Killer Hacking Device, EVO Hacking Device, Repeater, Deployable Repeater, FastPanda, Pitcher | Program access, access area, deployable placement, direct versus granted capability |
+| Hacking effects | Carbonite, Oblivion, Spotlight, Total Control, Trinity, Zero Pain, Cybermask, Fairy Dust, Assisted Fire, Enhanced Reaction | Valid targets, resulting state, opposition, supportware and duration |
+| Immobilization and control | Immobilized-A, Immobilized-B, Isolated, Disconnected, Possessed, Sepsitorized, Stunned, Targeted | Prohibited actions, control, cancellation and eligibility |
+| Deception states | Camouflaged, Hidden Deployment, Holoecho, HoloMask, Decoy, Impersonation-1, Impersonation-2 | Representation, enemy information and reveal/cancellation |
+| Incapacitation states | Normal, Unconscious, Dead, Retreat, Engaged, Prone, Foxhole | Null effects, order contribution, movement and scoring |
+| Ammunition | Normal, AP, DA, EXP, T2, Shock, E/M, PARA, Stun, Smoke, Eclipse | Saves, attribute changes, Wounds, states, Criticals, visibility |
+| Template and target rules | Direct Template, Impact Template, Targetless, Indiscriminate, Intuitive Attack, Speculative Attack | Roll, template placement, target, LoF and friendly-model constraints |
+| Weapon resource rules | Disposable, Non-Reloadable, Unloaded, Reload, Baggage | Expenditure, replenishment, scope and exceptions |
+| Deployables | Deployable, Perimeter, Boost, Mines, Cybermine, Chest Mine, Crazykoala, Madtraps, WildParrot, Drop Bears, Mine Dispenser | Deployment, concealment, trigger, movement, Dodge/Reset and effects |
+| Weapon families | Rifles, MULTI weapons, Pistols, Chain Rifle/Chain-colt, Flamethrowers, CC Weapons, Sepsitor/Sepsitor Plus | Exact profiles, modes, range, Burst, saving attribute and ammunition |
+| Visibility | Low, Poor, Zero Visibility and White Noise Zones, Smoke, Eclipse, MSV, Albedo | Visibility restrictions, modifiers, exceptions, LoF and duration |
+| Fireteams and Peripherals | Duo, Haris, Core; Peripheral subtypes; Number 2, FT Master | Composition, activation, benefits, membership, control and scope |
+| Scenario mechanics | Specialist Troops, objective interactions, supply-box rules, season-specific Skills | Shared purpose versus mission-specific requirements and scoring |
+
+Also review remaining vocabulary (Attributes, Training, Labels, information
+terms and army-building concepts) for player-confusable distinctions. The
+initial grouping is not a disposition of every item; coverage must be measured
+against the generated current inventory.
+
+## First comparison drafts
+
+These editorial drafts were checked against existing reviewed records in
+[`n5-core-v5.3.json`](../data/curated/rules/n5-core-v5.3.json).
+The cited source locators below are inherited from those records. The
+underlying original sources and applicable FAQ have not been independently
+rechecked for these new comparison texts in this pass; all remain pending
+final comparison review.
+
+### Combat Jump and Parachutist
+
+Both allow a Trooper to remain off-table and enter play during its Active Turn.
+Combat Jump attempts a PH Roll to land on an eligible surface, with a fallback
+to its own Deployment Zone edge on failure. Parachutist enters from an eligible
+table edge without a Roll; entering the enemy Deployment Zone requires its
+specific Deployment Zone variant.
+
+- IDs: `skill:combat-jump`, `skill:parachutist`.
+- Evidence: N5 v5.3 PDF pp. 89 and 105; Wiki revisions 3456 and 4047.
+- Distinction: entry geometry and risk; variant scope is essential.
+
+### Dogged and No Wound Incapacitation
+
+Both allow a Trooper entering Unconscious State to keep acting. Dogged lasts
+until the end of that Player Turn and prevents healing, after which the Trooper
+dies; No Wound Incapacitation has no such turn-end limit and permits recovery.
+Another Wound while either is active causes death.
+
+- IDs: `skill:dogged`, `skill:no-wound-incapacitation`.
+- Evidence: Wiki revisions 3071 and 3813; N5 v5.3 PDF p. 104 (NWI).
+- Distinction: duration, recovery eligibility and shared failure condition.
+
+### Doctor and Paramedic
+
+Both provide ways to recover Unconscious Troopers. Doctor normally uses the
+user's WIP Roll in Silhouette contact with a VITA target, while Paramedic is
+an automatic Skill granting a MediKit for recovery of eligible allies.
+
+- IDs: `skill:doctor`, `skill:paramedic`, `equipment:medikit`.
+- Evidence: N5 v5.3 PDF p. 90; Wiki revision 3119 (Paramedic).
+- Review the MediKit definition and Doctor exceptions before finalizing a
+  fuller contrast of roll, distance and eligible targets.
+
+## Proposed publication contract
+
+Use one reviewed comparison per unordered pair, with explicit semantic
+endpoints, concise self-contained shared-purpose and difference prose,
+applicability, evidence from both sides and review state. Use a group when
+several variants share a genuine comparison axis and separate pairs would
+repeat the same explanation. Derive navigation in both directions from the
+same authored content; never infer additional pairwise or transitive relations
+from group membership. Prefer typed references and canonical route resolvers.
+Do not turn comparisons into gameplay rules, filtering equivalence, or
+assertions of interchangeable Army options.
+
+Keep comparison-specific prose separate from canonical rule definitions and
+directional mechanical edges. The precise storage shape is pending the audit;
+reuse existing composition, citation, text-link and build-validation mechanisms
+where appropriate. Weapons require an explicit family/profile distinction
+and authoritative profile facts, not guessed statistics from names.
+
+On applicable detail pages, propose a compact **Compare with** section with
+linked canonical names and one or two short sentences, using the same text
+from either endpoint. Do not repeat full rule summaries or duplicate a
+comparison already clearly presented in a family/level table. Keep existing
+Related rules semantics intact and show both sections only if each adds value.
+Omit empty sections. Preserve mobile layout, accessibility, valid contextual
+destinations and source visibility.
+
+Validate unique unordered pairs/groups, endpoint and scope resolution,
+source references, text links, deterministic reverse projections, missing
+or changed sources and no leakage into mechanical relations. Add representative
+API and browser acceptance for both directions, cross-domain cases, variants,
+group display and empty or unresolved items. Publication remains pending
+audit review and implementation.

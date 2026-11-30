@@ -69,6 +69,22 @@ Use these links to jump directly to a workstream:
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
 
+### Catalog comparisons
+
+- [ ] **Data processing + Web backend + Web frontend:** Audit related and
+  functionally similar catalog items and publish short comparative descriptions.
+  See the [catalog comparison audit](catalog-comparison-audit.md).
+  - [ ] Generate the current canonical catalog inventory and comparison-review
+    coverage ledger; classify functional facets and cross-domain candidates.
+  - [ ] Review candidate groups against pinned sources and applicable FAQ;
+    record accepted, rejected, no-comparison and blocked dispositions, including
+    exact variant, weapon-profile and publication scope.
+  - [ ] Select the validated comparison data model and implement shared
+    database/API projections and concise bidirectional detail-page presentation.
+  - [ ] Validate source and endpoint integrity, review freshness, deterministic
+    reverse projection and desktop/mobile behavior; reconcile coverage and
+    retire bounded audit evidence when dispositioned.
+
 ### External source clarifications
 
 **Project domain:** Data processing

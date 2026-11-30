@@ -85,6 +85,9 @@ These files intentionally retain reviewed evidence that is useful beyond one rel
 - `rules-research.md` — verified source findings retained for possible future product/model work.
 - [search-vocabulary-audit.md](search-vocabulary-audit.md) — bounded search coverage evidence
   supporting open Glossary/search work; retire after the findings are dispositioned.
+- [catalog-comparison-audit.md](catalog-comparison-audit.md) — bounded
+  comparison candidate discovery and review evidence; retire after findings
+  are dispositioned and the lasting contract is transferred to its owners.
 - [official-source-clarifications.md](official-source-clarifications.md) — canonical,
   stable-ID register of unresolved and locally reconciled rules, Army, Wiki, FAQ
   and scenario discrepancies requiring possible official rulings or source
