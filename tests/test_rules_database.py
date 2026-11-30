@@ -642,7 +642,8 @@ def test_export_rules_database_ignores_example_and_preserves_provenance(tmp_path
         # Initiative Roll and Combat Group are General Rules,
         # not deployed-object identities.
         # v1.3.0 adds eleven official/community glossary definitions.
-        assert connection.execute("SELECT COUNT(*) FROM records").fetchone()[0] == 509
+        # v1.3.1 adds six Fireteam glossary definitions.
+        assert connection.execute("SELECT COUNT(*) FROM records").fetchone()[0] == 515
         assert connection.execute(
             "SELECT id FROM records WHERE id IN (?, ?) ORDER BY id",
             ("rule:access-width", "rule:special-terrain"),

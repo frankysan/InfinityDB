@@ -4,6 +4,7 @@ from datetime import date
 
 import pytest
 
+from infinity_db import __version__
 from infinity_db.web.release_notes import (
     ReleaseNotesError,
     load_release_notes,
@@ -16,14 +17,16 @@ def test_checked_in_changelog_parses_current_and_historical_releases() -> None:
     all_releases = load_release_notes()
     releases = tuple(release for release in all_releases if release.released_on is not None)
 
-    assert releases[0].version == "1.3.0"
-    assert releases[0].released_on == date(2026, 11, 28)
+    assert releases[0].version == __version__
     assert releases[0].sections[0].heading == "Player summary"
+
+    release_130 = next(release for release in releases if release.version == "1.3.0")
+    assert release_130.released_on == date(2026, 11, 28)
     assert any(
         "side-by-side Unit comparison" in item
-        for group in releases[0].sections[0].children for item in group
+        for group in release_130.sections[0].children for item in group
     )
-    assert [section.heading for section in releases[0].detail_sections] == [
+    assert [section.heading for section in release_130.detail_sections] == [
         "Added", "Changed", "Fixed", "Upgrade notes",
     ]
 
