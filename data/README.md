@@ -497,7 +497,9 @@ Their work outputs are not complete serving sets.
 Research tools receive an explicit raw archive path; normal serving never opens it.
 
 Source/release verification compares the recorded build-input hashes against
-maintained files and validates SVG bytes before image creation. Runtime startup
+maintained inputs using the recorded manifest version (including the
+[semantic package-configuration digest](../docs/data-model.md#shared-runtime-build-input-provenance))
+and validates SVG bytes before image creation. Runtime startup
 validates embedded provenance, schemas and contents without re-reading build
 JSON, raw sources or working-tree policy. Installed build resources may still
 exist for independent development commands; they are not serving dependencies.

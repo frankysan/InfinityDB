@@ -19,6 +19,7 @@ from .army_snapshot_source import verify_pinned_army_build_source
 from .build_provenance import (
     FAMILIES,
     MANIFEST_FORMAT,
+    MANIFEST_VERSION,
     build_input_fingerprints,
     build_record,
     build_set_id,
@@ -73,7 +74,7 @@ def collect_build_manifest(
     code_digests = {name: digest for name, digest in inputs.items()
                     if name.startswith("src/") and name.endswith(".py")}
     manifest = {
-        "format": MANIFEST_FORMAT, "formatVersion": 1, "families": list(FAMILIES),
+        "format": MANIFEST_FORMAT, "formatVersion": MANIFEST_VERSION, "families": list(FAMILIES),
         "builderRevision": hashlib.sha256(canonical_bytes(code_digests)).hexdigest(),
         "source": {
             "archiveName": source.name, "archiveSha256": file_sha256(source),

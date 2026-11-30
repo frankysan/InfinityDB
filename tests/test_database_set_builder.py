@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import hashlib
 import json
 import os
 import shutil
@@ -20,6 +21,7 @@ from infinity_army_data.cli import build_parser as army_parser
 from infinity_db import database_set_builder as builder
 from infinity_db.build_provenance import (
     BUILD_PROVENANCE_KEY,
+    build_input_fingerprints,
     build_record,
     build_set_id,
     canonical_bytes,
@@ -70,7 +72,8 @@ def project(
     ):
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("{}", encoding="utf-8")
+        content = '[project]\nname = "demo"\n' if name == "pyproject.toml" else "{}"
+        path.write_text(content, encoding="utf-8")
     for name in (
         "n5-its-season-18.json", "n5-its-season-17.json",
     ):
@@ -396,6 +399,66 @@ def test_presentation_sources_do_not_invalidate_recorded_build(project) -> None:
     )
     with pytest.raises(ValueError, match="scenario_geometry.py"):
         validate_build_input_freshness(army, root)
+
+
+def test_pyproject_metadata_migration_preserves_build_identity(project) -> None:
+    root, args = project
+    path = root / "pyproject.toml"
+    baseline = (
+        '[build-system]\nrequires = ["setuptools>=77.0.3"]\n'
+        'build-backend = "setuptools.build_meta"\n'
+        '[project]\nname = "demo"\nversion = "1.0"\n'
+        'dependencies = ["example>=1"]\nlicense = "MIT"\n'
+        '[tool.setuptools]\nlicense-files = ["LICENSE"]\n'
+        '[tool.setuptools.data-files]\n"share/demo" = ["data.json"]\n'
+    )
+    path.write_text(baseline, encoding="utf-8")
+    original = builder.collect_build_manifest(root, args.source, None)
+    assert original["formatVersion"] == 2
+    legacy = copy.deepcopy(original)
+    legacy["formatVersion"] = 1
+    legacy["inputs"] = build_input_fingerprints(root, manifest_version=1)
+    assert legacy["inputs"]["pyproject.toml"] == hashlib.sha256(baseline.encode()).hexdigest()
+    assert build_set_id(legacy) == hashlib.sha256(
+        b"InfinityDB database-set build v1\0" + canonical_bytes(legacy)
+    ).hexdigest()
+    for name, manifest in (("current", original), ("legacy", legacy)):
+        with closing(sqlite3.connect(root / f"{name}.db")) as connection, connection:
+            connection.execute(
+                "CREATE TABLE __infinity_metadata (key TEXT PRIMARY KEY, value TEXT)"
+            )
+            connection.execute(
+                "INSERT INTO __infinity_metadata VALUES (?,?)",
+                (BUILD_PROVENANCE_KEY, canonical_bytes(build_record(manifest, "army")).decode()),
+            )
+        validate_build_input_freshness(root / f"{name}.db", root)
+    migrated = baseline.replace(
+        '[tool.setuptools]\nlicense-files = ["LICENSE"]\n', ""
+    ).replace(
+        'license = "MIT"', 'license = "MIT"\nlicense-files = ["LICENSE", "NOTICE"]\n'
+        'description = "New description"\nauthors = [{name = "New author"}]'
+    )
+    path.write_text("# metadata only\n" + migrated, encoding="utf-8")
+    assert builder.collect_build_manifest(root, args.source, None) == original
+    validate_build_input_freshness(root / "current.db", root)
+    with pytest.raises(ValueError, match="pyproject.toml"):
+        validate_build_input_freshness(root / "legacy.db", root)
+
+    for changed in (
+        migrated.replace("setuptools>=77.0.3", "setuptools>=78"),
+        migrated.replace("setuptools.build_meta", "other_backend"),
+        migrated.replace("example>=1", "example>=2"),
+        migrated.replace("data.json", "other.json"),
+        migrated.replace('version = "1.0"', 'version = "2.0"'),
+        migrated + "\n[tool.future_builder]\nnew_setting = true\n",
+    ):
+        path.write_text(changed, encoding="utf-8")
+        assert builder.collect_build_manifest(root, args.source, None) != original
+        with pytest.raises(ValueError, match="pyproject.toml"):
+            validate_build_input_freshness(root / "current.db", root)
+    path.write_text("[invalid", encoding="utf-8")
+    with pytest.raises(ValueError):
+        validate_build_input_freshness(root / "current.db", root)
 
 
 def test_complete_build_publishes_only_selected_files_and_is_repeatable(
