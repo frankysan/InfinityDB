@@ -931,9 +931,77 @@
         "semantic:equipment:medikit",
         "semantic:skill:paramedic"
       ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:equipment:escape-system",
+        "semantic:skill:no-wound-incapacitation"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:equipment:escape-system",
+        "semantic:skill:explode"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:equipment:symbiomate",
+        "semantic:skill:immunity"
+      ]
+    },
+    {
+      "facet": "survival",
+      "endpoints": [
+        "semantic:skill:immunity",
+        "semantic:skill:no-wound-incapacitation"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:escape-system": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3e1344f2189cdd6ad084fcc563c3645ac29d8903db5e2c250b0b8fb2736db562",
+      "reason": "Reviewed N5.3 file pages 92, 104, 117–118. NWI and Explode distinguish alternate-profile continuation, operational Unconscious exception and destructive death effect. Transmutation is the owning rule, not a separate competing Escape System procedure. Preserve threshold, shared Wounds and applicable States, Eclipse placement and Possessed cancellation; do not infer healing or a new Unconscious level."
+    },
+    "semantic:skill:dogged": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ec456e370117527668290143aa9e9cf08a620e8b84c78a18208ab82d0686d059",
+      "reason": "Reviewed N5.3 file pages 91–92, 104, 110–111 and 95–96. NWI, Remote Presence and Shasvastii distinguish temporary activity, healable activity, additional repairable incapacitation and scoring. Explode suppression is an explicit interaction rather than another Dogged alternative. Preserve immediate activation, end-of-turn death, inability to heal, qualifying Shock effects and either Remote Presence level entry."
+    },
+    "semantic:skill:explode": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "79453eae4394bec67d43b9920f486c040b51b2d0cd3e16409e64cb6a307dec44",
+      "reason": "Reviewed N5.3 file pages 91–92, 104, 117–118 and curated Attack effects. Exrah is the direct death-on-incapacitation comparison; Escape System distinguishes damage-triggered template placement and replacement profile. Dogged/NWI suppress activation as an explicit interaction. Preserve end-of-Order timing before Guts, PS 7 Shock ARM attack, successful Dodge, allied-safety cancellation and death even if the Template Attack is canceled; no activation on direct Dead entry."
+    },
+    "semantic:skill:exrah": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bce3ee3440edd3cff79b41ef9ff9d435097d3b36ddc1193534862c6488bec54",
+      "reason": "Reviewed N5.3 file pages 91–92, 104, 109–110. Explode is the closest death-on-Unconscious mechanism, with a different attack and timing. Dogged and NWI instead alter activity; Remote Presence adds a repairable level; Regeneration and other recovery require eligibility rather than providing a counterpart to direct death. Preserve no extra Wound and removal, Null State activity and lack of recovery."
+    },
+    "semantic:skill:immunity": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "625e3913c20f4569c9a5306901a8752bc600f0f4909c92751eae7811ad0f15f2",
+      "reason": "Reviewed N5.3 file pages 95–96, 118 and 126 plus curated variant and source notes. SymbioMate provides a meaningful comparison specifically to Immunity (Enhanced) with attribute replacement and expenditure. NWI is independent post-incapacitation behavior, not an incoming-effect protection alternative. Vulnerability limits the owning Immunity effects; Warhorse and other State protections retain separate scope for their groups. Preserve category distinctions, Comms and Non-Lethal/Stunned exceptions, Critical additional saves, ordinary Saving Rolls and unresolved Silent timing."
+    },
+    "semantic:skill:no-wound-incapacitation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cc8199272285732ef98dc922144527777b0d9837824dc30e629ae7830047b39c",
+      "reason": "Reviewed N5.3 file pages 91–92, 95–96, 104, 109–110 and 117–118. Dogged, Remote Presence and Escape System distinguish temporary activity, additional Unconscious level and threshold-based profile change. Immunity concerns incoming effects and is rejected as a general alternative. Preserve immediate activation, continued healability, self Doctor/Engineer exception, lethal failed healing or further Wound, Shock and Remote Presence scope."
+    },
+    "semantic:skill:remote-presence": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "33b2997ba64791dfa06f10b8b3b2587d7c3e048cf3f18030196bb738f366fc85",
+      "reason": "Reviewed N5.3 file pages 91, 104, 110, 117–118 and prior Engineer/GizmoKit evidence. Dogged and NWI distinguish continued activity from two ordinary Unconscious levels for STR Troopers. Escape System changes profiles rather than adding an Unconscious level; Shasvastii concerns scoring rather than repair. Preserve two-level threshold, single successful repair removing necessary Wounds, applicable Command Token rerolls, combination activation on entering a level and Null State activity."
+    },
+    "semantic:skill:shasvastii": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "14ca3b76c10616126f203653501c1863c415e230a61d7b89e39d5c4b8666dcdd",
+      "reason": "Reviewed N5.3 file pages 91, 104, 110–111 and prior scenario scoring scope. Dogged is a meaningful Unconscious-state exception comparison: temporary operational activity versus Embryo scoring during play. NWI shares Dogged's operational axis and Remote Presence adds repairable levels rather than scoring. Avoid repetitive pair proliferation; preserve end-of-game reversion and individual scenario conditions, including source-specific domination exceptions."
+    },
     "semantic:equipment:gizmokit": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "abb87c2c8e7d7ba4832347ebff5aaeecf61327a8bddc3c043f67f9c61621acdc",
@@ -1176,6 +1244,77 @@
     }
   },
   "pairReviews": {
+    "semantic:equipment:escape-system|semantic:skill:no-wound-incapacitation": {
+      "status": "accepted",
+      "fingerprint": "11d3b385130e135d05b86f459d61c2641d935e1d06fecbd47c7337dc07fbafd8",
+      "reason": "Compare distinct ways of remaining operational after damage. Escape System is a Transmutation mechanism, not a second Unconscious level or a Wound removal effect.",
+      "description": "Escape System replaces the Trooper with its alternate Unit Profile when the listed Wound threshold is reached, placing an Eclipse Circular Template. Existing Wounds carry over. No Wound Incapacitation instead lets a Trooper ignore the ordinary effects of Unconscious State while remaining healable, but another Wound or failed healing Roll causes Dead State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            104,
+            117,
+            118
+          ],
+          "section": "No Wound Incapacitation; Transmutation (Escape System-X)"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:escape-system|semantic:skill:explode": {
+      "status": "accepted",
+      "fingerprint": "5e764ab61d043fb5f7301d972749bb48c14774ccaa9f2311daeb2b9e0dd1538e",
+      "reason": "Both have damage-triggered circular template effects, but their triggers, template purpose and profile outcome differ. Do not equate Eclipse placement with a damaging Attack.",
+      "description": "Escape System changes the Trooper to an alternate Unit Profile at a listed Wound threshold and places an Eclipse Circular Template. Explode instead triggers on entering Unconscious State, resolves a Shock Direct Template Attack at the end of the Order, then sends the user to Dead State. Explode has separate activation and allied-safety restrictions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            117,
+            118
+          ],
+          "section": "Explode; Transmutation (Escape System-X)"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:symbiomate|semantic:skill:immunity": {
+      "status": "accepted",
+      "fingerprint": "c336fa5d0e9d7658f9e3a1d5cb82c41c012ee93cac2acb56069e1749c5b8b5f1",
+      "reason": "The equipment grants Immunity (Enhanced) but additionally changes ARM/BTS and is expended, including protection against Comms Attacks through the attribute replacement. Compare specifically with the Enhanced variant, not general immunity to all effects.",
+      "description": "Immunity (Enhanced) treats eligible ARM- and BTS-based Ammunition as Normal and ignores covered special effects. SymbioMate grants that protection for one Order and sets ARM and BTS to 9, then is expended. Against Comms Attacks it still provides the replacement attributes, but not Immunity (Enhanced).",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            95,
+            96,
+            126
+          ],
+          "section": "Immunity; SymbioMate"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:immunity|semantic:skill:no-wound-incapacitation": {
+      "status": "rejected",
+      "fingerprint": "3d13cfde74c6d08ece8e2d708df6427ef6d2095315e52ef97380fefd4a4447fc",
+      "reason": "Immunity modifies specified incoming effects or Saving Rolls; NWI changes operational status after entering Unconscious. They are independent axes of survivability, with variant-specific Shock interactions rather than comparable alternatives. Preserve the existing Shock and immunity rules instead of adding a general survival pair.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            95,
+            96,
+            104
+          ],
+          "section": "Immunity; No Wound Incapacitation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:skill:engineer|semantic:skill:tech-recovery": {
       "status": "accepted",
       "fingerprint": "e9dff5087d023dff0f9c5c8647bd8cd1999ce47c75a5df6e824522d66114bdb6",

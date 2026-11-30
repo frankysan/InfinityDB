@@ -592,6 +592,32 @@ Report: `local/research/catalog-comparisons/systematic-07-verified.json`
 No missing endpoints, stale decisions or orphan reviews. Mapped catalog
 entries remain pending. Next review survival and incapacitation.
 
+### Systematic checkpoint 08: survival and incapacitation
+
+Accepted Escape System/No Wound Incapacitation, Escape System/Explode
+and SymbioMate/Immunity (specifically Enhanced). Distinguish alternate
+profile replacement with Eclipse placement, continued operational
+Unconscious exceptions, death-triggered attacks and temporary versus
+persistent incoming-effect protection. Rejected Immunity/NWI as
+independent defensive mechanisms. Existing Dogged, NWI, Remote Presence,
+Shasvastii and Explode/Exrah comparisons remain accepted.
+
+Completed semantic item reviews for Escape System, Dogged, Explode,
+Exrah, Immunity, No Wound Incapacitation, Remote Presence and Shasvastii.
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 91–92, 95–96, 104, 109–111, 117–118 and 126; curated definitions
+and prior recovery review. Preserve shared Wounds and applicable States
+across profile replacement, the Escape System Possessed exception,
+Shock interactions, healing restrictions, Explode timing and safety,
+Remote Presence repair, and Immunity variant and Critical exceptions.
+SymbioMate's item-level review remains pending for the protection group.
+
+Report: `local/research/catalog-comparisons/systematic-08-verified.json`
+(summary lines 48487–48517): 137 candidates, 128 accepted, nine rejected;
+56 of 453 semantic entries reviewed, 1,643 inventory entries pending.
+No missing endpoints, stale decisions or orphan reviews. Mapped catalog
+entries remain pending. Next review Cover and protection mechanisms.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
