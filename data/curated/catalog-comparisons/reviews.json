@@ -959,9 +959,111 @@
         "semantic:skill:immunity",
         "semantic:skill:no-wound-incapacitation"
       ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:nanoscreen",
+        "semantic:rule:cover"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:firewall",
+        "semantic:rule:cover"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:deployable-cover",
+        "semantic:skill:sapper"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:rule:cover",
+        "semantic:state:foxhole"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:skill:sapper",
+        "semantic:state:foxhole"
+      ]
+    },
+    {
+      "facet": "cover",
+      "endpoints": [
+        "semantic:equipment:nanoscreen",
+        "semantic:skill:mimetism"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:deployable-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "619267bb0fa5b822a035393beb58cf2dd5454777b79a2a00606798ef4fe4469a",
+      "reason": "Reviewed N5.3 file pages 41, 111, 122, 125 and 161 and FAQ prohibition on placing or ending movement on Deployable Cover. Nanoscreen and Sapper distinguish personal modifiers and fixed personal fortification from a placed scenery element. Preserve ordinary contact/obscuration, selected Cutting Foam or Vitroferro effects, defense cap, no stacking of Cover bonuses, Deactivator removal and taller-Trooper movement exception."
+    },
+    "semantic:equipment:ecm": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "986687ef8e6bb2832bf528f63d6f710ce2d536874f54f456d565594c151f54a2",
+      "reason": "Reviewed N5.3 file page 122 and the curated ECM family and source-specific variants. ECM is a parameterized incoming Attack penalty; the exact Attack type and MOD are profile-defined. ECM: Hacker has a direct comparison with Firewall; ECM: Guided covers a different Attack type. Do not duplicate the variant comparison at the family level or generalize the Hacker variant to all ECM."
+    },
+    "semantic:equipment:ecm-guided": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "ed59dd53786e81e133b744eb984f113d40c91d763e03bf1b47769af2dd49d869",
+      "reason": "Reviewed N5.3 file page 122 and curated Guided-specific effects. The Guided Attack penalty is an occurrence-specific ECM defense, not a generic BS Attack penalty or Firewall. The family and Hacker variant retain their distinct scopes. No separate functional alternative identified within this protection group; do not infer general protection against other attacks."
+    },
+    "semantic:equipment:ecm-hacker": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "54a0570c145338f4c00a0ff3ecec883628c2f535a25c32f7faf8178d82d6217b",
+      "reason": "Reviewed N5.3 file pages 55 and 122 and curated variant values. Firewall is the direct comparison: Hacking Program penalty versus Comms Attack WIP penalty plus fixed Saving Roll bonus. ECM: Guided is a different parameterized Attack scope, not an independent Hacking defense. Preserve listed MOD and avoid conflating or asserting non-stacking of the two mechanisms."
+    },
+    "semantic:equipment:firewall": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9e4cedf10f4d49325706405f320acc7c35079e656ca2c6f314791c9d40900df8",
+      "reason": "Reviewed N5.3 file pages 55, 56, 122 and FAQ disabled Hacking Device ruling. Cover is the explicit analogous defense against BS Attacks, ECM: Hacker the distinct incoming Hacking penalty, and Fairy Dust a sustained program granting Firewall. Preserve listed attacker WIP MOD, fixed +3 Saving Roll bonus, one-Firewall selection and enabled-Device scope. TinBot and Repeater delivery retain their own conditions."
+    },
+    "semantic:equipment:nanoscreen": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "559742eecac643155102dbc81411bcd5f6d708f20f594b8e86a2dbe39091adff",
+      "reason": "Reviewed N5.3 file pages 41, 100, 102, 111, 122, 125 and 161. Cover, Deployable Cover and Sapper distinguish positional, placed and fortified protection; Mimetism distinguishes Attack Roll scope and absence of a Saving Roll bonus. Nanoscreen grants its own modifiers, not Partial Cover or LoF obstruction. Preserve Comms and CC exclusions, Marksmanship interaction and avoid inferring stacking."
+    },
+    "semantic:equipment:symbiomate": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1c6bb6ba8529e0ae7701d0c50bb40584e8ee0b3c3bbd7c466750ac8ea8ce3d30",
+      "reason": "Reviewed N5.3 file pages 95–96 and 126 plus prior Immunity review. Immunity (Enhanced) is the relevant persistent-protection comparison; SymbioMate additionally replaces ARM/BTS with 9 for one Order, is mandatory on eligible Saving Roll and is expended. Firewall and Cover modify rolls rather than replacing attributes and do not supply the same special-effect protection. Preserve Comms attribute-only protection and Critical exceptions."
+    },
+    "semantic:rule:cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d4d16b4987f3fe43c1dcdfde57647ef90cca7d9f5013e3f583e408be7acdf018",
+      "reason": "Reviewed N5.3 file pages 41–42, 55, 100, 104, 111, 122, 125 and 161. Firewall, Nanoscreen and Foxhole State distinguish analogous attack-scope protection, automatic personal modifiers and all-direction actual Partial Cover. Limited Cover and No Cover modify the baseline; Deployable Cover provides scenery rather than an alternative general Cover rule. Preserve Total versus Partial Cover, contact plus obstruction, LoF requirements, Saving Roll rather than permanent attribute bonus and specific movement and attack exceptions."
+    },
+    "semantic:skill:limited-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2f3954c0e032dc2436996d187921c3193332c2e71453cb416d4274c4a09fec46",
+      "reason": "Reviewed N5.3 file pages 41, 100 and 104. No Cover is the direct restriction comparison: removal of the attacker BS penalty only versus loss of all Partial Cover MODs. Ordinary Cover supplies the baseline, not a competing ability; Nanoscreen's independent modifiers are not defined as Cover MODs. Preserve No Cover precedence and remaining applicable protection."
+    },
+    "semantic:skill:no-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e36de1e1491832cf5b8f1c814baaf9625999c21c096f1364a025e31479d7bfeb",
+      "reason": "Reviewed N5.3 file pages 41, 100 and 104. Limited Cover distinguishes denial of the attacker BS penalty from denial of every Partial Cover MOD. Total Cover and independent defensive effects are outside the restriction's stated scope. Preserve the stronger No Cover precedence where both restrictions apply."
+    },
+    "semantic:skill:sapper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8f06d66f6c54223717a3e90ad6082ac1976386348e2a1b03ddcbe4f69c3a9b34",
+      "reason": "Reviewed N5.3 file pages 41, 111, 122, 125 and 161. Deployable Cover and Nanoscreen distinguish placed scenery and automatic personal protection from a stationary fortified State. Foxhole State is the granted State, not a separate procedure. Preserve deployment or Active-Turn Long Skill activation, space requirement, all-direction Partial Cover and additional effects, and loss of benefits on cancellation."
+    },
+    "semantic:state:foxhole": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5bb835a486a81028502c526018a7a5c256e40a53c35096a29a63da5e88109c45",
+      "reason": "Reviewed N5.3 file pages 41, 111 and 161. Ordinary Cover is the State-level counterpart; Sapper is the activation method. Nanoscreen and Deployable Cover are compared at the granting Skill level rather than duplicating prose. Preserve Silhouette floor S3, all-direction Partial Cover, Mimetism and Courage, stationary requirement, Prone cancellation and Active-Turn movement cancellation."
+    },
     "semantic:equipment:escape-system": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3e1344f2189cdd6ad084fcc563c3645ac29d8903db5e2c250b0b8fb2736db562",
@@ -1134,8 +1236,8 @@
     },
     "semantic:skill:mimetism": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8f2c8019ce37851caa266f2d0eb88ea68c1b7f842caca8a2473b2a045229e744",
-      "reason": "Reviewed N5.3 file pages 87, 102, 111, 119 and 125. Camouflage and Albedo distinguish protected Markers and selective enemy penalties from general defensive MODs. Multispectral Visor is a direct mechanical counter, not an alternative; Sensor bypasses the MOD for its area declaration. Other defensive equipment that alters Saving Rolls, Cover or Attack-specific penalties will be reviewed within the corresponding defense group rather than inferred equivalent. Preserve -3/-6 variant and CC exclusion."
+      "fingerprint": "21767b34c0aeedce1b63ddd5b47d4f3e1740e8e6fcb822bf1235bed6b3e7c10a",
+      "reason": "Reviewed N5.3 file pages 87, 100, 102, 111, 119 and 125. Camouflage and Albedo distinguish protected Markers and selective enemy penalties from general defensive MODs. Nanoscreen adds a distinct Saving Roll bonus and differs in Attack scope and countermeasures. Multispectral Visor is a direct mechanical counter, not an alternative; Sensor bypasses the MOD for its area declaration. Preserve -3/-6 variant, Discover scope and CC exclusion."
     },
     "semantic:skill:sensor": {
       "status": "reviewed-with-comparisons",
@@ -1244,6 +1346,111 @@
     }
   },
   "pairReviews": {
+    "semantic:equipment:deployable-cover|semantic:skill:sapper": {
+      "status": "accepted",
+      "fingerprint": "7baeb20f27dcbf786e8d4434db0344957e2944d0e9e7d78c60f8f3753624e4a7",
+      "reason": "Different ways to establish actual Partial Cover without pre-existing scenery, with different mobility and beneficiary scope.",
+      "description": "Deployable Cover places a scenery element that can protect Troopers meeting the contact and obscuration requirements, with variant-specific benefits. Sapper instead lets its user enter a stationary Foxhole State, granting all-direction Partial Cover, Mimetism (-3) and Courage without placing a separate scenery element.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            41,
+            111,
+            122,
+            161
+          ],
+          "section": "Cover; Sapper; Deployable Cover; Foxhole State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:firewall|semantic:rule:cover": {
+      "status": "accepted",
+      "fingerprint": "33d2b0f5cd542ab74fdded5bbc70e6721d48327fe19852046e2f07b1dcce0e7d",
+      "reason": "The Firewall rule explicitly compares its protection to Cover; retain separate attack scope and fixed saving modifier.",
+      "description": "Partial Cover normally gives the attacker -3 on BS Attack Rolls and the defender +3 on Saving Rolls when scenery contact and partial obstruction requirements are met. Firewall provides analogous protection against Comms Attacks, using its listed negative WIP MOD and a fixed +3 Saving Roll bonus. Only one Firewall can apply at a time.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            41,
+            55
+          ],
+          "section": "Cover; Firewall"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:nanoscreen|semantic:rule:cover": {
+      "status": "accepted",
+      "fingerprint": "7eccc6804bb3ac30e9b659212e694a6406130495432b43fd79622c78258b1c3c",
+      "reason": "Equivalent ordinary modifiers from different sources; Nanoscreen does not grant actual Partial or Total Cover. Do not infer modifier stacking.",
+      "description": "Both normally impose -3 on the attacker's BS Attack Roll and grant +3 to the defender's Saving Roll. Partial Cover requires contact with scenery obscuring part of the target's Silhouette. Nanoscreen provides its own automatic protection against eligible BS Attacks without scenery contact, excluding Comms Attacks; it does not itself block LoF.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            41,
+            100,
+            125
+          ],
+          "section": "Cover; Marksmanship; Nanoscreen"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:nanoscreen|semantic:skill:mimetism": {
+      "status": "accepted",
+      "fingerprint": "f868889e2f79c12454b97389b36c7fb121441eb7f6eaec462b15adb7c4dfaa32",
+      "reason": "Distinct defensive MOD and attack scope; preserve applicable counters and Saving Roll distinction.",
+      "description": "Both penalize enemy ranged Attack Rolls. Mimetism imposes its listed -3 or -6 MOD on LoF-requiring BS Attacks and Discover, without a Saving Roll bonus. Nanoscreen imposes -3 on eligible BS Attacks and grants +3 to the user's Saving Rolls, excluding Comms Attacks. Multispectral Visor counters Mimetism, while Marksmanship removes Nanoscreen's BS penalty.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100,
+            102,
+            125
+          ],
+          "section": "Marksmanship; Mimetism; Nanoscreen; Multispectral Visor"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:cover|semantic:state:foxhole": {
+      "status": "accepted",
+      "fingerprint": "1aa52d7b72c15de1090fe98c20313c2782e0badf75b8a5bb66e5a0a9ca26f96d",
+      "reason": "State-level comparison with ordinary terrain-based Partial Cover; retain separate entry Skill and other State effects.",
+      "description": "Ordinary Partial Cover depends on the Trooper's contact with scenery and the attacker's view of its Silhouette. Foxhole State grants Partial Cover from all directions, plus Mimetism (-3) and Courage, but fixes the Trooper in place and changes its Silhouette to at least S3. Leaving the State removes those benefits.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            41,
+            161
+          ],
+          "section": "Cover; Foxhole State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:sapper|semantic:state:foxhole": {
+      "status": "rejected",
+      "fingerprint": "fbbafa1e137f58a6d41fa5ff2a29be7d112618741fae292506ceaab57e6fbb24",
+      "reason": "Sapper is the activation method for Foxhole State, not a second fortification procedure. Keep the existing enters-state relationship and separate comparisons with other defenses.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            111,
+            161
+          ],
+          "section": "Sapper; Foxhole State"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:equipment:escape-system|semantic:skill:no-wound-incapacitation": {
       "status": "accepted",
       "fingerprint": "11d3b385130e135d05b86f459d61c2641d935e1d06fecbd47c7337dc07fbafd8",

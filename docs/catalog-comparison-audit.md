@@ -618,6 +618,35 @@ Report: `local/research/catalog-comparisons/systematic-08-verified.json`
 No missing endpoints, stale decisions or orphan reviews. Mapped catalog
 entries remain pending. Next review Cover and protection mechanisms.
 
+### Systematic checkpoint 09: Cover and protection
+
+Accepted Deployable Cover/Sapper, Firewall/Cover, Nanoscreen/Cover,
+Nanoscreen/Mimetism and Cover/Foxhole State. Distinguish placed scenery,
+positional Cover, independent personal modifiers, stationary fortification
+and analogous Comms Attack protection. Rejected Sapper/Foxhole State:
+the Skill is the activation mechanism rather than a separate defense.
+Retain existing Limited Cover/No Cover, Nanoscreen and Deployable Cover
+comparisons, ECM: Hacker/Firewall, Fairy Dust/Firewall and
+SymbioMate/Immunity.
+
+Completed ten semantic item reviews and two supporting ECM variant
+reviews; refreshed Mimetism after extending its comparison set.
+ECM and ECM: Guided have no separate accepted comparison at their
+respective scopes; ECM: Hacker retains its Firewall comparison.
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 41–42, 55–56, 95–96, 100, 102, 104, 111, 122, 125–126 and 161;
+curated definitions and FAQ restrictions for Deployable Cover and disabled
+Hacking Devices. Preserve ordinary Cover requirements, independent
+Nanoscreen MODs, Vitroferro defense cap, No Cover precedence, Foxhole
+cancellation, fixed Firewall Saving Roll bonus and SymbioMate expenditure.
+
+Report: `local/research/catalog-comparisons/systematic-09-verified.json`
+(summary lines 48672–48705): 143 candidates, 133 accepted, ten rejected;
+66 of 453 semantic and two of 37 supporting entries reviewed, 1,631
+inventory entries pending. No missing endpoints, stale decisions or
+orphan reviews. Mapped catalog entries remain pending. Next review
+Guts, morale and State-resistance mechanisms.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
