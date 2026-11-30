@@ -1172,6 +1172,51 @@
     }
   ],
   "itemReviews": {
+    "semantic:skill:berserk": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a86ca54039ecc3bcddc48e48767bcc6aeb1041b0b204153b4c9019a0f7239b2",
+      "reason": "Reviewed N5.3 file pages 29, 86, 95 and 100 plus FAQ v0.1 Movement clarification. Retain Guard comparison distinguishing extended movement to actual contact from remote CC. Preserve visible target at declaration, route and target before ARO, sum of both MOV values, entire declaration becomes Idle if contact unreachable, profile-listed CC MOD, explicit +1 SD exception to Long Skill restriction, and exclusion from ordinary Prone change permission. Martial Arts and Natural Born Warrior modify CC resolution rather than enabling this approach; no duplicate comparison."
+    },
+    "semantic:skill:guard": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c679b109344ec9f31407bad22b1f5b4e8f32c9afce54e525b5b6329376678799",
+      "reason": "Reviewed N5.3 file pages 86, 95, 100, 103 and 172. Retain Berserk comparison: LoF and ZoC permit CC Attack without actual contact, unlike Berserk. Both combatants can apply otherwise contact-dependent CC Skills and MODs, including Martial Arts and Natural Born Warrior; the Aerial prohibition independently applies unless the target is Unconscious. Preserve ordinary reaction eligibility and do not infer contact, Engaged State or movement."
+    },
+    "semantic:skill:martial-arts": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2410b0e4dda7b7b8a3627e8f2be626d12e12f5750213fde38c61e88a43e83e2b",
+      "reason": "Reviewed N5.3 file pages 76, 95, 100–101 and 103. Retain Natural Born Warrior comparison: level-specific CC performance versus cancellation of opposing negative MODs in a qualifying CC Face to Face Roll. Preserve exact listed non-cumulative Level, reach/contact and CC Attack requirement, Guard exception, both turns, attack/opponent/Burst distinctions, +1 SD discard timing and no extra Disposable use. Level 3 grants SD, Level 4 grants actual Burst and Level 5 both. Individual level entries are supporting records rather than independent alternatives."
+    },
+    "semantic:skill:natural-born-warrior": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c537fefdcc514d15124928229dd996b0a289bdd83fa83fd5166171383f275d27",
+      "reason": "Reviewed N5.3 file pages 95, 100–101 and 103. Retain Martial Arts comparison. Requires the user to be targeted by CC Attack and declare CC Attack, in the resulting Face to Face Roll ignores negative MODs imposed by opposing Trooper, including relevant Surprise Attack, Martial Arts, CC Attack or PARA CC Weapon penalties. Does not remove opponent's own beneficial MODs or unrelated penalties; Guard explicitly permits otherwise contact-dependent effects. Do not equate this with blanket immunity to Martial Arts or all combat modifiers."
+    },
+    "semantic:skill:martial-arts-l1": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "de45fa85d7167b046b6ac6687e8f6e4c4e60c0e798991491070b612241a1e9d5",
+      "reason": "Reviewed N5.3 file pages 76 and 100: Level 1 has attack 0, opponent -3, no Burst MOD. Only the listed Level applies; Levels are discrete and not cumulative. Preserve the difference between actual Burst and a rolled-and-discarded Special Die. The family-level Martial Arts/Natural Born Warrior comparison covers the functional relationship; no duplicate Level-specific comparison."
+    },
+    "semantic:skill:martial-arts-l2": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f68b3e0e75fd0c2eb76f3e7df559a4f71fd9d96dd6cabd6123bb30bb4000bce9",
+      "reason": "Reviewed N5.3 file pages 76 and 100: Level 2 has attack +3, opponent -3, no Burst MOD. Only the listed Level applies; Levels are discrete and not cumulative. Preserve the difference between actual Burst and a rolled-and-discarded Special Die. The family-level Martial Arts/Natural Born Warrior comparison covers the functional relationship; no duplicate Level-specific comparison."
+    },
+    "semantic:skill:martial-arts-l3": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8b01c9c2cf4c70633ec919e21c44cdce189e48cc3b729b732ea8b14df287d764",
+      "reason": "Reviewed N5.3 file pages 76 and 100: Level 3 has attack +3, opponent -3, +1 SD. Only the listed Level applies; Levels are discrete and not cumulative. Preserve the difference between actual Burst and a rolled-and-discarded Special Die. The family-level Martial Arts/Natural Born Warrior comparison covers the functional relationship; no duplicate Level-specific comparison."
+    },
+    "semantic:skill:martial-arts-l4": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "4679697069439b1da5206704b5b367e9ba705558e7683f434d55a13d23f9ae28",
+      "reason": "Reviewed N5.3 file pages 76 and 100: Level 4 has attack +3, opponent -3, +1B. Only the listed Level applies; Levels are discrete and not cumulative. Preserve the difference between actual Burst and a rolled-and-discarded Special Die. The family-level Martial Arts/Natural Born Warrior comparison covers the functional relationship; no duplicate Level-specific comparison."
+    },
+    "semantic:skill:martial-arts-l5": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "44cd64bc0f66ff28f3a80c46c1f94ed9bf1706ec25f0932edb6a2c8c4f388839",
+      "reason": "Reviewed N5.3 file pages 76 and 100: Level 5 has attack +3, opponent -3, +1B and +1 SD. Only the listed Level applies; Levels are discrete and not cumulative. Preserve the difference between actual Burst and a rolled-and-discarded Special Die. The family-level Martial Arts/Natural Born Warrior comparison covers the functional relationship; no duplicate Level-specific comparison."
+    },
     "semantic:skill:booty": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d8a547a0f0d29dc233293e50135d40111313ff9786293142acc006916eb2c006",

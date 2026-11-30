@@ -842,6 +842,30 @@ rejected; 128 of 453 semantic and six of 37 supporting entries reviewed,
 or orphan reviews. Next review Close Combat specialization and
 related attack mechanics.
 
+### Systematic checkpoint 17 — Close Combat specialization
+
+Completed Berserk, Guard, Martial Arts, Natural Born Warrior and the
+five supporting Martial Arts Levels. Retained both previously accepted
+comparisons: Berserk/Guard and Martial Arts/Natural Born Warrior.
+No duplicate Level-specific comparisons are necessary. Protheion
+remains reviewed through its earlier recovery comparison.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 29, 76, 86, 95, 100–101, 103 and 172, and the FAQ Movement
+clarification. Preserve actual contact and full-declaration Idle on
+failed Berserk reach, Guard's contact-dependent effects for both
+combatants and Aerial restriction, exact non-cumulative Martial Arts
+Levels, Burst versus Special Dice, and Natural Born Warrior's
+opposing-CC-Attack Face to Face requirement and negative MOD scope.
+
+Report: `local/research/catalog-comparisons/systematic-17-verified.json`
+(summary lines 49453–49486): 167 candidates, 155 accepted, twelve
+rejected; 132 of 453 semantic and eleven of 37 supporting entries
+reviewed, 1,556 inventory entries pending. No missing endpoints, stale
+decisions or orphan reviews. Next review ordinary attack mechanics,
+including CC Attack, BS Attack, their specialized alternatives and
+related attack MODs.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
