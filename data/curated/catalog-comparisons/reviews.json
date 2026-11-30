@@ -1106,9 +1106,107 @@
         "semantic:skill:chain-of-command",
         "semantic:skill:number-2"
       ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:peripheral-type:control",
+        "semantic:rule:peripheral-type:synchronized"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:peripheral-type:cyberplug",
+        "semantic:rule:peripheral-type:servant"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:peripheral-type:ancillary",
+        "semantic:rule:peripheral-type:synchronized"
+      ]
+    },
+    {
+      "facet": "orders",
+      "endpoints": [
+        "semantic:rule:peripheral-type:control",
+        "semantic:rule:peripheral-type:servant"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:peripheral-type:ancillary": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a3cb3aedc25ecd75bd0313bba192bfc4bc00cae8e57a0658347540ee796b8edd",
+      "reason": "Reviewed N5.3 file pages 106–108, 132–134 and FAQ v0.1 ITS qualification. Synchronized is the closest ordinary linked-activation contrast. Preserve initial absence, Place Deployable placement, unlimited operating distance, Controller eligibility for Fireteams and Coordinated Orders only while undeployed, Disconnected or Null, and immediate departure when that exception ends. ITS undeployed-not-Killed answer remains scenario scoped. Do not equate late placement with Autonomous activation."
+    },
+    "semantic:rule:peripheral-type:control": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a861acf0bedac98c59789826184240517aed7603a9909607d294f5c32c43d2c6",
+      "reason": "Reviewed N5.3 file pages 106–108. Synchronized is the direct Coherency and target-ownership contrast. Preserve maximum three, designated Peripheral Spearhead per Order, unlimited Controller distance, checks at start/end of Order or ARO, immediate Disconnected before measurement and reconnection on successful end check, immediate replacement on Spearhead Null and only Controller/Spearhead performing target-requiring Active Skills. Servant comparison rejected as different purpose."
+    },
+    "semantic:rule:peripheral-type:cyberplug": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "97b103afbe0b1a43a618f15051fd8a0912ccf2822a3881873894bd877df33d6b",
+      "reason": "Reviewed N5.3 file pages 90, 106–108, and curated scenario restrictions. Servant is the direct delegated recovery contrast. Preserve Cyberplug eligibility, maximum two, only one Connected at a time, profile choice at start of Order/ARO, Connected Controller Idle except Doctor/Engineer, Controller remains an activated ARO target, Autonomous pooled Orders and independent AROs, explicit end-of-Order fallback and recovery transition, one recovery target, incompatibility with Servants and inherited scenario restrictions. Do not infer ordinary Peripheral Order generation or a Fireteam exception."
+    },
+    "semantic:rule:peripheral-type:servant": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "03453393e00b5c271d1bf9a500696c1f7726a0fd11b500b2c2177fec3f28f40e",
+      "reason": "Reviewed N5.3 file pages 106–108 and FAQ v0.1 Peripheral declaration clarification. Cyberplug is the close delegated recovery alternative. Preserve Doctor/Engineer eligibility, unlimited operating distance, at most two and only one active per Order, Controller performs Skill and Roll through allied target contact, one recovery target per Order, normal Peripheral Disconnected behavior. Control shares distance but not function; rejected."
+    },
+    "semantic:rule:peripheral-type:synchronized": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ef5251f14339d09bdb4a35d7e38fb5131bba935d129d92611f0ff5ed0d852548",
+      "reason": "Reviewed N5.3 file pages 106–108 and FAQ v0.1 Peripheral declaration clarification. Control and Ancillary compare Coherency reference, target ownership and deployment conditions. Preserve Controller-relative Coherency at both ends of Order/ARO, immediate Disconnected before measurement, reconnection on successful check, simultaneous activation of all Synchronized Peripherals, distinct targets and usual shared declarations. No inferred generic Controller eligibility restriction."
+    },
+    "semantic:skill:cyberplug": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "41e9f0242c0f3dce0ad8017a125a71828760bdf35be3a0545f0a70d80c306213",
+      "reason": "Reviewed N5.3 file pages 90, 107–108. The Skill grants access to the named Peripheral subtype, not another activation procedure. The Cyberplug/Servant subtype comparison captures the functional distinction. No duplicate comparison at the granting Skill layer."
+    },
+    "semantic:rule:fireteam-level-bonuses": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "11a8c7de91a82af6f38c2c8bbca1568f438ea504014fd7d22cc97296507e3952",
+      "reason": "Reviewed N5.3 file pages 135–136 and curated Spanish p.75/140 and printed example discrepancy notes, FAQ v0.1 Fireteams and Command Module. Level and bonus mechanics are already contrasted with Core at the term layer. Preserve cumulative Levels 1–5 based on same Unit/chart equivalence, Level 2 SD not Burst or additional Disposable use and not Long Skills, Level 3 Discover/Dodge, Level 4 BS Attack Attribute including PH/WIP, Level 5 Sixth Sense, recalculation and Private bonus information until use. Retain unresolved Spanish B6 reminder and incorrect Level 3 example, not alternative bonus rules. No duplicate independent comparison."
+    },
+    "semantic:term:core": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "071860b00117699074150759e25e3a55b1082e9e8a3e7e4760e2858ce7d7019c",
+      "reason": "Reviewed N5.3 file pages 132–136 and FAQ v0.1 Fireteam type and formation answers. Retain Duo, Haris and Fireteam Level comparisons. Core normally starts with three to five, chart composition/limits override general rules, remaining members do not redefine Type and Level depends on same-Unit/chart-equivalent members rather than total size. Preserve FT Master specific cancellation."
+    },
+    "semantic:term:duo": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a8fae93ff658d91d3fd31a06bda5fd80c0636b9e2e1b2ec062b2c056171b068d",
+      "reason": "Reviewed N5.3 file pages 132–135 and FAQ v0.1 Fireteam type answer. Retain Haris and Core comparisons. Duo normally forms with two, chart exceptions apply, surviving one cancels the Fireteam, and another Type does not become Duo when reduced to two. Type does not fix Level."
+    },
+    "semantic:term:haris": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "92ae49cb37079218561ab054fc5f9d4906baa4922ac5f52b1a405c950422d855",
+      "reason": "Reviewed N5.3 file pages 132–135 and FAQ v0.1 Fireteam type and formation answers. Retain Duo and Core comparisons. Haris normally forms with exactly three, chart exceptions apply, two surviving members remain Haris, formation minima normally do not persist, and Type does not fix Level."
+    },
+    "semantic:term:fireteam-level": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e818c18a3ebc7628971360989b7ed651586b381328b8b9ad733d57d195ce1f49",
+      "reason": "Reviewed N5.3 file pages 133–136 and FAQ v0.1 Fireteam answers. Retain Core comparison distinguishing formation Type from same-Unit/chart-equivalence Level and cumulative bonuses. Level can change as composition changes while Type persists; the detailed bonus rule covers exact effects and source discrepancies."
+    },
+    "semantic:term:fireteam-leader": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5894f06b0df111055eb74d6388cf28eb54ca8352024ecdf1d9573fef7b805fc8",
+      "reason": "Reviewed N5.3 file pages 105, 132–136. Role is defined by the persistent Fireteam activation mechanism, including changing Leader with Regular Order or applicable Tactical Order and Number 2 succession. Coordinated Spearhead is already distinguished through the general activation comparison. No duplicate role-level comparison."
+    },
+    "semantic:term:fireteams-chart": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "0e854a7aca5c01f1193dff0fdb7f73fd7feb9da3ff4fcde95250f0338973daf8",
+      "reason": "Reviewed N5.3 file pages 132–133 and FAQ v0.1 formation clarification. Chart defines permitted team Types, quantity, options, composition, equivalence and overriding notes, not an activation mechanism. No independent comparable item."
+    },
+    "semantic:term:peripheral": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "6b08d8083d6a03860f06e66ae7b941d4b0c18d5d19abbda3698f9c850a3eb34b",
+      "reason": "Reviewed N5.3 file pages 106–108 and 173. Terminology describes a dependent Trooper category and ordinary accounting, not an independent Skill. Preserve cost/list accounting and explicit Cyberplug Autonomous spending exception to the general wording. Family-level and subtype comparisons cover functional relationships; no duplicate comparison."
+    },
     "semantic:rule:combat-group": {
       "status": "reviewed-no-comparison",
       "fingerprint": "33c88c259cdadd53fdb4f20338b953b0ff5cfad53f347738e2fd86523bb056a5",
@@ -1666,6 +1764,75 @@
     }
   },
   "pairReviews": {
+    "semantic:rule:peripheral-type:ancillary|semantic:rule:peripheral-type:synchronized": {
+      "status": "accepted",
+      "fingerprint": "37b78a21d3381d55a2fb9850d3e14ccd482bf6029d191efca13bde03df176583",
+      "reason": "Compare two linked activation types with different deployment, Coherency and Controller eligibility.",
+      "description": "Both normally activate with their Controller and can act against separate targets. An Ancillary starts off-table, is placed using Place Deployable and has unlimited operating distance; its Controller can join Fireteams or Coordinated Orders while it is undeployed, Disconnected or Null. A Synchronized Peripheral normally deploys with its Controller and must maintain Coherency with the Controller.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107,
+            108
+          ],
+          "section": "Peripheral types and examples"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:peripheral-type:control|semantic:rule:peripheral-type:servant": {
+      "status": "rejected",
+      "fingerprint": "87921c002d7041ddee72326d5a5be03a8ce6dc0fa2b6e61b8ebeb4b69013ee14",
+      "reason": "Both allow unlimited Controller distance and have numerical limits, but Servant delegates recovery contact while Control uses a Spearhead to coordinate a Control Unit. These shared constraints are insufficient to make them meaningful functional alternatives; the closer Servant/Cyberplug and Control/Synchronized comparisons cover their distinguishing mechanics.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral types and examples"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:peripheral-type:control|semantic:rule:peripheral-type:synchronized": {
+      "status": "accepted",
+      "fingerprint": "6f9bd187b304950eafbc00fcc06e930bef15589a809d139895af04dbc8e55d9b",
+      "reason": "Compare Coherency reference, participants and active target ownership.",
+      "description": "Synchronized Peripherals check Coherency with their Controller and all activate together, potentially attacking different targets. Control Peripherals instead form a Control Unit of up to three, check Coherency with a designated Peripheral Spearhead and have unlimited distance from the Controller. In the Active Turn, only the Controller and Spearhead perform a Skill requiring a target; the other Control Peripherals Idle.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral types and examples"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:peripheral-type:cyberplug|semantic:rule:peripheral-type:servant": {
+      "status": "accepted",
+      "fingerprint": "63de3a963ae8bf0c3ad5dea4e33ba7d75b9bae60e8f2d3ee65914a73eeed32f7",
+      "reason": "Compare delegated recovery contact, profile switching and recovery/Isolation exceptions.",
+      "description": "Both allow a Doctor or Engineer to use a Peripheral's Silhouette contact to treat one allied target per Order, with the Controller making the Roll and no operating-distance limit. Servants follow their Controller's Orders, with only one of up to two active at a time. Cyberplug Peripherals can switch between Connected and Autonomous Profiles; Autonomous units can receive pooled Orders independently, and Controller Isolation or a Null State switches them to Autonomous instead of Disconnected. A Cyberplug Controller cannot also have Servants.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107,
+            108
+          ],
+          "section": "Peripheral types and examples"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:rule:coordinated-orders|semantic:rule:fireteam-general": {
       "status": "accepted",
       "fingerprint": "49bf306c510d46b7d7980ff9f2fe65b024911637db769761553686a90d0c22c0",

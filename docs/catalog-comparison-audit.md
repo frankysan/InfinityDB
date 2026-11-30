@@ -790,6 +790,33 @@ rejected; 105 of 453 semantic and six of 37 supporting entries reviewed,
 or orphan reviews. Next review the five Peripheral types, Cyberplug,
 Fireteam types and Levels, and related supporting terms.
 
+### Systematic checkpoint 15 — Peripheral and Fireteam variants
+
+Completed all five Peripheral types, Cyberplug, Duo, Haris, Core,
+Fireteam Level and Bonuses, Fireteam Level, Fireteam Leader,
+Fireteams Chart and the Peripheral terminology entry. Retained the
+four Fireteam type/Level comparisons. Accepted Ancillary/Synchronized,
+Control/Synchronized and Cyberplug/Servant; rejected Control/Servant
+because shared unlimited operating distance does not establish a
+functional alternative to delegated recovery.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 90, 106–108, 132–136 and 173, applicable FAQ answers and existing
+curated source discrepancy notes. Preserve subtype-specific Coherency,
+activation and targeting, Ancillary deployment and team eligibility,
+Cyberplug Connected/Autonomous exceptions and Servant recovery
+restrictions. Preserve Fireteam formation versus continuing Type,
+chart equivalence, cumulative bonuses and unresolved source conflicts.
+The Cyberplug granting Skill and supporting rule/term definitions
+do not need duplicate subtype or family comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-15-verified.json`
+(summary lines 49292–49325): 162 candidates, 150 accepted, twelve
+rejected; 119 of 453 semantic and six of 37 supporting entries reviewed,
+1,574 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Next review support and profile modification Skills,
+including deployment-independent equipment and Attribute modifiers.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
