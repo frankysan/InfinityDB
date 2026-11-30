@@ -1036,6 +1036,31 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review deployable equipment and delivery methods, including Disco
 Baller, Activate Disco Ball, Drop Bears and related Traits.
 
+### Systematic checkpoint 25 — Deployable placement and delivery
+
+Completed Minelayer, Place Deployable, Prior Deployment, Disco Baller,
+Activate Disco Ball, Deactivator, Drop Bears, Mine Dispenser, Deployable,
+Double Shot, Disposable (X), Indiscriminate and Targetless. Refreshed Pitcher.
+Added Minelayer/Place Deployable, Minelayer/Prior Deployment, Disco Baller/
+Pitcher and Deactivator/Activate Disco Ball; retained existing delivery
+and Trait comparisons and the rejected scenario-console comparison.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 64, 71–73, 82, 102, 121 and 175; FAQ file pages 2–3. Preserve
+deployment-time versus in-play placement, distinct enemy exclusion rules,
+supported surfaces, occupied-location fallback, Conclusion timing,
+shared and failed-use expenditure, and launcher/object separation.
+Disco Ball reactivation is separate from enemy Deployable removal;
+successful removal does not prevent current-Order triggering.
+
+Report: `local/research/catalog-comparisons/systematic-25-final.json`
+(summary lines 50086–50119): 186 candidates, 174 accepted, twelve
+rejected; 195 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,490 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review triggered Deployable Weapons and automated reactions,
+including Mines, Cybermines, Boost, Perimeter and turrets.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

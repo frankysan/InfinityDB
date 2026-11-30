@@ -1274,9 +1274,102 @@
         "semantic:rule:saturation",
         "semantic:term:visibility-zone"
       ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:skill:minelayer",
+        "semantic:skill:place-deployable"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:skill:minelayer",
+        "semantic:trait:prior-deployment"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:weapon:disco-baller",
+        "semantic:weapon:pitcher"
+      ]
+    },
+    {
+      "facet": "deployables",
+      "endpoints": [
+        "semantic:equipment:deactivator",
+        "semantic:skill:activate-disco-ball"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:minelayer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b428e91152dda47edda0009bd274a1019edbfcce41295d53b6866efdfb9ddadf",
+      "reason": "Reviewed N5.3 file pages 82, 102 and 175. Compare Place Deployable and Prior Deployment. Optional deployment-time placement within user's ZoC and permitted deployment area, printed number of items, no enemy Trooper or Camouflage Marker in Trigger Area or Perimeter item's ZoC, consumes applicable Disposable use. Failed Superior Deployment Roll removes the item and consumes use. Do not import the ordinary in-play non-camouflaged-enemy exception or general Indiscriminate bypass."
+    },
+    "semantic:skill:place-deployable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f339b3a3bb0dd8492756b38089234f282db18191feea85dd50896f036be4b2a2",
+      "reason": "Reviewed N5.3 file pages 82 and 102 and FAQ file pages 2–3. Compare Minelayer's deployment-time placement. Short Skill/ARO, no Roll, one eligible item or Peripheral (Ancillary), reactive LoF to Active Trooper, contact or active route contact; Perimeter changes placement to totally inside ZoC along passable path. Preserve supported nonvertical placement, Deployment/scenario restrictions, CAMO Trigger Area conditions and Intuitive Attack/Indiscriminate exceptions, Conclusion timing and occupied-location fallback or loss. Distinguish item-specific special timing, including D-Charges, from general rule."
+    },
+    "semantic:trait:prior-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "98b881833137a3cc6f33c3616b706407b110b1528b5b39de56587fa1690ac6e0",
+      "reason": "Reviewed N5.3 file pages 102 and 175. Compare Minelayer: mandatory placement of the item during Deployment Phase versus optional Trooper deployment benefit. Does not itself define ZoC, item count, enemy exclusion or additional placement permission; preserve item-specific deployment requirements."
+    },
+    "semantic:weapon:disco-baller": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "09c02e1a41943c8e7221d363aac7edb6582bafc62e74930f7d5b87000e5e1f12",
+      "reason": "Reviewed N5.3 file pages 64, 71, 73, 175 and 186 and FAQ file pages 2–3. Compare Pitcher as separate persistent object delivery. Targetless Normal BS Roll, Speculative Attack, Disposable (2), optional Double Shot spends both charges, failed use spends charge without placing Ball. At Conclusion place Ball and centered Eclipse Template; Ball persists independently, Template removed at States Phase or destruction. Allied Activate Disco Ball restores zone by separate action, not launcher charge. Preserve supported nonvertical placement and occupied-location fallback; no ordinary Smoke/Eclipse Face to Face placement effect inferred."
+    },
+    "semantic:skill:activate-disco-ball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "08d42c93173ffe015d23290b442a8986dc63621ec1818f4e438e5f75f1ca018d",
+      "reason": "Reviewed N5.3 file pages 71 and 121. Compare Deactivator enemy removal with allied reactivation. Short Skill Attack, must possess Deactivator, allied Ball in LoF or ZoC, WIP +3 Normal Roll with Range MODs; restores centered Eclipse Template at Conclusion, removed at next States Phase or destruction. No enemy activation, no new launcher charge or placement, no effect on failed Roll. Retain rejected scenario Hack Consoles comparison."
+    },
+    "semantic:equipment:deactivator": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "50e0e2579ee6816fb3fdda300b7c3093090f01d18a1efdcb2d75bd82d67ccb47",
+      "reason": "Reviewed N5.3 file pages 71, 72 and 121 and curated trigger distinctions. Compare Activate Disco Ball. Enemy deployed Deployable weapon/equipment within LoF or ZoC, not Camouflage Markers; successful Normal WIP with Range MODs only removes target without preventing current-Order triggering. Distinguish removal of persistent effects, triggered mines and Boost devices, and turret reactions. Allied Ball activation is a separate Skill with different WIP and result; do not broaden enemy removal targeting."
+    },
+    "semantic:weapon:drop-bears": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bf3e20faf8f78a30fec34ece0a44f8659c7be34dd6f2485f28d1140f5dc12990",
+      "reason": "Reviewed N5.3 file pages 71, 72, 82 and 175 and FAQ file pages 2–3. Retain Mine Dispenser comparison. Three uses shared across visible-Mine Deployable Mode (Place Deployable or Intuitive Attack) and PH BS Mode. No Roll on ordinary direct placement; Intuitive Attack WIP distinct from thrown PH. Preserve BS Mode CAMO restriction and valid non-camouflaged enemy exception, no detonation in delivery Order, Conclusion placement, failed use expenditure, Shock Mine profile and legacy Throwing Weapon label disposition. Subsequent triggering reviewed with Mines."
+    },
+    "semantic:weapon:mine-dispenser": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9ea1c7d6868dccf4db9deab3faebf12fb77d064172a0ab7cf71a33fa2f0d3e71",
+      "reason": "Reviewed N5.3 file pages 71–72 and 175 and curated profile evidence. Retain Drop Bears comparison. BS-based ranged delivery with specified Mine type, only Drop Bears BS Mode rules inherited, no direct placement or Intuitive Attack. Preserve visible Token, CAMO restriction, no same-Order detonation, Disposable (2), optional Double Shot and failure expenditure, Targetless and Speculative Attack. No launcher damage or Saving Roll inferred from Army savingNum discrepancy."
+    },
+    "semantic:trait:deployable": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "4f27da60fdbb1c545b53cb7f73d64e6dac3e95fa4cb232169fa27a412b6b6676",
+      "reason": "Reviewed N5.3 file pages 82 and 175 and FAQ file pages 2–3. General item property creates independent battlefield element with own profile, targetable, Unconscious goes straight to Dead, cannot activate other Deployables. Not a placement Skill, activation mechanism, trigger or attack profile. Preserve distinct Place Deployable and ranged delivery procedures, supported surface and occupied-position fallback; compare concrete methods rather than duplicating their shared Trait."
+    },
+    "semantic:trait:double-shot": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9f86d5fe748151b0658fdec5ea48aaddcddb5ae5d952b4a0301a935caa01d0ab",
+      "reason": "Reviewed N5.3 file page 175 and launcher profiles. Optional +1 Burst in Active Turn, with Disposable (2) requires both uses remaining and spends both, including failed Rolls; B1 remains possible with one charge if otherwise legal. Distinguish Special Dice and other printed Burst MODs. Disposable is a shared resource limit, not alternative to Double Shot; avoid duplicate item/variant comparison."
+    },
+    "semantic:trait:disposable-x": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b52457e3258452c31eb574b0367f4ad2a6400de517cd943331647b3cab725bf1",
+      "reason": "Reviewed N5.3 file pages 71–73 and 175 and prior Reload/Baggage evidence. Retain Non-Reloadable comparison. Declared use consumes charge even on failed or illegal declaration; additional Burst consumes uses, cannot exceed remaining uses, modes share supply, Unloaded on exhaustion. Preserve distinct Double Shot optional modifier and its two-use condition. Do not confuse launcher charges with deployed item profile."
+    },
+    "semantic:trait:indiscriminate": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4dd4dc5472723242d4ded7e5003bd68aa5dd6287f8d63cb0461433d4802c3db",
+      "reason": "Reviewed N5.3 file pages 82, 102 and 175. Retain Targetless comparison: use/deployment despite CAMO/Hiding Markers in area or absence of nearby valid target, not a permission to ignore all other placement requirements or Minelayer's stricter deployment conditions. Distinguish Intuitive Attack's own Roll and restrictions."
+    },
+    "semantic:trait:targetless": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e9aa7bb7361385c66ecb03150cbb48d16866dcc967ea5bee903ada988cba42f8",
+      "reason": "Reviewed N5.3 file pages 71–73 and 175. Retain Indiscriminate comparison: no designated enemy target for firing, reactive LoF to Active Trooper still required. Preserve weapon-specific placement and Roll procedures, no blanket permission to ignore CAMO placement restrictions, and distinction from no-Roll Place Deployable and Intuitive Attack."
+    },
     "semantic:ammunition:eclipse": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c54812f0498d3e18000be2ff0319c09881cbd534f37bea7260311cdede025967",
@@ -1434,8 +1527,8 @@
     },
     "semantic:weapon:pitcher": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "80292c842fc31b7eeb886f9d0194eeb49bafbd333b168c95696a6781a2abe7a6",
-      "reason": "Reviewed N5.3 file pages 73, 82, 175 and 186–187 and FAQ v0.1 file pages 2–3. Retain Deployable Repeater and FastPanda comparisons: Targetless non-lethal ranged BS Attack, B1, Disposable (2), Speculative Attack option, successful Roll places the same independent Repeater Token at Conclusion and failed Roll spends a use. Preserve supported non-vertical placement and occupied-location fallback, revised pinned Range bands rather than historical Wiki chart, and absence of PS, ammunition and Saving Roll. The launcher is not itself a network node."
+      "fingerprint": "78d4140987c85b64c93b6b1502c1add8cc9d157a19164c318a7990cacc1df41b",
+      "reason": "Reviewed N5.3 file pages 73, 82, 175 and 186–187 and FAQ v0.1 file pages 2–3. Retain Deployable Repeater and FastPanda comparisons: Targetless non-lethal ranged BS Attack, B1, Disposable (2), Speculative Attack option, successful Roll places the same independent Repeater Token at Conclusion and failed Roll spends a use. Preserve supported non-vertical placement and occupied-location fallback, revised pinned Range bands rather than historical Wiki chart, and absence of PS, ammunition and Saving Roll. The launcher is not itself a network node. Added Disco Baller comparison using N5.3 file pages 71 and 73: both launch independent persistent items, but Disco Ball visibility requires later reactivation and its launcher has Double Shot."
     },
     "semantic:skill:hacker": {
       "status": "reviewed-no-comparison",
@@ -5708,6 +5801,76 @@
             144
           ],
           "section": "Special Terrain, Saturation and Visibility Condition"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:minelayer|semantic:skill:place-deployable": {
+      "status": "accepted",
+      "fingerprint": "d34573396534f7fb7707b8d34a98cf26fda88fdb53edadc3c2e79622d0fbc568",
+      "reason": "Compare deployment-time versus in-play placement of carried Deployables; preserve distinct enemy exclusion and expenditure.",
+      "description": "Both place carried Deployable Weapons or Equipment. Minelayer is an optional Deployment Skill placing items within the user's Zone of Control and permitted deployment area, with stricter enemy exclusion and any applicable Disposable expenditure. Place Deployable is a no-Roll Short Skill or eligible ARO during play, normally placing one item in Silhouette contact, with a special placement rule for Perimeter items. The new item becomes active at the Order's Conclusion.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            82,
+            102
+          ],
+          "section": "Place Deployable and Minelayer"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:minelayer|semantic:trait:prior-deployment": {
+      "status": "accepted",
+      "fingerprint": "0509fc3b71de0317baa4b53092ede3809e445a5b4a067639e2d738e0240877f5",
+      "reason": "Contrast optional Trooper deployment benefit with obligatory item placement; no implied transfer of Minelayer placement permissions.",
+      "description": "Both concern placing items during the Deployment Phase. Minelayer is an optional Special Skill allowing a Trooper to place carried Deployables within specified limits when deploying. Prior Deployment is an item Trait requiring its placement during that phase; it does not itself grant Minelayer's Zone of Control placement permission.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            102,
+            175
+          ],
+          "section": "Minelayer and Prior Deployment"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:disco-baller|semantic:weapon:pitcher": {
+      "status": "accepted",
+      "fingerprint": "d5898f00c480006001489c5c9c604f37b0c25fbcda970ca990b32e157fa1e839",
+      "reason": "Compare targetless ranged delivery of persistent battlefield objects, not equivalent effects or inherited launcher profiles.",
+      "description": "Both are Disposable (2), Targetless BS Weapons that deliver separate battlefield objects on a successful Roll and allow Speculative Attacks. Disco Baller deploys a Disco Ball with a temporary Eclipse zone that can later be restored with a Deactivator; its Double Shot option can spend both charges. Pitcher deploys a Repeater that extends Hacking Areas without requiring later activation.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            71,
+            73,
+            175,
+            186
+          ],
+          "section": "Disco Baller, Pitcher and Double Shot"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:equipment:deactivator|semantic:skill:activate-disco-ball": {
+      "status": "accepted",
+      "fingerprint": "9ac1b86e664733c20f962ca658099174a3d4eb6b77823b4eb51d9b11844dfc87",
+      "reason": "Compare opposite purposes of two actions using the same equipment; distinguish enemy removal from allied reactivation.",
+      "description": "Both use Deactivator Equipment against a deployed item in Line of Fire or Zone of Control. Deactivator removes an enemy Deployable on a successful Normal WIP Roll with Range MODs, excluding Camouflage Markers; it cannot prevent an eligible device triggering in the same Order. Activate Disco Ball instead targets an allied Ball, adds +3 to WIP with the Deactivator's Range MODs, and restores its Eclipse Template on success.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            71,
+            121
+          ],
+          "section": "Activate Disco Ball and Deactivator"
         }
       ],
       "reviewedOn": "2026-11-30"
