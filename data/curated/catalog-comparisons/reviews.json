@@ -1267,9 +1267,61 @@
         "semantic:skill:forward-observer",
         "semantic:weapon:flash-pulse"
       ]
+    },
+    {
+      "facet": "visibility",
+      "endpoints": [
+        "semantic:rule:saturation",
+        "semantic:term:visibility-zone"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:ammunition:eclipse": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c54812f0498d3e18000be2ff0319c09881cbd534f37bea7260311cdede025967",
+      "reason": "Reviewed N5.3 file pages 64, 66, 125, 144 and 175. Retain Smoke comparison: inherits temporary circular Zero Visibility and qualifying opposition, but Reflective extends effects to Multispectral Visors and Marksmanship. Preserve all qualifying Face to Face wins or successful unopposed Roll for retention, no extra Critical effect, enemy Dodge Normal Roll and Visor return-fire restriction. Disco Baller delivers a separate reusable object with a specific Normal Roll and activation procedure; review that delivery mechanism separately."
+    },
+    "semantic:ammunition:smoke": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9c174285cf98b94348360b02fb2701ebd613967bc1729fdf80d1aaae8fc2b95f",
+      "reason": "Reviewed N5.3 file pages 61, 64, 66, 125 and 144. Retain Eclipse and White Noise comparisons. Non-offensive circular Zero Visibility with infinite height subject to scenery truncation and removal at start of States Phase. Placement may oppose rolled LoF Attacks crossing the zone, but not Visor Attacks or enemy Dodge; win every applicable opposition or pass an unopposed Roll for retention. Critical adds no effect. Preserve weapon-specific placement requirements and distinguish temporary zone from persistent deployed equipment."
+    },
+    "semantic:term:low-visibility-zone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "658318401acbbe55b77b33e78a60bf6889eb7bacda1a7090de3b64015cb967ea",
+      "reason": "Reviewed N5.3 file page 144 and prior Visor evidence. Retain Poor Visibility comparison: -3 rather than -6 on Rolls requiring LoF from, into or through the zone, excluding Dodge. Apply only most restrictive applicable Visibility Zone MOD, with independent applicable MODs still possible. Preserve level-specific Visor rules."
+    },
+    "semantic:term:poor-visibility-zone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b63ba5bcda833b4743675eead03672f4ec59fa1ebd68c40ed58e240437d88385",
+      "reason": "Reviewed N5.3 file page 144 and prior Visor evidence. Retain Low and Zero Visibility comparisons: -6 to relevant LoF-dependent Rolls, excluding Dodge, rather than ordinary LoF prohibition. Also the conditional return-fire treatment for Zero Visibility, including the specific Visor limitations for White Noise and Eclipse. Visibility MODs do not accumulate."
+    },
+    "semantic:term:zero-visibility-zone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "be3b00d5f437822ac1cd3b2943778746d3d7b1ac4cca0ed6bc365dafea818d74",
+      "reason": "Reviewed N5.3 file pages 64, 66, 125 and 144. Retain Poor Visibility and White Noise comparisons. Normally blocks LoF from, into or through; target of a BS Attack crossing it treats it as Poor Visibility when drawing LoF to the attacker. Preserve Visor-specific ordinary exceptions and Reflective limitations, not universal LoF or reaction eligibility. Distinguish zone effects from Smoke or Eclipse placement."
+    },
+    "semantic:term:white-noise-zone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb64f9633e497f48373155975331f9b3ca3f47c5e0f61c54c1e75998f281fa3e",
+      "reason": "Reviewed N5.3 file pages 61, 125 and 144. Retain Zero Visibility comparison: selective effect for Marksmanship, Multispectral Visor or specified equipment, and explicit inability of a Visor to reduce resulting Poor Visibility MOD when its user is attacked through the zone. Preserve separate Program placement and NFB rules; do not generalize selective LoF blocking to all Troopers."
+    },
+    "semantic:term:visibility-zone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "78d3f3a964347eeaf1a197a9db71a169107bc7c1c68b585da6398851dfefda97",
+      "reason": "Reviewed N5.3 file pages 143–144. Compare Saturation as independent zone characteristic modifying allocated Burst rather than the Roll or LoF. Retain four visibility types, from/into/through scope, Dodge exception, only most restrictive applicable visibility MOD, and stacking with other applicable MODs. Subtype comparisons remain separate from the shared category."
+    },
+    "semantic:rule:saturation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fe3bba820a690afa3096d4b5bc94f349b1cd481837821055647eedd115f67adc",
+      "reason": "Reviewed N5.3 file pages 143–144. Compare Visibility Zone: Saturation applies -1 Burst after dividing among targets, minimum 1 per affected target, no accumulation from multiple Saturation Zones. Distinguish independent visibility and terrain characteristics, optional agreed battlefield configuration, and printed weapon Burst."
+    },
+    "semantic:trait:reflective": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "21dd0ca03692f3790acc11ae7f0cfc34a9b90e70d92454a2e1812dbb62514100",
+      "reason": "Reviewed N5.3 file pages 64, 125, 144 and 175. Reflective extends the weapon or equipment effects to Marksmanship, Multispectral Visor of any level, and specified equivalent equipment; it is not itself a visibility zone or attack procedure. Retain Smoke/Eclipse and zone-level comparisons instead of duplicating them at Trait level."
+    },
     "semantic:skill:alert": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "82e8b205e8adf193d9777733c1a382c78055d4d7de5b4034a90225d552318b7d",
@@ -5639,6 +5691,23 @@
             186
           ],
           "section": "Forward Observer, Immunity example and Flash Pulse profile"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:rule:saturation|semantic:term:visibility-zone": {
+      "status": "accepted",
+      "fingerprint": "0685dc82e9c5aa6fe955f3a3ae093c877a33905ca74a5a53038992a899713e98",
+      "reason": "Compare independent battlefield-zone characteristics affecting attacks crossing an area; distinguish Burst from Roll modifiers and preserve independent stacking rules.",
+      "description": "Both can affect attacks made from, into or through a battlefield zone. Saturation reduces BS Attack Burst by 1 after allocation to targets, to a minimum of 1 per affected target. Visibility Zones instead modify Rolls requiring Line of Fire (except Dodge) or restrict Line of Fire itself. Multiple zones of the same kind do not accumulate penalties, but Saturation and Visibility can apply together.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            143,
+            144
+          ],
+          "section": "Special Terrain, Saturation and Visibility Condition"
         }
       ],
       "reviewedOn": "2026-11-30"

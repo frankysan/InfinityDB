@@ -1014,6 +1014,28 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review visibility zones and their creation methods, including Smoke,
 Eclipse and White Noise, and remaining relevant ammunition and Traits.
 
+### Systematic checkpoint 24 — Visibility zones
+
+Completed Smoke, Eclipse, Low Visibility, Poor Visibility, Zero Visibility,
+White Noise Zone, Visibility Zone, Saturation and Reflective. Retained five
+existing comparisons covering visibility effects and their creation methods;
+White Noise Program remains reviewed. Added Saturation/Visibility Zone.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 61, 64, 66, 125, 143–144 and 175. Preserve conditional Smoke/Eclipse
+opposition and Template retention, scenery truncation, Visor exceptions,
+selective White Noise effects, return-fire rules, and nonstacking Visibility
+MODs. Saturation instead modifies allocated Burst and may coexist with
+Visibility. Reflective is a shared Trait, not a separate zone or procedure.
+
+Report: `local/research/catalog-comparisons/systematic-24-final.json`
+(summary lines 49959–49992): 182 candidates, 170 accepted, twelve
+rejected; 182 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,503 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review deployable equipment and delivery methods, including Disco
+Baller, Activate Disco Ball, Drop Bears and related Traits.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
