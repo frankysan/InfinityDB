@@ -918,6 +918,30 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review reactive fire and related Traits, including Total Reaction,
 Neurocinetics, Enhanced Reaction and Suppressive Fire.
 
+### Systematic checkpoint 20 — Reactive fire
+
+Completed Total Reaction, Neurocinetics, Enhanced Reaction and the
+Suppressive Fire Skill, State and Trait. Retained the three existing
+Total Reaction comparisons with Neurocinetics, Enhanced Reaction and
+Suppressive Fire; no redundant pairs or duplicate State/Trait comparisons.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 36, 55, 60, 75, 85, 104, 116, 127, 136, 171 and 175.
+Preserve optional full weapon Burst, obligatory Active Turn tradeoff,
+fixed B2 sustained Supportware, and SF Mode B3 with changed Range bands.
+Retain the SF State's distinct opponent MOD, single-target restriction,
+cancellation conditions, Fireteam and G: Jumper exceptions and original
+non-Range/Burst weapon values. Distinguish Special Dice from Burst.
+Do not infer a combined-effect ruling for overlapping Burst mechanisms.
+
+Report: `local/research/catalog-comparisons/systematic-20-verified.json`
+(summary lines 49668–49701): 173 candidates, 161 accepted, twelve
+rejected; 146 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,539 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review Hacking infrastructure and Supportware, followed by
+individual Hacking Program effects.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

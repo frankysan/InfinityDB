@@ -1214,6 +1214,36 @@
     }
   ],
   "itemReviews": {
+    "semantic:skill:total-reaction": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "14eb7c8c6f4739e5e90a96a8818700108322a14263b9cd874997213bfd6f6859",
+      "reason": "Reviewed N5.3 file pages 36, 55, 60, 75, 85, 104, 116 and 171. Retain Neurocinetics, Enhanced Reaction and Suppressive Fire comparisons: full weapon Burst with applicable Burst MODs, optional automatic BS Attack ARO benefit against one Trooper activated by the Order, without inherent Active Turn penalty, sustained external Supportware or setup State. Preserve general B6 limit and distinguish Special Dice from actual Burst. Sixth Sense modifies reaction conditions rather than providing a Burst increase. Do not infer extra ARO eligibility, divided reactive Burst or an unverified combined-effect ruling."
+    },
+    "semantic:skill:neurocinetics": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "38b79bf2491bee440e323e7cffcac6a149cadc1b66bf8f87e29c97ca7d13d99e",
+      "reason": "Reviewed N5.3 file pages 36, 75, 104 and 116 and exact curated Army occurrence parameter. Total Reaction captures the full-Burst reactive benefit versus the obligatory Active Turn tradeoff. Preserve all BS Weapons reduced to B1 in Active Turn, full BS Weapon Burst against one target in Reactive Turn and Burst MODs only in Reactive Turn; profile-listed +1B is an occurrence-specific reactive modifier, not a separate Skill. The Enhanced Reaction and Suppressive Fire comparisons through Total Reaction cover the other mechanisms without duplicate pairs. Do not infer a change to non-BS Weapon attacks or Special Dice timing."
+    },
+    "semantic:hacking-program:enhanced-reaction": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "01a659dea5a008cae85a82c635e1fa8c7fc785b1a650f94a1dd7eb49a13cfbd9",
+      "reason": "Reviewed N5.3 file pages 55, 60 and 116. Retain Total Reaction comparison: Long Skill without Roll, initial allied REM in same Army List and Hacking Area, fixed B2 in ARO rather than native weapon Burst or +2B, table-wide sustained coverage after activation. Preserve one sustained Supportware per Hacker and one benefit per recipient, replacement and sustaining Hacker Isolation/Null cancellation. Fairy Dust and Controlled Jump belong to the separate Supportware neighborhood; review any additional useful comparisons there. Do not infer combined Burst precedence with Total Reaction, Neurocinetics or Suppressive Fire."
+    },
+    "semantic:skill:suppressive-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e27fdcce391cb98ea8eca862960ef5857df464908475c4a14010d503371f3a8d",
+      "reason": "Reviewed N5.3 file pages 85, 116, 127, 136, 171 and 175. Retain Total Reaction comparison. This Long Skill selects an eligible SF Trait weapon and enters the State, not an ARO or immediate attack Roll. The resulting SF Mode substitutes Range and Burst only, with B3, 0 to 16 inches and -3 beyond 16 through 24 inches, and separate opponent -3 Face to Face MOD within 24 inches. G: Jumper Proxy exception preserves the State when another Proxy activates; declaring this Skill leaves a Fireteam, and joining cancels the State. Preserve all State cancellation conditions and normal operation of Automatic Skills and Equipment. Enhanced Reaction is external sustained support and Neurocinetics changes native Burst; the existing Total Reaction comparisons cover the principal distinctions without constructing a clique."
+    },
+    "semantic:state:suppressive-fire": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "75e86a7cef44962bf17cd6250a2f6a103c0259a1755f1889a672c8ca5f0ceeab",
+      "reason": "Reviewed N5.3 file pages 85, 127, 136 and 171, with curated Spanish source citation. The State is the consequence of the Suppressive Fire declaration, not a separate independent reactive fire mechanism; retain the Skill-level Total Reaction comparison. Preserve -3 to enemies within 24 inches in all Face to Face Rolls against the user, SF Mode Range and B3 substitution only, one target, original PS/ammunition/Saving Roll values, and ordinary Automatic Skill/Equipment effects. Cancellation includes Order declaration, non-SF BS Attack ARO or other ARO, non-SF weapon use, failed Guts, specified States, Loss of Lieutenant and joining a Fireteam; retain G: Jumper exception. No duplicated State-level pair."
+    },
+    "semantic:trait:suppressive-fire": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c573c9334beb5b79152d63141507aad41247a269e82142f4a66598a1fd99499f",
+      "reason": "Reviewed N5.3 file pages 85, 171 and 175. The Trait grants eligibility to declare Suppressive Fire with the weapon and substitute its SF Mode profile while in the resulting State. It is not an inherent full-Burst ARO ability, and merely possessing the Trait does not enter the State. Preserve weapon selection and cancellation requirements; the Skill-level Total Reaction comparison covers the independent mechanics without duplication."
+    },
     "semantic:skill:marksmanship": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "baed5a3d6b6320d6ee961cfa5205371f2d314b99932cf082473679f9d2997150",
