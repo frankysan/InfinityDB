@@ -678,6 +678,35 @@ inventory entries pending. No missing endpoints, stale decisions or
 orphan reviews. Mapped catalog entries remain pending. Next review
 operational restriction and control States.
 
+### Systematic checkpoint 11 — operational restriction and control States
+
+Completed Isolated, Disconnected, Immobilized-A, Immobilized-B, Stunned,
+Targeted, Possessed and Sepsitorized. Retained the six existing accepted
+comparisons and added Immobilized-B/Stunned: Cybermines explicitly inflict
+different States according to target eligibility. Distinguish declaration
+locks from Order Pool and Comms disruption, temporary own-Roll penalties
+from opponent-facing bonuses, and transferred control from inactive
+Peripheral Null States. Do not equate all Null States or duplicate
+trigger-and-consequence comparisons.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 15, 72, 106–107, 146, 160, 164–165 and 168–171; curated definitions
+and applicable FAQ on disabled Hacking Devices, Peripheral declarations,
+Disconnected/Unconscious and ITS scoring. Preserve recovery/re-infliction
+sequencing, Cyberplug Autonomous and Ancillary Controller exceptions,
+cause-dependent Disconnected recovery, Fireteam and Lieutenant timing,
+and Possessed profile and cancellation versus Sepsitorized's lack of
+ordinary cancellation. The current Targeted scoring note is not a
+general State activation rule. SRC-028 and other open source issues remain
+unchanged.
+
+Report: `local/research/catalog-comparisons/systematic-11-verified.json`
+(summary lines 48797–48830): 147 candidates, 136 accepted, eleven
+rejected; 81 of 453 semantic and two of 37 supporting entries reviewed,
+1,616 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. Mapped catalog entries remain pending. Next review
+Order access, generation and command continuity.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

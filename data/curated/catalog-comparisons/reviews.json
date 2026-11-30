@@ -1022,9 +1022,56 @@
         "semantic:rule:army-retreat",
         "semantic:state:retreat"
       ]
+    },
+    {
+      "facet": "control",
+      "endpoints": [
+        "semantic:state:immobilized-b",
+        "semantic:state:stunned"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:state:disconnected": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cd74021d73f9276accb2a10e9bfb9f4e2dbca8f37c6dd8c6194e3be16d81dc68",
+      "reason": "Reviewed N5.3 file pages 106–107, 160, 168–170, curated Peripheral and Fireteam qualifications and applicable FAQ. Isolated is the useful contrast: personal Order/Comms restriction versus Peripheral-specific Null condition. Preserve no activation or ARO, disabled automatic abilities except Peripheral, no Victory Points, cause-dependent Controller recovery, Coherency recovery or Engineer, Cyberplug Autonomous exception, and Ancillary Controller Fireteam exception. Possessed and Sepsitorized instead transfer control; Unconscious is a damage-related Null condition. Do not equate all Null States with identical behavior."
+    },
+    "semantic:state:immobilized-a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b730fa71316d2f4498e0b5089972998049fbdd0923b21dafc2c2b8ad990f4075",
+      "reason": "Reviewed N5.3 file pages 15, 160, 164–165, 170–171 and applicable FAQ. Immobilized-B is the direct comparison: Dodge PH -6 versus Reset WIP -3; both retain automatic abilities and Order contribution. Preserve successful Normal or Face to Face cancellation, Engineer and positive-before-negative recovery/re-infliction sequencing. Engaged requires enemy contact and permits distinct combat Skills; Prone modifies movement rather than immobilizing. Peripheral declaration exception does not allow the restricted Trooper itself to declare an otherwise prohibited Skill."
+    },
+    "semantic:state:immobilized-b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "203969829b650d0f06daec131167eb3f70a2e661748a88eafc4279d7c69caa92",
+      "reason": "Reviewed N5.3 file pages 72, 160, 164–165, 168, 170–171 and applicable FAQ. Immobilized-A distinguishes permitted escape Skill, Isolated distinguishes Order/Comms disruption, and Stunned distinguishes Cybermine target-dependent outcomes and duration. Preserve Reset-only declarations at WIP -3, Order contribution, automatic abilities, Engineer cancellation and independent Peripheral declaration where applicable. Targeted modifies Reset but is not a general declaration lock. Do not infer simultaneous-State cancellation from shared recovery Skills."
+    },
+    "semantic:state:isolated": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4ac9deeef9e14ee933151a8f2f0500f4c03aad9c4a60e67b405895c5e2399cf7",
+      "reason": "Reviewed N5.3 file pages 106–107, 146, 160, 165, 168, 170–171 and applicable FAQ. Disconnected, Immobilized-B and Retreat distinguish Peripheral Null restriction, declaration lock and army-triggered personal restrictions. Preserve Order Pool exclusion, subsequent Irregular status and non-convertible Order, disabled Comms and Hacking Programs including device Firewall, NCO restriction, Lieutenant timing, Fireteam leader/member consequences, Coordinated Order exclusion, Peripheral and Cyberplug exceptions, Reset WIP -9 and Engineer. Loss of Lieutenant is a possible consequence, not an alternative personal State; ending Isolation after that trigger does not end the army situation."
+    },
+    "semantic:state:possessed": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1a9fa41c96e04838503428fb1f853c1fd667d1e1b310f3919323db22ec31eabb",
+      "reason": "Reviewed N5.3 file pages 160, 168–170 and curated definitions. Sepsitorized is the direct control-transfer comparison. Preserve Null classification without treating it as inability to act for the opponent, changed allegiance, recipient Combat Group activation and capacity exception, no Order contribution or Victory Points for either player, automatic abilities, Fireteam exclusion, Possessed profile with retained marked Attributes, owning player's Executive Command Token step and successful Total Control cancellation. Disconnected and Isolated do not transfer control."
+    },
+    "semantic:state:sepsitorized": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13810e36a758abd68bff6033e453d1f765e678811c960b36dff306c920eef870",
+      "reason": "Reviewed N5.3 file pages 160, 168–170 and curated definitions. Possessed is the direct comparison. Preserve Cube-wearing target and failed Sepsitor Saving Roll, Null classification, removal from original Combat Group, transferred allegiance and activation through the causing Trooper's Combat Group without consuming a membership slot, no Order contribution or Victory Points, functioning automatic abilities and Fireteam exclusion. No ordinary cancellation is specified; do not extend Possessed's profile or recovery to Sepsitorized."
+    },
+    "semantic:state:stunned": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8fd13c8206fca21f8f6bb2d99f171d37b70ddbe4b64a348cbdd97518b7a4101b",
+      "reason": "Reviewed N5.3 file pages 72, 164–165, 168, 170–171 and applicable FAQ. Targeted contrasts opponent-facing bonuses and persistent recovery; Immobilized-B contrasts a stricter declaration lock and Cybermine outcome for Hackers/Hackable targets. Preserve Attack prohibition, own Roll -3 except Saving Rolls, otherwise eligible Skills and automatic abilities, VITA Doctor/STR Engineer and automatic cancellation at start of the causing Player Turn's States Phase. The Peripheral declaration exception does not remove its Controller's restriction."
+    },
+    "semantic:state:targeted": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "91c4a7ec3618967f00de9e3569c970f5526884323430c6e3aa2216d7ec780856",
+      "reason": "Reviewed N5.3 file pages 165, 168, 170–171 and FAQ v0.1 Telemetry/HVT Designation clarification. Stunned is the useful contrast between own Roll penalties and opponent-facing bonuses. Preserve BS Attack, Comms Attack and Discover +3, Reset WIP -3, Cautious Movement/Stealth restriction, normal automatic abilities and successful Reset or Engineer cancellation. Unlike Immobilized-B or Isolated, Targeted does not impose a broad declaration lock or disconnect the Order Pool. Successful Spotlight scoring under the ITS FAQ need not inflict Targeted; do not conflate scoring with State activation."
+    },
     "semantic:rule:army-retreat": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "48842e11a4498dcf3929679ac724a9abf87e8da86116974321fb6d62f84d1580",
@@ -1402,6 +1449,24 @@
     }
   },
   "pairReviews": {
+    "semantic:state:immobilized-b|semantic:state:stunned": {
+      "status": "accepted",
+      "fingerprint": "b22ed4dc940a76719faff0334081dde45fc600f6eeaa67da755ddce242476ac7",
+      "reason": "Cybermines explicitly choose between these States according to target eligibility. Compare the resulting restrictions and recovery, not the triggering Attack itself.",
+      "description": "Both prevent Attacks, but Immobilized-B permits only Reset at WIP -3 and persists until canceled by a successful Reset or Engineer. Stunned allows other eligible Skills with a -3 MOD to Rolls except Saving Rolls, ends automatically in the States Phase, and can be canceled earlier by Doctor for VITA or Engineer for STR. A Cybermine causes Immobilized-B instead of Stunned against Hackable Troopers and Hackers.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            72,
+            165,
+            170
+          ],
+          "section": "Cybermines; Immobilized-B and Stunned States"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
     "semantic:rule:army-retreat|semantic:rule:loss-of-lieutenant": {
       "status": "accepted",
       "fingerprint": "3340d1e9719c33c5e86cf99e42346e11d4c9cf46d463f1e4746ea7d0e45debfe",
