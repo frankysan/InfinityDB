@@ -75,10 +75,14 @@ def test_checked_in_peripheral_identity_contract_covers_embedded_snapshot() -> N
 
     assert curated.entity_count == 56
     assert curated.profile_count == 0
-    assert curated.mapping_count == 279
-    assert curated.unit_mapping_count == 17
-    assert curated.controller_access_count == 4
-    assert curated.document["sources"][0]["id"] == "army-json-20260918-204434"
+    assert curated.mapping_count == 558
+    assert curated.unit_mapping_count == 34
+    assert curated.controller_access_count == 8
+    source_ids = {"army-json-20260918-204434", "army-json-20261125-162328"}
+    assert source_ids <= {source["id"] for source in curated.document["sources"]}
+    for key, count in (("mappings", 279), ("unitMappings", 17), ("controllerAccess", 4)):
+        assert {source: sum(item["sourceId"] == source for item in curated.document[key])
+                for source in source_ids} == dict.fromkeys(source_ids, count)
     entities = {item["id"]: item for item in curated.document["entities"]}
     assert entities["peripheral:crabbot"]["typeId"] == "rule:peripheral-type:ancillary"
     assert entities["peripheral:jackbot"]["typeId"] == "rule:peripheral-type:synchronized"
@@ -90,7 +94,7 @@ def test_checked_in_peripheral_identity_contract_covers_embedded_snapshot() -> N
     assert unit_mappings[1885]["typeId"] == "rule:peripheral-type:cyberplug"
     assert unit_mappings[1886]["typeId"] == "rule:peripheral-type:cyberplug"
     controller_access = curated.document["controllerAccess"]
-    assert len(controller_access) == 4
+    assert len(controller_access) == 8
     assert {
         (
             item["armyId"],

@@ -8218,7 +8218,9 @@ def test_072_detail_and_catalog_presentation_contract(app: Callable, tmp_path: P
     assert all("rem" in value for value in token_values)
     font_sizes = re.findall(r"(?m)^\s*font-size:\s*([^;]+);", stylesheet)
     assert font_sizes
-    assert all(value.startswith("var(") for value in font_sizes)
+    assert [value for value in font_sizes if not value.startswith("var(")] == [
+        "max(16px, var(--font-size-base))",  # mobile editable controls: prevent focus zoom
+    ]
     font_shorthands = re.findall(r"(?m)^\s*font:\s*([^;]+);", stylesheet)
     assert all(
         value == "inherit" or value.startswith("var(--font-size-") for value in font_shorthands

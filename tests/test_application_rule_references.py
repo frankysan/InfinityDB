@@ -1796,7 +1796,7 @@ def test_embedded_glossary_and_profile_help_preserve_definition_citations() -> N
     assert {
         kind: sum(record["kind"] == kind for record in records.values())
         for kind in ("attribute", "term", "rule")
-    } == {"attribute": 13, "term": 34, "rule": 12}
+    } == {"attribute": 13, "term": 40, "rule": 12}
 
     app = create_app(root / "data/generated/army.db", rules_database_path=rules.path)
     status, body = _published_get(app, "/api/glossary")

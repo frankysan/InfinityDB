@@ -36,7 +36,7 @@ remain separate.
 ## P1 migration semantic baseline
 
 ```powershell
-.\.venv\Scripts\python.exe -m tools.runtime_semantic_baseline --check --db-dir data/generated --baseline tests/fixtures/runtime-semantic-baseline-v1.3.0.json
+.\.venv\Scripts\python.exe -m tools.runtime_semantic_baseline --check --db-dir data/generated --baseline tests/fixtures/runtime-semantic-baseline-v1.3.1.json
 ```
 
 Use the default or explicitly appropriate maintained fixture for the target
