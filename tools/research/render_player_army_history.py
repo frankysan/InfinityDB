@@ -20,6 +20,7 @@ from infinity_db.database.repository import Database, identity_config_from_conne
 from infinity_db.identities import normalized_profile_identity
 from infinity_db.maintained_text import DISTANCE_CENTIMETERS_PER_INCH
 from infinity_db.unit_history import army_history_key
+from infinity_db.unit_history_storage import history_input_identity, history_inputs
 from infinity_db.unit_presentation import (
     OPTIONAL_AVAILABILITY_FLAGS,
     _classify_skill_source_presentations,
@@ -32,7 +33,7 @@ from infinity_db.unit_presentation import (
     _unique_items,
 )
 from tools.research.build_army_history_database import ARCHIVE_PIN, encode
-from tools.research.project_army_history import ARMY, HISTORY, ROOT, read_only
+from tools.research.project_army_history import ARMY, ROOT, read_only
 from tools.research.render_army_history import FIELDS, details, esc, raw, value_text
 from tools.research.summarize_army_history import (
     compact_reference,
@@ -272,9 +273,11 @@ def compact_option_labels(
     }
 
 
-def historical_scopes(db: sqlite3.Connection, archive: Path) -> ScopeResolver:
+def historical_scopes(
+    db: sqlite3.Connection, archive: Path, *, archive_sha256: str = ARCHIVE_PIN,
+) -> ScopeResolver:
     """Resolve historical group/owner labels at the exact evidence endpoint."""
-    source = read_history(archive, ARCHIVE_PIN)
+    source = read_history(archive, archive_sha256)
     comparisons = dict(db.execute("SELECT comparison_index,body FROM comparison"))
 
     @lru_cache(maxsize=48)
@@ -929,7 +932,7 @@ def unanimous_revision_delta(
 
 def contextual_model(
     units: list[Document], history: sqlite3.Connection, archive: Path,
-    *, army_path: Path = ARMY,
+    *, army_path: Path = ARMY, archive_sha256: str = ARCHIVE_PIN,
 ) -> dict[str, int]:
     """Attach current card contexts and promote fully covered shared changes."""
     database = Database(army_path)
@@ -992,7 +995,7 @@ def contextual_model(
     ):
         comparisons[(army, later)].append((earlier, json.loads(body)))
     inventory = dict(history.execute("SELECT unit_id,body FROM unit_identity"))
-    source = read_history(archive, ARCHIVE_PIN)
+    source = read_history(archive, archive_sha256)
 
     @lru_cache(maxsize=48)
     def endpoint(sha: str) -> Document:
@@ -1763,17 +1766,21 @@ def main() -> int:
     require(semantic["previewSha256"] == args.preview_sha256, "Semantic preview differs")
     for key in ("archiveSha256", "armyDatabaseSha256", "historyDatabaseSha256"):
         require(preview[key] == semantic[key], f"Linked {key} differs")
-    require(preview["archiveSha256"] == ARCHIVE_PIN, "Archive pin differs")
+    pins = history_input_identity(ROOT)
+    archive, database = history_inputs(ROOT)
+    require(preview["archiveSha256"] == pins["archiveSha256"], "Archive pin differs")
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database differs")
-    require(file_digest(HISTORY) == preview["historyDatabaseSha256"], "History database differs")
+    require(pins["databaseSha256"] == preview["historyDatabaseSha256"], "History database differs")
     with closing(read_only(ARMY)) as db:
         names = dict(db.execute("SELECT id,name FROM army_lists WHERE name IS NOT NULL"))
-    with closing(read_only(HISTORY)) as db:
+    with closing(read_only(database)) as db:
         units, counts = model(preview, semantic, historical_scopes(
-            db, ROOT / "archive/army-history-v1.zip",
+            db, archive, archive_sha256=pins["archiveSha256"],
         ))
         if args.contextual:
-            counts.update(contextual_model(units, db, ROOT / "archive/army-history-v1.zip"))
+            counts.update(contextual_model(
+                units, db, archive, archive_sha256=pins["archiveSha256"],
+            ))
     for query in args.inspect_name:
         matches = [u["logicalUnitId"] for u in units
                    if query.casefold() in u["name"].casefold() and u["entries"]]
@@ -1808,7 +1815,7 @@ def main() -> int:
     }
     html = render(units, names, coverage, contextual=args.contextual)
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database changed")
-    require(file_digest(HISTORY) == preview["historyDatabaseSha256"], "History database changed")
+    require(history_input_identity(ROOT) == pins, "History selection changed")
     with args.output.open("x", encoding="utf-8", newline="\n") as handle:
         handle.write(html)
     if args.web_projection:

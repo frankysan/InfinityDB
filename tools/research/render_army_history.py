@@ -11,8 +11,9 @@ from pathlib import Path
 from typing import Any
 
 from infinity_db.army_history_source import Document, digest, file_digest, require
+from infinity_db.unit_history_storage import history_input_identity
 from tools.research.build_army_history_database import ARCHIVE_PIN, encode
-from tools.research.project_army_history import ARMY, HISTORY, ROOT, read_only
+from tools.research.project_army_history import ARMY, ROOT, read_only
 
 FIELDS = {
     "arm": "ARM", "bs": "BS", "bts": "BTS", "cc": "CC", "move": "MOV",
@@ -217,10 +218,12 @@ def render_army(row: Document, names: dict[int, str]) -> str:
     )
 
 
-def render(preview: Document, names: dict[int, str]) -> tuple[str, dict[str, int]]:
+def render(
+    preview: Document, names: dict[int, str], *, archive_sha256: str = ARCHIVE_PIN,
+) -> tuple[str, dict[str, int]]:
     require(preview["publicationStatus"] == "privatePreviewOnly"
             and preview["edition"] == "n5" and preview["formatVersion"] == 1
-            and preview["archiveSha256"] == ARCHIVE_PIN, "Unexpected history preview")
+            and preview["archiveSha256"] == archive_sha256, "Unexpected history preview")
     counts: Counter[str] = Counter()
     units = []
     for unit in sorted(preview["units"], key=lambda row: (
@@ -314,10 +317,12 @@ def main() -> int:
     require(digest(preview_bytes) == args.preview_sha256, "Preview SHA-256 differs")
     preview = json.loads(preview_bytes)
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database differs")
-    require(file_digest(HISTORY) == preview["historyDatabaseSha256"], "History database differs")
+    pins = history_input_identity(ROOT)
+    require(pins["databaseSha256"] == preview["historyDatabaseSha256"], "History database differs")
     with closing(read_only(ARMY)) as db:
         names = dict(db.execute("SELECT id,name FROM army_lists WHERE name IS NOT NULL"))
-    html, counts = render(preview, names)
+    html, counts = render(preview, names, archive_sha256=pins["archiveSha256"])
+    require(history_input_identity(ROOT) == pins, "History selection changed")
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database changed")
     with output.open("x", encoding="utf-8", newline="\n") as handle:
         handle.write(html)

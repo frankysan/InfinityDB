@@ -23,7 +23,7 @@ when all contained work shares the same owner.
 Use these links to jump directly to a workstream:
 
 - **Reference and UI:** [Sources](#external-source-clarifications), [Source updates](#source-family-revision-updates), [History](#per-reference-change-history), [Lists](#list-and-session-configuration), [Sharing](#routing-and-long-term-compatibility).
-- **Engineering:** [Backlog policy](README.md#backlog-completion-and-retirement), [Agent coordination](#concurrent-agent-development-safety), [Performance/build](#performance-storage-and-build-tooling), [Army snapshots](../data/README.md#army-snapshot-diff-reports).
+- **Engineering:** [Backlog policy](README.md#backlog-completion-and-retirement), [Agent coordination](#concurrent-agent-development-safety), [Army/symbol updates](../data/README.md#routine-update-preparation), [Peripheral repair](#maintained-runtime-peripheral-repair), [Performance/build](#performance-storage-and-build-tooling), [Army snapshots](../data/README.md#army-snapshot-diff-reports).
 - **Expansion:** [ITS/scenarios](#its-scenarios-and-game-tools), [Native applications](#native-applications), [Portable tools](#user-owned-tools-and-portable-data).
 
 ## Active development
@@ -212,6 +212,17 @@ Use these links to jump directly to a workstream:
     allowlist without adding write access to validation checkouts.
   - [ ] Surface read-only workspace/claim/integration status in the monitor
     and verify real Linux refusal/race behavior before unattended use.
+
+### Maintained runtime Peripheral repair
+
+**Project domains:** Data processing, Project infrastructure
+
+- [ ] Prepare a fresh [routine update review](../data/README.md#routine-update-preparation)
+  for the recorded Army to renew the reviewed Peripheral bindings. Apply only
+  after explicit approval of the exact prepared hash: this rebuilds the complete
+  maintained runtime and includes accumulated changes. The isolated forward replay
+  has already validated the equivalent binding renewal; it did not install the
+  candidate into the maintained runtime.
 
 ### Performance, storage, and build tooling
 

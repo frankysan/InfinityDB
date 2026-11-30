@@ -37,7 +37,10 @@ def _regular(path: Path) -> None:
         raise ValueError(f"Source must be a regular file: {path}")
 
 
-def import_snapshot(root: Path, family: str, name: str, *, apply: bool) -> str:
+def import_snapshot(
+    root: Path, family: str, name: str, *, apply: bool,
+    source_data_root: Path | None = None,
+) -> str:
     if family not in SOURCE_FAMILIES:
         raise ValueError(f"Unknown source family: {family}")
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 ._-]{1,130}", name):
@@ -45,7 +48,7 @@ def import_snapshot(root: Path, family: str, name: str, *, apply: bool) -> str:
     repository, incoming, destination, prefix = SOURCE_FAMILIES[family]
     if not name.startswith(prefix):
         raise ValueError(f"Unexpected {family} snapshot name: {name}")
-    producer = root.parent / repository / "local/data"
+    producer = source_data_root or (root.parent / repository / "local/data")
     archive = producer / incoming / f"{name}.zip"
     manifest = producer / "manifests/snapshots" / f"{name}.json"
     for source in (archive, manifest):
@@ -91,10 +94,14 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--family", choices=tuple(SOURCE_FAMILIES), required=True)
     parser.add_argument("--snapshot", required=True, help="Exact ZIP stem, without extension")
+    parser.add_argument("--source-data-root", type=Path, help="Explicit producer data directory")
     parser.add_argument("--apply", action="store_true", help="Copy only absent destination files")
     args = parser.parse_args(argv)
     try:
-        print(import_snapshot(ROOT, args.family, args.snapshot, apply=args.apply))
+        print(import_snapshot(
+            ROOT, args.family, args.snapshot, apply=args.apply,
+            source_data_root=args.source_data_root,
+        ))
     except (OSError, ValueError, KeyError, TypeError) as exc:
         parser.exit(1, f"Snapshot import refused: {exc}\n")
     return 0

@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "reviews": [
+    {
+      "entry": "SRC-009",
+      "beforeSha256": "f103a7afd02e68d845cc9ce38b1948f46914676bbc6a5e6b790d0a04148b6c75",
+      "afterSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+      "findingSha256": "33806cbd5cb7cedb18928f5aeca414be5205bbc8494e1d5eda2dfcfbff6754d2",
+      "reason": "November 25 Shadowcrow Wildcard FTO mismatch is already recorded in SRC-009. The sole loadout is not FTO-named; preserve the unresolved source reference. No new eligibility is inferred."
+    },
+    {
+      "entry": "SRC-017",
+      "beforeSha256": "f103a7afd02e68d845cc9ce38b1948f46914676bbc6a5e6b790d0a04148b6c75",
+      "afterSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+      "findingSha256": "bce6ca093e142ef4c506511a00f6cad066a30ef2884ae80e3f5968e56cd3b8e8",
+      "reason": "Six additional local catalogs (O-12, Starmada, Torchlight Brigade, JSA, Yu Jing, Next Wave) contain AP Thunderbolt 230 BS. Both global weapon profiles are unchanged; the Wiki conflict remains open."
+    },
+    {
+      "entry": "SRC-021",
+      "beforeSha256": "f103a7afd02e68d845cc9ce38b1948f46914676bbc6a5e6b790d0a04148b6c75",
+      "afterSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+      "findingSha256": "a422ccc6f2179c8b835ed1926147959ec99279daf8997bd410beb5d089828d23",
+      "reason": "Torchlight Brigade now lists Kobra Pistol 221 CC. Both global weapon modes are unchanged; the DA and Anti-materiel source questions remain open."
+    },
+    {
+      "entry": "SRC-033",
+      "beforeSha256": "f103a7afd02e68d845cc9ce38b1948f46914676bbc6a5e6b790d0a04148b6c75",
+      "afterSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+      "findingSha256": "645365fc7acc4a3654c01eaa663fb968600b0ce5fa7110b514974dffaef9c350",
+      "reason": "Starmada Casanova Unit 1483 group 1 option 3 changes fixed Infiltration PH=15 (extra 353) to PH=16 (extra 340). The five bare ReRoll owner records and their evidence are unchanged. Preserve the distinct unresolved bare qualifier."
+    }
+  ]
+}

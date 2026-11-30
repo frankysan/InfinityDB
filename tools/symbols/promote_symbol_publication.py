@@ -10,13 +10,12 @@ import argparse
 import json
 import shutil
 import tempfile
-from dataclasses import fields
 from pathlib import Path
 
 from infinity_db.snapshot_provenance import sha256_file
 from tools.asset_validation import validate_asset_set
 from tools.symbols.prepare_symbol_publication import (
-    SymbolPublicationHandoff,
+    load_publication_inputs,
     prepare_symbol_publication,
 )
 from tools.symbols.symbol_publication import GENERATED_CATEGORIES, portable_svg_member
@@ -208,6 +207,7 @@ def promote_publication(
     root: Path,
     expected_current_sha256: str,
     expected_candidate_sha256: str,
+    expected_promoted: dict | None = None,
 ) -> dict:
     """Reverify/rederive the candidate; install accepted bytes and aliases with rollback."""
     root = root.resolve()
@@ -224,15 +224,7 @@ def promote_publication(
     approved = _load(candidate / "symbol-publication.json")
     if _tree(candidate / "static") != approved["publishedSha256ByPath"]:
         raise ValueError("Candidate assets differ from the approved manifest")
-    selection = _load(inputs)
-    if (
-        selection.get("format") != "InfinityDB symbol publication promotion inputs"
-        or selection.get("formatVersion") != 1
-    ):
-        raise ValueError("Unsupported promotion input selection")
-    handoff = SymbolPublicationHandoff(
-        **{field.name: Path(selection[field.name]) for field in fields(SymbolPublicationHandoff)}
-    )
+    handoff, font_aliases = load_publication_inputs(inputs)
     policy_sha = sha256_file(root / POLICY)
     transaction.mkdir(parents=True)
     prepared = transaction / "verified"
@@ -241,7 +233,7 @@ def promote_publication(
     report = prepare_symbol_publication(
         handoff,
         prepared,
-        font_aliases=Path(selection["font_aliases"]),
+        font_aliases=font_aliases,
         static_symbols=root / "config/symbols/static-symbols.json",
         legacy_armies=root / "data/curated/identities/legacy-armies.json",
     )
@@ -252,6 +244,8 @@ def promote_publication(
     static = stage / STATIC
     shutil.copytree(prepared / "static", static)
     _aliases(root / POLICY, report, static)
+    if expected_promoted is not None and report != expected_promoted:
+        raise ValueError("Promoted publication differs from the reviewed alias-expanded preview")
     (stage / MANIFEST).parent.mkdir(parents=True, exist_ok=True)
     _write(stage / MANIFEST, report)
     _verify(static, stage / MANIFEST)

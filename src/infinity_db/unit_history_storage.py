@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from contextlib import closing
 from pathlib import Path
@@ -26,21 +27,52 @@ HISTORY_ARCHIVE_SHA256 = "08978b9bbf3fffa3184f6153fa4dd05a1931482742f08ee5de7a6d
 HISTORY_DATABASE_SHA256 = "631eee9a821132f5f16dd4989a8631908f5e1d2cad6eacd4dca49b9ba2b42795"
 
 
-def history_inputs(root: Path) -> tuple[Path, Path]:
-    return (root / "archive/army-history-v1.zip", root / "generated/army_history_n5.db")
+HISTORY_RECEIPT_SHA256 = "da15fe82f910228ebd43b12eb74c47a365346fb9c4070b9768e0ed1cb59089d3"
+HISTORY_SELECTION = "data/manifests/army-history.json"
+
+
+def history_selection(root: Path) -> dict[str, str]:
+    """Read the accepted selection for the canonical local/data/history directory."""
+    manifest = root.absolute().parents[2] / HISTORY_SELECTION
+    if not manifest.exists():
+        return {
+            "archiveSha256": HISTORY_ARCHIVE_SHA256,
+            "databaseSha256": HISTORY_DATABASE_SHA256,
+            "receiptSha256": HISTORY_RECEIPT_SHA256,
+        }
+    value = json.loads(manifest.read_text(encoding="utf-8"))
+    keys = {"archiveSha256", "databaseSha256", "receiptSha256"}
+    if (not isinstance(value, dict) or value.get("formatVersion") != 1
+            or set(value) != keys | {"formatVersion"}
+            or any(not isinstance(value[key], str)
+                   or not re.fullmatch(r"[0-9a-f]{64}", value[key]) for key in keys)):
+        raise ValueError("Invalid accepted Army history selection")
+    return {key: value[key] for key in keys}
+
+
+def history_inputs(root: Path, selection: dict[str, str] | None = None) -> tuple[Path, Path]:
+    pins = history_selection(root) if selection is None else selection
+    archive, database = pins["archiveSha256"], pins["databaseSha256"]
+    return (
+        root / ("archive/army-history-v1.zip" if archive == HISTORY_ARCHIVE_SHA256
+                else f"archive/army-history-{archive}.zip"),
+        root / ("generated/army_history_n5.db" if database == HISTORY_DATABASE_SHA256
+                else f"generated/army_history_n5-{database}.db"),
+    )
 
 
 def history_input_identity(root: Path) -> dict[str, str]:
-    archive, database = history_inputs(root)
-    for path, expected in ((archive, HISTORY_ARCHIVE_SHA256),
-                           (database, HISTORY_DATABASE_SHA256)):
+    selection = history_selection(root)
+    archive, database = history_inputs(root, selection)
+    pins = {key: selection[key] for key in ("archiveSha256", "databaseSha256")}
+    for path, expected in ((archive, pins["archiveSha256"]), (database, pins["databaseSha256"])):
         if not path.is_file():
             raise ValueError(f"Required Army history input is missing: {path}")
         if file_sha256(path) != expected:
             raise ValueError(
                 f"Selected Army history inputs differ from the accepted corpus: {path}"
             )
-    return {"archiveSha256": HISTORY_ARCHIVE_SHA256, "databaseSha256": HISTORY_DATABASE_SHA256}
+    return pins
 
 
 def validate_unit_history(db: sqlite3.Connection) -> None:
@@ -93,8 +125,10 @@ def write_unit_history(army: Path, projection: dict[str, Any]) -> None:
     normalize_sqlite_header(army)
 
 
-def publish_unit_history(army: Path, root: Path, *, rules_directory: Path) -> None:
-    """Compose from pinned offline research against the staged current Army."""
+def project_unit_history(
+    army: Path, archive: Path, history: Path, pins: dict[str, str], *, rules_directory: Path,
+) -> dict[str, Any]:
+    """Compose a projection without altering the selected Army or history files."""
     from tools.research.project_army_history import build as project
     from tools.research.project_army_history import read_only
     from tools.research.render_player_army_history import (
@@ -108,20 +142,38 @@ def publish_unit_history(army: Path, root: Path, *, rules_directory: Path) -> No
 
     from .database.repository import Database
 
-    pins = history_input_identity(root)
-    archive, history = history_inputs(root)
+    def verify_inputs() -> None:
+        if (file_sha256(archive) != pins["archiveSha256"]
+                or file_sha256(history) != pins["databaseSha256"]):
+            raise ValueError("History inputs differ from the selected corpus")
+
+    verify_inputs()
     army_sha = file_sha256(army)
     Database(army).validate()
     with closing(read_only(history)) as db, closing(read_only(army)) as current:
-        preview = project(db, current, archive)
+        archive_sha = pins["archiveSha256"]
+        preview = project(db, current, archive, archive_sha256=archive_sha)
         preview.update(armyDatabaseSha256=army_sha, historyDatabaseSha256=pins["databaseSha256"])
-        semantic = summarize(preview, archive, history_path=history)
-        units, _ = model(preview, semantic, historical_scopes(db, archive))
-        contextual_model(units, db, archive, army_path=army)
+        semantic = summarize(preview, archive, history_path=history, archive_sha256=archive_sha)
+        units, _ = model(
+            preview, semantic, historical_scopes(db, archive, archive_sha256=archive_sha),
+        )
+        contextual_model(units, db, archive, army_path=army, archive_sha256=archive_sha)
         names = dict(current.execute("SELECT id,name FROM army_lists WHERE name IS NOT NULL"))
         projection = history_projection(
             units, names, army_sha, distance_signs=history_distance_signs(rules_directory),
         )
+    verify_inputs()
+    if file_sha256(army) != army_sha:
+        raise ValueError("Army database changed during history projection")
+    return projection
+
+
+def publish_unit_history(army: Path, root: Path, *, rules_directory: Path) -> None:
+    """Compose from pinned offline research against the staged current Army."""
+    pins = history_input_identity(root)
+    archive, history = history_inputs(root)
+    projection = project_unit_history(army, archive, history, pins, rules_directory=rules_directory)
     if history_input_identity(root) != pins:
-        raise ValueError("History inputs changed during publication")
+        raise ValueError("History selection changed during publication")
     write_unit_history(army, projection)

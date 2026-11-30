@@ -75,6 +75,71 @@ the retired source roots.
   and materializes player-facing history in Army v35 before Rules publication.
   The selected current Army snapshot must be a direct endpoint in that corpus.
   Neither the archive nor the research database is a runtime dependency.
+  Prepare additional direct endpoints from an imported v3 Army pair:
+
+  ```powershell
+  python -m tools.research.prepare_army_history_intake --run RUN-ID --snapshot "JSON YYYYMMDD-HHMMSS"
+  ```
+
+  This explicit offline command selects the accepted archive and receipt,
+  invokes the Army producer's append command in its own environment, and
+  independently verifies the resulting v1 archive and handoff receipt. It
+  preserves the existing observation indices, content objects, source evidence
+  and assignments, and checks each incoming member against the selected
+  snapshot. New or expanded same-day ambiguities are reported separately.
+  Repeated ZIP identities reuse the accepted base. The pinned result is
+  `local/work/history-intake/RUN-ID/intake.json`; new source archives remain
+  in the producer's `local/work/history/RUN-ID/` directory. Use
+  `--army-root` or `--army-python` to select a different producer environment.
+  Regenerate the private semantic research corpus from that intake:
+
+  ```powershell
+  python -m tools.research.rebuild_history_intake --run RUN-ID
+  ```
+
+  This rebuilds the seven complete evidence reports using the existing
+  comparison and identity rules, records exact report dependency hashes,
+  and validates the research database and its selected direct endpoint.
+  Previously reviewed identity dispositions are checked against their
+  distinct observed source scopes; new or changed ambiguities are retained
+  as findings rather than silently assigned. Completed rebuilds reuse the
+  verified result; failed attempts remain private for diagnosis. The
+  `rebuild.json` receipt identifies the candidate archive, report and
+  database bytes. A no-change intake reuses the accepted database. Neither
+  standalone command activates an extended corpus for runtime projection.
+
+  Routine `tools.data.update prepare` automatically invokes both commands
+  when the selected Army is not a direct endpoint in the accepted corpus.
+  The review pins the extended corpus and exposes identity and ambiguity
+  findings. Approved application copies the immutable archive, receipt,
+  research database and reports into their content-addressed history
+  locations and selects them through `data/manifests/army-history.json`.
+  The selection records archive, database and receipt SHA-256 values, not
+  machine-specific paths. With no selection file, the original accepted
+  corpus and filenames remain the default. For new selections the archive
+  is `archive/army-history-ARCHIVE_SHA256.zip`, the receipt has the matching
+  `.acceptance.json` suffix, the database is
+  `generated/army_history_n5-DATABASE_SHA256.db`, and reports are retained
+  under `reports/ARCHIVE_SHA256/`. These paths are relative to
+  `local/data/history/`.
+
+  Retain previous corpus generations. Commit the selected manifest with the
+  matching runtime set and transfer the selected ignored inputs to other
+  development hosts before source builds. Resume verifies the pinned
+  inputs and reuses completed transfers; the selection changes only after
+  the artifacts are present. Runtime build provenance includes the exact
+  archive and database hashes. No historical input is needed when serving
+  the built runtime set. The original hash-pinned research database builder
+  remains available for reproducing the original baseline.
+
+  The retained September 29 snapshot added 59 direct observations and one
+  metadata object, without new or expanded ambiguous groups; intake of the
+  already represented November 25 snapshot reused the original base.
+  The semantic rebuild took 167.4 s and retained all five reviewed identities.
+  A read-only runtime projection against the current November Army reproduced
+  all 738 published Unit history payloads exactly (158.7 s including verification).
+  Reproduce this check with `--verify-current-projection` on the rebuild
+  command when the candidate contains the current runtime's direct endpoint.
   The offline `python -m tools.research.characterize_army_history` command
   (also available as `infinity_db.army_history_characterization`) accepts the
   same archive/receipt pins plus an explicit `--output` JSON path under
@@ -1001,6 +1066,281 @@ the original archive and matching manifest basenames, Army/en identity and
 source-revision metadata; the generic provenance reader's hash checks do not
 replace that stronger build-input contract.
 
+### Routine update preparation
+
+The maintenance interface `tools.data.update` wraps source preparation and
+produces a pinned review without changing runtime data or published symbols.
+
+```powershell
+python -m tools.data.update prepare --run RUN-ID --acquire-army --acquire-symbols
+python -m tools.data.update status --run RUN-ID
+python -m tools.data.update apply --run RUN-ID --approve-sha256 REVIEW_HASH
+python -m tools.data.update resume --run RUN-ID
+```
+
+It accepts the source preparation options below. Use `--recorded-army`
+instead of acquisition or a producer snapshot to reuse the exact source of
+the current runtime. It supports local curated changes without either
+external producer, or symbol processing for the recorded Army.
+
+The review at `local/work/updates/RUN-ID/prepared.json` pins the source
+handoff, Army endpoint comparison, maintained build input fingerprints,
+history identity and symbol candidate (if selected). The symbol comparison
+includes the compatibility aliases that promotion would install, rather
+than treating those as removed assets. Resume uses the originally selected
+inputs, and status verifies existing review evidence.
+
+A `no-change` result requires the selected Army, prospective publication,
+maintained input envelope and accepted history to match the current build,
+and the complete runtime set to pass validation. It describes only the
+selected local inputs, not remote sources that were not acquired. A different
+Army archive requires a matching symbol publication, a verified direct N5
+history endpoint and explicit correction/clarification reconciliation.
+Preparation automatically builds a history candidate if necessary, and
+surfaces identity and same-day ambiguity findings for review. Missing
+symbol or reconciliation prerequisites remain blockers.
+
+Changed-Army preparation also writes `loadout-reconciliation.json`, comparing
+the maintained equipment corrections against exact Army member, Unit, group and
+loadout coordinates. The conservative first implementation compares the whole
+owning Unit and relevant catalog evidence (including alternate loadouts and
+local extra definitions). Attached Peripheral references resolve through exact,
+unique Army-local definitions, ignoring only the source ID. Changes to unrelated
+Peripheral definitions no longer trigger review; changed or ambiguous referenced
+definitions remain unresolved. Unchanged evidence permits renewal, an exact newly supplied
+unqualified occurrence permits a retirement proposal, and other changes remain
+unresolved. The report pins both verified endpoint manifests and the original
+curated document. A complete candidate is written separately as
+`loadout-capabilities-candidate.json`; original human review text is preserved
+for renewed facts. Preparation never changes maintained curation.
+The reviewed candidate can be installed atomically during approved application
+and resumed only from the original or exact candidate bytes. Changed-Army
+application requires resolved reconciliation findings across all inventories;
+no automatic closure of official clarification entries is implied.
+
+Changed-Army preparation writes `clarification-reconciliation.json`, pinning
+the official clarification register and both verified Army endpoints.
+The Army evidence adapters compare exact qualified Skill/Equipment owners
+and local extras, weapon modes and local definitions, unresolved Fireteam
+members and FTO loadout candidates, and Reinforcement links and Commlink
+occurrences. Register entries unrelated to Army remain outside this scope;
+new unclassified entries, missing evidence and changed values require review.
+A source qualifier disappearing is a proposed correction to investigate, not
+an official answer. No register status is changed by the tool. The prepared
+review blocks application on the individual SRC IDs requiring review.
+Locally reviewed deltas are recorded in
+`config/validation/army-clarification-reviews.json`, keyed by SRC ID, directed
+archive pair and SHA-256 of the complete typed finding. A new or changed
+finding requires a new decision. These decisions acknowledge update evidence;
+they do not answer the publisher questions. Prepare a fresh run after editing
+the decision inventory; prepared runs pin it.
+`tools.data.reconcile_army_clarifications` also supports standalone
+comparisons with the same endpoint and run arguments described below.
+
+The September 29 to November 25 comparison covered all 34 entries: 14 outside
+Army scope, 16 unchanged evidence projections and four review findings
+(SRC-009, SRC-017, SRC-021, SRC-033). The unresolved Fireteam inventory grew
+from 16 to 17; AP Thunderbolt and Kobra Pistol metadata was unchanged but local
+catalog contexts changed; the Infiltration qualifier count remained five
+despite changed owner evidence. All four findings have now been reviewed:
+Shadowcrow's FTO mismatch is already recorded in SRC-009; six new AP Thunderbolt
+catalog entries and one Kobra Pistol catalog entry leave global weapon profiles
+unchanged; Casanova's fixed Infiltration PH changed from 15 to 16, without any
+change to the five bare ReRoll owner records. The directed endpoint review
+accepts those exact deltas with no outstanding clarification blockers.
+
+Changed-Army preparation also writes `anomaly-reconciliation.json`. The
+normalizer runs against both verified endpoint archives using the maintained
+identity configuration. Complete typed warning records are compared as a
+multiset; anonymous references, missing catalog definitions, relation Unit
+placeholders and unresolved Fireteam members additionally retain exact source
+coordinates. New or changed warnings or coordinates require review. The
+historical count ceiling remains an independent validation gate. A Category
+placeholder's first-reference reason may change without a material warning
+change only when all its actual reference coordinates and values are identical.
+Both raw warning records remain in the report. The staged and installed Army
+databases must contain the exact incoming warning inventory.
+`tools.data.reconcile_source_anomalies` supports standalone endpoint comparisons
+and optional `--database` verification.
+
+The September 29 to November 25 comparison found 116 warnings at both endpoints,
+115 identical warning records, one equivalent Category 0 first-reference change
+and 201 unchanged source coordinates. The installed November Army database
+matched the incoming inventory; no anomaly blockers remained.
+
+For independent retained-source investigation, both
+`tools.data.reconcile_loadout_capabilities` and
+`tools.data.reconcile_peripheral_identities` accept explicit `--before`,
+`--before-manifest`, `--after`, `--after-manifest` and `--run` arguments.
+They write immutable private reports under `local/work/`; the latter accepts
+`--database` to inspect materialized Peripheral coverage without modifying it.
+The Peripheral audit compares uniquely equivalent Army-local definitions
+ignoring only the source ID, together with exact matched group and attachment
+context and referenced Skill/extra definitions. Standalone Unit and Controller
+evidence is compared separately. Equivalent findings are review evidence,
+not permission to activate a new curated source. New definitions, ambiguous
+matches and changed context remain visible.
+
+Unified preparation includes Peripheral reconciliation whenever the selected
+Army lacks a reviewed binding, even for an unchanged Army archive. It uses
+the reviewed baseline or, for recovery from an unbound runtime, the sole
+retained reviewed source; ambiguous baseline selection blocks preparation.
+It pins the original document, both verified sources, the occurrence inventory
+and the renewed candidate under the update run. New or changed Peripheral/
+Cyberplug occurrences without equivalent evidence block the update. Approved
+application installs only the exact candidate before the staged build;
+interrupted application accepts only original or approved candidate bytes.
+The staged and installed Army databases must carry matching curated metadata
+and complete materialized relationship coverage. Repeated renewals retain the
+historical bindings without accumulating source suffixes in mapping IDs.
+
+The September 18 to November 25 comparison recovered all 279 embedded
+definitions after ID churn. Of these, 266 had equivalent full evidence; the
+remaining 13 (Minimus, Jandab, Go-Bot and Skurgot) retained their exact identity,
+attachment and subtype evidence despite changes to other gameplay properties.
+The 17 Unit-backed mappings and four Controller records also retained their
+compared evidence. The reviewed candidate preserves the original September
+bindings and adds 300 November bindings. Use `--prepare-candidate`,
+`--approve-review-sha256` and `--reviewed-on` after reviewing the immutable
+report; optional `--normalized` and `--base-database` must identify a verified
+matching export generation for candidate Army export validation. The real
+candidate export materialized 56 entities, 279 embedded mappings, 17 Unit-backed
+mappings, four Controller records and eight target edges. The candidate remains
+private; the tracked runtime and maintained curation are not yet changed.
+The rekey-aware loadout comparison also renewed all three KISS! corrections
+against the September 29 endpoint.
+
+The retained November 25 combined source run passed in 338.8 s (resume:
+5.3 s); the independent candidate preparation took 18.2 s and reproduced
+the accepted publication manifest. The unified review classified both this
+run and recorded-Army-only preparation as no-change.
+
+Preparation and pre-approval resume also generate the immutable
+`review-index-v1.json`, bound to the exact `prepared.json` SHA-256.
+It indexes material Army source coordinates (representation-only changes
+remain in the full diff), artwork and mapping deltas, unavailable assets,
+history ambiguities, correction reconciliation reports and build inputs.
+The printed `reviewSummary` gives counts; the index retains exact report pins
+and coordinates. Omitted symbol acquisition is explicitly marked unselected.
+Inspect or regenerate the same index with
+`python -m tools.data.update review --run RUN-ID`. Add `--artwork` to create
+`artwork-review.html` using the existing offline artwork reviewer against the
+verified alias-expanded preview. It displays changed pairs and removed URLs;
+added assets and mapping-only changes remain in the index. The HTML report is
+not an approval and is created exclusively, without overwriting earlier review
+evidence. Changed inputs refuse inspection; prepare a new run. No additional
+UI or per-item approval store is required. The prepared candidate remains the
+only application authority.
+
+After reviewing the findings and candidate, use the printed
+`preparedSha256` as `REVIEW_HASH`. Stop serving the checkout before applying
+a changed update. Apply refuses blocked reviews or changed inputs and records
+the exact approval. It skips promotion and rebuilding for no-change results.
+For changes it reuses the existing symbol promotion transaction, requiring the
+approved alias-expanded preview, selects the reviewed history corpus when
+extended, and builds the complete runtime set in the run's ignored
+`runtime/` directory. Only validated, source-bound database
+files are installed. Each file replacement is atomic, not the whole set;
+keep serving stopped until application succeeds.
+
+If interrupted, use `resume` with the same run ID. Before approval this
+continues preparation; after approval it continues application, recovering an
+interrupted symbol transaction, reusing completed promotion, history transfer
+and staged database outputs, and refusing unrelated runtime-file changes.
+A failed build after successful promotion leaves the new source selections
+and previous databases in place; resume the approved build before serving,
+or deliberately restore the previous history selection and publication
+from Git and the retained promotion backup. Do not change
+maintained inputs or run another application concurrently during recovery.
+The final `applied.json` records the publication and four runtime file hashes;
+status checks these identities. No Git commit, release or deployment is
+performed.
+
+#### Retained-source update acceptance (2026-11-30)
+
+The isolated September 29 to November 25 Army and symbol forward replay
+passed: baseline build 244.15 s, prepare 49.22 s with no blockers, and
+approved apply 301.32 s. All four runtime databases validated, all 300
+reviewed Peripheral bindings and three loadout corrections were restored,
+and the Shadowcrow Operator symbol was added. Status and repeated application
+verified the same receipts. Both history endpoints were already accepted;
+append-only intake and semantic regeneration were independently exercised.
+The maintained runtime, publication and curated files were not changed.
+The retained replay records the prepared review SHA-256
+`d5022cc8473526d2d44590f05379bbd9da3fac6614afe799d20dbb71714963c0`,
+applied build set `0d4dcabc405aaf19c16588a8e5c4823d590cf77729b1488ca57fc57879c7af57`
+and publication SHA-256 `66b86773021ebf77da7abe947b49b0e01c9de46061449cdd1aadba432401f5c7`.
+
+The consolidated review was independently exercised retrospectively against
+the exact pre-promotion manifest in the verified transaction backup: 157
+gameplay candidates, 461 other findings, 927 representation-only changes,
+212 effective occurrence changes, 71 equivalent occurrences, 69 effective
+reference findings, one added symbol, four mapping changes and no blockers.
+A subsequent real no-change prepare, immutable review index, apply and repeat
+passed without rebuilding or replacing runtime files. This was not a fresh
+combined application through the new review CLI. The retrospective and
+no-change checks together took 47.07 s.
+
+The history browser verifier passed all ten desktop/mobile checks across five
+representative Units (738 embedded payloads, 161 general entries, 3,047 Army
+entries and 250 unmatched entries). The focused orchestration, reconciliation,
+history and publication regression suite passed 161 tests. Data-only rebuilds,
+artwork-only changes and interruption/resume are covered by fixtures rather
+than separate real-source applications. Routine updates now use one prepare,
+one exact-hash apply and optional targeted review; the previous operator
+interaction count was not independently timed. Full live source acquisition
+was not repeated; network routing and bounded HTTP revalidation were tested.
+The pending maintained Peripheral repair still requires a fresh review and
+explicit approval before application.
+
+### Routine source preparation
+
+Run the explicit maintenance command from InfinityDB, using its development
+environment. The acquisition and symbol producers remain separate repositories
+and are invoked using their own Python environments.
+
+```powershell
+python -m tools.data.prepare_update_sources --run RUN-ID --acquire-army --acquire-symbols
+```
+
+For a retained Army producer snapshot, replace `--acquire-army` with
+`--snapshot "JSON YYYYMMDD-HHMMSS"`. Omit the symbol option for an Army-only
+handoff; alternatively, use `--raw-archive PATH` for an offline symbol run
+with a raw ZIP and its matching manifest/report already present. Relative raw
+archive and override paths are relative to the symbol producer checkout.
+
+The default producer roots are the adjacent InfinityDB-army-acquisition and
+InfinityDB-symbol-tools repositories. Override them with `--army-root` and
+`--symbol-root`, and select other Python interpreters with `--army-python`
+and `--symbol-python`. The default interpreters are the respective local
+virtual environments. The routine runner defaults to four symbol workers
+(`--jobs` overrides this). New symbol runs reuse eligible duplicate renders and
+compression results in the producer's `local/cache/symbols/` directory.
+Use `--no-symbol-cache` for a fresh uncached comparison. Text conversion is
+uncached by default; `--symbol-http-cache` explicitly enables strong ETag
+revalidation with `--acquire-symbols`. This saves transferred SVG bytes, not
+requests. The selection is pinned in run settings, including on resume;
+legacy runs without cache settings retain their original behavior. The cache
+is disposable and initially cold; every new run still produces a complete
+verified handoff. The November retained-source integrated benchmark passed
+independent publication verification with 390.74 s cold / 118.13 s warm.
+
+The command records the exact selection in
+`local/work/updates/RUN-ID/settings.json`. Live Army acquisition uses a fresh
+isolated directory in the Army producer; the selected pair is pinned before
+being imported through the existing no-clobber snapshot importer. The symbol
+plans are generated from the verified imported Army and maintained inputs,
+then passed directly to the symbol producer. The resulting `sources.json`
+pins the imported pair, selection, and complete symbol handoff (when requested).
+No runtime data or artwork is promoted.
+
+Repeat the same command with `--resume` to reuse the selection and completed
+producer stages. Changed inputs or settings require a new run ID; no directory
+search for the latest snapshot is performed. Only the explicitly selected
+acquisition options can perform network requests. Never run two preparations
+for the same ID concurrently. The symbol handoff must still pass independent
+candidate preparation.
+
 The current producer contracts are:
 
 - **Army:** `JSON YYYYMMDD-HHMMSS.zip` with one `metadata.json`
@@ -1098,6 +1438,32 @@ converters or fonts.
 ```powershell
 python -m tools.symbols.prepare_symbol_publication --source-plan SOURCE_PLAN.json --override-lookups LOOKUPS.json --army "JSON YYYYMMDD-HHMMSS.zip" --army-manifest ARMY_MANIFEST.json --raw-archive "SYMBOLS YYYYMMDD-HHMMSS.zip" --effective-archive "EFFECTIVE-SYMBOLS YYYYMMDD-HHMMSS.zip" --stage-reports STAGE_REPORTS --processed-root PROCESSED_OUTPUT --font-aliases font-aliases.json --output local/symbol-candidate
 ```
+
+For routine updates, the standalone `tools.run_pipeline` command in
+InfinityDB-symbol-tools generates the complete handoff and a v1
+`handoff/inputs.json` selection. Prepare the candidate directly from that
+selection, or select the exact named sibling producer run:
+
+```powershell
+python -m tools.symbols.prepare_symbol_publication --producer-run RUN-ID --output local/work/symbols/RUN-ID/candidate
+```
+
+The default producer root is the adjacent InfinityDB-symbol-tools repository;
+`--producer-root` selects a different checkout. For an arbitrary layout,
+use `--inputs PATH-TO-INPUTS.json`. Both forms use the same input contract
+as promotion. They are mutually exclusive with individual artifact paths.
+No newest-file discovery, acquisition or processing is performed by the
+consumer. See the [producer guide](https://github.com/frankysan/InfinityDB-symbol-tools/blob/main/README.md#full-pipeline)
+for invocation and resume.
+
+The reusable runner was verified with the 2026-11-25 Army/raw inputs:
+1,102 effective and 808 canonical SVGs, 107 text conversions. Effective,
+canonical and compressed ZIPs and the consumer candidate publication
+manifest matched the earlier production run byte for byte. With four
+workers, the complete offline run took 405.9 s and a fully completed
+resume took 0.7 s (compression: 271.6 s versus 676.9 s with two workers
+in the earlier run). These are observed Windows timings, not a general
+performance guarantee. No publication was promoted by the acceptance run.
 
 Select actual immutable paths. Each raw/effective ZIP's same-directory `.json`
 manifest and `.raw-report.json` or `.effective-report.json` companion must be
