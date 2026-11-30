@@ -8,7 +8,7 @@ meaningful release outcomes rather than detailed implementation history. New or 
 entries use the project-domain labels defined in `docs/project-domains.md`; historical release notes
 are not retroactively relabeled.
 
-## [1.3.1] - Unreleased
+## [1.3.1] - 2026-11-30
 
 ### Player summary
 
@@ -20,6 +20,7 @@ are not retroactively relabeled.
 - Added official Template dimensions, measured Teardrop widths and estimated geometry to General Rules.
   Circular Template dimensions are shared with scenario descriptions and maps.
 - Improved mobile search and form readability to reduce unintended focus zoom.
+- Restored reviewed Peripheral and Controller relationships for the current Army snapshot.
 - The accuracy and independence notice stays collapsed for two hours after manual dismissal,
   including across tabs and browser reopening.
 
@@ -38,9 +39,19 @@ are not retroactively relabeled.
 - **Data processing + Web backend + Web frontend:** Unified Circular Template
   dimensions in General Rules, scenario text and map footprints; scenario labels
   use the official physical size rather than the gameplay distance conversion.
+- **Acquisition + Data processing:** Added a unified Army and symbol maintenance
+  workflow with resumable source preparation, a consolidated review of changes,
+  exact-hash approval and validated runtime publication. Unchanged inputs can be
+  accepted without rebuilding. Changed Army snapshots require reviewed source
+  corrections, Peripheral identity reconciliation and a matching history endpoint;
+  new history endpoints can be prepared automatically. The workflow does not
+  commit, release or deploy automatically. See the [data update guide](../data/README.md#routine-update-preparation).
 
 ### Fixed
 
+- **Data processing:** Renewed 300 reviewed Peripheral identity and Controller bindings
+  for the current Army snapshot, preserving canonical identities and historical source
+  bindings.
 - **Web frontend:** Keep editable text fields, dropdowns and textareas at least
   16 CSS pixels on narrow and touch layouts to reduce unintended focus zoom
   without restricting manual zoom.

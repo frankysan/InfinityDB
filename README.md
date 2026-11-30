@@ -5,8 +5,8 @@ Equipment, Skills, Weapons, Core and ITS Scenarios, and relationships across Arm
 Infinity Army data with reviewed rules references, bringing information from
 individual Army Lists into one game-wide browser.
 
-Current release: **1.3.0** (2026-11-28). See the
-[release notes](docs/CHANGELOG.md#130---2026-11-28)
+Current release: **1.3.1** (2026-11-30). See the
+[release notes](docs/CHANGELOG.md#131---2026-11-30)
 for changes and upgrade considerations, and the
 [deployment guide](docs/deployment.md) for updates.
 
@@ -29,7 +29,10 @@ identifiers, or use advertising trackers, fingerprinting, or per-user analytics.
   per-user navigation histories are excluded from those metrics.
 - **Temporary settings stay in the browser session.** Theme, distance, optional-unit,
   Fireteam Wildcard, developer-mode, and related display preferences use browser
-  `sessionStorage` by default. InfinityDB does not use `localStorage`.
+  `sessionStorage` by default. The accuracy and independence notice uses
+  `localStorage` solely to remember its manual dismissal expiry across tabs and
+  browser restarts. The timestamp has no effect after two hours and is not sent
+  to InfinityDB.
 - **Persistent cookies are opt-in.** Enabling **Remember settings** and accepting the
   confirmation stores first-party preference cookies for up to one year. They contain
   settings values only, not a visitor identifier. Turning **Remember settings** off

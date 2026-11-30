@@ -218,7 +218,8 @@ def test_readme_publishes_user_facing_privacy_policy() -> None:
     assert "## Privacy policy" in readme
     assert "without visitor-level tracking" in normalized
     assert "`sessionStorage` by default" in readme
-    assert "does not use `localStorage`" in readme
+    assert "`localStorage` solely to remember its manual dismissal expiry" in normalized
+    assert "no effect after two hours and is not sent to InfinityDB" in normalized
     assert "Persistent cookies are opt-in" in readme
     assert "for up to one year" in readme
     assert "query or search terms" in readme

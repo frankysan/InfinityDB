@@ -1205,8 +1205,8 @@ bindings and adds 300 November bindings. Use `--prepare-candidate`,
 report; optional `--normalized` and `--base-database` must identify a verified
 matching export generation for candidate Army export validation. The real
 candidate export materialized 56 entities, 279 embedded mappings, 17 Unit-backed
-mappings, four Controller records and eight target edges. The candidate remains
-private; the tracked runtime and maintained curation are not yet changed.
+mappings, four Controller records and eight target edges. At that stage the candidate
+remained private; the maintained runtime was subsequently updated as described below.
 The rekey-aware loadout comparison also renewed all three KISS! corrections
 against the September 29 endpoint.
 
@@ -1290,8 +1290,14 @@ than separate real-source applications. Routine updates now use one prepare,
 one exact-hash apply and optional targeted review; the previous operator
 interaction count was not independently timed. Full live source acquisition
 was not repeated; network routing and bounded HTTP revalidation were tested.
-The pending maintained Peripheral repair still requires a fresh review and
-explicit approval before application.
+
+The maintained Peripheral repair was completed on 2026-11-30 during v1.3.1
+release preparation, using the existing November 25 Army snapshot. The explicitly
+approved review renewed all 300 bindings with no unresolved findings. The
+complete runtime rebuild and independent deployment artifact verification passed;
+both ITS databases and the symbol publication remained byte-identical.
+The installed build-set identity is
+`1ff7a7d763971b4aa265b40e8b0860b0396559421b45d31ae09d2bdaab26251b`.
 
 ### Routine source preparation
 
