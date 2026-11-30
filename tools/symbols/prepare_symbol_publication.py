@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import tempfile
 import zipfile
 from dataclasses import dataclass, fields
@@ -84,6 +85,30 @@ class SymbolPublicationHandoff:
         return result
 
 
+def load_publication_inputs(path: Path) -> tuple[SymbolPublicationHandoff, Path]:
+    """Load the explicit v1 producer selection without changing its artifact paths."""
+    selection = _load(path)
+    if (
+        selection.get("format") != "InfinityDB symbol publication promotion inputs"
+        or selection.get("formatVersion") != 1
+    ):
+        raise ValueError("Unsupported promotion input selection")
+    keys = [field.name for field in fields(SymbolPublicationHandoff)]
+    if any(not isinstance(selection.get(key), str) or not selection[key].strip()
+           for key in (*keys, "font_aliases")):
+        raise ValueError("Incomplete publication input selection")
+    return SymbolPublicationHandoff(**{key: Path(selection[key]) for key in keys}), Path(
+        selection["font_aliases"]
+    )
+
+
+def producer_run_inputs(producer_root: Path, run: str) -> Path:
+    """Select one named run in the sibling producer's routine work directory."""
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}", run):
+        raise ValueError("Expected a symbol producer run ID, not a path")
+    return producer_root / "local/work/symbols" / run / "handoff/inputs.json"
+
+
 def _pins(files: dict[str, Path]) -> dict[str, dict[str, str]]:
     return {key: {"name": path.name, "sha256": sha256_file(path)}
             for key, path in sorted(files.items())}
@@ -122,7 +147,7 @@ def _verify_chain(files: dict[str, Path]) -> dict[str, Any]:
     if (conversion.get("canonicalByArchivePath") != duplicate["canonicalByArchivePath"]
             or conversion.get("duplicateReports") != duplicate.get("reports")
             or not isinstance(conversion.get("converter"), str) or not conversion["converter"]
-            or not isinstance(version, str) or not version.strip() or version == "unknown"
+            or not isinstance(version, str)
             or conversion.get("summary", {}).get("conversionFailureCount") != 0):
         raise ValueError("Conversion does not preserve the passed duplicate-stage evidence")
     for key, file in (("conversion", "conversion_report"), ("summary", "conversion_summary")):
@@ -137,6 +162,8 @@ def _verify_chain(files: dict[str, Path]) -> dict[str, Any]:
             raise ValueError("Converted asset is not bound to its effective source bytes")
         if row["converted"]:
             converted.add(row["archivePath"])
+    if converted and (not version.strip() or version == "unknown"):
+        raise ValueError("Successful text conversion requires a known converter version")
     summary = conversion["summary"]
     if (summary.get("sourceAssetCount") != len(sources)
             or summary.get("canonicalAssetCount") != len(conversion["outputAssets"])
@@ -261,19 +288,42 @@ def prepare_symbol_publication(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--inputs", type=Path, help="Exact producer handoff inputs.json")
+    selection.add_argument("--producer-run", help="Exact run ID in the sibling symbol producer")
+    parser.add_argument("--producer-root", type=Path)
     for field in fields(SymbolPublicationHandoff):
-        parser.add_argument("--" + field.name.replace("_", "-"), type=Path, required=True)
+        parser.add_argument("--" + field.name.replace("_", "-"), type=Path)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--static-symbols", type=Path, default=DEFAULT_STATIC_CONFIG)
     parser.add_argument("--legacy-armies", type=Path, default=DEFAULT_LEGACY_ARMIES)
-    parser.add_argument("--font-aliases", type=Path, required=True)
+    parser.add_argument("--font-aliases", type=Path)
     args = parser.parse_args(argv)
     try:
+        explicit = {
+            field.name: getattr(args, field.name) for field in fields(SymbolPublicationHandoff)
+        }
+        if args.producer_root is not None and args.producer_run is None:
+            parser.error("--producer-root requires --producer-run")
+        if args.inputs is not None or args.producer_run is not None:
+            if any(value is not None for value in (*explicit.values(), args.font_aliases)):
+                parser.error("Do not mix handoff selection and individual input paths")
+            inputs = args.inputs
+            if inputs is None:
+                root = args.producer_root or (
+                    Path(__file__).resolve().parents[3] / "InfinityDB-symbol-tools"
+                )
+                inputs = producer_run_inputs(root, args.producer_run)
+            handoff, font_aliases = load_publication_inputs(inputs)
+        else:
+            if any(value is None for value in (*explicit.values(), args.font_aliases)):
+                parser.error("Select a producer handoff or all individual input paths")
+            handoff = SymbolPublicationHandoff(**explicit)
+            font_aliases = args.font_aliases
         report = prepare_symbol_publication(
-            SymbolPublicationHandoff(**{field.name: getattr(args, field.name)
-                                       for field in fields(SymbolPublicationHandoff)}),
-            args.output, static_symbols=args.static_symbols, legacy_armies=args.legacy_armies,
-            font_aliases=args.font_aliases,
+            handoff, args.output, static_symbols=args.static_symbols,
+            legacy_armies=args.legacy_armies,
+            font_aliases=font_aliases,
         )
     except (OSError, ValueError, KeyError, TypeError, zipfile.BadZipFile) as exc:
         parser.exit(1, f"ERROR: {exc}\n")

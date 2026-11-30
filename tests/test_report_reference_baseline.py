@@ -207,21 +207,22 @@ def test_citation_minimum_requires_classification_and_secondary_provenance(
 def test_frozen_explanation_inventory_reconciles_current_source_identities() -> None:
     result = reconcile_explanation_inventory()
     assert result["status"] == "identity-bridge-only-pending-clause-and-browser-acceptance"
-    assert (result["frozenCount"], result["currentCount"]) == (367, 477)
+    assert (result["frozenCount"], result["currentCount"]) == (367, 483)
     assert (result["retainedCount"], result["addedCount"], result["removedCount"]) == (
-        350, 127, 17,
+        350, 133, 17,
     )
     assert result["frozenTiers"] == {"D": 304, "S": 63}
     assert len(result["retainedScreeningOnlyIds"]) == 46
     assert result["addedKinds"] == {
         "declaration-category": 20, "equipment": 3, "rule": 33,
-        "skill": 2, "term": 16, "weapon": 53,
+        "skill": 2, "term": 22, "weapon": 53,
     }
-    assert len(result["currentRecords"]) == 477
+    assert len(result["currentRecords"]) == 483
     assert {
         f"term:{slug}" for slug in (
             "generic-army", "sectorial-army", "army-list", "army-points", "faction",
             "unit", "open-information", "vanilla", "cheerleader", "rambo", "wysiwyg",
+            "duo", "haris", "core", "fireteam-leader", "fireteam-level", "fireteams-chart",
         )
     } <= set(result["addedIds"])
     assert all(row["id"].startswith("declaration-category:")
@@ -447,7 +448,7 @@ def test_frozen_367_records_join_reviewed_evidence_without_rewriting_tiers() -> 
     assert summary == {
         "frozen": 367, "historicalD": 304, "historicalS": 63,
         "retained": 350, "retiredDeclarations": 17,
-        "added": 127, "current": 477, "retainedHistoricalS": 46,
+        "added": 133, "current": 483, "retainedHistoricalS": 46,
         "historicalIdentitiesWithLaterEvidence": 26,
         "reviewedDeclarationTransitions": 17,
         "reviewedNewDeclarationHeadings": 20,
@@ -460,11 +461,12 @@ def test_frozen_367_records_join_reviewed_evidence_without_rewriting_tiers() -> 
         # N5 Rules source-section inventory loses those two non-core entries.
         # Neither that migration nor V1S-083 grants whole-record approval.
         # Eleven glossary additions contribute seven new source locators.
+        # Six Fireteam definitions reuse existing locators.
         "pendingSourceSections": 837,
     }
     historical = {row["id"]: row for row in evidence["historicalRecords"]}
     current = {row["id"]: row for row in evidence["currentRecords"]}
-    assert len(historical) == 367 and len(current) == 477
+    assert len(historical) == 367 and len(current) == 483
     assert current["rule:special-terrain"]["sourceLocatorCount"] == 2
     hackable_locators = {
         (row["sourceId"], row["page"], row["heading"])
@@ -590,7 +592,7 @@ def test_reviewed_explanation_join_cli_is_deterministic_and_non_approving(
     saved = json.loads(first)
     joined = saved["reviewedEvidenceJoin"]
     assert len(joined["historicalRecords"]) == 367
-    assert len(joined["currentRecords"]) == 477
+    assert len(joined["currentRecords"]) == 483
     assert joined["summary"]["wholeRecordApprovals"] == 0
     assert saved["fullRecordApprovalsIssuedByThisAudit"] == 0
     text = markdown.read_text(encoding="utf-8")
@@ -943,7 +945,7 @@ def test_five_visibility_zone_cli_keeps_whole_corpus_gate_open(tmp_path: Path) -
     assert report["visibilityZones"]["reviewedTermCount"] == 5
     assert report["fullRecordApprovalsIssuedByThisAudit"] == 0
     assert report["frozenCount"] == 367
-    assert report["currentCount"] == 477
+    assert report["currentCount"] == 483
     assert "Five post-inventory Visibility Zone" in markdown.read_text(encoding="utf-8")
     assert all(
         row["sourceDisposition"] == "pending-full-material-clause-reconciliation"
@@ -1166,7 +1168,7 @@ def test_explanation_reconciliation_cli_writes_ignored_style_reports(
         "--markdown-output", str(markdown_path),
     ]) == 0
     result = json.loads(json_path.read_text(encoding="utf-8"))
-    assert (result["currentCount"], result["addedCount"]) == (477, 127)
+    assert (result["currentCount"], result["addedCount"]) == (483, 133)
     markdown = markdown_path.read_text(encoding="utf-8")
     assert "not a v1.0 release gate pass" in markdown
     assert "declaration-category:aro:p40" in markdown
@@ -2419,7 +2421,8 @@ def test_pinned_army_derived_relationships_have_live_published_targets() -> None
 
     Existence checks do not prove player-facing rendering or correct game rules.
     """
-    from infinity_db.database.peripheral_relationships import validate_peripheral_relationships
+    from infinity_db.database import Database
+    from infinity_db.database.peripheral_relationships import validate_peripheral_source_labels
     from tools.data.audit_fireteam_semantics import audit_database as audit_fireteams
     from tools.data.audit_unit_semantics import audit_database as audit_units
 
@@ -2439,8 +2442,18 @@ def test_pinned_army_derived_relationships_have_live_published_targets() -> None
     assert fireteams["typeLimits"]["projectionMismatchCount"] == 0
     assert fireteams["ftoEligibility"]["markerProjectionMismatchCount"] == 0
 
+    # The published runtime omits raw source tables; source parity is exercised
+    # separately with the release-matched normalized source below.
+    Database(ARMY_DB).validate()
     with sqlite3.connect(ARMY_DB.resolve().as_uri() + "?mode=ro", uri=True) as db:
-        validate_peripheral_relationships(db)
+        validate_peripheral_source_labels(db)
+        for table, count in (
+            ("application_peripheral_sources", 279),
+            ("application_peripheral_unit_sources", 17),
+            ("application_peripheral_controller_access", 4),
+            ("application_peripheral_controller_targets", 8),
+        ):
+            assert db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0] == count
         assert db.execute("SELECT COUNT(*) FROM option_peripherals").fetchone()[0] > 0
         # Every published FTO option points to its original Army-local
         # source occurrence and the same canonical reusable payload.
@@ -2489,9 +2502,15 @@ def test_pinned_army_derived_relationships_have_live_published_targets() -> None
 
 def test_pinned_army_derived_relationships_match_raw_source_when_available() -> None:
     """Source derivation requires the ignored, release-matched normalized source."""
+    from infinity_db.variant_usage_peripherals import build_peripheral_provenance
     from tools.data.audit_army_faction_semantics import audit_database as audit_factions
 
     normalized = _require_release_matched_normalized_army()
+    with closing(sqlite3.connect(ARMY_DB.resolve().as_uri() + "?mode=ro", uri=True)) as app:
+        app.row_factory = sqlite3.Row
+        with normalized_source_connection(ARMY_DB, normalized) as (source, _generation):
+            provenance = build_peripheral_provenance(app, source)
+        assert len(provenance["peripheralControllerEdges"]) == 8
     faction = audit_factions(ARMY_DB, normalized=normalized)
     assert faction["applicationModel"]["sourceDerivedIdentityEquivalent"] is True
     assert faction["applicationModel"]["runtimeIdentityEquivalent"] is True

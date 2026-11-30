@@ -171,9 +171,13 @@ def record_links(stream: str, row: Document) -> tuple[set[int], list[tuple[str, 
     return units, evidence
 
 
-def selected_reports(root: Path, source: HistoricalArmySource) -> dict[str, Document]:
+def selected_reports(
+    root: Path, source: HistoricalArmySource,
+    *, selection: dict[str, tuple[str, int | None, str]] | None = None,
+) -> dict[str, Document]:
+    selection = REPORTS if selection is None else selection
     reports = {}
-    for key, (name, version, pin) in REPORTS.items():
+    for key, (name, version, pin) in selection.items():
         raw = (root / "reports" / name).read_bytes()
         require(digest(raw) == pin, f"Historical report SHA-256 differs: {name}")
         row = document(raw)
@@ -184,24 +188,28 @@ def selected_reports(root: Path, source: HistoricalArmySource) -> dict[str, Docu
         if key not in {"characterization", "identityReview"}:
             require(row.get("edition") == "n5", f"Historical report edition differs: {name}")
         if key in {"consolidation", "membership", "catalogs"}:
-            require(row.get("pilotSha256") == REPORTS["pilot"][2], f"Pilot link differs: {name}")
+            require(row.get("pilotSha256") == selection["pilot"][2], f"Pilot link differs: {name}")
         if key == "loadouts":
-            require(row.get("membershipSha256") == REPORTS["membership"][2],
+            require(row.get("membershipSha256") == selection["membership"][2],
                     "Membership link differs")
         reports[key] = row
     return reports
 
 
-def populate(db: sqlite3.Connection, source: HistoricalArmySource,
-             reports: dict[str, Document]) -> dict[str, int]:
+def populate(
+    db: sqlite3.Connection, source: HistoricalArmySource, reports: dict[str, Document],
+    *, selection: dict[str, tuple[str, int | None, str]] | None = None,
+    receipt_sha256: str = RECEIPT_PIN,
+) -> dict[str, int]:
     """Persist exact accepted rows, with indexed evidence links and no promotion."""
+    selection = REPORTS if selection is None else selection
     db.execute("PRAGMA foreign_keys=ON")
     db.executescript(SCHEMA)
     db.executemany("INSERT INTO metadata VALUES (?,?)", [
         ("format", encode("InfinityDB private N5 Army history research")),
         ("publicationStatus", encode("privateResearchOnly")),
         ("archiveSha256", encode(source.sha256)),
-        ("receiptSha256", encode(RECEIPT_PIN)),
+        ("receiptSha256", encode(receipt_sha256)),
         ("coverage", encode(source.index["coverage"])),
         ("archiveSummary", encode(source.summary)),
         ("sourceScope", encode(source.index["sourceScope"])),
@@ -215,7 +223,7 @@ def populate(db: sqlite3.Connection, source: HistoricalArmySource,
     ))
 
     for key, report in reports.items():
-        name, version, pin = REPORTS[key]
+        name, version, pin = selection[key]
         excluded = set(STREAMS.get(key, {}))
         if key == "pilot":
             excluded.update(("comparisons", "skipped"))
@@ -329,6 +337,24 @@ def populate(db: sqlite3.Connection, source: HistoricalArmySource,
     return dict(counts)
 
 
+def write_database(
+    output: Path, source: HistoricalArmySource, reports: dict[str, Document],
+    *, selection: dict[str, tuple[str, int | None, str]] | None = None,
+    receipt_sha256: str = RECEIPT_PIN,
+) -> dict[str, int]:
+    """Write one new, validated database, retaining explicit report provenance."""
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb"):
+        pass
+    try:
+        with closing(sqlite3.connect(output)) as db, db:
+            return populate(db, source, reports, selection=selection,
+                            receipt_sha256=receipt_sha256)
+    except BaseException:
+        output.unlink()
+        raise
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("local/data/history"))
@@ -342,15 +368,7 @@ def main() -> int:
     source = read_history(root / "archive" / "army-history-v1.zip", ARCHIVE_PIN)
     verify_receipt(source, root / "archive" / "army-history-v1.acceptance.json", RECEIPT_PIN)
     reports = selected_reports(root, source)
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("xb"):
-        pass
-    try:
-        with closing(sqlite3.connect(output)) as db, db:
-            counts = populate(db, source, reports)
-    except BaseException:
-        output.unlink()
-        raise
+    counts = write_database(output, source, reports)
     print(json.dumps(counts, indent=2, sort_keys=True))
     print(f"Private N5 history database: {output}")
     return 0

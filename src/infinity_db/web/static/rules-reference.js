@@ -268,6 +268,52 @@ function appendGameSetupTable(container, rule) {
   container.append(group);
 }
 
+function appendTemplateDimensions(container, rule) {
+  const dimensions = rule.facts?.templateDimensions;
+  if (!Array.isArray(dimensions) || !dimensions.length) return;
+  const group = document.createElement("section");
+  group.className = "detail-fact-group";
+  const heading = document.createElement("h4");
+  heading.className = "detail-fact-heading";
+  heading.textContent = "Template types and dimensions";
+  const guidance = document.createElement("p");
+  guidance.className = "detail-copy";
+  guidance.textContent = "Official physical dimensions are shown in both units as labelled in the source illustration.";
+  const list = document.createElement("ul");
+  list.className = "detail-list";
+  for (const template of dimensions) {
+    const item = document.createElement("li");
+    const name = document.createElement("strong");
+    name.textContent = template.name;
+    item.append(name, `: ${template.millimeters / 10} cm / ${template.inches}″ ${template.dimension}.`);
+    list.append(item);
+  }
+  const estimates = document.createElement("div");
+  estimates.setAttribute("data-provenance", "reviewed-explanation");
+  const estimateHeading = document.createElement("h4");
+  estimateHeading.className = "detail-fact-heading";
+  estimateHeading.textContent = "Measured Teardrop widths and estimated geometry";
+  const note = document.createElement("p");
+  note.className = "rules-provenance-caption";
+  note.textContent = "Widths measured with digital calipers on one physical example of each template. Nominal widths and broad-end shapes are estimates from the official illustration and photographs. These are not official outline specifications.";
+  const estimateList = document.createElement("ul");
+  estimateList.className = "detail-list";
+  for (const template of dimensions) {
+    if (template.measuredWidthMillimeters == null) continue;
+    const item = document.createElement("li");
+    const name = document.createElement("strong");
+    name.textContent = template.name;
+    item.append(name, `: ${template.measuredWidthMillimeters} mm measured width; likely nominal width ${template.estimatedNominalWidthMillimeters} mm. Estimated broad end: ${template.estimatedHeadShape}.`);
+    if (template.estimatedHeadLengthMillimeters) {
+      item.append(` The fitted ellipse is approximately ${template.estimatedHeadLengthMillimeters.join("–")} mm along its long axis.`);
+    }
+    estimateList.append(item);
+  }
+  estimates.append(estimateHeading, note, estimateList);
+  group.append(heading, guidance, list, estimates);
+  container.append(group);
+}
+
 function appendTerrainExamples(container, rule) {
   if (rule.id !== "rule:special-terrain") return;
   const examples = rule.facts?.terrainExamples;
@@ -445,6 +491,7 @@ function appendRuleDetails(
   appendRuleFactGroup(container, rule, "requirements", "Requirements");
   appendRuleFactGroup(container, rule, "effects", "Effects");
   appendGameSetupTable(container, rule);
+  appendTemplateDimensions(container, rule);
   appendTerrainExamples(container, rule);
   appendAmmunitionFacts(container, rule);
 

@@ -140,6 +140,12 @@ opt-in module without an engine. The hosted matrix is
 A successful local cohort cannot replace any selected hosted gate, and the
 81-page Unit matrix is not multiplied across browser engines.
 
+The live-search journey checks suggestion geometry, touch activation and
+destination focus at a reduced mobile viewport height. Desktop engine touch
+emulation does not reproduce native OS keyboard geometry or focus zoom.
+Verify those separately on iOS/iPadOS Safari and Android Chrome/Firefox,
+including viewport scale, visible suggestions and navigation after focus.
+
 ## Theme and scenario regression coverage
 
 Use `tests/test_theme_contrast.py`, the theme/preference startup and

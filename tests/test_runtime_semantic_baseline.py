@@ -271,6 +271,15 @@ def test_released_data_matches_pinned_current_its_semantic_baseline() -> None:
     assert DEFAULT_CHECKOUT_BASELINE != DEFAULT_BASELINE
     fixture = json.loads(DEFAULT_CHECKOUT_BASELINE.read_text(encoding="utf-8"))
     paths = {probe["path"] for probe in fixture["probes"]}
+    previous = json.loads(
+        (ROOT / "tests/fixtures/runtime-semantic-baseline-v1.3.0.json").read_text(encoding="utf-8")
+    )
+    old_probes = {row["path"]: row for row in previous["probes"]}
+    new_probes = {row["path"]: row for row in fixture["probes"]}
+    assert old_probes.keys() == new_probes.keys()
+    assert {path for path in old_probes if old_probes[path] != new_probes[path]} == {
+        "/api/fireteams", "/api/glossary", "/api/scenarios?collection=its-18",
+    }
     assert len(paths) == 41
     assert "/api/scenarios?collection=its-18" in paths
     assert not any("revision=2026.09.01" in path for path in paths)

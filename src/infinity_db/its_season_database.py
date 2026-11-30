@@ -52,6 +52,7 @@ def _builder_revision() -> str:
         "its_season_database.py", "its_source_family.py", "curated.py", "scenario_components.py",
         "scenario_reuse.py",
         "scenario_definition.py", "scenario_mission.py", "scenario_geometry.py",
+        "template_dimensions.py",
         "sqlite_determinism.py",
     )
     directory = Path(__file__).resolve().parent

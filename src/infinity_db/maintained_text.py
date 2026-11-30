@@ -8,6 +8,10 @@ from decimal import Decimal, InvalidOperation
 from typing import Any
 
 from infinity_db.domain_slugs import validate_typed_domain_id
+from infinity_db.template_dimensions import (
+    CIRCULAR_TEMPLATE_DIAMETER_CM,
+    CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
+)
 
 MAINTAINED_REFERENCE_KINDS = frozenset(
     {
@@ -46,6 +50,13 @@ def _number(value: Decimal) -> int | float:
 
 
 def _parse_distance(body: str, context: str) -> dict[str, Any] | None:
+    if body == "template-diameter:circular":
+        return {
+            "type": "distance",
+            "centimeters": CIRCULAR_TEMPLATE_DIAMETER_CM,
+            "physical_inches": CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
+            "positive_sign": False,
+        }
     match = _DISTANCE_PATTERN.fullmatch(body)
     if match is None:
         if body.startswith("distance:"):
@@ -149,7 +160,9 @@ def parse_maintained_text(value: str, *, context: str = "maintained text") -> li
     ``[[skill:jump]]`` references a semantic rules identity. ``:plural`` is a
     supported display-form suffix and ``|Custom text`` overrides the visible label.
     ``[[distance:2:inch]]`` stores a typed distance that the browser can render in
-    the active cm/in preference. ``[[review-needed:reason|Text]]`` marks reviewed
+    the active cm/in preference. ``[[template-diameter:circular]]`` uses the
+    shared official physical labels, not the gameplay conversion.
+    ``[[review-needed:reason|Text]]`` marks reviewed
     ambiguity explicitly without choosing a semantic target. A literal opening token
     delimiter is escaped as ``\\[[``.
     """

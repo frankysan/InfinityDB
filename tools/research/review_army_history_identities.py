@@ -9,23 +9,11 @@ from pathlib import Path
 
 from infinity_db.army_history_characterization import fingerprint
 from infinity_db.army_history_pilot import indexed
-from infinity_db.army_history_source import read_history, verify_receipt
+from infinity_db.army_history_source import HistoricalArmySource, read_history, verify_receipt
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("archive", type=Path)
-    parser.add_argument("--sha256", required=True)
-    parser.add_argument("--receipt", type=Path, required=True)
-    parser.add_argument("--receipt-sha256", required=True)
-    parser.add_argument("--unit-ids", type=int, nargs="+", required=True)
-    parser.add_argument("--output", type=Path, required=True)
-    args = parser.parse_args()
-    source = read_history(args.archive, args.sha256)
-    verify_receipt(source, args.receipt, args.receipt_sha256)
-    wanted = set(args.unit_ids)
+def review_identities(source: HistoricalArmySource, wanted: set[int]) -> dict:
     variants = defaultdict(dict)
-    by_id = defaultdict(list)
     coexistence = []
     for edition, army, day, sha in sorted(source.groups):
         if edition != "n5":
@@ -51,19 +39,33 @@ def main() -> int:
                 "identityFields": signature, "occurrences": [], "example": unit,
             })
             row["occurrences"].append(evidence)
-            by_id[identity].append(evidence)
     report = {
         "archiveSha256": source.sha256,
         "units": {identity: list(variants[identity].values()) for identity in sorted(wanted)},
         "coexistence": coexistence,
     }
+    return report
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path)
+    parser.add_argument("--sha256", required=True)
+    parser.add_argument("--receipt", type=Path, required=True)
+    parser.add_argument("--receipt-sha256", required=True)
+    parser.add_argument("--unit-ids", type=int, nargs="+", required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    source = read_history(args.archive, args.sha256)
+    verify_receipt(source, args.receipt, args.receipt_sha256)
+    report = review_identities(source, set(args.unit_ids))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x", encoding="utf-8", newline="\n") as handle:
         json.dump(report, handle, indent=2, ensure_ascii=False, sort_keys=True)
         handle.write("\n")
     for identity, rows in report["units"].items():
         print(json.dumps({
-            "id": identity, "occurrences": len(by_id[identity]),
+            "id": identity, "occurrences": sum(len(row["occurrences"]) for row in rows),
             "variants": [{
                 "identityFields": row["identityFields"],
                 "count": len(row["occurrences"]),
@@ -77,7 +79,9 @@ def main() -> int:
                 } for g in row["example"].get("profileGroups", [])],
             } for row in rows],
         }, ensure_ascii=False, sort_keys=True))
-    print(json.dumps({"coexistenceCount": len(coexistence), "examples": coexistence[:3]}))
+    print(json.dumps({
+        "coexistenceCount": len(report["coexistence"]), "examples": report["coexistence"][:3],
+    }))
     return 0
 
 

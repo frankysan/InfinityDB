@@ -1238,9 +1238,11 @@ in the relevant scenario rules for ITS 18 Double Bind (Antenna Zones of Influenc
 Neutralization (four Antenna-centered Areas), Provisioning (Safe Areas),
 Area of Interest, Data-Harvest (Designated Zones) and Outbreak
 (Stabilization Zones), including the shared ITS 17 versions of
-Provisioning, Area of Interest and Outbreak. Maps with fixed Circular
-Template Areas repeat the size in their visible placement note. Their
-fixed SVG footprints now use the exact physical **6 cm radius**
+Provisioning, Area of Interest and Outbreak. Scenario prose uses `[[template-diameter:circular]]`, displaying the official
+12 cm or 4.7″ label according to the distance preference. Maps with fixed Circular
+Template Areas link to the General Rule and display both official labels.
+The authored geometry uses `radius: "circular-template"` instead of repeating
+numeric radii; the published SVG footprints use the exact physical **6 cm radius**
 (60 / 25.4 inches in the canonical table coordinates), replacing the
 former schematic 2.5-inch radius. Physical sizes use 25.4 mm per inch
 as for tokens; distance labels continue to use Infinity's published

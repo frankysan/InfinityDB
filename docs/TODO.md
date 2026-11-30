@@ -23,10 +23,42 @@ when all contained work shares the same owner.
 Use these links to jump directly to a workstream:
 
 - **Reference and UI:** [Sources](#external-source-clarifications), [Source updates](#source-family-revision-updates), [History](#per-reference-change-history), [Lists](#list-and-session-configuration), [Sharing](#routing-and-long-term-compatibility).
-- **Engineering:** [Backlog policy](README.md#backlog-completion-and-retirement), [Agent coordination](#concurrent-agent-development-safety), [Performance/build](#performance-storage-and-build-tooling), [Army snapshots](../data/README.md#army-snapshot-diff-reports).
+- **Engineering:** [Backlog policy](README.md#backlog-completion-and-retirement), [Agent coordination](#concurrent-agent-development-safety), [Army/symbol updates](../data/README.md#routine-update-preparation), [Performance/build](#performance-storage-and-build-tooling), [Army snapshots](../data/README.md#army-snapshot-diff-reports).
 - **Expansion:** [ITS/scenarios](#its-scenarios-and-game-tools), [Native applications](#native-applications), [Portable tools](#user-owned-tools-and-portable-data).
 
 ## Active development
+
+### Search and Glossary coverage
+
+- [ ] **Data processing + Web backend + Web frontend:** Expand vocabulary
+  coverage using the [search vocabulary audit](search-vocabulary-audit.md).
+  - [x] Project existing Skill types, Troop Types, Trooper Classifications,
+    Fireteam rules and Template concepts through their canonical identities
+    and valid contextual destinations.
+  - [ ] Curate source-backed fundamental N5 Game terms; use aliases or
+    existing definitions where appropriate.
+  - [ ] Add reviewed aliases and prioritize exact alias/name matches ahead
+    of incidental substring matches, preserving deterministic search parity.
+  - [ ] Extend search to publication-aware Scenario destinations and review
+    ITS terminology with appropriate season applicability.
+  - [ ] Review informal and historical candidates separately; publish only
+    supported definitions and aliases with clear provenance.
+  - [ ] Validate affected published search/Glossary results and live
+    suggestions, then retire the bounded audit after transferring lasting
+    contracts to their canonical owners.
+
+- [ ] **Web frontend:** Audit mobile editable controls for unintended focus zoom
+  and keyboard-induced clipping. The shared 16px floor and representative
+  control regression are implemented and pass Chromium. Live-search journeys
+  at desktop and reduced mobile viewport sizes pass Chromium, Firefox, WebKit
+  and Edge (18/18 each). The initial Edge scenario loading timeout did not
+  recur on an unchanged rerun; its underlying cause remains undetermined.
+  The maintainer confirmed the original iOS live-search issue is fixed on
+  2026-11-30; device version and measured viewport scale were not recorded.
+  - [ ] **Optional follow-up (non-blocking for v1.3.1):** Verify iPadOS
+    Safari and Android Chrome/Firefox with the
+    native keyboard, recording viewport scale and visibility before and after
+    focus, selection and navigation; desktop emulation is supplementary only.
 
 ### External source clarifications
 

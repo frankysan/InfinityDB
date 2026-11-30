@@ -4209,7 +4209,8 @@ def test_about_page_is_served_with_active_navigation(app: Callable) -> None:
     assert b"Privacy policy" in body
     assert b"No visitor profiles" in body
     assert b"sessionStorage" in body
-    assert b"localStorage" in body
+    assert b"<code>localStorage</code> solely to remember its manual dismissal expiry" in body
+    assert b"no effect after two hours and is not sent to InfinityDB" in body
     assert b"last for up to one year" in body
     assert b"query/search values from its aggregate metrics" in body
     assert b"A more connected Infinity reference." in body
@@ -8217,7 +8218,9 @@ def test_072_detail_and_catalog_presentation_contract(app: Callable, tmp_path: P
     assert all("rem" in value for value in token_values)
     font_sizes = re.findall(r"(?m)^\s*font-size:\s*([^;]+);", stylesheet)
     assert font_sizes
-    assert all(value.startswith("var(") for value in font_sizes)
+    assert [value for value in font_sizes if not value.startswith("var(")] == [
+        "max(16px, var(--font-size-base))",  # mobile editable controls: prevent focus zoom
+    ]
     font_shorthands = re.findall(r"(?m)^\s*font:\s*([^;]+);", stylesheet)
     assert all(
         value == "inherit" or value.startswith("var(--font-size-") for value in font_shorthands

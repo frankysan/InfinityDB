@@ -14,6 +14,7 @@ from infinity_db.army_history_consolidation import record_at
 from infinity_db.army_history_source import Document, file_digest, read_history, require
 from infinity_db.build_provenance import BUILD_PROVENANCE_KEY, validate_build_record
 from infinity_db.database.repository import Database
+from infinity_db.unit_history_storage import history_input_identity, history_inputs
 from tools.research.build_army_history_database import ARCHIVE_PIN, encode
 
 ROOT = Path("local/data/history")
@@ -106,13 +107,16 @@ def read_only(path: Path) -> sqlite3.Connection:
     return sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
 
 
-def build(history: sqlite3.Connection, army: sqlite3.Connection, archive: Path) -> Document:
+def build(
+    history: sqlite3.Connection, army: sqlite3.Connection, archive: Path,
+    *, archive_sha256: str = ARCHIVE_PIN,
+) -> Document:
     meta = {key: json.loads(value) for key, value in history.execute(
         "SELECT key,body FROM metadata"
     )}
     require(history.execute("PRAGMA user_version").fetchone() == (1,), "History schema differs")
     require(meta["publicationStatus"] == "privateResearchOnly"
-            and meta["archiveSha256"] == ARCHIVE_PIN, "Unexpected history corpus")
+            and meta["archiveSha256"] == archive_sha256, "Unexpected history corpus")
     army_meta = {key: json.loads(value) for key, value in army.execute(
         "SELECT key,value FROM __infinity_metadata"
     )}
@@ -138,7 +142,7 @@ def build(history: sqlite3.Connection, army: sqlite3.Connection, archive: Path) 
     for i in sorted(current.keys() - identities.keys()):
         identities[i] = {"sourceUnitId": i, "logicalUnitId": None, "status": "currentOnly"}
 
-    source = read_history(archive, ARCHIVE_PIN)
+    source = read_history(archive, archive_sha256)
 
     @lru_cache(maxsize=64)
     def historical_document(sha: str) -> Document:
@@ -225,7 +229,7 @@ def build(history: sqlite3.Connection, army: sqlite3.Connection, archive: Path) 
         )
     return {
         "formatVersion": 1, "publicationStatus": "privatePreviewOnly", "edition": "n5",
-        "archiveSha256": ARCHIVE_PIN, "currentSnapshotSha256": snapshot,
+        "archiveSha256": archive_sha256, "currentSnapshotSha256": snapshot,
         "currentBuildSetId": provenance["buildSetId"], "coverage": meta["coverage"],
         # Army-level observation gaps do not establish Unit-level absence or change.
         "ambiguousArmyWindows": [
@@ -252,12 +256,14 @@ def main() -> int:
     output = args.output.resolve()
     require(output.is_relative_to((ROOT / "generated").resolve()), "Use private history directory")
     require(not output.exists(), "Preview already exists")
-    require(file_digest(HISTORY) == args.history_sha256, "History database SHA-256 differs")
+    pins = history_input_identity(ROOT)
+    archive, database = history_inputs(ROOT)
+    require(pins["databaseSha256"] == args.history_sha256, "History database SHA-256 differs")
     army_pin = file_digest(ARMY)
     Database(ARMY).validate()
-    with closing(read_only(HISTORY)) as history, closing(read_only(ARMY)) as army:
-        result = build(history, army, ROOT / "archive/army-history-v1.zip")
-    require(file_digest(HISTORY) == args.history_sha256 and file_digest(ARMY) == army_pin,
+    with closing(read_only(database)) as history, closing(read_only(ARMY)) as army:
+        result = build(history, army, archive, archive_sha256=pins["archiveSha256"])
+    require(history_input_identity(ROOT) == pins and file_digest(ARMY) == army_pin,
             "Input databases changed during preview")
     result["historyDatabaseSha256"] = args.history_sha256
     result["armyDatabaseSha256"] = army_pin

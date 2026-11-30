@@ -38,9 +38,11 @@ def chrome(pooled_chromium_browser: Any) -> Iterator[Any]:
             browser.close()
 
 
-@pytest.mark.parametrize("width", (1440, 768, 390, 320))
-def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
-    page = chrome.new_page(viewport={"width": width, "height": 900})
+@pytest.mark.parametrize(
+    ("width", "has_touch"), ((1440, False), (768, False), (768, True), (390, True), (320, True))
+)
+def test_live_search_navigation(app: Any, chrome: Any, width: int, has_touch: bool) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900}, has_touch=has_touch)
     route_browser_page(page, app, ORIGIN)
     errors: list[str] = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -50,6 +52,9 @@ def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
         if toggle.is_visible():
             toggle.click()
         query = page.locator("#global-search-query")
+        if width <= 700 or has_touch:
+            # iOS Safari auto-zooms focused text inputs below 16 CSS pixels.
+            assert query.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
         panel = page.locator("#global-search-panel")
         options = panel.get_by_role("option")
         query.fill("m")
@@ -98,6 +103,33 @@ def test_live_search_navigation(app: Any, chrome: Any, width: int) -> None:
         page.wait_for_url(lambda url: url.startswith(f"{ORIGIN}/search?s=v1.s."))
         assert page.locator("#search-query").input_value() == "Dragões"
         assert not errors
+    finally:
+        page.close()
+
+
+def test_mobile_editable_control_font_floor(app: Any, chrome: Any) -> None:
+    page = chrome.new_page(viewport={"width": 390, "height": 844}, has_touch=True)
+    route_browser_page(page, app, ORIGIN)
+    try:
+        for path, selector in (
+            ("/search", "#search-query"),
+            ("/glossary", "#glossary-search"),
+            ("/equipment", "#catalog-search"),
+            ("/orders-aros", "#matrix-search"),
+            ("/units", ".unit-multi-toolbar input"),
+            ("/fireteams", "#fireteam-army"),
+        ):
+            page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
+            control = page.locator(selector).first
+            control.wait_for(state="attached")
+            assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
+        page.goto(f"{ORIGIN}/rules", wait_until="domcontentloaded")
+        page.locator(".page-footer-notice .feedback-open").click()
+        for selector in ("#feedback-category", "#feedback-message"):
+            control = page.locator(selector)
+            control.wait_for(state="visible")
+            assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
+        page.locator("#feedback-close").click()
     finally:
         page.close()
 
@@ -159,6 +191,7 @@ def test_live_full_search_results(app: Any, chrome: Any) -> None:
     try:
         page.goto(f"{ORIGIN}/search")
         query = page.locator("#search-query")
+        assert query.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16
         query.fill("Mimetism")
         query.fill("Saturation")
         result = page.locator('#search-list a[href="/rules/saturation"]')
@@ -181,6 +214,69 @@ def test_live_full_search_results(app: Any, chrome: Any) -> None:
         page.close()
 
 
+def test_existing_vocabularies_are_projected(app: Any, chrome: Any) -> None:
+    page = chrome.new_page(viewport={"width": 390, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    try:
+        page.goto(f"{ORIGIN}/glossary")
+        entries = page.evaluate("async () => (await (await fetch('/api/glossary')).json()).items")
+        by_id = {entry["id"]: entry for entry in entries}
+        expected = {
+            "Automatic Skill": "skill-type:automatic",
+            "Deployment Skill": "skill-type:deployment-skill",
+            "Basic Short Skill": "skill-type:basic-short-skill",
+            "Short Skill": "skill-type:short-skill",
+            "Long Skill": "skill-type:long-skill",
+            "ARO Skill": "skill-type:aro",
+            "Light Infantry": "troop-type:li", "MI": "troop-type:mi",
+            "Heavy Infantry": "troop-type:hi", "REM": "troop-type:rem",
+            "TAG": "troop-type:tag", "Warband": "troop-type:wb",
+            "Skirmisher": "troop-type:sk", "Vehicle": "troop-type:vh",
+            "Garrison Troopers": "classification:garrison-troops",
+            "Line Troopers": "classification:line-troops",
+            "Specially Trained Troopers": "classification:spec-trained-troops",
+            "Veteran Troopers": "classification:veteran-troops",
+            "Elite Troopers": "classification:elite-troops",
+            "Headquarters Troopers": "classification:headquarters-troops",
+            "Mechanized Troopers": "classification:mechanized-troops",
+            "Support Troopers": "classification:support-troops",
+            "Mercenary Troopers": "classification:mercenary-troops",
+            "Character": "classification:character",
+            "Circular Template": "template:circular-template",
+            "Large Teardrop Template": "template:large-teardrop-template",
+            "Small Teardrop Template": "template:small-teardrop-template",
+            "Wildcard": "rule:fireteam-general",
+            "Fireteam Bonuses": "rule:fireteam-level-bonuses",
+        }
+        for query, identifier in expected.items():
+            entry = by_id[identifier]
+            results = page.evaluate(
+                """async q => (await (await fetch('/api/search?q='
+                    + encodeURIComponent(q))).json()).items""", query,
+            )
+            assert any(
+                item["href"] == entry.get("related_href", entry["href"])
+                and item["name"] == entry["name"]
+                and item.get("share_state") == entry.get("share_state")
+                for item in results
+            ), query
+            if entry["embedded"]:
+                assert entry["citations"], query
+        assert "12 cm / 4.7″" in by_id["template:circular-template"]["description"]
+        assert "26 cm / 10.2″" in by_id["template:large-teardrop-template"]["description"]
+        assert "21.2 cm / 8.3″" in by_id["template:small-teardrop-template"]["description"]
+        page.locator("#troop-type-li").get_by_role("link", name="View matching Units").click()
+        page.wait_for_url("**/units?s=*")
+        page.locator("#table-container").wait_for(state="visible")
+        assert page.url.startswith(f"{ORIGIN}/units?s=v1.u.")
+        assert page.evaluate("""async () => {
+            const { readShareState } = await import('/static/share-state.js');
+            return readShareState('units').params.get('troop_type');
+        }""") == "li"
+    finally:
+        page.close()
+
+
 def test_expanded_vocabulary_is_searchable_and_linked(app: Any, chrome: Any) -> None:
     page = chrome.new_page(viewport={"width": 390, "height": 900})
     route_browser_page(page, app, ORIGIN)
@@ -197,6 +293,9 @@ def test_expanded_vocabulary_is_searchable_and_linked(app: Any, chrome: Any) -> 
             "WYSIWYG": "term:wysiwyg", "Linkable": "fireteam-term:linkable",
             "Pure Fireteam": "fireteam-term:pure-fireteam",
             "Order monkey": "term:cheerleader",
+            "Duo": "term:duo", "Haris": "term:haris", "Core": "term:core",
+            "Fireteam Leader": "term:fireteam-leader", "Fireteam Level": "term:fireteam-level",
+            "Fireteams Chart": "term:fireteams-chart",
         }
         for query, identity in terms.items():
             entry = by_id[identity]

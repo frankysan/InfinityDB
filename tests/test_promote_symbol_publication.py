@@ -262,3 +262,70 @@ def test_fresh_local_transaction_required(prepared):
     args["transaction"].mkdir(parents=True)
     with pytest.raises(FileExistsError):
         promotion.promote_publication(**args)
+
+
+
+def test_approval_preview_mismatch_refuses_installation(prepared):
+    args, _, _ = prepared
+    before = publication_snapshot(args["root"])
+    with pytest.raises(ValueError, match="alias-expanded preview"):
+        promotion.promote_publication(**args, expected_promoted={})
+    assert publication_snapshot(args["root"]) == before
+
+
+def test_update_resumes_interrupted_symbol_promotion(prepared, monkeypatch):
+    from tools.data import update
+
+    args, _, _ = prepared
+    root, candidate = args["root"], args["candidate"]
+    run = root / "local/work/updates/symbol-fixture"
+    run.mkdir(parents=True)
+    preview_dir = run / "preview"
+    shutil.copytree(candidate / "static", preview_dir)
+    manifest = candidate / "symbol-publication.json"
+    preview = promotion._load(manifest)
+    promotion._aliases(root / promotion.POLICY, preview, preview_dir)
+    preview_path = run / "preview.json"
+    _write(preview_path, preview)
+    review = {
+        "baseline": {"publication": update._pin(root / promotion.MANIFEST)},
+        "symbols": {
+            "publicationChanged": True,
+            "manifest": update._pin(manifest),
+            "evidence": update._pin(candidate / "candidate-evidence.json"),
+            "preview": update._pin(preview_path),
+        },
+    }
+    sources = {"symbolInputs": update._pin(args["inputs"])}
+    move = promotion._move
+
+    def fail_manifest(source, destination):
+        if source == run / "promotion/incoming" / promotion.MANIFEST:
+            raise OSError("simulated process loss")
+        move(source, destination)
+
+    def unavailable(*a):
+        raise OSError("process cannot roll back now")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(promotion, "_move", fail_manifest)
+        patch.setattr(promotion, "recover_publication", unavailable)
+        with pytest.raises(OSError, match="cannot roll back"):
+            update._apply_publication(root, run, review, sources)
+    assert not (root / promotion.MANIFEST).exists()
+    journal = promotion._load(run / "promotion/transaction.json")
+    assert journal["status"] == "applying"
+    update._recover_interrupted_publication(root, run, review)
+    assert (root / promotion.MANIFEST).is_file()
+    assert promotion.sha256_file(root / promotion.MANIFEST) == args["expected_current_sha256"]
+    update._apply_publication(root, run, review, sources)
+    assert promotion._load(root / promotion.MANIFEST) == preview
+    assert list(run.glob("failed-promotion-*/transaction/transaction.json"))
+    after = publication_snapshot(root)
+
+    def unexpected(*a, **kw):
+        pytest.fail("Completed symbol promotion must be reused")
+
+    monkeypatch.setattr(update, "promote_publication", unexpected)
+    update._apply_publication(root, run, review, sources)
+    assert publication_snapshot(root) == after

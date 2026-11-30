@@ -244,3 +244,79 @@ def test_candidate_install_failure_leaves_no_partial_output(tmp_path, monkeypatc
     with pytest.raises(OSError, match="simulated candidate install"):
         candidate.prepare_symbol_publication(handoff, output, font_aliases=aliases)
     assert not output.exists()
+
+
+
+def _selection(root, handoff, aliases):
+    inputs = root / "inputs.json"
+    inputs.parent.mkdir(parents=True, exist_ok=True)
+    _write(inputs, {
+        "format": "InfinityDB symbol publication promotion inputs",
+        "formatVersion": 1,
+        **{key: str(value) for key, value in vars(handoff).items()},
+        "font_aliases": str(aliases),
+    })
+    return inputs
+
+
+def test_prepare_from_producer_input_selection(tmp_path, monkeypatch):
+    handoff, aliases = _inputs(tmp_path, monkeypatch)
+    producer = tmp_path / "producer"
+    inputs = _selection(producer / "local/work/symbols/run-1/handoff", handoff, aliases)
+    assert candidate.load_publication_inputs(inputs) == (handoff, aliases)
+    assert candidate.main([
+        "--inputs", str(inputs), "--output", str(tmp_path / "out"),
+    ]) == 0
+    assert candidate.main([
+        "--producer-root", str(producer), "--producer-run", "run-1",
+        "--output", str(tmp_path / "again"),
+    ]) == 0
+    assert (tmp_path / "out/symbol-publication.json").read_bytes() == (
+        tmp_path / "again/symbol-publication.json"
+    ).read_bytes()
+    with pytest.raises(SystemExit) as error:
+        candidate.main([
+            "--inputs", str(inputs), "--army", str(handoff.army),
+            "--output", str(tmp_path / "invalid"),
+        ])
+    assert error.value.code == 2
+
+
+@pytest.mark.parametrize("run", ["..", "../other", "a/b", r"a\b", ""])
+def test_producer_run_requires_an_explicit_id(tmp_path, run):
+    with pytest.raises(ValueError, match="run ID"):
+        candidate.producer_run_inputs(tmp_path, run)
+
+
+def test_incomplete_selection_is_rejected(tmp_path):
+    inputs = tmp_path / "inputs.json"
+    _write(inputs, {"format": "InfinityDB symbol publication promotion inputs", "formatVersion": 1})
+    with pytest.raises(ValueError, match="Incomplete"):
+        candidate.load_publication_inputs(inputs)
+
+
+@pytest.mark.parametrize("converted", [False, True])
+def test_converter_version_required_only_when_conversion_performed(
+    tmp_path, monkeypatch, converted,
+):
+    handoff, aliases = _inputs(tmp_path, monkeypatch)
+    files = handoff.files()
+    receipt = _load(files["conversion_receipt"])
+    receipt["converterVersion"] = ""
+    receipt["outputAssets"][0]["converted"] = converted
+    totals = {"converter": "fixture", "converter_version": "",
+              "files_found": str(int(converted)), "converted": str(int(converted)),
+              "failed": "0", "skipped_existing": "0", "skipped_duplicates": "0"}
+    _csv(files["conversion_summary"], list(totals), [totals])
+    receipt["reports"]["summary"] = _pin(files["conversion_summary"])
+    _write(files["conversion_receipt"], receipt)
+    if converted:
+        with pytest.raises(ValueError, match="known converter version"):
+            candidate._verify_chain({**files, "font_aliases": aliases})
+    else:
+        compression = _load(files["compression_receipt"])
+        compression["textConversionReceipt"] = _pin(files["conversion_receipt"])
+        _write(files["compression_receipt"], compression)
+        assert candidate.prepare_symbol_publication(
+            handoff, tmp_path / "out", font_aliases=aliases,
+        )["summary"]["publishedAssetCount"] == 2

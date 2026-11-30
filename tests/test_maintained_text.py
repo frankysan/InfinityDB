@@ -39,6 +39,15 @@ def test_maintained_text_batch_preserves_reference_tokens_and_order() -> None:
     assert maintained_text_tokens_batch(db, None, values) == [None] * len(values)
 
 
+def test_circular_template_distance_uses_official_physical_labels() -> None:
+    assert parse_maintained_text("[[template-diameter:circular]]") == [
+        {"type": "distance", "centimeters": 12, "physical_inches": 4.7, "positive_sign": False}
+    ]
+    assert parse_maintained_text("[[distance:12:cm]]") == [
+        {"type": "distance", "centimeters": 12, "positive_sign": False}
+    ]
+
+
 def test_maintained_text_parser_preserves_text_references_distances_and_escapes() -> None:
     tokens = parse_maintained_text(
         r"Use [[skill:jump]] or [[skill:dodge:plural|Dodge Skills]] with "

@@ -16,6 +16,7 @@ from infinity_db.domain_slugs import normalize_domain_slug
 from infinity_db.equipment_catalog import EquipmentCatalog
 from infinity_db.fireteam_reference import GENERAL_FIRETEAM_RULE_ID
 from infinity_db.rules_database import RulesDatabase
+from infinity_db.unit_presentation import troop_type_label
 from infinity_db.weapon_properties import WeaponProperties
 
 
@@ -135,6 +136,114 @@ class GlossaryCatalog:
             })
         return entries
 
+    def fireteam_reference_entries(self) -> list[dict[str, Any]]:
+        """Search destinations for the existing Fireteam reference cards."""
+        return self._record_entries(domain_slug="fireteams")
+
+    def _skill_type_entries(self) -> list[dict[str, Any]]:
+        if self.rules_database is None:
+            return []
+        return [
+            {
+                "id": f"skill-type:{item['id']}",
+                "kind": "skill-type",
+                "domain": "Skill type",
+                "domain_slug": "skills",
+                "name": item["name"],
+                "description": item["descriptions"]["plural"],
+                "aliases": [label for label in item["labels"] if label != item["name"]],
+                "href": f"/glossary#skill-type-{item['id']}",
+                "embedded": True,
+                "citations": item["citations"],
+            }
+            for item in self.rules_database.current_core_skill_types()
+        ]
+
+    def _unit_filter_entries(self) -> list[dict[str, Any]]:
+        """Project actual Army filter identities, with the existing Profile help as context."""
+        if self.rules_database is None:
+            return []
+        help_items = {item["key"]: item for item in self.rules_database.unit_profile_help()}
+        values = self.database.list_unit_filter_values()
+        entries = []
+        for vocabulary, key, param, domain in (
+            ("troop_types", "troop-type", "troop_type", "Troop Type"),
+            ("classifications", "classification", "classification", "Trooper Classification"),
+        ):
+            owner = help_items.get(key)
+            if owner is None:
+                continue
+            for value in values[vocabulary]:
+                source_name = value["name"]
+                if key == "troop-type":
+                    name = troop_type_label(source_name)
+                    aliases = [source_name] if name != source_name else []
+                else:
+                    name = source_name
+                    # The PDF uses Troopers; Army uses Troops. Retain the actual
+                    # filter identity, including the combined classification.
+                    aliases = []
+                    if value["slug"] == "spec-trained-troops":
+                        name = "Specially Trained Troopers"
+                        aliases.extend([source_name, "Specially Trained Troops"])
+                    elif source_name.endswith(" Troops") and " / " not in source_name:
+                        aliases.extend([
+                            source_name.removesuffix(" Troops") + " Troopers",
+                            source_name.removesuffix(" Troops") + " Trooper",
+                        ])
+                entries.append({
+                    "id": f"{key}:{value['slug']}",
+                    "kind": key,
+                    "domain": domain,
+                    "domain_slug": "units",
+                    "name": name,
+                    "description": owner["summary"],
+                    "aliases": aliases,
+                    "href": f"/glossary#{key}-{value['slug']}",
+                    "related_href": "/units",
+                    "share_state": {"schema": "units", "values": {param: value["slug"]}},
+                    "embedded": True,
+                    "citations": owner["citations"],
+                })
+        return entries
+
+    def _template_entries(self) -> list[dict[str, Any]]:
+        if self.rules_database is None:
+            return []
+        record = self.rules_database.composed_record("rule:template-weapons-and-equipment")
+        if record is None:
+            return []
+        entries = []
+        for template in record["facts"].get("templateDimensions", []):
+            name = template["name"]
+            slug = normalize_domain_slug(name)
+            description = (
+                f"Official physical {template['dimension']}: "
+                f"{template['millimeters'] / 10:g} cm / {template['inches']:g}″. "
+                "See [[rule:template-weapons-and-equipment|Template Weapons and Equipment]]."
+            )
+            entries.append({
+                "id": f"template:{slug}",
+                "kind": "template",
+                "domain": "Template",
+                "domain_slug": "rules",
+                "name": name,
+                "description": description,
+                "aliases": ["Teardrop Template"] if "Teardrop" in name else [],
+                "href": f"/glossary#template-{slug}",
+                "related_href": "/rules/template-weapons-and-equipment",
+                "embedded": True,
+                "citations": record["citations"],
+            })
+        return entries
+
+    def _projected_vocabulary_entries(self) -> list[dict[str, Any]]:
+        return [
+            *self._skill_type_entries(),
+            *self._unit_filter_entries(),
+            *self._template_entries(),
+        ]
+
     def _profile_help_entries(self) -> list[dict[str, Any]]:
         if self.rules_database is None:
             return []
@@ -241,6 +350,7 @@ class GlossaryCatalog:
                     *self._record_entries(),
                     *self._profile_help_entries(),
                     *self._fireteam_terminology_entries(),
+                    *self._projected_vocabulary_entries(),
                     *self._label_entries(),
                     *self._weapon_property_entries(),
                 ],
@@ -259,6 +369,8 @@ class GlossaryCatalog:
             entry = dict(item, aliases=list(item["aliases"]))
             if "citations" in item:
                 entry["citations"] = deepcopy(item["citations"])
+            if "share_state" in item:
+                entry["share_state"] = deepcopy(item["share_state"])
             entries.append(entry)
         return entries
 
@@ -282,6 +394,7 @@ class GlossaryCatalog:
                     *self._record_entries(embedded_only=True),
                     *self._profile_help_entries(),
                     *self._fireteam_terminology_entries(),
+                    *self._projected_vocabulary_entries(),
                     *self._weapon_property_entries(),
                 ],
                 key=lambda item: (

@@ -22,26 +22,30 @@ export function normalizeMultiSelection(value, items) {
 
 export function createUnitMultiSelect(select, label, onChange) {
   const originalLabel = select.parentElement.querySelector(`label[for="${select.id}"]`);
-  const modeSwitch = document.createElement("input");
+  const modeSwitch = document.createElement("button");
+  const modes = ["and", "or", "not"];
+  let mode = "and";
+  function setMode(next) {
+    mode = modes.includes(next) ? next : "and";
+    modeSwitch.textContent = mode.toUpperCase();
+    modeSwitch.setAttribute("aria-label", `${label}: ${mode.toUpperCase()}. Activate to cycle AND, OR, NOT.`);
+    modeSwitch.title = { and: "Match all selected values", or: "Match any selected value", not: "Exclude any selected value" }[mode];
+  }
   if (originalLabel) {
     const caption = document.createElement("span");
     caption.className = "unit-multi-label";
     caption.textContent = originalLabel.textContent;
     const header = document.createElement("div");
     header.className = "unit-multi-header";
-    const modeLabel = document.createElement("label");
-    modeLabel.className = "unit-multi-mode";
-    modeSwitch.type = "checkbox";
-    modeSwitch.setAttribute("role", "switch");
-    modeSwitch.setAttribute("aria-label", `Match any selected ${label} instead of all`);
-    modeLabel.append(
-      document.createTextNode("AND"),
-      modeSwitch,
-      document.createTextNode("OR"),
-    );
-    header.append(caption, modeLabel);
+    modeSwitch.className = "unit-multi-mode";
+    modeSwitch.type = "button";
+    setMode(mode);
+    header.append(caption, modeSwitch);
     originalLabel.replaceWith(header);
-    modeSwitch.addEventListener("change", onChange);
+    modeSwitch.addEventListener("click", () => {
+      setMode(modes[(modes.indexOf(mode) + 1) % modes.length]);
+      onChange();
+    });
   }
   select.hidden = true;
   select.style.display = "none";
@@ -183,8 +187,8 @@ export function createUnitMultiSelect(select, label, onChange) {
   renderSelection();
   return {
     value,
-    mode: () => modeSwitch.checked ? "or" : "and",
-    setMode(mode) { modeSwitch.checked = mode === "or"; },
+    mode: () => mode,
+    setMode,
     setBaselineCounts(counts) {
       baselineCounts = counts;
       updateVisibility();

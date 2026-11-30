@@ -229,6 +229,9 @@ def _relationship_cohort(database_path: Path) -> tuple[str, ...]:
         "SELECT lu.slug FROM option_peripherals AS x "
         "JOIN logical_unit_sources AS s ON s.source_unit_id = x.unit_id "
         "JOIN logical_units AS lu ON lu.id = s.logical_unit_id",
+        "SELECT lu.slug FROM application_peripheral_controller_access AS x "
+        "JOIN logical_unit_sources AS s ON s.source_unit_id = x.unit_id "
+        "JOIN logical_units AS lu ON lu.id = s.logical_unit_id",
     )
     selected: list[str] = []
     with sqlite3.connect(database_path) as db:
@@ -367,7 +370,8 @@ def test_reinforcement_parentage_is_developer_mode_only() -> None:
 def test_source_backed_relationship_cohort_is_distinct() -> None:
     root = Path(__file__).resolve().parents[1]
     cohort = _relationship_cohort(root / "data/generated/army.db")
-    assert len(cohort) == len(set(cohort)) == 4
+    # Three Include paths, one Peripheral path, and one Controller-access path.
+    assert len(cohort) == len(set(cohort)) == 5
 
 
 @pytest.mark.usefixtures("chromium_test_slot")
@@ -427,13 +431,12 @@ def test_live_chromium_contextual_relationship_cohort() -> None:
             }
         assert peripheral_counts["option_peripherals"] == 818
         assert peripheral_counts["application_peripheral_source_labels"] > 0
-        assert peripheral_counts["application_peripheral_sources"] == 0
-        assert peripheral_counts["application_peripheral_entities"] == 0
+        assert peripheral_counts["application_peripheral_sources"] == 279
+        assert peripheral_counts["application_peripheral_entities"] == 56
         assert totals["peripherals"] > 0, (slugs, totals, peripheral_counts)
-        # The source-only publication must not fabricate reviewed Peripheral
-        # identities or Controller-access relationships.
-        assert peripheral_counts["application_peripheral_controller_access"] == 0
-        assert totals["controllerTargets"] == 0
+        # The renewed snapshot-specific review must publish real Controller targets.
+        assert peripheral_counts["application_peripheral_controller_access"] == 4
+        assert totals["controllerTargets"] > 0, (slugs, totals)
     finally:
         server.shutdown()
         server.server_close()

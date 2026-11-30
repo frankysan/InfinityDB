@@ -2093,6 +2093,45 @@ class RulesDatabase:
             self._attach_current_army_links(connection, records)
             return records
 
+    def current_core_skill_types(self) -> list[dict[str, Any]]:
+        """Return the current Core declaration vocabulary, not annex-local variants."""
+        with self._connect() as connection:
+            rows = connection.execute(
+                "SELECT t.* FROM skill_types AS t "
+                "JOIN collections AS c ON c.id = t.collection_id "
+                "WHERE c.status = 'current' AND c.domain = 'core-rules' "
+                "ORDER BY t.collection_id, t.id"
+            ).fetchall()
+            citations: dict[str, list[dict[str, Any]]] = {}
+            for source in connection.execute(
+                "SELECT v.collection_id, v.source_id, s.title AS source_title, "
+                "s.version AS source_version, s.url AS source_url, v.page, v.member, v.heading "
+                "FROM vocabulary_sources AS v JOIN collections AS c ON c.id = v.collection_id "
+                "JOIN sources AS s ON s.collection_id = v.collection_id AND s.id = v.source_id "
+                "WHERE c.status = 'current' AND c.domain = 'core-rules' "
+                "AND v.vocabulary = 'skillTypes' "
+                "ORDER BY v.collection_id, v.position"
+            ):
+                citation = dict(source)
+                collection_id = citation.pop("collection_id")
+                citations.setdefault(collection_id, []).append(citation)
+            entries: dict[str, dict[str, Any]] = {}
+            for row in rows:
+                item = {
+                    "id": row["id"], "name": row["name"],
+                    "labels": _decode_json(row["labels_json"], []),
+                    "descriptions": _decode_json(row["descriptions_json"], {}),
+                }
+                existing = entries.get(row["id"])
+                if existing is not None and any(
+                    existing[key] != value for key, value in item.items()
+                ):
+                    raise ValueError(f"Conflicting current Skill type {row['id']!r}")
+                if existing is None:
+                    entries[row["id"]] = {**item, "citations": []}
+                entries[row["id"]]["citations"].extend(citations.get(row["collection_id"], []))
+            return list(entries.values())
+
     def current_labels(self) -> list[dict[str, Any]]:
         """Return labels from current rules collections with provenance."""
         with self._connect() as connection:

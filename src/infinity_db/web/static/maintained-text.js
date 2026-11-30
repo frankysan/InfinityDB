@@ -1,4 +1,5 @@
 import { formatDistanceExtra } from "./distance.js";
+import { distanceUnit } from "./preferences.js";
 
 let tooltipSequence = 0;
 let activeReference = null;
@@ -166,6 +167,12 @@ function referenceHref(token) {
 function updateDistanceNode(node) {
   const centimeters = node.dataset.distanceCentimeters;
   if (centimeters == null) return;
+  if (node.dataset.physicalInches != null) {
+    node.textContent = distanceUnit() === "in"
+      ? `${node.dataset.physicalInches}"`
+      : `${centimeters} cm`;
+    return;
+  }
   node.textContent = formatDistanceExtra(centimeters, {
     showPositiveSign: false,
     forcePositiveSign: node.dataset.positiveSign === "true",
@@ -177,6 +184,7 @@ function distanceNode(token) {
   node.className = "maintained-distance";
   node.dataset.distanceCentimeters = String(token.centimeters);
   node.dataset.positiveSign = String(Boolean(token.positive_sign));
+  if (token.physical_inches != null) node.dataset.physicalInches = String(token.physical_inches);
   updateDistanceNode(node);
   return node;
 }

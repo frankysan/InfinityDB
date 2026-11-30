@@ -190,7 +190,10 @@ class SearchCatalog:
                     domain, display_item, f"/{route}/{quote(str(identifier), safe='')}"
                 ), terms
 
-        for item in self.glossary_catalog.embedded_entries():
+        for item in (
+            *self.glossary_catalog.embedded_entries(),
+            *self.glossary_catalog.fireteam_reference_entries(),
+        ):
             labels = [item["name"], *item.get("aliases", [])]
             terms = normalized_terms(*labels)
             if not matches(terms):
@@ -198,7 +201,8 @@ class SearchCatalog:
             yield {
                 "domain": item["domain"],
                 "name": item["name"],
-                "href": item["href"],
+                "href": item.get("related_href", item["href"]),
+                **({"share_state": item["share_state"]} if "share_state" in item else {}),
             }, terms
 
         for army in self.database.list_fireteam_armies():

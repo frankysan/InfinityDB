@@ -417,9 +417,10 @@ General Rule rather than embedding a separate Skill list in UI code.
 ### Unit Explorer categorical filter controls
 
 Provide the six categorical filters as consistent searchable multi-select
-disclosures with independent, always-operable AND/OR switches, clear selected
-chips and accessible **prospective matching-Unit** counts. Keep AND/OR labels
-adjacent to each switch; fresh views default to AND. A separate global scope
+disclosures with independent, always-operable AND/OR/NOT toggles, clear selected
+chips and accessible **prospective matching-Unit** counts. Each toggle displays
+its current operator and cycles AND → OR → NOT → AND; fresh views default to AND.
+A separate global scope
 selector offers **Same profile** (fresh default), **Same loadout** and
 **Anywhere in Unit** in narrow-to-broad order. Explain that Included models
 can contribute only through source-backed links, that profile alternatives
@@ -499,15 +500,17 @@ highlight the summary on hover/focus and use a normal cursor on its expanded con
 
 The accuracy and independence notice is a **floating, viewport-bottom
 section** in the shared page shell, rather than an ordinary footer row.
-It starts **expanded** in each new browsing session, reiterating InfinityDB's
+It starts **expanded** unless a manual dismissal is still active, reiterating InfinityDB's
 non-commercial, non-affiliated status and potential inaccuracies, and links to
 the existing About/attribution page. Native `details`/`summary` permits
 keyboard/touch collapse to a **44px icon-only control** that remains reachable
 at the bottom corner. The open panel is viewport-bounded, adapts to narrow
 widths, and leaves scroll clearance at the end of the document. A collapse
-choice persists only in the current tab's session storage, including soft
-navigation and reload; it is not a cookie, permanent dismissal, or consent
-control. When session storage is disabled, the native disclosure still works.
+choice persists for two hours from manual collapse in browser-local storage,
+including soft navigation, reload and new tabs/windows in the same browser profile.
+It returns to expanded at expiry without renewing the dismissal on navigation.
+Manual reopening cancels the dismissal. It is not a cookie, permanent dismissal,
+or consent control. Without storage, the native disclosure still works in the current page.
 Keep visible focus and accessible expanded/collapsed state, avoid obscuring
 mobile navigation or other fixed controls. Both the ordinary footer and the
 expanded notice offer the same error-reporting dialog with an optional page
@@ -560,6 +563,15 @@ options become inaccessible on short touch screens. Do not hide desktop
 navigation destinations in new disclosures simply to reduce empty space.
 
 Breakpoints should correspond to layout failure or content need rather than arbitrary device categories.
+
+On narrow layouts and devices with a coarse pointer, text-entry inputs,
+selects and textareas must use at least 16 CSS pixels for text, respecting
+larger user font preferences and excluding switches and sliders,
+to reduce unintended mobile focus zoom. WebKit on iOS is the observed case;
+[Gecko](https://bugzilla.mozilla.org/show_bug.cgi?id=1738696) and
+[Blink](https://chromium.googlesource.com/chromium/src/+/372f342fd9876263d0e04d5376a4b0c578e579f5/third_party/blink/renderer/core/exported/web_view_impl.cc)
+also implement conditional focus zoom. The 16px floor is not a universal
+guarantee against their different heuristics. Preserve native user-controlled viewport zoom.
 
 ### Treat accessibility as part of the component contract
 

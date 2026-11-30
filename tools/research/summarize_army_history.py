@@ -21,6 +21,7 @@ from infinity_db.army_history_pilot import (
 )
 from infinity_db.army_history_references import CATALOGS, resolve_references
 from infinity_db.army_history_source import Document, digest, file_digest, read_history, require
+from infinity_db.unit_history_storage import history_input_identity, history_inputs
 from tools.research.build_army_history_database import ARCHIVE_PIN, encode
 from tools.research.project_army_history import ARMY, HISTORY, ROOT, read_only
 from tools.research.render_army_history import FIELDS
@@ -778,11 +779,14 @@ def relationship_payload(
     }, "changedRelationship"
 
 
-def build(preview: Document, archive: Path, *, history_path: Path = HISTORY) -> Document:
+def build(
+    preview: Document, archive: Path, *, history_path: Path = HISTORY,
+    archive_sha256: str = ARCHIVE_PIN,
+) -> Document:
     require(preview["publicationStatus"] == "privatePreviewOnly"
-            and preview["archiveSha256"] == ARCHIVE_PIN and preview["edition"] == "n5",
+            and preview["archiveSha256"] == archive_sha256 and preview["edition"] == "n5",
             "Unexpected private preview")
-    source = read_history(archive, ARCHIVE_PIN)
+    source = read_history(archive, archive_sha256)
 
     @lru_cache(maxsize=48)
     def data(sha: str) -> Document:
@@ -1151,7 +1155,7 @@ def build(preview: Document, archive: Path, *, history_path: Path = HISTORY) -> 
     counts["multiArmySummaries"] = sum(len(e["evidence"]) > 1 for e in events.values())
     return {
         "formatVersion": 7, "publicationStatus": "privateResearchOnly", "edition": "n5",
-        "archiveSha256": ARCHIVE_PIN, "armyDatabaseSha256": preview["armyDatabaseSha256"],
+        "archiveSha256": archive_sha256, "armyDatabaseSha256": preview["armyDatabaseSha256"],
         "historyDatabaseSha256": preview["historyDatabaseSha256"],
         "counts": dict(counts), "summaries": list(events.values()), "outcomes": outcomes,
         "outsidePilotScope": outside_scope,
@@ -1177,10 +1181,12 @@ def main() -> int:
     raw = args.preview.read_bytes()
     require(digest(raw) == args.preview_sha256, "Preview hash differs")
     preview = json.loads(raw)
-    require(file_digest(HISTORY) == preview["historyDatabaseSha256"], "History database differs")
+    pins = history_input_identity(ROOT)
+    archive, database = history_inputs(ROOT)
+    require(pins["databaseSha256"] == preview["historyDatabaseSha256"], "History database differs")
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database differs")
-    result = build(preview, ROOT / "archive/army-history-v1.zip")
-    require(file_digest(HISTORY) == preview["historyDatabaseSha256"], "History database changed")
+    result = build(preview, archive, history_path=database, archive_sha256=pins["archiveSha256"])
+    require(history_input_identity(ROOT) == pins, "History selection changed")
     require(file_digest(ARMY) == preview["armyDatabaseSha256"], "Army database changed")
     result["previewSha256"] = args.preview_sha256
     with args.output.open("x", encoding="utf-8", newline="\n") as handle:

@@ -136,7 +136,7 @@ export function getScenario(scenarioId, armyPoints, signal, { collection = "", r
   return getJson(`/api/scenarios/${encodeURIComponent(scenarioId)}?${params}`, signal);
 }
 
-export function getUnits({ armyId, declaredFactionId, search, skillId, specialist, equipmentId, weaponId, troopType, classification, characteristic, andFilters, matchingScope, ava, avaMin, avaMax, points, pointsMin, pointsMax, swc, swcMin, swcMax, limit, offset, mercs, specops, teamops, reinforcement, descending, extended }, signal) {
+export function getUnits({ armyId, declaredFactionId, search, skillId, specialist, equipmentId, weaponId, troopType, classification, characteristic, andFilters, notFilters, matchingScope, ava, avaMin, avaMax, points, pointsMin, pointsMax, swc, swcMin, swcMax, limit, offset, mercs, specops, teamops, reinforcement, descending, extended }, signal) {
   const params = new URLSearchParams({
     limit: String(limit), offset: String(offset), counts: matchingScope ? "prospective" : "1",
   });
@@ -151,6 +151,7 @@ export function getUnits({ armyId, declaredFactionId, search, skillId, specialis
   if (classification) params.set("classification", classification);
   if (characteristic) params.set("characteristic", characteristic);
   if (andFilters) params.set("and_filters", andFilters);
+  if (notFilters) params.set("not_filters", notFilters);
   if (matchingScope) params.set("matching_scope", matchingScope);
   if (ava) params.set("ava", ava);
   if (avaMin) params.set("ava_min", avaMin);

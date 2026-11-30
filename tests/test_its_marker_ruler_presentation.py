@@ -63,7 +63,7 @@ def test_all_circular_template_missions_state_12_cm_diameter(
         if any("Circular Template" in paragraph for paragraph in paragraphs):
             found.add(record["id"])
             assert any(
-                "[[distance:12:cm]] diameter" in paragraph for paragraph in paragraphs
+                "[[template-diameter:circular]] diameter" in paragraph for paragraph in paragraphs
             ), record["id"]
 
         for configuration in record["facts"]["configurations"]:
@@ -75,7 +75,7 @@ def test_all_circular_template_missions_state_12_cm_diameter(
                 assert record["id"] in CIRCULAR_TEMPLATE_MISSIONS[source]
                 assert all(element["style"] == "influence" for element in circles)
                 assert all(
-                    element["radius"] == pytest.approx(CIRCULAR_TEMPLATE_RADIUS_INCHES)
+                    element["radius"] == "circular-template"
                     for element in circles
                 ), record["id"]
                 fixed_circles += len(circles)
@@ -459,11 +459,11 @@ def test_neutralization_ruler_labels_clear_antenna_areas(
 
         # Both the line and its label are above the drawn template area.
         assert float(ruler_line.get("y1", "nan")) == deployment_depth - 3.0
-        assert float(ruler_line.get("y2", "nan")) < area["y"] - area["radius"]
-        assert float(ruler_label.get("y", "nan")) < area["y"] - area["radius"]
+        assert float(ruler_line.get("y2", "nan")) < area["y"] - CIRCULAR_TEMPLATE_RADIUS_INCHES
+        assert float(ruler_label.get("y", "nan")) < area["y"] - CIRCULAR_TEMPLATE_RADIUS_INCHES
         # The vertical deployment guide also clears the left template area.
         assert float(depth_line.get("x1", "nan")) == 0.8
-        assert float(depth_line.get("x1", "nan")) < left_area["x"] - left_area["radius"]
+        assert float(depth_line.get("x1", "nan")) < left_area["x"] - CIRCULAR_TEMPLATE_RADIUS_INCHES
         assert ruler_group.get("data-distance-inches") == "4"
         expected_ruler = "4″" if distance_unit == "in" else "10 cm"
         expected_depth = (
@@ -511,7 +511,7 @@ def test_double_bind_exclusion_label_stays_visible(
             nearest_y = max(bbox[1], min(circle["y"], bbox[3]))
             separation = ((nearest_x - circle["x"]) ** 2
                           + (nearest_y - circle["y"]) ** 2) ** 0.5
-            assert separation > circle["radius"], (configuration["id"], circle["id"])
+            assert separation > CIRCULAR_TEMPLATE_RADIUS_INCHES, (configuration["id"], circle["id"])
 
 
 @pytest.mark.parametrize("source", [ITS18, ITS17_SHARED], ids=["its-18", "its-17"])

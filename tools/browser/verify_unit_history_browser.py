@@ -87,12 +87,28 @@ def main() -> int:
                         )
                         assert page.locator(".unit-history[open]").count() == 0
                         inspected = 0
+                        assert page.locator(".unit-history-date").count() == 0
                         for context, selector in (
                             ("general", ".general-profile .unit-history"),
                             ("army", ".army-profile .unit-history"),
                             ("other", ".unit-history > section > .unit-history"),
                         ):
-                            histories = page.locator(f"{selector}:has(.unit-history-date)")
+                            if context == "other":
+                                outer = page.locator(
+                                    ".unit-history:not(.unit-history--empty)"
+                                ).filter(
+                                    has=page.locator(
+                                        ":scope > summary",
+                                        has_text="Other historical contexts",
+                                    ),
+                                )
+                                if not outer.count():
+                                    continue
+                                outer.locator(":scope > summary").click()
+                                outer.locator("section > .unit-history").first.wait_for(
+                                    state="attached",
+                                )
+                            histories = page.locator(f"{selector}:not(.unit-history--empty)")
                             if not histories.count():
                                 continue
                             history = histories.first
@@ -104,7 +120,7 @@ def main() -> int:
                             summary = history.locator(":scope > summary")
                             summary.focus()
                             summary.press("Enter")
-                            assert history.locator(".unit-history-change").first.is_visible()
+                            history.locator(".unit-history-change").first.wait_for(state="visible")
                             assert history.locator(".unit-history-note").last.is_visible()
                             assert page.evaluate(
                                 "document.documentElement.scrollWidth <= innerWidth + 1"

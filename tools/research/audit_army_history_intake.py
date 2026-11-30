@@ -18,7 +18,7 @@ from infinity_army_data.source_version import army_source_version_date
 from infinity_db.army_history_source import digest, document, read_history, require, verify_receipt
 from infinity_db.army_snapshot_source import resolve_army_snapshot
 from infinity_db.snapshot_provenance import load_snapshot_manifest
-from tools.research.build_army_history_database import ARCHIVE_PIN, RECEIPT_PIN
+from infinity_db.unit_history_storage import history_inputs, history_selection
 
 
 def main() -> int:
@@ -26,8 +26,10 @@ def main() -> int:
     parser.add_argument("archives", nargs="+", type=Path)
     args = parser.parse_args()
     root = Path("local/data")
-    source = read_history(root / "history/archive/army-history-v1.zip", ARCHIVE_PIN)
-    verify_receipt(source, root / "history/archive/army-history-v1.acceptance.json", RECEIPT_PIN)
+    selection = history_selection(root / "history")
+    archive, _ = history_inputs(root / "history", selection)
+    source = read_history(archive, selection["archiveSha256"])
+    verify_receipt(source, archive.with_suffix(".acceptance.json"), selection["receiptSha256"])
     by_day: dict[tuple[str, int, str], set[str]] = defaultdict(set)
     for edition, army, day, sha in source.groups:
         by_day[edition, army, day].add(sha)
