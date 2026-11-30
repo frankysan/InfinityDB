@@ -1218,9 +1218,92 @@
         "semantic:rule:hacking-area",
         "semantic:rule:zone-of-control"
       ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:assisted-fire",
+        "semantic:hacking-program:enhanced-reaction"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:enhanced-reaction",
+        "semantic:hacking-program:fairy-dust"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:carbonite",
+        "semantic:hacking-program:total-control"
+      ]
+    },
+    {
+      "facet": "hacking",
+      "endpoints": [
+        "semantic:hacking-program:zero-pain",
+        "semantic:skill:reset"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:hacking-program:assisted-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c69b823d81685d6f36f58b39fd578d9735e9ca0ae62c744726c91595affcf14f",
+      "reason": "Reviewed N5.3 file pages 55, 59–60 and 100. Compare Enhanced Reaction as a competing individual REM Supportware benefit. Grants Marksmanship, not a general BS bonus or direct Saving Roll effect; no-Roll Long Skill, same Army List REM inside Hacking Area at activation, then table-wide sustained coverage. Preserve exclusivity and replacement cancellation; the inherent Marksmanship effect is already defined separately."
+    },
+    "semantic:hacking-program:carbonite": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8de40bfb987aa60be48f579c7d57e630445d1c3c6aacd53b703e3b3c3dedbd42",
+      "reason": "Reviewed N5.3 file pages 55, 59–61 and prior Immobilized-B review. Retain Oblivion and Trinity; add Total Control. Preserve Hackable enemy or enemy Hacker eligibility, Short Skill/ARO, active B2, DA PS7 against BTS, two Saving Rolls per hit plus one on Critical, failed Save causes IMM-B rather than a Wound. Spotlight's broader target scope is represented through Oblivion. Do not equate control States or override enemy Repeater restrictions."
+    },
+    "semantic:hacking-program:controlled-jump": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "41cbc061b1aebcab385dc5db578d1596dd10b34026c125afd010ed6c79c0c101",
+      "reason": "Reviewed N5.3 file pages 55 and 59 and FAQ v0.1 file page 1, plus prior Combat Jump review. Retain rejection of Combat Jump pair: this Supportware modifies entry rather than providing entry. Distinct from other EVO Programs by immediate declaration effect, optional ARO to Combat Jump anywhere, allied +3/enemy -3 PH, opposing instances cancel, one active instance per player and non-Hackable Troopers included. Speedballs are excluded; independent scenario MODs are not canceled. Retain shared sustaining Hacker cancellation."
+    },
+    "semantic:hacking-program:fairy-dust": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f2d095d4f356f5a98c2d6a9e497af6e0ec3de46bf7ca6703943dd4b105ced8be",
+      "reason": "Reviewed N5.3 file pages 55 and 60. Retain Firewall and add Enhanced Reaction comparison. No-Roll Long Skill choosing HI, REM, TAG or VH in the same Army List, table-wide Firewall (-3) for that type; no stacking of Firewalls. Replacement Supportware on one beneficiary cancels the entire Program, not just that recipient; sustaining Hacker Isolation/Null also cancels it. Assisted Fire shares the individual REM support scope with Enhanced Reaction."
+    },
+    "semantic:hacking-program:oblivion": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f2ceda092353695dc22d970b91477f6338095ab089bad2ad13edcacd131cd7a7",
+      "reason": "Reviewed N5.3 file pages 55, 59–61 and prior Isolated State review. Retain Carbonite and Spotlight comparisons. Short Skill/ARO, enemy Hackable Trooper or enemy Hacker, active B2, AP PS4 halved BTS, one Save per hit plus one on Critical, failed Save causes Isolation. Preserve enemy Repeater restrictions and State-specific consequences; no generic Wounds or Immobilized-B effect."
+    },
+    "semantic:hacking-program:spotlight": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7ef4928907b0db4ef65182612c20f62c54bd0fdd699df17a669255176f492f9b",
+      "reason": "Reviewed N5.3 file pages 55 and 60, and prior Forward Observer comparison and Targeted State evidence. Retain Oblivion and Forward Observer. Short Skill/ARO, active B2, AP PS5 halved BTS, failed Save causes Targeted; no Hackable requirement but Model-form and enemy Repeater restrictions remain. Critical adds one Save. Distinguish the non-lethal WIP BS Attack and successful-hit resolution of Forward Observer."
+    },
+    "semantic:hacking-program:total-control": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c5a8ff5ebacd428210286a678beafe6c7e06991579748623252921b3780f3d5d",
+      "reason": "Reviewed N5.3 file pages 55, 59 and 61, with prior Possessed State review. Compare Carbonite's shared DA resolution with different control outcomes. Short Skill/ARO, B1 in either Turn, enemy TAG or TAG already Possessed, DA PS4 BTS, two Saves per hit plus one on Critical. Failed Save imposes Possessed or cancels existing Possessed and restores Normal State. Preserve eligibility and distinguish possession from Isolation, Immobilization or permanent damage."
+    },
+    "semantic:hacking-program:trinity": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d70a3b20d88dbbdf70da4c38aaadbc1b04e92bfd988d92c89bf17a04b98f6a2e",
+      "reason": "Reviewed N5.3 file pages 55, 59 and 61. Retain Carbonite comparison: Short Skill/ARO, enemy Hacker only, active B3, +3 WIP, one BTS Save at PS6 per hit plus one on Critical, Wound per failed Save rather than a non-lethal State. Zero Pain is a defensive declaration, not an alternative damaging Program. Retain profile-specific Upgrades and enemy Repeater Firewall restrictions."
+    },
+    "semantic:hacking-program:white-noise": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d6327b51f05d0fc3ca81e74afee87703d2f1757e1123e07585874f92f5a2209a",
+      "reason": "Reviewed N5.3 file page 61 and retained prior Smoke comparison. Active Turn Short Skill, successful Normal WIP Roll, Circular Template wholly inside Hacking Area at Conclusion, infinite height, removed at start of States Phase. Selectively blocks Multispectral Visor and Marksmanship LoF, not general Zero Visibility. NFB applies to the creating Hacker until removal; Cybermask is personal Marker entry, not an alternative zone. Preserve separate visibility-zone comparison."
+    },
+    "semantic:hacking-program:zero-pain": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4606d456ca8126a07d7f62764925e35d6161f932b603644eef2bca7d39f1237e",
+      "reason": "Reviewed N5.3 file pages 61 and 85. Compare Reset as another defensive WIP declaration: two WIP Rolls in either Turn, opponent Comms Attack -3 WIP, winning either Roll prevents the opposed Attack's effects and Saving Rolls. No additional ARO eligibility, Guided defense or State cancellation inferred. Distinguish Firewall's passive MODs and Saving Roll protection from an opposing declaration."
+    },
+    "semantic:skill:reset": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2dab3f8050d32c06b326aa2104209a07d7b4a81be3295c036dd7740b6565fa9d",
+      "reason": "Reviewed N5.3 file pages 61 and 85 and prior State recovery evidence. Compare Zero Pain as a defensive Comms Attack declaration; Reset is a Common Skill with ordinary Active Turn/ARO eligibility, WIP Face to Face against Comms Attacks and Guided BS Attacks, Normal WIP if not opposed, and Targeted/IMM-B cancellation on success subject to State MODs. Dodge handles other attacks, not Comms or Guided. Preserve separate State-specific cancellation requirements and do not infer general ARO eligibility."
+    },
     "semantic:equipment:hacking-device": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "40d78699920583345c3960f1011ccd054db4cbfc154455a0a9e1a6ae81f9f7c3",
@@ -1293,8 +1376,8 @@
     },
     "semantic:hacking-program:enhanced-reaction": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "01a659dea5a008cae85a82c635e1fa8c7fc785b1a650f94a1dd7eb49a13cfbd9",
-      "reason": "Reviewed N5.3 file pages 55, 60 and 116. Retain Total Reaction comparison: Long Skill without Roll, initial allied REM in same Army List and Hacking Area, fixed B2 in ARO rather than native weapon Burst or +2B, table-wide sustained coverage after activation. Preserve one sustained Supportware per Hacker and one benefit per recipient, replacement and sustaining Hacker Isolation/Null cancellation. Fairy Dust and Controlled Jump belong to the separate Supportware neighborhood; review any additional useful comparisons there. Do not infer combined Burst precedence with Total Reaction, Neurocinetics or Suppressive Fire."
+      "fingerprint": "62fc9ad54a4ec53fb5f31c6e6d744a475afd44891a5f9b759b546a4422572a2c",
+      "reason": "Reviewed N5.3 file pages 55, 60 and 116. Retain Total Reaction comparison: Long Skill without Roll, initial allied REM in same Army List and Hacking Area, fixed B2 in ARO rather than native weapon Burst or +2B, table-wide sustained coverage after activation. Preserve one sustained Supportware per Hacker and one benefit per recipient, replacement and sustaining Hacker Isolation/Null cancellation. Fairy Dust and Controlled Jump belong to the separate Supportware neighborhood; review any additional useful comparisons there. Do not infer combined Burst precedence with Total Reaction, Neurocinetics or Suppressive Fire. Added Assisted Fire and Fairy Dust comparisons against pages 55 and 59–60: competing individual REM accuracy/Burst bonuses and whole-type defense, with explicit replacement cancellation."
     },
     "semantic:skill:suppressive-fire": {
       "status": "reviewed-with-comparisons",
@@ -5388,6 +5471,76 @@
             57
           ],
           "section": "Zone of Control, Hacking Area and Repeaters"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:assisted-fire|semantic:hacking-program:enhanced-reaction": {
+      "status": "accepted",
+      "fingerprint": "cadc3a199217b0b52d53b01750f6d04c509fe983668dad0dc49962d8b10bd233",
+      "reason": "Compare competing sustained REM combat bonuses; neither is a generic Burst MOD.",
+      "description": "Both are no-Roll Supportware Long Skills activated on a REM from the Hacker's Army List within their Hacking Area. Assisted Fire grants Marksmanship, improving BS Attack accuracy against Partial Cover and Nanoscreen; Enhanced Reaction instead grants Burst 2 in ARO. Both remain effective across the table while sustained, but a REM cannot benefit from both at once.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            59,
+            60,
+            100
+          ],
+          "section": "Supportware, Assisted Fire, Enhanced Reaction and Marksmanship"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:carbonite|semantic:hacking-program:total-control": {
+      "status": "accepted",
+      "fingerprint": "bdefd5ccf37b873d5a9a3ed0d0297ebc9109d06b2fb2f7aaae636de3e37e49db",
+      "reason": "Compare shared DA non-lethal resolution, contrasting eligible targets, Burst, PS and resulting control.",
+      "description": "Both are Non-Lethal DA Comms Attacks within Hacking Area, forcing two BTS Saving Rolls per hit. Carbonite targets Hackable enemies or enemy Hackers, with active Burst 2 and PS 7, imposing Immobilized-B on a failed Save. Total Control has Burst 1 in either Turn and PS 4, targets enemy TAGs or TAGs already Possessed, and imposes or cancels Possessed State instead.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            61
+          ],
+          "section": "Carbonite and Total Control"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:enhanced-reaction|semantic:hacking-program:fairy-dust": {
+      "status": "accepted",
+      "fingerprint": "5be93224da5b128de1999e8c70ebe46e5b2cad4b308240dae6e743930f5acd33",
+      "reason": "Compare individual versus whole-type Supportware with explicit replacement consequences.",
+      "description": "Both are sustained, no-Roll Supportware Long Skills. Enhanced Reaction grants one allied REM Burst 2 in ARO, requiring it to be within Hacking Area on activation. Fairy Dust grants Firewall (-3) to all Troopers of one chosen HI, REM, TAG or VH type in the user's Army List, across the table. Targeting a protected REM with Enhanced Reaction cancels Fairy Dust for the entire chosen type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            60
+          ],
+          "section": "Supportware, Enhanced Reaction, Fairy Dust and cancellation example"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:hacking-program:zero-pain|semantic:skill:reset": {
+      "status": "accepted",
+      "fingerprint": "ec3d72a82cde7edbf492d81133571ac42e3e8be767331ca8bdc9a06720032f89",
+      "reason": "Compare opposing defensive WIP declarations; do not extend Reset-only effects to Zero Pain.",
+      "description": "Both can oppose enemy Comms Attacks with WIP in a Face to Face Roll. Reset is a Common Skill that can also oppose BS Attack (Guided) and cancel eligible States with a successful Roll. Zero Pain is a Hacking Program that rolls twice in either Turn and imposes -3 WIP on opposing enemy Comms Attacks, but does not grant Reset's Guided defense or State cancellation.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            61,
+            85
+          ],
+          "section": "Zero Pain and Reset"
         }
       ],
       "reviewedOn": "2026-11-30"

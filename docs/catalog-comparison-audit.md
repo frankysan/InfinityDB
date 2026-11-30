@@ -965,6 +965,30 @@ rejected; 158 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review individual Hacking Program effects and relevant States.
 
+### Systematic checkpoint 22 — Hacking Program effects
+
+Completed ten remaining Hacking Programs and Reset; refreshed Enhanced
+Reaction and retained the completed Cybermask review. All twelve Hacking
+Programs now have completed semantic reviews. Added Assisted Fire/Enhanced
+Reaction, Enhanced Reaction/Fairy Dust, Carbonite/Total Control and Zero
+Pain/Reset. Retained the Controlled Jump/Combat Jump rejection.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 55, 59–61, 85 and 100; FAQ file page 1. Preserve target eligibility,
+active and reactive Burst, ammunition, PS and Saving Roll resolution,
+Critical additional Saves, State effects and cancellation. Distinguish
+individual REM Supportware from whole-type benefits and preserve whole-
+Program replacement cancellation. Controlled Jump is immediate and excludes
+Speedballs; White Noise and Cybermask have distinct NFB durations.
+
+Report: `local/research/catalog-comparisons/systematic-22-final.json`
+(summary lines 49828–49861): 178 candidates, 166 accepted, twelve
+rejected; 169 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,516 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review target marking and attack prevention, including Forward
+Observer, Dodge, and remaining relevant defense mechanisms.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
