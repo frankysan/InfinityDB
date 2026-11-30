@@ -989,6 +989,31 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review target marking and attack prevention, including Forward
 Observer, Dodge, and remaining relevant defense mechanisms.
 
+### Systematic checkpoint 23 — Target marking and defensive declarations
+
+Completed Forward Observer, Flash Pulse, Dodge and Alert!; refreshed Reset.
+Added Forward Observer/Flash Pulse, Dodge/Reset and Alert!/Dodge.
+Retained the existing Spotlight/Forward Observer and Zero Pain/Reset
+comparisons. Corrected the preceding Reset review: both Dodge and Reset
+can oppose Guided BS Attacks, and a successful opposing Reset also cancels
+Targeted State.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 39–40, 75, 77, 79–80, 85, 92, 96, 160, 171 and 186.
+Preserve Forward Observer's no-Save Targeted effect versus Flash Pulse's
+Stun BTS Save, the latter's bilingual source discrepancy disposition,
+Dodge's conditional PH penalties, movement and State cancellation,
+and Alert!'s automatic facing change without an ARO. Retain the
+PDF-based Dodge (ARM+3) reading and unresolved Wiki discrepancy.
+
+Report: `local/research/catalog-comparisons/systematic-23-final.json`
+(summary lines 49927–49960): 181 candidates, 169 accepted, twelve
+rejected; 173 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,512 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review visibility zones and their creation methods, including Smoke,
+Eclipse and White Noise, and remaining relevant ammunition and Traits.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

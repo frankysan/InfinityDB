@@ -1246,9 +1246,50 @@
         "semantic:hacking-program:zero-pain",
         "semantic:skill:reset"
       ]
+    },
+    {
+      "facet": "defense",
+      "endpoints": [
+        "semantic:skill:dodge",
+        "semantic:skill:reset"
+      ]
+    },
+    {
+      "facet": "defense",
+      "endpoints": [
+        "semantic:skill:alert",
+        "semantic:skill:dodge"
+      ]
+    },
+    {
+      "facet": "attack-method",
+      "endpoints": [
+        "semantic:skill:forward-observer",
+        "semantic:weapon:flash-pulse"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:alert": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "82e8b205e8adf193d9777733c1a382c78055d4d7de5b4034a90225d552318b7d",
+      "reason": "Reviewed N5.3 file pages 77 and 79. Compare Dodge's declared PH defense and movement with Alert!'s automatic facing change at Conclusion after Saving Rolls, without displacement or Roll. Preserve attacked self or ally within ZoC, no activation or ARO in the same Order, and no new ARO or attack evasion. Do not equate facing adjustment with Sixth Sense or general LoF expansion."
+    },
+    "semantic:skill:dodge": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce9e430a5e4fd8b735ab053b7ac3b93000a2fa368031d73fbfedfd739759cc3e",
+      "reason": "Reviewed N5.3 file pages 39–40, 75, 77, 79–80, 85 and 160 with curated bilingual source reconciliation. Compare Reset and Alert!: PH defense versus WIP cyber defense and automatic facing adjustment. Both Dodge and Reset can oppose Guided. Preserve Normal PH when unopposed or against Direct Template, single conditional -3 PH penalty, simultaneous attack resolution, movement only when all applicable attacks evaded, Effects-step movement with no ARO or Deployable trigger, IMM-A cancellation and valid separation for Engaged. Preserve PDF-based Dodge (ARM+3) reading and unresolved Wiki discrepancy; do not extend that profile modifier to ordinary Dodge or BTS."
+    },
+    "semantic:skill:forward-observer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a10d8f4efd9464eb1f48792fba72a6110429ec20dfd6d3b78f841277900b19b6",
+      "reason": "Reviewed N5.3 file pages 60, 75, 92, 171 and 186. Retain Spotlight and add Flash Pulse comparisons. Optional Short Skill/ARO, LoF, WIP BS Weapon, active B2, own Range bands and successful-hit Targeted without a Saving Roll. Distinguish Spotlight's Hacking Area and AP Save, and Flash Pulse's B1 Stun BTS Save. Targeted is the resulting State, not the declaration, and ITS scoring requirements do not replace ordinary State rules."
+    },
+    "semantic:weapon:flash-pulse": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a820e04730961b98bf8f0e8d197df66f7a3c09018272513899683a98d2e489a1",
+      "reason": "Reviewed N5.3 file pages 92, 96 and 186 with curated source reconciliation. Compare Forward Observer's non-lethal WIP BS Attack and distinct State resolution. Preserve B1, Range bands, STUN PS7 and one BTS Save per hit, Non-Lethal and State: Stunned. Preserve printed Immunity (BTS) example and conflicting Spanish Wiki chart disposition: one Save and State Trait retained under bilingual PDF and Army baseline. Do not infer the State without a failed Save or treat Immunity as converting the Saving Roll to ARM."
+    },
     "semantic:hacking-program:assisted-fire": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c69b823d81685d6f36f58b39fd578d9735e9ca0ae62c744726c91595affcf14f",
@@ -1301,8 +1342,8 @@
     },
     "semantic:skill:reset": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2dab3f8050d32c06b326aa2104209a07d7b4a81be3295c036dd7740b6565fa9d",
-      "reason": "Reviewed N5.3 file pages 61 and 85 and prior State recovery evidence. Compare Zero Pain as a defensive Comms Attack declaration; Reset is a Common Skill with ordinary Active Turn/ARO eligibility, WIP Face to Face against Comms Attacks and Guided BS Attacks, Normal WIP if not opposed, and Targeted/IMM-B cancellation on success subject to State MODs. Dodge handles other attacks, not Comms or Guided. Preserve separate State-specific cancellation requirements and do not infer general ARO eligibility."
+      "fingerprint": "5000df7c9020220c2f8b510825327c07301a18f6d37eb57b98db75cb50834719",
+      "reason": "Reviewed N5.3 file pages 39–40, 61, 79, 85 and 171 and prior State recovery evidence. Compare Zero Pain and Dodge. Reset is a Common Skill with ordinary Active Turn/ARO eligibility, WIP Face to Face against Comms Attacks and Guided BS Attacks, Normal WIP if not opposed, and Targeted/IMM-B cancellation on success subject to State MODs. Dodge handles physical attacks and also explicitly opposes Guided; it does not evade Comms Attacks. Preserve separate State-specific cancellation requirements and do not infer general ARO eligibility."
     },
     "semantic:equipment:hacking-device": {
       "status": "reviewed-with-comparisons",
@@ -5541,6 +5582,63 @@
             85
           ],
           "section": "Zero Pain and Reset"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:alert|semantic:skill:dodge": {
+      "status": "accepted",
+      "fingerprint": "ef7057ec31607cc4f3c263ce31331935404865ad8068f3283b8c2ce47fa12330",
+      "reason": "Compare two ways of changing facing following enemy action, with distinct eligibility and timing.",
+      "description": "Both can let a Trooper change its facing in response to enemy activity. Dodge is a Short Skill or ARO requiring a PH Roll, and can evade applicable Attacks and allow repositioning. Alert! is an optional Automatic Skill that permits turning on the spot without a Roll at the Order's Conclusion if the Trooper or an ally within its Zone of Control was attacked and the Trooper did not activate or declare an ARO. Alert! cannot evade the Attack or create another ARO.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            77,
+            79,
+            80
+          ],
+          "section": "Alert! and Dodge"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:dodge|semantic:skill:reset": {
+      "status": "accepted",
+      "fingerprint": "7c974b7f826a3931cae3cc9132cc7c3fae4aede89dd69087cb3cf3ce35659735",
+      "reason": "Compare complementary defensive declarations, including explicit shared Guided defense and different State cancellation.",
+      "description": "Both are Common Skills usable in the Active Turn or as eligible AROs. Dodge uses PH to evade applicable physical Attacks and can allow movement and cancellation of Immobilized-A or Engaged State. Reset uses WIP to evade Comms Attacks and can cancel Targeted or Immobilized-B. A BS Attack (Guided) can be opposed by either Skill; a successful opposing Reset also cancels Targeted State.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            40,
+            79,
+            85,
+            160,
+            171
+          ],
+          "section": "Guided, Dodge, Reset and State cancellation"
+        }
+      ],
+      "reviewedOn": "2026-11-30"
+    },
+    "semantic:skill:forward-observer|semantic:weapon:flash-pulse": {
+      "status": "accepted",
+      "fingerprint": "37e2657ccafdcd3b19e6d9b424f737d1b208bfb492cede36c7718fd1b8df2ee8",
+      "reason": "Compare non-lethal WIP ranged attacks with different profiles, resolution and resulting States.",
+      "description": "Both are non-lethal BS Attacks using WIP, with their own Range bands. Forward Observer has Burst 2 in the Active Turn and imposes Targeted State on a successful hit without a Saving Roll. Flash Pulse has Burst 1 and forces a BTS Saving Roll at PS 7 using Stun Ammunition; a failed Save imposes Stunned State rather than Targeted.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            92,
+            96,
+            186
+          ],
+          "section": "Forward Observer, Immunity example and Flash Pulse profile"
         }
       ],
       "reviewedOn": "2026-11-30"
