@@ -1294,6 +1294,28 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining profile and Army List terminology, then other
 semantic and supporting identities.
 
+### Systematic checkpoint 35 — Army List and profile terminology
+
+Reviewed ten embedded terms. Accepted four comparisons: Generic Army /
+Sectorial Army, Army Points / Victory Points, Trooper / Unit, and Unit /
+Unit Profile. Army List, Faction and Vanilla were reviewed without standalone
+comparisons. Vanilla is community shorthand for Generic Army, not a third
+Army type.
+
+Evidence: verified English N5.3 SHA-256 pin; file pages 7–10 and 173;
+existing reviewed community terminology and scoring comparisons. Preserve
+selected Army roster and AVA, the distinction between an individual game
+element and a Unit identity, profile-option differences, Peripheral Order
+restrictions, and specific exceptions to normal Victory Points accounting.
+Do not conflate Victory Points with scenario Objective Points.
+
+Report: `local/research/catalog-comparisons/systematic-35-final.json`
+(summary lines 51142–51175): 217 candidates, 205 accepted, twelve
+rejected; 299 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,386 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining game-element and alignment terminology.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

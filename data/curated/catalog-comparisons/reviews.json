@@ -1491,9 +1491,87 @@
         "semantic:attribute:c",
         "semantic:attribute:swc"
       ]
+    },
+    {
+      "facet": "army-list-scope",
+      "endpoints": [
+        "semantic:term:generic-army",
+        "semantic:term:sectorial-army"
+      ]
+    },
+    {
+      "facet": "army-points-accounting",
+      "endpoints": [
+        "semantic:term:army-points",
+        "semantic:term:victory-points"
+      ]
+    },
+    {
+      "facet": "unit-identity",
+      "endpoints": [
+        "semantic:term:trooper",
+        "semantic:term:unit"
+      ]
+    },
+    {
+      "facet": "unit-profile-identity",
+      "endpoints": [
+        "semantic:term:unit",
+        "semantic:term:unit-profile"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:term:army-list": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f084f9bf100eb3125d440591ae9a880fc538825794c8730ef12d4da4e3b4cf06",
+      "reason": "N5.3 English file pages 9–10 define the selected roster and its construction constraints. Generic/Sectorial Army and Army Points/Victory Points comparisons cover the useful scope and accounting distinctions; an Army List is neither an alternative Army type nor a single Unit Profile."
+    },
+    "semantic:term:army-points": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9186339e6e74916fa26b98df7df309e4ab489e070f99dec6c7ccd190da016eea",
+      "reason": "N5.3 English file pages 9–10 and 173 distinguish construction budget from Victory Points; Cost/SWC is separately reviewed."
+    },
+    "semantic:term:faction": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "b256ac38d79419bd7d0b0a6bd37fea7e0517a0d206f77ac09d879e8b4446e2fc",
+      "reason": "N5.3 English file pages 7 and 10 describe the faction and its generic and sectorial Army scopes. The accepted Generic/Sectorial comparison explains the actionable distinction; no separate comparison treating a faction as a third Army List type."
+    },
+    "semantic:term:generic-army": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "68d26c01ac75c31d554eaa48328b0c479f09e997541ad5e25d9e42bc7e3b1a1a",
+      "reason": "N5.3 English file page 10 distinguishes roster eligibility and AVA from Sectorial Army; Vanilla is community shorthand."
+    },
+    "semantic:term:sectorial-army": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0505a5b0ed162d279de2b836eadc53b07421151b9fd135f899bbb5f9859c48e",
+      "reason": "N5.3 English file page 10 distinguishes roster eligibility and AVA from Generic Army; do not assume strict subset membership."
+    },
+    "semantic:term:trooper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "39b41277f5db2a65c8adff260167ef2d87279d80d9a57320ca5996a86f79f9b6",
+      "reason": "N5.3 English file pages 7–8 and 173 distinguish a Trooper from a Unit; preserve the special Order restrictions of Peripherals and avoid treating every Model as an independently activated Trooper."
+    },
+    "semantic:term:unit": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "784f39de018ad06e3d71076a1d160f6c89b12f4a4383b99aa2d76ecdcc7eb878",
+      "reason": "N5.3 English file pages 8 and 173 distinguish Unit identity from the individual Trooper and the Unit Profile describing its options."
+    },
+    "semantic:term:unit-profile": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "268f46d0d8b982d76f8b5a71676f9894a73d9d628f7858b2adc83911b05876a2",
+      "reason": "N5.3 English file pages 8 and 173 distinguish the Unit's profile information and options from its identity; no assumption that all options share every Skill or item of Equipment."
+    },
+    "semantic:term:vanilla": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "b70a901cd9021aace0cab6efe7ff139cb3911d80dc7c2ddc452aae3bfc513bd7",
+      "reason": "Reviewed the curated community definition and N5.3 English file page 10. Vanilla is shorthand for Generic Army, not an independent rules term or additional Army type; use the canonical Generic/Sectorial comparison rather than duplicating it."
+    },
+    "semantic:term:victory-points": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "638bd7b6b74cde907d4322fd4dda8ccbbb78c08b1c66116f1892a2259bb03611",
+      "reason": "N5.3 English file pages 9–10 and 173 distinguish Victory Points from Army Points. Preserve specific scoring exceptions and do not conflate Victory Points with scenario Objective Points."
+    },
     "semantic:attribute:arm": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "aa135d917f95a3a4758f92b03d9c7c6fe2bf5f3b685a1ba54c5df2b3daf5d1ae",
@@ -7064,6 +7142,76 @@
             175
           ],
           "section": "Attributes, Wounds, Shock, Doctor, Engineer and target-dependent Traits"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:army-points|semantic:term:victory-points": {
+      "status": "accepted",
+      "fingerprint": "f9931a96310d54c52a1e4073dba8f153c79ba7caaef82f9d4cfa377d349892a0",
+      "reason": "Distinguish the Army List construction budget from the gameplay scoring measure.",
+      "description": "Army Points determine the budget for constructing an Army List; each selected Trooper contributes its Cost to that budget. Victory Points normally measure the combined Cost of a player's Troopers in non-Null States, subject to specific scoring exceptions. They use the same underlying Cost values but are not interchangeable with the initial budget or scenario Objective Points.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            9,
+            10,
+            173
+          ],
+          "section": "Army List, Army Points and Value, Victory Points"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:generic-army|semantic:term:sectorial-army": {
+      "status": "accepted",
+      "fingerprint": "a88dd775ef77415f11b108de89d1579658290823395a03f2f09ef6dbe90de55b",
+      "reason": "Compare the two Army List scopes, without assuming subset membership or universal availability advantages.",
+      "description": "A Generic Army is the faction's general Army List; a Sectorial Army represents a particular section of that faction and has its own eligible Troopers and Availability values. A Sectorial may provide access to options unavailable in the Generic Army and vice versa. Use the selected Army's actual roster and Availability rather than combining the lists. Vanilla is community shorthand for Generic Army.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            7,
+            10
+          ],
+          "section": "Armies and Sectorial Army Lists"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:trooper|semantic:term:unit": {
+      "status": "accepted",
+      "fingerprint": "1d404743e79550f95d8414469a5558c212f0817c67a0bb17e2db928816dd67cd",
+      "reason": "Distinguish individual playable game elements from the Unit grouping.",
+      "description": "A Trooper is an individual game element associated with an Army List, normally able to contribute and spend Orders and declare and receive Attacks. A Unit groups Troopers under a common identity and shared characteristics, with possible profile options. Selecting more than one Trooper from a Unit does not make them a single game element. Peripherals are a special category of Trooper with their own Order restrictions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            7,
+            8,
+            173
+          ],
+          "section": "Trooper, Peripheral, Unit Profile and Terminology"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:unit|semantic:term:unit-profile": {
+      "status": "accepted",
+      "fingerprint": "618870c721de9b2ff91a428bc893d3a5a472c4bcdb94546adb9fbc6cd27742a3",
+      "reason": "Distinguish the Unit identity from the profile information describing it.",
+      "description": "A Unit identifies a group of Troopers belonging to an Army. Its Unit Profile describes the Attributes, Characteristics, Skills, Equipment and available options used to field those Troopers, including option-specific gear and Cost. A profile option is not necessarily a separate Unit or a separately activated Trooper.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            173
+          ],
+          "section": "Unit Profile and Terminology"
         }
       ],
       "reviewedOn": "2026-12-01"
