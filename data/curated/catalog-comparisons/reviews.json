@@ -1918,9 +1918,77 @@
         "semantic:state:foxhole",
         "semantic:state:prone"
       ]
+    },
+    {
+      "facet": "reactive-facing",
+      "endpoints": [
+        "semantic:skill:alert",
+        "semantic:skill:look-out"
+      ]
+    },
+    {
+      "facet": "guts-effects",
+      "endpoints": [
+        "semantic:skill:courage",
+        "semantic:skill:journalist"
+      ]
+    },
+    {
+      "facet": "hacking-targetability",
+      "endpoints": [
+        "semantic:equipment:firewall",
+        "semantic:skill:non-hackable"
+      ]
+    },
+    {
+      "facet": "immunity-exceptions",
+      "endpoints": [
+        "semantic:skill:immunity",
+        "semantic:skill:vulnerability"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:skill:commlink": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d032c55c5a178eb893e3635ecf862bb5b44e5ecc57ac56f9378930ccc0c88881",
+      "reason": "Reviewed the existing curated N4-origin Reinforcements annex reconciliation and ITS Season 18 file page 27. Commlink enables the separate Request Reinforcements Tactical Phase step, even when the bearer is Null or removed under the annex. Its +X modifies the maximum Trooper count, not an Attribute. The enabling Skill and phase step are complementary rather than comparable alternatives; retain the unresolved N5 edition status."
+    },
+    "semantic:skill:idle": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8492d3a3b82f9bfa078664809451860082166402d7eb9c1711c2fdf2b30ab37e",
+      "reason": "Reviewed pinned N5.3 English file page 80 and curated Order Expenditure Sequence reconciliation. Idle is a no-action Basic Short Skill and invalid-declaration fallback, not an alternative movement or defense mechanic. Activation may generate AROs; failed requirements still expend Disposable uses and reveal a Marker as specified."
+    },
+    "semantic:skill:journalist": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0c33255543a67740737c51273c5e1239f47769cda35f4f2ed7398e1defbeb5c1",
+      "reason": "Reviewed pinned N5.3 English file pages 90 and 99. Compare Courage; preserve allied +3 and enemy -3 Guts Roll MODs in ZoC, non-cumulative multiple Journalist effects and conditional campaign bonuses. Retain unresolved SRC-027 Army Journalist (+3) qualifier; do not infer another bonus or objective modifier."
+    },
+    "semantic:skill:look-out": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "323bba489c65d5936b9152e1e1593de7f9b85527e7cd6ad497a7b379eea7fc63",
+      "reason": "Reviewed pinned N5.3 English file pages 77 and 81. Compare Alert!; preserve LoF requirement at declaration, designated allied Troopers without an earlier ARO, same-Order Dodge (PH-3), normal versus eligible Face to Face resolution, and facing adjustment without displacement."
+    },
+    "semantic:skill:non-hackable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9ead1bf6583abee60519b5591b308f85fd4e7f616e89d6fdcbce53721497eaaf",
+      "reason": "Reviewed pinned N5.3 English file pages 55 and 105. Compare Firewall. Preserve specific Unit Type target eligibility restriction and persistence in Null States; do not infer immunity to all Hacking Attacks, Comms effects or general Hackable-independent target requirements."
+    },
+    "semantic:skill:request-reinforcements": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "0abf6e59e3ba86af9e08db5f03bd3ff0672443c8903420a8e3daf4825fb30aa7",
+      "reason": "Reviewed existing curated N4-origin Reinforcements annex reconciliation and ITS Season 18 file page 27. This optional Tactical Phase step deploys the Reinforcement Section under annex thresholds, timing and DropPod rules; it is not an ordinary Order, ARO or alternative Airborne Deployment Skill. Commlink enables it rather than supplying a second deployment mechanism. Preserve unverified N5-specific annex procedure status."
+    },
+    "semantic:skill:specialist-operative": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7686f40bb096307b163beea96226acd22fc7744bd220c8e337bb8af7c491daf3",
+      "reason": "Reviewed pinned N5.3 English file page 112. Specialist Operative supplies scenario-specific Specialist Troop eligibility without requiring another qualifying role; it does not grant Doctor, Engineer or Hacker mechanics. Other Specialist roles differ by their own effects and scenario definitions, not by alternative implementations of Specialist Operative."
+    },
+    "semantic:skill:vulnerability": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6512d743d2286b8b694c307e0d48afda3fd358ee93a5e6139ce972403a76061e",
+      "reason": "Reviewed pinned N5.3 English file pages 95–96 and 118. Compare Immunity as its profile-specific exception, not an extra damage or Saving Roll penalty. Preserve the Viral weapon-name example and do not infer a generic combined-ammunition component rule."
+    },
     "semantic:state:dead": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "db5b863188a7dd39cd6548b9ae14b8963a520643238604c4cd2ce9555d3c407b",
@@ -3098,8 +3166,8 @@
     },
     "semantic:skill:alert": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "82e8b205e8adf193d9777733c1a382c78055d4d7de5b4034a90225d552318b7d",
-      "reason": "Reviewed N5.3 file pages 77 and 79. Compare Dodge's declared PH defense and movement with Alert!'s automatic facing change at Conclusion after Saving Rolls, without displacement or Roll. Preserve attacked self or ally within ZoC, no activation or ARO in the same Order, and no new ARO or attack evasion. Do not equate facing adjustment with Sixth Sense or general LoF expansion."
+      "fingerprint": "01c18ae977cd0e86c52775b40e0e6190fee45cd7e75aabdc5f032e4aa0fab0bb",
+      "reason": "Reviewed N5.3 file pages 77 and 79. Compare Dodge's declared PH defense and movement with Alert!'s automatic facing change at Conclusion after Saving Rolls, without displacement or Roll. Preserve attacked self or ally within ZoC, no activation or ARO in the same Order, and no new ARO or attack evasion. Do not equate facing adjustment with Sixth Sense or general LoF expansion. Compare Look Out! using file page 81 for its declared ARO and designated allies' Dodge (PH-3), instead of automatic facing change."
     },
     "semantic:skill:dodge": {
       "status": "reviewed-with-comparisons",
@@ -3673,8 +3741,8 @@
     },
     "semantic:skill:courage": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c89c1e0dcf9e2f01918cc6b79f64bc2aef3ba7bde4f4a7bc995a4bc9ac72ed16",
-      "reason": "Reviewed N5.3 file pages 38, 90, 110, 118, 146 and 170. Religious Troop and Warhorse distinguish optional Guts success, obligatory Guts success and broader command/State resistance. Preserve ordinary voluntary failure option, Retreat exemption without Loss of Lieutenant immunity, and specific Stun/Command Token interactions. Foxhole grants Courage rather than defining another Guts modifier."
+      "fingerprint": "140495f1e691881c99c42a425f60f03a87114c930a2d12adc948824cd10d7408",
+      "reason": "Reviewed N5.3 file pages 38, 90, 110, 118, 146 and 170. Religious Troop and Warhorse distinguish optional Guts success, obligatory Guts success and broader command/State resistance. Preserve ordinary voluntary failure option, Retreat exemption without Loss of Lieutenant immunity, and specific Stun/Command Token interactions. Foxhole grants Courage rather than defining another Guts modifier. Compare Journalist using file page 99 for nearby Guts Roll modifiers rather than optional automatic success."
     },
     "semantic:skill:religious-troop": {
       "status": "reviewed-with-comparisons",
@@ -3713,8 +3781,8 @@
     },
     "semantic:equipment:firewall": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9e4cedf10f4d49325706405f320acc7c35079e656ca2c6f314791c9d40900df8",
-      "reason": "Reviewed N5.3 file pages 55, 56, 122 and FAQ disabled Hacking Device ruling. Cover is the explicit analogous defense against BS Attacks, ECM: Hacker the distinct incoming Hacking penalty, and Fairy Dust a sustained program granting Firewall. Preserve listed attacker WIP MOD, fixed +3 Saving Roll bonus, one-Firewall selection and enabled-Device scope. TinBot and Repeater delivery retain their own conditions."
+      "fingerprint": "8ae64ba4941b6d8ae245eb989e27cb0f8d4033b787514e6f332c988319ed3351",
+      "reason": "Reviewed N5.3 file pages 55, 56, 122 and FAQ disabled Hacking Device ruling. Cover is the explicit analogous defense against BS Attacks, ECM: Hacker the distinct incoming Hacking penalty, and Fairy Dust a sustained program granting Firewall. Preserve listed attacker WIP MOD, fixed +3 Saving Roll bonus, one-Firewall selection and enabled-Device scope. TinBot and Repeater delivery retain their own conditions. Compare Non-Hackable using file page 105 for target eligibility rather than Roll protection."
     },
     "semantic:equipment:nanoscreen": {
       "status": "reviewed-with-comparisons",
@@ -3773,8 +3841,8 @@
     },
     "semantic:skill:immunity": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "625e3913c20f4569c9a5306901a8752bc600f0f4909c92751eae7811ad0f15f2",
-      "reason": "Reviewed N5.3 file pages 95–96, 118 and 126 plus curated variant and source notes. SymbioMate provides a meaningful comparison specifically to Immunity (Enhanced) with attribute replacement and expenditure. NWI is independent post-incapacitation behavior, not an incoming-effect protection alternative. Vulnerability limits the owning Immunity effects; Warhorse and other State protections retain separate scope for their groups. Preserve category distinctions, Comms and Non-Lethal/Stunned exceptions, Critical additional saves, ordinary Saving Rolls and unresolved Silent timing."
+      "fingerprint": "b8d1f70c1768cac4cac87be664bc0bfc3cae2726151aae30b4b324bb0e566c00",
+      "reason": "Reviewed N5.3 file pages 95–96, 118 and 126 plus curated variant and source notes. SymbioMate provides a meaningful comparison specifically to Immunity (Enhanced) with attribute replacement and expenditure. NWI is independent post-incapacitation behavior, not an incoming-effect protection alternative. Vulnerability limits the owning Immunity effects; Warhorse and other State protections retain separate scope for their groups. Preserve category distinctions, Comms and Non-Lethal/Stunned exceptions, Critical additional saves, ordinary Saving Rolls and unresolved Silent timing. Compare Vulnerability explicitly as the profile-listed exception to Immunity, preserving the Viral example."
     },
     "semantic:skill:no-wound-incapacitation": {
       "status": "reviewed-with-comparisons",
@@ -9436,6 +9504,75 @@
             169
           ],
           "section": "Foxhole and Prone States"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill:alert|semantic:skill:look-out": {
+      "status": "accepted",
+      "fingerprint": "645ce45b66bcd9141304f0cb7e1a818bf697a588fe747532c96ff1a194a5b89f",
+      "reason": "Compare two facing-adjustment mechanisms, not equivalent AROs.",
+      "description": "Alert! allows an eligible Trooper that has not activated during the Order to turn in place automatically at Conclusion after Saving Rolls, when it or an ally within ZoC was attacked. Look Out! instead requires a Trooper with LoF to the acting enemy to declare an ARO; designated allies that have not already declared an ARO may make a Dodge (PH-3) Roll to turn in place, even outside their ordinary LoF or ZoC. This is a Face to Face Roll only against an Attack that Dodge can oppose.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            77,
+            81
+          ],
+          "section": "Alert! and Look Out!"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill:courage|semantic:skill:journalist": {
+      "status": "accepted",
+      "fingerprint": "a65687e6e184225d64a0b041106093a583dd778107f9afd090065c1a38e81c01",
+      "reason": "Distinguish automatic personal Guts success from nearby Troopers' Roll modifiers.",
+      "description": "Courage lets its user choose to pass Guts Rolls automatically and provides Retreat! protection. Journalist instead modifies Guts Rolls within its Zone of Control: +3 for allies and -3 for enemies. Multiple Journalists' modifiers are not cumulative. Journalist also provides specified campaign bonuses when the Journalist remains on the table in a non-Null State at the end of the scenario.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            90,
+            99
+          ],
+          "section": "Courage and Journalist"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:equipment:firewall|semantic:skill:non-hackable": {
+      "status": "accepted",
+      "fingerprint": "de49ea2b13721cb3ea24d952871b8ed6eae3d6d99a49bc3b57b5245036b2a816",
+      "reason": "Compare target eligibility with attack and Saving Roll protection.",
+      "description": "Non-Hackable prevents Hacking Attacks whose Requirements specify a Unit Type from targeting its user, even in a Null State. It does not prevent every Hacking Attack or Comms effect. Firewall instead applies its listed negative WIP MOD to an enemy Comms Attack and +3 to the protected Trooper's Saving Rolls; it does not itself make the target ineligible. Only one Firewall applies at a time.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            105
+          ],
+          "section": "Firewall and Non-Hackable"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill:immunity|semantic:skill:vulnerability": {
+      "status": "accepted",
+      "fingerprint": "bf666f98a2f81397f8cc3bc420842392d1b9798b2b921ffd63038ca977b26c15",
+      "reason": "Distinguish the protection from its profile-specific exception, not an alternative form of protection.",
+      "description": "Immunity provides the protection specified by its category. Vulnerability prevents the user from applying Immunity against the listed Attack, weapon or Ammunition. For example, Vulnerability (Viral) prevents Immunity (Enhanced) from applying against weapons with Viral in their name. It does not by itself impose additional Wounds or a Saving Roll MOD.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            95,
+            96,
+            118
+          ],
+          "section": "Immunity and Vulnerability"
         }
       ],
       "reviewedOn": "2026-12-01"

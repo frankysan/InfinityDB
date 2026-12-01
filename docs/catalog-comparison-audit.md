@@ -1648,6 +1648,35 @@ or orphan reviews. All four publication database hashes are unchanged.
 All semantic State identities are now reviewed. Continue with the remaining
 Skills, then general rules and vocabulary.
 
+### Systematic checkpoint 48 — Remaining Skills
+
+Reviewed eight semantic identities and refreshed Alert!, Courage, Firewall
+and Immunity. Accepted Alert! / Look Out! (automatic versus declared facing
+adjustment), Courage / Journalist (automatic personal Guts success versus
+nearby Roll modifiers), Firewall / Non-Hackable (Roll protection versus
+target eligibility), and Immunity / Vulnerability (protection and its
+profile-specific exception).
+
+Idle, Specialist Operative, Commlink and Request Reinforcements were reviewed
+without standalone comparisons. Commlink enables the separate optional
+Tactical Phase step; neither should be treated as an ordinary deployment
+declaration. Retain the N4-origin annex warning and unresolved N5-specific
+procedure status.
+
+Evidence: verified English N5.3 and ITS Season 18 PDF SHA-256 pins; N5.3
+English file pages 55, 77, 80–81, 90, 95–96, 99, 105, 112 and 118,
+ITS Season 18 file page 27, and existing curated source reconciliations.
+Preserve the unresolved SRC-027 Journalist (+3) Army qualifier.
+
+Report: `local/research/catalog-comparisons/systematic-48-final.json`
+(summary lines 53357–53390): 278 candidates, 266 accepted, twelve
+rejected; 408 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,269 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+All semantic Skill identities are now reviewed. Continue with general rules,
+Skill-type vocabulary, Fireteam terms, Templates and profile help.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
