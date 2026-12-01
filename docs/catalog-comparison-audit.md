@@ -2195,6 +2195,35 @@ No stale, missing or orphan decisions.
 
 Next, review recovery and incapacitation-related Skills as coherent groups.
 
+### Systematic checkpoint 66 — Recovery Skills
+
+Reviewed Doctor, Engineer, Paramedic, Protheion, Regeneration,
+Tech-Recovery and Technorganic. Accepted sixteen applicability decisions
+covering nine existing canonical pairs against the previously reconciled
+source evidence and current curated definitions.
+
+Doctor and Engineer retain distinct ordinary VITA healing and STR repair,
+eligible condition cancellation, failure consequences, contact and reroll
+rules, with explicit recovery exceptions. Paramedic grants MediKit rather
+than a separate recovery declaration. Regeneration retains optional States
+Phase PH self-recovery, Null State activity and profile PH replacements.
+Protheion retains CC-based recovery, healing before capped VITA increase,
+and the FAQ restriction on excess failed Saving Rolls after Dead State.
+Tech-Recovery cancels eligible conditions other than Unconscious through
+allied GizmoKit; Technorganic broadens only Unconscious recovery eligibility.
+Direct target allegiance (REA-038), legacy ReRoll -3 (SRC-029) and the
+bilingual Engineer contact discrepancy (SRC-034) remain unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-66-final.json`
+(summary lines 58906–58920): 169 applicable and 160 pending applicability
+decisions; 52 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 573 of 1,699 items reviewed, including 83 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review incapacitation and death-related Skills as a coherent group.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

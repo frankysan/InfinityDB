@@ -2686,6 +2686,100 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:doctor": {
+      "semantic:equipment:medikit|semantic:skill:doctor": {
+        "status": "applicable",
+        "fingerprint": "9976ca9896b90e47b16679ae5f00922230490ee64289625a642b56fefcd66c3c",
+        "reason": "Verified exact catalog mapping. Ordinary Unconscious VITA recovery uses the Doctor's WIP in contact rather than allied MediKit target PH; retain 2W and ReRoll WIP=X variants, delegated contact, REA-038 and SRC-029."
+      },
+      "semantic:skill:doctor|semantic:skill:engineer": {
+        "status": "applicable",
+        "fingerprint": "2b3b418a6b5a6f87d17992401fa4504918ac7120b988d9db8894db896798c2fd",
+        "reason": "Verified exact catalog mapping. Ordinary VITA Unconscious healing differs from STR repair and separate condition cancellation; retain Stunned, Technorganic and NWI exceptions, failure consequences and unresolved direct eligibility."
+      },
+      "semantic:skill:doctor|semantic:skill:paramedic": {
+        "status": "applicable",
+        "fingerprint": "7d8461c52e71403e128a8d950911d8c7f45f3d221d6a100d3b7c63b3a84b6121",
+        "reason": "Verified exact catalog mapping. Doctor uses its WIP and contact recovery; Paramedic grants MediKit using allied target PH, not a separately declared healing Skill. Retain variant and explicit eligibility exceptions."
+      },
+      "semantic:skill:doctor|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "709e5c34eb1d7be1ac9ce241301ac4882b2462118abeab756a3f088e42bf274e",
+        "reason": "Verified exact catalog mapping. Contact Short Skill for ordinary Unconscious VITA recovery, with death on failure, differs from optional States Phase PH self-recovery and additional Wound on failure; retain explicit exceptions."
+      }
+    },
+    "catalog:skills:engineer": {
+      "semantic:equipment:gizmokit|semantic:skill:engineer": {
+        "status": "applicable",
+        "fingerprint": "12e2fd9c158ad93afbad3b580b32b11be8a601b0a40f0c8ad840c58f05a1e938",
+        "reason": "Verified exact catalog mapping. Engineer uses WIP contact repair or separate penalty-free condition cancellation, while allied GizmoKit uses target PH and can operate at range. Retain Remote Presence, Tech-Recovery exceptions and REA-038, SRC-029, SRC-034."
+      },
+      "semantic:skill:doctor|semantic:skill:engineer": {
+        "status": "applicable",
+        "fingerprint": "a07600f40136ff6bf7cfef14a1f67b6861a471917375067eb37cc30c211009cd",
+        "reason": "Verified exact catalog mapping. STR repair need not require Unconscious and failure adds a Wound; eligible condition cancellation separately has no failure penalty, with Stunned Attribute-specific eligibility and Technorganic exception."
+      },
+      "semantic:skill:engineer|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "907c53998f6459109c6f279a65348837983a08632d1d73fd2991f12c19019fa2",
+        "reason": "Verified exact catalog mapping. WIP contact repair of STR targets and separate eligible condition cancellation differ from optional States Phase PH self-recovery active in Null States; preserve repair failure and Remote Presence rules."
+      },
+      "semantic:skill:engineer|semantic:skill:tech-recovery": {
+        "status": "applicable",
+        "fingerprint": "3637ceea105784cf3f8aa7d3fcb0aecdcd62b7c0e63742471db72117f4b94c21",
+        "reason": "Verified exact catalog mapping. Both cancel eligible conditions other than Unconscious without failure penalty; Engineer uses its WIP in contact, while Tech-Recovery uses allied GizmoKit and target PH. Retain unresolved direct contact and allegiance qualifications."
+      }
+    },
+    "catalog:skills:paramedic": {
+      "semantic:skill:doctor|semantic:skill:paramedic": {
+        "status": "applicable",
+        "fingerprint": "a3bbe383b7bf1581f889bbe46e3e378989eac4ea5bd651ced1635b8e175958cf",
+        "reason": "Verified exact catalog mapping. Obligatory Automatic Skill grants MediKit, not a separate recovery declaration; ordinary allied target PH, contact or ranged use and explicit eligibility exceptions distinguish it from Doctor."
+      }
+    },
+    "catalog:skills:protheion": {
+      "semantic:skill:protheion|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "72a5bd38cdc21490951a4ebc38f05214a4134b47210cb8de2cc08fa4f770e151",
+        "reason": "Verified exact catalog mapping. CC-inflicted eligible Wounds or Coup de Grace heal before increasing VITA up to original +2, unlike States Phase PH recovery. Retain excess failed Saves after Dead restriction and opponent-facing profile MODs."
+      }
+    },
+    "catalog:skills:regeneration": {
+      "semantic:skill:doctor|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "dd9c61c1c09edd13d00b537d40509349e37eb0127defbdba7c1569d9eee324f0",
+        "reason": "Verified exact catalog mapping. Optional States Phase PH self-recovery works in Null States and removes one Wound or adds one on failure; not restricted to ordinary Unconscious VITA contact healing. Retain profile PH replacements."
+      },
+      "semantic:skill:engineer|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "7c8f3b4aeaee8d0d06b18e6d0ed136b6c4ec148e5c57815f4f05dd206efb1979",
+        "reason": "Verified exact catalog mapping. States Phase self-recovery uses own PH including profile replacements, not Engineer WIP contact repair or separate penalty-free condition cancellation."
+      },
+      "semantic:skill:protheion|semantic:skill:regeneration": {
+        "status": "applicable",
+        "fingerprint": "744cef1b5d44b46770617e1466810add54b8613806f93cfb0414232f1019d03b",
+        "reason": "Verified exact catalog mapping. PH Roll self-recovery removes one Wound or adds one on failure, unlike CC-inflicted Wound or Coup de Grace recovery and capped VITA increase."
+      }
+    },
+    "catalog:skills:tech-recovery": {
+      "semantic:skill:engineer|semantic:skill:tech-recovery": {
+        "status": "applicable",
+        "fingerprint": "fb823adc325938baf205d2061a7e3a1b3c03386b61d218a6c36753d43dff1049",
+        "reason": "Verified exact catalog mapping. Allied GizmoKit hit or contact and own PH including listed GizmoKit PH replacement cancel eligible Engineer-removable States except Unconscious; failure has no penalty and permits later retry. Distinguish Engineer WIP contact."
+      },
+      "semantic:skill:tech-recovery|semantic:skill:technorganic": {
+        "status": "applicable",
+        "fingerprint": "02be1abadeb9db2af87b4d5878504c4300056fe94f56888cdd51668739886666",
+        "reason": "Verified exact catalog mapping. Eligible condition cancellation via allied GizmoKit excludes Unconscious; Technorganic broadens only Unconscious recovery eligibility. Retain Null State activity and normal GizmoKit Unconscious rules."
+      }
+    },
+    "catalog:skills:technorganic": {
+      "semantic:skill:tech-recovery|semantic:skill:technorganic": {
+        "status": "applicable",
+        "fingerprint": "6ece073f98aa34df261d1c006ecfb8cfd0bb29005a112e9223835ba540d38da0",
+        "reason": "Verified exact catalog mapping. Optional Automatic Skill permits Doctor, Engineer, MediKit and GizmoKit to recover the Unconscious user regardless of VITA or STR; no extension outside Unconscious. Tech-Recovery excludes that State."
+      }
+    },
     "catalog:skills:forward-observer": {
       "semantic:hacking-program:spotlight|semantic:skill:forward-observer": {
         "status": "applicable",
@@ -3231,6 +3325,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:doctor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "04c24226a44c849f7a05b7e3429499a2c01c709986bd4184a237a696cab0c383",
+      "reason": "Verified exact catalog identity. All four comparisons apply; retain ordinary Unconscious VITA recovery, Doctor WIP, failure consequences, 2W and ReRoll WIP=X, delegated contact, Stunned/NWI/Technorganic exceptions and unresolved REA-038/SRC-029."
+    },
+    "catalog:skills:engineer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f7e93dfcb1b3667283f3e8676dcc3c37060ee9d7be25e0a139960369fa62d02e",
+      "reason": "Verified exact catalog identity. All four comparisons apply; distinguish STR repair from penalty-free eligible condition cancellation. Preserve WIP, contact, Remote Presence, reroll and delegated contact rules, explicit recovery exceptions and REA-038/SRC-029/SRC-034."
+    },
+    "catalog:skills:paramedic": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d86a6ab26e2addb38d7a07ebdd3c062c1954be8bb83fb4ac035433e0c0b024d3",
+      "reason": "Verified exact catalog identity. The Doctor comparison applies; Paramedic grants MediKit and does not introduce a separate recovery procedure. Preserve allied target PH, ordinary eligibility and explicit exceptions."
+    },
+    "catalog:skills:protheion": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "26cc71be13e962380258c13a3424e77e0265e4126adf22ff26e2937d58a9ee4a",
+      "reason": "Verified exact catalog identity. The Regeneration comparison applies; retain VITA target, CC/Coup de Grace, heal before capped VITA increase, excess failed Saves after Dead restriction and opponent-facing profile MODs."
+    },
+    "catalog:skills:regeneration": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3b22204540e9328eb591655bc39c6822f617f52f84b13fe1ef69ac97ed7bc5a0",
+      "reason": "Verified exact catalog identity. All three comparisons apply; preserve optional States Phase PH self-recovery, Null State activity, Wound removal or addition, Unconscious cancellation and profile PH replacements."
+    },
+    "catalog:skills:tech-recovery": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6e912490cf460f8a000dfc13bd8eb70b7f9bc4e8e2a5aead219702a76754a7c7",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain allied GizmoKit hit/contact, own PH or listed GizmoKit PH, eligible condition cancellation excluding Unconscious, penalty-free failure and Null State activity."
+    },
+    "catalog:skills:technorganic": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccfc7fabfe67a6e5992480d2c101e77e624d1d2d274e78f8a29d083f20e012ea",
+      "reason": "Verified exact catalog identity. The Tech-Recovery comparison applies; preserve the four recovery methods across VITA/STR only while Unconscious, Null State activity and no general extension of ordinary repair/healing eligibility."
     },
     "catalog:skills:forward-observer": {
       "status": "reviewed-with-comparisons",
