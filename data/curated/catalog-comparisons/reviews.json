@@ -2686,6 +2686,94 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:berserk": {
+      "semantic:skill:berserk|semantic:skill:guard": {
+        "status": "applicable",
+        "fingerprint": "67954a13a65850a1c18ad0f91005d6b7a4c0860f9f79da63e37f6905ebae2348",
+        "reason": "Verified exact catalog mapping. Berserk combines both MOV values and CC Attack in a Long Skill, requires reaching contact or becomes Idle, and retains profile +3/+6, Prone restriction and Special Dice exception; Guard waives contact instead."
+      }
+    },
+    "catalog:skills:bs-attack": {
+      "semantic:skill:bs-attack|semantic:skill:cc-attack": {
+        "status": "applicable",
+        "fingerprint": "144f1a3756786fa722d9e5fd1f0102dbdf05679e2035fd114d920ff948ae5399",
+        "reason": "Verified exact catalog mapping. Ordinary Short Skill/ARO declaration, eligible item, attack Attribute and LoF versus contact; retain exact Attribute replacement variants, Burst allocation and shooting into close combat."
+      },
+      "semantic:skill:bs-attack|semantic:skill:intuitive-attack": {
+        "status": "applicable",
+        "fingerprint": "40acec675893fa808000c53f6b1bc70683b7325251403f13bca0d0d177346b84",
+        "reason": "Verified exact catalog mapping. Ordinary attack profile and MODs contrast with qualifying Trait, protected-target eligibility, Long Skill, Burst 1 and single unmodified WIP Roll."
+      },
+      "semantic:skill:bs-attack|semantic:skill:speculative-attack": {
+        "status": "applicable",
+        "fingerprint": "13e805c5dbd862e5b5e51489bd2f88591d5478ab66c406a4a3308541a60d33a7",
+        "reason": "Verified exact catalog mapping. Ordinary targeting contrasts with the Trait-gated Long Skill, valid trajectory, Burst 1, -6 and Range MODs; preserve template placement, target and maximum-range restrictions."
+      },
+      "semantic:skill:bs-attack|semantic:skill:triangulated-fire": {
+        "status": "applicable",
+        "fingerprint": "353c2011d4c4378f47cce7c7dfb2bee006d7c3ac797586d43f6b03c722cad7e7",
+        "reason": "Verified exact catalog mapping. Ordinary declaration economy and MODs contrast with LoF-requiring Long Skill ignoring Roll MODs but retaining Burst MODs and maximum range; retain Long Skill Special Dice restriction."
+      }
+    },
+    "catalog:skills:cc-attack": {
+      "semantic:skill:bs-attack|semantic:skill:cc-attack": {
+        "status": "applicable",
+        "fingerprint": "fc7f466db42e27dde100101a09d89c7830580fb441d1e7a67c0d6570df4a7de8",
+        "reason": "Verified exact catalog mapping. Ordinary contact-based CC Attack versus ranged targeting; retain CC Attribute replacements, eligible allied Burst contributions by Turn, Coup de Grace exceptions and unresolved legacy +1 Dam qualifier SRC-032."
+      }
+    },
+    "catalog:skills:guard": {
+      "semantic:skill:berserk|semantic:skill:guard": {
+        "status": "applicable",
+        "fingerprint": "cbb7e3fe3ad650bd4d16aa4b77b8bd1052dba1fcf4b722ad66e730daf21d61e7",
+        "reason": "Verified exact catalog mapping. Guard waives contact for CC Attack within LoF and ZoC, allowing contact-dependent CC effects for both combatants; retain Aerial/Unconscious exception and ordinary ARO eligibility."
+      }
+    },
+    "catalog:skills:intuitive-attack": {
+      "semantic:skill:bs-attack|semantic:skill:intuitive-attack": {
+        "status": "applicable",
+        "fingerprint": "f5cc376e2a52a6872ef345c3c34cf129b7e05255a3a87125ed9068dc2ac2892c",
+        "reason": "Verified exact catalog mapping. Long Skill with matching Trait and protected-target eligibility, Burst 1 and single unmodified WIP Attack Roll, not a preliminary Roll; retain retry, opposing ARO and Critical scope."
+      },
+      "semantic:skill:intuitive-attack|semantic:skill:speculative-attack": {
+        "status": "applicable",
+        "fingerprint": "f3fa31be94352044304cd8acdb9b474dfbaae4a1f26d0c1cf50f7ba6620cb51b",
+        "reason": "Verified exact catalog mapping. Both Trait-gated Long Skills at Burst 1; Intuitive Attack's protected-target permission, unmodified WIP and conditional Deployable placement differ from indirect trajectory and Speculative Attack MODs."
+      }
+    },
+    "catalog:skills:martial-arts": {
+      "semantic:skill:martial-arts|semantic:skill:natural-born-warrior": {
+        "status": "applicable",
+        "fingerprint": "046f8d3744a8db9be034a1b44c6786bd9fe55a4a614fedfd2f5d3070e551213a",
+        "reason": "Verified exact catalog mapping. Retain discrete Levels in both Turns, contact or explicit exception, Attack/Opponent MODs, Level 3/5 +1 SD and Level 5 +1B; NBW does not cancel the user's positive benefits."
+      }
+    },
+    "catalog:skills:natural-born-warrior": {
+      "semantic:skill:martial-arts|semantic:skill:natural-born-warrior": {
+        "status": "applicable",
+        "fingerprint": "8633ca302f811d1902082e30ce2f89191d73126f229d35363f86ed8a7f8c6aa8",
+        "reason": "Verified exact catalog mapping. Requires opposing CC Attacks in a Face to Face Roll; ignores negative MODs imposed by the opposing Trooper, not the opponent's own positive CC, Burst or Special Dice benefits."
+      }
+    },
+    "catalog:skills:speculative-attack": {
+      "semantic:skill:bs-attack|semantic:skill:speculative-attack": {
+        "status": "applicable",
+        "fingerprint": "768a7f81c1e8333aac4198d422b268ef50f6ad06982a0e09a3fbbe7f20b40949",
+        "reason": "Verified exact catalog mapping. Long Skill requiring matching Trait and valid trajectory; Burst 1, -6 and Range MODs, not ordinary negative MODs; offset Circular Template requires legal impact point affecting Main Target."
+      },
+      "semantic:skill:intuitive-attack|semantic:skill:speculative-attack": {
+        "status": "applicable",
+        "fingerprint": "ded2856d57a172c0575f11b73f7eba13c1eba7e8f72f5859ec7b1ae4c484b497",
+        "reason": "Verified exact catalog mapping. Indirect trajectory and retained Range/-6 MODs differ from Intuitive Attack's unmodified WIP and specific protected-target permission; retain affected-target reaction and template placement rules."
+      }
+    },
+    "catalog:skills:triangulated-fire": {
+      "semantic:skill:bs-attack|semantic:skill:triangulated-fire": {
+        "status": "applicable",
+        "fingerprint": "767137ae87bb40cf181ea7d8b6001ef3157e6fa9e9af7b7670103916b2cd4cbf",
+        "reason": "Verified exact catalog mapping. Long Skill retains LoF, maximum range and Burst MODs while ignoring positive and negative Roll MODs; do not extend to unrestricted targeting or exempt it from Long Skill Special Dice restrictions."
+      }
+    },
     "catalog:skills:combat-instinct": {
       "semantic:equipment:biometric-visor|semantic:skill:combat-instinct": {
         "status": "applicable",
@@ -3074,6 +3162,51 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:berserk": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b2e1845a787682ef6f14d64c8adc4d741c7ae00864464f0903b75b27f6e4bfac",
+      "reason": "Verified exact catalog identity. The Guard comparison applies; retain combined movement, required contact, Idle on failure, profile MODs, Prone restriction and Special Dice exception."
+    },
+    "catalog:skills:bs-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bf9a09a88656fc136d9c6b8a6551da6ef81c545cb2f6bbdff2b40652ee7bdcce",
+      "reason": "Verified exact catalog identity. All four comparisons apply; retain selected item, exact Attribute replacement, targeting, Burst allocation, maximum Range and shooting into close combat qualifications."
+    },
+    "catalog:skills:cc-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efd4aef5d9c10d77d449679af2081286b766bc2e88060d71edb0646cba20eb32",
+      "reason": "Verified exact catalog identity. The BS Attack comparison applies; retain exact Attribute replacement, contact and explicit exceptions, allied Burst contributions, Coup de Grace and unresolved SRC-032 legacy Damage notation."
+    },
+    "catalog:skills:guard": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ffa014883ec388b0a064717be4c4531209cb5e9f935a73f599895a0e019d5fb8",
+      "reason": "Verified exact catalog identity. The Berserk comparison applies; preserve LoF/ZoC, contact exception for both combatants' CC effects and Aerial/Unconscious restrictions without granting independent ARO eligibility."
+    },
+    "catalog:skills:intuitive-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6ad97da1f6d0052ce82194874718df7fc99f4eb3d22d8009848de839107f3259",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain matching Trait, protected-target eligibility, Burst 1, single unmodified WIP Attack Roll, retry restriction, Critical scope and conditional Deployable placement."
+    },
+    "catalog:skills:martial-arts": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "445226a8b30bd0021e360a3b00602da9ef79c10d833fce6dedf0b960cb15e7e2",
+      "reason": "Verified exact catalog identity. The Natural Born Warrior comparison applies; retain exact non-cumulative Level, both Turns, Attack/Opponent MODs, Level 3/5 Special Die and Level 5 actual Burst increase."
+    },
+    "catalog:skills:natural-born-warrior": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "15ec1741f2394b0d52e04b69292a3410903205d670a77a717baac42612afe37f",
+      "reason": "Verified exact catalog identity. The Martial Arts comparison applies; retain opposing CC Attack and Face to Face requirements, and restrict negation to opponent-imposed negative MODs rather than positive benefits."
+    },
+    "catalog:skills:speculative-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "35e268b13baf39cf95a26acd558bb3238fd0e20b54ec44231f904abc7fd35471",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain matching Trait, valid trajectory, Burst 1, Range and -6 MODs, legal Circular Template placement and affected-target reaction requirements."
+    },
+    "catalog:skills:triangulated-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b66dac2f51f6feabc0ed1d4f1992998e0e328afa178460723c82a4ced246f1ea",
+      "reason": "Verified exact catalog identity. The BS Attack comparison applies; retain Long Skill, LoF, maximum range, Burst MODs and Long Skill Special Dice restriction despite removal of positive and negative Roll MODs."
     },
     "catalog:skills:combat-instinct": {
       "status": "reviewed-with-comparisons",

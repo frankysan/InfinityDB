@@ -2136,6 +2136,35 @@ No stale, missing or orphan decisions.
 
 Next, continue with coherent attack and attack-modifier Skills groups.
 
+### Systematic checkpoint 64 — Attack and attack-modifier Skills
+
+Reviewed BS Attack, CC Attack, Intuitive Attack, Speculative Attack,
+Triangulated Fire, Berserk, Guard, Martial Arts and Natural Born Warrior.
+Accepted fourteen applicability decisions covering seven existing canonical
+pairs using the pinned, previously reconciled evidence and current definitions.
+
+Ordinary BS/CC Attack retain exact Attribute replacement variants, targeting,
+Burst allocation and the distinct close-combat conditions. Intuitive Attack
+retains protected-target eligibility, its single unmodified WIP Attack Roll,
+retry restrictions and conditional Deployable placement. Speculative Attack
+retains trajectory, Range and -6 MODs and legal Circular Template placement;
+Triangulated Fire retains LoF, maximum range and Burst MODs. Berserk retains
+required contact, combined MOV, profile MODs and the Special Dice exception;
+Guard waives contact within LoF and ZoC but preserves Aerial restrictions.
+Martial Arts retains non-cumulative Levels and the distinction between Burst
+and Special Dice; Natural Born Warrior negates opponent-imposed negative MODs
+only in the qualifying opposed CC Attack. SRC-032 remains unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-64-final.json`
+(summary lines 58730–58744): 142 applicable and 187 pending applicability
+decisions; 38 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 559 of 1,699 items reviewed, including 69 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review reactive-fire and other combat-support Skills as coherent groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
