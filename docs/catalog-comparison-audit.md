@@ -2253,6 +2253,34 @@ No stale, missing or orphan decisions.
 
 Next, review command, Order economy and leadership-related Skills.
 
+### Systematic checkpoint 68 — Command and Order economy Skills
+
+Reviewed Chain of Command, Mnemonica, Number 2, Lieutenant, NCO,
+Strategos, Tactical Awareness, Impetuous, FT Master and Inspiring
+Leadership. Accepted sixteen applicability decisions covering eight
+existing canonical pairs against previously reconciled evidence.
+
+Chain of Command, Mnemonica and Number 2 retain distinct succession
+triggers, timing, eligibility and transferred roles or abilities.
+Lieutenant retains its private role, open Initiative WIP and exact
+additional Order and Command Token occurrences. NCO and Strategos
+reallocate existing Special Lieutenant Orders, whereas Tactical Awareness
+generates its own Tactical Order and Impetuous grants a restricted
+optional activation. Strategos retains exact Levels, deployment reserve
+and Level 2 transfer. FT Master and Inspiring Leadership retain distinct
+Fireteam and army scope, Regular Training and non-cumulative Coherency
+effects, named-Unit dependency and applicable Lieutenant conditions.
+
+Report: `local/research/catalog-comparisons/systematic-68-final.json`
+(summary lines 59090–59104): 197 applicable and 132 pending applicability
+decisions; 68 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 589 of 1,699 items reviewed, including 99 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review morale and resistance-related Skills.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2686,6 +2686,106 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:chain-of-command": {
+      "semantic:skill:chain-of-command|semantic:skill:mnemonica": {
+        "status": "applicable",
+        "fingerprint": "ca0682e1c05238a64eb6780284220a90258288d10e6c7edc8354020dff5fa319",
+        "reason": "Verified exact catalog mapping. Eligible on-table successor at Loss of Lieutenant check gains Lieutenant without additional abilities; Mnemonica transfers WIP, Skill and any Lieutenant status and abilities at triggering Order end. Retain Non Specialist qualifier."
+      },
+      "semantic:skill:chain-of-command|semantic:skill:number-2": {
+        "status": "applicable",
+        "fingerprint": "0dd4c2cae0b36c280b45e27fbf2e2a55510d6ee17176aa139340cdf52f88c2c4",
+        "reason": "Verified exact catalog mapping. Army-level succession at Loss of Lieutenant check differs from Fireteam Leader succession during play; preserve on-table non-Isolated/non-Null user and no additional Lieutenant abilities."
+      }
+    },
+    "catalog:skills:ft-master": {
+      "semantic:skill:ft-master|semantic:skill:inspiring-leadership": {
+        "status": "applicable",
+        "fingerprint": "f7966fa4ab46f6a9cfcd73edf7d911d665c539372cc3bf5c19ff9816e199b7f1",
+        "reason": "Verified exact catalog mapping. Order Count regularization applies to own Fireteam, not army-wide. Preserve non-cumulative Coherency bonus for already Regular members and named-Unit cancellation dependency; does not prevent Loss of Lieutenant."
+      }
+    },
+    "catalog:skills:impetuous": {
+      "semantic:skill:impetuous|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "e1d9c9f24f484e7d2843790e78adb5d7edf589b102fedd8adf55f47f61503726",
+        "reason": "Verified exact catalog mapping. Optional Impetuous Phase activation without Order expenditure follows restricted Skill combinations and mandatory movement priorities; distinct from personal Tactical Order during Orders Phase. Preserve Prone, Marker State and Retreat restrictions."
+      }
+    },
+    "catalog:skills:inspiring-leadership": {
+      "semantic:skill:ft-master|semantic:skill:inspiring-leadership": {
+        "status": "applicable",
+        "fingerprint": "05e4700e464a8b16df3999d9a51a67b55657be13f297e964588ccde74fcb1ebd",
+        "reason": "Verified exact catalog mapping. On-table non-Null Lieutenant grants army-wide Regular Training, Courage except Religious Troop, Retreat immunity and special Coordinated Order; distinguish FT Master scope and Order Count. Retain qualifying non-cumulative Coherency bonus."
+      },
+      "semantic:skill:inspiring-leadership|semantic:skill:strategos": {
+        "status": "applicable",
+        "fingerprint": "31a8af4b2cdcccec542bd937d12bd2bd6f5fa3d1afe46956a6aad89700623e77",
+        "reason": "Verified exact catalog mapping. Special Lieutenant Order may fund Coordinated Order including bearer without normal Command Token or extra Order; distinct from Strategos Order Count conversion. Preserve active Lieutenant conditions, morale and Training effects."
+      }
+    },
+    "catalog:skills:lieutenant": {
+      "semantic:skill:lieutenant|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "ebea2d562cc32569ab4a37e76ca0415c3722670921b6e55ba86992525a5c54bb",
+        "reason": "Verified exact catalog mapping. Private commanding role and Special Lieutenant Order differ from independently generated Tactical Order. Preserve Initiative WIP disclosure, Null State persistence until replacement, eligibility and profile +1 Order/+1 Command Token."
+      }
+    },
+    "catalog:skills:mnemonica": {
+      "semantic:skill:chain-of-command|semantic:skill:mnemonica": {
+        "status": "applicable",
+        "fingerprint": "32ec488450d259e05d6fbbb89d9ac0b1d085f17899846877aa5ed04e398c86ef",
+        "reason": "Verified exact catalog mapping. Null State entry triggers optional transfer to allied on-table Model/Marker with Cube or REM; WIP, Mnemonica and any Lieutenant status with abilities transfer at Order end, original dies. Bearer never counts as having Cube."
+      }
+    },
+    "catalog:skills:nco": {
+      "semantic:skill:nco|semantic:skill:strategos": {
+        "status": "applicable",
+        "fingerprint": "944d3d28c4fc6f780ba4eea3e922e30f7ae0aa86a3d4292dfaa3a8cedaa49771",
+        "reason": "Verified exact catalog mapping. Converts existing Special Lieutenant Orders into own Tactical Orders even across Combat Groups, unlike Lieutenant Strategos conversion into Combat Group Regular Orders at Order Count. Retain Isolated restriction and Team Leader use."
+      },
+      "semantic:skill:nco|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "6bfcf059612453ce3902d5379a2911c735c96af66b1ad6b20067111929d224cc",
+        "reason": "Verified exact catalog mapping. NCO reallocates existing Special Lieutenant Orders rather than generating additional Orders; both allow personal Tactical Order and Team Leader Fireteam use. Isolated NCO cannot convert or use resulting Orders."
+      }
+    },
+    "catalog:skills:number-2": {
+      "semantic:skill:chain-of-command|semantic:skill:number-2": {
+        "status": "applicable",
+        "fingerprint": "886ba80e421f65c983991d83bac301f256b6c9afa8d5a11e8d84da4e30c5be38",
+        "reason": "Verified exact catalog mapping. Optional Fireteam succession when current Team Leader enters Isolated or Null State, not army Lieutenant appointment. New Leader remains even if former Leader recovers until player changes Leader."
+      }
+    },
+    "catalog:skills:strategos": {
+      "semantic:skill:inspiring-leadership|semantic:skill:strategos": {
+        "status": "applicable",
+        "fingerprint": "a8f2ca0740874599314035e4cdf241566c81f50c4905e938cb2ef44f9eef45c9",
+        "reason": "Verified exact catalog mapping. Exact non-cumulative Levels require Lieutenant and convert Special Lieutenant Orders at Order Count, reserve two Troopers with Peripherals, and Level 2 grants free Combat Group transfer; distinct from Coordinated Order and morale benefits."
+      },
+      "semantic:skill:nco|semantic:skill:strategos": {
+        "status": "applicable",
+        "fingerprint": "b58aef87cc1a04760f02ed523bc96238d4ea3342c36f90066f3d565a47544e13",
+        "reason": "Verified exact catalog mapping. Converts existing Orders to Lieutenant Combat Group Regular Orders at Order Count rather than NCO personal Tactical Orders; retain exact Levels, deployment reserve and Level 2 Tactical Phase transfer."
+      }
+    },
+    "catalog:skills:tactical-awareness": {
+      "semantic:skill:impetuous|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "24f46150e0a47b85d8372157d2a20745298823c3605c5a7e96c905abc1bc4cae",
+        "reason": "Verified exact catalog mapping. Additional personal Tactical Order placed at Order Count or on arrival during Orders Phase, including Fireteam activation as Leader, rather than restricted Impetuous Phase activation without Order expenditure."
+      },
+      "semantic:skill:lieutenant|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "1ea913b1293a1f1b0b4a8b292e16eeabe82d42a31ce520a527d7e53caea972ed",
+        "reason": "Verified exact catalog mapping. Independent Tactical Order supplements Training without requiring Lieutenant status, including arrival during Orders Phase; distinguish Special Lieutenant Order and command responsibilities."
+      },
+      "semantic:skill:nco|semantic:skill:tactical-awareness": {
+        "status": "applicable",
+        "fingerprint": "0d8a853b5af805df067565595ba254009fd3b30616fc741e0802695de3512a32",
+        "reason": "Verified exact catalog mapping. Generates an additional Tactical Order rather than converting existing Special Lieutenant Orders; preserve placement timing and Team Leader Fireteam expenditure."
+      }
+    },
     "catalog:skills:dogged": {
       "semantic:skill:dogged|semantic:skill:no-wound-incapacitation": {
         "status": "applicable",
@@ -3397,6 +3497,56 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:chain-of-command": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a5e9794ed9b589e4977fd7d8356ce2a6cff3be109c6abd5bfcfc88af7c7142cf",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain Loss of Lieutenant check timing, eligible on-table non-Isolated/non-Null successor, no additional Lieutenant abilities, private information and Non Specialist qualification."
+    },
+    "catalog:skills:ft-master": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0cde8f466d440740b68fe782c7874261fb3fab9526dd5173fc406818be320a95",
+      "reason": "Verified exact catalog identity. The Inspiring Leadership comparison applies; retain Fireteam-only Order Count regularization, already-Regular non-cumulative Coherency bonus and named-Unit cancellation dependency."
+    },
+    "catalog:skills:impetuous": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f3ec69583844e9f7de73543165a2c8ab5be78d82fc8d307e39e1545abe066d37",
+      "reason": "Verified exact catalog identity. The Tactical Awareness comparison applies; retain optional token-based activation, restricted Skill combinations and mandatory movement priorities, Prone/Marker restrictions and Retreat exception."
+    },
+    "catalog:skills:inspiring-leadership": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "872c772fb6bfd40dbbf05525f39d95897961566c62fac002b2ea3cac95dff5a6",
+      "reason": "Verified exact catalog identity. Both comparisons apply; preserve on-table non-Null Lieutenant conditions, army-wide Regular Training, Religious Troop Courage exception, Retreat immunity, Coordinated Order and non-cumulative Coherency effects."
+    },
+    "catalog:skills:lieutenant": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "23ee4082ccb7fcb78b14bb2e9e6d60c80852a5eed75c7c9b4391c47a1a058f72",
+      "reason": "Verified exact catalog identity. The Tactical Awareness comparison applies; retain command role, private Skill versus open Initiative WIP, Special Lieutenant Order, Null State persistence, selection restrictions and extra Order/Command Token variants."
+    },
+    "catalog:skills:mnemonica": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ed993ac54703e797ad0811c9af0d4a33272c4c89b0dc6f73904bea756d3cc7d4",
+      "reason": "Verified exact catalog identity. The Chain of Command comparison applies; retain Null State trigger, allied on-table Cube or REM host, WIP and Mnemonica transfer, any Lieutenant abilities, Order-end timing and original user's death."
+    },
+    "catalog:skills:nco": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e7ced8c2ae5b26a21207aff126ab3a88945a7de5a31d604082d0b895c0cd253",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain conversion of existing Special Lieutenant Orders, cross-Combat Group access, Team Leader Fireteam use and Isolated restriction."
+    },
+    "catalog:skills:number-2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7bd32d0d25eb821603134a991eb25514cb8326b0311498dc134fc2af0baaf775",
+      "reason": "Verified exact catalog identity. The Chain of Command comparison applies; retain Fireteam membership, Team Leader entering Isolated/Null State, optional immediate succession and persistence after previous Leader recovers."
+    },
+    "catalog:skills:strategos": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "717803a69c5da2203c7bc22db06bb30738726d4f847729c6e79340d615dda732",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain exact non-cumulative Level, Lieutenant requirement, Order Count conversion into Combat Group Regular Orders, two-Trooper reserve including Peripherals and Level 2 free transfer."
+    },
+    "catalog:skills:tactical-awareness": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eb8dccf8542b147bacd45e10768fa184e2fb3aee2ea98e6e32d2fbc7250228bf",
+      "reason": "Verified exact catalog identity. All three comparisons apply; retain independently generated Tactical Order in addition to Training, placement at Order Count or arrival in Orders Phase, and Fireteam use as Team Leader."
     },
     "catalog:skills:dogged": {
       "status": "reviewed-with-comparisons",
