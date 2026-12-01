@@ -1484,6 +1484,30 @@ rejected; 381 of 453 semantic and 15 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Continue with the remaining ranged and special weapon identities.
 
+### Systematic checkpoint 43 — Remaining ranged and mixed weapon profiles
+
+Reviewed four semantic identities and refreshed the AP+EXP CC Weapon
+review. Accepted AP Thunderbolt / E/Mitter and AP+EXP CC Weapon /
+D-Charges. Mixed Weapons is a shared rule for alternative BS and CC
+modes, not a standalone selectable profile, and was reviewed without
+a comparison.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 63–64, 68, 70, 177 and 186, Spanish file pages 184 and 193–195,
+and existing curated source dispositions. Retain the AP Thunderbolt
+archived Wiki Ammunition discrepancy. Preserve D-Charges' shared
+Disposable limit, Improvised CC Mode and separate Demolition Mode.
+Standard Thunderbolt and other concrete profiles without standalone
+semantic identities remain expansion work.
+
+Report: `local/research/catalog-comparisons/systematic-43-final.json`
+(summary lines 52990–53023): 267 candidates, 255 accepted, twelve
+rejected; 385 of 453 semantic and 15 of 37 supporting entries reviewed,
+1,299 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Continue with the remaining Pheroware and SymbioBomb identities,
+then reconcile the outstanding semantic inventory before catalog review.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -1855,9 +1855,43 @@
         "semantic:weapon:flammenspeer",
         "semantic:weapon:missile-launcher"
       ]
+    },
+    {
+      "facet": "ranged-protection",
+      "endpoints": [
+        "semantic:weapon:ap-thunderbolt",
+        "semantic:weapon:e-mitter"
+      ]
+    },
+    {
+      "facet": "cc-demolition",
+      "endpoints": [
+        "semantic:weapon:ap-exp-cc-weapon",
+        "semantic:weapon:d-charges"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:ap-thunderbolt": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7a916eaae042733b7e98ddb435811790157fd1606068dc37a1a2bee1ddcdd49e",
+      "reason": "Reviewed pinned N5.3 sources and existing curated definitions. English file page 186 and Spanish file page 193; compare E/Mitter. Preserve current AP identity, halved ARM and unresolved archived Wiki N/ARM/2 notation. Standard Thunderbolt has no standalone semantic identity; its direct variant comparison remains expansion work."
+    },
+    "semantic:weapon:d-charges": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c4be141fe1a2b17fb82e231be66a1c31815055280dc1024c53c43dcb7a55b21d",
+      "reason": "Reviewed pinned N5.3 sources and existing curated definitions. English file pages 70, 177 and 186, Spanish file pages 184 and 194; compare AP+EXP CC Weapon. Distinguish shared Disposable (3), Improvised CC Mode, and separate Demolition Mode eligibility and resolution."
+    },
+    "semantic:weapon:e-mitter": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "00f159ab2c69c36c2bfa815ea80ac30610c68d01f1d9878fcfcfc9e593c13a76",
+      "reason": "Reviewed pinned N5.3 sources and existing curated definitions. English file pages 64 and 186 and Spanish file page 195; compare AP Thunderbolt. Preserve E/M, Non-Lethal, two halved BTS Saving Rolls and applicable disabling States."
+    },
+    "semantic:weapon:mixed-weapons": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7fc479fbb77c4b54b11d31c65a23ac248092566903e31222ab529a93c7fcfa2a",
+      "reason": "Reviewed pinned N5.3 sources and existing curated definitions. English file page 68 and existing curated definition; this is a shared rule governing separate BS and CC modes, not a selectable weapon profile. Kobra has its own reviewed comparisons; remaining concrete profiles belong to later catalog and expansion review."
+    },
     "semantic:weapon:flammenspeer": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9c3c9663cb6c0c9f0c7a7b713e7ce262ede2a8d0191d6e9bc678de30e039be88",
@@ -2025,8 +2059,8 @@
     },
     "semantic:weapon:ap-exp-cc-weapon": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ea78b044a5dfa2c15abe94cfc2d04ff4d639f4d44119e6e480ced3a6468c7ca6",
-      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare AP CC Weapon and EXP CC Weapon; combined effects apply together, and Anti-materiel is present."
+      "fingerprint": "c0901a87916186d012f43513b11ce06fe78fe2eca0f61a751697ede0f57ae3b9",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare AP CC Weapon and EXP CC Weapon; combined effects apply together, and Anti-materiel is present. Checkpoint 43 additionally compares D-Charges using English pages 70 and 186 and Spanish page 194; retain the distinct modes, Improvised and shared Disposable limit."
     },
     "semantic:weapon:cc-weapon": {
       "status": "reviewed-with-comparisons",
@@ -9048,6 +9082,58 @@
             192
           ],
           "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:d-charges": {
+      "status": "accepted",
+      "fingerprint": "e9b2b6dc3ef15457b47f6f17ed81cbd0cfd868c4768c6f7d5e7ac37d88f7810f",
+      "reason": "Compare the game profiles' common AP+EXP CC effects and distinct usage restrictions.",
+      "description": "Both have Burst 1, AP+EXP Ammunition, three Saving Rolls against halved ARM per hit and Anti-materiel. AP+EXP CC Weapon has PS 8. D-Charges have PS 6, Improvised in CC Mode and a shared Disposable (3) limit across CC and Demolition modes. Demolition Mode uses Place Deployable against eligible targets and cannot be used in ARO.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            70,
+            177,
+            186
+          ],
+          "section": "Weapon profiles and applicable rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            194
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-thunderbolt|semantic:weapon:e-mitter": {
+      "status": "accepted",
+      "fingerprint": "eec21eab4dd8fafc8fe5a532caefae1b534daee672289569eb9fefd21172ec80",
+      "reason": "Compare matching ranged base profiles with different Saving Attributes and effects.",
+      "description": "Both have Burst 2 and the same printed range bands. AP Thunderbolt has PS 6 and AP Ammunition, requiring one Saving Roll against halved ARM per hit. E/Mitter has PS 7, E/M Ammunition and Non-Lethal, requiring two Saving Rolls against halved BTS and applying the appropriate disabling States on failure. The AP Thunderbolt profile follows the pinned N5.3 charts; the archived Wiki Ammunition discrepancy remains unresolved.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            186
+          ],
+          "section": "Weapon profiles and applicable rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            193,
+            195
+          ],
+          "section": "Tabla de Armas"
         }
       ],
       "reviewedOn": "2026-12-01"
