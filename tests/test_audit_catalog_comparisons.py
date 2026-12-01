@@ -110,3 +110,205 @@ def test_accepted_comparison_requires_description_and_evidence():
     review["evidence"] = [{"sourceId": "pdf", "filePages": [0], "section": "Rules"}]
     with pytest.raises(ValueError, match="Invalid comparison source locator"):
         ledger(rows, policy)
+
+
+def applicability_fixture():
+    rows = [
+        entry("semantic:skill:a", "skills", "A", {"fact": 1}, layer="semantic"),
+        entry("semantic:equipment:b", "equipment", "B", {"fact": 2}, layer="semantic"),
+        entry("catalog:skills:a", "skills", "A", {"variant": 1},
+              layer="catalog", semanticIds=["skill:a"]),
+        entry("catalog:skills:a-variant", "skills", "A Variant", {"variant": 2},
+              layer="catalog", semanticIds=["skill:a"]),
+        entry("catalog:skills:unmapped", "skills", "Unmapped", {},
+              layer="catalog", semanticIds=[]),
+    ]
+    pair_id = "semantic:equipment:b|semantic:skill:a"
+    policy = {
+        "formatVersion": 1,
+        "candidates": [{"facet": "test", "endpoints": pair_id.split("|")}],
+        "itemReviews": {}, "pairReviews": {}, "applicabilityReviews": {},
+    }
+    pair = ledger(rows, policy)["candidates"][0]
+    policy["pairReviews"][pair_id] = {
+        "fingerprint": pair["fingerprint"], "status": "accepted", "reason": "reviewed",
+        "description": "A and B differ in their effects.",
+        "evidence": [{"sourceId": "pdf", "filePages": [1], "section": "A and B"}],
+    }
+    return rows, policy, pair_id
+
+
+def item_by_id(report, item_id):
+    return next(item for item in report["items"] if item["id"] == item_id)
+
+
+def applicability_by_id(report, item_id):
+    return next(a for a in report["applicability"] if a["itemId"] == item_id)
+
+
+def review_applicability(rows, policy, item_id, pair_id, status):
+    candidate = applicability_by_id(ledger(rows, policy), item_id)
+    policy["applicabilityReviews"][item_id] = {
+        pair_id: {
+            "status": status, "fingerprint": candidate["fingerprint"],
+            "reason": "Reviewed exact catalog variant against canonical comparison",
+        },
+    }
+
+
+def review_item(rows, policy, item_id, status):
+    item = item_by_id(ledger(rows, policy), item_id)
+    policy["itemReviews"][item_id] = {
+        "status": status, "fingerprint": item["reviewFingerprint"], "reason": "reviewed",
+    }
+
+
+def test_applicability_requires_explicit_variant_and_item_reviews():
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:skills:a"
+    report = ledger(rows, policy)
+    assert report == ledger(list(reversed(rows)), policy)
+    assert report["applicabilityCounts"] == {"pending": 2}
+    assert item_by_id(report, item_id)["applicableComparisonIds"] == []
+    assert item_by_id(report, "catalog:skills:unmapped")["status"] == "pending"
+    review_item(rows, policy, item_id, "reviewed-no-comparison")
+    assert item_by_id(ledger(rows, policy), item_id)["status"] == "stale"
+    review_applicability(rows, policy, item_id, pair_id, "applicable")
+    assert item_by_id(ledger(rows, policy), item_id)["status"] == "stale"
+    review_item(rows, policy, item_id, "reviewed-with-comparisons")
+    report = ledger(rows, policy)
+    item = item_by_id(report, item_id)
+    assert item["status"] == "reviewed-with-comparisons"
+    assert item["candidateIds"] == []
+    assert item["applicableComparisonIds"] == [pair_id]
+    assert report["candidateCounts"] == {"accepted": 1}
+    assert report["applicabilityCounts"] == {"applicable": 1, "pending": 1}
+    sibling = item_by_id(report, "catalog:skills:a-variant")
+    assert sibling["status"] == "pending"
+    assert sibling["applicableComparisonIds"] == []
+
+
+@pytest.mark.parametrize("decision, expected", [
+    ("not-applicable", "reviewed-no-comparison"),
+    ("blocked", "stale"),
+])
+def test_applicability_exclusion_and_blocking(decision, expected):
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:skills:a"
+    review_applicability(rows, policy, item_id, pair_id, decision)
+    review_item(rows, policy, item_id, "reviewed-no-comparison")
+    report = ledger(rows, policy)
+    assert item_by_id(report, item_id)["status"] == expected
+    assert item_by_id(report, item_id)["applicableComparisonIds"] == []
+
+
+@pytest.mark.parametrize("change, expected", [
+    ("variant", "stale"),
+    ("comparison-description", "stale"),
+    ("endpoint-evidence", "comparison-unavailable"),
+    ("mapping", "mapping-mismatch"),
+    ("pair-removed", "missing-comparison"),
+    ("pair-rejected", "comparison-unavailable"),
+])
+def test_applicability_reopens_on_changed_evidence(change, expected):
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:skills:a"
+    review_applicability(rows, policy, item_id, pair_id, "applicable")
+    review_item(rows, policy, item_id, "reviewed-with-comparisons")
+    if change == "variant":
+        rows[2] = entry(item_id, "skills", "A", {"variant": 99},
+                        layer="catalog", semanticIds=["skill:a"])
+    elif change == "comparison-description":
+        policy["pairReviews"][pair_id]["description"] = "Revised comparison."
+    elif change == "endpoint-evidence":
+        rows[0] = entry("semantic:skill:a", "skills", "A", {"fact": 3}, layer="semantic")
+    elif change == "mapping":
+        rows[2]["semanticIds"] = []
+    elif change == "pair-removed":
+        policy["candidates"] = []
+        policy["pairReviews"] = {}
+    elif change == "pair-rejected":
+        policy["pairReviews"][pair_id]["status"] = "rejected"
+    report = ledger(rows, policy)
+    assert applicability_by_id(report, item_id)["status"] == expected
+    assert item_by_id(report, item_id)["status"] == "stale"
+    assert item_by_id(report, item_id)["applicableComparisonIds"] == []
+
+
+def test_new_canonical_pair_reopens_catalog_item():
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:skills:a"
+    review_applicability(rows, policy, item_id, pair_id, "applicable")
+    review_item(rows, policy, item_id, "reviewed-with-comparisons")
+    rows.append(entry("semantic:skill:c", "skills", "C", {}, layer="semantic"))
+    policy["candidates"].append({
+        "facet": "another", "endpoints": ["semantic:skill:a", "semantic:skill:c"],
+    })
+    report = ledger(rows, policy)
+    assert item_by_id(report, item_id)["status"] == "stale"
+    assert report["applicabilityCounts"] == {
+        "applicable": 1, "comparison-unavailable": 2, "pending": 1,
+    }
+
+
+def test_applicability_orphans_and_unmapped_pair_are_visible():
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:skills:a"
+    review_applicability(rows, policy, item_id, pair_id, "applicable")
+    decision = policy["applicabilityReviews"][item_id][pair_id]
+    policy["applicabilityReviews"]["catalog:skills:unmapped"] = {pair_id: decision}
+    policy["applicabilityReviews"]["semantic:skill:a"] = {pair_id: decision}
+    rows.pop(2)
+    report = ledger(rows, policy)
+    assert report["orphanApplicabilityReviews"] == [
+        {"itemId": item_id, "comparisonId": pair_id},
+        {"itemId": "semantic:skill:a", "comparisonId": pair_id},
+    ]
+    assert applicability_by_id(report, "catalog:skills:unmapped")["status"] == (
+        "mapping-mismatch"
+    )
+
+
+def test_applicability_requires_valid_reason_and_status():
+    rows, policy, pair_id = applicability_fixture()
+    policy["applicabilityReviews"]["catalog:skills:a"] = {
+        pair_id: {"status": "applicable", "reason": " "},
+    }
+    with pytest.raises(ValueError, match="Invalid applicability decision"):
+        ledger(rows, policy)
+
+
+def test_missing_canonical_endpoint_prevents_catalog_completion():
+    rows, policy, _ = applicability_fixture()
+    rows.pop(1)
+    item_id = "catalog:skills:a"
+    report = ledger(rows, policy)
+    assert report["candidateCounts"] == {"missing-endpoint": 1}
+    assert applicability_by_id(report, item_id)["status"] == "comparison-unavailable"
+    review_item(rows, policy, item_id, "reviewed-no-comparison")
+    assert item_by_id(ledger(rows, policy), item_id)["status"] == "stale"
+
+
+def test_rejected_canonical_pair_does_not_require_new_applicability_review():
+    rows, policy, pair_id = applicability_fixture()
+    policy["pairReviews"][pair_id]["status"] = "rejected"
+    report = ledger(rows, policy)
+    assert report["applicability"] == []
+    item_id = "catalog:skills:a"
+    review_item(rows, policy, item_id, "reviewed-no-comparison")
+    assert item_by_id(ledger(rows, policy), item_id)["status"] == "reviewed-no-comparison"
+
+
+def test_applicability_does_not_propagate_scoped_or_expansion_comparisons():
+    rows, policy, _ = applicability_fixture()
+    scoped_id = "scoped:scenario:x:skill:b"
+    rows.extend([
+        entry(scoped_id, "skills", "Scoped B", {}, layer="supporting"),
+        entry("search:unit", "Unit", "Unit", {}, layer="expansion", semanticIds=["skill:a"]),
+    ])
+    policy["candidates"].append({
+        "facet": "scoped", "endpoints": [scoped_id, "semantic:skill:a"],
+    })
+    report = ledger(rows, policy)
+    assert report["applicabilityCounts"] == {"pending": 2}
+    assert "applicabilityComparisonIds" not in item_by_id(report, "search:unit")

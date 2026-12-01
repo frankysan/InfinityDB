@@ -28,6 +28,7 @@ from tools.research.report_output import require_new_audit_outputs, write_audit_
 POLICY = Path("data/curated/catalog-comparisons/reviews.json")
 ITEM_DECISIONS = frozenset({"reviewed-with-comparisons", "reviewed-no-comparison", "blocked"})
 PAIR_DECISIONS = frozenset({"accepted", "rejected", "blocked"})
+APPLICABILITY_DECISIONS = frozenset({"applicable", "not-applicable", "blocked"})
 
 
 def digest(value: Any) -> str:
@@ -269,6 +270,89 @@ def validate_pair_review(review: dict[str, Any]) -> None:
             raise ValueError("Invalid comparison source locator")
 
 
+def comparison_applicability(
+    indexed: dict[str, dict[str, Any]],
+    candidates: list[dict[str, Any]],
+    reviews: dict[str, Any],
+) -> tuple[dict[str, list[dict[str, Any]]], list[dict[str, str]]]:
+    """Discover mapped canonical pairs, requiring a separate catalog decision."""
+    canonical = {
+        candidate["id"]: candidate for candidate in candidates
+        if all(
+            endpoint.startswith("semantic:")
+            and (
+                endpoint not in indexed
+                or indexed[endpoint]["layer"] in {"semantic", "supporting"}
+            )
+            for endpoint in candidate["endpoints"]
+        )
+    }
+    by_endpoint: dict[str, set[str]] = defaultdict(set)
+    for pair_id, candidate in canonical.items():
+        if candidate["status"] != "rejected":
+            for endpoint in candidate["endpoints"]:
+                by_endpoint[endpoint].add(pair_id)
+
+    if not isinstance(reviews, dict):
+        raise ValueError("Applicability reviews must be an object")
+    for item_id, decisions in reviews.items():
+        if not isinstance(decisions, dict):
+            raise ValueError(f"Invalid applicability reviews for {item_id}")
+        for pair_id, decision in decisions.items():
+            if (
+                not isinstance(decision, dict)
+                or decision.get("status") not in APPLICABILITY_DECISIONS
+                or not isinstance(decision.get("reason"), str)
+                or not decision["reason"].strip()
+            ):
+                raise ValueError(f"Invalid applicability decision: {item_id}, {pair_id}")
+
+    results = {}
+    orphans = []
+    for item_id, decisions in sorted(reviews.items()):
+        if indexed.get(item_id, {}).get("layer") != "catalog":
+            orphans.extend(
+                {"itemId": item_id, "comparisonId": pair_id}
+                for pair_id in sorted(decisions)
+            )
+
+    for item_id, row in indexed.items():
+        if row["layer"] != "catalog":
+            continue
+        mapped = {f"semantic:{sid}" for sid in row.get("semanticIds", [])}
+        decisions = reviews.get(item_id, {})
+        pair_ids = set(decisions)
+        for endpoint in mapped:
+            pair_ids.update(by_endpoint.get(endpoint, ()))
+        if not pair_ids:
+            continue
+        entries = []
+        for pair_id in sorted(pair_ids):
+            candidate = canonical.get(pair_id)
+            matched = sorted(mapped.intersection(candidate["endpoints"])) if candidate else []
+            fingerprint = digest([
+                row["fingerprint"], matched, pair_id,
+                [candidate["fingerprint"], candidate["status"], candidate.get("review")]
+                if candidate else None,
+            ])
+            decision = decisions.get(pair_id)
+            if candidate is None:
+                status = "missing-comparison"
+            elif not matched:
+                status = "mapping-mismatch"
+            elif candidate["status"] != "accepted":
+                status = "comparison-unavailable"
+            else:
+                status = _decision_status(decision, fingerprint, APPLICABILITY_DECISIONS)
+            entries.append({
+                "itemId": item_id, "comparisonId": pair_id,
+                "matchedEndpoints": matched, "fingerprint": fingerprint, "status": status,
+                **({"review": decision} if decision is not None else {}),
+            })
+        results[item_id] = entries
+    return results, orphans
+
+
 def ledger(rows: list[dict[str, Any]], policy: dict[str, Any]) -> dict[str, Any]:
     if policy.get("formatVersion") != 1:
         raise ValueError("Unsupported comparison review policy")
@@ -305,23 +389,38 @@ def ledger(rows: list[dict[str, Any]], policy: dict[str, Any]) -> dict[str, Any]
     for candidate in candidates:
         for endpoint in candidate["endpoints"]:
             candidate_by_endpoint[endpoint].append(candidate)
+    applicability, orphan_applicability = comparison_applicability(
+        indexed, candidates, policy.get("applicabilityReviews", {}),
+    )
     items = []
     for key, row in indexed.items():
         related = sorted(candidate_by_endpoint[key], key=lambda c: c["id"])
-        fingerprint = digest([row["fingerprint"], [
+        coverage = applicability.get(key, [])
+        fingerprint_inputs: list[Any] = [row["fingerprint"], [
             [c["id"], c["fingerprint"], c["status"]] for c in related
-        ]])
+        ]]
+        # Preserve existing fingerprints for items without applicability candidates.
+        if coverage:
+            fingerprint_inputs.append([
+                [a["comparisonId"], a["fingerprint"], a["status"]] for a in coverage
+            ])
+        fingerprint = digest(fingerprint_inputs)
+        applicable = [a["comparisonId"] for a in coverage if a["status"] == "applicable"]
+        has_comparisons = bool(applicable) or any(c["status"] == "accepted" for c in related)
         status = _decision_status(item_reviews.get(key), fingerprint, ITEM_DECISIONS)
         if status.startswith("reviewed-") and (
             any(c["status"] not in {"accepted", "rejected"} for c in related)
-            or (status == "reviewed-with-comparisons") != any(
-                c["status"] == "accepted" for c in related
-            )
+            or any(a["status"] not in {"applicable", "not-applicable"} for a in coverage)
+            or (status == "reviewed-with-comparisons") != has_comparisons
         ):
             status = "stale"
         items.append({
             **row, "reviewFingerprint": fingerprint, "status": status,
             "candidateIds": [c["id"] for c in related],
+            **({
+                "applicabilityComparisonIds": [a["comparisonId"] for a in coverage],
+                "applicableComparisonIds": applicable,
+            } if coverage else {}),
         })
     counts: dict[str, dict[str, int]] = {}
     for layer in sorted({item["layer"] for item in items}):
@@ -333,6 +432,11 @@ def ledger(rows: list[dict[str, Any]], policy: dict[str, Any]) -> dict[str, Any]
         "counts": counts, "candidateCounts": dict(sorted(Counter(
             c["status"] for c in candidates
         ).items())),
+        "applicability": [a for entries in applicability.values() for a in entries],
+        "applicabilityCounts": dict(sorted(Counter(
+            a["status"] for entries in applicability.values() for a in entries
+        ).items())),
+        "orphanApplicabilityReviews": orphan_applicability,
         "orphanItemReviews": sorted(set(item_reviews) - set(indexed)),
         "orphanPairReviews": sorted(set(pair_reviews) - seen),
     }
@@ -358,6 +462,8 @@ def main() -> None:
     print(json.dumps({
         "items": len(report["items"]), "counts": report["counts"],
         "candidateCounts": report["candidateCounts"],
+        "applicabilityCounts": report["applicabilityCounts"],
+        "orphanApplicabilityReviews": report["orphanApplicabilityReviews"],
         "domains": dict(sorted(Counter(
             row["domain"] for row in report["items"] if row["layer"] == "catalog"
         ).items())),

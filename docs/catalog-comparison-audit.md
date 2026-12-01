@@ -1824,6 +1824,56 @@ Next, implement explicit validated comparison applicability/coverage
 before catalog and expansion review. Scoped comparisons remain bound
 to their source missions; the versioned scenario layer is still pending.
 
+### Systematic checkpoint 54 — Explicit catalog comparison applicability
+
+The audit ledger now supports an optional `applicabilityReviews` object
+in the existing formatVersion 1 policy. It is keyed by catalog inventory
+ID, then by the existing sorted canonical comparison ID. Each decision
+contains a status (`applicable`, `not-applicable` or `blocked`), the
+generated applicability fingerprint, and a reason explaining the exact
+catalog identity/variant and source-backed scope.
+
+Discovery uses a catalog row's explicit semantic IDs and the canonical
+pair endpoints, not names, transitive relationships or family membership.
+Already rejected canonical pairs do not generate new applicability
+candidates. Scoped scenario pairs do not propagate through this mechanism.
+Unmapped catalog and expansion rows do not acquire coverage implicitly.
+
+The fingerprint binds the catalog evidence (including exact projected
+detail), matched endpoint IDs, pair fingerprint, current pair status and
+review content. Changes to variant evidence, mapping, either definition,
+or comparison prose/evidence reopen affected applicability. Missing or
+unavailable comparisons and mismatched mappings fail closed; retained
+decisions for removed catalog rows are reported as orphans. Retire
+obsolete decisions explicitly and regenerate rather than retaining
+unavailable comparisons as accepted.
+
+The report distinguishes `applicabilityComparisonIds` (candidates) from
+`applicableComparisonIds` (fresh accepted references). Its top-level
+`applicability` entries carry fingerprints, matched endpoints and statuses;
+`applicabilityCounts` and `orphanApplicabilityReviews` expose coverage
+independently of item and pair counts. A catalog item still requires its
+own current item review, all direct and applicable canonical candidates
+dispositioned, and at least one accepted direct or applicable comparison
+for reviewed-with-comparisons. Existing unaffected item fingerprints
+are preserved. Do not copy canonical prose into catalog pairs.
+
+Pilot: reviewed the exact `catalog:equipment:360o-visor` mapping to
+`equipment:360o-visor` and accepted its existing Sixth Sense comparison
+(N5.3 English file pages 111 and 119). The initial applicability decision
+left the item pending until its separate item review was recorded.
+
+Report: `local/research/catalog-comparisons/systematic-54-final.json`
+(applicability summary lines 57766–57780): 327 applicability candidates,
+one applicable and 326 pending. 491 of 1,699 items reviewed, including
+all 453 semantic, all 37 supporting and one catalog item. Canonical and
+scoped candidate counts remain 283 accepted and twelve rejected; no
+stale, missing or orphan reviews. All publication hashes are unchanged.
+
+Continue with coherent catalog groups, explicitly verifying variant
+applicability and adding genuinely new comparisons only where useful.
+This is audit infrastructure, not a runtime publication contract.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2067,7 +2067,21 @@
       ]
     }
   ],
+  "applicabilityReviews": {
+    "catalog:equipment:360o-visor": {
+      "semantic:equipment:360o-visor|semantic:skill:sixth-sense": {
+        "status": "applicable",
+        "fingerprint": "b7bb850adac787ee14f2ec8aa3aaab9ad0e1978465578dde3e159adaf6601e75",
+        "reason": "Verified the exact 360o-visor Equipment slug and explicit curated Army link, with a single mapped semantic identity. N5.3 English file pages 111 and 119 confirm the continuous 360-degree LoF arc versus Sixth Sense's attack-specific arc. No variant-specific exception affects this distinction."
+      }
+    }
+  },
   "itemReviews": {
+    "catalog:equipment:360o-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "85d2833213308bab4744df89d28d513a3ec45c3e775fc8bfb52f4cb82bb98ae5",
+      "reason": "Reviewed the exact 360o-visor Equipment identity, its curated Army link and N5.3 English file pages 111 and 119. The single accepted canonical comparison with Sixth Sense applies; there is no separate catalog-specific distinction warranting another pair."
+    },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",
       "fingerprint": "7ab67ba729ccafcd7df2c3e161ac628ed208e9c8498a8d17fe1a5998d56683b1",
