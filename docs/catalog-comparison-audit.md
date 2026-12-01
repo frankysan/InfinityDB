@@ -1389,6 +1389,32 @@ The remaining semantic inventory was inspected in the weapon section,
 not fully categorized. Continue with pistol families and other pending
 weapon groups, then reconcile the remaining semantic identities.
 
+### Systematic checkpoint 39 — Pistol families and firing modes
+
+Reviewed ten semantic pistol identities and the supporting Kobra Pistol
+CC Mode; refreshed the previously reviewed DA CC Weapon. Accepted ten
+comparisons covering the Normal baseline, Heavy and AP Heavy Pistol,
+Breaker, Silenced and Stun Pistol, Boarding and MULTI modes, and Kobra's
+separate BS and CC modes.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 63–68, 175, 177 and 182, Spanish file pages 68, 184 and 191; existing
+curated source dispositions. Preserve the Kobra CC Mode DA Saving Roll
+discrepancy and unresolved Anti-materiel conflict, the Stun Pistol Spanish
+Wiki conflict, and the Silenced Pistol Immunity timing question. The
+Spanish chart prints range bands for Boarding Pistol Blast Mode which
+the English chart omits; the comparison relies on the shared Direct
+Template and Intuitive Attack Traits, without adjudicating that difference.
+Printed variants without standalone identities remain expansion work.
+
+Report: `local/research/catalog-comparisons/systematic-39-final.json`
+(summary lines 52355–52388): 251 candidates, 239 accepted, twelve
+rejected; 360 of 453 semantic and 15 of 37 supporting entries reviewed,
+1,324 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Continue with pending ranged weapon families, including rifle variants
+and direct-template weapons.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

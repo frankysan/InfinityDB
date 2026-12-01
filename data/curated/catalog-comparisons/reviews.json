@@ -1687,9 +1687,134 @@
         "semantic:weapon:shock-cc-weapon",
         "semantic:weapon:viral-cc-weapon"
       ]
+    },
+    {
+      "facet": "pistol-baseline",
+      "endpoints": [
+        "semantic:weapon:assault-pistol",
+        "semantic:weapon:pistol"
+      ]
+    },
+    {
+      "facet": "pistol-modes",
+      "endpoints": [
+        "semantic:weapon:boarding-pistol",
+        "semantic:weapon:pistol"
+      ]
+    },
+    {
+      "facet": "pistol-baseline",
+      "endpoints": [
+        "semantic:weapon:heavy-pistol",
+        "semantic:weapon:pistol"
+      ]
+    },
+    {
+      "facet": "pistol-ammunition",
+      "endpoints": [
+        "semantic:weapon:ap-heavy-pistol",
+        "semantic:weapon:heavy-pistol"
+      ]
+    },
+    {
+      "facet": "pistol-protection",
+      "endpoints": [
+        "semantic:weapon:ap-heavy-pistol",
+        "semantic:weapon:breaker-pistol"
+      ]
+    },
+    {
+      "facet": "pistol-ammunition",
+      "endpoints": [
+        "semantic:weapon:breaker-pistol",
+        "semantic:weapon:silenced-pistol"
+      ]
+    },
+    {
+      "facet": "pistol-effects",
+      "endpoints": [
+        "semantic:weapon:breaker-pistol",
+        "semantic:weapon:stun-pistol"
+      ]
+    },
+    {
+      "facet": "pistol-modes",
+      "endpoints": [
+        "semantic:weapon:heavy-pistol",
+        "semantic:weapon:multi-pistol"
+      ]
+    },
+    {
+      "facet": "pistol-modes",
+      "endpoints": [
+        "semantic:weapon:heavy-pistol",
+        "semantic:weapon:kobra-pistol"
+      ]
+    },
+    {
+      "facet": "cc-weapon-mode",
+      "endpoints": [
+        "semantic:weapon:da-cc-weapon",
+        "semantic:weapon:kobra-pistol-cc"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:ap-heavy-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fb3688c85424573d83fa6605da8713c26885029f335f62769050f40f2aefc19a",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Heavy Pistol and Breaker Pistol; distinguish AP against ARM from Shock against ARM and AP against BTS."
+    },
+    "semantic:weapon:assault-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e39c482bdc5c17040be636117339cc0ec85fbae7bbda305d6d96133a490f9aaa",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Pistol; shared Normal Ammunition and ARM, different PS and Burst."
+    },
+    "semantic:weapon:boarding-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ac008d7f0aa55f0c3be7906ebc0fdcfa4fd5aa7e43506cf6e14caa78717e7499",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Pistol; preserve distinct Hit and Blast Modes. The Spanish chart prints range bands for Blast Mode that the English chart omits; do not resolve that presentation difference here."
+    },
+    "semantic:weapon:breaker-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad89e3573874a559b157de059e4e69667ef2b96d32ca3a4fe49269c47a5bb011",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare AP Heavy Pistol, Silenced Pistol and Stun Pistol; distinguish protection, combined effects and Non-Lethal resolution."
+    },
+    "semantic:weapon:heavy-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5e7f22bee86a173513c2a8f8a942a1f8b3835e447d2b1de243231d7dd6e639ae",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Pistol, AP Heavy Pistol, Kobra and MULTI Pistol; preserve the fixed Shock profile and separate selectable modes."
+    },
+    "semantic:weapon:kobra-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0a5007fb6923985a05e0378edd06f95cb3a3ea7c72c5c527af510cfdeb1dd0a2",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Heavy Pistol through the Shock BS Mode; retain separate DA CC Mode and its scoped source discrepancies."
+    },
+    "semantic:weapon:kobra-pistol-cc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "279ec3f337ce698e9d72e96dd907d655fb3b7bac4378ee863ad2936009c5bd8a",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare DA CC Weapon; the DA rule establishes two Saving Rolls despite the printed one. Preserve the existing unresolved Anti-materiel source conflict and independent BS Mode."
+    },
+    "semantic:weapon:multi-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6f6d5b9c7a643e92853d22f6092e373c274a97310bc8fc6741ead1cb526ffe03",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Heavy Pistol; keep AP, Shock and Anti-materiel DA modes separate."
+    },
+    "semantic:weapon:pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d31981f44ac4dfc4c27b518329e3cc3c11b2eaa44a48d40b335f3a45d84fef03",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Normal baseline for Assault, Boarding and Heavy Pistol; distinguish PS, Burst and mode-specific effects."
+    },
+    "semantic:weapon:silenced-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9d0734477349b5d400e010798a4fa1e4dbd782989898c18476bc8dca5f25b683",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Breaker Pistol; preserve combined AP+Shock, conditional Silent and the existing unresolved Immunity timing question."
+    },
+    "semantic:weapon:stun-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7e67fee2d380a6004c32c1050b43e98e026edd23f47fb2f97ac112e1f44a932",
+      "reason": "Reviewed English N5.3 file pages 63–68, 175 and 182 as applicable, Spanish chart page 191 and existing curated source notes. Compare Breaker Pistol; preserve one BTS Saving Roll, Non-Lethal and Stunned. Existing Spanish Wiki chart conflict remains unresolved."
+    },
     "semantic:weapon:ap-cc-weapon": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "cbac4ce8110f53f4a677953ed1175104893597617319d4bdb3c85183bbeb6848",
@@ -1707,8 +1832,8 @@
     },
     "semantic:weapon:da-cc-weapon": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8e38ddf658df2ea815318d50f2321a09d87fd36c5b4ca9425448cb8aa410d4f3",
-      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare CC Weapon and EXP CC Weapon; two mandatory Saving Rolls, one Wound per failure and Anti-materiel."
+      "fingerprint": "29fcb2334eabed758070f9180b5877afaaf4e469b88b09e09db1312e722872a7",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare CC Weapon and EXP CC Weapon; two mandatory Saving Rolls, one Wound per failure and Anti-materiel. Checkpoint 39 additionally compares Kobra Pistol CC Mode using pages 64, 68 and 182 and Spanish pages 68 and 191; retain its distinct PS and source conflicts."
     },
     "semantic:weapon:e-m-cc-weapon": {
       "status": "reviewed-with-comparisons",
@@ -8108,6 +8233,260 @@
             184
           ],
           "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-heavy-pistol|semantic:weapon:breaker-pistol": {
+      "status": "accepted",
+      "fingerprint": "429fe94115e870aa88ee9dabb3d0679a279e4f893716eaace693a8a9b926d3b8",
+      "reason": "Contrast the two AP sidearms' Saving Attributes and PS.",
+      "description": "Both have Burst 2 and one AP Saving Roll per hit, but AP Heavy Pistol has PS 6 against halved ARM, whereas Breaker Pistol has PS 8 against halved BTS. Both apply the rounded-up halving rule to their specified Attribute.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-heavy-pistol|semantic:weapon:heavy-pistol": {
+      "status": "accepted",
+      "fingerprint": "26cb7a6e1b0a10eb6ba990a71c1f5d8698980b22d573459d926e08eee4213251",
+      "reason": "Compare the two Heavy Pistol ammunition profiles.",
+      "description": "Both have PS 6, Burst 2 and one Saving Roll per hit. AP Heavy Pistol uses AP Ammunition against halved ARM; Heavy Pistol uses Shock Ammunition against full ARM, with Shock's additional effects against applicable targets.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:assault-pistol|semantic:weapon:pistol": {
+      "status": "accepted",
+      "fingerprint": "291d63959d4af16f9da5722f9dc116d69d4cdcfb062ef0bf0ba83007a17508a0",
+      "reason": "Compare the Normal Ammunition sidearms' base profiles.",
+      "description": "Both use Normal Ammunition with one ARM Saving Roll per hit. Assault Pistol has PS 7 and Burst 4; Pistol has PS 9 and Burst 2.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:boarding-pistol|semantic:weapon:pistol": {
+      "status": "accepted",
+      "fingerprint": "f5497d3a73bfb7f43872f42297922ce150d460274d424c85111f4f82ee440c6a",
+      "reason": "Compare the standard sidearm with the Boarding Pistol's selectable attack modes.",
+      "description": "Both use Normal Ammunition with one ARM Saving Roll per hit. Pistol has PS 9 and Burst 2. Boarding Pistol has PS 7 in both modes: Hit Mode uses Burst 2 and Range MODs; Blast Mode uses Burst 1, a Small Teardrop Direct Template and Intuitive Attack when its requirements are met. Do not combine the two modes' effects.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            175,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:breaker-pistol|semantic:weapon:silenced-pistol": {
+      "status": "accepted",
+      "fingerprint": "c57f0a88569718e744a7d32d468913b3487529e5cb03a16601e1bd69e227b1c2",
+      "reason": "Compare AP with combined AP+Shock and the conditional Silent Trait.",
+      "description": "Both have PS 8, Burst 2 and one Saving Roll against halved BTS. Breaker Pistol uses AP; Silenced Pistol adds Shock and Silent (-6). Silent applies to a Face to Face Dodge when the attacker is inside the target's ZoC but outside its LoF, not to all reactions. The existing unresolved Immunity/Silent timing question remains open.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            67,
+            175,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:breaker-pistol|semantic:weapon:stun-pistol": {
+      "status": "accepted",
+      "fingerprint": "b83eb1d79f49b833f1425833527cd230fa831a28f9c49398fd8daef04a0a3638",
+      "reason": "Distinguish BTS-based damage from Non-Lethal Stunned effects.",
+      "description": "Both have PS 8 and Burst 2. Breaker Pistol uses AP against halved BTS, inflicting a Wound per failed Saving Roll. Stun Pistol uses Stun Ammunition against full BTS, with one Saving Roll per hit and Non-Lethal and State: Stunned Traits. The bilingual PDFs agree on the Stun profile; the existing Spanish Wiki conflict remains unresolved.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:da-cc-weapon|semantic:weapon:kobra-pistol-cc": {
+      "status": "accepted",
+      "fingerprint": "328b7ca2f4e53a55272b064a683e6545ed561d70fd2f6d3f43c87490ee7f01df",
+      "reason": "Compare the dedicated DA CC profile with Kobra's specific CC Mode; preserve known publication conflicts.",
+      "description": "Both use DA Ammunition in CC with Burst 1 and two ARM Saving Rolls per hit under the DA rule. DA CC Weapon has PS 8 and Anti-materiel; Kobra Pistol (CC Mode) has PS 7. Both N5.3 PDF charts print one Saving Roll for Kobra despite the DA rule; its Anti-materiel Trait remains a documented unresolved source conflict. Neither CC effect transfers to Kobra's BS Mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            68,
+            177,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            68,
+            184,
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:heavy-pistol|semantic:weapon:kobra-pistol": {
+      "status": "accepted",
+      "fingerprint": "a70a1c258a610aa5429b33c6c6f648b98cca569b359ef579e69c26d61ad0064d",
+      "reason": "Compare the Shock BS profiles while distinguishing Kobra's independent CC Mode.",
+      "description": "Heavy Pistol has PS 6 and Burst 2 with Shock Ammunition. Kobra Pistol's BS Mode has PS 7 and Burst 2 with Shock; both require one ARM Saving Roll per BS hit. Kobra separately offers a PS 7, Burst 1 DA CC Mode, whose individual rules and documented source discrepancies must not be inherited by BS Mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            65,
+            68,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:heavy-pistol|semantic:weapon:multi-pistol": {
+      "status": "accepted",
+      "fingerprint": "837447a90919e55ee30030f3391d991b8b01280c21da9e7c24403c93071322f6",
+      "reason": "Compare a fixed Shock sidearm with separate selectable MULTI modes.",
+      "description": "Heavy Pistol has PS 6 and Burst 2 with Shock Ammunition. MULTI Pistol has PS 7 in all three modes: Burst 2 AP or Shock, or Burst 1 DA with Anti-materiel. Each attack uses one mode; the AP, Shock and DA effects and Anti-materiel Trait do not combine.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:heavy-pistol|semantic:weapon:pistol": {
+      "status": "accepted",
+      "fingerprint": "cc04a70de2ccab665290f3c8852b444feb04a5cc36a75ef21e38330dfb6a9c1d",
+      "reason": "Compare the baseline pistol and Heavy Pistol's Shock profile.",
+      "description": "Both have Burst 2 and one ARM Saving Roll per hit. Pistol has PS 9 and Normal Ammunition, whereas Heavy Pistol has PS 6 and Shock Ammunition, with Shock's additional effects against applicable targets.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            182
+          ],
+          "section": "Pistols, applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            191
+          ],
+          "section": "Pistolas and applicable weapon profiles"
         }
       ],
       "reviewedOn": "2026-12-01"
