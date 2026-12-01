@@ -2081,6 +2081,32 @@ No stale, missing or orphan decisions.
 Next, review detection, reaction and visibility-related Skills,
 retaining their eligible targets, Roll modifiers and cancellation rules.
 
+### Systematic checkpoint 62 — Reaction Skills
+
+Reviewed Alert, Dodge, Look Out and Reset. Accepted eight applicability
+decisions covering five existing canonical pairs.
+
+Alert retains its automatic Conclusion timing and lack of prior activation
+or ARO; Look Out instead grants designated allies facing-only Dodge
+(PH-3) AROs, including outside ordinary LoF and ZoC. Dodge retains its
+PH and movement parameters, opposing Roll MODs, special die and ARM+3
+occurrence, including the unresolved PDF/Wiki timing discrepancy.
+Reset retains its WIP-based Comms and Guided defense, state cancellation,
+cumulative state MODs and Sixth Sense exceptions. Zero Pain does not
+grant Reset's additional effects.
+
+Report: `local/research/catalog-comparisons/systematic-62-final.json`
+(summary lines 58534–58548): 112 applicable and 217 pending applicability
+decisions; 22 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 543 of 1,699 items reviewed, including 53 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review the remaining detection and visibility Skills: Discover,
+Sensor, Combat Instinct, Sixth Sense, Surprise Attack, Mimetism and
+Marksmanship. Preserve their target, timing and variant qualifications.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

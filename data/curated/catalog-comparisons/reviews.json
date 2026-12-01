@@ -2685,6 +2685,54 @@
         "fingerprint": "8dbf9b13a7556ebe38b0ec410abe8af7d238e350c09439e04808a34a7784878d",
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
+    },
+    "catalog:skills:alert": {
+      "semantic:skill:alert|semantic:skill:dodge": {
+        "status": "applicable",
+        "fingerprint": "dfd7cfc6de87b5c6b2cd2dca55fcee612edb74d0e80db7add0c3cae7bb5b3141",
+        "reason": "Verified exact rules-only Alert identity and Conclusion timing after Saving Rolls; optional automatic facing change requires no prior activation or ARO and cannot evade attacks or grant reactions."
+      },
+      "semantic:skill:alert|semantic:skill:look-out": {
+        "status": "applicable",
+        "fingerprint": "dad97371f68fc007b6fd258666b282e249bc3d9f408b6fa68c0639239f138c89",
+        "reason": "Verified Alert's automatic no-Roll eligibility, including no prior ARO, distinct from Look Out's declared ARO and designated allies' Dodge PH-3 Rolls."
+      }
+    },
+    "catalog:skills:dodge": {
+      "semantic:equipment:bangbomb|semantic:skill:dodge": {
+        "status": "applicable",
+        "fingerprint": "28e0429e2f87ee92de6fa332ed57a0c97795ae1b8433b0165e365c46dab7139e",
+        "reason": "Verified Dodge family and ARM+3 occurrence specifically; distinguish ARM Saving Roll bonus from Bangbomb PH MOD. Preserve unresolved bilingual PDF/Wiki timing discrepancy and do not generalize to other Dodge variants."
+      },
+      "semantic:skill:alert|semantic:skill:dodge": {
+        "status": "applicable",
+        "fingerprint": "1670de57f56b4acbd9def78c13a4c64753c201b91dc4344aa429d86acb6adc88",
+        "reason": "Verified exact Dodge identity and PH modifiers, fixed PH replacements, movement bonuses, opposing Roll MODs and special die. Dodge remains a rolled declaration with potential repositioning, unlike automatic Alert facing adjustment."
+      },
+      "semantic:skill:dodge|semantic:skill:reset": {
+        "status": "applicable",
+        "fingerprint": "067fc47745c0bb6049f740deb3d1feb94afed03082bb8e792c77210227774259",
+        "reason": "Verified Dodge family, PH-based evasion and state cancellation, including valid relocation to leave Engaged. Preserve shared Guided defense and separate Reset WIP and state rules; Dodge parameters do not change these distinctions."
+      }
+    },
+    "catalog:skills:look-out": {
+      "semantic:skill:alert|semantic:skill:look-out": {
+        "status": "applicable",
+        "fingerprint": "53cdf410f24397380c586707769821b95a4d53628df39552a71e1c9a2d21a369",
+        "reason": "Verified exact Look Out identity and declaring Trooper LoF condition. Designated allies without prior ARO make a facing-only Dodge PH-3, even outside ordinary LoF/ZoC; opposed only when Dodge can oppose an incoming Attack."
+      }
+    },
+    "catalog:skills:reset": {
+      "semantic:hacking-program:zero-pain|semantic:skill:reset": {
+        "status": "applicable",
+        "fingerprint": "5e94a97e7b65643901f9aa5dc060cf31795b9e5cfd922237c59a62d9acad6e26",
+        "reason": "Verified exact Reset family and WIP-based opposition to Comms and Guided Attacks, plus state cancellation. Zero Pain's distinct dice and opponent MOD do not grant Reset's additional effects."
+      },
+      "semantic:skill:dodge|semantic:skill:reset": {
+        "status": "applicable",
+        "fingerprint": "3790e7e484ca6ddb4abf9251ce2bb73dd1bc29f04a81dc529adb49b2f398c832",
+        "reason": "Verified Reset WIP, shared Guided defense, Targeted, Immobilized-B and Isolated cancellation, cumulative state MODs and Sixth Sense exceptions. The canonical contrast remains applicable; its examples of canceled States are not exhaustive."
+      }
     }
   },
   "itemReviews": {
@@ -2932,6 +2980,26 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:alert": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "797f0ec93353ba7517d05bfbbfcde8bb6814d39bdeeeea6c66f3bbc91ee4b42b",
+      "reason": "Verified exact Alert identity and automatic Conclusion timing, no prior activation or ARO, and facing-only effect. Both existing comparisons apply."
+    },
+    "catalog:skills:dodge": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7eaf863012ce1b0ef78bd0f81d357e14cee1ba7974d7addcdb500352add4d959",
+      "reason": "Verified exact Dodge family, PH modifiers and replacements, movement bonuses, opposing Roll modifiers, special die and ARM+3 occurrence. All three comparisons apply with distinct attack eligibility and state cancellation; retain unresolved PDF/Wiki ARM+3 timing discrepancy."
+    },
+    "catalog:skills:look-out": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b684d294b87f3bf15be7d2517ff92c2b0a2db87c78d747890dab912f159114fb",
+      "reason": "Verified exact Look Out identity, LoF requirement and designated allies' facing-only Dodge PH-3 AROs, including outside ordinary LoF/ZoC and conditional Face to Face Rolls. The Alert comparison applies."
+    },
+    "catalog:skills:reset": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fb7110d1f291e504d33f5c1239f2d8bb56944942413e0756b1e4586662b71e9c",
+      "reason": "Verified exact Reset family, Comms and Guided defense, state cancellation and cumulative WIP MODs with Sixth Sense exceptions. Both canonical comparisons apply."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",
