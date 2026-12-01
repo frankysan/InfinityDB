@@ -2,6 +2,55 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:chain-colt",
+        "catalog:weapons:light-flamethrower"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:chain-rifle",
+        "catalog:weapons:heavy-flamethrower"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-flamethrower",
+        "catalog:weapons:light-flamethrower"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:e-marat",
+        "catalog:weapons:zapper"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-riotstopper",
+        "catalog:weapons:light-riotstopper"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:e-marat",
+        "catalog:weapons:heavy-riotstopper"
+      ]
+    },
+    {
+      "facet": "direct-template-profile",
+      "endpoints": [
+        "catalog:weapons:e-marat",
+        "catalog:weapons:pulzar"
+      ]
+    },
+    {
       "facet": "high-burst-ranged-profile",
       "endpoints": [
         "catalog:weapons:ap-heavy-machine-gun",
@@ -2593,6 +2642,54 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:chain-colt": {
+      "semantic:weapon:chain-colt|semantic:weapon:chain-rifle": {
+        "status": "applicable",
+        "fingerprint": "33774eacfc9667403137e37622df6eac9a5ed8af9e774042e901088b4df2b6ea",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same PS 7/B1 Normal ARM, one roll and Intuitive Attack; Small versus Large Teardrop."
+      },
+      "semantic:weapon:chain-colt|semantic:weapon:nanopulser": {
+        "status": "applicable",
+        "fingerprint": "3542a64cd82e1746ce6f61002fe74abee1053616668e8f11b08c981bc8d516f8",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same Small Teardrop, PS 7/B1 Normal and Intuitive Attack; ARM versus BTS."
+      }
+    },
+    "catalog:weapons:chain-rifle": {
+      "semantic:weapon:chain-colt|semantic:weapon:chain-rifle": {
+        "status": "applicable",
+        "fingerprint": "15ddfc477e799b9a12fd774e35c903cadb1adc98ba566c3429a217126e1ea5d0",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same PS 7/B1 Normal ARM, one roll and Intuitive Attack; Small versus Large Teardrop."
+      },
+      "semantic:weapon:chain-rifle|semantic:weapon:pulzar": {
+        "status": "applicable",
+        "fingerprint": "9e5899886546842b845aaeb780fcf5a8d67b067ab90277bb4774648b28dcf036",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same Large Teardrop, PS 7/B1 Normal and Intuitive Attack; ARM versus BTS."
+      }
+    },
+    "catalog:weapons:nanopulser": {
+      "semantic:weapon:chain-colt|semantic:weapon:nanopulser": {
+        "status": "applicable",
+        "fingerprint": "4abb8eb0f5c8e8f0306ae82aadf53559cd4b1258628b974a77a4c7244eaa9bab",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same Small Teardrop, PS 7/B1 Normal and Intuitive Attack; ARM versus BTS."
+      },
+      "semantic:weapon:nanopulser|semantic:weapon:pulzar": {
+        "status": "applicable",
+        "fingerprint": "fa51135187098d73e750f2b5ed1c6f5882ee91cfb7bc786a005aece0af9e4ba3",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same PS 7/B1 Normal BTS, one roll and Intuitive Attack; Small versus Large Teardrop."
+      }
+    },
+    "catalog:weapons:pulzar": {
+      "semantic:weapon:chain-rifle|semantic:weapon:pulzar": {
+        "status": "applicable",
+        "fingerprint": "08dca8316ab5f4dae6a560b918cababe66e6a5c1ec74712d743cf6899799b707",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same Large Teardrop, PS 7/B1 Normal and Intuitive Attack; ARM versus BTS."
+      },
+      "semantic:weapon:nanopulser|semantic:weapon:pulzar": {
+        "status": "applicable",
+        "fingerprint": "f2ddc69ff9647454d0836b6bc20278114f36de5e2ea9182a53bc51f1bb27a1ed",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 186–187 and ES pp. 194–196. Same PS 7/B1 Normal BTS, one roll and Intuitive Attack; Small versus Large Teardrop."
+      }
+    },
     "catalog:weapons:hyper-rapid-magnetic-cannon": {
       "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-heavy-machine-gun": {
         "status": "applicable",
@@ -4493,6 +4590,56 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:chain-colt": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "33f6b92ffe5ed3f832fb96a2757f56e659ba11ae830479b03cc652863baf1252",
+      "reason": "Verified exact catalog identity and Army metadata source ID 80 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 194. PS 7/B1 Normal ARM, one roll, Small Teardrop and Intuitive Attack. Chain Rifle and Nanopulser semantic comparisons and direct Light Flamethrower comparison apply."
+    },
+    "catalog:weapons:chain-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0ebb3e5052e0a149645407c3ef0dd420c790ce2256ea78b58318eae96c8b0422",
+      "reason": "Verified exact catalog identity and Army metadata source ID 18 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 194. PS 7/B1 Normal ARM, one roll, Large Teardrop and Intuitive Attack. Chain-colt and Pulzar semantic comparisons and direct Heavy Flamethrower comparison apply."
+    },
+    "catalog:weapons:e-marat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e285cd31521a93c01bd4845bf4bda9d26674f38a6433f28e948229240fd96e03",
+      "reason": "Verified exact catalog identity and Army metadata source ID 23 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 195. PS 7/B1 E/M BTS/2 two rolls, Large Teardrop, Non-Lethal, Intuitive Attack and [**]. Direct Zapper, Heavy Riotstopper and Pulzar comparisons distinguish size, Saving Attributes and effects."
+    },
+    "catalog:weapons:heavy-flamethrower": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "31424aa6b207ff647dda0b41ab8c463b13e6ce68fcea636e95d14feac802e0c2",
+      "reason": "Verified exact catalog identity and Army metadata source ID 57 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 189. PS 6/B1 Normal ARM one roll, Large Teardrop, Intuitive Attack and Continuous Damage. Compare Chain Rifle and Light Flamethrower."
+    },
+    "catalog:weapons:heavy-riotstopper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7502874ab5e1cec0bb79a6b193682407e3d686522df4c1fc4f7f71772bb7719c",
+      "reason": "Verified exact catalog identity and Army metadata source ID 188 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 192. B1 PARA PH-6, no PS, Large Teardrop, Intuitive Attack, Non-Lethal and Immobilized-A. Army and English chart give one roll, confirmed by PARA rules (EN p. 65); Spanish chart leaves count unspecified. Compare Light Riotstopper and E/Marat."
+    },
+    "catalog:weapons:light-flamethrower": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2d3b2adddf2b0962e9a6f93af16de4b9dd9d3ca5661c73d31c355c1698788f15",
+      "reason": "Verified exact catalog identity and Army metadata source ID 56 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 189. PS 7/B1 Normal ARM one roll, Small Teardrop, Intuitive Attack and Continuous Damage. Compare Chain-colt and Heavy Flamethrower."
+    },
+    "catalog:weapons:light-riotstopper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5c9431d3bf49647fbde0c05182e997cbf32e22dde41332b315108ce087be3e2f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 187 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 192. B1 PARA PH-6, no PS, Small Teardrop, Intuitive Attack, Non-Lethal and Immobilized-A. Army and English chart give one roll, confirmed by PARA rules (EN p. 65); Spanish chart leaves count unspecified. Compare Heavy Riotstopper."
+    },
+    "catalog:weapons:nanopulser": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f71aceae819775265d114cd1dfa5bbd90671bf68e46b9ede85263bc743553d0f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 65 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 7/B1 Normal BTS one roll, Small Teardrop and Intuitive Attack. Chain-colt and Pulzar semantic comparisons apply."
+    },
+    "catalog:weapons:pulzar": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "94a2f8b4258bf978315ae7c35afe49970deb7c2055631eebc70ccad58c35a414",
+      "reason": "Verified exact catalog identity and Army metadata source ID 145 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 196. PS 7/B1 Normal BTS one roll, Large Teardrop and Intuitive Attack. Chain Rifle and Nanopulser semantic comparisons and direct E/Marat comparison apply."
+    },
+    "catalog:weapons:zapper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "767c12b2110baca058775750e78baea564c56eb937bb24a065fabe65fd30e1ea",
+      "reason": "Verified exact catalog identity and Army metadata source ID 175 (2026-11-25 archive), N5.3 EN p. 188 and ES p. 196. PS 7/B1 E/M BTS/2 two rolls, Small Teardrop, Non-Lethal, Intuitive Attack and [**]. E/Marat comparison distinguishes template size."
+    },
     "catalog:weapons:ap-heavy-machine-gun": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8e194b4aaa0a0f4aee1614404391143bc6cf86ee1ec4bc462b3e4781977941c6",
@@ -8200,6 +8347,181 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:chain-colt|catalog:weapons:light-flamethrower": {
+      "status": "accepted",
+      "fingerprint": "00298ba413741f604a5f2f3c63657ee3b6155d05881ad5539bebbe9680949cdf",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use the Small Teardrop Direct Template, PS 7, Burst 1, Normal Ammunition, one ARM Saving Roll per hit and Intuitive Attack. Light Flamethrower additionally has Continuous Damage.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            186
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189,
+            194
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:chain-rifle|catalog:weapons:heavy-flamethrower": {
+      "status": "accepted",
+      "fingerprint": "c372da2b71c8fd18eda0e269319831cfacdfdd3b791a75248c386c2f6acda318",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use the Large Teardrop Direct Template, Burst 1, Normal Ammunition, one ARM Saving Roll per hit and Intuitive Attack. Heavy Flamethrower has PS 6 and Continuous Damage, compared with Chain Rifle's PS 7 and no Continuous Damage.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            186
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189,
+            194
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-flamethrower|catalog:weapons:light-flamethrower": {
+      "status": "accepted",
+      "fingerprint": "c553b42443ad04c58895808eb67eb638fc4ec6abd6f601b73634a6f3b0dd7314",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use Burst 1, Normal Ammunition, one ARM Saving Roll per hit, Intuitive Attack and Continuous Damage. Heavy Flamethrower uses the Large Teardrop and PS 6; Light Flamethrower uses the Small Teardrop and PS 7.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-marat|catalog:weapons:zapper": {
+      "status": "accepted",
+      "fingerprint": "8a9e8af05ca77f630efa65c1be97af20eb39b883c0eba4c41204a7641eb6b910",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use PS 7, Burst 1, E/M Ammunition, two halved-BTS Saving Rolls per hit, Intuitive Attack and Non-Lethal. E/Marat uses the Large Teardrop Direct Template; Zapper uses the Small Teardrop.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            188
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195,
+            196
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-riotstopper|catalog:weapons:light-riotstopper": {
+      "status": "accepted",
+      "fingerprint": "f23766b1b849fc80142b5dde19d3b84d84d12d1849435e43a4ba36281aa4d357",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use Burst 1, PARA Ammunition, a PH-6 Roll per hit, Intuitive Attack and Non-Lethal, with failed rolls causing Immobilized-A. Heavy Riotstopper uses the Large Teardrop; Light Riotstopper uses the Small Teardrop. The Spanish chart omits the roll count, which Army and the English chart and PARA rules support.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            65,
+            184
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-marat|catalog:weapons:heavy-riotstopper": {
+      "status": "accepted",
+      "fingerprint": "dfb3bb1244a3721dc730b6b49bdcd5843194c208c958b3bbcdda5dc22cc6c9d6",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both are Burst 1 Non-Lethal Large Teardrop Direct Template weapons with Intuitive Attack. E/Marat uses PS 7 E/M Ammunition with two halved-BTS Saving Rolls; Heavy Riotstopper instead uses PARA with a PH-6 Roll causing Immobilized-A on failure, without PS. The Spanish Riotstopper chart omits the roll count.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            184,
+            186
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192,
+            195
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-marat|catalog:weapons:pulzar": {
+      "status": "accepted",
+      "fingerprint": "b7f357758e4f526df1dd87d29b25151a66aec91e5deedb20f766198d253010dc",
+      "reason": "Compare exact direct-template profiles, distinguishing template size, PS, Saving Attributes and effects.",
+      "description": "Both use PS 7, Burst 1, a Large Teardrop Direct Template and Intuitive Attack. Pulzar uses Normal Ammunition with one BTS Saving Roll per hit; E/Marat uses Non-Lethal E/M Ammunition with two halved-BTS Saving Rolls instead.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            186,
+            187
+          ],
+          "section": "Weapon Chart: Direct Template profiles; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195,
+            196
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:ap-heavy-machine-gun|catalog:weapons:heavy-machine-gun": {
       "status": "accepted",
       "fingerprint": "b4d0ed2913b6af9fcdb10bea8adb4c8e08ec62f8037a391790b83ac0be3dbabd",

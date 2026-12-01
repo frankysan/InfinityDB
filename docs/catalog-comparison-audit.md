@@ -2822,6 +2822,35 @@ all four publication hashes unchanged.
 Next, review the remaining direct-template and shotgun families,
 followed by launchers, disposable support and unusual ranged profiles.
 
+### Systematic checkpoint 86 — Direct-template Weapon families
+
+Completed ten Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN pp. 178, 184, 186–188 /
+ES pp. 189, 192, 194–196, with EN Ammunition rules pp. 64–65.
+Recorded seven direct comparisons and eight applicable endpoints
+across four existing semantic comparisons.
+
+Chain-colt, Chain Rifle, Nanopulser and Pulzar share PS 7/B1
+Normal Ammunition and Intuitive Attack; distinguish Small/Large
+Teardrop and ARM/BTS Saving Attributes. Flamethrowers add Continuous
+Damage; the Heavy profile has PS 6 rather than the Light profile's
+PS 7. E/Marat and Zapper share PS 7/B1 Non-Lethal E/M with two
+halved-BTS rolls and differ by template size. Riotstoppers use
+PARA with no PS and PH-6 instead. Both Spanish Riotstopper chart
+rows omit the Saving Roll count; Army and the English chart specify
+one, consistent with the PARA rule (EN p. 65). Preserve this source
+discrepancy without modifying the published profiles.
+
+Report: `local/research/catalog-comparisons/systematic-86-final.json`
+(summary lines 63416–63430): 365 accepted and twelve rejected pairs;
+320 applicable and nine pending applicability decisions. Overall
+751/1,699 items reviewed, including 261/316 catalog entries
+(102/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review shotguns, then launchers, disposable support and
+remaining unusual ranged or non-lethal profiles, including Sepsitors.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
