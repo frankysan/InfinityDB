@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-support-remote",
+      "endpoints": [
+        "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345",
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2"
+      ]
+    },
+    {
+      "facet": "unit-support-remote",
+      "endpoints": [
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2",
+        "search:f4d8c5ef4380644670bd4f847396bfda2f3bdcccb4744fa3ad91bebd533b5d07"
+      ]
+    },
+    {
+      "facet": "unit-support-remote",
+      "endpoints": [
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2",
+        "search:fab0b5490c17400f07ecf7fcd2bedf8190ded8a9327397630239a0806e5de57b"
+      ]
+    },
+    {
+      "facet": "unit-support-remote",
+      "endpoints": [
+        "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d",
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2"
+      ]
+    },
+    {
+      "facet": "unit-support-remote",
+      "endpoints": [
+        "search:28e1f42871ab96edd9d76e9a9d265545fabdb4dfb9947832875fc96915e5b1a7",
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2"
+      ]
+    },
+    {
       "facet": "army-roster-scope",
       "endpoints": [
         "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c",
@@ -5211,6 +5246,36 @@
     }
   },
   "itemReviews": {
+    "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "230562ee5c0e2a72dc155164a81cd9626c77b94a4e845ff8e7d7d652c7b9e5d7",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Probot: two exact payload variants across three standard occurrences. Identical ordinary baseline support and Total Reaction loadouts; Steel Phalanx AVA 1, ALEPH/Operations AVA 2. Compare Mulebot."
+    },
+    "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1c71eae377d87fcbc9d9831152da90a529ce51b2768cc96d02171c7ee3db1e6b",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Pangguling: three exact payload variants across eight standard occurrences. Additional 12-point Light Shotgun FTO; Shindenbutai AVA 1; Ikari Immunity (Shock) and increased EVO and Total Reaction costs. Compare Mulebot."
+    },
+    "search:28e1f42871ab96edd9d76e9a9d265545fabdb4dfb9947832875fc96915e5b1a7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "29f0009803ee9a415a3fc622adf3e0678c42ade1044a618557a300cb57160dea",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Fuzzbot: one exact payload variant across three standard occurrences. Same characteristic values, three baseline loadouts and AVA 2 as Mulebot; quantity annotation differs without a demonstrated gameplay difference. Compare Mulebot."
+    },
+    "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab926fdb3f3dd6e0404c371df30b8c83af51e9b4f7c6b04683179abf06c72633",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Mulebot: one exact payload variant across eight standard occurrences. Baggage, Remote Presence, Courage; Deactivator/Repeater, EVO Hacker and Combi Rifle/Total Reaction options at 8, 14 and 17 points, AVA 2. Reference peer for five other S4 support REMs."
+    },
+    "search:f4d8c5ef4380644670bd4f847396bfda2f3bdcccb4744fa3ad91bebd533b5d07": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cbb4d989229a9abd38e84c927132dcaef0108278ddb9a92c94dbe7ac156fd258",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Kameel: one exact payload variant across six standard occurrences. Same support baseline; Total Reaction Rifle/Light Shotgun option costs 16 points, No Cube explicitly listed, AVA 2. Compare Mulebot."
+    },
+    "search:fab0b5490c17400f07ecf7fcd2bedf8190ded8a9327397630239a0806e5de57b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4ccd0dcb071167ffd08b6e5fa63f9deb3b8ceff3376acc7c4f1f0e8af29f5e4",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Salyut: three exact payload variants across five standard occurrences. Same baseline loadouts; StarCo AVA 1, otherwise AVA 2; empty versus absent weapon extras do not demonstrate a gameplay difference. Compare Mulebot."
+    },
     "search:35cb8c22b6aac36eaa49243d33192933ec7b321aed68eed5ef6a4185390d4379": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ab32e9e07f93efd7a992575a98e256df0cc727dbae529c5ae9f55abd8828b0ad",
@@ -9818,6 +9883,301 @@
     }
   },
   "pairReviews": {
+    "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345|search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
+      "status": "accepted",
+      "fingerprint": "401a33e31fdfd0fb3d61b7808dc5f943bb459b1cd7ac13163121de4921027862",
+      "reason": "Reviewed every distinct indexed source payload and Army-local occurrence for both logical units; compare the common support REM role and material loadout or availability differences.",
+      "description": "Both have the same characteristic values, Baggage, Remote Presence and Courage, with an 8-point Deactivator/Repeater option and a 14-point EVO Hacker (0.5 SWC) in their ordinary baseline loadouts. Pangguling also has a 12-point Light Shotgun/Repeater FTO option. Both normally offer a 17-point Combi Rifle/Total Reaction option, but Ikari Pangguling has Immunity (Shock) and its EVO and Total Reaction options cost 15 and 19 points respectively. Shindenbutai Pangguling has AVA 1 rather than 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/39"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/30"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/38"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/58",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2|search:f4d8c5ef4380644670bd4f847396bfda2f3bdcccb4744fa3ad91bebd533b5d07": {
+      "status": "accepted",
+      "fingerprint": "4316089f3ff0b09d805bec1ef9a614c6a554b2fde07dccfb6828a6f669a12162",
+      "reason": "Reviewed every distinct indexed source payload and Army-local occurrence for both logical units; compare the common support REM role and material loadout or availability differences.",
+      "description": "Both have the same characteristic values, Baggage, Remote Presence and Courage, with an 8-point Deactivator/Repeater option and a 14-point EVO Hacker (0.5 SWC) in their ordinary baseline loadouts. Kameel's Total Reaction/Repeater option costs 16 points and carries a Rifle and Light Shotgun instead of Mulebot's 17-point Combi Rifle. Kameel additionally lists No Cube explicitly. Both have AVA 2 in the reviewed sources.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/46"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/filters/chars/4"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/58",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2|search:fab0b5490c17400f07ecf7fcd2bedf8190ded8a9327397630239a0806e5de57b": {
+      "status": "accepted",
+      "fingerprint": "a9d9bc9865a84d42b154c568c13f98c5ab19d4203f0dac9e2cb0b2000b26d3bc",
+      "reason": "Reviewed every distinct indexed source payload and Army-local occurrence for both logical units; compare the common support REM role and material loadout or availability differences.",
+      "description": "Both have the same characteristic values, Baggage, Remote Presence and Courage, with an 8-point Deactivator/Repeater option and a 14-point EVO Hacker (0.5 SWC) in their ordinary baseline loadouts. Both also offer a 17-point Combi Rifle/Repeater with Total Reaction. Salyut has AVA 1 in StarCo instead of the usual AVA 2; Mulebot has AVA 2 throughout the reviewed lists. These are separate Army-local unit identities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/25"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/2"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/30"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/58",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d|search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
+      "status": "accepted",
+      "fingerprint": "75c4d6292279abc46e24236313887bfcb508bd6cf914b6e74f8057641bf2c012",
+      "reason": "Reviewed every distinct indexed source payload and Army-local occurrence for both logical units; compare the common support REM role and material loadout or availability differences.",
+      "description": "Both have the same characteristic values, Baggage, Remote Presence and Courage, with an 8-point Deactivator/Repeater option and a 14-point EVO Hacker (0.5 SWC) in their ordinary baseline loadouts. Both also offer a 17-point Combi Rifle/Repeater with Total Reaction. Probot has AVA 1 in Steel Phalanx rather than the usual AVA 2, whereas Mulebot has AVA 2 throughout the reviewed lists. They remain distinct Army-local unit identities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/38"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/19"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/58",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:28e1f42871ab96edd9d76e9a9d265545fabdb4dfb9947832875fc96915e5b1a7|search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
+      "status": "accepted",
+      "fingerprint": "f66fd771a32a4079cbf31a8e283e656af1fb8ac9ebdd37341ac90efec8570c93",
+      "reason": "Reviewed every distinct indexed source payload and Army-local occurrence for both logical units; compare the common support REM role and material loadout or availability differences.",
+      "description": "Both have the same characteristic values, Baggage, Remote Presence and Courage, with an 8-point Deactivator/Repeater option and a 14-point EVO Hacker (0.5 SWC) in their ordinary baseline loadouts. Both also offer a 17-point Combi Rifle/Repeater with Total Reaction, and both have AVA 2 throughout the reviewed lists. Their matching support roles and loadouts do not make them interchangeable across Army lists.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/2"
+          ],
+          "section": "Exact Army-local Unit profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/58",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c|search:748c5c46ab5f1c3ae183502793da88ad067d29f6df6b6ef46b6be6794be3b7bc": {
       "status": "accepted",
       "fingerprint": "fa3938efbc11c4a52bc650e45868f2eb5ad8425bebf2dfa87d41817998492059",

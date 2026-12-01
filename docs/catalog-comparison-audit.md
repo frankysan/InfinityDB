@@ -3531,6 +3531,34 @@ No review decisions changed: 921/1,699 items reviewed, 445 accepted
 and twelve rejected pairs. All 738 Units and 40 Scenarios remain
 pending substantive research.
 
+### Systematic checkpoint 108 — S4 support REMs
+
+Reviewed Mulebot, Pangguling, Kameel, Salyut, Probot and Fuzzbot
+using the checkpoint 107 source index. All 33 standard occurrences
+and eleven distinct exact payload variants were examined.
+Accepted five pairs using Mulebot as the common reference rather
+than introducing all fifteen possible pairs.
+
+All six share the same profile statistics, Baggage, Remote Presence
+and Courage. Their baseline Deactivator/Repeater and EVO Hacker
+options cost eight and fourteen points respectively (EVO 0.5 SWC).
+Their baseline Total Reaction options use a Combi Rifle at seventeen
+points, except Kameel's sixteen-point Rifle/Light Shotgun option.
+Kameel explicitly lists No Cube. Pangguling adds a twelve-point
+Light Shotgun FTO; Ikari Pangguling has Immunity (Shock) and
+fifteen-point EVO and nineteen-point Total Reaction options.
+Shindenbutai Pangguling, StarCo Salyut and Steel Phalanx Probot
+have AVA 1 instead of the usual AVA 2. Preserve exact Army-local
+variants and do not infer identical Fireteam eligibility.
+
+Report: `local/research/catalog-comparisons/systematic-108-final.json`.
+450 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+927/1,699 items reviewed, including 6/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: comparable S3/S4 REM families or line infantry/support specialists
+from the indexed discovery groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
