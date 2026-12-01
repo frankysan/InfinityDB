@@ -1706,6 +1706,36 @@ or orphan reviews. All four publication database hashes are unchanged.
 Continue with the remaining general rules, Skill types, Fireteam terms
 and profile help.
 
+### Systematic checkpoint 50 — Roll resolution and Skill types
+
+Reviewed seven general rules and six Skill-type identities; refreshed
+Guts Roll and Burst. Accepted Initiative Roll / Face to Face Rolls,
+Face to Face Rolls / Saving Rolls, Guts Roll / Saving Rolls, Special
+Dice / Burst, Basic Short Skills / Short Skills, Long Skills / Short
+Skills, and ARO Skills / Automatic Skills.
+
+Automatic Reaction Order, Modifiers Explained, Order Expenditure Sequence
+and Deployment Skills received no standalone comparisons: shared procedures,
+notation or classification rather than alternative mechanics. Preserve the
+legal Order combinations, explicit ARO authorization, and the distinction
+between opposition, hit effects and post-attack morale.
+
+Evidence: verified English and Spanish N5.3 and English FAQ SHA-256 pins;
+English file pages 13–15, 24–25, 37–39, 45, 75–76 and 136, Spanish file
+pages 75 and 140, FAQ file page 3, and existing curated reconciliations.
+Retain the unresolved Spanish Fireteam dice-cap discrepancy; +1 SD does
+not increase Burst, and Coordinated Orders retain applicable SD MODs.
+
+Report: `local/research/catalog-comparisons/systematic-50-final.json`
+(summary lines 53729–53762): 289 candidates, 277 accepted, twelve
+rejected; 432 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,245 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+Remaining semantic inventory: seven general rules, two Fireteam terms
+and twelve profile-help records. Finish these before the supporting layer
+and explicit catalog comparison applicability work.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -1974,9 +1974,123 @@
         "semantic:template:large-teardrop-template",
         "semantic:template:small-teardrop-template"
       ]
+    },
+    {
+      "facet": "roll-resolution",
+      "endpoints": [
+        "semantic:rule:face-to-face-rolls",
+        "semantic:rule:initiative-roll"
+      ]
+    },
+    {
+      "facet": "roll-resolution",
+      "endpoints": [
+        "semantic:rule:face-to-face-rolls",
+        "semantic:rule:saving-rolls"
+      ]
+    },
+    {
+      "facet": "post-attack-rolls",
+      "endpoints": [
+        "semantic:rule:guts-roll",
+        "semantic:rule:saving-rolls"
+      ]
+    },
+    {
+      "facet": "dice-and-burst",
+      "endpoints": [
+        "semantic:rule:special-dice",
+        "semantic:trait:burst-b"
+      ]
+    },
+    {
+      "facet": "skill-declaration-types",
+      "endpoints": [
+        "semantic:skill-type:basic-short-skill",
+        "semantic:skill-type:short-skill"
+      ]
+    },
+    {
+      "facet": "skill-declaration-types",
+      "endpoints": [
+        "semantic:skill-type:long-skill",
+        "semantic:skill-type:short-skill"
+      ]
+    },
+    {
+      "facet": "skill-declaration-types",
+      "endpoints": [
+        "semantic:skill-type:aro",
+        "semantic:skill-type:automatic"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:automatic-reaction-order": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "452aa03b291a49abdd3bb0c08eb28d548a7ba291a0463f68bfb6e358639e3552",
+      "reason": "Reviewed N5.3 English file pages 13–14. Governs reactive eligibility, timing, one ARO per enemy Order, activated targets, default B1 and no split reactive Burst. The ARO Skill type has a separate comparison with Automatic Skills; the general rule is not an alternative declaration or activation mechanism. Preserve specific delayed reactions and simultaneous resolution."
+    },
+    "semantic:rule:face-to-face-rolls": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5e8b2baa413caa24882f1e87363bc5884dcb28140d66bb81fffc47033f8b352c",
+      "reason": "Reviewed N5.3 English file pages 15, 24–25 and 37. Compare Initiative Roll and Saving Rolls; preserve direct opposition, cancellation by higher successful dice, Critical priority and mutual Critical cancellation, ties, independent Normal Rolls when actions do not oppose, and Dodge/Reset protection limited to the reacting Trooper."
+    },
+    "semantic:rule:initiative-roll": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0bf7659caa4189f158342c31c2a03f0ff0548aae0b98455b5aac4a36d73071c4",
+      "reason": "Reviewed N5.3 English file pages 15 and 25. Compare ordinary Face to Face Rolls. Preserve Lieutenant WIP as Open Information, repeating ties or two failures, separate Initiative and Deployment choices, and fixed turn order."
+    },
+    "semantic:rule:modifiers-explained": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5d213979dfcde69c204ba3500cccb20cf0878d4f89a78ecd641666871f268007",
+      "reason": "Reviewed N5.3 English file page 75 and curated reconciliation. Shared notation and scope, not an independent Roll or action. Preserve entry-specific MODs, positive/negative recipients, Face to Face restriction for non-Automatic negative MODs, replacement Attributes, single-die ReRoll and distinction between Burst and SD; compare the latter separately."
+    },
+    "semantic:rule:order-expenditure-sequence": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "69813b67795723edd165e7cec096a30c6a174d899c7b00a00d57ee3e0c3006da",
+      "reason": "Reviewed N5.3 English file pages 13–15 and curated sequence. Shared Order procedure, not an alternative Order or Skill. Preserve fixed declaration choices, reactive checks, applicable Requirements checks, invalid declarations becoming Idle, spent Disposable uses, simultaneous resolution and beneficial-before-detrimental effects."
+    },
+    "semantic:rule:saving-rolls": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1639b3d01c950a5b10c8b9244c7f5efeefeae74873155a00e572432bcfdb7692",
+      "reason": "Reviewed N5.3 English file pages 25 and 37–38. Compare Face to Face Rolls and Guts Roll. Preserve ordinary ARM/BTS plus PS and permitted MODs, other saving Attributes, number of saves, Critical extra save, combined rolls and specified failure effects."
+    },
+    "semantic:rule:special-dice": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "317b12df4cfd5d55119f374f30b868505760372b9dcead4a114512dec079b767",
+      "reason": "Reviewed N5.3 English file pages 75 and 136, Spanish file pages 75 and 140, FAQ file page 3 and curated reconciliation. Compare Burst; SD does not increase Burst or expend extra Disposable uses. Preserve target-specific discard, Active Player choosing first, Long Skill and no-Roll restrictions and explicit exceptions, Coordinated Orders and unresolved Spanish Fireteam dice-cap discrepancy."
+    },
+    "semantic:skill-type:aro": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c390b0b816efd222bafa500a8e6da517799df874447e87629aea0242085e21e8",
+      "reason": "Reviewed N5.3 English file pages 13 and 76. Compare Automatic Skills; ARO is separate explicit reactive authorization and does not follow from an Active-Turn Skill classification. Preserve applicable eligibility and declaration rules."
+    },
+    "semantic:skill-type:automatic": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9b716eb7cfba8429a10236f0582be6ce098f9a9fd039024842e4458a99db3098",
+      "reason": "Reviewed N5.3 English file pages 13 and 76. Compare ARO Skills. Automatic Skills require no Order, ARO or Roll of their own; their individual timing and requirements still apply."
+    },
+    "semantic:skill-type:basic-short-skill": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e1e5170fdb3ba89ab102e1295589fc7a8cb8af186bbbabd0213a3a2768b9549",
+      "reason": "Reviewed N5.3 English file pages 13–14 and 76. Compare ordinary Short Skills; preserve legal two-Skill Order combinations and declaration order."
+    },
+    "semantic:skill-type:deployment-skill": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d55e5ed42b0f049873a170477618c2ded33fdb024dbac795dd05ae4efb52db56",
+      "reason": "Reviewed N5.3 English file page 76. Defines deployment timing and usual placement rules, not another deployment method. Concrete deployment Skills have their own comparisons and exceptions; this classification does not establish a general Order declaration."
+    },
+    "semantic:skill-type:long-skill": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "46f30f344226150f9c94165cd6507b1e80d68e51ff98692027cc96c6bcc8dbbc",
+      "reason": "Reviewed N5.3 English file pages 13 and 76. Compare ordinary Short Skills; Long Skill spends an entire Order in the Active Turn and cannot be combined with another declared Skill."
+    },
+    "semantic:skill-type:short-skill": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "271add2eb64624b86abb289c95265861fe6d966ba40c810f2cd700a3db773231",
+      "reason": "Reviewed N5.3 English file pages 13–14 and 76. Compare Basic Short and Long Skills. Preserve Basic Short first declaration, no combination of two ordinary Short Skills, and separate ARO authorization."
+    },
     "semantic:rule:access-width": {
       "status": "reviewed-no-comparison",
       "fingerprint": "5d2ea562592a38747a6fbe299d5d158bce8d8f2ad9857c0cd5f7722e72946a87",
@@ -2843,9 +2957,9 @@
       "reason": "Reviewed N5.3 English file pages 39 and 175 and curated Fireteam bonus reconciliation. Compare BS Weapon (PH). Uses WIP instead of BS with corresponding BS rules and MODs; cannot use BS Attack (Guided) or the BS Attack (Shock) Skill. Distinguish the latter from printed Shock Ammunition and ordinary WIP-based BS Attacks, not Discover. Preserve Level 4 Fireteam Attribute bonus scope."
     },
     "semantic:trait:burst-b": {
-      "status": "reviewed-no-comparison",
-      "fingerprint": "0ef65c179253e55cfb3670d3c8d1ff7b4d363c09f0a046d5819d0e87ca9b62a7",
-      "reason": "Reviewed N5.3 English file pages 39, 45 and 175. Burst specifies the number of dice, or template placements as applicable; selection and distribution follow the declaration and weapon rules. Not the number of Saving Rolls or a standalone alternative to Burst: Single Target, which restricts allocation."
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "311e5b5fe61e470f4dcfcd77606fad716283885cb0a6a593f9dc7effe4d2466b",
+      "reason": "Reviewed N5.3 English file pages 39, 45 and 175. Burst specifies the number of dice, or template placements as applicable; selection and distribution follow the declaration and weapon rules. Not the number of Saving Rolls or a standalone alternative to Burst: Single Target, which restricts allocation. Compare Special Dice using N5.3 English pages 75 and 136; extra selection dice do not increase Burst or spend additional Disposable uses."
     },
     "semantic:trait:burst-single-target": {
       "status": "reviewed-no-comparison",
@@ -3813,9 +3927,9 @@
       "reason": "Reviewed N5.3 file pages 16–18, 146, 168 and 170. Loss of Lieutenant is the meaningful army-level comparison; the individual Retreat State is a consequence of this situation, not an alternative. Preserve Tactical Phase threshold, undeployed survivors, scenario-specific end conditions, skipped Impetuous Phase, evacuation, recovery and inability to appoint a replacement Lieutenant during Retreat. Personal exemptions do not cancel the army-wide situation."
     },
     "semantic:rule:guts-roll": {
-      "status": "reviewed-no-comparison",
-      "fingerprint": "559329f647926fbeee2d550dd5bfecd332c0b8e682d413bfb7809a407da09e49",
-      "reason": "Reviewed N5.3 file pages 38, 90, 110 and 118 and the curated Guts rule including Command Token, Stun and Journalist interactions. Courage and Religious Troop modify the shared Guts procedure and are compared with one another; Dodge is a separate declared Skill/ARO rather than an alternative end-of-Order compulsory withdrawal procedure. Preserve eligibility, voluntary failure, movement priority and distance, Prone, lack of ARO and Deployable triggering, and the explicit exceptions. No independent comparable procedure identified in this group."
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "01e3ce7c4adfab007012e6e23e0da954e2a9ed723bb954884d0722e287453b40",
+      "reason": "Reviewed N5.3 file pages 38, 90, 110 and 118 and the curated Guts rule including Command Token, Stun and Journalist interactions. Courage and Religious Troop modify the shared Guts procedure and are compared with one another; Dodge is a separate declared Skill/ARO rather than an alternative end-of-Order compulsory withdrawal procedure. Preserve eligibility, voluntary failure, movement priority and distance, Prone, lack of ARO and Deployable triggering, and the explicit exceptions. Compare Saving Rolls using N5.3 English pages 37–38: individual hit effects versus a single eligible end-of-Order WIP Roll; passing saves does not itself waive Guts."
     },
     "semantic:rule:loss-of-lieutenant": {
       "status": "reviewed-with-comparisons",
@@ -9731,6 +9845,143 @@
             49
           ],
           "section": "Types of Templates; Area of Effect; placement and Blast Focus"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:face-to-face-rolls|semantic:rule:initiative-roll": {
+      "status": "accepted",
+      "fingerprint": "e38b2f2fca96b148ee3e6a09605a9923500399e89bd4d40b82faa7ea26f06ddc",
+      "reason": "Distinguish the pregame contest from ordinary opposing actions and their tie consequences.",
+      "description": "The Initiative Roll is a specific pregame Face to Face Roll using each Lieutenant's WIP. Its winner chooses to keep Initiative or Deployment, leaving the other choice to the opponent. Ties or two failed Rolls are repeated; ordinary Face to Face Rolls resolve opposing actions, and a tie cancels their effects without refunding the Order.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            15,
+            25
+          ],
+          "section": "Initiative Roll; Face to Face Rolls"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:face-to-face-rolls|semantic:rule:saving-rolls": {
+      "status": "accepted",
+      "fingerprint": "d9bc76be95bb30b5a46c200701656b735b21619156c71fd8fa782265f0c96e1f",
+      "reason": "Distinguish opposition from the consequences of uncanceled hits.",
+      "description": "Face to Face Rolls compare successful dice from actions that directly oppose each other, canceling opposing successes as specified. Saving Rolls instead test protection against successful uncanceled hits, normally using ARM or BTS plus the attack's PS and applicable MODs. They do not oppose the attacker's die; failure applies the attack's specified effect. Specific weapons or Ammunition may require other Attributes or multiple saves.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            25,
+            37
+          ],
+          "section": "Face to Face Rolls; Saving Roll"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:guts-roll|semantic:rule:saving-rolls": {
+      "status": "accepted",
+      "fingerprint": "de42e713f59ec0ec0f7a9a57b780f5f0a5721983cf4600f109e74e98ff2d0ddf",
+      "reason": "Distinguish damage or condition resolution from post-attack morale and movement.",
+      "description": "Saving Rolls resolve the effects of individual successful hits. A Guts Roll instead uses a single Normal WIP Roll at the end of the Order after Saving Rolls, if the Trooper meets the eligibility requirements. Passing holds position; failure may require withdrawal or going Prone. Passing all Saving Rolls does not by itself remove the need for a Guts Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            37,
+            38
+          ],
+          "section": "Saving Roll; Guts Roll"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:special-dice|semantic:trait:burst-b": {
+      "status": "accepted",
+      "fingerprint": "44672ca59177cc17f76876e5450e6140a080c30c6ff4b05ba29fc925c8d9127f",
+      "reason": "Contrast retained attack dice or Template placements with extra selection dice.",
+      "description": "Burst determines the number of attack dice or Template placements before applicable modifiers. +1 SD instead rolls an additional die and discards one from the same target's Roll, without increasing Burst or spending another Disposable use. Burst MODs normally apply in the Active Turn; +1 SD applies in both Turns subject to its own restrictions. The N5.3 English baseline caps Attack Burst at B6, not the initial dice rolled with SD.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            45,
+            75,
+            136
+          ],
+          "section": "Burst; Direct Templates; Modifiers and Fireteam bonuses"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            75,
+            140
+          ],
+          "section": "Modificadores y bonos de Fireteam (unresolved dice-cap discrepancy)"
+        },
+        {
+          "sourceId": "n5-faq-v0.1-en-pdf",
+          "filePages": [
+            3
+          ],
+          "section": "Special Dice during Coordinated Orders"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill-type:basic-short-skill|semantic:skill-type:short-skill": {
+      "status": "accepted",
+      "fingerprint": "7a8c5b794e3b5d14e1125b17c0f3fdd048117994af8cf55bc4078695d023b160",
+      "reason": "Clarify which declarations can form a two-Skill Order.",
+      "description": "A Basic Short Skill may be the first declaration in a two-Skill Order and may be followed by another Basic Short Skill or a Short Skill. A Short Skill that is not Basic must follow a Basic Short Skill; two ordinary Short Skills cannot be combined. Both declarations are resolved simultaneously under the Order Expenditure Sequence.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            13,
+            14,
+            76
+          ],
+          "section": "Structure of an Order; Order Expenditure Sequence; Skill types"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill-type:long-skill|semantic:skill-type:short-skill": {
+      "status": "accepted",
+      "fingerprint": "f40d99355b6d6d9a5b5b6a8d2021d2b22979efb8bc535a2eb2a0402305e2158d",
+      "reason": "Distinguish entire-Order declarations from a component of a two-Skill Order.",
+      "description": "A Long Skill spends an entire Order in the Active Turn and cannot be combined with another declared Skill. An ordinary Short Skill instead forms the second component of an Order after a Basic Short Skill. A Skill's separate ARO authorization, if any, determines reactive use; it does not follow merely from its Active-Turn classification.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            13,
+            76
+          ],
+          "section": "Structure of an Order; Short, Long and ARO Skills"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:skill-type:aro|semantic:skill-type:automatic": {
+      "status": "accepted",
+      "fingerprint": "13da713645aab67b11b40be407f8aadd3addb8c33f533ad6c13adefcc293dde1",
+      "reason": "Distinguish declared reactive Skills from automatic effects despite the similar terminology.",
+      "description": "An ARO Skill is explicitly authorized for declaration by an eligible Reactive Trooper in response to an enemy Order. An Automatic Skill instead applies without expending an Order or ARO and requires no Roll of its own. Automatic effects still follow their own requirements, timing and restrictions; they do not supply a second ARO.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            13,
+            76
+          ],
+          "section": "Automatic Reaction Order; Automatic and ARO Skills"
         }
       ],
       "reviewedOn": "2026-12-01"
