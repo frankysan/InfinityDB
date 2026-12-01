@@ -1624,6 +1624,30 @@ or orphan reviews. All four publication database hashes are unchanged.
 All semantic Equipment identities are now reviewed. Continue with the
 remaining Skills and States, then general rules and vocabulary.
 
+### Systematic checkpoint 47 — Remaining States
+
+Reviewed five semantic identities and refreshed Immobilized-A and
+Foxhole. Accepted Engaged / Immobilized-A, distinguishing declaration
+restrictions and Dodge cancellation, and Foxhole / Prone, distinguishing
+fortified position from reduced Silhouette and movement. Revalidated
+Dead / Unconscious. Normal was reviewed without a standalone comparison
+because it provides the default and ordinary recovery baseline.
+
+Evidence: verified the English N5.3 SHA-256 pin; English file pages
+110, 159–161, 164, 168–169 and 172, with existing curated definitions.
+Preserve Remote Presence's two Unconscious levels and scenario exceptions
+to Dead State, the valid separation requirement for Engaged cancellation,
+and Prone's separate movement and recovery restrictions.
+
+Report: `local/research/catalog-comparisons/systematic-47-final.json`
+(summary lines 53232–53265): 274 candidates, 262 accepted, twelve
+rejected; 400 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,277 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+All semantic State identities are now reviewed. Continue with the remaining
+Skills, then general rules and vocabulary.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

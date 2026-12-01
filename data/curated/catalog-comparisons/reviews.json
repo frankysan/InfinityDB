@@ -1904,9 +1904,48 @@
         "semantic:equipment:tinbot-ecm-guided",
         "semantic:equipment:tinbot-firewall"
       ]
+    },
+    {
+      "facet": "movement-restrictions",
+      "endpoints": [
+        "semantic:state:engaged",
+        "semantic:state:immobilized-a"
+      ]
+    },
+    {
+      "facet": "posture-and-position",
+      "endpoints": [
+        "semantic:state:foxhole",
+        "semantic:state:prone"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:state:dead": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "db5b863188a7dd39cd6548b9ae14b8963a520643238604c4cd2ce9555d3c407b",
+      "reason": "Revalidated existing Unconscious comparison against pinned N5.3 English file pages 110, 159 and 172. Dead removes the Trooper from the table and Combat Group, ends Order and Victory Point contribution, and is ordinarily irreversible; retain explicit scenario exceptions and Remote Presence threshold."
+    },
+    "semantic:state:unconscious": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e490c57e81ae09b384618204a83cee559f32e0d8b19b9bad9853f5a95f3ffb23",
+      "reason": "Revalidated existing Dead comparison against pinned N5.3 English file pages 110, 159 and 172. Preserve inability to declare Orders or AROs, no Order or Victory Point contribution, disabled automatic effects, retained Combat Group and Wound-removal recovery. Eligible Troopers become Prone, which recovery also cancels; Remote Presence has two Unconscious levels."
+    },
+    "semantic:state:engaged": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7504711e4b5eec77f9f09dc9ca1be6face14d3148a964e5fff35fb7b67fb03f8",
+      "reason": "Reviewed pinned N5.3 English file pages 160 and 164 and existing curated definitions. Compare Immobilized-A. Preserve eligible enemy Silhouette contact, restricted declarations and LoF, automatic cancellation when all contacting enemies enter qualifying States, and actual valid separation for Dodge cancellation."
+    },
+    "semantic:state:normal": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5d66cbda5e4c08d7145d3fd4683420fc8e0c876d011ff0988dfd7efcde6a43f0",
+      "reason": "Reviewed pinned N5.3 English file pages 168–169 and 172. Normal is the default and ordinary recovery baseline, not a separate posture or disabling effect. Dead / Unconscious already contrasts incapacitation and recovery; Prone has its own meaningful posture comparison. Preserve explicit exceptions to default deployment, Order contribution and Null State recovery."
+    },
+    "semantic:state:prone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f1eb7a181fb51adb97f640a2bab7ae1184b22ad631b999cdcef123feeb8d74f1",
+      "reason": "Reviewed pinned N5.3 English file pages 161, 169 and 172 and existing curated movement reconciliation. Compare Foxhole. Preserve Silhouette X, halved movement, no inherent Partial Cover, Movement-labelled transition restrictions, Jump cancellation, Unconscious activation/recovery and Impetuous restrictions. Entering Prone cancels Foxhole."
+    },
     "semantic:equipment:bangbomb": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "5f57a57445db6f6b0a65ba0200a23cf4ff1fe236a950178c35f604bd588226db",
@@ -3584,8 +3623,8 @@
     },
     "semantic:state:immobilized-a": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b730fa71316d2f4498e0b5089972998049fbdd0923b21dafc2c2b8ad990f4075",
-      "reason": "Reviewed N5.3 file pages 15, 160, 164–165, 170–171 and applicable FAQ. Immobilized-B is the direct comparison: Dodge PH -6 versus Reset WIP -3; both retain automatic abilities and Order contribution. Preserve successful Normal or Face to Face cancellation, Engineer and positive-before-negative recovery/re-infliction sequencing. Engaged requires enemy contact and permits distinct combat Skills; Prone modifies movement rather than immobilizing. Peripheral declaration exception does not allow the restricted Trooper itself to declare an otherwise prohibited Skill."
+      "fingerprint": "4da2071022c773201eacb62e5ad274d15c10e8c4b8611acaf8ad425bf85ccc93",
+      "reason": "Reviewed N5.3 file pages 15, 160, 164–165, 170–171 and applicable FAQ. Immobilized-B is the direct comparison: Dodge PH -6 versus Reset WIP -3; both retain automatic abilities and Order contribution. Preserve successful Normal or Face to Face cancellation, Engineer and positive-before-negative recovery/re-infliction sequencing. Engaged requires enemy contact and permits distinct combat Skills; Prone modifies movement rather than immobilizing. Peripheral declaration exception does not allow the restricted Trooper itself to declare an otherwise prohibited Skill. Compare Engaged explicitly for different declaration scope and Dodge cancellation without requiring separation for Immobilized-A."
     },
     "semantic:state:immobilized-b": {
       "status": "reviewed-with-comparisons",
@@ -3709,8 +3748,8 @@
     },
     "semantic:state:foxhole": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5bb835a486a81028502c526018a7a5c256e40a53c35096a29a63da5e88109c45",
-      "reason": "Reviewed N5.3 file pages 41, 111 and 161. Ordinary Cover is the State-level counterpart; Sapper is the activation method. Nanoscreen and Deployable Cover are compared at the granting Skill level rather than duplicating prose. Preserve Silhouette floor S3, all-direction Partial Cover, Mimetism and Courage, stationary requirement, Prone cancellation and Active-Turn movement cancellation."
+      "fingerprint": "a23d3edda89b68389a0f7481b1ff8c280fe606f93aeacf1db1cfbdde404814d1",
+      "reason": "Reviewed N5.3 file pages 41, 111 and 161. Ordinary Cover is the State-level counterpart; Sapper is the activation method. Nanoscreen and Deployable Cover are compared at the granting Skill level rather than duplicating prose. Preserve Silhouette floor S3, all-direction Partial Cover, Mimetism and Courage, stationary requirement, Prone cancellation and Active-Turn movement cancellation. Compare Prone against N5.3 file page 169 for reduced Silhouette and movement instead of fixed fortified position."
     },
     "semantic:equipment:escape-system": {
       "status": "reviewed-with-comparisons",
@@ -9363,6 +9402,40 @@
             127
           ],
           "section": "Firewall; ECM; TinBot and examples"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:state:engaged|semantic:state:immobilized-a": {
+      "status": "accepted",
+      "fingerprint": "feff53d0d1de63c468576c7d30dbb43ba13676985487328eca83f3239fa3383b",
+      "reason": "Contrast action restrictions and distinct Dodge cancellation conditions.",
+      "description": "Both restrict a Trooper's actions and can be canceled through a successful Dodge, but Engaged arises from eligible enemy Silhouette contact and permits specified close-combat declarations, including CC Attack, as well as Dodge, Reset and Idle. To escape by Dodging, the Trooper must actually reach a valid position outside enemy Silhouette contact. Immobilized-A results from a qualifying Attack or effect and permits only Dodge at PH-6; a successful Dodge cancels the State without requiring separation. Engineer or an equivalent Skill can also cancel Immobilized-A.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            160,
+            164
+          ],
+          "section": "Engaged and Immobilized-A States"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:state:foxhole|semantic:state:prone": {
+      "status": "accepted",
+      "fingerprint": "b5d07a087917b8f55b9e257513bc5406827e9bfd5ba85a4d6992187636f92aa1",
+      "reason": "Contrast defensive positioning, Silhouette, benefits and movement restrictions without equating their activation.",
+      "description": "Both change a Trooper's Silhouette and restrict movement. Prone uses Silhouette X, halves movement from Movement-labelled Skills and failed Guts Rolls, and does not inherently grant Partial Cover. Foxhole requires Sapper, uses at least Silhouette 3, grants all-direction Partial Cover, Mimetism (-3) and Courage, and prevents movement while active. Entering Prone cancels Foxhole.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            161,
+            169
+          ],
+          "section": "Foxhole and Prone States"
         }
       ],
       "reviewedOn": "2026-12-01"
