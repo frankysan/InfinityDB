@@ -2048,6 +2048,39 @@ No stale, missing or orphan decisions.
 Next, review deployment and concealment Skills, retaining their
 distinct deployment methods and Marker/Model restrictions.
 
+### Systematic checkpoint 61 — Deployment and concealment Skills
+
+Reviewed nine catalog identities: Camouflage, Combat Jump, Decoy,
+Forward Deployment, Hidden Deployment, Impersonation, Infiltration,
+Parachutist and Strategic Deployment. Accepted 26 applicability
+decisions covering 16 existing canonical pairs.
+
+Preserve Camouflage's one-use parameter and linked Marker State,
+Decoy's replica counts, and the distinct IMP-1 and IMP-2 revelation
+conditions. Hidden Deployment records a private position rather than
+selecting a landing or entry point during play. Combat Jump retains
+its PH modifier and replacement parameters and the separate Explosion
+effect after final landing. Parachutist's Deployment Zone parameter
+changes eligible entry positions, not the entry method.
+
+Forward Deployment retains its profile-specific distance, Infiltration
+its half-table geometry and PH replacements, and Impersonation its
+distinct WIP attempt into the enemy Deployment Zone. Strategic
+Deployment retains its first-Team-Leader condition and Fireteam-wide
+extension. The unresolved bare Infiltration ReRoll parameter (SRC-033)
+remains unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-61-final.json`
+(summary lines 58482–58496): 104 applicable and 225 pending applicability
+decisions; 18 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 539 of 1,699 items reviewed, including 49 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review detection, reaction and visibility-related Skills,
+retaining their eligible targets, Roll modifiers and cancellation rules.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

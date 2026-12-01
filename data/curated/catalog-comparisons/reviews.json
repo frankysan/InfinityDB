@@ -2537,6 +2537,154 @@
         "fingerprint": "0ea246dd92a7e6af4d87864546f2041256125da15d71f4888acaaa1a5f8e5448",
         "reason": "Verified exact Terrain family and all reviewed parameters: five fixed types, Total and Aquatic/Jungle choose-one on placement. The comparison retains matching-area eligibility and first MOV bonus, not generic vertical travel."
       }
+    },
+    "catalog:skills:camouflage": {
+      "semantic:equipment:holoprojector|semantic:skill:camouflage": {
+        "status": "applicable",
+        "fingerprint": "8ce143dee15f582d36d3a093f7158ebcdd12cdf4a6287a0992f4ebf0154e1136",
+        "reason": "Verified exact Camouflage mapping and Camouflaged State; protected single Marker differs from targetable mobile Holoecho replicas. Preserve 1 Use, cancellation and NFB qualifications."
+      },
+      "semantic:skill:camouflage|semantic:skill:hidden-deployment": {
+        "status": "applicable",
+        "fingerprint": "1330692e5e864334f9db9354a9ea988413397b4ee7de0b09f9e34806e956b754",
+        "reason": "Verified Camouflage state entry and reviewed 1 Use variant; visible Marker differs from privately recorded Hidden Deployment. Regaining the Marker is normally permitted, subject to usage limit and activation requirements."
+      },
+      "semantic:skill:camouflage|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "958eaae42ba529385afa0423fc79d18491bdd9d0ff3d173646a0d156297f09f6",
+        "reason": "Verified Camouflaged State and one-use parameter. Distinguish ordinary one-success revelation from IMP-1 to IMP-2 progression, including IMP-2-only profiles and explicit Biometric Visor exception."
+      },
+      "semantic:skill:camouflage|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "cc41551729d78177806c1738f82e66c8125f749b6c63d6891a41a98f5b61ddd2",
+        "reason": "Verified exact Camouflage identity, Marker entry and 1 Use parameter; Mimetism MOD is separately granted, not inherent to Camouflage."
+      }
+    },
+    "catalog:skills:combat-jump": {
+      "semantic:skill:combat-jump|semantic:skill:hidden-deployment": {
+        "status": "applicable",
+        "fingerprint": "3d9d40ba779211f4b61e9d9c5fca6300e18e5817a703b64a2a68529ce05e5103",
+        "reason": "Verified exact Combat Jump mapping, +3 and fixed PH 11–14 landing parameters and Explosion variant. Active-Turn landing selection and Roll remain distinct from recorded Hidden Deployment position and reactive revelation."
+      },
+      "semantic:skill:combat-jump|semantic:skill:parachutist": {
+        "status": "applicable",
+        "fingerprint": "85a74d542db3e68e87c12e3c4864a7a7d6865dfb00d8b8892d37600a38e5eec4",
+        "reason": "Verified Combat Jump PH modifier/value parameters and failed landing relocation. Explosion is a separate single-use effect after final landing, not a no-Roll entry method. Distinguish Parachutist edge entry and Deployment Zone exception."
+      }
+    },
+    "catalog:skills:decoy": {
+      "semantic:equipment:holomask|semantic:skill:decoy": {
+        "status": "applicable",
+        "fingerprint": "0361c7d8d9dacbd0343d57348b2ed0b4a20571851a3aed8f2987e5db583f0514",
+        "reason": "Verified exact Decoy identity, one- and two-replica parameters and linked State; static deployment replicas conceal which representation is real, rather than disguising identity as another Model."
+      },
+      "semantic:equipment:holoprojector|semantic:skill:decoy": {
+        "status": "applicable",
+        "fingerprint": "c83a6e263bd17c5909abe17dab915ab93f095f662507fb88897448ce2c0bb59c",
+        "reason": "Verified Decoy replica counts and deployment-only State, Coherency and revelation conditions. Distinguish mobile regenerable Holoecho replicas; retain eligible airborne deployment qualification."
+      }
+    },
+    "catalog:skills:forward-deployment": {
+      "semantic:skill:forward-deployment|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "c16e39cb0115cb65be58a829950dbe2ceed0e45c21c78750ae00a8342d2a2f0f",
+        "reason": "Verified exact Forward Deployment mapping and profile-distance parameter; bounded no-Roll placement differs from Impersonation's WIP attempt into enemy Deployment Zone and Marker State."
+      },
+      "semantic:skill:forward-deployment|semantic:skill:infiltration": {
+        "status": "applicable",
+        "fingerprint": "bf959f3e7937e077d0c0dd7105da46626bac3782f99ebfbae2c3ce27a5aaad11",
+        "reason": "Verified listed distance parameter and normal deployment limits; distinguish bounded extension from Infiltration's half-table placement and conditional PH attempt."
+      },
+      "semantic:skill:forward-deployment|semantic:skill:strategic-deployment": {
+        "status": "applicable",
+        "fingerprint": "61e787dba3db8c0c168ed427f17bf013b619b95473777644f8a9d7c2a920cc6a",
+        "reason": "Verified exact individual Forward Deployment identity and profile-specific distance; Strategic Deployment grants a fixed Fireteam extension with first Team Leader and scenario conditions."
+      }
+    },
+    "catalog:skills:hidden-deployment": {
+      "semantic:skill:camouflage|semantic:skill:hidden-deployment": {
+        "status": "applicable",
+        "fingerprint": "370cfaf3e563cbc1e8ebf8ef6829f9c35c3bbc8e6220e546884994222a9d1db4",
+        "reason": "Verified exact Hidden Deployment identity and linked State; private recorded position and irreversible cancellation differ from visible Camouflaged Marker. Preserve permitted Marker retention on revelation."
+      },
+      "semantic:skill:combat-jump|semantic:skill:hidden-deployment": {
+        "status": "applicable",
+        "fingerprint": "b7a4be9c616a01cfd22e1c91653ebfa761b042b7dbab1b85cf0aea1a8095ded2",
+        "reason": "Verified recorded position, Order/ARO revelation and occupied-position fallback. Distinguish delayed Combat Jump landing selected during Active Turn with a Roll."
+      },
+      "semantic:skill:hidden-deployment|semantic:skill:parachutist": {
+        "status": "applicable",
+        "fingerprint": "f60ac44de8965bb43e307d9b9e4ea7147e90589d66a540ef1b8cc22973b950e5",
+        "reason": "Verified Hidden Deployment State and no entry Roll; other deployment abilities can require their own Rolls. Recorded position and reactive revelation differ from Active-Turn table-edge entry."
+      }
+    },
+    "catalog:skills:impersonation": {
+      "semantic:equipment:holomask|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "ec7b787787e91929e1e3ea6b320bcdd98b38bcf781d7ad55fe51a27e8d8f2437",
+        "reason": "Verified exact Impersonation identity, IMP-2-only parameter and both linked States. Allied-perceived protected Marker differs from HoloMask Model representation; retain advanced placement rules."
+      },
+      "semantic:hacking-program:cybermask|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "38db751270a6d29e7bd0b6b7e0bb886aa909251ab2bfcbb3dc3ecde932c3502a",
+        "reason": "Verified Impersonation Deployment Skill and IMP-2-only restriction; Cybermask provides in-play IMP-2 entry, not initial deployment benefits or IMP-1. Retain NFB and State activation conditions."
+      },
+      "semantic:skill:camouflage|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "c7c0195b2d9058937b93654c16993b84627dd12375dca7713bef8bd7709ba57f",
+        "reason": "Verified both Impersonation States and IMP-2-only parameter. Ordinary IMP-1 Discover reduces to IMP-2, not directly to Model, even with multiple successes in the same Order; preserve Biometric Visor exception."
+      },
+      "semantic:skill:forward-deployment|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "1df616c576393b376af922ed1643225f78f6eaa631902bdc9fae11fa8ebd547e",
+        "reason": "Verified exact Impersonation placement and WIP failure rules; unlike listed extra-distance Forward Deployment, permits attempt inside enemy Deployment Zone and grants applicable Marker State."
+      },
+      "semantic:skill:impersonation|semantic:skill:infiltration": {
+        "status": "applicable",
+        "fingerprint": "47cd870cb0da207a67352f4d0b2e02a28b2dbf16c5e9a3499afd73c0001a1b62",
+        "reason": "Verified exact Impersonation WIP attempt and IMP-2-only parameter. Preserve distinct deployment geometry, Infiltration PH qualification and failed-roll relocation/removal of accompanying Deployables."
+      }
+    },
+    "catalog:skills:infiltration": {
+      "semantic:skill:forward-deployment|semantic:skill:infiltration": {
+        "status": "applicable",
+        "fingerprint": "5abc7f8e6c0c491b3db474aa3322824a49cf0c2216657004aac8cf8ea1f0a85e",
+        "reason": "Verified exact Infiltration identity and PH replacements 12, 15, 16, 18 and 19; standard PH-3 attempt differs from bounded no-Roll Forward Deployment. Preserve unresolved bare ReRoll SRC-033."
+      },
+      "semantic:skill:impersonation|semantic:skill:infiltration": {
+        "status": "applicable",
+        "fingerprint": "32806877f5a4bae712f055890f304298b4b71c280d0fdc2f193d2eca14cb9f2b",
+        "reason": "Verified Infiltration own-half placement, conditional PH attempt excluding enemy Deployment Zone and failure removal of Marker/Hidden Deployment status. Preserve PH replacement parameters and SRC-033."
+      },
+      "semantic:skill:infiltration|semantic:skill:strategic-deployment": {
+        "status": "applicable",
+        "fingerprint": "0fe08869030eb0fa9bf95f7fa248856764c9f175021eb3847af4e607d8379bfe",
+        "reason": "Verified Infiltration individual placement geometry and profile-specific Roll; distinguish fixed coordinated Fireteam deployment and its scenario condition. Retain unresolved bare ReRoll notation."
+      }
+    },
+    "catalog:skills:parachutist": {
+      "semantic:skill:combat-jump|semantic:skill:parachutist": {
+        "status": "applicable",
+        "fingerprint": "40edbe9715b94feb1a94f08bac36fe65e7b291668a982cb024ca4904e7b2418f",
+        "reason": "Verified exact Parachutist identity and Deployment Zone permission parameter. No-Roll edge entry differs from Combat Jump PH landing; the named variant changes eligible edge, not the method."
+      },
+      "semantic:skill:hidden-deployment|semantic:skill:parachutist": {
+        "status": "applicable",
+        "fingerprint": "850e5a86819e156700bb09a353a988b1fbe48f9e4fb2e5082aa459358d3d0a93",
+        "reason": "Verified exact Parachutist entry requirements and Deployment Zone variant; selected Active-Turn edge differs from recorded Hidden Deployment position and reactive revelation."
+      }
+    },
+    "catalog:skills:strategic-deployment": {
+      "semantic:skill:forward-deployment|semantic:skill:strategic-deployment": {
+        "status": "applicable",
+        "fingerprint": "6507033d9eb5c844b6abdc40a5ae2f0aac01b6a147c5374c484e5b4cf1323d11",
+        "reason": "Verified exact Strategic Deployment identity and first Team Leader placement. Fireteam-wide +4 extension, or +8 under specified scenario/tournament condition, differs from individual profile distance."
+      },
+      "semantic:skill:infiltration|semantic:skill:strategic-deployment": {
+        "status": "applicable",
+        "fingerprint": "8dbf9b13a7556ebe38b0ec410abe8af7d238e350c09439e04808a34a7784878d",
+        "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
+      }
     }
   },
   "itemReviews": {
@@ -2739,6 +2887,51 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "efaf881dbf97d29c1f08f6de1183742ca21cdf44de8ae0a1d25e4d3072c497e3",
       "reason": "Verified exact Terrain family, five fixed types, Total and choose-one Aquatic/Jungle parameter. The Climbing Plus comparison applies without treating Terrain as generic vertical movement permission."
+    },
+    "catalog:skills:camouflage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "164b89bc14e1a19af310f1090991d856cae2a0e9b929e4c38dcd67be18ece80a",
+      "reason": "Verified exact Camouflage identity, linked State and 1 Use parameter, including deployment consumption conditions. All four canonical comparisons apply with normal Marker protection, regeneration and usage restrictions."
+    },
+    "catalog:skills:combat-jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bf5bb5bf75b10c74a7723d31cf8c31db5a7a9d41b9eb6584a9006ad6255aec09",
+      "reason": "Verified exact Combat Jump identity, landing PH modifier and replacement parameters, failed landing relocation and Explosion variant. Both existing comparisons apply to the underlying entry method."
+    },
+    "catalog:skills:decoy": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e1672cf3212d1b99b1de9d00e498e7f0dfab7a7b2061b25362b356ab186b582",
+      "reason": "Verified exact Decoy identity, one- and two-replica parameters and linked State. Both canonical comparisons apply; retain distinct deployment, Coherency and revelation requirements."
+    },
+    "catalog:skills:forward-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "01aaadcdd5cbf44604593acd3954a3b1a378b40458933136badf99f9ff68858e",
+      "reason": "Verified exact Forward Deployment identity and profile-specific distance. All three comparisons apply with distinct individual, risk-based and Fireteam deployment conditions."
+    },
+    "catalog:skills:hidden-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e50795384f83de5aa8e9c94cee4cda042ab85309b6c06999331b387a5d764492",
+      "reason": "Verified exact Hidden Deployment identity and linked State, recorded position, revelation and irreversible cancellation. All three comparisons apply with separate deployment Roll and Marker-retention qualifications."
+    },
+    "catalog:skills:impersonation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6d91f820be18e54100638171e18dba0818d40367352d853eb56b10f67c60449b",
+      "reason": "Verified exact Impersonation identity, IMP-2-only parameter and both linked States. All five comparisons apply with distinct deployment and Marker entry, Discover progression and Biometric Visor exception."
+    },
+    "catalog:skills:infiltration": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f1e1e56ac436f9ff86c269beee5851720cc0268abeb90da07693125f97302ec1",
+      "reason": "Verified exact Infiltration identity and fixed PH replacements, half-table placement and failure conditions. All three comparisons apply with normal Roll qualification; preserve unresolved SRC-033."
+    },
+    "catalog:skills:parachutist": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4e1073cf38befa19d5adbf2f3a479c7eb49787e35af25f554e775463ec337dde",
+      "reason": "Verified exact Parachutist identity and Deployment Zone variant. Both existing comparisons apply with distinct entry method and zone restrictions."
+    },
+    "catalog:skills:strategic-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
+      "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",
