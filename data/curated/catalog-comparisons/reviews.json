@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "ranged-disabling-profile",
+      "endpoints": [
+        "catalog:weapons:akrylat-kanone",
+        "catalog:weapons:blitzen"
+      ]
+    },
+    {
+      "facet": "ranged-disabling-profile",
+      "endpoints": [
+        "catalog:weapons:blitzen",
+        "catalog:weapons:e-mitter"
+      ]
+    },
+    {
+      "facet": "ranged-disabling-profile",
+      "endpoints": [
+        "catalog:weapons:e-m-carbine",
+        "catalog:weapons:e-mitter"
+      ]
+    },
+    {
+      "facet": "ranged-disabling-profile",
+      "endpoints": [
+        "catalog:weapons:e-mitter",
+        "catalog:weapons:jammer"
+      ]
+    },
+    {
+      "facet": "ranged-disabling-profile",
+      "endpoints": [
+        "catalog:weapons:ap-thunderbolt",
+        "catalog:weapons:thunderbolt"
+      ]
+    },
+    {
       "facet": "launcher-profile",
       "endpoints": [
         "catalog:weapons:heavy-rocket-launcher",
@@ -2740,6 +2775,34 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:ap-thunderbolt": {
+      "semantic:weapon:ap-thunderbolt|semantic:weapon:e-mitter": {
+        "status": "applicable",
+        "fingerprint": "7a64acb217726351ad6265f05ee3a3bbb9677e66c2166d0d69dd75995e5c2f3b",
+        "reason": "Verified against Army and EN p. 186 / ES pp. 193, 195; matching Burst 2 and ranges, AP PS 6 ARM/2 one roll versus E/M PS 7 BTS/2 two rolls and Non-Lethal. Retain archived Wiki AP Thunderbolt discrepancy."
+      }
+    },
+    "catalog:weapons:e-mitter": {
+      "semantic:weapon:ap-thunderbolt|semantic:weapon:e-mitter": {
+        "status": "applicable",
+        "fingerprint": "6dcc7fa1865784d8bd7afea9c7ffecbcd12440734d025f0c2e366be234561b90",
+        "reason": "Verified against Army and EN p. 186 / ES pp. 193, 195; matching Burst 2 and ranges, AP PS 6 ARM/2 one roll versus E/M PS 7 BTS/2 two rolls and Non-Lethal. Retain archived Wiki AP Thunderbolt discrepancy."
+      }
+    },
+    "catalog:weapons:sepsitor": {
+      "semantic:weapon:sepsitor|semantic:weapon:sepsitor-plus": {
+        "status": "applicable",
+        "fingerprint": "de62a4f7e6648e9309d73ec9c256a7d56a833d84331e25dca364b661c530965a",
+        "reason": "Verified against Army and EN pp. 73, 187 / ES p. 196; both B1 Large Teardrop BTS one roll and Sepsitorized State, PS 4 Disposable (2) versus PS 3 with no Disposable limit. Retain Army omission of Sepsitor Plus [*] reference marker."
+      }
+    },
+    "catalog:weapons:sepsitor-plus": {
+      "semantic:weapon:sepsitor|semantic:weapon:sepsitor-plus": {
+        "status": "applicable",
+        "fingerprint": "b9ab182c37129c44710a4a3052142ce22cd16cbb90c2fa8d3e5a5c2b5ab20a6c",
+        "reason": "Verified against Army and EN pp. 73, 187 / ES p. 196; both B1 Large Teardrop BTS one roll and Sepsitorized State, PS 4 Disposable (2) versus PS 3 with no Disposable limit. Retain Army omission of Sepsitor Plus [*] reference marker."
+      }
+    },
     "catalog:weapons:feuerbach": {
       "semantic:weapon:feuerbach|semantic:weapon:missile-launcher": {
         "status": "applicable",
@@ -4714,6 +4777,51 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:akrylat-kanone": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "62d8643f13a35767cc97ca2bd7a02b0b5cfa4fa8a4c19eccbcca6ec59302cf3f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 1 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 184. B1 PARA PH-6 one roll, Immobilized-A, Non-Lethal and Disposable (2), no PS. Blitzen shares range bands and limit but uses E/M."
+    },
+    "catalog:weapons:ap-thunderbolt": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3443ac33e11198e4d1523977be76a8baa81edc66dbe56c725ff87e211d48ccff",
+      "reason": "Verified exact catalog identity and Army metadata source ID 230 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 193. PS 6/B2 AP ARM/2 one roll; Thunderbolt Normal variant and existing E/Mitter semantic comparison apply. Retain archived Wiki Ammunition discrepancy."
+    },
+    "catalog:weapons:blitzen": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "37b6547b7f77b951a1a6e451c1b33b816b02a8022a9c13d11054daf866a9a313",
+      "reason": "Verified exact catalog identity and Army metadata source ID 14 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 184. PS 6/B1 E/M BTS/2 two rolls, Non-Lethal, Disposable (2), [**]. Compare Akrylat-Kanone and E/Mitter."
+    },
+    "catalog:weapons:e-m-carbine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "49db886533fd30f1cdcd0223e27d6b23a4806cb642eb87185dc6d19da9b15c37",
+      "reason": "Verified exact catalog identity and Army metadata source ID 213 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 185. PS 7/B2 E/M BTS/2 two rolls, Non-Lethal, [**]; compare E/Mitter's different range bands."
+    },
+    "catalog:weapons:e-mitter": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "da8906d1c9ab6caf75ae66bb9a7c348495900c6a0d82d154a33d21ce52bdc183",
+      "reason": "Verified exact catalog identity and Army metadata source ID 25 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 195. PS 7/B2 E/M BTS/2 two rolls, Non-Lethal, [**]. AP Thunderbolt semantic comparison and direct Blitzen, E/M Carbine and Jammer comparisons apply."
+    },
+    "catalog:weapons:jammer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c9178a015f5006d9f9ecbf9aa72e42c20580b47e20d5eb5757350c8fa1c045b1",
+      "reason": "Verified exact catalog identity and Army metadata source ID 87 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 7/B1 Normal BTS one roll, WIP, Comms Attack, Intuitive Attack, Disposable (2), Isolated, Non-Lethal, No LoF and Zone of Control. Compare E/Mitter's distinct E/M resolution."
+    },
+    "catalog:weapons:sepsitor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8dca0ce4c87b64d6326fdbd5b5934c871b6eaf7212b67ebf3b6201b152db4e24",
+      "reason": "Verified exact catalog identity and Army metadata source ID 73 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 196. PS 4/B1 BTS one roll, no listed Ammunition, Large Teardrop, Intuitive Attack, Sepsitorized and Disposable (2), [*]. Existing Sepsitor Plus comparison applies; eligible targets governed by Sepsitor rules (EN p. 73)."
+    },
+    "catalog:weapons:sepsitor-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "80d55b869378ace55de69b1ca8ea7262b6b793c89ebf8bd3ff2d8204f3204076",
+      "reason": "Verified exact catalog identity and Army metadata source ID 114 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 196. PS 3/B1 BTS one roll, no listed Ammunition, Large Teardrop, Intuitive Attack and Sepsitorized, no Disposable limit. Existing Sepsitor comparison applies; Army omits printed [*] reference marker; preserve discrepancy and Cube/equivalent requirement (EN p. 73)."
+    },
+    "catalog:weapons:thunderbolt": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1efef350fa4e9ddf0adc80de775c4cb726c282d6364cd1e1e7ae2d22cea9b42b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 207 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 193. PS 6/B2 Normal ARM one roll; AP Thunderbolt shares base profile and range bands but halves ARM."
+    },
     "catalog:weapons:feuerbach": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "cd23a50ae4de5e8a49af2038f70887ed28d05a7f90ceedd133dc73bc2a9cac6a",
@@ -8541,6 +8649,129 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:akrylat-kanone|catalog:weapons:blitzen": {
+      "status": "accepted",
+      "fingerprint": "8cea1b236ca29454c3dd1305fe85dd1bbb9589fb44d38b8e634b6adb6b307844",
+      "reason": "Compare exact ranged profiles with shared base characteristics or disabling effects, preserving differences in attack and Saving Roll resolution.",
+      "description": "Both have Burst 1, Disposable (2), Non-Lethal and identical range bands. Akrylat-Kanone uses PARA, requiring a PH-6 Roll and causing Immobilized-A on failure, without PS. Blitzen uses PS 6 E/M, requiring two halved-BTS Saving Rolls per hit and causing the applicable disabling States.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            178
+          ],
+          "section": "Weapon Chart and applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-thunderbolt|catalog:weapons:thunderbolt": {
+      "status": "accepted",
+      "fingerprint": "39fc80ee56b3a27b1bc106c90668912d811d11ae0a7b8c383a488e61eec83152",
+      "reason": "Compare exact ranged profiles with shared base characteristics or disabling effects, preserving differences in attack and Saving Roll resolution.",
+      "description": "Both have PS 6, Burst 2, one Saving Roll per hit and identical range bands. AP Thunderbolt uses AP against halved ARM; Thunderbolt uses Normal Ammunition against full ARM.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Weapon Chart and applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            193
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:blitzen|catalog:weapons:e-mitter": {
+      "status": "accepted",
+      "fingerprint": "6740285733447a45e52deb240443326dcd8e6d717d88a594e3711cee2f8e04b0",
+      "reason": "Compare exact ranged profiles with shared base characteristics or disabling effects, preserving differences in attack and Saving Roll resolution.",
+      "description": "Both use Non-Lethal E/M Ammunition and two halved-BTS Saving Rolls per hit. Blitzen has PS 6, Burst 1 and Disposable (2); E/Mitter has PS 7, Burst 2, no Disposable limit and a 0 rather than -3 longest range band.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            186
+          ],
+          "section": "Weapon Chart and applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            195
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-m-carbine|catalog:weapons:e-mitter": {
+      "status": "accepted",
+      "fingerprint": "2c3df91fb41ca377bf53f6d05f7c47cc304565ed66b7e62c28ee5798bc722569",
+      "reason": "Compare exact ranged profiles with shared base characteristics or disabling effects, preserving differences in attack and Saving Roll resolution.",
+      "description": "Both have PS 7, Burst 2, Non-Lethal E/M and two halved-BTS Saving Rolls per hit. E/M Carbine favors closer ranges, with +3 through 16 inches and a -6 final band; E/Mitter has its +3 band from 16 to 32 inches and a 0 final band.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            176,
+            186
+          ],
+          "section": "Weapon Chart and applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185,
+            195
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-mitter|catalog:weapons:jammer": {
+      "status": "accepted",
+      "fingerprint": "2dc6d6cadbfeb578b14c06e4e080617a4507a5c4af4758b796aeb51414253f04",
+      "reason": "Compare exact ranged profiles with shared base characteristics or disabling effects, preserving differences in attack and Saving Roll resolution.",
+      "description": "Both are PS 7 Non-Lethal weapons that can cause Isolated State. E/Mitter uses ranged BS attacks, Burst 2 E/M and two halved-BTS Saving Rolls, with Immobilized-B also applying to eligible targets. Jammer instead uses WIP, Burst 1 Normal Ammunition, one BTS Saving Roll, Comms Attack, No LoF, Zone of Control, Intuitive Attack and Disposable (2).",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            186,
+            187
+          ],
+          "section": "Weapon Chart and applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:feuerbach|catalog:weapons:portable-autocannon": {
       "status": "accepted",
       "fingerprint": "3d795d3af41c7d379c55a88af97cffb52a5f9386e08b19af45a253bd17898bd9",

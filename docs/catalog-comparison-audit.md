@@ -2907,6 +2907,35 @@ all four publication hashes unchanged.
 Next, review the remaining unusual ranged and non-lethal Weapon
 profiles, including E/M variants and Sepsitors.
 
+### Systematic checkpoint 89 — Ranged disabling Weapons and Sepsitors
+
+Completed nine Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN pp. 64–65, 73, 176, 178, 186–187 /
+ES pp. 184–185, 193, 195–196. Recorded five direct comparisons
+and four applicable endpoints across two existing semantic comparisons.
+
+Akrylat-Kanone and Blitzen share Burst 1, Disposable (2) and range
+bands, but use PARA and E/M respectively. Blitzen, E/Mitter and
+E/M Carbine distinguish PS, Burst, range bands and Disposable limits.
+Jammer uses WIP, Comms Attack, No LoF and Zone of Control rather
+than ranged E/M resolution. Thunderbolt and AP Thunderbolt share
+their base profile except for Normal versus AP Ammunition.
+Sepsitor and Sepsitor Plus share their target restrictions and
+Sepsitorized effect; distinguish PS 4 / Disposable (2) from PS 3
+without a Disposable limit. Retain the archived Wiki AP Thunderbolt
+Ammunition discrepancy and Army's omitted Sepsitor Plus [*] marker.
+No source-profile corrections were made.
+
+Report: `local/research/catalog-comparisons/systematic-89-final.json`
+(summary lines 64199–64213): 384 accepted and twelve rejected pairs;
+328 applicable and one pending applicability decision. Overall
+774/1,699 items reviewed, including 284/316 catalog entries
+(125/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the eight remaining Weapon catalog entries, including
+SymbioBomb's outstanding semantic applicability decision.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
