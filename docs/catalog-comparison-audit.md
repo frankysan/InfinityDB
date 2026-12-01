@@ -3585,6 +3585,28 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: S3 fast Repeater/Flash Pulse REM family.
 
+### Systematic checkpoint 110 — S3 fast Repeater/Flash Pulse REMs
+
+Reviewed Fugazi, Chaiyi, Fanous, Transductor, R-Drone, Lamedh, Kyttä
+and Robio across 38 Army-local occurrences and 14 distinct payload
+variants. Accepted seven pairs with Fugazi as the reference.
+
+All eight share identical profile statistics and a single Regular
+7-point, 0 SWC loadout with Repeater, Flash Pulse, PARA CC Weapon (-3),
+Mimetism (-3), Courage and Remote Presence. Chaiyi and Fanous explicitly
+list No Cube. Fugazi has AVA 1–3, Chaiyi 1–2 and Fanous 1 or 3;
+Transductor and R-Drone have AVA 1–2, Lamedh 2 and Kyttä and Robio 1.
+Preserve Army-local availability and Fireteam eligibility. Skill and
+weapon ordering, empty extras and implicit versus explicit single
+quantities are not demonstrated gameplay differences.
+
+Report: `local/research/catalog-comparisons/systematic-110-final.json`.
+464 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+943/1,699 items reviewed, including 22/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: S3 Total Reaction REM family.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
