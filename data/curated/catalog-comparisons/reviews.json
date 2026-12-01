@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:b764dffe361df8b7a002d0e0a7e4a901f5499d0b29c7c5023d8efe945eda63ab",
+        "search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052"
+      ]
+    },
+    {
       "facet": "army-roster-scope",
       "endpoints": [
         "search:44e30f463f1c90848a7e5f00dc23f83a8ebbd4b82bc244075d34a5756169c0db",
@@ -5106,6 +5113,26 @@
     }
   },
   "itemReviews": {
+    "search:14f58f078fa35ccece4ee551eed5b4851a5d9ad768e250c93e386858efec7b91": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "be148d3be656221e508c7019347be83ffdd42bc4925f5fd2026c841ec52082f2",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 899: own limits all zero; distinct Triad and Chaksa reinforcement Duo/Haris groups, Chaksa Longarm numeric minimum, and separate reinforcement Wildcards. Preserve parent limits separately. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:42441fa4bc21bac94dcfeda63ef03897cd9b7ccd038d96bdd3a8d32076247d97": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "23c96fb76c1cf3094768887d7e4dbe815afd216c08ea883eedf3839b9e2f9936",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 801: 42 standard and 47 optional mercenary source occurrences. No current ordinary sectorial counterpart in the selected archive; Spiral Corps is a reference-only legacy identity. Do not infer ordinary roster equivalence with Deras kaar."
+    },
+    "search:5f201bbd5a172f5ca06f0b9dc25ad1cbda0684df9554481c103266e7365ea5a3": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7a8bd78ee15f2b1b538dda8f8607016a96ebdbbac9cbb025dd73f104dfef8b3f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 899: 12 standard reinforcement source occurrences, no optional mercenary occurrences. Parent Army 801 references this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:b764dffe361df8b7a002d0e0a7e4a901f5499d0b29c7c5023d8efe945eda63ab": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1e75af966ab730d4164559df4aa4aff1308520bcd98d9494d255668e1b20ac8e",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 801: no Core, unlimited Haris, two Duos. Mixed Triad group, Reex and Chaksa Longarm numeric minima, Chaksa Auxiliar FTO qualifier; no separate ordinary Wildcard group. Compare Steel Phalanx's unlimited Haris and distinct Core allowance."
+    },
     "search:0222ad55725e1887881684ffde1d0372491f092e742261a6de8415a2bb9e0b33": {
       "status": "reviewed-no-comparison",
       "fingerprint": "06eb0d03a028fb4e1735cbfb97035b52a5af8f0c00d640794b69be4644fe0c8c",
@@ -5138,8 +5165,8 @@
     },
     "search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "42479eac08d055ec12b9a414628ecedba4ee512525441588b5d7e54af9009ae3",
-      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 702: unlimited Core, Haris and Duo, but maximum four members per Core. Myrmidon required alternatives and Thorakitai minima in Core-only groups; Dactyl minimum, Makhe/Hoplite and armored Agamemnon/Hoplite alternatives; separate Wildcards. Compare Operations Subsection."
+      "fingerprint": "068865cf25828b29f7e645c3d659d90893ba00aae12e367246afbf1286f86bd8",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 702: unlimited Core, Haris and Duo, but maximum four members per Core. Myrmidon required alternatives and Thorakitai minima in Core-only groups; Dactyl minimum, Makhe/Hoplite and armored Agamemnon/Hoplite alternatives; separate Wildcards. Compare Operations Subsection and Tohaa."
     },
     "search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249": {
       "status": "reviewed-with-comparisons",
@@ -9553,6 +9580,52 @@
     }
   },
   "pairReviews": {
+    "search:b764dffe361df8b7a002d0e0a7e4a901f5499d0b29c7c5023d8efe945eda63ab|search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052": {
+      "status": "accepted",
+      "fingerprint": "a17507b7a29265a4b9c12f5200b166ec808a53928e3dc67c6c6ab902cb5e863f",
+      "reason": "Compare the unusual unlimited Haris allowances across factions, without implying roster equivalence or shared eligibility.",
+      "description": "Tohaa and Steel Phalanx both allow unlimited Haris. Tohaa permits only two Duos and no Core, with mixed Triad, Reex Escorts and Chaksa Duo/Haris compositions. Steel Phalanx permits unlimited Duos and Cores, but each Core is limited to four members; its Myrmidon and Thorakitai groups are Core-only. Tohaa has no separate Wildcard group in its ordinary chart, whereas Steel Phalanx does. Their composition and Fireteam Level annotations remain army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:44e30f463f1c90848a7e5f00dc23f83a8ebbd4b82bc244075d34a5756169c0db|search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd": {
       "status": "accepted",
       "fingerprint": "2b321d0ef85f1c804c1ec0a64e1ba74e2b7ef8d9c8be5f9055c34902a81fcdb6",

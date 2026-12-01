@@ -3359,6 +3359,36 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Tohaa Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 103 — Tohaa Army and Fireteam charts
+
+Reviewed both Army and both chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Tohaa 42/47, Deras kaar 12/0.
+Spiral Corps remains a reference-only legacy identity absent from
+the selected source archive, as established in checkpoint 93.
+
+Accepted a cross-faction Fireteam chart comparison with Steel Phalanx:
+both allow unlimited Haris, but Tohaa permits only two Duos and no
+Core, whereas Steel Phalanx permits unlimited Duos and Cores with
+a four-member Core cap. Tohaa has mixed Triad, Reex Escorts and
+Chaksa Duo/Haris compositions and no separate ordinary Wildcard group.
+Preserve Reex and Chaksa Longarm minima, the Chaksa Auxiliar FTO
+qualification and army-specific Fireteam Level annotations. Refreshed
+the Steel Phalanx chart disposition for the expanded candidate set.
+
+Deras kaar (899) is the Tohaa reinforcement pool. Its own chart
+limits are zero; its Triad and Chaksa Duo/Haris compositions and
+separate reinforcement Wildcards remain distinct from parent limits.
+Both reinforcement identities and the ordinary Tohaa roster were
+reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-103-final.json`.
+431 accepted and twelve rejected pairs; 329 applicable endpoints.
+893/1,699 items reviewed, including 45/59 Armies and 42/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Non-Aligned Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
