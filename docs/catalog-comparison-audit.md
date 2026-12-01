@@ -2674,6 +2674,37 @@ all four publication hashes unchanged.
 Next, review the deployable Weapon families, including mines
 and related Perimeter devices, then continue with ranged families.
 
+### Systematic checkpoint 81 — Mines and Perimeter Weapons
+
+Completed fourteen Weapon catalog item reviews and nineteen applicable
+endpoint decisions across eleven existing semantic comparisons. Verified
+the 2026-11-25 Army metadata and N5.3 EN pp. 69–74, 82, 181, 186–187.
+No new direct pairs were necessary for this mapped group.
+
+Preserve concealed Mine placement, shared triggering and the distinct
+Cybermine Reset requirement and State effects. Chest Mine is a carried
+weapon with separate BS and CC modes, not an ordinary Mine.
+Drop Bears and Mine Dispenser are delivery mechanisms with different
+Attributes, modes and shared-use restrictions; do not confuse delivery
+profiles with the deployed Mine attack.
+
+Crazykoala and Madtraps use Boost; WildParrot follows E/M Mine
+triggering after visible Perimeter placement. Armed Turret instead
+remains stationary and reacts using its own attack profile.
+Retain the previously documented WildParrot Non-Lethal Trait omission,
+Mine Dispenser savingNum discrepancy, Mine silhouette discrepancy and
+Armed Turret profile conflicts without adjudicating them.
+
+Report: `local/research/catalog-comparisons/systematic-81-final.json`
+(summary lines 61267–61281): 314 accepted and twelve rejected pairs;
+285 applicable and 44 pending applicability decisions. Overall
+691/1,699 items reviewed, including 201/316 catalog entries
+(42/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the mapped ranged delivery and support weapons,
+including Pitcher and Disco Baller, and continue by functional family.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

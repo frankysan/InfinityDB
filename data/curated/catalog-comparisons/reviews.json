@@ -2285,6 +2285,129 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:ap-mine": {
+      "semantic:weapon:ap-mine|semantic:weapon:monofilament-mine": {
+        "status": "applicable",
+        "fingerprint": "75635d11c6acc217968ccbd0e1064a397ce574b7db8b46ba821d665c9f7d5ef3",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Mines rules; PS 7 AP ARM/2 versus PS 8 Normal ARM=0 and State: Dead, one roll each."
+      },
+      "semantic:weapon:ap-mine|semantic:weapon:shock-mine": {
+        "status": "applicable",
+        "fingerprint": "59350192d12d25c830074f2846ea0ba247a9b55f233a1a6a4173647887017f90",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Mines rules, PS 7 and one roll; AP ARM/2 versus Shock ARM."
+      }
+    },
+    "catalog:weapons:armed-turret": {
+      "semantic:weapon:armed-turret|semantic:weapon:crazykoala": {
+        "status": "applicable",
+        "fingerprint": "c446ac96490691e898d115d241b47d5952942bd87ae8e28b294d552424ccc2b6",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter placement; stationary Turret's own BS/CC profile and LoF/contact reactions versus Boost contact detonation and Normal Dodge. Do not equate Turret payloads or resolve existing profile conflicts."
+      }
+    },
+    "catalog:weapons:chest-mine": {
+      "semantic:weapon:chest-mine|semantic:weapon:mines": {
+        "status": "applicable",
+        "fingerprint": "a657bd0fdc2326a84e5b06ced3c194b5daf673075b654df04fc663dfd3b50216",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Chest Mine has separate PS 7 Shock BS and CC modes, shared Disposable (2), and explicitly excludes Mines rules; preserve CC contact and ally restriction."
+      }
+    },
+    "catalog:weapons:crazykoala": {
+      "semantic:weapon:armed-turret|semantic:weapon:crazykoala": {
+        "status": "applicable",
+        "fingerprint": "73d88f3fde091e313167ed297a94abca64e4fb0fddbf0851b99f4c2d579f8b1d",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter placement; stationary Turret's own BS/CC profile and LoF/contact reactions versus Boost contact detonation and Normal Dodge. Do not equate Turret payloads or resolve existing profile conflicts."
+      },
+      "semantic:weapon:crazykoala|semantic:weapon:madtraps": {
+        "status": "applicable",
+        "fingerprint": "b3ae0ee456913c129504c62c47342d71f793823484387f42e24f751ecb492d7f",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter, Boost and Disposable (2); PS 5 Shock ARM versus non-lethal PARA PH-6 and IMM-A."
+      },
+      "semantic:weapon:crazykoala|semantic:weapon:wildparrot": {
+        "status": "applicable",
+        "fingerprint": "f40aea2fe315e9b28c5cf449be5160e7444500b75b894f1c3ffda484343a253d",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter placement, distinct Boost versus stationary Mine trigger; PS 5 Shock ARM versus PS 7 E/M BTS/2 two rolls. WildParrot Army omits printed Non-Lethal Trait."
+      }
+    },
+    "catalog:weapons:cybermine": {
+      "semantic:weapon:cybermine|semantic:weapon:mines": {
+        "status": "applicable",
+        "fingerprint": "b7ee9bbd4fa47a066ec668eb0e2b3c549118b888ec3c8d4753f7b1e515646744",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Mines triggering and placement; Cybermine PS 5 BTS two rolls, Reset WIP-3 not Dodge PH-3, Stunned or IMM-B for Hackable targets and Hackers."
+      }
+    },
+    "catalog:weapons:drop-bears": {
+      "semantic:weapon:drop-bears|semantic:weapon:mine-dispenser": {
+        "status": "applicable",
+        "fingerprint": "dd507a7f6778ae9ef9ee0607844f5c9060b745d56ec5e055a4160e127aa7bac1",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). PH-based delivery and separate direct Deployable Mode with shared Disposable (3) versus BS delivery only, Disposable (2), Double Shot and profile-specified Mine type. Army delivery savingNum is 1 despite no Saving Roll in PDF; not the deployed attack."
+      }
+    },
+    "catalog:weapons:e-m-mine": {
+      "semantic:weapon:e-m-mine|semantic:weapon:para-mine": {
+        "status": "applicable",
+        "fingerprint": "e872a9c7ed2379b4c8f078070ae86634bafd20656921b9ca8868c1c4ccd853d2",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Non-lethal Mine profiles: PS 7 E/M BTS/2 two rolls with Isolated and applicable IMM-B versus PARA PH-6 one roll and IMM-A. Preserve PARA absence-of-PH exception."
+      }
+    },
+    "catalog:weapons:madtraps": {
+      "semantic:weapon:crazykoala|semantic:weapon:madtraps": {
+        "status": "applicable",
+        "fingerprint": "41569f813976d5a554e5d35405b20d903b24a0926b67fca75c9e7c2000f1d1ff",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter, Boost and Disposable (2); PS 5 Shock ARM versus non-lethal PARA PH-6 and IMM-A."
+      }
+    },
+    "catalog:weapons:mine-dispenser": {
+      "semantic:weapon:drop-bears|semantic:weapon:mine-dispenser": {
+        "status": "applicable",
+        "fingerprint": "4c94b1c33844e515827448d077e06ce548d97ff783350d544b4f93bff8f91650",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). PH-based delivery and separate direct Deployable Mode with shared Disposable (3) versus BS delivery only, Disposable (2), Double Shot and profile-specified Mine type. Army delivery savingNum is 1 despite no Saving Roll in PDF; not the deployed attack."
+      }
+    },
+    "catalog:weapons:monofilament-mine": {
+      "semantic:weapon:ap-mine|semantic:weapon:monofilament-mine": {
+        "status": "applicable",
+        "fingerprint": "e3fb32d1cae348bd83c19826b5af8f5691998201b5c08c8babff8cc66955e0fd",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Mines rules; PS 7 AP ARM/2 versus PS 8 Normal ARM=0 and State: Dead, one roll each."
+      }
+    },
+    "catalog:weapons:para-mine": {
+      "semantic:weapon:e-m-mine|semantic:weapon:para-mine": {
+        "status": "applicable",
+        "fingerprint": "7dcc245259b51075218606286b17823042a59031917ecd65249fe490f4df1312",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Non-lethal Mine profiles: PS 7 E/M BTS/2 two rolls with Isolated and applicable IMM-B versus PARA PH-6 one roll and IMM-A. Preserve PARA absence-of-PH exception."
+      }
+    },
+    "catalog:weapons:shock-mine": {
+      "semantic:weapon:ap-mine|semantic:weapon:shock-mine": {
+        "status": "applicable",
+        "fingerprint": "3a5d7c5f9aabce59dc9310e4797eaa745ae13a7d9189eeb69c617d147974d95b",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Mines rules, PS 7 and one roll; AP ARM/2 versus Shock ARM."
+      },
+      "semantic:weapon:shock-mine|semantic:weapon:viral-mine": {
+        "status": "applicable",
+        "fingerprint": "e2a27c488c4842d8753b7e0578e78db54613c499f5bcf165df3d1f02438b58f1",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). PS 7 shared Mines rules; Shock ARM one roll versus Normal BTS baseline one roll with VITA-only BioWeapon DA+Shock."
+      }
+    },
+    "catalog:weapons:viral-mine": {
+      "semantic:weapon:shock-mine|semantic:weapon:viral-mine": {
+        "status": "applicable",
+        "fingerprint": "2d79558d8bc8b7f4681cfc0499ffa783507ee9e18b4040c3a97c3cec6cacd2ea",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). PS 7 shared Mines rules; Shock ARM one roll versus Normal BTS baseline one roll with VITA-only BioWeapon DA+Shock."
+      }
+    },
+    "catalog:weapons:wildparrot": {
+      "semantic:weapon:crazykoala|semantic:weapon:wildparrot": {
+        "status": "applicable",
+        "fingerprint": "67620e2ac6be132c849cdc53e1091e1591402f0ca2f6264697b2c881b67ae71a",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). Shared Perimeter placement, distinct Boost versus stationary Mine trigger; PS 5 Shock ARM versus PS 7 E/M BTS/2 two rolls. WildParrot Army omits printed Non-Lethal Trait."
+      },
+      "semantic:weapon:mines|semantic:weapon:wildparrot": {
+        "status": "applicable",
+        "fingerprint": "cee4cca2647d2ee4b6ae5834587afa34caf0aa54744532930941dcc207615682",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and the N5.3 EN Mines, Perimeter and Weapon Chart sources (pp. 69–74, 82, 181, 186–187). WildParrot is visible Perimeter-placed E/M Mine analogue rather than ordinary concealed contact placement; two BTS/2 rolls, not Boost. Preserve printed Non-Lethal omission in Army and existing Mine S0/S1 discrepancy."
+      }
+    },
     "catalog:weapons:ap-cc-weapon": {
       "semantic:weapon:ap-cc-weapon|semantic:weapon:ap-exp-cc-weapon": {
         "status": "applicable",
@@ -3899,6 +4022,76 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:ap-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "81fc8fb1d48b684fa7e22c48d8a757cccd8f4eae255db3185cccacb8be54a271",
+      "reason": "Verified exact catalog identity and Army metadata source ID 199 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 AP ARM/2 one roll; comparisons with Monofilament and Shock preserve distinct protection and effects."
+    },
+    "catalog:weapons:armed-turret": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7dee2a42f67dec75228b30addea41a452ee2458d5511e4b000aaed4d5283cac4",
+      "reason": "Verified exact catalog identity and Army metadata source ID 226 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. Stationary Perimeter Deployable, Disposable (1), Non-Reloadable, reactive BS/CC attacks. Compare Boost without equating individual payload modes; retain established Turret profile conflicts."
+    },
+    "catalog:weapons:chest-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e0af78c9260cd9547ec6ec26e7cf9f0688ec9c58e2a464a3e82e89e8fae5384",
+      "reason": "Verified exact catalog identity and Army metadata source ID 147 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 Shock ARM in separate BS and CC modes, shared Disposable (2); explicitly not ordinary Mines. Preserve CC contact restriction and BS Direct Template/Double Shot."
+    },
+    "catalog:weapons:crazykoala": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "461f26c13a5ae917416708de5003354730b6e300b7905541f70c69ccee93099a",
+      "reason": "Verified exact catalog identity and Army metadata source ID 20 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 5/B1 Shock ARM, Boost, Perimeter and Disposable (2); three comparisons distinguish stationary Turret, Madtraps and WildParrot."
+    },
+    "catalog:weapons:cybermine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "58d2b32eb81e03e706fd09b26af0ab0d98cfab265d9ec9086deed14c0fcc4e9b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 174 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 5/B1 two BTS rolls, Comms Attack, Reset WIP-3, Stunned or IMM-B for Hackable targets and Hackers. Preserve family-specific exception."
+    },
+    "catalog:weapons:drop-bears": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c40d364cec3d03b4c2356269f3d5215d6aabb6591983192654dd8e71ecf69631",
+      "reason": "Verified exact catalog identity and Army metadata source ID 96 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PH-based delivery and Shock Deployable Mode; visible Mine Tokens and shared Disposable (3), no same-Order detonation in BS Mode. Separate from Mine Dispenser delivery and attack profile."
+    },
+    "catalog:weapons:e-m-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d75c7b4c4385713810eecf69b169b5368bcbe0ead30713fd0d0a7b805a8dd78e",
+      "reason": "Verified exact catalog identity and Army metadata source ID 197 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 E/M BTS/2 two rolls, Non-lethal, applicable Isolated/IMM-B; distinguish PARA."
+    },
+    "catalog:weapons:madtraps": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "374ea01ea75f80908c65774f0257680c5aae40900d5c67eed04c995f15e5769e",
+      "reason": "Verified exact catalog identity and Army metadata source ID 150 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. Boost and Perimeter, Disposable (2), non-lethal PARA PH-6 and IMM-A; compare Crazykoala."
+    },
+    "catalog:weapons:mine-dispenser": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4ad2d4df4bb99326a220916bb4867e4072373ba32f8bb74c0147b0dbec3ec9b7",
+      "reason": "Verified exact catalog identity and Army metadata source ID 176 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. BS delivery of profile-specified Mine, Disposable (2), Double Shot. Preserve Army savingNum 1 versus printed no roll; not the deployed Mine attack."
+    },
+    "catalog:weapons:monofilament-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a2d2c1b8dacb25e4fee97fbdd27c2e96f8ecb0d304f8163978917c4c34919c9e",
+      "reason": "Verified exact catalog identity and Army metadata source ID 62 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 8/B1 Normal ARM=0 one roll and State: Dead; AP comparison applies."
+    },
+    "catalog:weapons:para-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3c55013da5a3feebe4a401c80b34adc0e6b585ce77c99a7c7191af6adc56caac",
+      "reason": "Verified exact catalog identity and Army metadata source ID 220 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. No PS; non-lethal PARA PH-6 one roll and IMM-A, no effect on targets lacking PH; compare E/M."
+    },
+    "catalog:weapons:shock-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "863a23b46ce828d7992cf89e85c5ff3f89902f2fdff695ad2c92d6c5baa5cd32",
+      "reason": "Verified exact catalog identity and Army metadata source ID 196 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 Shock ARM one roll; AP and Viral comparisons apply."
+    },
+    "catalog:weapons:viral-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e3e6f2ff139def2008c9df364ca36627bc4a50368ea8ae5f4352870418ce2be",
+      "reason": "Verified exact catalog identity and Army metadata source ID 63 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 Normal BTS one-roll baseline; VITA-only BioWeapon DA+Shock, not unconditional DA. Shock comparison applies."
+    },
+    "catalog:weapons:wildparrot": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ddee9901f6fc022ca396507eb4875622e49d2261434459678fc47b04fad1118",
+      "reason": "Verified exact catalog identity and Army metadata source ID 182 (2026-11-25 archive), N5.3 EN pp. 69–74, 82, 181, 186–187. PS 7/B1 E/M BTS/2 two rolls, visible Perimeter deployment and Mine trigger, not Boost. Preserve printed Non-Lethal Trait omission in Army; ordinary Mine S0/S1 discrepancy remains separate."
+    },
     "catalog:weapons:ap-cc-weapon": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e16e1f54af00a7be423cd783f76efba434a3fefc20f223eda1aafefa8e20c313",
