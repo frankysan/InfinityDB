@@ -2165,6 +2165,36 @@ No stale, missing or orphan decisions.
 
 Next, review reactive-fire and other combat-support Skills as coherent groups.
 
+### Systematic checkpoint 65 — Reactive fire, targeting and cover Skills
+
+Reviewed Neurocinetics, Total Reaction, Suppressive Fire, Forward Observer,
+Limited Cover, No Cover and Sapper. Accepted eleven applicability decisions
+covering eight existing canonical pairs using the previously reconciled
+source evidence and current curated definitions.
+
+Neurocinetics retains its obligatory Active-Turn Burst reduction and
+Reactive-Turn Burst MODs, including its +1B occurrence. Total Reaction
+uses full weapon Burst against one activated target, distinct from
+Enhanced Reaction Supportware and Suppressive Fire's cancellable State.
+Suppressive Fire retains SF Mode, range, opposing Roll MOD and the
+G: Jumper cancellation exception. Forward Observer retains WIP, LoF,
+its own range bands, Targeted without a Saving Roll and its +1SD
+occurrence, distinguishing Spotlight and Flash Pulse.
+Limited Cover removes only the attacker-facing BS MOD; No Cover removes
+all Partial Cover MODs and takes precedence. Sapper retains the Foxhole
+entry, Silhouette space, stationary protection and cancellation rules,
+distinct from shared Deployable Cover and automatic Nanoscreen effects.
+
+Report: `local/research/catalog-comparisons/systematic-65-final.json`
+(summary lines 58803–58817): 153 applicable and 176 pending applicability
+decisions; 45 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 566 of 1,699 items reviewed, including 76 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review recovery and incapacitation-related Skills as coherent groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

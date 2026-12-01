@@ -2686,6 +2686,75 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:forward-observer": {
+      "semantic:hacking-program:spotlight|semantic:skill:forward-observer": {
+        "status": "applicable",
+        "fingerprint": "01da92a6d040051abd2da2ee221d0b44997d351fd7cd9b06d008709cedbf3c73",
+        "reason": "Verified exact catalog mapping. Both inflict Targeted through WIP-based attacks; Forward Observer requires LoF and uses its range bands without a Saving Roll, while Spotlight uses Hacking Area and halved BTS PS 5. Retain the Forward Observer +1SD occurrence."
+      },
+      "semantic:skill:forward-observer|semantic:weapon:flash-pulse": {
+        "status": "applicable",
+        "fingerprint": "d898356aa0e859062f174add9326ea406960e84d1f5972ff0ba167047a46228d",
+        "reason": "Verified exact catalog mapping. Both use WIP BS Attacks, but Forward Observer has its own range bands, Active Turn Burst 2 and Targeted without a Save; Flash Pulse uses Burst 1, BTS PS 7 and Stunned. Preserve the +1SD occurrence rather than treating it as Burst."
+      }
+    },
+    "catalog:skills:limited-cover": {
+      "semantic:skill:limited-cover|semantic:skill:no-cover": {
+        "status": "applicable",
+        "fingerprint": "e6e93d5f502823f39326faf543328aa6584486b7235d722a369e8fdcdaaa6ae1",
+        "reason": "Verified exact catalog mapping. Limited Cover removes the attacker-facing -3 BS MOD only; other applicable Partial Cover effects remain. No Cover takes precedence if both apply."
+      }
+    },
+    "catalog:skills:neurocinetics": {
+      "semantic:skill:neurocinetics|semantic:skill:total-reaction": {
+        "status": "applicable",
+        "fingerprint": "b86bf9ba19d65425460b46b69f64306c2818390fd02e2bea28204a4dcc74b230",
+        "reason": "Verified exact catalog mapping. Obligatory Active Turn BS Weapon Burst 1 and Reactive Turn full Burst against one target distinguish Neurocinetics from optional Total Reaction. Retain Reactive Turn Burst MODs and the +1B occurrence."
+      }
+    },
+    "catalog:skills:no-cover": {
+      "semantic:skill:limited-cover|semantic:skill:no-cover": {
+        "status": "applicable",
+        "fingerprint": "4a409036d8d2c03dff10b0e77ce35599e12e9829f9b33d3fbf163521e7b12c3d",
+        "reason": "Verified exact catalog mapping. No Cover removes all Partial Cover MODs, not unrelated defensive benefits, and takes precedence over Limited Cover's narrower restriction."
+      }
+    },
+    "catalog:skills:sapper": {
+      "semantic:equipment:deployable-cover|semantic:skill:sapper": {
+        "status": "applicable",
+        "fingerprint": "c630cd27d171cdb4baa5454d1a89e86f7b173f1b8d371bc25f93f5aa462ff338",
+        "reason": "Verified exact catalog mapping. Sapper enters personal Foxhole State during Deployment or a Long Skill, subject to available Silhouette space, rather than placing shared scenery. Retain S3 minimum, all-round Partial Cover, Mimetism -3, Courage and movement restrictions."
+      },
+      "semantic:equipment:nanoscreen|semantic:skill:sapper": {
+        "status": "applicable",
+        "fingerprint": "23ff3d3efcbd91505dea67d1e1e92c616100e315f2913fafcad76ed9e2220ff5",
+        "reason": "Verified exact catalog mapping. Foxhole grants actual all-round Partial Cover and separate Mimetism and Courage, with Silhouette change, space and stationary requirements; Nanoscreen instead supplies its own automatic defensive MODs without actual Cover."
+      }
+    },
+    "catalog:skills:suppressive-fire": {
+      "semantic:skill:suppressive-fire|semantic:skill:total-reaction": {
+        "status": "applicable",
+        "fingerprint": "f9700d5a17457dafd9888428be0ad406217571b69b7f6977804d4d3fd6756e61",
+        "reason": "Verified exact catalog mapping. Long Skill enters a cancellable State with compatible weapon; subsequent single-target SF Mode ARO uses Burst 3, 24-inch maximum and opponent -3 Face to Face MOD. Retain G: Jumper exception and distinct Total Reaction weapon Burst."
+      }
+    },
+    "catalog:skills:total-reaction": {
+      "semantic:hacking-program:enhanced-reaction|semantic:skill:total-reaction": {
+        "status": "applicable",
+        "fingerprint": "1c3b2d921ef2a090eb4d4c56b0aa3ebd65c3a42a979aa7ba7e8b656acfe455cd",
+        "reason": "Verified exact catalog mapping. Optional automatic full weapon Burst including MODs against one activated target differs from sustained allied REM Supportware granting Burst 2. Do not infer a combined-effect ruling."
+      },
+      "semantic:skill:neurocinetics|semantic:skill:total-reaction": {
+        "status": "applicable",
+        "fingerprint": "b50316651ae67187206e6c95bd305e92248e6d41155910726947b7dd9424c75a",
+        "reason": "Verified exact catalog mapping. Full selected weapon Burst including MODs for single activated target in BS Attack ARO, without Neurocinetics' Active Turn reduction or transfer of Burst MODs."
+      },
+      "semantic:skill:suppressive-fire|semantic:skill:total-reaction": {
+        "status": "applicable",
+        "fingerprint": "c92508c83b711e8af30673265c7e75edca4ffc8b4d0a51fb00345d8e0fe43f4b",
+        "reason": "Verified exact catalog mapping. Full selected weapon Burst in eligible ARO does not require SF State or SF Mode range bands and does not inherently grant its opponent MOD. Do not imply mutual exclusivity."
+      }
+    },
     "catalog:skills:berserk": {
       "semantic:skill:berserk|semantic:skill:guard": {
         "status": "applicable",
@@ -3162,6 +3231,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:forward-observer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "04c35e4c0aac547efda08007e01304120729c4e3ad4264379d1bbce344777a76",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain WIP, LoF, own Range bands, Active Turn Burst 2, Targeted without a Saving Roll and profile-specific +1SD."
+    },
+    "catalog:skills:limited-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2bd8c2abf6fa663d1ef1927e62cdc3b4cc13e11602a037dd52b1c6fa31f96915",
+      "reason": "Verified exact catalog identity. The No Cover comparison applies; only the attacker-facing -3 BS MOD is removed, with other applicable Partial Cover effects retained."
+    },
+    "catalog:skills:neurocinetics": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fb0bf54934af1366e678a4886b0b89aee769bdf380348d6ed46bf34df2398fcf",
+      "reason": "Verified exact catalog identity. The Total Reaction comparison applies; retain obligatory Active Turn Burst reduction, Reactive Turn single-target full Burst and transfer of Burst MODs, including +1B occurrence."
+    },
+    "catalog:skills:no-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "14cecd2abda931e91311580a9762d126ef41f8aa5e4de8ca2bde11b3a84a1766",
+      "reason": "Verified exact catalog identity. The Limited Cover comparison applies; all Partial Cover MODs are removed, without extending that restriction to unrelated defenses. No Cover takes precedence."
+    },
+    "catalog:skills:sapper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "de9b5549fb6d7cacf3d53ee55212e388c19cf84b86aa2027159c8c45c695f977",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain Deployment/Long Skill entry, Silhouette space and Idle on failure, Foxhole Silhouette, all-round Partial Cover, Mimetism -3, Courage and movement cancellation."
+    },
+    "catalog:skills:suppressive-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d1a25bd24cd6bab8be0863f8c1227819147c9788cf2bcb503da6b564502ccf5",
+      "reason": "Verified exact catalog identity. The Total Reaction comparison applies; distinguish Long Skill declaration from SF Mode ARO, retain compatible weapon, Burst 3, range, opposing MOD and State cancellation including G: Jumper exception."
+    },
+    "catalog:skills:total-reaction": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ea0282db58717fe9c2409ce6d66bff0b2d10a83fea8c0925cccc65e7f539806",
+      "reason": "Verified exact catalog identity. All three comparisons apply; retain optional automatic full selected weapon Burst including MODs against one activated target, without inferring combined-effect rulings or granting independent ARO eligibility."
     },
     "catalog:skills:berserk": {
       "status": "reviewed-with-comparisons",
