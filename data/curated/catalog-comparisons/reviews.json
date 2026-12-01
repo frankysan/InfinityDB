@@ -2362,6 +2362,63 @@
         "fingerprint": "b0ef1f97e75d3f3f56f64bb3be0858cbd7acd331c4c5dc51dfbc25e4eb176e7a",
         "reason": "Exact Nanoscreen mapping verified; automatic personal protection does not require stationary Foxhole State or provide Sapper's actual Partial Cover, Courage and Mimetism."
       }
+    },
+    "catalog:equipment:ai-motorcycle": {
+      "semantic:equipment:ai-motorcycle|semantic:equipment:motorcycle": {
+        "status": "applicable",
+        "fingerprint": "74f32ea248f799958a95a3e023cf85f268cbb441d4749e005b42e7b021cb2706",
+        "reason": "Verified exact AI Motorcycle Army link and mounted Motorcycle inheritance, separate synchronized Peripheral and Transmutation (Auto) profiles. Preserve remount restrictions and Supportware cancellation."
+      }
+    },
+    "catalog:equipment:bangbomb": {
+      "semantic:equipment:bangbomb|semantic:skill:dodge": {
+        "status": "applicable",
+        "fingerprint": "b2822cea2d694e37c3821b2b874ddb0019f7f0afcec7f9c3d224d65aa966a2f7",
+        "reason": "Verified exact Bangbomb mapping and +4 occurrence parameter. This modifies eligible Dodge PH Rolls, excluding Template Weapons; the canonical comparison specifically distinguishes Dodge (ARM+3), with its unresolved PDF/Wiki timing discrepancy."
+      }
+    },
+    "catalog:equipment:ecm": {
+      "semantic:equipment:ecm-hacker|semantic:equipment:firewall": {
+        "status": "applicable",
+        "fingerprint": "2d2b108f982c1fe75241777c5c12de1eac6d6d1a0465876ccd383f5405375e5c",
+        "reason": "Verified catalog source variants ECM: Guided (239) and ECM: Hacker (241) through exact enriched variant records. The comparison applies specifically to Hacker (-3/-6), not Guided (-3/-6/-8) or the generic ECM family."
+      }
+    },
+    "catalog:equipment:firewall": {
+      "semantic:equipment:ecm-hacker|semantic:equipment:firewall": {
+        "status": "applicable",
+        "fingerprint": "9df1e7682dc2bbda2eeb8857dafcb2dffe2218df39167c404d6190495b68237e",
+        "reason": "Verified exact curated-only Firewall identity and fixed +3 Saving Roll bonus with listed attacker WIP MOD. Preserve distinction from ECM: Hacker and avoid inferring that the two mechanisms cannot coexist."
+      },
+      "semantic:equipment:firewall|semantic:hacking-program:fairy-dust": {
+        "status": "applicable",
+        "fingerprint": "96819a56ba286fc92eeae3095a9010c47388d36bfcef1ee53b8ec7fc7a408766",
+        "reason": "Verified exact Firewall definition and Fairy Dust as a granting source; keep program scope, cancellation and one-Firewall restriction distinct from the shared defense effect."
+      },
+      "semantic:equipment:firewall|semantic:rule:cover": {
+        "status": "applicable",
+        "fingerprint": "af1cfc1be5e933efcf21d7f6736e37b384d17cc4bc7bdb0472f3fd381e896741",
+        "reason": "Verified exact Firewall definition, variable WIP penalty and fixed +3 defense; the analogy to ordinary Partial Cover retains the different attack scope and no stacking of Firewalls."
+      },
+      "semantic:equipment:firewall|semantic:skill:non-hackable": {
+        "status": "applicable",
+        "fingerprint": "713b5bb483b2bd60c8f2e4d019208d370b02c9108b5399fc0eb1b62d764a906c",
+        "reason": "Verified exact Firewall definition; it modifies eligible Comms Attack Rolls rather than preventing target eligibility. Preserve enabled-Device restriction and one-Firewall limit."
+      }
+    },
+    "catalog:equipment:motorcycle": {
+      "semantic:equipment:ai-motorcycle|semantic:equipment:motorcycle": {
+        "status": "applicable",
+        "fingerprint": "d16f92e03c9f175a0c339fc4577133738c026d190eec3015af46754ccea3326e",
+        "reason": "Verified exact Motorcycle Army link and mounted movement restrictions; the AI variant inherits those restrictions but has additional dismounted Peripheral behavior. Ordinary Motorcycle alone grants no dismounting."
+      }
+    },
+    "catalog:equipment:tinbot": {
+      "semantic:equipment:tinbot-ecm-guided|semantic:equipment:tinbot-firewall": {
+        "status": "applicable",
+        "fingerprint": "dccd9b0f3b8f6b7611bfec27ca2c58ae8bd95eabbc470a470c3a7f50ce77e99d",
+        "reason": "Verified both exact source variants on the TinBot page: ECM Guided (247, -6/-9) and Firewall (169, -3/-6). Compare only these defensive grants; retain Fireteam eligibility and non-stacking. Discover and Repeater are other present variants; Albedo and Neurocinetics are reference-only. Do not generalize the pair to those grants."
+      }
     }
   },
   "itemReviews": {
@@ -2489,6 +2546,36 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "edc3a415d5d80f915dba2024dd3f0483a543f6be3452d24e48477a50096b126a",
       "reason": "Verified exact Nanoscreen identity and eligible BS Attack modifiers. All four canonical comparisons apply; retain Comms and CC exclusions and distinguish personal protection from actual Cover."
+    },
+    "catalog:equipment:ai-motorcycle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84815e8b141b5d3838b5bda18a0604eecf171948ddebb073e0cb72643d1b1653",
+      "reason": "Verified exact AI Motorcycle identity and shared mounted restrictions, separate Peripheral and profile transition. The existing Motorcycle comparison applies."
+    },
+    "catalog:equipment:bangbomb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7de30be8a8f872d2f68cae19948f09ea14fd71be386eafb65e46538c507d79fb",
+      "reason": "Verified exact Bangbomb identity and +4 occurrence, attack eligibility and Template exclusion. The comparison with Dodge (ARM+3) applies; preserve the unresolved timing discrepancy."
+    },
+    "catalog:equipment:ecm": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65e34dfba45c85a7a404efce9ffa015f8ba339516f72c71f09697c611cc21922",
+      "reason": "Verified the family and both exact source variants via published variant enrichment. The Firewall comparison applies only to ECM: Hacker, not Guided. No separate generic ECM comparison is warranted."
+    },
+    "catalog:equipment:firewall": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "66ac656cb48a57045d140717be5135c0d5c16a42bbd99e18ef3a9572b834ed00",
+      "reason": "Verified the exact curated-only Firewall identity, listed WIP penalties, fixed Saving Roll bonus, one-Firewall limit and enabled-device condition. All four established comparisons apply."
+    },
+    "catalog:equipment:motorcycle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "561506d373b921fbaf12ffcac4beaae987cdc0e7ae23df67f0e8c600a45dbb6f",
+      "reason": "Verified exact Motorcycle identity and mounted movement restrictions. The canonical AI Motorcycle comparison applies without implying a generic dismount permission."
+    },
+    "catalog:equipment:tinbot": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "369a13c8b14b8074aaf85cac7696e326fe04ff408a14f9e4ba900d207fab5740",
+      "reason": "Verified family rules and six variant definitions: Discover, ECM Guided, Firewall and Repeater are present source variants; Albedo and Neurocinetics are reference-only. The canonical defensive option comparison applies specifically to ECM Guided and Firewall. Other grants retain their previously reviewed underlying mechanics."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",

@@ -13,6 +13,7 @@ from urllib.parse import quote
 
 from infinity_db.build_provenance import canonical_bytes
 from infinity_db.catalog_projection import CatalogProjection
+from infinity_db.catalog_rules import CatalogRules
 from infinity_db.database.repository import Database
 from infinity_db.database_set import (
     DEFAULT_DATABASE_DIRECTORY,
@@ -90,11 +91,38 @@ def discovery_hints(body: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def equipment_variant_mappings(detail: dict[str, Any]) -> dict[str, list[str]]:
+    """Keep the exact source variants and reference-only definitions on a family page."""
+    def is_source_equipment(record: dict[str, Any]) -> bool:
+        return (
+            record.get("kind") == "equipment"
+            and (record.get("variant_semantics") or {}).get("inheritance") == "source"
+        )
+
+    active = {
+        record["id"]
+        for variant in detail.get("variants", [])
+        if type(variant.get("item_id")) is int
+        for record in variant.get("rules", [])
+        if is_source_equipment(record)
+    }
+    reference_only = {
+        record["id"]
+        for record in detail.get("reference_only_variants", [])
+        if is_source_equipment(record)
+    } - active
+    return {
+        "sourceVariantSemanticIds": sorted(active),
+        "referenceOnlyVariantSemanticIds": sorted(reference_only),
+    }
+
+
 def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, Any]]:
     """Read the selected validated projections, retaining public and semantic identities."""
     army = Database(directory / "army.db")
     rules = RulesDatabase(directory / "rules_n5.db", immutable_snapshot=True)
     projection = CatalogProjection(rules.path)
+    catalog_rules = CatalogRules(rules, database=army)
     registry = PublicationRegistry(rules, {
         season: directory / filename
         for season, (filename, _) in SEASON_DATABASE_SOURCES.items()
@@ -177,6 +205,14 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
                 detail = None
                 if type(item["id"]) is int:
                     detail = projection.detail(domain, item["id"], expand_usage=False)
+                variant_mappings = {}
+                if domain == "equipment" and detail is not None:
+                    variant_mappings = equipment_variant_mappings(
+                        catalog_rules.enrich_catalog_item(domain, {**detail, "slug": slug})
+                    )
+                variant_ids = sorted({
+                    sid for ids in variant_mappings.values() for sid in ids
+                })
                 # Source changes for profiles without a complete curated definition
                 # conservatively reopen review against the pinned Army publication.
                 army_pin = publication["sha256"]["army.db"] if domain == "weapons" else None
@@ -187,9 +223,19 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
                      for match in matches],
                     army_pin, faq_pin, publication["sha256"] if not matches else None,
                 ]
+                if variant_ids:
+                    # Preserve the exact variant definitions and their source pins;
+                    # do not change unrelated family fingerprints.
+                    evidence.append([
+                        variant_mappings,
+                        [[sid, core[sid], source_evidence(core[sid], source_pins)]
+                         for sid in variant_ids],
+                    ])
+                    semantic_ids = sorted(set(semantic_ids) | set(variant_ids))
                 rows.append(entry(
                     f"catalog:{domain}:{slug}", domain, item["name"], evidence,
                     layer="catalog", href=href, semanticIds=semantic_ids,
+                    **(variant_mappings if variant_ids else {}),
                 ))
 
         seen_search: set[str] = set()

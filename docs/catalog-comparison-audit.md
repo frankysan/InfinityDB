@@ -1982,6 +1982,44 @@ Next, review the six remaining Equipment entries: AI Motorcycle,
 Motorcycle, Bangbomb, Firewall, ECM and TinBot. Check the family-to-variant
 mapping for ECM and TinBot before closing their reviews.
 
+### Systematic checkpoint 59 — Complete Equipment catalog review
+
+Reviewed the six remaining Equipment entries: AI Motorcycle, Motorcycle,
+Bangbomb, Firewall, ECM and TinBot. Accepted nine applicability decisions
+covering seven distinct canonical pairs.
+
+The glossary-only mapping omitted source-specific Equipment records.
+Reuse the existing CatalogRules enrichment with the resolved public slug
+to discover exact source variants and explicit reference-only variants.
+Retain these categories separately in the report and include their
+curated records and source pins in the catalog fingerprint. This changes
+only the ECM and TinBot catalog evidence in the current publication,
+without reopening any previously completed item or canonical pair.
+Two additional applicability candidates become visible.
+
+ECM: Guided and ECM: Hacker are present source variants; only Hacker
+is compared with Firewall. TinBot: Discover, ECM Guided, Firewall and
+Repeater are present source variants, while Albedo and Neurocinetics
+are reference-only. The defensive TinBot comparison applies specifically
+to ECM Guided and Firewall. Preserve the existing variant-specific
+effects, Fireteam sharing and non-stacking restrictions.
+
+Motorcycle comparisons retain the distinct AI Peripheral and remount
+conditions. Bangbomb applies its listed PH MOD only against qualifying
+non-Template Attacks, distinct from Dodge (ARM+3); the existing
+PDF/Wiki timing discrepancy remains unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-59-final.json`
+(summary lines 58188–58202): 58 applicable and 271 pending applicability
+decisions; all 31 Equipment catalog entries reviewed. Overall, 521 of
+1,699 items reviewed, including 31 of 316 catalog entries. All 283 accepted
+and twelve rejected pairs, completed semantic/supporting reviews and four
+publication hashes remain unchanged. No stale, missing or orphan decisions.
+
+Next, review Skills catalog groups, including exact occurrence-specific
+and source-variant mappings where relevant. Keep catalog completion
+separate from expansion and scenario review.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

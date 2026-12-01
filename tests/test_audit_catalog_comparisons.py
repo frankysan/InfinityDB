@@ -1,7 +1,13 @@
 """Comparison audit coverage must not imply accepted game relations."""
 import pytest
 
-from tools.data.audit_catalog_comparisons import discovery_hints, entry, ledger, source_evidence
+from tools.data.audit_catalog_comparisons import (
+    discovery_hints,
+    entry,
+    equipment_variant_mappings,
+    ledger,
+    source_evidence,
+)
 
 
 def fixture():
@@ -312,3 +318,42 @@ def test_applicability_does_not_propagate_scoped_or_expansion_comparisons():
     report = ledger(rows, policy)
     assert report["applicabilityCounts"] == {"pending": 2}
     assert "applicabilityComparisonIds" not in item_by_id(report, "search:unit")
+
+
+def test_equipment_variant_mappings_preserve_active_and_reference_only_records():
+    def record(slug, kind="equipment", inheritance="source"):
+        return {
+            "id": f"{kind}:{slug}", "kind": kind,
+            "variant_semantics": {"inheritance": inheritance},
+        }
+
+    active = record("tinbot-firewall")
+    reference = record("tinbot-neurocinetics")
+    detail = {
+        "variants": [
+            {"item_id": 169, "rules": [active, record("tinbot", inheritance="family")]},
+            {"item_id": 169, "rules": [active]},
+            {"item_id": "unmapped", "rules": [record("unmapped")]},
+            {"item_id": 1, "rules": [record("discover", kind="skill")]},
+        ],
+        "reference_only_variants": [active, reference, record("tinbot", inheritance="family")],
+    }
+    assert equipment_variant_mappings(detail) == {
+        "sourceVariantSemanticIds": ["equipment:tinbot-firewall"],
+        "referenceOnlyVariantSemanticIds": ["equipment:tinbot-neurocinetics"],
+    }
+    assert equipment_variant_mappings({}) == {
+        "sourceVariantSemanticIds": [], "referenceOnlyVariantSemanticIds": [],
+    }
+
+
+def test_equipment_family_variant_mapping_requires_applicability_review():
+    rows, policy, pair_id = applicability_fixture()
+    item_id = "catalog:equipment:family"
+    rows.append(entry(
+        item_id, "equipment", "Family", {"variants": ["equipment:b"]},
+        layer="catalog", semanticIds=["equipment:family", "equipment:b"],
+    ))
+    report = ledger(rows, policy)
+    assert item_by_id(report, item_id)["applicabilityComparisonIds"] == [pair_id]
+    review_applicability(rows, policy, item_id, pair_id, "applicable")
