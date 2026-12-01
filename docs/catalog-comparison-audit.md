@@ -2969,6 +2969,35 @@ The Weapon catalog pass is complete. Next, review the remaining
 24 catalog entries: States, Templates, Troop Types and Trooper
 Classifications, before proceeding to the expansion inventory.
 
+### Systematic checkpoint 91 — States and Templates
+
+Completed both season-scoped Casevac State catalog entries and
+all three Template entries, with two direct Template comparisons.
+Compared ITS17 v0.2 EN pp. 20–21 and ITS18 2026.09.11 EN
+pp. 25–26 against their owning records. The carrying requirements,
+joint activation, restrictions and cancellation mechanics agree.
+Keep the distinct season identities; neither is a functional
+alternative to the other, so both are reviewed without comparison.
+
+Reviewed Template geometry and placement against N5.3 EN
+pp. 43–45, 49 and the owning rule's documented dimensions.
+Compare Circular versus Large Teardrop Blast Focus, and Small
+versus Large Teardrop footprint. Preserve the distinction between
+shape and Direct/Impact attack mechanics. The three search entries
+share a rule destination; these comparisons are research records,
+not links between distinct detail pages. Preserve official lengths
+and diameter separately from measured widths and estimated outlines.
+
+Report: `local/research/catalog-comparisons/systematic-91-final.json`
+(summary lines 64465–64478): 391 accepted and twelve rejected pairs;
+329 applicable endpoints, no pending applicability decisions.
+Overall 787/1,699 items reviewed, including 297/316 catalog entries.
+No stale, missing or orphan decisions; all four publication hashes
+unchanged.
+
+Next, review eight Troop Types and eleven Trooper Classifications
+to complete the catalog inventory before expansion research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

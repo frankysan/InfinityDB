@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "template-geometry",
+      "endpoints": [
+        "search:bebaef7c10a07cc20210aeb4083ec77b265f6b9942f304836d0f1e381207acdb",
+        "search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490"
+      ]
+    },
+    {
+      "facet": "template-geometry",
+      "endpoints": [
+        "search:d7cdc374947601eaeff6ca273ced6b1533ccd0b0cb7e4ee7641f4386a5902eef",
+        "search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490"
+      ]
+    },
+    {
       "facet": "remaining-ranged-profile",
       "endpoints": [
         "catalog:weapons:contender",
@@ -4819,6 +4833,31 @@
     }
   },
   "itemReviews": {
+    "search:76e724cc4825fdf58731ac0ac34ffd16a2d7f79eb6c64850230fd69e52f09f89": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "73d8659453c3cf79a207df08c5fd080faf5f5a3a6272ba7c51706514a7c93452",
+      "reason": "Verified ITS17 Casevac State owning record and English v0.2 file pp. 20–21 against ITS18 revision 2026.09.11 pp. 25–26. Same carrying requirements, Baggage exception, joint activation, MOV, ARO, Template, LoF, CC and cancellation mechanics. Season-specific identity, not an alternative State. Do not duplicate an equivalent cross-season comparison; Casevac Skill is its activation procedure, not an alternative."
+    },
+    "search:eb397cf399d620a644aed3f0d71ed619b7c3fe316586937115455d08183e78c6": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "b804466d4be533ef05b51a33517b04b1965288e7dc8d80164bf90a39569ff930",
+      "reason": "Verified ITS18 Casevac State owning record and 2026.09.11 EN pp. 25–26 against ITS17 v0.2 pp. 20–21. Same carrying, joint activation and cancellation mechanics; distinct publication scope, no functional alternative. Retain season-specific identities and scenario overrides."
+    },
+    "search:bebaef7c10a07cc20210aeb4083ec77b265f6b9942f304836d0f1e381207acdb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6e6727293c942bca3cdd726e0e6533d17639989d9f5d5aa93acbbff4f94caca8",
+      "reason": "Verified owning Template Weapons and Equipment rule, N5.3 EN pp. 43–45, 49 and curated official dimensions (12 cm / 4.7 inch diameter; shared circular-template sizeRef). Compare Teardrop Blast Focus placement; Direct and Impact Traits are distinct attack mechanics."
+    },
+    "search:d7cdc374947601eaeff6ca273ced6b1533ccd0b0cb7e4ee7641f4386a5902eef": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ceea98765bee7fad88787bf029dfef63d51b69223c28f04498d8fb769f616224",
+      "reason": "Verified owning rule, N5.3 EN pp. 43–45, 49 and curated official length 21.2 cm / 8.3 inches. Compare Large Teardrop size; both have narrow-end Blast Focus. Width 59.68 mm is a specimen measurement and head ellipse is estimated, not official geometry (docs/rules-semantics.md)."
+    },
+    "search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a73a9d4dda3aabba78e73396622de9d551b210c9b023c316f3e81ac01ed5d5b",
+      "reason": "Verified owning rule, N5.3 EN pp. 43–45, 49 and curated official length 26 cm / 10.2 inches. Compare Circular and Small Teardrop shapes. Width 104.65 mm is a specimen measurement; near-circular head is estimated, not official geometry (docs/rules-semantics.md)."
+    },
     "catalog:weapons:contender": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c802668b4c19c75ee20486747bbf75749b15a02aa9797cec2eb8fd2c87d07927",
@@ -8731,6 +8770,44 @@
     }
   },
   "pairReviews": {
+    "search:bebaef7c10a07cc20210aeb4083ec77b265f6b9942f304836d0f1e381207acdb|search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490": {
+      "status": "accepted",
+      "fingerprint": "a7773569b5a0e223e103116c6d6cbc86999dd9091c29c0329be8a3aab0bdaff9",
+      "reason": "Compare the catalog's actual Template shapes and Blast Focus, independently of attack type. Physical dimensions and non-official geometry estimates are retained in the owning rule.",
+      "description": "The Circular Template is centered on its Blast Focus; the Large Teardrop Template extends from its narrow end, which is its Blast Focus. Both use the same general Area of Effect and scenery restrictions. Placement and attack resolution depend on the weapon's Direct or Impact Template Trait, not merely its shape.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            43,
+            44,
+            45,
+            49
+          ],
+          "section": "Types of Templates; Area of Effect; Direct Template placement; Blast Focus"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:d7cdc374947601eaeff6ca273ced6b1533ccd0b0cb7e4ee7641f4386a5902eef|search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490": {
+      "status": "accepted",
+      "fingerprint": "7ac683c8144986c67ca0d0c796cdce614d9f0bec035b343ee7621f883cfb5a0e",
+      "reason": "Compare the catalog's actual Template shapes and Blast Focus, independently of attack type. Physical dimensions and non-official geometry estimates are retained in the owning rule.",
+      "description": "The Small and Large Teardrop Templates share narrow-end Blast Focus placement and the same general Area of Effect rules. The Large Teardrop covers a longer and wider footprint; use the size specified by the weapon, not an interchangeable shape or an assumed proportional scaling.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            43,
+            44,
+            45,
+            49
+          ],
+          "section": "Types of Templates; Area of Effect; Direct Template placement; Blast Focus"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:contender|catalog:weapons:ohotnik": {
       "status": "accepted",
       "fingerprint": "49d2dfed2dc03333dd04909a9247e7a72a9cc32fd113e10f2549068de2880657",
