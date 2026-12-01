@@ -2345,9 +2345,117 @@
         "catalog:weapons:disco-baller",
         "catalog:weapons:eclipse-grenade-launcher"
       ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:combi-rifle",
+        "catalog:weapons:rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-rifle",
+        "catalog:weapons:rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-rifle",
+        "catalog:weapons:breaker-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:breaker-combi-rifle",
+        "catalog:weapons:breaker-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:breaker-combi-rifle",
+        "catalog:weapons:combi-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:combi-rifle",
+        "catalog:weapons:k1-combi-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:combi-rifle",
+        "catalog:weapons:multi-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:combi-rifle",
+        "catalog:weapons:plasma-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:rifle",
+        "catalog:weapons:t2-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:viral-combi-rifle",
+        "catalog:weapons:viral-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:breaker-rifle",
+        "catalog:weapons:viral-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-profile",
+      "endpoints": [
+        "catalog:weapons:adhesive-launcher-rifle",
+        "catalog:weapons:rifle"
+      ]
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:k1-combi-rifle": {
+      "semantic:weapon:k1-combi-rifle|semantic:weapon:k1-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "346dfe9ea54a0e8f59572df1c5a8cf2d5c95f575c0b4d4a81385009269ad3799",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES p. 186 for the Rifle profiles. Normal Ammunition, PS 7, ARM=0 one roll and Anti-materiel; Combi B3 and Suppressive Fire versus Sniper B2 and different range bands."
+      },
+      "semantic:weapon:k1-combi-rifle|semantic:weapon:multi-rifle": {
+        "status": "applicable",
+        "fingerprint": "3224762ccb009df148b2df930ce76746b3252bc884ec76726f859ddfd62ddca8",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES p. 186 for the Rifle profiles. Same PS 7 and range bands. K1 Normal ARM=0 B3 and Anti-materiel; MULTI separate B3 AP, B3 Shock and B1 DA Anti-materiel modes."
+      }
+    },
+    "catalog:weapons:multi-rifle": {
+      "semantic:weapon:k1-combi-rifle|semantic:weapon:multi-rifle": {
+        "status": "applicable",
+        "fingerprint": "24fbf255714c3e965215845fe8d0da2fa8636f32844e1599d98699e8b4a6a1f5",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES p. 186 for the Rifle profiles. Same PS 7 and range bands. K1 Normal ARM=0 B3 and Anti-materiel; MULTI separate B3 AP, B3 Shock and B1 DA Anti-materiel modes."
+      },
+      "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-rifle": {
+        "status": "applicable",
+        "fingerprint": "1ff7b788b312bc2f9d0eb0054bd1dcabf4dd0df81f9b91ea6e53cf056d6c44bf",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES p. 186 for the Rifle profiles. Corresponding PS 7 B3 AP/Shock with Suppressive Fire and B1 DA Anti-materiel modes, different range bands; no mode combination."
+      }
+    },
     "catalog:weapons:disco-baller": {
       "semantic:weapon:disco-baller|semantic:weapon:pitcher": {
         "status": "applicable",
@@ -4116,6 +4224,66 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:adhesive-launcher-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42cb8ee315b11f46e999395ead99f1b9ef600115cfb544daa8c072266bb79856",
+      "reason": "Verified exact catalog identity and Army metadata source ID 216 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. B2 PARA, PH-6 one roll and non-lethal IMM-A; compare Rifle without inheriting its damage or Suppressive Fire."
+    },
+    "catalog:weapons:ap-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0e47540082c46f97a4fe9dd5748b57625531c55fd7d6798e07b538fdfcea6d4e",
+      "reason": "Verified exact catalog identity and Army metadata source ID 32 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 AP ARM/2 one roll, Suppressive Fire; compare Normal Rifle and Breaker Rifle."
+    },
+    "catalog:weapons:breaker-combi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9ea36b490e4906ca5526b2ff02a19b389e194cf50438a8091f72242b7d3919d3",
+      "reason": "Verified exact catalog identity and Army metadata source ID 103 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 AP BTS/2 one roll, Suppressive Fire and Combi range bands; compare Combi and Breaker Rifle."
+    },
+    "catalog:weapons:breaker-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "470f2b8d4a5be66adae766d40439b6cf8c69005621e7593bad7c1810237c327b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 109 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 AP BTS/2 one roll, Suppressive Fire and Rifle range bands; distinguish AP, Breaker Combi and Viral Rifle."
+    },
+    "catalog:weapons:combi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bc72c233bed6a1436494bd9fb6aaff3c516a380c94af363e877e68195490b403",
+      "reason": "Verified exact catalog identity and Army metadata source ID 33 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 Normal ARM one roll, Suppressive Fire and Combi range bands; distinguish Rifle, Breaker, K1, MULTI and Plasma profiles."
+    },
+    "catalog:weapons:k1-combi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8724f7fec180a5d28636f32b95da70f047b731d41b71f88c4135b7b6abbd7513",
+      "reason": "Verified exact catalog identity and Army metadata source ID 95 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 Normal ARM=0 one roll, Anti-materiel and Suppressive Fire; both semantic comparisons and direct Combi comparison apply."
+    },
+    "catalog:weapons:multi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6120dd9aa3b0d0da7eac99ca128a00214ebf6101918f735838477aa65e6d8208",
+      "reason": "Verified exact catalog identity and Army metadata source ID 41 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7, separate B3 AP and Shock modes with Suppressive Fire and B1 DA Anti-materiel mode; preserve two semantic comparisons and direct Combi comparison."
+    },
+    "catalog:weapons:plasma-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30a651f5adf81a6c324c5f26debdce21cc836de417d37cc79c6def500c1a20df",
+      "reason": "Verified exact catalog identity and Army metadata source ID 40 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. B3 Normal, one ARM and one BTS Saving Roll per hit, PS 7 Blast and PS 6 Hit; separate Circular Template and Critical handling, direct Combi comparison."
+    },
+    "catalog:weapons:rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "34c2094da985e00a26423b73072177f2df5a0461294966f176beba352e1f079c",
+      "reason": "Verified exact catalog identity and Army metadata source ID 31 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 Normal ARM one roll, Suppressive Fire; compare Combi, AP, T2 and Adhesive Launcher Rifle."
+    },
+    "catalog:weapons:t2-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d9ac13e4449dbdd88e130e150b0a2a9100eee64b50aeacc0fbbf851fc8ba0fe8",
+      "reason": "Verified exact catalog identity and Army metadata source ID 42 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 T2 ARM one roll, Anti-materiel and Suppressive Fire; two wounds per failed hit Save but one for additional Critical Save."
+    },
+    "catalog:weapons:viral-combi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c8d4478f77d468e0dc07bcdd786869c2dc4990018508a75e556e21f80c0ecb28",
+      "reason": "Verified exact catalog identity and Army metadata source ID 83 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 Normal BTS baseline one roll, VITA-only BioWeapon DA+Shock, Suppressive Fire and Combi range bands; compare Viral Rifle."
+    },
+    "catalog:weapons:viral-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "636d310a830401633ea36441742759892de5ad43145ec5fcaf64ab855d5141b1",
+      "reason": "Verified exact catalog identity and Army metadata source ID 43 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. PS 7/B3 Normal BTS baseline one roll, VITA-only BioWeapon DA+Shock, Suppressive Fire and Rifle range bands; compare Breaker and Viral Combi."
+    },
     "catalog:weapons:disco-baller": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3da98603854e8d73bdfc654a8789fb373bada29387f62e1fc59a321e1374db9a",
@@ -7628,6 +7796,305 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:adhesive-launcher-rifle|catalog:weapons:rifle": {
+      "status": "accepted",
+      "fingerprint": "f2ccb537fb3b3cac90e1be6676c98f7dd41b117ef0e11c48a8168fd8ad052e9c",
+      "reason": "Contrast non-lethal restraint with conventional Rifle damage at the same range profile.",
+      "description": "Adhesive Launcher Rifle uses Burst 2, PARA Ammunition and one PH-6 Saving Roll, with no PS; it can impose Immobilized-A without wounds and has no effect against targets without PH. Rifle uses PS 7, Burst 3, Normal Ammunition and one ARM Saving Roll, with Suppressive Fire. Both use the same printed range bands.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-rifle|catalog:weapons:breaker-rifle": {
+      "status": "accepted",
+      "fingerprint": "8eff6dff1bde81bd769fa47b20868e5aa48c53176609a438f1f566755f008b10",
+      "reason": "Compare armor penetration with BTS penetration at the same base profile.",
+      "description": "Both have PS 7, Burst 3, AP Ammunition, identical range bands and Suppressive Fire. AP Rifle requires one Saving Roll against halved ARM, whereas Breaker Rifle requires one against halved BTS. Round the halved Attribute up.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-rifle|catalog:weapons:rifle": {
+      "status": "accepted",
+      "fingerprint": "0b68b7702d83a11959386d36680afca701588a9862355336a97259d79fff1384",
+      "reason": "Isolate the AP effect on the ordinary Rifle profile.",
+      "description": "Both have PS 7, Burst 3, identical range bands and Suppressive Fire. AP Rifle requires one Saving Roll against halved ARM, whereas Rifle uses Normal Ammunition against full ARM.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:breaker-combi-rifle|catalog:weapons:breaker-rifle": {
+      "status": "accepted",
+      "fingerprint": "4c55fdd9e0bca760e380f05b897a5c8ea0d8eb97ad5ce18864a0ea68603fde66",
+      "reason": "Distinguish range profiles with identical Breaker effects.",
+      "description": "Both have PS 7, Burst 3, AP Ammunition, one BTS/2 Saving Roll and Suppressive Fire. Breaker Combi Rifle uses Combi Rifle range bands, whereas Breaker Rifle uses Rifle range bands.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:breaker-combi-rifle|catalog:weapons:combi-rifle": {
+      "status": "accepted",
+      "fingerprint": "6ac6e1aeb6dcb11c28198504268da873752cbb08d28003bc403744942e08957a",
+      "reason": "Isolate Breaker effects on the Combi Rifle profile.",
+      "description": "Both have PS 7, Burst 3, identical range bands and Suppressive Fire. Breaker Combi Rifle uses AP Ammunition against halved BTS; Combi Rifle uses Normal Ammunition against full ARM. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:breaker-rifle|catalog:weapons:viral-rifle": {
+      "status": "accepted",
+      "fingerprint": "0023c30e944fa05b40ced112fcca6f5fdbe7998e215d873de5736835f3955642",
+      "reason": "Contrast BTS penetration with BioWeapon's target-dependent effects.",
+      "description": "Both have PS 7, Burst 3, identical range bands and Suppressive Fire. Breaker Rifle uses AP against halved BTS with one Saving Roll; Viral Rifle has Normal Ammunition against full BTS, with BioWeapon applying DA and Shock against VITA targets only. Against STR targets Viral retains its one-roll Normal baseline.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:combi-rifle|catalog:weapons:k1-combi-rifle": {
+      "status": "accepted",
+      "fingerprint": "7dcc9052a0daf8a20ba0e1634b373299e41136b77b8933d292c55c6d883052f2",
+      "reason": "Isolate the K1 protection and Trait differences.",
+      "description": "Both have PS 7, Burst 3, Normal Ammunition, one ARM-based Saving Roll and identical range bands with Suppressive Fire. Combi Rifle uses full ARM, whereas K1 Combi Rifle sets ARM to zero and also has Anti-materiel. K1 is not a separate Ammunition type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            174,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:combi-rifle|catalog:weapons:multi-rifle": {
+      "status": "accepted",
+      "fingerprint": "7cfadfe59f47a62f8065ffcf3f3fc0b1507b3b0225fdc92c830206901f134fef",
+      "reason": "Compare the conventional profile with selectable MULTI modes.",
+      "description": "Both have PS 7 and identical range bands. Combi Rifle has Burst 3, Normal Ammunition, one ARM Saving Roll and Suppressive Fire. MULTI Rifle instead offers Burst 3 AP or Shock modes with Suppressive Fire, or Burst 1 DA with two ARM Saving Rolls and Anti-materiel. Their mode-specific effects do not combine.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:combi-rifle|catalog:weapons:plasma-rifle": {
+      "status": "accepted",
+      "fingerprint": "5e19cb8349c95aea76a35e601618d615599c5a4719b6e24f83dc3f80080ba306",
+      "reason": "Contrast combined Saving Rolls and Plasma modes with conventional damage.",
+      "description": "Combi Rifle has PS 7, Burst 3, Normal Ammunition and one ARM Saving Roll. Plasma Rifle shares its range bands and Burst 3 but requires one ARM and one BTS Saving Roll per hit in either mode. Blast Mode has PS 7 and a Circular Impact Template; Hit Mode has PS 6 without that Template. A Critical adds one ARM Saving Roll, not another set of both.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:combi-rifle|catalog:weapons:rifle": {
+      "status": "accepted",
+      "fingerprint": "3076caeb32cc8d7f39ccf2015c0ce60c9b9ce9e7513754a9fc929dd0ab4f78b6",
+      "reason": "Distinguish the printed range profiles with otherwise matching statistics.",
+      "description": "Both have PS 7, Burst 3, Normal Ammunition, one ARM Saving Roll and Suppressive Fire. Combi Rifle and Rifle differ in their range bands, including the closest band; neither changes the other's attack effects.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:rifle|catalog:weapons:t2-rifle": {
+      "status": "accepted",
+      "fingerprint": "4beddfc0781800aee90013dc69013963db60dc5b6dd614a37c84d3bea4ac4f2d",
+      "reason": "Isolate T2 damage and Anti-materiel from the normal baseline.",
+      "description": "Both have PS 7, Burst 3, identical range bands, one ARM Saving Roll per hit and Suppressive Fire. Rifle uses Normal Ammunition; T2 Rifle inflicts two Wounds per failed hit Saving Roll and has Anti-materiel. Failing the additional Critical Saving Roll inflicts only one Wound.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:viral-combi-rifle|catalog:weapons:viral-rifle": {
+      "status": "accepted",
+      "fingerprint": "d725f9ec87273972b764d65e39dc2f675bcfae0c98521b52f1be75505922efa1",
+      "reason": "Distinguish range profiles while retaining conditional BioWeapon effects.",
+      "description": "Both have PS 7, Burst 3, Normal Ammunition, one BTS Saving Roll as baseline, BioWeapon (DA+Shock) and Suppressive Fire. BioWeapon applies DA and Shock against VITA targets, requiring two BTS Saving Rolls; against STR targets it adds neither. Viral Combi Rifle and Viral Rifle use their respective range bands.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            183
+          ],
+          "section": "Relevant Ammunition, Traits and Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:disco-baller|catalog:weapons:eclipse-grenade-launcher": {
       "status": "accepted",
       "fingerprint": "b53fc6621b569834ce8193dca722a57487fb7c616cd5585c2449625851628d6f",

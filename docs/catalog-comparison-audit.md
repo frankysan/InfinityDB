@@ -2735,6 +2735,34 @@ all four publication hashes unchanged.
 Next, review the rifle families and related ranged profiles, including
 the mapped K1 and MULTI weapons, in coherent functional groups.
 
+### Systematic checkpoint 83 — Rifle and Combi Rifle families
+
+Completed twelve Weapon catalog reviews, including Adhesive Launcher
+Rifle, with Army metadata from the 2026-11-25 archive and N5.3
+EN p. 183 / ES p. 186. Recorded four applicable endpoint decisions
+across three existing semantic comparisons and twelve direct pairs.
+
+Preserve Rifle versus Combi range profiles independently of Ammunition.
+AP and Breaker use the same Ammunition but different Saving Attributes;
+K1 sets ARM to zero rather than introducing a separate Ammunition type.
+MULTI retains separate AP, Shock and DA modes. T2 distinguishes
+hit damage from the additional Critical Saving Roll, while Viral
+BioWeapon adds DA and Shock only against VITA targets.
+Plasma requires one ARM and one BTS Saving Roll, with an additional
+ARM roll on a Critical and separate Hit and Blast modes.
+Adhesive Launcher Rifle instead applies non-lethal PARA effects.
+No changes to the underlying source profiles were required.
+
+Report: `local/research/catalog-comparisons/systematic-83-final.json`
+(summary lines 62088–62102): 335 accepted and twelve rejected pairs;
+294 applicable and 35 pending applicability decisions. Overall
+714/1,699 items reviewed, including 224/316 catalog entries
+(65/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review Marksman and Sniper Rifle families in coherent groups,
+including the remaining mapped K1, MULTI, Plasma and Viral endpoints.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
