@@ -2020,6 +2020,34 @@ Next, review Skills catalog groups, including exact occurrence-specific
 and source-variant mappings where relevant. Keep catalog completion
 separate from expansion and scenario review.
 
+### Systematic checkpoint 60 — Movement Skills
+
+Reviewed nine catalog identities: Aerial, Cautious Movement, Climb,
+Climbing Plus, Jump, Move, Stealth, Super-Jump and Terrain. Accepted
+twenty applicability decisions covering ten existing canonical pairs.
+
+Preserve the distinction between ordinary supported movement, vertical
+surface movement and airborne trajectories. Climb and Jump profile
+distances replace their usual 2-inch bonus; Super-Jump retains its
+standard Long Skill allowance, Short Skill profile-distance parameter
+and Jet Propulsion trajectory-only variant. Terrain retains five fixed
+types, Total and the Aquatic/Jungle choose-one parameter. Aerial
+provides interaction restrictions rather than additional movement.
+Cautious Movement and Stealth retain endpoint, LoF, Hackable Model,
+counter-skill and Deployable qualifications, including the existing
+mixed-activation FAQ question-scope note (SRC-025).
+
+Report: `local/research/catalog-comparisons/systematic-60-final.json`
+(summary lines 58317–58331): 78 applicable and 251 pending applicability
+decisions; nine Skills and all 31 Equipment catalog entries reviewed.
+Overall, 530 of 1,699 items reviewed, including 40 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review deployment and concealment Skills, retaining their
+distinct deployment methods and Marker/Model restrictions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

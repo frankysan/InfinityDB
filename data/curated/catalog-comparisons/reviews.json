@@ -2419,6 +2419,124 @@
         "fingerprint": "dccd9b0f3b8f6b7611bfec27ca2c58ae8bd95eabbc470a470c3a7f50ce77e99d",
         "reason": "Verified both exact source variants on the TinBot page: ECM Guided (247, -6/-9) and Firewall (169, -3/-6). Compare only these defensive grants; retain Fireteam eligibility and non-stacking. Discover and Repeater are other present variants; Albedo and Neurocinetics are reference-only. Do not generalize the pair to those grants."
       }
+    },
+    "catalog:skills:aerial": {
+      "semantic:skill:aerial|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "80e698ce513247a83ae16e42d8824eaf5275bda6a54e84a21bc0fb8b5ff7ef55",
+        "reason": "Verified exact Aerial identity and contact, Prone, Engaged, Cautious Movement and Boost restrictions; Aerial does not independently grant movement distance. Preserve the Unconscious Guard exception."
+      }
+    },
+    "catalog:skills:cautious-movement": {
+      "semantic:skill:cautious-movement|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "df85a2c180353997806094c2860b1ef1391db5fec8437841cb22cd0dd2a0552d",
+        "reason": "Verified exact Common Skill mapping; first MOV Long Skill and both endpoint conditions differ from normal Move. Retain Hackable Model and Stealth qualifications."
+      },
+      "semantic:skill:cautious-movement|semantic:skill:stealth": {
+        "status": "applicable",
+        "fingerprint": "ae31c35357261d1f8fe5e61956fed317cd08a5b62ae7ee8b515bb774f7f3453d",
+        "reason": "Verified exact Cautious Movement mapping and explicit Stealth exception; retain enemy LoF, Combat Instinct, Sixth Sense and Deployable triggering restrictions."
+      }
+    },
+    "catalog:skills:climb": {
+      "semantic:skill:climb|semantic:skill:climbing-plus": {
+        "status": "applicable",
+        "fingerprint": "e5b947b22908d4d5e578ccde3bec8c1a9ca69cd624c98c5f3f96caff3dc96e7f",
+        "reason": "Verified numeric Army link 271 and family distance parameter; Climbing Plus changes declaration permissions and vertical movement, not an unconditional Cover benefit."
+      },
+      "semantic:skill:climb|semantic:skill:jump": {
+        "status": "applicable",
+        "fingerprint": "c4e03d9641e5a768e271a35bfaec56efbc0b569242ccef6991bcaf0f102b4414",
+        "reason": "Verified Climb distance replacement semantics and contact/hanging requirements. Both normally use first MOV plus 2 inches; the canonical description retains the normal-value qualification and distinct landing conditions."
+      },
+      "semantic:skill:climb|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "64dfeb858630dbaf9cc6af86ed2e38f64e3c6deecfa3afdaaa4d2a504db75115",
+        "reason": "Verified Climb identity and profile-specific replacement of the standard 2-inch bonus; Long Skill vertical travel differs from supported Basic Short Skill movement. Preserve native declaration and Cover restrictions."
+      }
+    },
+    "catalog:skills:climbing-plus": {
+      "semantic:skill:climbing-plus|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "ee9d61cd9ecb9cfd3e80c4844918f2818dc2519fbb63b960f438dd2eab280e27",
+        "reason": "Verified exact Climbing Plus identity, first Basic Short Skill permission, vertical Move/Dodge/failed-Guts travel and eligible reactions. Distinguish surface travel from Super-Jump trajectories."
+      },
+      "semantic:skill:climbing-plus|semantic:skill:terrain": {
+        "status": "applicable",
+        "fingerprint": "f3ad1249d2b6aebc944926c6dd7d6a8acddaa1b3540dc52eee48955216670c36",
+        "reason": "Verified exact Climbing Plus identity; its vertical-surface permission is not conditional on matching a defined Terrain Type."
+      },
+      "semantic:skill:climb|semantic:skill:climbing-plus": {
+        "status": "applicable",
+        "fingerprint": "ce5871a2c499fa850534c7d6f08b390d369d3f6f4ca4934849f32987caf4fb90",
+        "reason": "Verified Climbing Plus once-per-Order Basic Short Climb permission and other vertical declarations; preserve second MOV, supporting-surface and Partial Cover limitations."
+      }
+    },
+    "catalog:skills:jump": {
+      "semantic:skill:climb|semantic:skill:jump": {
+        "status": "applicable",
+        "fingerprint": "146adf99ec0ab2e00899e813f70315ad8db17f05a0b798e7525ad15b5099eb8a",
+        "reason": "Verified numeric Army link 263 and distance parameter; Jump's required horizontal landing, Prone cancellation and Order-wide Cover restriction distinguish it from Climb."
+      },
+      "semantic:skill:jump|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "8f88a27c0a90829fbb52164c6dc201aee7d142c1021f8cc58746bd5badba6e6f",
+        "reason": "Verified Jump distance replacement and supported landing requirement; normal Long Skill airborne travel differs from Move and permitted vaulting. Preserve no-falling and Cover restrictions."
+      },
+      "semantic:skill:jump|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "6f810c0929e30a00e272230bd5dc2dc72f73e4a4f6573287658cde4aa3c7d025",
+        "reason": "Verified exact Jump mapping and ordinary profile distance replacement; the comparison states standard distance and declaration changes, not a universal fixed distance."
+      }
+    },
+    "catalog:skills:move": {
+      "semantic:skill:cautious-movement|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "958e9ad48a4d34aeb7f4c646f784b79f48667da0df2cad426222e0235c303a0b",
+        "reason": "Verified exact rules-only Move identity and first/second MOV values; Cautious Movement spends the whole Order for conditional ARO suppression."
+      },
+      "semantic:skill:climb|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "9b2922360a3ab5573d6682444b7345ca0dbc686d7d60ff6585c45d1d43214907",
+        "reason": "Verified exact Move identity and supporting-surface and endpoint rules; compare with vertical Long Skill Climb while preserving ladders, vaulting and Climbing Plus exceptions."
+      },
+      "semantic:skill:jump|semantic:skill:move": {
+        "status": "applicable",
+        "fingerprint": "0dcfabb5b869f9d628407c2b19f2cffa64cd0d07e10a6fdb2010e40fe3e7f8a6",
+        "reason": "Verified Move's supported route and each-declaration endpoint requirement; Jump uses airborne travel and distinct landing, Prone and Cover rules."
+      }
+    },
+    "catalog:skills:stealth": {
+      "semantic:skill:cautious-movement|semantic:skill:stealth": {
+        "status": "applicable",
+        "fingerprint": "162b2699208a94b067b52e89d2c9e4298c5a7c4efa28a566e697dd0cba8e3149",
+        "reason": "Verified exact Stealth identity and eligible Active-Turn declarations; preserve LoF, Combat Instinct, Sixth Sense, Deployable, mixed-activation and announced Marker-use qualifications, including SRC-025 question scope."
+      }
+    },
+    "catalog:skills:super-jump": {
+      "semantic:skill:aerial|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "d7b0661aba2a7f85fb9f165d6c0b3262707f9247bf7d071c0de7c660d22fab73",
+        "reason": "Verified exact Super-Jump family and distance/Jet Propulsion parameters. Movement benefits remain distinct from Aerial's contact and interaction restrictions."
+      },
+      "semantic:skill:climbing-plus|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "aeda62b7eb41a39b05956c9426ec342175159862904266364cbfa8266baffd8a",
+        "reason": "Verified Super-Jump declaration and standard Long Skill distance, with Short Skill profile-distance replacements and Jet Propulsion trajectory control. Preserve once-per-Order, landing and Cover restrictions."
+      },
+      "semantic:skill:jump|semantic:skill:super-jump": {
+        "status": "applicable",
+        "fingerprint": "9e04b0fa82109130d9902cbfbc57f13152c35acd3b4404017b988bc03b00b050",
+        "reason": "Verified exact family mapping; standard Long Skill first MOV plus 4 inches and first Basic Short Skill permission remain distinct from ordinary Jump. Jet Propulsion changes the declared trajectory, not distance."
+      }
+    },
+    "catalog:skills:terrain": {
+      "semantic:skill:climbing-plus|semantic:skill:terrain": {
+        "status": "applicable",
+        "fingerprint": "0ea246dd92a7e6af4d87864546f2041256125da15d71f4888acaaa1a5f8e5448",
+        "reason": "Verified exact Terrain family and all reviewed parameters: five fixed types, Total and Aquatic/Jungle choose-one on placement. The comparison retains matching-area eligibility and first MOV bonus, not generic vertical travel."
+      }
     }
   },
   "itemReviews": {
@@ -2576,6 +2694,51 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "369a13c8b14b8074aaf85cac7696e326fe04ff408a14f9e4ba900d207fab5740",
       "reason": "Verified family rules and six variant definitions: Discover, ECM Guided, Firewall and Repeater are present source variants; Albedo and Neurocinetics are reference-only. The canonical defensive option comparison applies specifically to ECM Guided and Firewall. Other grants retain their previously reviewed underlying mechanics."
+    },
+    "catalog:skills:aerial": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a4d63829489ff6275ad127ddb46ebd3af10f0d28a142f3a2e8d7d280117dfd38",
+      "reason": "Verified exact Aerial identity and contact and interaction restrictions; the Super-Jump comparison applies without implying extra movement or removing the Unconscious Guard exception."
+    },
+    "catalog:skills:cautious-movement": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e6964fd9b98486f279929e016e54f7d3e65a8fb792930e61666a4ade711307ae",
+      "reason": "Verified exact Cautious Movement identity, first MOV Long Skill and both endpoint conditions. Both canonical comparisons apply with Hackable Model and Stealth qualifications."
+    },
+    "catalog:skills:climb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7839ae1aa231ac80a139afde4fd2c3e4dd504fc37e20b2d1ac811090d4ac8504",
+      "reason": "Verified numeric source identity 271, distance replacement parameter and vertical contact, hanging and Cover requirements. All three canonical comparisons apply."
+    },
+    "catalog:skills:climbing-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1fcea1c45e5ee9d3474dcf53166f35536ef63d0230e95004ef092d07de08b0bc",
+      "reason": "Verified exact Climbing Plus identity, first Basic Short Skill and vertical movement permissions. All three comparisons apply with once-per-Order, supporting-surface and Cover restrictions."
+    },
+    "catalog:skills:jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "be9922d97811d2b3324f836e6a66b0de83ad96801d2f1ddaa6ed6c5a70c39f01",
+      "reason": "Verified numeric source identity 263, distance replacement, landing, no-falling, Prone and Cover rules. All three canonical comparisons apply."
+    },
+    "catalog:skills:move": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9d950f674ee835967da10a824ffc6edb23b64871abf26aedbc39216d076d2828",
+      "reason": "Verified exact rules-only Move identity, first and second MOV values and independent supporting-surface and endpoint requirements. All three comparisons apply."
+    },
+    "catalog:skills:stealth": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e1b019a40354d5218dbe76c8ff47b4e54617c1764b5c6f845116c5d8fa4d739b",
+      "reason": "Verified exact Stealth identity and eligible Active-Turn declarations. The Cautious Movement comparison applies with LoF, counter-skill, Deployable and mixed-activation qualifications."
+    },
+    "catalog:skills:super-jump": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "51c0eec031f444ebbcacf89c26c08579f9296001f85dd7449919690bcd673b1c",
+      "reason": "Verified exact Super-Jump family and distance and Jet Propulsion parameters. All three comparisons apply; distinguish standard Long Skill distance, profile-specific Short Skill distance and trajectory-only named variant."
+    },
+    "catalog:skills:terrain": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efaf881dbf97d29c1f08f6de1183742ca21cdf44de8ae0a1d25e4d3072c497e3",
+      "reason": "Verified exact Terrain family, five fixed types, Total and choose-one Aquatic/Jungle parameter. The Climbing Plus comparison applies without treating Terrain as generic vertical movement permission."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",
