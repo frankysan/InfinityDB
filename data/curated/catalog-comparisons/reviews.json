@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:23e6ffa07434c3d3dd8e3933cc96273f1f84dd7885c61076ce3ac0248c45dd47",
+        "search:342e7ef3620c8e2fa22e4a324917f055bbb2b7721ae68d2533b7907ae455b924"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:b6b476c10ffbea7f0bd270944f8c56cc9d9a70e972aba7cccc2fb6f43cb5e682",
+        "search:fe804cee29b378ebb695510b3826c079bc92e4f33885294797f77fc054930c79"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:0c306a4cb78521a838623ba4416defee17b5977bb0f9d4d83770e68def265698",
+        "search:5b34203c103e1a41e709d6ebbe4e962409de05861c1f39821ef8f5339fc5727d"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:42f9477b7b7c2fc6ab3f7ebaf0b9b08dd44fcb0ddb56960b06059c473a8beec2",
+        "search:d9b277dc87e9b70ce0d10591442d938de0186775459a132d19d077c3890f82d8"
+      ]
+    },
+    {
       "facet": "fireteam-chart-composition",
       "endpoints": [
         "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26",
@@ -4910,6 +4938,56 @@
     }
   },
   "itemReviews": {
+    "search:0c306a4cb78521a838623ba4416defee17b5977bb0f9d4d83770e68def265698": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b2cdf3f6634cce3cb65e830058558a27defb057d51a69e352eb4eb8f8998f4a5",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 201: no Core, one Haris, two Duos; Duo and Duo/Haris groups, Johnny Kao separate Wildcard. Compare Imperial Service."
+    },
+    "search:23e6ffa07434c3d3dd8e3933cc96273f1f84dd7885c61076ce3ac0248c45dd47": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "58d669579ac6d538233b4f98ab959a5dd30f1830f3a68ac9c33b81b154ca010f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 201: 58 standard and 48 optional mercenary source occurrences. Compare Imperial Service; not a union of sectorial rosters."
+    },
+    "search:342e7ef3620c8e2fa22e4a324917f055bbb2b7721ae68d2533b7907ae455b924": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "90353bc850fa48925009674a190e495a35217fecc2186b2b8ec5f27498dc8e75",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 202: 45 standard and 46 optional mercenary source occurrences. Compare main Yu Jing; preserve Imperial-specific roster choices."
+    },
+    "search:42f9477b7b7c2fc6ab3f7ebaf0b9b08dd44fcb0ddb56960b06059c473a8beec2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b78d3f11d3cd27651d87c5b309ce9e4a6ff7f56c39b5287c67f6276d32105721",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 204: one Core, one Haris, unlimited Duo. Zhanshi minimum one, Invincible Zuyong/Shang Ji alternatives, Shock Mowang/Guijia alternatives, Forward exact FTO-2 rows and explicit no-Wildcard note. Compare White Banner."
+    },
+    "search:55723322516812b34473fe0a5e6685fb45e47e84b2bf7fe90c7d2261e216c95e": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7033df42408a3a18b55e0e0dc254aa0c9a8d0afb7c2af63e4edd5c22eaaea592",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 299: own limits all zero; Jujak and Hwarang reinforcement composition groups both list Duo/Haris/Core, with minimum one respective member and separate reinforcement Wildcards. Parent limits remain separate. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:5b34203c103e1a41e709d6ebbe4e962409de05861c1f39821ef8f5339fc5727d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1915112ab8275f100921518ac7c94f48a8dbb5c8b183c89848c8147ae6e01b08",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 202: one Core, two Haris, unlimited Duo. Celestial Guard minimum one; Kuang Shi Core requires 2–4 Kuang Shi and exactly one Monitor, cancels if Monitor leaves; ALEPH support, Wu Ming, Zhian and Fast Attack groups and separate Wildcards. Compare main Yu Jing."
+    },
+    "search:b6b476c10ffbea7f0bd270944f8c56cc9d9a70e972aba7cccc2fb6f43cb5e682": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c02e53e633c1682b43bb477dc606b5b65510e404d9445b14776ecf1a850d61b1",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 205: 48 standard and 47 optional mercenary source occurrences. Compare Invincible Army, preserving distinct roster choices."
+    },
+    "search:d9b277dc87e9b70ce0d10591442d938de0186775459a132d19d077c3890f82d8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "234e8dbdc1d2a545aae0e1cbd419ae459fd5b9405c9b888b31e7ab8eb79772a4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 205: one Core, one Haris, unlimited Duo. Zhanshi minimum one; White Banner Shang Ji/Jujak/Ye Mao/Yin-She required alternatives; Blue Wolf minimum one; Shaolin/Liang Kai alternatives and separate Wildcards. Compare Invincible Army."
+    },
+    "search:f64b84093c4596f5cffe699d5c9f0e7d338cb6aeb14db12e2ae96f5ef29d0aca": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "3ce6db86de857a6d5a438c3d07f9524c975f2f3c5a3c65d91452873ed09eaa74",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 299: 13 standard reinforcement source occurrences, no optional mercenary occurrences. All four ordinary Yu Jing lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:fe804cee29b378ebb695510b3826c079bc92e4f33885294797f77fc054930c79": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f688208329e2f0dc6b3b30d7619b093021814683b32e6bb6998f0b8a9c5077c9",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 204: 36 standard and 49 optional mercenary source occurrences. Compare White Banner; shared heavy infantry identities do not transfer army-local loadouts."
+    },
     "search:6ddc5c654303fc331e15f20ed10dd6599df3fd00b6b30875cd356493c3cafca6": {
       "status": "reviewed-no-comparison",
       "fingerprint": "888bc17ac89fb1c5e9aa7f363edba2e44afcc1325bec6d24fea6b2493d68d5ac",
@@ -9037,6 +9115,176 @@
     }
   },
   "pairReviews": {
+    "search:23e6ffa07434c3d3dd8e3933cc96273f1f84dd7885c61076ce3ac0248c45dd47|search:342e7ef3620c8e2fa22e4a324917f055bbb2b7721ae68d2533b7907ae455b924": {
+      "status": "accepted",
+      "fingerprint": "24a6c2372257bfddcb1442ea3bc2dc87a510bbe76aac972a976a915367f2ad3d",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Yu Jing's main list includes Zúyŏng, Dàofei and Guiláng, whereas Imperial Service includes Celestial Guard, Wu Míng, Crane Agents and Dragon Lords absent from the main list. Both include Kuang Shi, Hsien and Sù-Jiàn. Imperial Service is not a strict subset of the main Army; each list has its own availability and Fireteam options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units",
+            "/units/17",
+            "/units/27",
+            "/units/31",
+            "/units/43",
+            "/units/55",
+            "/units/56",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/6",
+            "/units/8",
+            "/units/11",
+            "/units/18",
+            "/units/19",
+            "/units/38",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b6b476c10ffbea7f0bd270944f8c56cc9d9a70e972aba7cccc2fb6f43cb5e682|search:fe804cee29b378ebb695510b3826c079bc92e4f33885294797f77fc054930c79": {
+      "status": "accepted",
+      "fingerprint": "8a869cd7885a41424869001d10730a1eb10e5874cc79aca2747ecd734c0de04d",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Invincible Army includes Zúyŏng, Yān Huǒ, Hǎidào and Mówáng, while White Banner includes Jujak, Yě Māo, Guiláng and Dàofei. Both include Shàng Jí, Hac Tao and Guijia. Their different standard roster choices and army-local Fireteam eligibility distinguish them despite the shared heavy infantry and TAG options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/14",
+            "/units/16",
+            "/units/20",
+            "/units/21",
+            "/units/27",
+            "/units/29",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units",
+            "/units/8",
+            "/units/16",
+            "/units/22",
+            "/units/25",
+            "/units/36",
+            "/units/43",
+            "/units/46",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:0c306a4cb78521a838623ba4416defee17b5977bb0f9d4d83770e68def265698|search:5b34203c103e1a41e709d6ebbe4e962409de05861c1f39821ef8f5339fc5727d": {
+      "status": "accepted",
+      "fingerprint": "7bdb881be743c621c5e610c078b875095dfe33d004300c5a3a154aec8bc0b169",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Yu Jing allows two Duos, one Haris and no Core; Imperial Service allows unlimited Duos, two Haris and one Core. Its Celestial Guard Fireteam requires at least one Celestial Guard, and its Kuang Shi Core requires two to four Kuang Shi and exactly one Celestial Guard Monitor; the chart explicitly cancels that Fireteam if the Monitor leaves. Shared Zhànying and Pheasant Agents do not transfer the main Army's chart eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:42f9477b7b7c2fc6ab3f7ebaf0b9b08dd44fcb0ddb56960b06059c473a8beec2|search:d9b277dc87e9b70ce0d10591442d938de0186775459a132d19d077c3890f82d8": {
+      "status": "accepted",
+      "fingerprint": "3a31bc2075152b07d1542d2539d6653b070d36568170867fb6069cb9bc85ba29",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Both Zhanshi groups require at least one Zhanshi. The Invincible group requires a Zúyŏng or Shàng Jí, while White Banner's mixed group requires a Shàng Jí, Jujak, Yě Māo or Yín-Shé. Invincible Army's Forward Duo specifies Húláng FTO-2 and Kokram FTO-2 and explicitly excludes Wildcards; White Banner instead lists Blue Wolf and Shaolin groups. Apply the respective chart's exact member and profile restrictions.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:85f41899957d99c0f24feb128db66d703a3cb8a1ee834c73392c7112f042d0d3|search:ee8c549619e2fc97d38fc836f7f497ab176b7c6f3001898764c8be9f88829b6e": {
       "status": "accepted",
       "fingerprint": "693c109a3726ea609733981e758a38b6f7330e164124bbb464fbe429027c7198",

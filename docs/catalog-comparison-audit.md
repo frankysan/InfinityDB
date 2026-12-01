@@ -3170,6 +3170,36 @@ all four publication hashes unchanged.
 
 Next: Yu Jing Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 97 — Yu Jing Armies and Fireteam charts
+
+Reviewed all five Army and five chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Yu Jing 58/48, Imperial Service 45/46,
+Invincible Army 36/49, White Banner 48/47, Daebak Force 13/0.
+
+Accepted roster and chart comparisons for Yu Jing/Imperial Service
+and Invincible Army/White Banner. Main Yu Jing is not a strict
+superset of its sectorials. The main chart allows two Duos, one Haris
+and no Core; Imperial Service allows unlimited Duos, two Haris and
+one Core. Its Kuang Shi Core requires 2–4 Kuang Shi and exactly one
+Celestial Guard Monitor, and cancels if the Monitor leaves.
+Invincible Army and White Banner allow one Core, one Haris and
+unlimited Duos, with distinct mixed composition groups. Invincible
+Army's Forward Duo requires Hulang FTO-2 and optionally Kokram FTO-2;
+the source note explicitly excludes Wildcards.
+
+Daebak Force (299) is the common reinforcement pool for all four
+ordinary lists. Its own chart limits are zero, with Jujak and Hwarang
+reinforcement composition groups and separate Wildcards. Reviewed
+both identities without standalone ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-97-final.json`.
+406 accepted and twelve rejected pairs; 329 applicable endpoints.
+835/1,699 items reviewed, including 16/59 Armies and 13/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Ariadna Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
