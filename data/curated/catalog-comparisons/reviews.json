@@ -1883,9 +1883,36 @@
         "semantic:hacking-program:trinity",
         "semantic:weapon:pt-endgame"
       ]
+    },
+    {
+      "facet": "heavy-weapon-modes",
+      "endpoints": [
+        "semantic:weapon:feuerbach",
+        "semantic:weapon:missile-launcher"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:feuerbach": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "12e0aa1fcb5f695ee41f46203e7a39796bb2f72153c527517cd6c5b283a09d99",
+      "reason": "Reviewed pinned N5.3 English file pages 186–187 and Spanish file page 195; compare Missile Launcher. Preserve separate Burst 2 AP+DA and Burst 1 EXP modes, PS 6, Anti-materiel and printed range bands; neither mode has a Template."
+    },
+    "semantic:equipment:baggage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "56727f252ecfb65035408a68aedeaf0c65d50cbdee3b43f2b1d34a886e15e0d0",
+      "reason": "Revalidated the existing Reload comparison against pinned N5.3 English file pages 83, 120, 172 and 175. Preserve the eligible allied non-Null holder and recipient, Zone of Control, one recipient per Order for declared Reload versus automatic States Phase recovery, Non-Reloadable exclusion and already-deployed item restriction."
+    },
+    "semantic:skill:reload": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "33433564339e35009d77c0132f68fc79e33c1b919e2c6eb11690bbcb468d16ad",
+      "reason": "Revalidated the existing Baggage comparison against pinned N5.3 English file pages 83, 120, 172 and 175. Short Skill or ARO subject to ordinary eligibility; no Roll, one recipient per Order, eligible expended uses or Unloaded State, and Non-Reloadable exclusion. Distinguish automatic States Phase recovery from the declaration."
+    },
+    "semantic:state:unloaded": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "afe4c335233865a793fd5522ee038a54a530f78c791a54cedffe781044ad51bd",
+      "reason": "Reviewed pinned N5.3 English file pages 83, 120, 172 and 175 and existing curated definition. Exhausted Disposable uses prevent use of the affected item, not all actions by the Trooper. Baggage and Reload already have a comparison covering recovery; Disposable and Non-Reloadable already have a resource-trait comparison. No additional State comparison is justified solely by the shared inability to use something. Preserve scenario-specific cancellation rules and Non-Reloadable exclusions."
+    },
     "semantic:weapon:pt": {
       "status": "reviewed-no-comparison",
       "fingerprint": "a0b7b9e3fa287f903c67900a72c857ea91dcca4350321d15c4a773dfa295b09b",
@@ -1933,8 +1960,8 @@
     },
     "semantic:weapon:missile-launcher": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "042b36308cc090ab0c961eb68205f4072be6f2945abc536eee2d1df708b81a20",
-      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 187 and Spanish file page 195; compare Flammenspeer. Preserve EXP Blast and AP+EXP Hit modes, three Saving Rolls and Anti-materiel in both modes."
+      "fingerprint": "c2145ff80c2c4f7d2077ce1470f4ea30c08cf962f6b07bb38919859b9bdae63e",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file pages 186–187 and Spanish file page 195; compare Flammenspeer and Feuerbach. Preserve EXP Blast and AP+EXP Hit modes, three Saving Rolls and Anti-materiel in both modes. Circular Impact Template is specific to Blast Mode; Feuerbach uses different alternative modes and range bands."
     },
     "semantic:weapon:multi-heavy-machine-gun": {
       "status": "reviewed-with-comparisons",
@@ -9205,6 +9232,30 @@
             193
           ],
           "section": "Tácticas Pheroware"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:feuerbach|semantic:weapon:missile-launcher": {
+      "status": "accepted",
+      "fingerprint": "ec28adeeb0b2d0ca94c2b1936c008847462707768beab3e3bf584f271cf4c1e5",
+      "reason": "Compare two long-range, two-mode Anti-materiel weapons with shared EXP resolution but different alternative modes, templates and range bands.",
+      "description": "Both weapons have PS 6 and Anti-materiel in both modes. Feuerbach's Explosive Mode has Burst 1, EXP and three ARM Saving Rolls per hit without a Template; Missile Launcher's Blast Mode adds a Circular Impact Template to that resolution. Feuerbach's Burst Mode has Burst 2 and AP+DA, requiring two Saving Rolls against halved ARM per hit. Missile Launcher's Hit Mode instead has Burst 1 and AP+EXP, requiring three Saving Rolls against halved ARM per hit. Their printed range bands also differ.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Weapon Chart: Feuerbach and Missile Launcher"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195
+          ],
+          "section": "Tabla de Armas: Feuerbach y Lanzamisiles"
         }
       ],
       "reviewedOn": "2026-12-01"

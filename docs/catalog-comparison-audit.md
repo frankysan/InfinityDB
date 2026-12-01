@@ -1568,6 +1568,32 @@ applicability of inherited semantic comparisons and variant differences
 without creating duplicate canonical pairs; the existing item disposition
 mechanism does not yet support that inheritance.
 
+### Systematic checkpoint 45 — Final weapon and reload resources
+
+Reviewed four semantic identities and refreshed Missile Launcher. Accepted
+Feuerbach / Missile Launcher: both have PS 6 and Anti-materiel in two
+alternative modes, but differ in Burst, ammunition, Saving Rolls, Template
+application and range bands. Revalidated the existing Baggage / Reload
+comparison without adding a duplicate candidate. Unloaded was reviewed
+without a standalone comparison: it prevents use of the exhausted item
+rather than disabling the Trooper as a whole.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 83, 120, 172, 175 and 186–187, Spanish file page 195, and existing
+curated definitions. Preserve declared Reload's one-recipient-per-Order
+limit, separate automatic States Phase recovery, Non-Reloadable exclusions,
+already-deployed items and scenario-specific cancellation rules.
+
+Report: `local/research/catalog-comparisons/systematic-45-final.json`
+(summary lines 53098–53131): 270 candidates, 258 accepted, twelve
+rejected; 391 of 453 semantic and 16 of 37 supporting entries reviewed,
+1,292 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+All standalone semantic weapon identities are now reviewed. Continue
+with Bangbomb, Cube, Cube 2.0 and TinBot (including applicable supporting
+variants), then the remaining Skills, States, general rules and vocabulary.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
