@@ -4,6 +4,48 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:457462501ecd5730af27c4d68198bdcc02229d34c3490b01cae493661545620b",
+        "search:77a5b60631ce5979cf6abb75525142c4be8f70a5e9d331d45855a8c4ea65c2ca"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:5a91aab919f9e8d8b7cca7ae9b485619e5ba283bcecf22727c38b2967c4e1a73",
+        "search:5c6d9c94cf69f5acf5fe3c22fad7d7deee1f7525b67b41ceed56eed0c09935d6"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:3c7e5faf766d48888459f81d9f537a4b7f848b0f92fad475c5520525fa3246ad",
+        "search:4cbe0f24c8c6dcb657c1925ae7478bc65f111a081dc72e5370af68d9a6d54711"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:30bfe29f349be1e5d193188d3cdfd6ec49f0192bf3a1063c1a3f386a59b3ab48",
+        "search:47cceb24a9911636fca018216a90ca973b62a8508c1318aa3d386c4f17cef1f5"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:45f3eb5539affc726967ecaab063e7ced867a6abc1ee72b04ff7febd6c61e8ad",
+        "search:752a7d1d067ec4a97539b404c9b6fb94cb314b3db252873175b30a76ba0d5c19"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:7af24366fa0051a2d94dc6afd75c4e2fb2f57ce4149394e9a158e87c94bcd859",
+        "search:f9f1ed6b39e7e4f5e8b9452651172c4c2be344afe372a3117b4cd93da3d38c8c"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:23e6ffa07434c3d3dd8e3933cc96273f1f84dd7885c61076ce3ac0248c45dd47",
         "search:342e7ef3620c8e2fa22e4a324917f055bbb2b7721ae68d2533b7907ae455b924"
       ]
@@ -4938,6 +4980,76 @@
     }
   },
   "itemReviews": {
+    "search:30bfe29f349be1e5d193188d3cdfd6ec49f0192bf3a1063c1a3f386a59b3ab48": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "562b5730bb74ae7ceb1e58ae3263b7554f2ea97327cfcb34c2fe102104423aeb",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 305: one Core, one Haris, unlimited Duo. Line Kazak minimum one; Veterans Veteran Kazak/Frontovik alternatives; Mobility Dynamo/Ratnik alternatives; Gunnery Traktor Mul/TM Kuryer/Vystrel alternatives; separate Wildcards. Compare main Ariadna."
+    },
+    "search:3a3893c1a5d98bc79625a821a64d2a049f9a3480682cc31bf4587b267ab6bd9d": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "bd779430fd6ebcd0cda1de6f4cba6165a90ac26d00d373ce6f64688413e7622c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 399: 12 standard reinforcement source occurrences, no optional mercenary occurrences. All six ordinary Ariadna lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:3c7e5faf766d48888459f81d9f537a4b7f848b0f92fad475c5520525fa3246ad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "00c1004a196d6f92cf34c0f515a5588e761ba60b2c62d43a0b50527d70d3c95c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 303: 24 standard and 46 optional mercenary source occurrences. Compare USAriadna; distinguish standard infantry and Anaconda availability."
+    },
+    "search:457462501ecd5730af27c4d68198bdcc02229d34c3490b01cae493661545620b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f9522da5c1bc2530cf6a0e2af526e2da575b1681af665e450004b0f2bec06e1f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 301: 54 standard and 48 optional mercenary source occurrences. Compare Tartary; not a union of sectorial rosters."
+    },
+    "search:45f3eb5539affc726967ecaab063e7ced867a6abc1ee72b04ff7febd6c61e8ad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9b9e122aea1cce11b835ced15d02ac600670840998875e68acf065f28648cba0",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 306: one Core, one Haris, unlimited Duo. Rokots minimum one, Kosmoflot Scot Guard FTO/Frontovik alternatives, Kosmosoldat and Chernobog minimum one respectively, Varangian minimum one, separate Wildcards. Compare Caledonia."
+    },
+    "search:47cceb24a9911636fca018216a90ca973b62a8508c1318aa3d386c4f17cef1f5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9f2a3da020269f66bd1da6fdf9c206f01da7ccd29fa7a4bb61364b5d2576b22",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 301: no Core, one Haris, two Duos. Two ordinary composition groups and separate Shadowcrow FTO Wildcard. Compare Tartary."
+    },
+    "search:4cbe0f24c8c6dcb657c1925ae7478bc65f111a081dc72e5370af68d9a6d54711": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7ab888dc2027fc238c6ce0d984d2f498d5140461e74c0c760a741e400d1d2338",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 304: 24 standard and 48 optional mercenary source occurrences. Compare Merovingia; distinguish standard infantry and heavy-unit selection."
+    },
+    "search:5a91aab919f9e8d8b7cca7ae9b485619e5ba283bcecf22727c38b2967c4e1a73": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c9cce4497e6678903cd3d085e56dba702d5df36f49821675a3976a4dbcb156ce",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 302: 25 standard and 47 optional mercenary source occurrences. Compare Kosmoflot, retaining army-local availability of shared identities."
+    },
+    "search:5c6d9c94cf69f5acf5fe3c22fad7d7deee1f7525b67b41ceed56eed0c09935d6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "73d668a8a9ebd3aab4de98f414598e078fc345f0b21f67a1fcac3051d8b83c33",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 306: 38 standard and 48 optional mercenary source occurrences. Compare Caledonia; distinct Rokot, Kosmosoldat and Chernobog availability."
+    },
+    "search:752a7d1d067ec4a97539b404c9b6fb94cb314b3db252873175b30a76ba0d5c19": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3fbdd0da2bd37a0dc58bf539f52b01276073ae23fea987f3fbaefd9073a7c5bf",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 302: one Core, one Haris, unlimited Duo. Volunteers, Scot Guard FTO, Highlander and Wulver minimum one respectively; Heavy Caledonians Mormaer/Highlander Grey alternatives; separate Wildcards. Compare Kosmoflot."
+    },
+    "search:77a5b60631ce5979cf6abb75525142c4be8f70a5e9d331d45855a8c4ea65c2ca": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "10359de8d16ed697b82461bf3956cd6b4be56e8279dadf3c297e56459e0a9cbd",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 305: 32 standard and 48 optional mercenary source occurrences. Compare main Ariadna; distinguish Kuryer and Ioann Bann availability."
+    },
+    "search:7af24366fa0051a2d94dc6afd75c4e2fb2f57ce4149394e9a158e87c94bcd859": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d4218383b4e2b588fd13c8dc7ab4958107e0927b5927208872c76baefdb40cff",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 304: one Core, one Haris, unlimited Duo. Grunt minimum one, USARF Minuteman/Marauder alternatives, Blackjack and Maverick minimum one, USAMC Devil Dog FTO minimum one, separate Wildcards. Compare Merovingia."
+    },
+    "search:d344d89360c2d8c7f5dcffb0252aebf575fe7ec4a646de8e01370301b0706992": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "014bf947a1d5aa9ac3a70c4fb8a46e46fdd0e954190d0b537277ee3c5e25c868",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 399: own limits one Core, one Haris, one Duo; Loup-Garou and Briscard reinforcement groups list all three types with minimum one respective member. Separate reinforcement Wildcards. Preserve own and parent limits separately, without inferring an effective combined limit. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:f9f1ed6b39e7e4f5e8b9452651172c4c2be344afe372a3117b4cd93da3d38c8c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e61d66889af2e44a9762501e790a28e9c5576d5250b7945727c8dc219466ae82",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 303: one Core, one Haris, unlimited Duo. Metro and Loup-Garou minimum one respectively, FRRM Moblot/Briscard alternatives, ETB Anaconda minimum one, separate Wildcards. Compare USAriadna."
+    },
     "search:0c306a4cb78521a838623ba4416defee17b5977bb0f9d4d83770e68def265698": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b2cdf3f6634cce3cb65e830058558a27defb057d51a69e352eb4eb8f8998f4a5",
@@ -9115,6 +9227,267 @@
     }
   },
   "pairReviews": {
+    "search:457462501ecd5730af27c4d68198bdcc02229d34c3490b01cae493661545620b|search:77a5b60631ce5979cf6abb75525142c4be8f70a5e9d331d45855a8c4ea65c2ca": {
+      "status": "accepted",
+      "fingerprint": "8dd6558f9cd36ac2b86e505435087421f155b3f0fe5a613f85f7924a9a3556e8",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Ariadna and Tartary share Line Kazaks, Veteran Kazaks, Frontoviks, Ratniks and Dynamos. The main Army also includes Rokots, Chernobog and Foxtrot Rangers, while Tartary includes Kuryer and Ioann Bann, absent from the main list. Tartary is not simply a restricted subset of the main Army; roster availability and Fireteam options differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units",
+            "/units/6",
+            "/units/9",
+            "/units/11",
+            "/units/17",
+            "/units/21",
+            "/units/33",
+            "/units/34",
+            "/units/41",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/12",
+            "/units/19",
+            "/units/22",
+            "/units/23",
+            "/units/27",
+            "/units/31",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:5a91aab919f9e8d8b7cca7ae9b485619e5ba283bcecf22727c38b2967c4e1a73|search:5c6d9c94cf69f5acf5fe3c22fad7d7deee1f7525b67b41ceed56eed0c09935d6": {
+      "status": "accepted",
+      "fingerprint": "36c684f3b89ca71f65db4f6669861754dd74442d520494c3d663f16e4b2f682d",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Caledonia and Kosmoflot share Scots Guards, S.A.S., William Wallace and Uxía McNeill. Caledonia includes Volunteers, Mormaers, Highlander Greys and Wulver Grenadiers; Kosmoflot instead includes Rokots, Frontoviks, Volkolaks, Kosmosoldats and Chernobog. Shared Caledonian units retain army-local availability and Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/9",
+            "/units/11",
+            "/units/13",
+            "/units/17",
+            "/units/19",
+            "/units/21",
+            "/units/23",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units",
+            "/units/6",
+            "/units/11",
+            "/units/20",
+            "/units/23",
+            "/units/24",
+            "/units/26",
+            "/units/27",
+            "/units/29",
+            "/units/37",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:3c7e5faf766d48888459f81d9f537a4b7f848b0f92fad475c5520525fa3246ad|search:4cbe0f24c8c6dcb657c1925ae7478bc65f111a081dc72e5370af68d9a6d54711": {
+      "status": "accepted",
+      "fingerprint": "8491b24480c83f0a11484c44fa18b32dfaa61b4c752804f67b6421f37f4d89f6",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Merovingia includes Métros, Loup-Garous, Briscards, Moblots and Anaconda; USAriadna includes Grunts, Minutemen, Marauders, Blackjacks and Mavericks. Both have Traktor Muls, Dozers and 112 support, but their standard infantry and heavy-unit selections and Fireteam eligibility differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/5",
+            "/units/8",
+            "/units/11",
+            "/units/13",
+            "/units/14",
+            "/units/15",
+            "/units/19",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/3",
+            "/units/6",
+            "/units/7",
+            "/units/10",
+            "/units/16",
+            "/units/18",
+            "/units/19",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:30bfe29f349be1e5d193188d3cdfd6ec49f0192bf3a1063c1a3f386a59b3ab48|search:47cceb24a9911636fca018216a90ca973b62a8508c1318aa3d386c4f17cef1f5": {
+      "status": "accepted",
+      "fingerprint": "7416a7f3c0de02723a26a298867b45c284686fb1c95b14a8060acf42e108c9c1",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Ariadna allows two Duos, one Haris and no Core; Tartary allows unlimited Duos, one Haris and one Core. Tartary's Veterans group requires a Veteran Kazak or Frontovik, its Mobility group a Dynamo or Ratnik, and its Gunnery group a Traktor Mul, TM Kuryer or Vystrel. The shared members listed in the main Army's mixed groups do not transfer these sectorial composition options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:45f3eb5539affc726967ecaab063e7ced867a6abc1ee72b04ff7febd6c61e8ad|search:752a7d1d067ec4a97539b404c9b6fb94cb314b3db252873175b30a76ba0d5c19": {
+      "status": "accepted",
+      "fingerprint": "83843b022f70e1c5e36a4d5bc116887561f2a8b3faa11074bb4ff075ff205c52",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Caledonia's Scot Guards group requires at least one Scot Guard FTO, while Kosmoflot's mixed group requires a Scot Guard FTO or Frontovik. Caledonia's Heavy Caledonians group requires a Mormaer or Highlander Grey; Kosmoflot instead has Kosmosoldat and Chernobog groups requiring at least one respective member. Apply each chart's separate Wildcard pool and profile restrictions.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:7af24366fa0051a2d94dc6afd75c4e2fb2f57ce4149394e9a158e87c94bcd859|search:f9f1ed6b39e7e4f5e8b9452651172c4c2be344afe372a3117b4cd93da3d38c8c": {
+      "status": "accepted",
+      "fingerprint": "8605014e316af3ff30d07188c5005f0b5e2523814abd8fee959892c3ee226ad4",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Merovingia's FRRM group requires a Moblot or Briscard; USAriadna's USARF group requires a Minuteman or Marauder. Merovingia's ETB Duo requires at least one Anaconda, while USAriadna has a Blackjack Duo/Haris requiring a Blackjack and a USAMC Duo requiring a Devil Dog FTO. Their distinct chart compositions cannot be inferred from shared type allowances.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:23e6ffa07434c3d3dd8e3933cc96273f1f84dd7885c61076ce3ac0248c45dd47|search:342e7ef3620c8e2fa22e4a324917f055bbb2b7721ae68d2533b7907ae455b924": {
       "status": "accepted",
       "fingerprint": "24a6c2372257bfddcb1442ea3bc2dc87a510bbe76aac972a976a915367f2ad3d",

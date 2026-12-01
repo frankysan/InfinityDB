@@ -3200,6 +3200,37 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Ariadna Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 98 — Ariadna Armies and Fireteam charts
+
+Reviewed all seven Army and seven chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Ariadna 54/48, Caledonia 25/47,
+Merovingia 24/46, USAriadna 24/48, Tartary 32/48, Kosmoflot 38/48,
+L'Équipe Argent 12/0.
+
+Accepted roster and chart comparisons for Ariadna/Tartary,
+Caledonia/Kosmoflot and Merovingia/USAriadna. Main Ariadna
+allows two Duos, one Haris and no Core; all five sectorials allow
+unlimited Duos, one Haris and one Core. Preserve exact chart
+composition, alternative required-member groups, numeric minima,
+FTO qualifiers and separate Wildcard pools. Shared Scots Guards
+and Kazak identities do not transfer army-local eligibility.
+
+L'Équipe Argent (399) is the common reinforcement pool for all six
+ordinary lists. Unlike the preceding reinforcement charts, its own
+limits are one Core, one Haris and one Duo. Both reinforcement
+composition groups list all three types, with minimum one respective
+Loup-Garou or Briscard. Preserve own and parent limits separately
+without inferring combined eligibility. Both reinforcement identities
+were reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-98-final.json`.
+412 accepted and twelve rejected pairs; 329 applicable endpoints.
+849/1,699 items reviewed, including 23/59 Armies and 20/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Haqqislam Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
