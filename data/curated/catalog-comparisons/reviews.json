@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "shotgun-profile",
+      "endpoints": [
+        "catalog:weapons:boarding-shotgun",
+        "catalog:weapons:light-shotgun"
+      ]
+    },
+    {
+      "facet": "shotgun-profile",
+      "endpoints": [
+        "catalog:weapons:boarding-shotgun",
+        "catalog:weapons:heavy-shotgun"
+      ]
+    },
+    {
+      "facet": "shotgun-profile",
+      "endpoints": [
+        "catalog:weapons:boarding-shotgun",
+        "catalog:weapons:t2-boarding-shotgun"
+      ]
+    },
+    {
+      "facet": "shotgun-profile",
+      "endpoints": [
+        "catalog:weapons:boarding-shotgun",
+        "catalog:weapons:vulkan-shotgun"
+      ]
+    },
+    {
+      "facet": "shotgun-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-shotgun",
+        "catalog:weapons:vulkan-shotgun"
+      ]
+    },
+    {
       "facet": "direct-template-profile",
       "endpoints": [
         "catalog:weapons:chain-colt",
@@ -4590,6 +4625,31 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:boarding-shotgun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6de8d1195c0ce0e0bd7919d12ecb9a64ba201f97d9a6ca0904aaa36389a5f999",
+      "reason": "Verified exact catalog identity and Army metadata source ID 26 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 185. PS 6/B2 AP ARM/2 one roll, no Traits. Compare Light, Heavy, T2 Boarding and Vulkan profiles. Shared +6/0/-3 range bands through 24 inches; no Template mode."
+    },
+    "catalog:weapons:heavy-shotgun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0c46eeebf32dda4fe310d2401d7ec548d1a1c78d6f75b7eecd5338b5b2fd3c6c",
+      "reason": "Verified exact catalog identity and Army metadata source ID 29 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 185. PS 5/B2 AP ARM/2 one roll, no Traits. Compare Boarding and Vulkan profiles. Shared +6/0/-3 range bands through 24 inches; no Template mode."
+    },
+    "catalog:weapons:light-shotgun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0045e66db9257b7cbbdb9033a90957c27fcf7c203793c5e35ca02ce0eb405ca0",
+      "reason": "Verified exact catalog identity and Army metadata source ID 28 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 185. PS 7/B2 Normal ARM one roll, no Traits. Boarding comparison distinguishes PS and Ammunition. Shared +6/0/-3 range bands through 24 inches; no Template mode."
+    },
+    "catalog:weapons:t2-boarding-shotgun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7fde5418d9a4f73a77bb45bb03195e3ffde443a13c5b219b321d57017b260b3",
+      "reason": "Verified exact catalog identity and Army metadata source ID 27 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 185. PS 6/B2 T2 ARM one roll and Anti-materiel; preserve T2 Critical exception (EN p. 67). Boarding comparison distinguishes Ammunition and Traits. Shared +6/0/-3 range bands through 24 inches; no Template mode."
+    },
+    "catalog:weapons:vulkan-shotgun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "46b9ba4fc158bda035adb70d9c04c79f158750810b394b3eb64436414b00e5aa",
+      "reason": "Verified exact catalog identity and Army metadata source ID 81 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 185. PS 6/B2 AP ARM/2 one initial roll and Continuous Damage. Compare Boarding and Heavy profiles. Shared +6/0/-3 range bands through 24 inches; no Template mode."
+    },
     "catalog:weapons:chain-colt": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "33f6b92ffe5ed3f832fb96a2757f56e659ba11ae830479b03cc652863baf1252",
@@ -8347,6 +8407,122 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:boarding-shotgun|catalog:weapons:heavy-shotgun": {
+      "status": "accepted",
+      "fingerprint": "7d2769a8fa5ae6f07c042d2e8f95d1947402c4bc190bbd2f79e76dacebd6d63d",
+      "reason": "Compare exact N5.3 Shotgun profiles; distinguish PS, Ammunition and Traits without assuming an older-edition Template mode.",
+      "description": "Both have Burst 2, AP Ammunition, one halved-ARM Saving Roll per hit, and identical range bands. Heavy Shotgun has PS 5 rather than Boarding Shotgun's PS 6. Neither current profile has an Impact Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Weapon Chart: Shotguns; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas: Escopetas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:boarding-shotgun|catalog:weapons:light-shotgun": {
+      "status": "accepted",
+      "fingerprint": "55076c216102a23991108a650036890124d2fd61d40131f5e12c0fe19a9ab963",
+      "reason": "Compare exact N5.3 Shotgun profiles; distinguish PS, Ammunition and Traits without assuming an older-edition Template mode.",
+      "description": "Both have Burst 2 and identical range bands, including +6 through 8 inches. Boarding Shotgun has PS 6 and AP Ammunition against halved ARM; Light Shotgun has PS 7 and Normal Ammunition against full ARM. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Weapon Chart: Shotguns; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas: Escopetas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:boarding-shotgun|catalog:weapons:t2-boarding-shotgun": {
+      "status": "accepted",
+      "fingerprint": "dfdb154e3463dfe026f8fa8be354d45303e8f6718dd42dd0f170ff8f2c56c665",
+      "reason": "Compare exact N5.3 Shotgun profiles; distinguish PS, Ammunition and Traits without assuming an older-edition Template mode.",
+      "description": "Both have PS 6, Burst 2 and identical range bands. Boarding Shotgun uses AP against halved ARM; T2 Boarding Shotgun uses T2 against full ARM, inflicting two Wounds per failed hit Saving Roll, but only one additional Wound for a failed extra Critical roll. T2 Boarding Shotgun also has Anti-materiel.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            67,
+            184
+          ],
+          "section": "Weapon Chart: Shotguns; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas: Escopetas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:boarding-shotgun|catalog:weapons:vulkan-shotgun": {
+      "status": "accepted",
+      "fingerprint": "a0fe07206e613a6ffd4c92ef72d9ef11fa8a86573f5aaca4582b281254f40b23",
+      "reason": "Compare exact N5.3 Shotgun profiles; distinguish PS, Ammunition and Traits without assuming an older-edition Template mode.",
+      "description": "Both have PS 6, Burst 2, AP Ammunition, one halved-ARM Saving Roll per hit and identical range bands. Vulkan Shotgun additionally has Continuous Damage.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Weapon Chart: Shotguns; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas: Escopetas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-shotgun|catalog:weapons:vulkan-shotgun": {
+      "status": "accepted",
+      "fingerprint": "c53d32f09962079a41be5e792bfc8f85996a4994d160cbbc9efc4e9b6f5b2026",
+      "reason": "Compare exact N5.3 Shotgun profiles; distinguish PS, Ammunition and Traits without assuming an older-edition Template mode.",
+      "description": "Both have Burst 2, AP Ammunition, one initial halved-ARM Saving Roll per hit and identical range bands. Heavy Shotgun has PS 5; Vulkan Shotgun has PS 6 and Continuous Damage.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Weapon Chart: Shotguns; applicable Ammunition rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas: Escopetas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:chain-colt|catalog:weapons:light-flamethrower": {
       "status": "accepted",
       "fingerprint": "00298ba413741f604a5f2f3c63657ee3b6155d05881ad5539bebbe9680949cdf",

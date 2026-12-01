@@ -2851,6 +2851,32 @@ all four publication hashes unchanged.
 Next, review shotguns, then launchers, disposable support and
 remaining unusual ranged or non-lethal profiles, including Sepsitors.
 
+### Systematic checkpoint 87 — Shotgun Weapon family
+
+Completed five Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN p. 184 / ES p. 185, including the
+T2 Ammunition Critical exception (EN p. 67). Recorded five direct
+comparisons; no mapped semantic applicability decisions were needed.
+
+All five profiles share Burst 2 and +6/0/-3 range bands through
+24 inches. Neither Army nor either N5.3 chart assigns a Template
+mode or Impact Template Trait. Light Shotgun uses PS 7 Normal;
+Boarding and Heavy use AP at PS 6 and 5 respectively. T2 Boarding
+uses PS 6 T2 and Anti-materiel; Vulkan uses PS 6 AP and Continuous
+Damage. Preserve the T2 distinction between failed hit Saving Rolls
+and failed additional Critical Saving Rolls. No source-profile
+corrections were necessary.
+
+Report: `local/research/catalog-comparisons/systematic-87-final.json`
+(summary lines 63602–63616): 370 accepted and twelve rejected pairs;
+320 applicable and nine pending applicability decisions. Overall
+756/1,699 items reviewed, including 266/316 catalog entries
+(107/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the launcher families and related disposable support
+weapons, then remaining unusual ranged and non-lethal profiles.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
