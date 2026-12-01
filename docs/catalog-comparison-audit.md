@@ -1316,6 +1316,28 @@ rejected; 299 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining game-element and alignment terminology.
 
+### Systematic checkpoint 36 — Game elements and alignment
+
+Reviewed twelve embedded terms. Accepted seven comparisons: Ally / Enemy,
+Enemy / Hostile, Hostile / Neutral, Marker / Model, Marker / Token,
+State Token / Token, and Deployable Equipment / Deployable Weapon.
+Scenery Element and Target were reviewed without standalone comparisons.
+
+Evidence: verified English N5.3 SHA-256 pin; file pages 70, 72 and 173;
+existing curated terminology. Preserve the distinctions between alignment,
+representation, game-element identity and rule-specific target eligibility.
+Hostile alignment is distinct from the Hostile Label. The Armed Turret
+and Mine rules illustrate representation-specific effects; do not extend
+these examples into general targeting restrictions. Physical tokens are
+not necessarily deployable representations.
+
+Report: `local/research/catalog-comparisons/systematic-36-final.json`
+(summary lines 51357–51390): 224 candidates, 212 accepted, twelve
+rejected; 311 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,374 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining embedded terminology and Labels.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

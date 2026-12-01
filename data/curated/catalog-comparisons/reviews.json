@@ -1519,9 +1519,118 @@
         "semantic:term:unit",
         "semantic:term:unit-profile"
       ]
+    },
+    {
+      "facet": "alignment",
+      "endpoints": [
+        "semantic:term:ally",
+        "semantic:term:enemy"
+      ]
+    },
+    {
+      "facet": "alignment",
+      "endpoints": [
+        "semantic:term:enemy",
+        "semantic:term:hostile"
+      ]
+    },
+    {
+      "facet": "alignment",
+      "endpoints": [
+        "semantic:term:hostile",
+        "semantic:term:neutral"
+      ]
+    },
+    {
+      "facet": "representation",
+      "endpoints": [
+        "semantic:term:marker",
+        "semantic:term:model"
+      ]
+    },
+    {
+      "facet": "representation",
+      "endpoints": [
+        "semantic:term:marker",
+        "semantic:term:token"
+      ]
+    },
+    {
+      "facet": "representation",
+      "endpoints": [
+        "semantic:term:state-token",
+        "semantic:term:token"
+      ]
+    },
+    {
+      "facet": "deployable-role",
+      "endpoints": [
+        "semantic:term:deployable-equipment",
+        "semantic:term:deployable-weapon"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:term:ally": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "743c42dd2392905fa9552ba427488e7ad2fea1d9e89e407c1e8f9e3f9ab71f04",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Enemy; alignment follows the player's side, including teammates, not faction or miniature identity."
+    },
+    "semantic:term:deployable-equipment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9c424f2663eabcd1d1ba61ae32dc349c2c3d9a449b33289e3ebcb205d79354c1",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Deployable Weapon; retain distinct functional definitions and the shared Deployable Trait."
+    },
+    "semantic:term:deployable-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "887171d3f15129e7ed53729c70e52287aa1c644e8bb6ce9d05edc8e55c392391",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Deployable Equipment; specific attack, placement and trigger rules govern the individual item."
+    },
+    "semantic:term:enemy": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "36d87fd9410a03b1ed8ca1d92c04cb05414d34c273d40f155e4ca12f9ccb1ced",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Ally and Hostile; Hostiles are treated as Enemies without belonging to the opposing Army List."
+    },
+    "semantic:term:hostile": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1572f7e4bee07a4dc5896235de7712feda0dce86bf075a19459d99d3a18d6104",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Enemy and Neutral; distinguish the alignment term from the separately scoped Hostile Label."
+    },
+    "semantic:term:marker": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "59fedf285863844488fd3cf7729a41c04b9724d491afb04aeba467f6821304ee",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Model and Token; N5.3 English file pages 70 and 72 illustrate rule-specific target eligibility and Mine representation changes. Do not equate every Marker with Camouflage."
+    },
+    "semantic:term:model": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2b016fc5d3808a934a484112a59fd534d324fd23ab38785146f44c07ba5dac8c",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Marker; miniature representation does not independently establish Trooper identity, activation or targeting permissions."
+    },
+    "semantic:term:neutral": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6f88afb259360a354cd20e5ab097c8d4c0735cdf7b6862564a3f5b2c244485f5",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Hostile; absence of Army List membership alone does not determine target eligibility."
+    },
+    "semantic:term:scenery-element": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "72a7412bb64c05c34d7a5b215b58f569593dec19a25d5a4022b9b7a1b3c49a94",
+      "reason": "Reviewed N5.3 English file page 173. Scenery may have Attributes or be a valid target under specific rules. Neither Model nor Neutral is an exclusive alternative to scenery; no independent useful pair without an applicable scenery mechanic."
+    },
+    "semantic:term:state-token": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e7894ce11834a20ee5b09cd2476a635d8fe00a5115556d1120ef8ab05458c84",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Token; distinguish a reminder of rule effects from deployable representation, without assuming all objects named tokens have the same mechanics."
+    },
+    "semantic:term:target": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "00caff8d28ada569ec1718362c35868f6daa7a45dd6cf3c353004f0fa370fa2c",
+      "reason": "Reviewed N5.3 English file page 173. Target denotes a game element capable of being chosen by a rule, rather than a mutually exclusive game-element category. Eligibility depends on the declaring rule; no standalone comparison."
+    },
+    "semantic:term:token": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ebbb7881c12a14250001c0409caef08554752e196cbbd0a236be15aea6a8b543",
+      "reason": "Reviewed N5.3 English file page 173. Compare with Marker and State Token; the glossary definition covers deployable representation, not every physical counter named a token."
+    },
     "semantic:term:army-list": {
       "status": "reviewed-no-comparison",
       "fingerprint": "f084f9bf100eb3125d440591ae9a880fc538825794c8730ef12d4da4e3b4cf06",
@@ -7212,6 +7321,120 @@
             173
           ],
           "section": "Unit Profile and Terminology"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:ally|semantic:term:enemy": {
+      "status": "accepted",
+      "fingerprint": "2008c5c95b6740112272241939e260dcc6f7d75beba7c634be3558191f802ae4",
+      "reason": "Distinguish alignment relative to the acting player's side.",
+      "description": "Allies belong to the player's side, including teammates in group play; Enemies belong to the opposing side. Alignment follows Army List membership and applicable rules, not the faction depicted by a miniature. Hostile elements are also treated as Enemies by all players.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            173
+          ],
+          "section": "Alignment"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:enemy|semantic:term:hostile": {
+      "status": "accepted",
+      "fingerprint": "ddbecf493847bb9d9dd3eab140f6acf8181dd6c96edcce3537eed72d225c507b",
+      "reason": "Distinguish opposing Army List membership from the Hostile classification.",
+      "description": "An Enemy normally belongs to the opposing side's Army List. A Hostile element has Attributes but belongs to no player's Army List, and is treated as an Enemy by all players. Hostiles can declare and receive Attacks; the applicable rules determine specific eligibility.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            173
+          ],
+          "section": "Alignment — Enemy and Hostile"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:hostile|semantic:term:neutral": {
+      "status": "accepted",
+      "fingerprint": "76c6589a4ff6c3dcc048110e46df3d5169ac9ce7f9d5dc507d3fefd0130200de",
+      "reason": "Distinguish two types of unaffiliated game elements.",
+      "description": "Hostile and Neutral elements both have Attributes and belong to neither player's Army List. Hostile elements are Enemies to all players and can declare and receive Attacks. Neutral alignment alone does not establish enemy status or immunity from all effects; consult the applicable rule.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            173
+          ],
+          "section": "Alignment — Hostile and Neutral"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:marker|semantic:term:model": {
+      "status": "accepted",
+      "fingerprint": "0fb6da688d1e67857619bd92ad71302d42f644bf292aaa0021cff7fe31a09951",
+      "reason": "Distinguish representations without equating a Model with an independently activated Trooper.",
+      "description": "A Model represents a game element with Attributes using a miniature; a Marker represents a game element with Attributes under an applicable Skill, Weapon or Equipment rule. Their target eligibility and reveal conditions can differ: an Armed Turret reacts to an Enemy Model but not a Marker. The specific rule determines the consequences of either representation.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            70,
+            173
+          ],
+          "section": "Armed Turret and Terminology — Marker and Model"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:marker|semantic:term:token": {
+      "status": "accepted",
+      "fingerprint": "c589132665401c8161a9d82065a5e219becfbe65188b30f47673c44ddd6f87d3",
+      "reason": "Distinguish rule-defined Marker representation from a deployable Token.",
+      "description": "A Marker represents a game element with Attributes as specified by its rules; a Token represents a deployed Weapon or piece of Equipment. A Mine can initially be represented by a Camouflage Marker and replaced by its Mine Token when discovered. The two forms can represent the same underlying element, rather than separate objects.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            72,
+            173
+          ],
+          "section": "Mines and Terminology — Marker and Token"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:state-token|semantic:term:token": {
+      "status": "accepted",
+      "fingerprint": "628385e0d3f53c0299ae6c879d26ffb715a121266f937a9b166ed88064376772",
+      "reason": "Distinguish reminders of rule effects from deployable representations.",
+      "description": "A Token in the glossary represents a Deployable Weapon or piece of Equipment. A State Token indicates the effect of a rule, Skill or State rather than replacing the affected game element's identity. A physical token's appearance or name does not alone establish whether it can be targeted; use its specific rules.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            173
+          ],
+          "section": "Terminology — State Token and Token"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:term:deployable-equipment|semantic:term:deployable-weapon": {
+      "status": "accepted",
+      "fingerprint": "3dc97dea633961ab953e6a1d28d34d219a9ff84d311e1ec4a443b7dd3ecf42e4",
+      "reason": "Distinguish deployable functional categories while retaining the shared Deployable Trait.",
+      "description": "Both are game elements with Attributes and can receive Attacks. Deployable Equipment belongs to a player's Army List and can perform a Special Skill or Trait. A Deployable Weapon can perform Attacks and may belong to a player's Army List. Placement, triggering and targeting depend on the individual rules; neither category alone defines an attack procedure.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            173
+          ],
+          "section": "Terminology — Deployable Equipment and Deployable Weapon"
         }
       ],
       "reviewedOn": "2026-12-01"
