@@ -2117,6 +2117,90 @@
         "fingerprint": "6db56adb80c73fa2194427df2373c469aaee53738d52f6ab2d970f2b35100cd9",
         "reason": "Exact X-Visor Army link and family definition verified despite display-name punctuation difference; the range MOD changes and Common Skill scope match the canonical distinction from Marksmanship."
       }
+    },
+    "catalog:equipment:deployable-repeater": {
+      "semantic:equipment:deployable-repeater|semantic:equipment:fastpanda": {
+        "status": "applicable",
+        "fingerprint": "0fad24522717210c9fe71b6e656c1eb2186a2f3b7891a91ef2b8056813e92d97",
+        "reason": "Verified exact Army link and object definition. Ordinary Place Deployable placement requires Silhouette contact; FastPanda uses Perimeter, while Pitcher delivery remains a distinct method."
+      },
+      "semantic:equipment:deployable-repeater|semantic:equipment:repeater": {
+        "status": "applicable",
+        "fingerprint": "ab0fe424ef43c14ca58b9330a58b8cbb8f27207f369f7f6bb77ca5c21d178b1f",
+        "reason": "Verified exact mapped Deployable Repeater as an independent destructible Token containing Repeater Equipment. Shared Hacking Area and enemy-use restrictions do not erase the carrier versus independent object distinction."
+      },
+      "semantic:equipment:deployable-repeater|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "501e1de8368926fc6f4b20b3a8df569905411fd1e9141d56219997a6882f335d",
+        "reason": "Verified exact Token definition and explicit Pitcher delivery. The comparison separates the deployed Equipment from the BS Weapon that delivers it; it does not require the Token to declare Place Deployable when delivered by Pitcher."
+      }
+    },
+    "catalog:equipment:evo-hacking-device": {
+      "semantic:equipment:evo-hacking-device|semantic:equipment:hacking-device": {
+        "status": "applicable",
+        "fingerprint": "0e5f000b3dc6250e7ef6ccb6404f118748081e6d6bf43b4c1ef861d62165c03b",
+        "reason": "Verified exact EVO Army link, four default support programs and reviewed Trinity (SR-2) program-grant upgrade. The comparison explicitly contrasts default sets, with profile upgrades able to change access."
+      }
+    },
+    "catalog:equipment:fastpanda": {
+      "semantic:equipment:deployable-repeater|semantic:equipment:fastpanda": {
+        "status": "applicable",
+        "fingerprint": "1b8c1030e7f99b86fe7de562e52b9ef66dd967165c6ec8ae0a5231365c487285",
+        "reason": "Verified exact FastPanda mapping and Perimeter placement wholly inside ZoC along a passable S1 path, distinct from ordinary Silhouette-contact deployment."
+      },
+      "semantic:equipment:fastpanda|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "9e9ec377f190a5819e696f956a59166c247fab3b71f613df10c5b574138984c2",
+        "reason": "Verified exact FastPanda definition, Disposable (1) and no-roll Perimeter placement. The comparison with ranged Pitcher delivery is applicable; the deployed FastPanda remains stationary and neither method changes shared Repeater effects."
+      }
+    },
+    "catalog:equipment:hacking-device": {
+      "semantic:equipment:evo-hacking-device|semantic:equipment:hacking-device": {
+        "status": "applicable",
+        "fingerprint": "586e090ef23b45125d3a75e31f0cd701b76f6d7b97eb85316678779913a1fa04",
+        "reason": "Verified exact standard device mapping and Carbonite, Oblivion, Spotlight and Total Control default access. Reviewed occurrence-specific program grants and upgrades do not invalidate the default-set comparison with EVO."
+      },
+      "semantic:equipment:hacking-device|semantic:equipment:hacking-device-plus": {
+        "status": "applicable",
+        "fingerprint": "f3cdac93616d6a2a627bd220a8b0283cb782c62c4cb8bd3abc5762fdd64791e1",
+        "reason": "Verified exact standard device mapping and shared default programs. Cybermask and White Noise can be granted by individual upgrades to the standard device; the comparison correctly assigns them to Plus by default rather than universally excluding them from standard profiles."
+      },
+      "semantic:equipment:hacking-device|semantic:equipment:killer-hacking-device": {
+        "status": "applicable",
+        "fingerprint": "c9eee5ed20f4bb65d7ef57466cafb1366920561c32617cbf0ebd845141b7d379",
+        "reason": "Verified exact standard device definition and nonoverlapping default sets. Reviewed Trinity and Cybermask grants on specific profiles are covered by the explicit upgrade qualification."
+      }
+    },
+    "catalog:equipment:hacking-device-plus": {
+      "semantic:equipment:hacking-device-plus|semantic:equipment:killer-hacking-device": {
+        "status": "applicable",
+        "fingerprint": "608f097014171d69c3b84bae3ba96fdb6839ca9a9a0eca11719762cbf482ec7d",
+        "reason": "Verified exact Plus mapping, shared default Cybermask and different remaining default programs. Individual Trinity grants and other upgrades remain profile-specific; preserve unresolved unnamed Charontid SR-1 scope (SRC-001)."
+      },
+      "semantic:equipment:hacking-device|semantic:equipment:hacking-device-plus": {
+        "status": "applicable",
+        "fingerprint": "140b5ad3f0209bc28d7952518db658262982e9309189fa42ad567bc8fcac9eea",
+        "reason": "Verified exact Plus mapping and six default programs, including Cybermask and White Noise beyond the standard set. The comparison makes no claim that the two devices share their individual upgrades."
+      }
+    },
+    "catalog:equipment:killer-hacking-device": {
+      "semantic:equipment:hacking-device-plus|semantic:equipment:killer-hacking-device": {
+        "status": "applicable",
+        "fingerprint": "43f3844c85595ef9b6bfad4e3cd78049379b74247b914f58ac387ef1121b780b",
+        "reason": "Verified exact Killer device mapping and default Cybermask/Trinity access. Occurrence-specific grants of other programs and Trinity or Firewall upgrades are not default effects."
+      },
+      "semantic:equipment:hacking-device|semantic:equipment:killer-hacking-device": {
+        "status": "applicable",
+        "fingerprint": "8476acbb297bf88fb7994ef73b9a546d673a0e679df2555fdc28a64a0394da25",
+        "reason": "Verified exact Killer device definition and distinct base program set. Reviewed Carbonite, Spotlight and Oblivion grants illustrate why the canonical default-set distinction must retain its profile-upgrade qualification."
+      }
+    },
+    "catalog:equipment:repeater": {
+      "semantic:equipment:deployable-repeater|semantic:equipment:repeater": {
+        "status": "applicable",
+        "fingerprint": "581cbaf9652030fcbf96f3641a3c9c02bfb83072285946eeecdc6bfc53a764d5",
+        "reason": "Verified exact carried Repeater mapping and automatic activity, disabled by Isolation or Null State. The comparison retains shared Hacking Area, enemy-use and Firewall rules while distinguishing the separate destructible deployed Token."
+      }
     }
   },
   "itemReviews": {
@@ -2144,6 +2228,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "c3412989860929ea9d8071b1cbe9e5ddda347f26555cbfd2df295403597004fd",
       "reason": "Verified exact catalog slug and curated range-band effects, including Common Skills. The Marksmanship comparison applies; no separate catalog-specific pair is warranted."
+    },
+    "catalog:equipment:deployable-repeater": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1e4407757fac330425cdeac51d8acec3d9cf31a0756464df3fbd7cb6ac2de636",
+      "reason": "Verified exact catalog identity and independent Token definition. All three canonical comparisons apply; distinguish contact placement, Perimeter placement and Pitcher delivery from the shared Repeater effect."
+    },
+    "catalog:equipment:evo-hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "86ab6109096e0216600d65e3108297b7ee18b15168eb1d1f5c826af3a6e49422",
+      "reason": "Verified the exact EVO identity, four default support programs and occurrence-specific Trinity upgrade. The standard Hacking Device comparison applies at default-set level."
+    },
+    "catalog:equipment:fastpanda": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "db926834e2bc5cc88f8df32682c71a53c3f2b0a4ec707a2b99e1594c2827fc98",
+      "reason": "Verified exact catalog identity, Disposable (1), stationary deployment and Perimeter path requirements. Both existing delivery comparisons apply."
+    },
+    "catalog:equipment:hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "428580daa5e351ce961dde799acf526437ceff0b36adb49a23590a4628b1903c",
+      "reason": "Verified exact standard device identity, four default programs and curated profile-specific program grants. All three existing comparisons apply to default access, not all upgraded profiles."
+    },
+    "catalog:equipment:hacking-device-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1057bf7b0a9d3f0d3cb38fc96351d15e2a6827d2cfffeec53aa82deca577f002",
+      "reason": "Verified exact Plus identity and six default programs. Both existing comparisons apply with explicit upgrade qualifications; preserve unresolved SRC-001 without extrapolating its unnamed SR-1 qualifier."
+    },
+    "catalog:equipment:killer-hacking-device": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e15f616305073abb382e2dbb59ba1845c25a8c2ebb18144b1151a4f4f2ebb807",
+      "reason": "Verified exact Killer device identity and default Cybermask/Trinity access. Both existing comparisons apply; occurrence-specific additional programs and modifiers remain separate."
+    },
+    "catalog:equipment:repeater": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6ec10f337d5e65e91fab032a3a80b4604c15d055fbffe78b8071f125c35de72c",
+      "reason": "Verified the exact carried Repeater identity, activity conditions and shared enemy-use restrictions. The canonical Deployable Repeater comparison applies without equating carrier and independent Token."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",

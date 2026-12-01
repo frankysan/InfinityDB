@@ -1901,6 +1901,31 @@ hashes remain unchanged. No stale, missing or orphan decisions.
 Next, continue with the Hacking Devices and Repeater Equipment groups,
 preserving occurrence-specific program and delivery distinctions.
 
+### Systematic checkpoint 56 — Hacking Devices and Repeater Equipment
+
+Reviewed seven exact catalog identities: the four Hacking Device
+families, Deployable Repeater, FastPanda and Repeater. Accepted fourteen
+applicability decisions covering eight distinct canonical pairs without
+adding duplicate comparisons.
+
+The Hacking Device comparisons concern default program sets, not all
+possible upgraded profiles. Reviewed occurrence-specific program grants
+and modifiers remain separate, including the EVO Trinity upgrade.
+The unresolved Charontid SR-1 qualifier (SRC-001) remains unexpanded.
+Repeater Equipment comparisons distinguish carried Equipment, independent
+Tokens, ordinary contact placement, Perimeter placement and Pitcher
+delivery; shared Hacking Area and enemy-use restrictions remain intact.
+
+Report: `local/research/catalog-comparisons/systematic-56-final.json`
+(summary lines 57903–57917): 22 applicable and 305 pending applicability
+decisions; twelve of 316 catalog entries reviewed. Overall, 502 of
+1,699 items reviewed. All 283 accepted and twelve rejected pairs,
+completed semantic/supporting reviews and four publication hashes remain
+unchanged. No stale, missing or orphan decisions.
+
+Next, continue with the remaining Equipment groups, including recovery
+and protection Equipment, and verify any occurrence-specific effects.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
