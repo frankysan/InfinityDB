@@ -2,6 +2,48 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:af5af3e489bfadb2e4e6c6ed778e233decf6cea7993d8f708f706d0a6e8ac950",
+        "search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:7f363ec2524691f3eabf5da47b6e6b0fa2d8b3e86c9996fb95b5c1e33082d2f0",
+        "search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:3bc28f534a1e355e2944b27d00a23cb8a00d3cd00cb8f0d5ca52ee86ff5f9ea4",
+        "search:d69974eb2b45bfbc74c8e13e1ddf0b1412b9147613aa64a7a27500e61880a2d5"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:8916cf39854744c5744aa41c1c1edde7a7e0c887062f6e79692e915de514310f",
+        "search:e4360a3165ff186a89fdb7be9aa557f5c84e67c80a840d899d7f2819a64245d8"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:b445cc5a5eaf7295744e7045a5c2eef2f89c63a69d5b8ca05c0eb79b703a2042",
+        "search:e4360a3165ff186a89fdb7be9aa557f5c84e67c80a840d899d7f2819a64245d8"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:8c4f6314fe808c5e5b119b2d5ecd96d7820798e00a590cdb19b66a34a0148a2b",
+        "search:b3693c1fa20e04b12eb662eaf0075b3b0c7a11ced85385c0cd0b0dd175ea2cf9"
+      ]
+    },
+    {
       "facet": "fireteam-chart-composition",
       "endpoints": [
         "search:b764dffe361df8b7a002d0e0a7e4a901f5499d0b29c7c5023d8efe945eda63ab",
@@ -5113,6 +5155,66 @@
     }
   },
   "itemReviews": {
+    "search:3bc28f534a1e355e2944b27d00a23cb8a00d3cd00cb8f0d5ca52ee86ff5f9ea4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d01c891c3f690acb7e4e0a02d870b6e7592105a5fe9f0f44cf7ee6e73b4e3b9b",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 909: 46 standard and 38 optional mercenary source occurrences. Compare StarCo; distinguish Fusiliers, ORCs, Kaplan, Karhu, Jujak and Hawkwood."
+    },
+    "search:445091269903ba293a5725e4b8202e25fa3b4e0e7be338245fbfa246d50ed0d8": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e0a498174958816dac9ef915cd022ab6a315020a3b8f7bb7eae71fe00368396e",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 999: ten standard reinforcement source occurrences, no optional mercenaries. All five playable NA2 lists explicitly reference 999. Source 998 has nine occurrences and lacks the additional Samsa entry; retain source identity distinction rather than invent a second application endpoint. No ordinary roster comparison."
+    },
+    "search:7f363ec2524691f3eabf5da47b6e6b0fa2d8b3e86c9996fb95b5c1e33082d2f0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4e4321cd1a83cbc225e0696ca489d44e9c1b220df6435593c7329c82b4a1717b",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 908: 41 standard and 43 optional mercenary source occurrences. Compare Druze; distinguish Ghulam, Zuyong, Odalisques, Al Fasid and Maghariba."
+    },
+    "search:8916cf39854744c5744aa41c1c1edde7a7e0c887062f6e79692e915de514310f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "70b26c94b57a8374bbe7a5a954c2f2b772f85fb7ab740994d9a1483ec7676b54",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 904: one Core, one Haris, unlimited Duo. Keisotsu and Wu Ming Core/Haris minima, Tanko and Druze Duo/Haris minima, distinct mechanized required markers and Krakot minimum; separate Wildcards. Compare Druze Bayram Security."
+    },
+    "search:8c4f6314fe808c5e5b119b2d5ecd96d7820798e00a590cdb19b66a34a0148a2b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fc8d3573142ae4410ed38a0d50adf897c3612661cb5aa90eb497dcd2ffaf7b43",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 905: one Core, one Haris, unlimited Duo. Alguacil/Mobile Brigada alternatives, Riot Grrl minimum, PMC, Armored and Outrage required alternatives; distinct FTO and Wildcard qualifications. Compare White Company."
+    },
+    "search:a8d81bdbb3e84dc6042a37a4694b5d66d2f3022930b3e0e5a670acb8574edeeb": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "51c376aca6d8755aa9cc0e75f0739f4c8304e14490adf669e9ee556ba55f9394",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 999: own limits all zero; Brawler minimum, Bounty Hunter/CSU alternatives, exactly one Anaconda in mechanized Duo, separate reinforcement Wildcards. Source 998 has same chart composition, but is not a separate application chart. Preserve parent limits separately. No ordinary-chart comparison."
+    },
+    "search:af5af3e489bfadb2e4e6c6ed778e233decf6cea7993d8f708f706d0a6e8ac950": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6778cc528338dba5413a2360133e0693249a28e869d1951dbdcc153a0c0ea6a5",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 904: 38 standard and 45 optional mercenary source occurrences. Compare Druze; distinguish Keisotsu, Tanko, Wu Ming, Daiyokai and Karakuri."
+    },
+    "search:b3693c1fa20e04b12eb662eaf0075b3b0c7a11ced85385c0cd0b0dd175ea2cf9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9772f6f5cd0126ba849cf2c16741c81828b7bf36ff47c0fe5a82d048d36b7df3",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 909: one Core, one Haris, unlimited Duo. Fusilier minimum, Kaplan/Karhu and ORC/Jujak required alternatives, Chaksa and Varangian minima, Anaconda Duo minimum and separate Wildcards. Compare StarCo."
+    },
+    "search:b445cc5a5eaf7295744e7045a5c2eef2f89c63a69d5b8ca05c0eb79b703a2042": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7729a252e47fe943c42159fc39e0beaaa0031517cf4fd135968cc34913c0945e",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 908: one Core, one Haris, unlimited Duo. Ghulam, Brawler, Odalisque and Zuyong minima; Assault Duo alternatives include Fasid, Rafiq FTO, Maghariba, Triphammer and Motorized Bounty Hunter. Separate Wildcards. Compare Druze."
+    },
+    "search:d69974eb2b45bfbc74c8e13e1ddf0b1412b9147613aa64a7a27500e61880a2d5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1008bb757e84419a7036e01153bfd0d50de76508af4468c5006328bc314e7058",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 905: 35 standard and 42 optional mercenary source occurrences. Compare White Company; distinguish Alguaciles, Mobile Brigada, Riot Grrls, Uhahu and Spector."
+    },
+    "search:e4360a3165ff186a89fdb7be9aa557f5c84e67c80a840d899d7f2819a64245d8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a0e03d33ba05af0abec023dda5e15a02ad0dc29b06dd064ce272fa01f955cb7",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 902: one Core, one Haris, unlimited Duo. Druze/Brawler alternatives, Anaconda/Scarface alternatives, Bulleteer minimum and separate Wildcards. Compare Ikari and Dahshat."
+    },
+    "search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3508f0b20b00022b006f9ae6274f04b68a3a8198c9f60242f6bc6641ed019ba9",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 902: 37 standard and 42 optional mercenary source occurrences. Compare Ikari and Dahshat; distinguish Druze Shock Teams, Scarface, Anaconda and Bulleteer."
+    },
     "search:14f58f078fa35ccece4ee551eed5b4851a5d9ad768e250c93e386858efec7b91": {
       "status": "reviewed-no-comparison",
       "fingerprint": "be148d3be656221e508c7019347be83ffdd42bc4925f5fd2026c841ec52082f2",
@@ -9580,6 +9682,290 @@
     }
   },
   "pairReviews": {
+    "search:af5af3e489bfadb2e4e6c6ed778e233decf6cea7993d8f708f706d0a6e8ac950|search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e": {
+      "status": "accepted",
+      "fingerprint": "2f1eafd003f4ad462f652e718429ed8fc5c1dbc1b73a2df076195ae69ff850ea",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "Druze Bayram Security and Ikari Company share Druze Shock Teams, Arslan, Brawlers, Diggers, Scarface and Cordelia, and several Dronbots. Druze adds Anaconda, Bulleteer, Peacemaker and Hunzakuts to its standard roster; Ikari includes Keisotsu, Tanko, Wu Ming, Daiyokai and Karakuri. Shared unit identities do not imply identical local profiles or Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/5",
+            "/units/6",
+            "/units/13",
+            "/units/18",
+            "/units/25",
+            "/units/27",
+            "/units/29",
+            "/units/35",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units",
+            "/units/10",
+            "/units/11",
+            "/units/14",
+            "/units/15",
+            "/units/20",
+            "/units/23",
+            "/units/24",
+            "/units/25",
+            "/units/31",
+            "/units/34",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:7f363ec2524691f3eabf5da47b6e6b0fa2d8b3e86c9996fb95b5c1e33082d2f0|search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e": {
+      "status": "accepted",
+      "fingerprint": "b7d8b08d7d87fbce23c0e6c17f3501bd269760953a167213c35b954024187546",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "Druze Bayram Security and Dahshat Company share Brawlers, Monstruckers, Zellenkrieger, Hunzakuts, Valerya Gromoz and Triphammers. Druze fields Druze Shock Teams, Scarface and Anaconda; Dahshat instead has Ghulam, Zuyong, Odalisques, Al Fasid and Maghariba Guard in its standard roster. Shared identities do not establish equal profile or Fireteam access.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/4",
+            "/units/5",
+            "/units/17",
+            "/units/18",
+            "/units/23",
+            "/units/25",
+            "/units/27",
+            "/units/29",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/9",
+            "/units/13",
+            "/units/14",
+            "/units/24",
+            "/units/25",
+            "/units/31",
+            "/units/32",
+            "/units/33",
+            "/units/39",
+            "/units/40",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:3bc28f534a1e355e2944b27d00a23cb8a00d3cd00cb8f0d5ca52ee86ff5f9ea4|search:d69974eb2b45bfbc74c8e13e1ddf0b1412b9147613aa64a7a27500e61880a2d5": {
+      "status": "accepted",
+      "fingerprint": "4d29d9d2994149ede827aac26dda4376424ecfcc7908923e32b3e4751a0140d5",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "StarCo and White Company share Anaconda, corporate security units, Emily Handelman and Senor Massacre. StarCo includes Alguaciles, Mobile Brigada, Riot Grrls, Uhahu and Raoul Spector; White Company includes Fusiliers, ORCs, Kaplan, Karhu, Jujak and Hawkwood. Their standard rosters and local Fireteam eligibility remain distinct.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/5",
+            "/units/6",
+            "/units/11",
+            "/units/13",
+            "/units/15",
+            "/units/19",
+            "/units/21",
+            "/units/34",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/7",
+            "/units/12",
+            "/units/20",
+            "/units/21",
+            "/units/22",
+            "/units/23",
+            "/units/29",
+            "/units/30",
+            "/units/43",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:8916cf39854744c5744aa41c1c1edde7a7e0c887062f6e79692e915de514310f|search:e4360a3165ff186a89fdb7be9aa557f5c84e67c80a840d899d7f2819a64245d8": {
+      "status": "accepted",
+      "fingerprint": "1efe4f5da548d4bb037f1d70fbaaf6a5eb2a7803899f7fe9c616f2099a7965c3",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Druze Bayram Security has a Druze/Brawler alternative for its Core-capable group; Ikari uses Keisotsu and Wu Ming Core/Haris groups and limits its Druze group to Duo/Haris. Their mechanized Duos differ: Druze uses Anaconda/Scarface alternatives, while Ikari lists Scarface and Triphammer with required markers. Preserve numeric minima, FTO qualifiers and army-specific Wildcards.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b445cc5a5eaf7295744e7045a5c2eef2f89c63a69d5b8ca05c0eb79b703a2042|search:e4360a3165ff186a89fdb7be9aa557f5c84e67c80a840d899d7f2819a64245d8": {
+      "status": "accepted",
+      "fingerprint": "b07794067d978b3b4ed4495d065d498814921bec11399d4dee5775565ff312e2",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Druze Bayram Security permits Druze/Brawler alternatives in its main composition; Dahshat requires at least one Brawler in its Brawler group and separately offers Ghulam and Zuyong Core/Haris groups. Dahshat's Assault Duo alternatives include Fasid, Rafiq FTO, Maghariba, Triphammer and Motorized Bounty Hunter, unlike Druze's Mechanized and Bulleteer groups. Their Wildcard pools differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:8c4f6314fe808c5e5b119b2d5ecd96d7820798e00a590cdb19b66a34a0148a2b|search:b3693c1fa20e04b12eb662eaf0075b3b0c7a11ced85385c0cd0b0dd175ea2cf9": {
+      "status": "accepted",
+      "fingerprint": "516de3ead65796ec4cb1909df97ba2ebf8e0ae0e630e2483d2f7a9eb72520f95",
+      "reason": "Verified pinned Army source records; compare material roster or composition differences without inferring shared army-local eligibility.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. StarCo has Alguacil/Mobile Brigada alternatives and Riot Grrl Core-capable groups, plus PMC, Armored and Outrage Duo/Haris groups. White Company has Fusilier, Kaplan/Karhu and ORC/Jujak Core-capable groups; its Anaconda group is Duo-only. Their character assignments, FTO qualifications and Wildcards are army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:b764dffe361df8b7a002d0e0a7e4a901f5499d0b29c7c5023d8efe945eda63ab|search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052": {
       "status": "accepted",
       "fingerprint": "a17507b7a29265a4b9c12f5200b166ec808a53928e3dc67c6c6ab902cb5e863f",

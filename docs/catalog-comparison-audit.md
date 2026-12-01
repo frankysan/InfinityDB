@@ -3389,6 +3389,41 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Non-Aligned Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 104 — Non-Aligned Armies and Fireteam charts
+
+Reviewed all five playable NA2 rosters and their charts, plus both
+Contracted Back-Up identities in the application, against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional mercenary
+source occurrences: Druze 37/42, Ikari 38/45, StarCo 35/42, Dahshat
+41/43, White Company 46/38 and Contracted Back-Up 10/0.
+
+Accepted roster and chart comparisons for Druze/Ikari, Druze/Dahshat
+and StarCo/White Company. The first two share substantial standard
+roster overlap; the third shares several named characters, Anaconda
+and CSU. All five ordinary charts allow one Core, one Haris and
+unlimited Duos, but their composition groups differ. Preserve
+Druze/Brawler alternatives, Ikari Keisotsu and Wu Ming minima,
+Dahshat Ghulam and Zuyong minima and Assault alternatives, StarCo
+Alguacil/Mobile Brigada and Riot Grrl groups, and White Company
+Kaplan/Karhu and ORC/Jujak groups. Retain army-specific FTO and
+Wildcard qualifications.
+
+All five playable lists explicitly reference reinforcement source 999.
+The application maps Contracted Back-Up to 999, with ten occurrences;
+source 998 has nine and lacks the additional Samsa entry. Their chart
+compositions match. Preserve both source identities without inventing
+a second application endpoint. Reinforcement chart limits are zero;
+Brawler and Anaconda minima, PrivEnforcers alternatives and separate
+Wildcards remain distinct from parent limits. Both application
+reinforcement identities were reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-104-final.json`.
+437 accepted and twelve rejected pairs; 329 applicable endpoints.
+905/1,699 items reviewed, including 51/59 Armies and 48/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: O-12 Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
