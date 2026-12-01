@@ -1677,6 +1677,35 @@ or orphan reviews. All four publication database hashes are unchanged.
 All semantic Skill identities are now reviewed. Continue with general rules,
 Skill-type vocabulary, Fireteam terms, Templates and profile help.
 
+### Systematic checkpoint 49 — Spatial rules and Templates
+
+Reviewed eight general rules and three Template identities; refreshed Zone
+of Control. Accepted Line of Fire / Zone of Control, Distances and
+Measurements / Moving and Measuring, Circular / Large Teardrop Template,
+and Large / Small Teardrop Template.
+
+Access Width, Coherency, General Movement Rules, Template Weapons and
+Equipment, and Zones and Contact received no standalone comparisons:
+these are shared procedures, definitions or constraints. Preserve
+measurement timing, governing-rule exceptions, and the distinction between
+Line of Fire or proximity and actual ARO eligibility.
+
+Evidence: verified English N5.3 PDF SHA-256 pin; file pages 18–22, 27–30,
+43–46, 49 and 145, with existing curated definitions. Retain the curated
+published dimensions (Circular diameter 120 mm, Large Teardrop length
+260 mm, Small Teardrop length 212 mm); estimated widths and head shapes
+remain non-official measurements. Direct/Impact procedure is separate
+from Template shape.
+
+Report: `local/research/catalog-comparisons/systematic-49-final.json`
+(summary lines 53490–53523): 282 candidates, 270 accepted, twelve
+rejected; 419 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,258 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+Continue with the remaining general rules, Skill types, Fireteam terms
+and profile help.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

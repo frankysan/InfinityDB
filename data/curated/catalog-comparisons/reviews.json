@@ -1946,9 +1946,92 @@
         "semantic:skill:immunity",
         "semantic:skill:vulnerability"
       ]
+    },
+    {
+      "facet": "spatial-eligibility",
+      "endpoints": [
+        "semantic:rule:line-of-fire",
+        "semantic:rule:zone-of-control"
+      ]
+    },
+    {
+      "facet": "measurement-procedures",
+      "endpoints": [
+        "semantic:rule:distances-and-measurements",
+        "semantic:rule:moving-and-measuring"
+      ]
+    },
+    {
+      "facet": "template-geometry",
+      "endpoints": [
+        "semantic:template:circular-template",
+        "semantic:template:large-teardrop-template"
+      ]
+    },
+    {
+      "facet": "template-geometry",
+      "endpoints": [
+        "semantic:template:large-teardrop-template",
+        "semantic:template:small-teardrop-template"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:rule:access-width": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5d2ea562592a38747a6fbe299d5d158bce8d8f2ad9857c0cd5f7722e72946a87",
+      "reason": "Reviewed pinned N5.3 English file page 145 and curated definition. Access Width is a scenery-opening restriction that overrides general movement, not an independent movement method. Preserve Narrow/Wide classification, original profile Silhouette for Prone Troopers, agreed gate placement and open-LoF default."
+    },
+    "semantic:rule:coherency": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f40b37c86352a4a75b90ac6de962e83188715cf9f6c879c892e5ff26d0df52d6",
+      "reason": "Reviewed pinned N5.3 English file pages 20–21. Coherency applies Zone of Control geometry to linked Troopers with a governing Reference Trooper and specific check timing and failure consequences; not an alternative area or movement rule. Preserve deployment adjustment and reserve exception, initial and Conclusion checks, and scoped Fireteam/Peripheral outcomes."
+    },
+    "semantic:rule:distances-and-measurements": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b652b67a72f0e26dafae3ce6151a13414e647be659b758a5019e1debca47ee22",
+      "reason": "Reviewed pinned N5.3 English file pages 21–22 and 27–28. Compare Moving and Measuring; nearest Silhouette points or straight-line object separation differ from full route measurement. Preserve declaration timing and specific measurement exceptions."
+    },
+    "semantic:rule:general-movement": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7afdd2513d2f7364786a2544ddfeeef07bc105a18ec89742e02e36763eb0d034",
+      "reason": "Reviewed pinned N5.3 English file pages 28–30 and 145 with curated definitions. Shared movement constraints are not an independent movement Skill. Preserve route length, facing, vaulting and support, enemy-contact stop, Prone transitions, attack resolution and no-falling rule; Access Width and specific Skill requirements still apply."
+    },
+    "semantic:rule:line-of-fire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1e1b3e3e10d6565b5e3f2e58a67350d9d4eeb154a8da2679238457d4cfbb67f1",
+      "reason": "Reviewed pinned N5.3 English file pages 18–20. Compare Zone of Control; preserve normal 180-degree arc, minimum 3 × 3 mm target area, intervening Silhouettes, conditional reciprocity, movement and Marker exceptions, and Engaged restriction. Neither visibility nor proximity alone establishes every ARO."
+    },
+    "semantic:rule:moving-and-measuring": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4d488e095970b316c418b2f2255d92882d8984a292da62aed60c40719800fd7e",
+      "reason": "Reviewed pinned N5.3 English file pages 21–22 and 27–28. Compare Distances and Measurements; declare Movement Skill, measure reach, specify route and endpoint, and place the Trooper. Preserve same base reference point, detours, route checks and stairs/ladders measurement."
+    },
+    "semantic:rule:template-weapons-and-equipment": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "23143c581dd997e08a487a2824922643599a3048312e43d6a87ffe4494e05aa8",
+      "reason": "Reviewed pinned N5.3 English file pages 43–46 and 49 and curated dimensions. This is the umbrella procedure, not another Template shape or attack Trait. Preserve Main Target requirement, Area of Effect, Dodge, allied/neutral cancellation, close combat, Critical scope, Partial Cover and Blast Focus restrictions; compare concrete Templates separately."
+    },
+    "semantic:rule:zones-and-contact": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "df6b185f19b733937d3e49ddc4b32086c19d64e67dbe6a7f35ed12aec5e8c5d5",
+      "reason": "Reviewed pinned N5.3 English file pages 20–21. The shared geometric definitions distinguish contact, inside including boundary contact, and totally inside requiring the full Silhouette; they do not establish another area or action. Preserve each governing rule's specific requirement."
+    },
+    "semantic:template:circular-template": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9266f289377e81e4a2915fac4267625ff3381e1d3bfea2ffb09445dc6533b764",
+      "reason": "Reviewed pinned N5.3 English file pages 43–46 and 49 and existing curated dimensions. Compare Large Teardrop Template. Preserve central Blast Focus and circular geometry, diameter 120 mm (4.7 inches) from the curated Wiki-based measurement, and Direct Template centering; Impact and other placements depend on the governing rule."
+    },
+    "semantic:template:large-teardrop-template": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "24ac2363797f2ca425bb8579a20a357734a41bdafb23a2c7877036b996303115",
+      "reason": "Reviewed pinned N5.3 English file pages 43–46 and 49 and existing curated dimensions. Compare Circular and Small Teardrop Templates. Preserve narrow-end Blast Focus, directional geometry and curated published length 260 mm (10.2 inches). Approximate measured width and near-circular head estimate are not official dimensions."
+    },
+    "semantic:template:small-teardrop-template": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7049a0ceb56565e6900a218f909e80a8af1a847de01439d5e9ba15bcc9a257f",
+      "reason": "Reviewed pinned N5.3 English file pages 43–46 and 49 and existing curated dimensions. Compare Large Teardrop Template. Preserve narrow-end Blast Focus, shared placement rules and curated published length 212 mm (8.3 inches). Approximate measured width and elliptical head estimate are not official dimensions."
+    },
     "semantic:skill:commlink": {
       "status": "reviewed-no-comparison",
       "fingerprint": "d032c55c5a178eb893e3635ecf862bb5b44e5ecc57ac56f9378930ccc0c88881",
@@ -3296,8 +3379,8 @@
     },
     "semantic:rule:zone-of-control": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5c72d1e03a70ec2595068fd2bb038fffa09f2dbc6f5be0482170b57b273f5bb7",
-      "reason": "Reviewed N5.3 file pages 20 and 55–57. Compare Hacking Area, a program-specific network extension, with ordinary local ZoC geometry: eight inches from Silhouette edge and above/below it. Preserve route checks from active Trooper, start and endpoint, inside versus totally inside, ARO eligibility and specific declaration requirements. Hacking Area does not increase the Trooper's ordinary ZoC. The ZoC Weapon Trait uses this geometry, rather than constituting a separate area."
+      "fingerprint": "e9abeb863460a3193a707f1b68ada9124021ecf5a5ec3a1dda5f478dba52e49e",
+      "reason": "Reviewed N5.3 file pages 20 and 55–57. Compare Hacking Area, a program-specific network extension, with ordinary local ZoC geometry: eight inches from Silhouette edge and above/below it. Preserve route checks from active Trooper, start and endpoint, inside versus totally inside, ARO eligibility and specific declaration requirements. Hacking Area does not increase the Trooper's ordinary ZoC. The ZoC Weapon Trait uses this geometry, rather than constituting a separate area. Compare Line of Fire against file pages 18–20 for sight, facing and obstruction versus proximity."
     },
     "semantic:skill:total-reaction": {
       "status": "reviewed-with-comparisons",
@@ -9573,6 +9656,81 @@
             118
           ],
           "section": "Immunity and Vulnerability"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:distances-and-measurements|semantic:rule:moving-and-measuring": {
+      "status": "accepted",
+      "fingerprint": "84a0115353dce19025a1ebeb903d9b6db48b772a03f6ed51d23f9c7c6709b6ac",
+      "reason": "Distinguish measuring separation from measuring the actual travelled route, including the permitted timing.",
+      "description": "Distances and Measurements uses the nearest points of two Troopers' Silhouettes, or a straight line between objects or scenery. Moving and Measuring instead measures the entire movement route, including detours, from the same point on the base's outer edge and underside. Declare the Movement Skill before measuring its reach, then specify the route and endpoint. This does not authorize general advance range measurement.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            21,
+            22,
+            27,
+            28
+          ],
+          "section": "Distances and Measurements; Moving and Measuring"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:line-of-fire|semantic:rule:zone-of-control": {
+      "status": "accepted",
+      "fingerprint": "483f7abd1d5a8790dc864ce1e51982865ab55241b1c96c3a9e2cb519ed92167f",
+      "reason": "Distinguish sight-based and proximity-based requirements without granting automatic ARO eligibility.",
+      "description": "Line of Fire normally requires a clear sight line within the observer's front 180-degree arc to at least a 3 × 3 mm portion of the target's Silhouette. Zone of Control instead extends 8 inches outward from the Silhouette and 8 inches above and below it, regardless of facing or visibility. Either can be relevant to ARO eligibility, but the declared Skill's own requirements still apply. Movement and specific Skills can alter ordinary Line of Fire rules.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            18,
+            19,
+            20
+          ],
+          "section": "Line of Fire; Zone of Control"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:template:circular-template|semantic:template:large-teardrop-template": {
+      "status": "accepted",
+      "fingerprint": "51f300c4f67f733203013cc974181078b5f43b74b192fd38860216b58c51044d",
+      "reason": "Compare radial and directional geometry and Blast Focus placement, which also applies to the small teardrop.",
+      "description": "A Circular Template extends in all directions from its central Blast Focus; a Large Teardrop Template extends directionally from its narrow end. For Direct Template Attacks, center the Circular Template over the attacker's base, whereas a Teardrop Template's narrow end touches the attacker's Silhouette edge. Apply the weapon's actual Template Trait and the separate Blast Focus and Total Cover restrictions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            43,
+            45,
+            46,
+            49
+          ],
+          "section": "Types of Templates; Direct Template placement; Blast Focus"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:template:large-teardrop-template|semantic:template:small-teardrop-template": {
+      "status": "accepted",
+      "fingerprint": "249ba89b3af53987bf33ad5e24c91d6fea20fcf49e7ad7fd1f2cee49a72fc640",
+      "reason": "Compare two directional Template sizes without assigning unverified exact widths or making them interchangeable.",
+      "description": "Both Teardrop Templates extend from the narrow-end Blast Focus and follow the same applicable placement and Area of Effect rules. The Large Teardrop is longer and wider than the Small Teardrop, affecting a different area; use the size specified by the weapon or Equipment. The two sizes do not independently determine whether an Attack uses a Direct or Impact Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            43,
+            44,
+            45,
+            49
+          ],
+          "section": "Types of Templates; Area of Effect; placement and Blast Focus"
         }
       ],
       "reviewedOn": "2026-12-01"
