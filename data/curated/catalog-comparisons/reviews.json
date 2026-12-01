@@ -2429,9 +2429,158 @@
         "catalog:weapons:adhesive-launcher-rifle",
         "catalog:weapons:rifle"
       ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-marksman-rifle",
+        "catalog:weapons:marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-marksman-rifle",
+        "catalog:weapons:breaker-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:k1-marksman-rifle",
+        "catalog:weapons:marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:marksman-rifle",
+        "catalog:weapons:shock-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:marksman-rifle",
+        "catalog:weapons:t2-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:breaker-marksman-rifle",
+        "catalog:weapons:viral-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-marksman-rifle",
+        "catalog:weapons:multi-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:ap-sniper-rifle",
+        "catalog:weapons:multi-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:multi-sniper-rifle",
+        "catalog:weapons:sniper-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:sniper-rifle",
+        "catalog:weapons:t2-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "precision-rifle-profile",
+      "endpoints": [
+        "catalog:weapons:sniper-rifle",
+        "catalog:weapons:viral-sniper-rifle"
+      ]
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:breaker-marksman-rifle": {
+      "semantic:weapon:breaker-marksman-rifle|semantic:weapon:multi-marksman-rifle": {
+        "status": "applicable",
+        "fingerprint": "b6816c9c5146a1c652f8f55dbb7c5ce914f7e88d277460e38011aee1bd8aa9f2",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. PS 7, identical range; Breaker AP BTS/2 B3 versus MULTI AP ARM/2 B3, Shock B3 or DA B1; mode-specific Traits."
+      }
+    },
+    "catalog:weapons:k1-sniper-rifle": {
+      "semantic:weapon:k1-combi-rifle|semantic:weapon:k1-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "ff135ba5d0120961e3f7d426aa05a6850e4cdc20f465d98b0086fcff0d1387b9",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. Both Normal PS 7 ARM=0 and Anti-materiel; Sniper B2 versus Combi B3 and Suppressive Fire, different range bands."
+      },
+      "semantic:weapon:k1-sniper-rifle|semantic:weapon:multi-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "6e94e8553ea3feb1784ac218cb04ae5c51816b6aa8c4517cc962a14f695a525a",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. Same Sniper range and B2; K1 PS 7 ARM=0 versus MULTI PS 5 with separate AP, Shock and DA modes."
+      }
+    },
+    "catalog:weapons:multi-marksman-rifle": {
+      "semantic:weapon:breaker-marksman-rifle|semantic:weapon:multi-marksman-rifle": {
+        "status": "applicable",
+        "fingerprint": "ca2bbd10b8b564c3a8dfb38616f0dc140c70c642c5842b596e3401dad63c01d6",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. PS 7, identical range; Breaker AP BTS/2 B3 versus MULTI AP ARM/2 B3, Shock B3 or DA B1; mode-specific Traits."
+      },
+      "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-rifle": {
+        "status": "applicable",
+        "fingerprint": "cb5bc74844e03367be9d4503db69a781d1bfc9abc97a24f73eb3200984ff2398",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. PS 7, corresponding separate B3 AP/Shock and B1 DA profiles, different range bands."
+      },
+      "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "6f49f759dff3e8d0c3bf95ac722b87a6d661da22867bda03d83f82393dba957a",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. Marksman PS 7 B3 AP/Shock and B1 DA versus Sniper PS 5 B2 in all modes; different ranges and Suppressive Fire availability."
+      }
+    },
+    "catalog:weapons:multi-sniper-rifle": {
+      "semantic:weapon:k1-sniper-rifle|semantic:weapon:multi-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "c046564c728005bf90272533fe596c5923efba7d96f9be429e883779358f09af",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. Same Sniper range and B2; K1 PS 7 ARM=0 versus MULTI PS 5 with separate AP, Shock and DA modes."
+      },
+      "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "204df35bae637b8d7f38c6f7814e8aee61f5cbdd25fcec10b9ee23f4d66e8966",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. Marksman PS 7 B3 AP/Shock and B1 DA versus Sniper PS 5 B2 in all modes; different ranges and Suppressive Fire availability."
+      },
+      "semantic:weapon:multi-sniper-rifle|semantic:weapon:plasma-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "acb84f28dd596e55866aacc7ce34b210e561f95974e907ea98c98e9151ef87ce",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. B2 and same range; MULTI PS 5 selectable Ammunition versus Plasma combined ARM/BTS rolls, PS 6 Blast and PS 5 Hit."
+      }
+    },
+    "catalog:weapons:plasma-sniper-rifle": {
+      "semantic:weapon:multi-sniper-rifle|semantic:weapon:plasma-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "507b01512bd59a549cd2686bac9994d70c52a63f2d0088f42e0cbab1765692f9",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. B2 and same range; MULTI PS 5 selectable Ammunition versus Plasma combined ARM/BTS rolls, PS 6 Blast and PS 5 Hit."
+      },
+      "semantic:weapon:plasma-sniper-rifle|semantic:weapon:viral-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "0a082abb7ec227c8f18f7e144d7adfa6062d357fd339e9ebb5b0a8a94c73426a",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. B2 same range; Plasma combined ARM and BTS rolls versus Viral BTS and VITA-only BioWeapon DA+Shock."
+      }
+    },
+    "catalog:weapons:viral-sniper-rifle": {
+      "semantic:weapon:plasma-sniper-rifle|semantic:weapon:viral-sniper-rifle": {
+        "status": "applicable",
+        "fingerprint": "f2ef672ea86cc32a4aefb6a0cce703c1e51579ff734ce9f0b0aaf975455c03ce",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata, N5.3 EN pp. 180, 183, 185 and ES pp. 186–188. B2 same range; Plasma combined ARM and BTS rolls versus Viral BTS and VITA-only BioWeapon DA+Shock."
+      }
+    },
     "catalog:weapons:k1-combi-rifle": {
       "semantic:weapon:k1-combi-rifle|semantic:weapon:k1-sniper-rifle": {
         "status": "applicable",
@@ -4224,6 +4373,81 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:ap-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "87465fdc2e0f9e2559c2c6fe1ea02e328a5d81907e89225a3006c4a8988b02ed",
+      "reason": "Verified exact catalog identity and Army metadata source ID 85 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 AP ARM/2 one roll, Suppressive Fire; compare Normal, Breaker and MULTI AP Mode."
+    },
+    "catalog:weapons:ap-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5bd57c36b0bc3b08b702a31e9297306d77fb1cbe384e72b041b984424c5b87ea",
+      "reason": "Verified exact catalog identity and Army metadata source ID 35 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 5/B2 AP ARM/2 one roll; matches MULTI Sniper AP Mode."
+    },
+    "catalog:weapons:breaker-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "532b45446e78be2e4d35b53880e941f896eb45c2b76b3bee695cf00a28651218",
+      "reason": "Verified exact catalog identity and Army metadata source ID 225 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 AP BTS/2 one roll, Suppressive Fire; compare AP, MULTI and Viral effects."
+    },
+    "catalog:weapons:k1-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d387dc87d847de8e7063de5de2e8854b98c261bf99f6b37570f5b765e6a5ae56",
+      "reason": "Verified exact catalog identity and Army metadata source ID 181 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 Normal ARM=0 one roll, Anti-materiel and Suppressive Fire; direct ordinary Marksman comparison."
+    },
+    "catalog:weapons:k1-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "72e4f897c1f2fcd3378e6bbc8dccb21e3d7767e75e27430bd1894f0ed5569dc8",
+      "reason": "Verified exact catalog identity and Army metadata source ID 110 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 7/B2 Normal ARM=0 one roll and Anti-materiel; mapped Combi and MULTI comparisons apply."
+    },
+    "catalog:weapons:marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "021c4996324ee8e40364f8b1cc73850d990b9d33052126928afbd823fef45a96",
+      "reason": "Verified exact catalog identity and Army metadata source ID 84 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 Normal ARM one roll, Suppressive Fire; compare AP, K1, Shock and T2."
+    },
+    "catalog:weapons:multi-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "676f5759ccfaefdc8d426c9f68a7fd967672f065d518ed151cfc6405ff633b24",
+      "reason": "Verified exact catalog identity and Army metadata source ID 169 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7; separate B3 AP and Shock modes with Suppressive Fire and B1 DA Anti-materiel mode; mapped Breaker, Rifle and Sniper comparisons plus direct AP comparison."
+    },
+    "catalog:weapons:multi-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "90bb785794e04174fc74ff7b4bbded446b58b719fb572df22fa3f4674ac62cbd",
+      "reason": "Verified exact catalog identity and Army metadata source ID 36 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 5/B2 in all three modes; AP ARM/2, Shock ARM or DA two ARM rolls and Anti-materiel. Distinguish K1, Marksman, Plasma, AP and ordinary Sniper."
+    },
+    "catalog:weapons:plasma-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "67c2aa1cd6c91282d5a4f43ab55e3c00bfab45852bae1ef29f7d3a11de8f71c0",
+      "reason": "Verified exact catalog identity and Army metadata source ID 113 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. B2 Normal; one ARM and one BTS roll, PS 6 Blast and PS 5 Hit, Critical adds ARM. Preserve MULTI and Viral comparisons."
+    },
+    "catalog:weapons:shock-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a1a2123cc83bd2632eeac6a8b06e61c38daf1fe193f414538d7e6d950f0a5486",
+      "reason": "Verified exact catalog identity and Army metadata source ID 155 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 Shock ARM one roll and Suppressive Fire; direct Normal comparison."
+    },
+    "catalog:weapons:sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "58f18b25a195812b5b0fe5f66d82a01da0d3f1324e26105d3bb4540fa7c15e07",
+      "reason": "Verified exact catalog identity and Army metadata source ID 34 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 5/B2 Shock ARM one roll, not Normal Ammunition; compare MULTI Shock Mode, T2 and Viral."
+    },
+    "catalog:weapons:t2-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ca533e950badef3d87b69b1cd37b3e6a9e29081c5efef9344f30f9655ca0763b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 180 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 T2 ARM one roll, Anti-materiel and Suppressive Fire; failed additional Critical roll inflicts only one Wound."
+    },
+    "catalog:weapons:t2-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2199e02887309a3430465ba34ad7164b7f3d1e5f5ee1d313dd94376a03d2fc7a",
+      "reason": "Verified exact catalog identity and Army metadata source ID 38 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 5/B2 T2 ARM one roll and Anti-materiel; distinguish Shock and additional Critical damage."
+    },
+    "catalog:weapons:viral-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "21a9444592fc0772b1732ab701c96b689a0427a9be72f9746a14e22a5f28268d",
+      "reason": "Verified exact catalog identity and Army metadata source ID 206 (2026-11-25 archive), N5.3 EN p. 180 and ES p. 188. PS 7/B3 Normal BTS baseline, conditional VITA-only BioWeapon DA+Shock, Suppressive Fire; direct Breaker comparison."
+    },
+    "catalog:weapons:viral-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8746d23b25b0d05b52bc97bd0ad03623189af5ec1a4c67263c25173ed00db0be",
+      "reason": "Verified exact catalog identity and Army metadata source ID 39 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 187. PS 5/B2 Normal BTS baseline, conditional VITA-only BioWeapon DA+Shock; mapped Plasma and direct Shock comparisons."
+    },
     "catalog:weapons:adhesive-launcher-rifle": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "42cb8ee315b11f46e999395ead99f1b9ef600115cfb544daa8c072266bb79856",
@@ -7796,6 +8020,286 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:ap-marksman-rifle|catalog:weapons:breaker-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "8e77a8e3b268e2bb1dcde8735aa75bbd739bf6d172807b1d582d974f51ec7ae8",
+      "reason": "Distinguish Saving Attributes with otherwise equivalent AP profiles.",
+      "description": "Both have PS 7, Burst 3, identical Marksman Rifle range bands, AP Ammunition and Suppressive Fire. AP Marksman Rifle requires one Saving Roll against halved ARM; Breaker Marksman Rifle uses halved BTS. Round the halved Attribute up.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-marksman-rifle|catalog:weapons:marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "03e8eed1c4c9061d19c06bacb360a6c7a57a688075b35b0181f4f2168d62722f",
+      "reason": "Compare armor penetration with the normal baseline.",
+      "description": "Both have PS 7, Burst 3, identical range bands and Suppressive Fire. AP Marksman Rifle uses AP Ammunition and halves ARM; Marksman Rifle uses Normal Ammunition against full ARM. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-marksman-rifle|catalog:weapons:multi-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "08c815da8d7af53a6b064b14e655dfd1e4babe756a4b632fcecf9cd5cc7f4832",
+      "reason": "Distinguish the fixed AP profile from the selectable MULTI profiles.",
+      "description": "AP Marksman Rifle matches the PS 7, Burst 3, AP ARM/2 and Suppressive Fire profile of MULTI Marksman Rifle's AP Mode, including its range bands. MULTI additionally offers Burst 3 Shock or Burst 1 DA with two ARM Saving Rolls and Anti-materiel; these modes do not combine.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-sniper-rifle|catalog:weapons:multi-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "bf242d0a8e71c1d0985a2995c2ff202b7b56aaff96711c33ba8fdb2f588bdad9",
+      "reason": "Distinguish fixed AP from selectable MULTI sniper profiles.",
+      "description": "AP Sniper Rifle matches MULTI Sniper Rifle's AP Mode: PS 5, Burst 2, one ARM/2 Saving Roll and identical range bands. MULTI also offers Shock against ARM and DA with two ARM Saving Rolls and Anti-materiel. All three sniper modes retain Burst 2; only DA carries Anti-materiel.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            185
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:breaker-marksman-rifle|catalog:weapons:viral-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "d881c0c4a0ccca3813dfdd30bdcf1f02f0bc378781a89d0449e435e720696d37",
+      "reason": "Contrast BTS penetration with conditional BioWeapon.",
+      "description": "Both have PS 7, Burst 3, identical range bands and Suppressive Fire. Breaker Marksman Rifle uses AP against halved BTS with one Saving Roll. Viral Marksman Rifle uses Normal Ammunition against full BTS, with BioWeapon adding DA and Shock against VITA targets only; against STR targets it retains the one-roll Normal baseline.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:k1-marksman-rifle|catalog:weapons:marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "f544a205c6a0539a50d0a0d10f1219eaa2f8fdf6a1b58eee1b125bae51d75248",
+      "reason": "Isolate K1's protection and Trait differences.",
+      "description": "Both have PS 7, Burst 3, Normal Ammunition, one ARM-based Saving Roll, identical range bands and Suppressive Fire. Marksman Rifle uses full ARM; K1 Marksman Rifle sets ARM to zero and also has Anti-materiel. K1 is not a separate Ammunition type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            174,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:marksman-rifle|catalog:weapons:shock-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "31f9d511c803d3d3f5b86c8fe4f4ee645f028f1f446b96df4813673855b06bd0",
+      "reason": "Isolate Shock effects on the conventional profile.",
+      "description": "Both have PS 7, Burst 3, identical range bands, one ARM Saving Roll and Suppressive Fire. Shock Marksman Rifle substitutes Shock for Normal Ammunition, adding its applicable Unconscious and Dead State effects, subject to Immunity.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:marksman-rifle|catalog:weapons:t2-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "f23ca56f604ca87437e867a90038e8c936557e96dbbba98a9eaad6ac3c655837",
+      "reason": "Isolate T2 damage and Anti-materiel.",
+      "description": "Both have PS 7, Burst 3, identical range bands, one ARM Saving Roll per hit and Suppressive Fire. Marksman Rifle uses Normal Ammunition; T2 Marksman Rifle has Anti-materiel and inflicts two Wounds per failed hit Saving Roll, but only one for a failed additional Critical Saving Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            180
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles de precisión"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:multi-sniper-rifle|catalog:weapons:sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "e4eb00f6805b5698d758d43431657de71ece3fe847f9a5c03b25232e813132cd",
+      "reason": "Compare the fixed Shock profile with selectable MULTI effects.",
+      "description": "Sniper Rifle matches MULTI Sniper Rifle's Shock Mode: PS 5, Burst 2, one ARM Saving Roll and identical range bands. MULTI additionally offers AP against halved ARM or DA with two ARM Saving Rolls and Anti-materiel, both retaining Burst 2. Modes do not combine.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            185
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:sniper-rifle|catalog:weapons:t2-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "cbc5f5204aa1ea7060001979c3e2be2313a768455e724efb9f9a6217b97e35ca",
+      "reason": "Compare Shock with T2 at the same sniper profile.",
+      "description": "Both have PS 5, Burst 2, identical range bands and one ARM Saving Roll per hit. Sniper Rifle uses Shock, with its applicable State effects; T2 Sniper Rifle has Anti-materiel and inflicts two Wounds per failed hit Saving Roll, but only one on the additional Critical Saving Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            65,
+            67,
+            185
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:sniper-rifle|catalog:weapons:viral-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "00f05a2a9b9b78a8c19e2ab308f09f2b2b066a609384bae5c42613a370e733c5",
+      "reason": "Distinguish fixed Shock from conditional DA and Shock against BTS.",
+      "description": "Both have PS 5, Burst 2 and identical range bands. Sniper Rifle uses Shock against ARM with one Saving Roll per hit. Viral Sniper Rifle prints Normal Ammunition against BTS with one Saving Roll; its BioWeapon applies DA and Shock against VITA targets only, requiring two BTS Saving Rolls. Against STR targets it retains the printed baseline.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            185
+          ],
+          "section": "Relevant Ammunition, Traits and precision Rifle profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:adhesive-launcher-rifle|catalog:weapons:rifle": {
       "status": "accepted",
       "fingerprint": "f2ccb537fb3b3cac90e1be6676c98f7dd41b117ef0e11c48a8168fd8ad052e9c",

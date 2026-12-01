@@ -2763,6 +2763,35 @@ all four publication hashes unchanged.
 Next, review Marksman and Sniper Rifle families in coherent groups,
 including the remaining mapped K1, MULTI, Plasma and Viral endpoints.
 
+### Systematic checkpoint 84 — Marksman and Sniper Rifle families
+
+Completed fifteen Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN pp. 180, 185 / ES pp. 188, 187.
+Recorded twelve applicable endpoint decisions across seven existing
+semantic comparisons and eleven direct comparisons.
+
+Marksman Rifle variants retain their common range profile and PS 7;
+compare AP, Breaker, K1, Shock, T2 and conditional Viral effects.
+Fixed AP profiles match the corresponding MULTI AP modes.
+Ordinary Sniper Rifle uses Shock rather than Normal Ammunition;
+its profile matches the MULTI Shock Mode. MULTI Sniper retains
+Burst 2 in all three modes, unlike MULTI Marksman Rifle's Burst 1
+DA mode. K1 Sniper retains PS 7 rather than the usual Sniper PS 5.
+Plasma Hit and Blast retain their separate PS values, combined
+Saving Attributes and Critical rule; Viral BioWeapon remains
+conditional on VITA. No source-profile corrections were necessary.
+
+Report: `local/research/catalog-comparisons/systematic-84-final.json`
+(summary lines 62602–62616): 346 accepted and twelve rejected pairs;
+306 applicable and 23 pending applicability decisions. Overall
+729/1,699 items reviewed, including 239/316 catalog entries
+(80/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the high-Burst ranged families: HMG, Spitfire,
+Red Fury and Submachine Gun, including mapped MULTI and HRMC
+comparisons, before continuing with remaining Weapon groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
