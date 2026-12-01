@@ -1757,9 +1757,110 @@
         "semantic:weapon:da-cc-weapon",
         "semantic:weapon:kobra-pistol-cc"
       ]
+    },
+    {
+      "facet": "rifle-protection",
+      "endpoints": [
+        "semantic:weapon:k1-combi-rifle",
+        "semantic:weapon:multi-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-family",
+      "endpoints": [
+        "semantic:weapon:k1-combi-rifle",
+        "semantic:weapon:k1-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-modes",
+      "endpoints": [
+        "semantic:weapon:multi-marksman-rifle",
+        "semantic:weapon:multi-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-modes",
+      "endpoints": [
+        "semantic:weapon:multi-marksman-rifle",
+        "semantic:weapon:multi-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "rifle-protection",
+      "endpoints": [
+        "semantic:weapon:breaker-marksman-rifle",
+        "semantic:weapon:multi-marksman-rifle"
+      ]
+    },
+    {
+      "facet": "sniper-protection",
+      "endpoints": [
+        "semantic:weapon:k1-sniper-rifle",
+        "semantic:weapon:multi-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "sniper-modes",
+      "endpoints": [
+        "semantic:weapon:multi-sniper-rifle",
+        "semantic:weapon:plasma-sniper-rifle"
+      ]
+    },
+    {
+      "facet": "sniper-protection",
+      "endpoints": [
+        "semantic:weapon:plasma-sniper-rifle",
+        "semantic:weapon:viral-sniper-rifle"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:breaker-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e5a79f9bbd1c096d0b8883c9aca139f4b29159fddab38c431ed8cb4c929957c",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare MULTI Marksman Rifle; preserve AP/BTS/2 versus AP/ARM/2. Existing source reconciliation identifies the update notice's Breaker Sniper Rifle wording as a naming discrepancy."
+    },
+    "semantic:weapon:k1-combi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "996966719050706e40b898f52d7654515ca07eff14ccba54a498ea0b44b07bd8",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare K1 Sniper Rifle and MULTI Rifle; preserve printed N/ARM=0, Anti-materiel and Suppressive Fire, not a separate Ammunition type."
+    },
+    "semantic:weapon:k1-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eb693920b9dbf7c4a8d2bd8fb94b15611ff997f282d08850dcf4c27497b15e3b",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare K1 Combi Rifle and MULTI Sniper Rifle; retain PS 7, Burst 2, ARM=0 and distinct range bands."
+    },
+    "semantic:weapon:marksman-rifles": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "76c4c880925c468bff2f9aabc10c7a20992dda06c5c84c9a08d4026398dabdeb",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Family reference groups distinct Marksman Rifle profiles, not an independent selectable weapon. Concrete Breaker and MULTI identities receive comparisons; other printed variants remain expansion work."
+    },
+    "semantic:weapon:multi-marksman-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3e701ec1f2427acf6a7651eb0b51380834c6b07948f8813e0841aa8857e7e828",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare Breaker Marksman Rifle, MULTI Rifle and MULTI Sniper Rifle; preserve separate AP, Shock and DA modes, Burst and mode-specific Traits."
+    },
+    "semantic:weapon:multi-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d73aa23432c7481d6f00b1ae8de4e735c33ea56271b6cdc09006e9fdbc76e013",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare K1 Combi Rifle and MULTI Marksman Rifle; distinguish fixed ARM=0 and alternative modes, with different range bands where applicable."
+    },
+    "semantic:weapon:multi-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2078514baf312e5e79e849668af348c337f2c4856f80665add76ade613d67046",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare K1, Plasma and MULTI Marksman Rifle; retain Burst 2 in every sniper mode and Anti-materiel only in DA Mode."
+    },
+    "semantic:weapon:plasma-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8b8d213dce9f857fcf2eae121b85fbc239b072c88eeb9b534fd0bac8bf7691dd",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare MULTI and Viral Sniper Rifle; distinguish combined ARM/BTS Saving Rolls from alternative Ammunition and BioWeapon, and preserve the mode-specific Impact Template."
+    },
+    "semantic:weapon:viral-sniper-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "428bf58ad98bd14c592306886dac16d269cdfea69b2fb8d565b8dacffcc65081",
+      "reason": "Reviewed English N5.3 file pages 180, 183 and 185 and Spanish file pages 186–188 as applicable, with existing curated rules and source dispositions. Compare Plasma Sniper Rifle; preserve printed Normal/BTS profile and conditional BioWeapon (DA+Shock) versus VITA, not STR."
+    },
     "semantic:weapon:ap-heavy-pistol": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fb3688c85424573d83fa6605da8713c26885029f335f62769050f40f2aefc19a",
@@ -8487,6 +8588,215 @@
             191
           ],
           "section": "Pistolas and applicable weapon profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:breaker-marksman-rifle|semantic:weapon:multi-marksman-rifle": {
+      "status": "accepted",
+      "fingerprint": "983695d82491a0b411dcab0c11c0c9ff00149ee7af6ed83d093a25561cdf3acc",
+      "reason": "Contrast the fixed Breaker profile with selectable MULTI effects.",
+      "description": "Both have PS 7, identical Marksman Rifle range bands and Burst 3 in their AP profiles. Breaker Marksman Rifle uses AP against halved BTS; MULTI Marksman Rifle's AP Mode uses halved ARM. MULTI also offers Burst 3 Shock or Burst 1 DA with Anti-materiel; Suppressive Fire belongs to its AP and Shock modes only.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            180
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            188
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:k1-combi-rifle|semantic:weapon:k1-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "946db1621e9ab14fd4c79f07575639e88740fe953b370cf902c051286b10bc2f",
+      "reason": "Distinguish two K1 profiles rather than treating K1 as a common weapon stat block.",
+      "description": "Both use Normal Ammunition, PS 7, one ARM=0 Saving Roll per hit and Anti-materiel. K1 Combi Rifle has Burst 3, Combi Rifle range bands and Suppressive Fire. K1 Sniper Rifle has Burst 2, Sniper Rifle range bands and no listed Suppressive Fire Trait. K1 is not a separate Ammunition type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            174,
+            183,
+            185
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:k1-combi-rifle|semantic:weapon:multi-rifle": {
+      "status": "accepted",
+      "fingerprint": "0c89ebbe71aa25a182d0870c2efffe9b2a84d61c742dad6c5b9e3785c45234ca",
+      "reason": "Compare ARM=0 with the MULTI modes at the same base PS and range bands.",
+      "description": "Both have PS 7 and the same printed range bands. K1 Combi Rifle uses Normal Ammunition with ARM=0, Burst 3, Anti-materiel and Suppressive Fire. MULTI Rifle instead offers Burst 3 AP against halved ARM or Shock against ARM, each with Suppressive Fire, or Burst 1 DA with two ARM Saving Rolls and Anti-materiel. Its mode-specific effects do not combine.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            183
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:k1-sniper-rifle|semantic:weapon:multi-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "e9d4903dbdcb1362f8027ac3d379b7e7c0e0f7a98a25daf6b27306cfca1fc8a7",
+      "reason": "Compare the fixed K1 profile with selectable MULTI sniper ammunition.",
+      "description": "Both have Burst 2 and the same Sniper Rifle range bands. K1 Sniper Rifle has PS 7, one ARM=0 Saving Roll with Normal Ammunition and Anti-materiel. MULTI Sniper Rifle has PS 5 and offers AP against halved ARM, Shock against ARM, or DA with two ARM Saving Rolls and Anti-materiel. Only the DA mode carries Anti-materiel.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            185
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-rifle": {
+      "status": "accepted",
+      "fingerprint": "eea4e7aa62643850884e828efca5364ed256f3534793f6b80b013f2ee4b6740a",
+      "reason": "Distinguish the different range profiles of otherwise corresponding MULTI modes.",
+      "description": "Both have PS 7 and corresponding Burst 3 AP and Shock modes with Suppressive Fire, plus Burst 1 DA with Anti-materiel and two ARM Saving Rolls. The Marksman Rifle and MULTI Rifle have different printed range bands. Each weapon uses only its selected mode, not a combination of modes.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            180,
+            183
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            186,
+            188
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:multi-marksman-rifle|semantic:weapon:multi-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "37ea075b8843d37ed379f7b0f2e2e202759784a9fd291f262217ab296f5d9c98",
+      "reason": "Compare the different MULTI profile families, particularly the DA mode's Burst.",
+      "description": "Both offer separate AP, Shock and Anti-materiel DA modes. MULTI Marksman Rifle has PS 7, Burst 3 in AP and Shock with Suppressive Fire, and Burst 1 in DA. MULTI Sniper Rifle has PS 5, Burst 2 in all three modes and different range bands; its profiles do not list Suppressive Fire. Both DA modes require two ARM Saving Rolls per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            180,
+            185
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187,
+            188
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:multi-sniper-rifle|semantic:weapon:plasma-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "1a19e2de019b6472ad48b935f00fef2778d69c05676a7878bb0ca31b2c6d9970",
+      "reason": "Contrast alternative ammunition modes with combined protection and template options.",
+      "description": "Both have Burst 2 and the same Sniper Rifle range bands. MULTI Sniper Rifle has PS 5 with separate AP, Shock and DA modes. Plasma Sniper Rifle uses Normal Ammunition with one ARM and one BTS Saving Roll per hit in either mode: PS 6 with a circular Impact Template in Blast Mode, or PS 5 without it in Hit Mode. A Plasma Critical adds an ARM Saving Roll, not another full pair.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            67,
+            185
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:plasma-sniper-rifle|semantic:weapon:viral-sniper-rifle": {
+      "status": "accepted",
+      "fingerprint": "de0b039fe83bcc923a4e9d9a28736eac559336c1701eafb0d2e63582cc57fd8b",
+      "reason": "Distinguish combined Saving Attributes from conditional BioWeapon ammunition effects.",
+      "description": "Both have Burst 2 and the same Sniper Rifle range bands. Plasma Sniper Rifle requires one ARM and one BTS Saving Roll per hit in either its PS 6 Blast Mode or PS 5 Hit Mode. Viral Sniper Rifle has PS 5 and prints Normal Ammunition with one BTS Saving Roll; BioWeapon (DA+Shock) instead requires two BTS Saving Rolls with Shock against VITA targets, not STR targets. Plasma's combined rolls are not conditional on VITA; apply relevant Immunity separately.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            67,
+            174,
+            185
+          ],
+          "section": "Rifle profiles and applicable Ammunition and Traits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
         }
       ],
       "reviewedOn": "2026-12-01"

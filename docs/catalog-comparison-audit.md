@@ -1415,6 +1415,29 @@ or orphan reviews. All four publication database hashes are unchanged.
 Continue with pending ranged weapon families, including rifle variants
 and direct-template weapons.
 
+### Systematic checkpoint 40 — Rifle families
+
+Reviewed nine semantic identities and accepted eight comparisons covering
+K1 Combi and Sniper Rifles, MULTI Rifle, MULTI Marksman and Sniper Rifles,
+Breaker Marksman Rifle, and Plasma and Viral Sniper Rifles. The Marksman
+Rifles family reference was reviewed without a standalone comparison.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 180, 183 and 185, Spanish file pages 186–188, applicable Ammunition
+and Traits and existing curated source dispositions. Preserve the printed
+ARM=0 attribute rather than creating a K1 Ammunition type; distinguish
+alternative MULTI modes, mode-specific Burst and Traits, Plasma combined
+Saving Attributes and Viral's conditional BioWeapon effects. Retain the
+existing Breaker Marksman naming reconciliation. Printed profiles without
+standalone semantic identities remain expansion work.
+
+Report: `local/research/catalog-comparisons/systematic-40-final.json`
+(summary lines 52676–52709): 259 candidates, 247 accepted, twelve
+rejected; 369 of 453 semantic and 15 of 37 supporting entries reviewed,
+1,315 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Continue with direct-template weapons and the other pending ranged groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
