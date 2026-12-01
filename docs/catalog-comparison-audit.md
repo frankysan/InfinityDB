@@ -1594,6 +1594,36 @@ All standalone semantic weapon identities are now reviewed. Continue
 with Bangbomb, Cube, Cube 2.0 and TinBot (including applicable supporting
 variants), then the remaining Skills, States, general rules and vocabulary.
 
+### Systematic checkpoint 46 — Remaining Equipment and TinBot options
+
+Reviewed four semantic and six supporting identities; refreshed Dodge.
+Accepted Bangbomb / Dodge (ARM+3), distinguishing the conditional PH
+Roll modifier from the profile-specific ARM Saving Roll modifier, and
+TinBot: ECM Guided / TinBot: Firewall, distinguishing attack scope and
+the fixed Firewall Saving Roll bonus. Revalidated Cube / Cube 2.0.
+
+TinBot itself was reviewed without a standalone comparison, as were the
+Albedo, Discover, Neurocinetics and Repeater options: their underlying
+effects or declaration are already defined separately. Retain the shared
+owner eligibility, Fireteam distribution, strongest same-benefit MOD and
+non-stacking rules. The printed Discover (+3) example is not a universal
+modifier; the curated Army ReRoll occurrence is distinct. A TinBot Token
+is not an independently targetable Repeater.
+
+Evidence: verified English and Spanish N5.3 and English FAQ SHA-256 pins;
+English file pages 55, 75, 120–122 and 126–127, Spanish file pages 75 and
+124, and existing curated variant and source reconciliations. Preserve
+the unresolved Wiki versus bilingual PDF Dodge (ARM+3) timing discrepancy.
+
+Report: `local/research/catalog-comparisons/systematic-46-final.json`
+(summary lines 53170–53203): 272 candidates, 260 accepted, twelve
+rejected; 395 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,282 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+All semantic Equipment identities are now reviewed. Continue with the
+remaining Skills and States, then general rules and vocabulary.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

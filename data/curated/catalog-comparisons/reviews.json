@@ -1890,9 +1890,73 @@
         "semantic:weapon:feuerbach",
         "semantic:weapon:missile-launcher"
       ]
+    },
+    {
+      "facet": "dodge-modifiers",
+      "endpoints": [
+        "semantic:equipment:bangbomb",
+        "semantic:skill:dodge"
+      ]
+    },
+    {
+      "facet": "tinbot-defenses",
+      "endpoints": [
+        "semantic:equipment:tinbot-ecm-guided",
+        "semantic:equipment:tinbot-firewall"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:equipment:bangbomb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5f57a57445db6f6b0a65ba0200a23cf4ff1fe236a950178c35f604bd588226db",
+      "reason": "Reviewed English N5.3 file pages 75 and 120 and Spanish pages 75 and 124. Compare the Dodge (ARM+3) variant only; Bangbomb modifies the PH Roll against eligible enemies in LoF or ZoC, excludes Template Attacks and is optional. Preserve separate Saving Roll modifier and unresolved Wiki discrepancy."
+    },
+    "semantic:equipment:cube": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ee70b7ffa9ea0f1bc03dec9885c0dbe18c9315d6957a7ecf569c4383c8b76ba9",
+      "reason": "Revalidated existing Cube 2.0 comparison against English N5.3 file page 121. Command Token rerolls are available only when the recovery rule explicitly permits them; no second or stacked recovery benefit."
+    },
+    "semantic:equipment:cube-2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42e4978436088e8955d2edd23664b3fbc6272355db87cefb4c0e0f8139a94c70",
+      "reason": "Revalidated existing Cube comparison against English N5.3 file page 121. Same permitted recovery rerolls plus +2 to Saving Rolls against Sepsitor and Sepsitor Plus, not general BTS or Comms protection."
+    },
+    "semantic:equipment:tinbot": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d07a80c2174322d31e03ec4de6afceb6561e0b0a96d26c68cfa1305c2dcd41bd",
+      "reason": "Reviewed English N5.3 file page 127 and curated variants. Parent rule defines shared delivery, eligibility, Fireteam sharing and non-stacking, not a single benefit. Concrete defensive options have their own comparison; do not infer equivalence of all grants. State Token cannot block or be targeted."
+    },
+    "semantic:equipment:tinbot-albedo": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8b11d2677c2725e09baf03e7fbf5e549da3a8918d130ab365167ba3c7b20947a",
+      "reason": "Reviewed English N5.3 file pages 120 and 127 and curated variant definition. Grants Albedo under TinBot owner and Fireteam conditions. The underlying Albedo comparison is already reviewed; no distinct alternative effect is introduced by this grant."
+    },
+    "semantic:equipment:tinbot-discover": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2faa9cf6bc836c860d0dcd5b691ac5cd3509efc86152b568cbc93b9e944d4d25",
+      "reason": "Reviewed English N5.3 file page 127 and curated Army occurrence parameter. Printed Discover (+3) example is not a universal value; current curated ReRoll occurrence permits one die reroll. This modifies Discover, not an alternative detection Skill. Preserve occurrence-specific interpretation and TinBot sharing conditions."
+    },
+    "semantic:equipment:tinbot-ecm-guided": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a8ab9684405ce799993ed43c4f6b1f069d1332373cd7a638aa243d68d20964a1",
+      "reason": "Reviewed English N5.3 file pages 55, 122 and 127 and curated variant definition. Compare TinBot: Firewall. Applies listed negative MOD to Guided Attacks without Firewall's Saving Roll benefit. Preserve profile-specific MOD and shared eligibility/non-stacking."
+    },
+    "semantic:equipment:tinbot-firewall": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "635248a8fe42ed3cc7bb9deb5ce570224a7d73bb50c5977fd1f72479eccbaf12",
+      "reason": "Reviewed English N5.3 file pages 55, 122 and 127 and curated variant definition. Compare TinBot: ECM Guided. Listed negative enemy Comms Attack WIP MOD and fixed +3 Saving Roll bonus; preserve Fireteam sharing, strongest applicable same-benefit MOD and no stacking."
+    },
+    "semantic:equipment:tinbot-neurocinetics": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "44487b2adf86d2cf6e7db52ffc155d271b557072f543900add4c25a413da46d0",
+      "reason": "Reviewed English N5.3 file page 127 and curated variant definition with existing Neurocinetics review. Grants the named Skill under TinBot eligibility and Fireteam conditions. Existing Neurocinetics / Total Reaction comparison addresses the underlying distinction; no additional independent attack mode."
+    },
+    "semantic:equipment:tinbot-repeater": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e06d4b57e5cd159c45d3127e77f8366efd88627a0e44168f47e1707e5a67fd82",
+      "reason": "Reviewed English N5.3 file pages 126–127 and curated variant definition. Grants Repeater to eligible recipients under TinBot conditions; the TinBot Token is not a separately targetable or deployed Repeater. Existing Repeater / Deployable Repeater comparison covers the underlying infrastructure distinction."
+    },
     "semantic:weapon:feuerbach": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "12e0aa1fcb5f695ee41f46203e7a39796bb2f72153c527517cd6c5b283a09d99",
@@ -3000,8 +3064,8 @@
     },
     "semantic:skill:dodge": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ce9e430a5e4fd8b735ab053b7ac3b93000a2fa368031d73fbfedfd739759cc3e",
-      "reason": "Reviewed N5.3 file pages 39–40, 75, 77, 79–80, 85 and 160 with curated bilingual source reconciliation. Compare Reset and Alert!: PH defense versus WIP cyber defense and automatic facing adjustment. Both Dodge and Reset can oppose Guided. Preserve Normal PH when unopposed or against Direct Template, single conditional -3 PH penalty, simultaneous attack resolution, movement only when all applicable attacks evaded, Effects-step movement with no ARO or Deployable trigger, IMM-A cancellation and valid separation for Engaged. Preserve PDF-based Dodge (ARM+3) reading and unresolved Wiki discrepancy; do not extend that profile modifier to ordinary Dodge or BTS."
+      "fingerprint": "e3f410646ca845e1b640e287e6c01d13775e7b6a6967a110defebf5cade2e65a",
+      "reason": "Reviewed N5.3 file pages 39–40, 75, 77, 79–80, 85 and 160 with curated bilingual source reconciliation. Compare Reset and Alert!: PH defense versus WIP cyber defense and automatic facing adjustment. Both Dodge and Reset can oppose Guided. Preserve Normal PH when unopposed or against Direct Template, single conditional -3 PH penalty, simultaneous attack resolution, movement only when all applicable attacks evaded, Effects-step movement with no ARO or Deployable trigger, IMM-A cancellation and valid separation for Engaged. Preserve PDF-based Dodge (ARM+3) reading and unresolved Wiki discrepancy; do not extend that profile modifier to ordinary Dodge or BTS. Compare Bangbomb specifically with Dodge (ARM+3), distinguishing the PH and ARM Saving Roll modifiers."
     },
     "semantic:skill:forward-observer": {
       "status": "reviewed-with-comparisons",
@@ -9256,6 +9320,49 @@
             195
           ],
           "section": "Tabla de Armas: Feuerbach y Lanzamisiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:equipment:bangbomb|semantic:skill:dodge": {
+      "status": "accepted",
+      "fingerprint": "65f254b1347657eca32da13381f83354e82ff741030763fe975ff4c5df29a522",
+      "reason": "Distinguish two profile-listed Dodge enhancements affecting different Rolls; Bangbomb is not an alternative declaration.",
+      "description": "Bangbomb adds its listed MOD to the Dodge PH Roll against eligible non-Template Attacks by enemies within the user's LoF or Zone of Control. Dodge (ARM+3) instead adds 3 to ARM for Saving Rolls after declaring Dodge, not to the PH Roll. The latter applies only to Troopers with that printed modifier; the N5.3 PDFs do not require a failed Dodge Roll, unlike the archived Wiki wording.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            75,
+            120
+          ],
+          "section": "Modifiers Explained: Dodge (ARM+3); Bangbomb"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            75,
+            124
+          ],
+          "section": "Modificadores detallados; Bangbomb"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:equipment:tinbot-ecm-guided|semantic:equipment:tinbot-firewall": {
+      "status": "accepted",
+      "fingerprint": "42911e38d97551e754990ab715fa3b8cd769ff5e8773f99000584f6d5b7396c5",
+      "reason": "Compare two defensive TinBot options sharing the same delivery mechanism but distinct attack scope and Saving Roll benefits.",
+      "description": "Both grant their listed defensive MOD to the owner and share it with their Fireteam while the owner is neither Isolated nor in a Null State. TinBot: Firewall penalizes enemy Comms Attack WIP Rolls and grants +3 to applicable Saving Rolls; TinBot: ECM Guided instead penalizes Guided Attack Rolls without the Firewall Saving Roll bonus. Duplicate TinBot advantages do not stack; use the most advantageous MOD for the same benefit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            122,
+            127
+          ],
+          "section": "Firewall; ECM; TinBot and examples"
         }
       ],
       "reviewedOn": "2026-12-01"
