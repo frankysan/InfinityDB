@@ -2163,6 +2163,20 @@
         "catalog:skills:scenario-activate-extraction-console",
         "catalog:skills:scenario-extract-identified-trooper"
       ]
+    },
+    {
+      "facet": "scenario-objective-acquisition",
+      "endpoints": [
+        "catalog:skills:scenario-download-id",
+        "catalog:skills:scenario-swap-id"
+      ]
+    },
+    {
+      "facet": "scenario-objective-relocation",
+      "endpoints": [
+        "catalog:skills:scenario-activate-console",
+        "catalog:skills:scenario-relocate-tracking-beacon"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3545,6 +3559,21 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:scenario-download-id": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a9a217ba641272b80d42545950d30293c6c9a17ebdb65cf6ea1ff0bfeb3c09a6",
+      "reason": "Verified both seasons and the direct Swap ID comparison. Retain Specialist contact with Scanner, repeatable Normal WIP and shared ID Token restrictions. Acquisition is distinct from extraction at the ID Checker."
+    },
+    "catalog:skills:scenario-swap-id": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2eef145f6a854db3c477b4d11253cbe87ce76854d5000ef9c79af300683d0d5d",
+      "reason": "Verified both seasons and the direct Download ID comparison. An allied ID carrier in contact supplies the existing Token without a Roll; the declaring Trooper receives it, with no stated Specialist requirement. Preserve shared one-Token, no-Marker and Dead State removal rules."
+    },
+    "catalog:skills:scenario-relocate-tracking-beacon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "25bc0e9111998ce17dbea4490b8831f7aa4bc67de4ee39f2f8457e0b2e0f4471",
+      "reason": "Verified both seasons and the B-Pong Console-mediated alternative. Retain Specialist contact, once-per-round declaration, no Roll and placement at Order Conclusion. Preserve ITS18 ES Trooper-relative distance versus Beacon-relative distance in both ITS17 editions and ITS18 EN, bilingual path origin, support and passage constraints, diameter discrepancy, and ITS18 ES end-of-game rather than end-of-round control wording."
+    },
     "catalog:skills:casevac": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1f2f37a25ae5069b00b8f28d860498cd03dc5b906ca22f01c2afaaec8659fa02",
@@ -3577,8 +3606,8 @@
     },
     "catalog:skills:scenario-activate-console": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "77eea9f5731c30a3b20023c269d80253f5b1611bab9a903dc23684ccefcb4fc1",
-      "reason": "Verified Hardlock and B-Pong contexts and all three direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control."
+      "fingerprint": "c2d5441c2893b07218930374aa82d56225a17368c53aa245df90b6ae2f1c92a6",
+      "reason": "Verified Hardlock and B-Pong contexts and all four direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control. Checkpoint 76 adds the B-Pong direct relocation alternative, preserving differing Roll, contact, movement, frequency and bilingual path-origin rules."
     },
     "catalog:skills:scenario-hack-consoles": {
       "status": "reviewed-with-comparisons",
@@ -6742,6 +6771,95 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:scenario-activate-console|catalog:skills:scenario-relocate-tracking-beacon": {
+      "status": "accepted",
+      "fingerprint": "7d33555ea98b23b4ad68e0759db8089911a36961395285df3c9886b26953fc8d",
+      "reason": "Compare the direct and Console-mediated methods of moving the Tracking Beacon in B-Pong, not ordinary Console control.",
+      "description": "In B-Pong, a Specialist touching the Tracking Beacon may relocate it without a Roll once per Game Round, within 4 inches of its previous position (ITS17 ES: 10 cm; ITS18 ES instead measures from the declaring Trooper). A Specialist at a Console instead needs a Normal WIP Roll to Nudge the Beacon within 2 inches (ES 5 cm) or Magnetize it toward the center up to 6 inches without crossing it (ES specifies 15 cm rather than up to). Both ITS17 editions and ITS18 EN prohibit Console activation while any Trooper touches the Beacon and limit each Specialist to one successful activation per round; ITS18 ES omits these requirements. Beacon placement requires a supported nonvertical surface and a traversable path, with EN describing the path from the previous Beacon position and ES wording it from the Trooper. Placement occurs at the Conclusion of the Order; neither action itself establishes control.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            60,
+            61
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Common Rules; Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            59,
+            60,
+            61
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Common Rules; Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            37,
+            38,
+            39
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Common Rules; Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            39,
+            40,
+            41
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Common Rules; Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-download-id|catalog:skills:scenario-swap-id": {
+      "status": "accepted",
+      "fingerprint": "81394725eb7e4606d31a350c4747c267c70e6aa291bcb496f6ee6a35a6dc7398",
+      "reason": "Compare acquisition of the same Last Launch ID Token by download or allied transfer; do not merge the two actions.",
+      "description": "Download ID requires a Specialist Troop in Silhouette contact with an ID Scanner and a successful Normal WIP Roll to gain an ID Token; failed attempts can be repeated at a Short Skill each. Swap ID instead lets a Trooper in Silhouette contact with an allied ID carrier take that existing Token without a Roll; the declaring Trooper is the recipient, and no Specialist requirement is stated. Both are Attack, Scenario Short Skills. The common ID rules apply to either: one Token per Trooper, no Marker State while carrying it, and removal on Dead State. An ID is a prerequisite for the separate extraction action at the ID Checker.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            116,
+            117,
+            119
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            117,
+            118,
+            120
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            64,
+            65,
+            66
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            76,
+            77,
+            79
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:scenario-activate-antenna|catalog:skills:scenario-activate-console": {
       "status": "accepted",
       "fingerprint": "5f9420607fd0bebbafd45f02d4f4032a5a6aa81a6f6186a67b4d64dc33e5ad09",

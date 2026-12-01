@@ -2493,6 +2493,42 @@ all four publication hashes unchanged.
 Next, review the remaining Last Launch ID acquisition/transfer actions
 and related objective relocation, then medical and season-specific Skills.
 
+### Systematic checkpoint 76 — ID acquisition and Beacon relocation
+
+Reviewed Download ID, Swap ID and Relocate the Tracking Beacon
+against ITS17 V0.2 and ITS18 September hotfix English and Spanish
+originals. Accepted two direct catalog comparisons, completed three
+item reviews and refreshed the existing Activate Console item review.
+
+Last Launch Download ID requires a Specialist at an ID Scanner and
+a Normal WIP Roll; Swap ID takes an existing allied Token without a
+Roll, with the declaring Trooper as recipient and no stated Specialist
+requirement. Both share the one-Token limit, Marker State prohibition
+and removal on Dead State. Extraction remains a separate action.
+
+B-Pong direct relocation requires Specialist contact with the Beacon
+and no Roll, once per Game Round. Console-mediated movement instead
+requires contact with a Console and a Normal WIP Roll, choosing Nudge
+or centerward Magnetize. Preserve the ITS18 ES omissions of the
+Beacon-contact and successful-activation limits, and the ES distance
+wording for Magnetize. Direct relocation measures from the old Beacon
+position except ITS18 ES, which measures from the declaring Trooper.
+Both ES editions also phrase the traversable path from the Trooper
+rather than the old Beacon position as in EN. Retain the ITS18
+diameter and Beacon control timing differences; relocation is not
+control. These source differences remain unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-76-final.json`
+(summary lines 60204–60218): 299 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+642/1,699 items reviewed, including 152/316 catalog entries
+(121/128 Skills). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the medical and remaining season-specific Skills,
+including Scan Infected, Stabilize Infected, Emit Akial Interference,
+Filter Signal, Use Panoply, Request TACBall and Team-Ops.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
