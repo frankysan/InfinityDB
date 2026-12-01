@@ -1438,6 +1438,29 @@ rejected; 369 of 453 semantic and 15 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Continue with direct-template weapons and the other pending ranged groups.
 
+### Systematic checkpoint 41 — Direct-template weapon families
+
+Reviewed seven semantic identities. Revalidated three existing accepted
+comparisons (Chain-colt / Chain Rifle, Chain-colt / Nanopulser and Sepsitor /
+Sepsitor Plus), and accepted two additional comparisons: Chain Rifle /
+Pulzar and Nanopulser / Pulzar. The Flamethrowers family reference was
+reviewed without a standalone comparison.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 73, 178, 186 and 187, Spanish file pages 189 and 194–196.
+Preserve the printed base profiles, template size and Saving Attribute
+differences, and Sepsitor target eligibility and Disposable limit.
+The individual Light and Heavy Flamethrower profiles and other printed
+variants without standalone semantic identities remain expansion work.
+
+Report: `local/research/catalog-comparisons/systematic-41-final.json`
+(summary lines 52752–52785): 261 candidates, 249 accepted, twelve
+rejected; 376 of 453 semantic and 15 of 37 supporting entries reviewed,
+1,308 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Continue with pending ranged weapon groups, including the MULTI heavy
+weapon profiles and launchers.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -1813,9 +1813,58 @@
         "semantic:weapon:plasma-sniper-rifle",
         "semantic:weapon:viral-sniper-rifle"
       ]
+    },
+    {
+      "facet": "direct-template-protection",
+      "endpoints": [
+        "semantic:weapon:chain-rifle",
+        "semantic:weapon:pulzar"
+      ]
+    },
+    {
+      "facet": "direct-template-size",
+      "endpoints": [
+        "semantic:weapon:nanopulser",
+        "semantic:weapon:pulzar"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:chain-colt": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3ac1e73f0823db78720dfd0679651bf677b33272b6402c99cf148e3daefa67f7",
+      "reason": "Reviewed pinned N5.3 sources. English file page 186 and Spanish file page 194; revalidated existing comparisons with Chain Rifle and Nanopulser. Same base PS, Burst and Normal Ammunition, with template size and Saving Attribute differences."
+    },
+    "semantic:weapon:chain-rifle": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a1ac9917ced91a24dc7d98dcbfbf7a03147a44baa8ee3f9634292ad114553cbd",
+      "reason": "Reviewed pinned N5.3 sources. English file pages 186–187 and Spanish file pages 194 and 196; compare Chain-colt and Pulzar. Preserve Large Teardrop and ARM versus smaller template or BTS."
+    },
+    "semantic:weapon:flamethrowers": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "00e737d4e4481d5ef1b2f6773a38b1d66d3d1122167ce72a3e8e5d9f956269cd",
+      "reason": "Reviewed pinned N5.3 sources. English file page 178 and Spanish file page 189; family reference covers Light and Heavy Flamethrower, with PS 7/6, Small/Large Teardrop and shared Continuous Damage. Not an independently selectable weapon; concrete variants remain expansion work."
+    },
+    "semantic:weapon:nanopulser": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65e86a6285c42b11f286366b706145343601c33f9526b78fa295b170e32c5a25",
+      "reason": "Reviewed pinned N5.3 sources. English file pages 186–187 and Spanish file pages 194–196; compare Chain-colt and Pulzar. Retain the Small Teardrop and BTS Saving Attribute."
+    },
+    "semantic:weapon:pulzar": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6446b13c4861f486a305b0801b9651587198d89c8c3339edca1f280cfea7ce5e",
+      "reason": "Reviewed pinned N5.3 sources. English file pages 186–187 and Spanish file pages 194–196; compare Chain Rifle and Nanopulser. Retain the Large Teardrop and BTS Saving Attribute."
+    },
+    "semantic:weapon:sepsitor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30b72bb4cd50c257a66362e5190db20b9de29825d338069afd4c6806deb7317b",
+      "reason": "Reviewed pinned N5.3 sources. English file pages 73 and 187 and Spanish file page 196; revalidated Sepsitor Plus comparison. Preserve target eligibility, Sepsitorized State, PS 4 and Disposable (2)."
+    },
+    "semantic:weapon:sepsitor-plus": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f5c11cc16e898947d888631b53a46d5fa4ac582f215b1400b8ada2b169fd2184",
+      "reason": "Reviewed pinned N5.3 sources. English file pages 73 and 187 and Spanish file page 196; revalidated Sepsitor comparison. Preserve PS 3, absence of listed Disposable limit and documented Army reference-marker omission."
+    },
     "semantic:weapon:breaker-marksman-rifle": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7e5a79f9bbd1c096d0b8883c9aca139f4b29159fddab38c431ed8cb4c929957c",
@@ -8797,6 +8846,55 @@
             187
           ],
           "section": "Fusiles, Fusiles de precisión and Fusiles de francotirador"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:chain-rifle|semantic:weapon:pulzar": {
+      "status": "accepted",
+      "fingerprint": "7d313aa8aa686c60ad003ede337a01d5e8d78976af14efe0423533c06f0ee5a5",
+      "reason": "Compare equal printed template coverage and different Saving Attributes.",
+      "description": "Both use a Large Teardrop Direct Template, Normal Ammunition, PS 7, Burst 1 and Intuitive Attack. Each hit requires one Saving Roll, using ARM for Chain Rifle and BTS for Pulzar.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Weapon Chart: Direct Template weapons"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            194,
+            196
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:nanopulser|semantic:weapon:pulzar": {
+      "status": "accepted",
+      "fingerprint": "066e29cfe15dcfb43eb3ae576a2dbeae7f3006295140438a5fa84e25efde9a75",
+      "reason": "Compare equal printed BTS profiles with different template sizes.",
+      "description": "Both use Normal Ammunition, PS 7, Burst 1, one BTS Saving Roll per hit, Intuitive Attack and Direct Template. Nanopulser uses the Small Teardrop Template; Pulzar uses the Large Teardrop Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Weapon Chart: Direct Template weapons"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195,
+            196
+          ],
+          "section": "Tabla de Armas: armas de plantilla directa"
         }
       ],
       "reviewedOn": "2026-12-01"
