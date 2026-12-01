@@ -2529,6 +2529,42 @@ Next, review the medical and remaining season-specific Skills,
 including Scan Infected, Stabilize Infected, Emit Akial Interference,
 Filter Signal, Use Panoply, Request TACBall and Team-Ops.
 
+### Systematic checkpoint 77 — Medical and signal actions
+
+Reviewed Scan Infected, Stabilize Infected, Emit Akial Interference
+and Filter the Signal against the pinned ITS17 V0.2 and ITS18
+September hotfix English and Spanish originals. Accepted two direct
+catalog comparisons and completed four item reviews.
+
+Outbreak's medical actions share Doctor, Paramedic or Specialist
+Operative eligibility and repeatable Normal WIP Rolls. Scan requires
+both LoF and ZoC and permits one successful scan per player per
+Infected; Stabilize requires contact with the Infected or an allied
+CivEvacing Trooper and is exclusive to one player. The alternative
+Stabilization Zone method requires both models fully inside at the
+end of the Player Turn. Doctor and Paramedic grant +1SD to both
+actions and CivEvac on Infected. EN permits stabilization Tokens;
+ES requires them.
+
+Akial Interference's Antenna actions share Specialist contact.
+Emission requires a qualifying accomplished Common card and Normal
+WIP to cancel an opponent's symbol-matching completion. Retain the
+one-use-per-card limit and the unresolved once-per-round versus
+repeatable-failure wording, including explicit ES declaration wording.
+Filtering needs no Roll, preserves any accomplishments on the chosen
+current Common card, discards it if neither player accomplished it,
+and draws a replacement from the acting player's deck.
+
+Report: `local/research/catalog-comparisons/systematic-77-final.json`
+(summary lines 60316–60330): 301 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+646/1,699 items reviewed, including 156/316 catalog entries
+(125/128 Skills). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, complete the remaining three Skill entries: Use Panoply,
+Request TACBall and Team-Ops.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

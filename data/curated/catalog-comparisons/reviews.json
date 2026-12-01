@@ -2177,6 +2177,20 @@
         "catalog:skills:scenario-activate-console",
         "catalog:skills:scenario-relocate-tracking-beacon"
       ]
+    },
+    {
+      "facet": "scenario-medical-actions",
+      "endpoints": [
+        "catalog:skills:scenario-scan-infected",
+        "catalog:skills:scenario-stabilize-infected"
+      ]
+    },
+    {
+      "facet": "scenario-classified-objective-management",
+      "endpoints": [
+        "catalog:skills:scenario-emit-akial-interference",
+        "catalog:skills:scenario-filter-signal"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3559,6 +3573,26 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:scenario-emit-akial-interference": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4b93a16fe4d9e90d75244c489560a1377b863394705959d096a7e191b8f19cfb",
+      "reason": "Verified both seasons and the direct Filter the Signal comparison. Retain Specialist contact, qualifying symbol-bearing accomplished Common card, one selection per qualifying card, Normal WIP and cancellation of the opposing completion on a symbol-matching card. Preserve the unresolved retry versus once-per-round declaration wording, especially explicit ES declaration wording. Private cards are excluded."
+    },
+    "catalog:skills:scenario-filter-signal": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c531a606cb4416845d411677ad556c49780d5a74f6496ecfd0dbb03104b4439b",
+      "reason": "Verified both seasons and the direct Emit Akial Interference comparison. Retain Specialist contact, no Roll, current Common card selection, preservation of accomplishments or discard if neither player completed it, and replacement from the acting player's deck."
+    },
+    "catalog:skills:scenario-scan-infected": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b76d657a38a6a28086b2c33a3bfee95a987a5cd1182f95018e057d0ad6acc5ea",
+      "reason": "Verified both seasons and the direct Stabilize Infected comparison. Retain Doctor, Paramedic or Specialist Operative eligibility, combined LoF and ZoC, Normal WIP, retry and once-per-player scan credit even when the target is Stabilized or CivEvaced. Doctor and Paramedic provide +1SD."
+    },
+    "catalog:skills:scenario-stabilize-infected": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c5f276960e6016eb0b506962162139e61340e60eb913d4c760c8aeba707f0dea",
+      "reason": "Verified both seasons and the direct Scan Infected comparison. Retain Doctor, Paramedic or Specialist Operative eligibility, contact with Infected or allied CivEvacing Trooper, Normal WIP, retry, Doctor/Paramedic +1SD and exclusive stabilization by one player. The alternative Stabilization Zone method requires both models fully inside at Player Turn end. EN permits player Tokens; ES requires them."
+    },
     "catalog:skills:scenario-download-id": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "a9a217ba641272b80d42545950d30293c6c9a17ebdb65cf6ea1ff0bfeb3c09a6",
@@ -6771,6 +6805,88 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:scenario-emit-akial-interference|catalog:skills:scenario-filter-signal": {
+      "status": "accepted",
+      "fingerprint": "609790ddc1d65d86e4fc2dbcfd02b64eea81a2d34427e9a69c73ffe07cd73f1c",
+      "reason": "Compare the two Akial Antenna actions that alter Common Classified Objectives, distinguishing cancellation from replacement.",
+      "description": "Both are Attack, Scenario Short Skills requiring a Specialist in Silhouette contact with the Akial Antenna. Emit Akial Interference needs a completed Common Classified card bearing one of the four specified symbols and a successful Normal WIP Roll; it can cancel an opponent's completion on a Common card sharing a symbol with one previously completed by the player. Discard the canceled card if neither player retains completion. Each qualifying card may be selected once; Private Classified Objectives are excluded. The once-per-round Emission limit (ES explicitly limits declaration) and permission to retry failed Rolls remain ambiguous together. Filter the Signal instead requires no Roll: choose a current Common card, preserve any completions by moving it to the accomplished area or discard it if neither player completed it, then draw a replacement from the acting player's deck.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            95,
+            96
+          ],
+          "section": "Akial Interference — Emit Akial Interference; Filter the Signal"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            95,
+            96
+          ],
+          "section": "Akial Interference — Emit Akial Interference; Filter the Signal"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            33,
+            34
+          ],
+          "section": "Akial Interference — Emit Akial Interference; Filter the Signal"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            61,
+            62
+          ],
+          "section": "Akial Interference — Emit Akial Interference; Filter the Signal"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-scan-infected|catalog:skills:scenario-stabilize-infected": {
+      "status": "accepted",
+      "fingerprint": "78271a2e89243e5a2b695ead5fcac1620a0de113dce6b1cc51f292cf7664466d",
+      "reason": "Compare the Outbreak medical objective actions with identical eligible Skills but distinct geometry and scoring exclusivity.",
+      "description": "Both Outbreak actions require Doctor, Paramedic or Specialist Operative and a Normal WIP Roll, retryable with another Short Skill. Scan Infected requires LoF and ZoC to an Infected or Stabilized Infected, regardless of CivEvac; each player may scan the same Infected once. Stabilize Infected instead requires Silhouette contact with the Infected or an allied Trooper CivEvacing one, and excludes stabilization by the opponent after either player has stabilized it. Stabilization Zones provide a separate end-of-Player-Turn method when both the CivEvaced Infected and its carrier are entirely inside. Doctor and Paramedic grant +1SD to both actions and CivEvac on Infected; Specialist Operative alone does not. EN permits player Tokens for stabilization while ES requires them.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            85,
+            86
+          ],
+          "section": "Outbreak — Stabilization Zones; Stabilize Infected; Scan Infected; Doctor and Paramedic Bonus"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            85,
+            86
+          ],
+          "section": "Outbreak — Stabilization Zones; Stabilize Infected; Scan Infected; Doctor and Paramedic Bonus"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            70,
+            71
+          ],
+          "section": "Outbreak — Stabilization Zones; Stabilize Infected; Scan Infected; Doctor and Paramedic Bonus"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            48,
+            49
+          ],
+          "section": "Outbreak — Stabilization Zones; Stabilize Infected; Scan Infected; Doctor and Paramedic Bonus"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:scenario-activate-console|catalog:skills:scenario-relocate-tracking-beacon": {
       "status": "accepted",
       "fingerprint": "7d33555ea98b23b4ad68e0759db8089911a36961395285df3c9886b26953fc8d",
