@@ -2335,6 +2335,28 @@ No stale, missing or orphan decisions.
 Next, review remaining Skills without accepted comparisons, distinguishing
 mapped semantic records from scenario-specific and unmapped catalog entries.
 
+### Systematic checkpoint 71 — Mapped Skills without accepted comparisons
+
+Completed catalog reviews for Commlink, Counterintelligence, Cyberplug,
+Frenzy, Hacker, Idle, Request Reinforcements and Specialist Operative.
+Each matches an already completed semantic no-comparison review.
+
+Preserved enabling versus independent mechanisms, profile-specific access,
+delayed grants, invalid declaration handling and Specialist eligibility.
+Commlink and Request Reinforcements remain complementary procedures within
+the optional N4-origin annex; no N5-specific annex revision is established.
+
+Report: `local/research/catalog-comparisons/systematic-71-final.json`
+(summary lines 59293–59307): 227 applicable and 102 pending applicability
+decisions; 98 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 619 of 1,699 items reviewed, including 129 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, reconcile the remaining 30 unmapped Skills with their published
+catalog and scenario sources before assigning completion dispositions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

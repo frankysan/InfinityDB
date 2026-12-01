@@ -3692,6 +3692,46 @@
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
     },
+    "catalog:skills:commlink": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "bbe19e71361afcb0cc084f0c12516def53fa48dbd587a6c2d4b80dbe81725bde",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain optional Reinforcements Extra scope and unresolved N5 revision status. Commlink enables the Tactical Phase Request Reinforcements step; +X changes maximum Trooper count. Enabling Skill and phase step are complementary, not alternatives."
+    },
+    "catalog:skills:counterintelligence": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fdd81e2d6dfa976cbc639fe802d6ed49c8da56551489fc32856aafdb41a1bc4c",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain private first-Turn Strategic Use countermeasure, reducing two removed Regular Orders to one or raising one-token cap to two, with the exact more-than-ten qualifying Orders restriction. No independent comparable countermeasure; Order generation/conversion is distinct."
+    },
+    "catalog:skills:cyberplug": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "0432eb8bad45dee99991969c0d0fc21eea5616ee53a935ae27141186dcd8f3bb",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain profile-specific access to Cyberplug Peripherals; activation and recovery behavior belongs to the Peripheral subtype, whose comparison is already reviewed. No duplicate granting-Skill comparison."
+    },
+    "catalog:skills:frenzy": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "974c39e96ade4deb761a591794c295e6a8d663caec96c85d7eca96e3d02b4e7d",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain direct enemy Wound or Dead trigger, exclusion of Deployable Weapon harm, States Phase grant of Impetuous and Limited Cover, remainder-of-game duration and Marker cancellation. Grants mechanics rather than an independent activation alternative."
+    },
+    "catalog:skills:hacker": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "69b8a1614ca6a32822b5841e255e71e8fb7e20ecf5728b3ba101650e75cf60b9",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain qualifying Skill, directly assigned Programs and Upgrades, Device-granted Programs, Null State activity and Program-specific Hacking Area requirements. Device alternatives are already covered at the equipment layer."
+    },
+    "catalog:skills:idle": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "b3af46e7ddbf22871e32fa44396b6ec5a5a093224df016c94d31197c1c94971d",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain no-action Basic Short Skill and invalid-declaration fallback, activation/ARO consequences and expended Disposable uses. Not an alternative movement or defense procedure."
+    },
+    "catalog:skills:request-reinforcements": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c3c2bd4160cb13c1e3bd0e02b7a3e17cd438b04219a3a237fc75bbb1292dc52b",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain optional N4-origin annex Tactical Phase step, thresholds and DropPod placement scope, not an ordinary Order, ARO or Airborne Deployment alternative. Commlink is complementary; N5-specific annex procedure remains unverified."
+    },
+    "catalog:skills:specialist-operative": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c7b8d25745a7abb729aabe5cf6a3852a1cd3a7fb2bc3653fc522df69be07574f",
+      "reason": "Verified exact catalog identity and completed semantic no-comparison review. Retain scenario-dependent Specialist Troop eligibility without another qualifying role; does not grant Doctor, Engineer or Hacker mechanics. Other Specialist roles have distinct effects, not alternative implementations of Specialist Operative."
+    },
     "catalog:skills:activate-disco-ball": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1c611622f31c258ef808144aa37e92c2f1fef90db891cac49982b31331c57e3c",
