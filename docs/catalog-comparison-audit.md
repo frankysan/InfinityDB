@@ -1132,6 +1132,31 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review the remaining Ammunition definitions and their existing
 comparisons, then related combined-ammunition and weapon-property effects.
 
+### Systematic checkpoint 29 — Ammunition definitions
+
+Reviewed Normal, AP, DA, E/M, EXP, PARA, Shock, Stun and T2; retained
+the existing Smoke and Eclipse reviews. All eleven Ammunition definitions
+are now reviewed. Retained six accepted comparisons and the rejected
+redundant EXP/T2 pair; no new candidate pairs are needed for this group.
+
+Evidence: verified English and Spanish N5.3 and English FAQ v0.1
+SHA-256 pins; English rulebook file pages 63–65, 67 and 95–96 and
+Spanish file page 67. Preserve separate saving-attribute, roll-count,
+Wound-count and State-effect axes, mandatory DA/EXP rolls, E/M and Stun
+Guts eligibility, PARA's no-PH exception, Shock's VITA 1 condition,
+and T2's distinct hit and extra Critical roll effects. Preserve the
+English/Spanish T2 Saving Roll Attribute discrepancy and applicable
+Immunity scope, including the weapon-specific Flash Pulse example.
+Combined Ammunition is not a set of independent Critical rolls.
+
+Report: `local/research/catalog-comparisons/systematic-29-final.json`
+(summary lines 50321–50354): 193 candidates, 181 accepted, twelve
+rejected; 223 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,462 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review combined-ammunition, combined-saving-roll and weapon-property
+effects, distinguishing them from weapon Traits and printed profiles.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

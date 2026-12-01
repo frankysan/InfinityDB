@@ -1354,6 +1354,51 @@
     }
   ],
   "itemReviews": {
+    "semantic:ammunition:ap": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1cc703a2a619d673ff675271e38e7b89868d73c73571695ae66f24fd9c0ccbbe",
+      "reason": "Reviewed N5.3 English file pages 63–64, 67, 95–96 and curated Immunity reconciliation. Retain DA comparison: AP changes the applicable ARM/BTS value, DA changes the number of rolls, and AP+DA can combine them. One Wound per failed roll; round halved positive Attributes up, minimum 1. An extra Critical roll uses the same halved Attribute. Preserve AP-specific versus Attribute-based Immunity scope; do not make a redundant Normal/AP pair."
+    },
+    "semantic:ammunition:da": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d164336eaf6f9355f29e2db554e1f87bfa4224028997e8230b6824a1e9f4429a",
+      "reason": "Reviewed N5.3 English file pages 63–65 and 67, Spanish file page 67 and curated Immunity reconciliation. Retain AP, EXP and T2 comparisons: two mandatory Saving Rolls per hit, one Wound per failed roll, and one additional roll per Critical. The second roll remains mandatory after failure or Unconscious. Combined AP+DA changes the applicable Attribute without adding a separate Critical roll for each component. T2 differs in Wounds per failed hit roll."
+    },
+    "semantic:ammunition:em": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "95877e80795cae62b3d69e84bc2eb9744d032139cc3945dd7ec4eb4fdb5b3b0b",
+      "reason": "Reviewed N5.3 English file pages 64–65, 67 and curated Immunity reconciliation. Retain PARA comparison: two BTS/2 rolls rounded up, plus one extra for a Critical. A failed roll causes Isolated and additionally IMM-B for HI, TAG, REM and VH, rather than a Wound from E/M alone. Preserve Guts eligibility, IMM-B and Courage exceptions, and the separate Normal damage component in N+E/M. Do not equate E/M with a Comms Attack merely because of its effects."
+    },
+    "semantic:ammunition:exp": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ebccd6afd905f4afa6b94396847a422156ffdd638a0b4d1b827cd4d09129a65e",
+      "reason": "Reviewed N5.3 English file pages 64–65, 67 and 96 and Spanish file page 67. Retain DA comparison and rejected redundant EXP/T2 pair: three mandatory rolls per hit, one Wound per failure and one extra roll per Critical. Earlier failed rolls or Unconscious do not remove remaining rolls. AP+EXP combines halving with three hit rolls, not extra Critical rolls per component; applicable Immunity may normalize the ammunition."
+    },
+    "semantic:ammunition:normal": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "48fde189ae82d93eee94e50cdb241550bbb97343583a881d0c06ae9fc1db793f",
+      "reason": "Reviewed N5.3 English file pages 63, 65, 67 and curated Immunity reconciliation. Retain Shock comparison: Normal is the conventional one-roll, one-Wound-per-failure baseline, using the weapon's applicable Saving Attribute and one additional roll on a Critical. It does not imply ARM in every profile, remove separate Traits, or itself cause States. Combined N+E/M and applicable Immunity need their distinct resolution; avoid linking every special ammunition to the baseline."
+    },
+    "semantic:ammunition:para": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84a9d3316cf9540a61b559edfa560e3975c4e55e5bc5f8b45fb7fbd0d9589081",
+      "reason": "Reviewed N5.3 English file pages 64–65 and 67 and curated recovery interactions. Retain E/M and Stun comparisons: one PH-6 roll per hit, one additional on a Critical, failed roll causes IMM-A rather than a Wound; no roll or effect against targets without PH. Distinguish PH-based resolution from BTS/2 and weapon-specific Stun attributes. Preserve same-Order cancellation and re-infliction as a separate interaction."
+    },
+    "semantic:ammunition:shock": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4d3a14ddf6c4ce9d5bb08cf27af5acf3add5a03908cf502161789bc67e320977",
+      "reason": "Reviewed N5.3 English file pages 63, 65 and 96 and curated Shock and Immunity reconciliations. Retain Normal comparison: one roll per hit, one Wound per failed roll and one extra Critical roll; for VITA 1, a failed roll cancels applicable Unconscious forms and sends the target to Dead. Preserve Dogged, No Wound Incapacitation and Shasvastii-Embryo interaction, ordinary damage against other targets, and applicable Immunity. BioWeapon is a distinct conditional Trait, not a second Shock definition."
+    },
+    "semantic:ammunition:stun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ddf2cd88b8f5ea4fe5d2417dbddb365523fe83b1332a3bb9b6720e8f7f086729",
+      "reason": "Reviewed N5.3 English file pages 63, 65, 67 and 96. Retain PARA comparison: one roll per hit and one extra on a Critical; a failed roll causes Stunned and automatic failure of a subsequent eligible Guts Roll unless Courage or equivalent applies. Stun does not grant an otherwise ineligible Guts Roll. Preserve the printed Flash Pulse Immunity (BTS) example as weapon-specific: its Non-Lethal and State: Stunned Traits still apply, and the Saving Attribute remains BTS."
+    },
+    "semantic:ammunition:t2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3e8f9acbba99fae19d044aa04efeae26d3c387c1715a8ebc6a5e9750a72eff8b",
+      "reason": "Reviewed N5.3 English file pages 64–65 and 67 and Spanish file page 67; retain DA comparison and rejected redundant EXP/T2 pair. One hit roll causes two Wounds if failed; the extra Critical roll causes only one Wound if failed, so identify the dice before rolling. Preserve English ARM Roll versus Spanish and pinned Wiki unspecified Saving Roll wording; do not impose ARM on all weapon profiles. Applicable Immunity (T2) normalizes the two-Wound effect, with Critical immunity separate."
+    },
     "semantic:weapon:ap-mine": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0aa7e8022b2143ff3ffafbb178d0c00c231245617b042324888a998bf99b4233",
