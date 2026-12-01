@@ -2074,6 +2074,49 @@
         "fingerprint": "b7bb850adac787ee14f2ec8aa3aaab9ad0e1978465578dde3e159adaf6601e75",
         "reason": "Verified the exact 360o-visor Equipment slug and explicit curated Army link, with a single mapped semantic identity. N5.3 English file pages 111 and 119 confirm the continuous 360-degree LoF arc versus Sixth Sense's attack-specific arc. No variant-specific exception affects this distinction."
       }
+    },
+    "catalog:equipment:albedo": {
+      "semantic:equipment:albedo|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "7661da51b2ebe2b5de17d417f9da9f0a176346faeb87bb3a956973f252b6d016",
+        "reason": "Exact Albedo Army link and catalog family mapping verified. Both reviewed occurrence parameters (-3 and -6) retain the same MSV/Marksmanship attacker condition; the comparison distinguishes eligibility, not a fixed MOD."
+      }
+    },
+    "catalog:equipment:biometric-visor": {
+      "semantic:equipment:biometric-visor|semantic:equipment:multispectral-visor": {
+        "status": "applicable",
+        "fingerprint": "3d714faf60e692399e18c64b41a825b6c1eae144c1201cb9d660a44b62522fa8",
+        "reason": "Exact Biometric Visor Army link and family definition verified; Impersonation-specific Discover effects differ from MSV level-dependent camouflage and visibility effects."
+      },
+      "semantic:equipment:biometric-visor|semantic:skill:combat-instinct": {
+        "status": "applicable",
+        "fingerprint": "95f19a08d06faf8b4b620222554b9e59dc28f64aef55f94b2ce3cc4315e180e6",
+        "reason": "Exact Biometric Visor mapping verified; the curated qualifying state and LoF/CC exceptions support the comparison with Combat Instinct, without claiming universal Surprise Attack protection."
+      }
+    },
+    "catalog:equipment:multispectral-visor": {
+      "semantic:equipment:biometric-visor|semantic:equipment:multispectral-visor": {
+        "status": "applicable",
+        "fingerprint": "fe43f66579b419df5a7729494b0a31e02120cc436e7a792a410f485c6cff942e",
+        "reason": "Exact MSV family Army link verified; the catalog represents the three curated levels, and the canonical comparison explicitly reserves automatic Camouflaged Discover and qualifying Surprise Attack protection for Level 3."
+      },
+      "semantic:equipment:multispectral-visor|semantic:skill:marksmanship": {
+        "status": "applicable",
+        "fingerprint": "4400f8a71297ebe49e85a9bf874e49108cfe7044fd64e096077a95af0ea394e2",
+        "reason": "Exact MSV family mapping and all three level definitions verified; the comparison distinguishes sources of negative MODs rather than asserting uniform MSV cancellation or LoF effects."
+      },
+      "semantic:equipment:multispectral-visor|semantic:skill:sensor": {
+        "status": "applicable",
+        "fingerprint": "f017a8dd201dc52fb73c80a7ee147ea89e982333eb0e6aeae5ea848feadd8c39",
+        "reason": "Exact MSV family mapping verified; the comparison distinguishes Sensor's ZoC/no-LoF detection from level-dependent MSV benefits and explicitly restricts automatic Discover and Active-Turn Marker attack permission to Level 3. Existing FAQ and cancellation qualifications remain in the definition."
+      }
+    },
+    "catalog:equipment:x-visor": {
+      "semantic:equipment:x-visor|semantic:skill:marksmanship": {
+        "status": "applicable",
+        "fingerprint": "6db56adb80c73fa2194427df2373c469aaee53738d52f6ab2d970f2b35100cd9",
+        "reason": "Exact X-Visor Army link and family definition verified despite display-name punctuation difference; the range MOD changes and Common Skill scope match the canonical distinction from Marksmanship."
+      }
     }
   },
   "itemReviews": {
@@ -2081,6 +2124,26 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "85d2833213308bab4744df89d28d513a3ec45c3e775fc8bfb52f4cb82bb98ae5",
       "reason": "Reviewed the exact 360o-visor Equipment identity, its curated Army link and N5.3 English file pages 111 and 119. The single accepted canonical comparison with Sixth Sense applies; there is no separate catalog-specific distinction warranting another pair."
+    },
+    "catalog:equipment:albedo": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "116329bbf075b323283ca2de391fe4bf5b89cdf843bd699818c9f48fce60fb01",
+      "reason": "Verified exact catalog identity and both reviewed Albedo MOD parameters against the curated definition. The existing Mimetism comparison applies; separate countermeasure relations to MSV and Marksmanship remain distinct."
+    },
+    "catalog:equipment:biometric-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3291fadf88d7feb57e443a1bc5398644fceb2606b8f76a7928880db1defedbeb",
+      "reason": "Verified exact catalog identity and conditional Impersonation/Holoecho protection. Both existing MSV and Combat Instinct comparisons apply."
+    },
+    "catalog:equipment:multispectral-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "133395c3496de6e285e11a117be89c3d5d251849ab1990ff96566a00f0ef59b1",
+      "reason": "Verified exact family mapping and all three levels. The Biometric Visor, Marksmanship and Sensor comparisons apply with explicit level qualifications; retain the Level 3 cancellation and FAQ distinctions and the rejected Mimetism candidate."
+    },
+    "catalog:equipment:x-visor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c3412989860929ea9d8071b1cbe9e5ddda347f26555cbfd2df295403597004fd",
+      "reason": "Verified exact catalog slug and curated range-band effects, including Common Skills. The Marksmanship comparison applies; no separate catalog-specific pair is warranted."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",

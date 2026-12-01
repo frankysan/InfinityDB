@@ -1874,6 +1874,33 @@ Continue with coherent catalog groups, explicitly verifying variant
 applicability and adding genuinely new comparisons only where useful.
 This is audit infrastructure, not a runtime publication contract.
 
+### Systematic checkpoint 55 — Visibility and targeting Equipment
+
+Reviewed the four exact catalog Equipment mappings for Albedo, Biometric
+Visor, Multispectral Visor and X Visor against their previously reviewed
+canonical comparisons, curated Army links and variant definitions.
+Accepted seven applicability decisions covering six distinct canonical
+pairs. No new pair or duplicated comparison prose was needed.
+
+Albedo's reviewed -3 and -6 occurrence parameters share the same attacker
+eligibility; the comparison with Mimetism does not fix a MOD value.
+Biometric Visor retains its qualifying state and LoF/CC conditions.
+The MSV family comparisons retain the distinct three levels, including
+the Level 3-only automatic Discover and Active-Turn Marker attack
+permission and existing FAQ/cancellation qualifications. X Visor
+retains its Range-band effects on both attacks and applicable Common
+Skills. The previously rejected MSV/Mimetism comparison is unchanged.
+
+Report: `local/research/catalog-comparisons/systematic-55-final.json`
+(summary lines 57812–57826): eight applicable and 319 pending applicability
+decisions; five of 316 catalog entries reviewed. Overall, 495 of 1,699
+items reviewed. The 283 accepted and twelve rejected canonical/scoped
+pairs, all completed semantic/supporting reviews and all four publication
+hashes remain unchanged. No stale, missing or orphan decisions.
+
+Next, continue with the Hacking Devices and Repeater Equipment groups,
+preserving occurrence-specific program and delivery distinctions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
