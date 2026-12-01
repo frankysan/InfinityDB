@@ -21,8 +21,10 @@ Discover the actual client schemas; do not assume planned tools are available.
   acceptance evidence by themselves.
 - Run non-test canonical checks through `run_checks` or
   `run_checks_workspace`. Use `start_test_job` or `start_script_job`
-  for test-bearing workloads and poll terminal results. Recover existing
-  jobs after disconnect rather than submitting duplicates.
+  for test-bearing workloads and poll terminal results. Use
+  `start_development_job` for a supported named profile when appropriate; do
+  not substitute it for required canonical checks. Recover existing jobs with
+  `list_script_jobs` after disconnect rather than submitting duplicates.
 - Use `start_database_build_job` for the integrated build and tracked
   project tools for specialized research and benchmarks. Review generated
   artifacts and provenance before staging.
@@ -34,6 +36,20 @@ Discover the actual client schemas; do not assume planned tools are available.
   commits and fast-forward pushes; inspect terminal job results. Managed
   worktrees can isolate tasks without enabling mandatory coordination.
   Follow the [testing guide](../../../docs/testing.md) for validation.
+
+### Development job output
+
+Use `poll_script_job` with `output_mode="compact"` at offset zero for routine
+local development checks when the current schema supports it. The gateway may
+use RTK for simple successful pytest output, native compaction for other
+eligible checks, or return raw output unchanged. Inspect terminal status, exit
+code and validation metadata; compression is not additional test evidence.
+Use `output_mode="raw", offset=0` and follow `next_offset` for original output
+when diagnosing failures, investigating timings, verifying detailed results or
+collecting acceptance evidence. Recover the same job; do not rerun it merely to
+retrieve logs. For running jobs and raw continuations, preserve the existing
+cursor contract. Do not change server-wide automatic compression settings or
+assume compression applies to remote, generic script or receipt-bearing jobs.
 
 ## Interactive browser investigation
 
