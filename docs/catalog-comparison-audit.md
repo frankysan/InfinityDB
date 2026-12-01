@@ -1926,6 +1926,36 @@ unchanged. No stale, missing or orphan decisions.
 Next, continue with the remaining Equipment groups, including recovery
 and protection Equipment, and verify any occurrence-specific effects.
 
+### Systematic checkpoint 57 — Recovery and damage protection Equipment
+
+Reviewed seven exact catalog identities: Baggage, Cube, Cube 2.0,
+Escape System, GizmoKit, MediKit and SymbioMate. Accepted eleven
+applicability decisions covering nine distinct canonical pairs without
+adding duplicate comparisons.
+
+Baggage retains the distinction between declared Reload and automatic
+States Phase recovery. Cube 2.0 extends conditional recovery rerolls
+with Sepsitor-specific protection. Reviewed GizmoKit and MediKit
+ranged Burst and target-PH parameters do not change Roll ownership or
+normal target eligibility; preserve Remote Presence, Technorganic,
+Tech-Recovery and scenario qualifications and unresolved recovery
+source questions. Escape System retains its profile-specific threshold
+and alternate-profile outcome, distinct from Wound recovery or Explode.
+SymbioMate retains obligatory single-Order protection, including the
+different applicability of ARM/BTS replacement and Immunity (Enhanced)
+against Comms Attacks.
+
+Report: `local/research/catalog-comparisons/systematic-57-final.json`
+(summary lines 57976–57990): 33 applicable and 294 pending applicability
+decisions; nineteen of 316 catalog entries reviewed. Overall, 509 of
+1,699 items reviewed. All 283 accepted and twelve rejected pairs,
+completed semantic/supporting reviews and four publication hashes remain
+unchanged. No stale, missing or orphan decisions.
+
+Next, review the remaining Equipment groups, including terrain and cover,
+deception, mobility and electronic protection. Check unmapped or
+family-only variant coverage explicitly before completing those items.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2201,6 +2201,75 @@
         "fingerprint": "581cbaf9652030fcbf96f3641a3c9c02bfb83072285946eeecdc6bfc53a764d5",
         "reason": "Verified exact carried Repeater mapping and automatic activity, disabled by Isolation or Null State. The comparison retains shared Hacking Area, enemy-use and Firewall rules while distinguishing the separate destructible deployed Token."
       }
+    },
+    "catalog:equipment:baggage": {
+      "semantic:equipment:baggage|semantic:skill:reload": {
+        "status": "applicable",
+        "fingerprint": "be71f9533eb79cc4fd758fdab4ddb4c13ec984027fd1db270671c90fdc8f80b2",
+        "reason": "Verified exact Baggage Army link and definition: eligible non-Null allies in ZoC can use Reload, with separate automatic States Phase recovery. The comparison preserves the one-recipient-per-Order and Non-Reloadable restrictions."
+      }
+    },
+    "catalog:equipment:cube": {
+      "semantic:equipment:cube|semantic:equipment:cube-2": {
+        "status": "applicable",
+        "fingerprint": "6fcd5034b9fed507198bbab061a55e80c862db9ed8aff7d520e9545ad753e02d",
+        "reason": "Verified exact Cube Army link and conditional Command Token reroll permission. Cube 2.0 adds distinct Sepsitor protection, not a second or universal recovery reroll."
+      }
+    },
+    "catalog:equipment:cube-2": {
+      "semantic:equipment:cube|semantic:equipment:cube-2": {
+        "status": "applicable",
+        "fingerprint": "2ac1338a4e40f7a60167ab7c49cdb675468a5a5b879289bc90a2e8328f7f29bc",
+        "reason": "Verified exact Cube 2.0 Army link and shared conditional recovery rerolls plus the specific +2 Saving Roll MOD against Sepsitor and Sepsitor Plus."
+      }
+    },
+    "catalog:equipment:escape-system": {
+      "semantic:equipment:escape-system|semantic:skill:explode": {
+        "status": "applicable",
+        "fingerprint": "5c3461b65aa45d3774d8941d8f735b326ed3916894e92866a3f4bbef4cd74988",
+        "reason": "Verified exact Escape System mapping to the Transmutation (Escape System-X) mechanic. The threshold is profile-specific; the Eclipse template and alternate profile outcome differ from Explode's damaging template and Dead State outcome."
+      },
+      "semantic:equipment:escape-system|semantic:skill:no-wound-incapacitation": {
+        "status": "applicable",
+        "fingerprint": "4c7893b5c63856bfa460e7bedbb2316c29074f6ba10f61445b2d5bb37977e7ee",
+        "reason": "Verified exact Escape System definition and profile-dependent threshold. The established comparison distinguishes alternate-profile replacement retaining Wounds from No Wound Incapacitation, without treating either as ordinary Wound recovery."
+      }
+    },
+    "catalog:equipment:gizmokit": {
+      "semantic:equipment:gizmokit|semantic:equipment:medikit": {
+        "status": "applicable",
+        "fingerprint": "f2b60b594b11e75484b20a80af1b53c5827c7c4e81ce644013b307d058902b3e",
+        "reason": "Verified exact GizmoKit mapping, ranged/contact delivery and target PH recovery. The reviewed +1B occurrence parameter and target PH replacements (9–14) alter delivery or Roll value, not the normal STR eligibility or failure distinction. Preserve Technorganic and Remote Presence exceptions."
+      },
+      "semantic:equipment:gizmokit|semantic:skill:engineer": {
+        "status": "applicable",
+        "fingerprint": "0cb61b9f509126210bf3f5cc13d1bd2a1c93a147b2c020029551871eb5e0673f",
+        "reason": "Verified exact GizmoKit mapping; reviewed ranged Burst and target-PH parameters retain target Roll ownership and distinct reach. The comparison preserves Remote Presence and Tech-Recovery qualifications and does not resolve REA-038, SRC-034 or SRC-029."
+      }
+    },
+    "catalog:equipment:medikit": {
+      "semantic:equipment:gizmokit|semantic:equipment:medikit": {
+        "status": "applicable",
+        "fingerprint": "947d8f05239c4d2c7ea29e55b487ec46ab4b7363364693fcae38f5817b4cc9bb",
+        "reason": "Verified exact MediKit mapping and normal Unconscious VITA recovery. Reviewed +1B and target PH replacements (12–17) do not change the normal target eligibility or failure distinction; keep Technorganic and scenario exceptions."
+      },
+      "semantic:equipment:medikit|semantic:skill:doctor": {
+        "status": "applicable",
+        "fingerprint": "16d5b53f26b9ccaa1be190f6c1511ae15edcbed24555c3f0a4ee24fc2ce41087",
+        "reason": "Verified exact MediKit mapping and reviewed ranged Burst and target PH replacements. The distinction from Doctor remains Roll ownership, reach and any-success recovery rather than a fixed PH value; preserve REA-038 and SRC-029."
+      }
+    },
+    "catalog:equipment:symbiomate": {
+      "semantic:equipment:symbiomate|semantic:skill:immunity": {
+        "status": "applicable",
+        "fingerprint": "9521963c59fe02f05311dfe0a1c2d08c92829d0e3acf5d959e96ac451bae1252",
+        "reason": "Verified exact SymbioMate mapping and obligatory single-Order ARM/BTS 9 replacement. The comparison is specifically with Immunity (Enhanced), retaining the Comms Attack exception and end-of-Order expenditure."
+      },
+      "semantic:equipment:symbiomate|semantic:weapon:symbiobomb": {
+        "status": "applicable",
+        "fingerprint": "9446ae839676425a5148e45e1eac0c627b6d17ed5c3d43ab5e815c73de59c43f",
+        "reason": "Verified exact SymbioMate mapping and obligatory Saving Roll-triggered protection. The existing assignable-resource comparison distinguishes the optional SymbioBomb Pheroware declaration from the single-use defensive effect."
+      }
     }
   },
   "itemReviews": {
@@ -2263,6 +2332,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "6ec10f337d5e65e91fab032a3a80b4604c15d055fbffe78b8071f125c35de72c",
       "reason": "Verified the exact carried Repeater identity, activity conditions and shared enemy-use restrictions. The canonical Deployable Repeater comparison applies without equating carrier and independent Token."
+    },
+    "catalog:equipment:baggage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b8d20ff82d269a449d4562bd0a1cad12b675a49c60d2e56053a0390a10e22cd6",
+      "reason": "Verified exact catalog identity and Baggage recovery eligibility, including separate automatic States Phase recovery and the per-Order Reload limitation. Existing comparison applies."
+    },
+    "catalog:equipment:cube": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1b28438c933d38c521e1f262c06d6ad3ec7a9fdfe9581aef5cd1b118ce2abfcb",
+      "reason": "Verified exact Cube identity and conditional Command Token rerolls. The Cube 2.0 comparison applies without implying unconditional or stacked rerolls."
+    },
+    "catalog:equipment:cube-2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c54ea3062489e78beb87d08ad26f28a78a80e3f04da02f533e771c3130b469ce",
+      "reason": "Verified exact Cube 2.0 identity, shared conditional Cube rerolls and additional Sepsitor-specific Saving Roll protection. Existing comparison applies."
+    },
+    "catalog:equipment:escape-system": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b8fb51feeb76582f6c59268609a3211aa6f15b1509c02e5adf99d11be7122518",
+      "reason": "Verified exact Escape System identity, profile-specific Wound threshold and alternate-profile replacement with Eclipse template. Both existing comparisons apply; preserve the distinction from Wound recovery and damaging templates."
+    },
+    "catalog:equipment:gizmokit": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab544aeab84aa59a465b6383408286ac921f97be672353428830a16b29be2d7c",
+      "reason": "Verified exact GizmoKit identity and reviewed Burst and target-PH parameters. Both canonical comparisons apply with STR, Remote Presence and Tech-Recovery qualifications; retain existing unresolved recovery source questions."
+    },
+    "catalog:equipment:medikit": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "564d62d7fb533ee864d3603617d2bc7b8f16687d2d96685e4804d39cae9b727a",
+      "reason": "Verified exact MediKit identity and reviewed Burst and target-PH parameters. Both canonical comparisons apply with normal VITA eligibility and any-success recovery; preserve scenario and Technorganic exceptions and existing unresolved recovery source questions."
+    },
+    "catalog:equipment:symbiomate": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ae13bc176c24db076670cbae01c58b3ecf36a85bf32e8f18b8b6d53df0332fa0",
+      "reason": "Verified exact SymbioMate identity and obligatory single-use protection. Both existing comparisons apply; Immunity (Enhanced) and ARM/BTS replacement have different Comms Attack applicability."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",
