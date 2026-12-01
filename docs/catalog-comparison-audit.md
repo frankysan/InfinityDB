@@ -2224,6 +2224,35 @@ No stale, missing or orphan decisions.
 
 Next, review incapacitation and death-related Skills as a coherent group.
 
+### Systematic checkpoint 67 — Incapacitation and death-related Skills
+
+Reviewed Dogged, No Wound Incapacitation, Remote Presence, Shasvastii,
+Explode and Exrah. Accepted twelve applicability decisions covering seven
+existing canonical pairs against previously reconciled source evidence
+and current curated definitions.
+
+Dogged and No Wound Incapacitation retain their immediate activation
+requirements and distinct duration, healing and death consequences.
+Remote Presence retains its STR-only second Unconscious level and repair
+behavior; combined Dogged/NWI use requires entry into either level.
+Shasvastii retains in-game scenario and Retreat Victory Point counting,
+not continued activity or end-of-game scoring. Qualifying Shock bypass
+and cancellation rules remain distinct from ordinary Wounds.
+Explode retains its end-of-Order Attack timing, direct-death and
+Dogged/NWI exceptions, and allied-safety cancellation of the Attack only.
+Exrah retains its direct transition to Dead without another Wound.
+Escape System remains a threshold-based profile transition, not healing.
+
+Report: `local/research/catalog-comparisons/systematic-67-final.json`
+(summary lines 58984–58998): 181 applicable and 148 pending applicability
+decisions; 58 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 579 of 1,699 items reviewed, including 89 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review command, Order economy and leadership-related Skills.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

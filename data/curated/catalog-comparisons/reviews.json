@@ -2686,6 +2686,78 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:dogged": {
+      "semantic:skill:dogged|semantic:skill:no-wound-incapacitation": {
+        "status": "applicable",
+        "fingerprint": "d3d662d8dfa571b3a8958f347cf00ed39ca7d9989743a5ce4fc528cb4a709e59",
+        "reason": "Verified exact catalog mapping. Both optionally activate immediately upon entering Unconscious; Dogged lasts the current Player Turn and prohibits healing, while NWI remains healable without turn-end death. Retain further-Wound death and qualifying Shock bypass."
+      },
+      "semantic:skill:dogged|semantic:skill:remote-presence": {
+        "status": "applicable",
+        "fingerprint": "0e04bfac05e5a0dbad122e2b50948d40876c5d35d88ff1c36f1f7144a9d3255b",
+        "reason": "Verified exact catalog mapping. Temporary activity with inevitable death differs from two repairable Unconscious levels for Remote Presence STR Troopers. Combined use allows activation on entering either level, not merely while already Unconscious."
+      },
+      "semantic:skill:dogged|semantic:skill:shasvastii": {
+        "status": "applicable",
+        "fingerprint": "b290847be751a956069cda46fb10ba60ea99cab031c5561a1fd819921b5aba11",
+        "reason": "Verified exact catalog mapping. Dogged temporarily ignores Unconscious effects and Null Label but ends in death; Shasvastii preserves applicable in-game Victory Point counting without granting activity. Retain turn-end and healing restrictions."
+      }
+    },
+    "catalog:skills:explode": {
+      "semantic:equipment:escape-system|semantic:skill:explode": {
+        "status": "applicable",
+        "fingerprint": "84589c352924f276ee3669af62cbe0e9b7479fdcb534aacc345b181714bfc8e2",
+        "reason": "Verified exact catalog mapping. Unconscious entry triggers an end-of-Order Shock Direct Template Attack followed by Dead State, distinct from Escape System's Wound threshold, alternate profile and Eclipse placement. Retain direct-death, Dogged/NWI and allied-safety exceptions."
+      },
+      "semantic:skill:explode|semantic:skill:exrah": {
+        "status": "applicable",
+        "fingerprint": "98c2a491a17f9f9a6ac10451f791078eedd4e5fc61925f1a5335c6fb60997db0",
+        "reason": "Verified exact catalog mapping. Both normally replace recoverable incapacitation with death; Explode resolves its PS 7 ARM Shock Attack before Guts Rolls, then removes user. Direct Dead entry or Dogged/NWI prevents activation; allied Model or Marker cancels only the Attack."
+      }
+    },
+    "catalog:skills:exrah": {
+      "semantic:skill:explode|semantic:skill:exrah": {
+        "status": "applicable",
+        "fingerprint": "edbc8905d431bbb08b8e03e910951cccf61eb7a3057d87734ebecfe8a73be03a",
+        "reason": "Verified exact catalog mapping. Obligatory direct transition from Unconscious to Dead without another Wound, preventing recovery and remaining active in Null State, differs from Explode's Attack timing and exceptions. No combined-effect ruling inferred."
+      }
+    },
+    "catalog:skills:no-wound-incapacitation": {
+      "semantic:equipment:escape-system|semantic:skill:no-wound-incapacitation": {
+        "status": "applicable",
+        "fingerprint": "568de701254591a96208b01d6b76d27cf7604ee79be2abe84343cd2467ef3ba8",
+        "reason": "Verified exact catalog mapping. NWI retains healable activity after Unconscious entry and dies on further Wound or failed healing; Escape System instead changes profile at its listed threshold and carries Wounds over, without granting NWI or healing."
+      },
+      "semantic:skill:dogged|semantic:skill:no-wound-incapacitation": {
+        "status": "applicable",
+        "fingerprint": "a0d8729f08372015990f51b1af87613c814831adae1c4fbcfb39f8c7c262dfd7",
+        "reason": "Verified exact catalog mapping. Immediate optional activation on Unconscious entry, no turn-end limit, healing and Doctor/Engineer self-use exceptions distinguish NWI from Dogged. Further Wound or failed healing causes Dead; retain qualifying Shock bypass."
+      },
+      "semantic:skill:no-wound-incapacitation|semantic:skill:remote-presence": {
+        "status": "applicable",
+        "fingerprint": "3b9d9deedc840a91dc32ee7e5e03d8c7a609be561f84294a9bfa1291d154e1e6",
+        "reason": "Verified exact catalog mapping. Continued activity and recovery differ from Remote Presence's STR-only second Unconscious level and repair behavior. Combined use activates NWI on entering either level, not merely while already Unconscious."
+      }
+    },
+    "catalog:skills:remote-presence": {
+      "semantic:skill:dogged|semantic:skill:remote-presence": {
+        "status": "applicable",
+        "fingerprint": "2c65b81bdcd1b71ba2ceecdadd0105de7bc61590b6fd6153e166c7395595078a",
+        "reason": "Verified exact catalog mapping. Obligatory STR two-level Unconscious mechanic with one successful Engineer/GizmoKit Roll recovering from either level is not continued activity. Dogged may activate on entering either level and then prevents healing."
+      },
+      "semantic:skill:no-wound-incapacitation|semantic:skill:remote-presence": {
+        "status": "applicable",
+        "fingerprint": "2d58ff9dd64e5c8e5d037418a6f02db57ed8d471b68fb362760ddf496400b086",
+        "reason": "Verified exact catalog mapping. Retain STR requirement, Null State activity, recovery from either level with one repair Roll and explicitly permitted Command Token rerolls. Combined NWI activation requires entering a level; no general continued activity from Remote Presence alone."
+      }
+    },
+    "catalog:skills:shasvastii": {
+      "semantic:skill:dogged|semantic:skill:shasvastii": {
+        "status": "applicable",
+        "fingerprint": "4e32af3ed8ddcab28f2ac96ecf128e68e8ed4a8df61c7a80bd2b402f3dad1380",
+        "reason": "Verified exact catalog mapping. Obligatory immediate Embryo activation on Unconscious entry preserves Retreat and applicable scenario Victory Point counting during play, not final scoring or operational activity. Qualifying Shock can bypass or cancel the Embryo form."
+      }
+    },
     "catalog:skills:doctor": {
       "semantic:equipment:medikit|semantic:skill:doctor": {
         "status": "applicable",
@@ -3325,6 +3397,36 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:dogged": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "58850d4975ab0af2dfc2694cd41a4e9a57c96fd3e2732d698f43974968f83b44",
+      "reason": "Verified exact catalog identity. All three comparisons apply; retain immediate optional activation, current Player Turn duration, healing prohibition, further-Wound death, qualifying Shock bypass and Remote Presence entry into either Unconscious level."
+    },
+    "catalog:skills:explode": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ef5cad916ee0faed66d59b59268f5f715714002a2789f90c243287683c4a8591",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain Unconscious entry, end-of-Order Shock Direct Template Attack before Guts Rolls, subsequent Dead State, direct-death and Dogged/NWI exceptions, and allied-safety cancellation of the Attack only."
+    },
+    "catalog:skills:exrah": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d56218d73c9c12b69c78f7b81a164e2ffa7f61800f4703648bf52028eaee6f70",
+      "reason": "Verified exact catalog identity. The Explode comparison applies; preserve direct transition to Dead without another Wound, Null State activity and lack of recovery. No combined-effect ruling inferred."
+    },
+    "catalog:skills:no-wound-incapacitation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad8ed930eb8d82a17d44e52568fea0f677a86181a410b925a9177ff8ec32259d",
+      "reason": "Verified exact catalog identity. All three comparisons apply; retain immediate optional activation, continued healable activity, Doctor/Engineer self-use, further-Wound or failed-healing death, qualifying Shock bypass and activation on entering either Remote Presence Unconscious level."
+    },
+    "catalog:skills:remote-presence": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8762a82f7c4e76b5a7a0ee87b1741f5de647d33c06aaecf856fbb3b6d997269d",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain STR-only second Unconscious level, Null State activity, one successful Engineer or GizmoKit repair Roll from either level and explicitly permitted rerolls. Dogged/NWI require entry into a level."
+    },
+    "catalog:skills:shasvastii": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7df3cd48f0f72b2b2fd750eafcea74c2cbbf4a3a3ed4aa00974c441784c87782",
+      "reason": "Verified exact catalog identity. The Dogged comparison applies; retain obligatory immediate Embryo activation, in-game Retreat and applicable scenario Victory Point counting, end-of-game exclusion and normal Unconscious restrictions, including qualifying Shock cancellation."
     },
     "catalog:skills:doctor": {
       "status": "reviewed-with-comparisons",
