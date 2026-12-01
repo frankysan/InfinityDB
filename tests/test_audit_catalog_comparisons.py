@@ -118,6 +118,111 @@ def test_accepted_comparison_requires_description_and_evidence():
         ledger(rows, policy)
 
 
+@pytest.fixture
+def normalized_preparation(monkeypatch, tmp_path):
+    from tools.testing import prepare_source_audit as preparation
+
+    generation = "a" * 64
+    archive_digest = "b" * 64
+    metadata_digest = "c" * 64
+    record = {"manifest": {"source": {
+        "archiveName": "army.zip", "archiveSha256": archive_digest,
+        "metadataName": "metadata.json", "metadataSha256": metadata_digest,
+    }}}
+    monkeypatch.setattr(preparation, "validate_set_provenance",
+                        lambda *_: {"armyExportPairSha256": generation})
+    monkeypatch.setattr(preparation.Database, "validate", lambda _: None)
+    monkeypatch.setattr(preparation, "_metadata",
+                        lambda _: {preparation.BUILD_PROVENANCE_KEY: record})
+    monkeypatch.setattr(preparation, "validate_build_record", lambda value, _: value)
+    monkeypatch.setattr(preparation, "verify_pinned_army_build_source", lambda *_: None)
+    monkeypatch.setattr(preparation, "file_sha256", lambda _: archive_digest)
+    monkeypatch.setattr(preparation, "discover_metadata", lambda *_, **__: {
+        "sourceFile": "metadata.json", "sourceSha256": metadata_digest,
+    })
+
+    def build(args, provenance):
+        assert provenance is record
+        assert args.no_verify is False
+        (args.output_dir / "normalized.json").write_bytes(b"verified source")
+        return 0
+
+    monkeypatch.setattr(preparation, "_build_army", build)
+    monkeypatch.setattr(preparation, "verified_normalized_generation",
+                        lambda *_: generation)
+    return preparation, tmp_path / "local/research/normalized.json", generation
+
+
+def test_normalized_preparation_reuses_recorded_generation(normalized_preparation, tmp_path):
+    preparation, output, generation = normalized_preparation
+    assert preparation.prepare_normalized(output, tmp_path) == generation
+    assert output.read_bytes() == b"verified source"
+    with pytest.raises(ValueError, match="already exists"):
+        preparation.prepare_normalized(output, tmp_path)
+    assert output.read_bytes() == b"verified source"
+
+
+@pytest.mark.parametrize("failure", ["archive", "metadata", "generation"])
+def test_normalized_preparation_rejects_mismatch(
+    normalized_preparation, tmp_path, monkeypatch, failure,
+):
+    preparation, output, _ = normalized_preparation
+    if failure == "archive":
+        monkeypatch.setattr(preparation, "file_sha256", lambda _: "d" * 64)
+    elif failure == "metadata":
+        monkeypatch.setattr(preparation, "discover_metadata", lambda *_, **__: None)
+    else:
+        monkeypatch.setattr(preparation, "verified_normalized_generation", lambda *_: "d" * 64)
+    with pytest.raises(ValueError, match="published"):
+        preparation.prepare_normalized(output, tmp_path)
+    assert not output.exists()
+
+
+def test_accepted_comparison_supports_pinned_archive_members():
+    rows, policy = fixture()
+    pair = ledger(rows, policy)["candidates"][0]
+    policy["pairReviews"]["a|b"] = {
+        "fingerprint": pair["fingerprint"], "status": "accepted", "reason": "reviewed",
+        "description": "Comparison based on structured records.",
+        "evidence": [
+            {"sourceId": "army", "archiveSha256": "a" * 64,
+             "member": "101-panoceania.json", "jsonPointers": ["/units/0", "/filters/type"],
+             "section": "Profiles"},
+            {"sourceId": "pdf", "filePages": [8], "section": "Rules"},
+        ],
+    }
+    assert ledger(rows, policy)["candidateCounts"] == {"accepted": 1}
+
+
+@pytest.mark.parametrize("changes", [
+    {"archiveSha256": ""},
+    {"archiveSha256": "G" * 64},
+    {"member": "../metadata.json"},
+    {"member": "/metadata.json"},
+    {"member": "C:\\metadata.json"},
+    {"member": "metadata.txt"},
+    {"jsonPointers": []},
+    {"jsonPointers": ["units/0"]},
+    {"jsonPointers": ["/units/~2"]},
+    {"jsonPointers": [0]},
+    {"filePages": [1]},
+])
+def test_invalid_archive_locator_is_rejected(changes):
+    rows, policy = fixture()
+    pair = ledger(rows, policy)["candidates"][0]
+    policy["pairReviews"]["a|b"] = {
+        "fingerprint": pair["fingerprint"], "status": "accepted", "reason": "reviewed",
+        "description": "Comparison",
+        "evidence": [{
+            "sourceId": "army", "archiveSha256": "a" * 64,
+            "member": "metadata.json", "jsonPointers": ["/factions/0"],
+            "section": "Factions", **changes,
+        }],
+    }
+    with pytest.raises(ValueError, match="Invalid comparison source locator"):
+        ledger(rows, policy)
+
+
 def applicability_fixture():
     rows = [
         entry("semantic:skill:a", "skills", "A", {"fact": 1}, layer="semantic"),

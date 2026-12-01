@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sqlite3
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -309,7 +310,33 @@ def validate_pair_review(review: dict[str, Any]) -> None:
             or not citation["sourceId"].strip()
             or not isinstance(citation.get("section"), str)
             or not citation["section"].strip()
-            or not isinstance(citation.get("filePages"), list)
+        ):
+            raise ValueError("Invalid comparison source locator")
+        archive_fields = {"archiveSha256", "member", "jsonPointers"}
+        if archive_fields & citation.keys():
+            sha = citation.get("archiveSha256")
+            member = citation.get("member")
+            pointers = citation.get("jsonPointers")
+            if (
+                "filePages" in citation
+                or not isinstance(sha, str)
+                or re.fullmatch(r"[0-9a-f]{64}", sha) is None
+                or not isinstance(member, str)
+                or not member.endswith(".json")
+                or any(char in member for char in "\\:")
+                or any(part in {"", ".", ".."} for part in member.split("/"))
+                or not isinstance(pointers, list)
+                or not pointers
+                or any(
+                    not isinstance(pointer, str)
+                    or not pointer.startswith("/")
+                    or re.search(r"~(?![01])", pointer) is not None
+                    for pointer in pointers
+                )
+            ):
+                raise ValueError("Invalid comparison source locator")
+        elif (
+            not isinstance(citation.get("filePages"), list)
             or not citation["filePages"]
             or any(type(page) is not int or page < 1 for page in citation["filePages"])
         ):

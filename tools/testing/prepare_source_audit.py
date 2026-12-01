@@ -11,7 +11,17 @@ import tempfile
 from contextlib import closing
 from pathlib import Path
 
-from infinity_db.build_provenance import build_record, build_set_id, validate_set_provenance
+from infinity_army_data.cli import discover_metadata
+from infinity_db.army_snapshot_source import verify_pinned_army_build_source
+from infinity_db.build_provenance import (
+    BUILD_PROVENANCE_KEY,
+    _metadata,
+    build_record,
+    build_set_id,
+    file_sha256,
+    validate_build_record,
+    validate_set_provenance,
+)
 from infinity_db.cli import _build_army, _export
 from infinity_db.database import Database
 from infinity_db.database.normalized_source import verified_normalized_generation
@@ -116,8 +126,60 @@ def prepare(root: Path = ROOT) -> str:
     return generation
 
 
+def prepare_normalized(output: Path, root: Path = ROOT) -> str:
+    """Reconstruct only research input and verify the full published export identity."""
+    root = root.resolve()
+    if output.exists() or output.is_symlink():
+        raise ValueError(f"Audit report output: already exists: {output}")
+    release = root / "data/generated"
+    published = release / "army.db"
+    provenance = validate_set_provenance(published, release / "rules_n5.db")
+    Database(published).validate()
+    record = validate_build_record(_metadata(published)[BUILD_PROVENANCE_KEY], "army")
+    identity = record["manifest"]["source"]
+    source = root / "local/data/raw/army" / identity["archiveName"]
+    snapshot_manifest = root / "local/data/manifests/snapshots" / f"{source.stem}.json"
+    verify_pinned_army_build_source(source, snapshot_manifest)
+    if file_sha256(source) != identity["archiveSha256"]:
+        raise ValueError("Army archive differs from the published build source")
+    metadata = discover_metadata(source, None, required=True)
+    if metadata is None or (metadata["sourceFile"], metadata["sourceSha256"]) != (
+        identity["metadataName"], identity["metadataSha256"],
+    ):
+        raise ValueError("Army metadata differs from the published build source")
+
+    # The research ledger and other unrelated checkout inputs can change without
+    # changing normalized Army rows. Reuse the recorded provenance, but never
+    # accept the reconstructed bytes unless the complete export fingerprint agrees.
+    work = root / "local/work/build"
+    work.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="normalized-audit-", dir=work) as directory:
+        stage = Path(directory)
+        args = argparse.Namespace(
+            source=source, output_dir=stage, metadata=None, no_verify=False,
+            compact=True, require_metadata_for_build=True,
+        )
+        if _build_army(args, record) != 0:
+            raise ValueError("Army source build failed")
+        normalized = stage / "normalized.json"
+        generation = verified_normalized_generation(published, normalized)
+        if generation != provenance.get("armyExportPairSha256"):
+            raise ValueError("Normalized source does not match the published Army generation")
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with normalized.open("rb") as source_file, output.open("xb") as destination:
+            shutil.copyfileobj(source_file, destination)
+    return generation
+
+
 def main() -> int:
-    argparse.ArgumentParser(description=__doc__).parse_args()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--normalized-output", type=Path,
+                        help="Write only a generation-matched normalized research document")
+    args = parser.parse_args()
+    if args.normalized_output is not None:
+        generation = prepare_normalized(args.normalized_output)
+        print(f"Matched normalized Army source ready: {generation}")
+        return 0
     generation = prepare()
     print(f"Matched source-audit archive ready: {generation}")
     return 0

@@ -3073,6 +3073,45 @@ Next: implement structured evidence locators and establish a
 generation-matched read-only Army research path before roster and
 Fireteam comparison batches.
 
+### Systematic checkpoint 94 — Structured evidence and matched Army source
+
+Accepted pair evidence now supports either the existing PDF page
+locator or a structured JSON archive locator. For structured evidence,
+record `sourceId`, `section`, `archiveSha256`, `member` and a nonempty
+`jsonPointers` array (RFC 6901 record/field paths). Use the exact
+archive digest, relative JSON member and inspected record locations.
+The ledger validates locator structure; the research review must
+resolve the pointers against the verified archive. PDF evidence
+remains unchanged, and a pair may cite both source types.
+
+The five additional retained normalized documents failed the generation
+check. The existing full preparation command also rejected changed
+checkout inputs. Its strict full source-audit gate remains unchanged.
+The new research-only mode reconstructs the recorded Army archive
+with its recorded build provenance and requires the complete normalized
+export fingerprint to match before creating a new output file.
+It does not replace the runtime publication or existing audit artifacts.
+
+```powershell
+python -m tools.testing.prepare_source_audit --normalized-output local/research/catalog-comparisons/systematic-94-normalized.json
+python -m tools.data.audit_army_faction_semantics data/generated/army.db --normalized local/research/catalog-comparisons/systematic-94-normalized.json --output local/research/catalog-comparisons/systematic-94-army-identities.json
+```
+
+Verified export generation:
+`50db83a7bb5389e17ed2534251eba2587aded4f2bdd1c09f11401bf5622c7dda`.
+Normalization: 73 checks passed, 49/49 mercenary matches, 116 source
+warnings matching the accepted baseline. The Army/faction audit
+confirmed 58 source lists, 57 canonical application Army identities,
+46 reinforcement-parent associations, 4,146 roster occurrences and
+no source name/slug mismatches. Contracted Back-Up source ID 998 maps
+to canonical ID 999; both source lists remain represented.
+
+Report: `local/research/catalog-comparisons/systematic-94-final.json`.
+Coverage remains 809/1,699, with 394 accepted and twelve rejected
+pairs and 329 applicable endpoints. No review statuses changed.
+Next, use the verified identity report and pinned source archive
+for Army roster and Fireteam comparison batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
