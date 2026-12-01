@@ -2226,9 +2226,190 @@
         "catalog:weapons:breaker-pistol",
         "catalog:weapons:viral-pistol"
       ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-da-cc-weapon",
+        "catalog:weapons:da-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-da-cc-weapon",
+        "catalog:weapons:ap-exp-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-cc-weapon",
+        "catalog:weapons:ap-shock-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-shock-cc-weapon",
+        "catalog:weapons:shock-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-t2-cc-weapon",
+        "catalog:weapons:t2-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:ap-cc-weapon",
+        "catalog:weapons:ap-t2-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:monofilament-cc-weapon",
+        "catalog:weapons:vorpal-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-profile",
+      "endpoints": [
+        "catalog:weapons:da-cc-weapon",
+        "catalog:weapons:trench-hammer"
+      ]
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:ap-cc-weapon": {
+      "semantic:weapon:ap-cc-weapon|semantic:weapon:ap-exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "6fc3356025d7191f906279ef9cc0fcd58b6398f1fc8388a066499b806f387bf0",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 and ARM/2; AP one roll versus AP+EXP three and Anti-materiel."
+      },
+      "semantic:weapon:ap-cc-weapon|semantic:weapon:cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "5805ec89180e28fad9668acdc0f2e242644b30027e81b2337abc71e18389b55e",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 and one roll; AP against halved ARM versus Normal against full ARM."
+      }
+    },
+    "catalog:weapons:ap-exp-cc-weapon": {
+      "semantic:weapon:ap-cc-weapon|semantic:weapon:ap-exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "5a2e117b2f2efa8b2e3580e3ccf20b7a913f15b5d2467207cacdfc2f82dc8203",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 and ARM/2; AP one roll versus AP+EXP three and Anti-materiel."
+      },
+      "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:d-charges": {
+        "status": "applicable",
+        "fingerprint": "2d139bb3bc1fa741fd761ae8481ebab81fb43a7291f70a9624bd3e99e641e702",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both AP+EXP B1 ARM/2 three rolls and Anti-materiel; PS 8 versus PS 6. D-Charges CC Improvised and shared Disposable (3), Demolition separate."
+      },
+      "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "6526dc4381e1f3e9512665b22a67c0e4509f8fcbc5fe9ae0ea9c91b62778fe0f",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 EXP component, three rolls and Anti-materiel; AP+EXP ARM/2 versus EXP ARM."
+      }
+    },
+    "catalog:weapons:cc-weapon": {
+      "semantic:weapon:ap-cc-weapon|semantic:weapon:cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "c24d554eb05c8b258b103396c6c7837153b5da5a92d9aedde050462d245a6cc1",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 and one roll; AP against halved ARM versus Normal against full ARM."
+      },
+      "semantic:weapon:cc-weapon|semantic:weapon:da-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "66d0893152b5c0565189c00be227b0e151422ca1e26c5680771e81a1cd33569d",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM; Normal one roll versus DA two and Anti-materiel."
+      },
+      "semantic:weapon:cc-weapon|semantic:weapon:e-m-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "992edbb2cfaf7febbc726dded00bbe0e6ed53406e282fce36349f1c7dcfacff0",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1; Normal ARM one roll versus N+E/M BTS/2 two rolls, damage and disruption."
+      },
+      "semantic:weapon:cc-weapon|semantic:weapon:shock-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "985299f46ddc22fa4c9a1c74683e62dda8be99e6da8b7feb2544c4fb19a61a02",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM one roll; Normal versus Shock with its applicable additional effects."
+      }
+    },
+    "catalog:weapons:d-charges": {
+      "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:d-charges": {
+        "status": "applicable",
+        "fingerprint": "b21bdf032af5062177fb26985002b29f66a3436ff999edec369cd056db68375b",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both AP+EXP B1 ARM/2 three rolls and Anti-materiel; PS 8 versus PS 6. D-Charges CC Improvised and shared Disposable (3), Demolition separate."
+      }
+    },
+    "catalog:weapons:da-cc-weapon": {
+      "semantic:weapon:cc-weapon|semantic:weapon:da-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "6262f5c965ad0a16ee927a6bde658c372e4e80231895beb3590a4ea652194b06",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM; Normal one roll versus DA two and Anti-materiel."
+      },
+      "semantic:weapon:da-cc-weapon|semantic:weapon:exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "811c4af6bed439c80b13afc9ab87cc06b64b303d4db1305673c502da5d698fc9",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM and Anti-materiel; DA two versus EXP three rolls."
+      },
+      "semantic:weapon:da-cc-weapon|semantic:weapon:kobra-pistol-cc": {
+        "status": "applicable",
+        "fingerprint": "1ae45749598cf7efc25d94c58a89f52aa45e0b760c171c0e7dadb7d38ca524a7",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). DA CC PS 8/B1 versus Kobra CC PS 7/B1. Apply only to Kobra CC Mode, not BS; retain DA two-roll correction and Anti-materiel conflict."
+      }
+    },
+    "catalog:weapons:e-m-cc-weapon": {
+      "semantic:weapon:cc-weapon|semantic:weapon:e-m-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "6df0d409cdd2fa33b4b2e3edf033abbffd6420e05235528850f50d725ab2bf9f",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1; Normal ARM one roll versus N+E/M BTS/2 two rolls, damage and disruption."
+      },
+      "semantic:weapon:e-m-cc-weapon|semantic:weapon:para-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "05d242ccf6abfb96608d6c4d2292dde76e78c06f19807b879eefcb108e3caf24",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). N+E/M PS 8/B1 BTS/2 two rolls with wounds and states versus PARA no PS, B1 PH-6 one roll and non-lethal IMM-A."
+      }
+    },
+    "catalog:weapons:exp-cc-weapon": {
+      "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "22395f0da7c9622eed8d8c50320f9e4a287199d24255fd3a8d840bdd3f1b72b0",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 EXP component, three rolls and Anti-materiel; AP+EXP ARM/2 versus EXP ARM."
+      },
+      "semantic:weapon:da-cc-weapon|semantic:weapon:exp-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "175fc02b83f5bed0418c86363216afa0bfd1a85389b3d20eaf49beebb367cb70",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM and Anti-materiel; DA two versus EXP three rolls."
+      }
+    },
+    "catalog:weapons:para-cc-weapon": {
+      "semantic:weapon:e-m-cc-weapon|semantic:weapon:para-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "b1def9ab7e38db837087384e2f8067a5dd6dde41dbf8b1a4d641012c11f51b6f",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). N+E/M PS 8/B1 BTS/2 two rolls with wounds and states versus PARA no PS, B1 PH-6 one roll and non-lethal IMM-A."
+      }
+    },
+    "catalog:weapons:shock-cc-weapon": {
+      "semantic:weapon:cc-weapon|semantic:weapon:shock-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "31772ae6c6228b10e1581e89ac841d35ab080d5911bd7962562c85d1ad0cbdcf",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). Both PS 8/B1 ARM one roll; Normal versus Shock with its applicable additional effects."
+      },
+      "semantic:weapon:shock-cc-weapon|semantic:weapon:viral-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "9afcbf3fe3921c867438cbb5601a45df3e390ccb1988f20cee9eb4e71c6df62d",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). PS 8/B1 Shock ARM one roll versus Viral Normal BTS baseline one roll with VITA-only BioWeapon DA+Shock."
+      }
+    },
+    "catalog:weapons:viral-cc-weapon": {
+      "semantic:weapon:shock-cc-weapon|semantic:weapon:viral-cc-weapon": {
+        "status": "applicable",
+        "fingerprint": "f8e39569e91140ba57c732e426ad31a19b8de489439187a766e8d7c63ac207e8",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN p. 177 (D-Charges pp. 70/186; Kobra pp. 68/182). PS 8/B1 Shock ARM one roll versus Viral Normal BTS baseline one roll with VITA-only BioWeapon DA+Shock."
+      }
+    },
     "catalog:weapons:ap-heavy-pistol": {
       "semantic:weapon:ap-heavy-pistol|semantic:weapon:breaker-pistol": {
         "status": "applicable",
@@ -3718,6 +3899,91 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:ap-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e16e1f54af00a7be423cd783f76efba434a3fefc20f223eda1aafefa8e20c313",
+      "reason": "Verified exact catalog identity and Army metadata source ID 6 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. AP ARM/2 one roll; compare Normal, AP+EXP, AP+Shock and AP+T2."
+    },
+    "catalog:weapons:ap-da-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65c584f7cf5b5ab7672a78ae52a4481a78fb779dea06ee961ae054aecc877048",
+      "reason": "Verified exact catalog identity and Army metadata source ID 78 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. AP+DA ARM/2 two rolls and Anti-materiel; direct DA and AP+EXP comparisons."
+    },
+    "catalog:weapons:ap-exp-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e403daf2b8c244c50af0831138f112413ceea4eba8d29d8dd5f51a5ba6ef758f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 227 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. AP+EXP ARM/2 three rolls and Anti-materiel; distinguish AP, EXP, AP+DA and mode-specific D-Charges."
+    },
+    "catalog:weapons:ap-shock-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "074c4f61497f10c94941f5112d5707ec1b433985973c54c41d84a39b1e14617e",
+      "reason": "Verified exact catalog identity and Army metadata source ID 172 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. AP+Shock ARM/2 one roll; compare AP and Shock independently."
+    },
+    "catalog:weapons:ap-t2-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "adad35b5212ef4815b80db3355301fef58bd8e5e6900743ad10763476020dfe3",
+      "reason": "Verified exact catalog identity and Army metadata source ID 224 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. AP+T2 ARM/2 one roll and Anti-materiel; distinguish hit and additional Critical damage."
+    },
+    "catalog:weapons:cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5e29106fbcad99f00e2ecfb8e0e8b635d0c82cb02c939e4bb0945a78192fdfdf",
+      "reason": "Verified exact catalog identity and Army metadata source ID 5 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. Normal ARM one roll; four mapped comparisons apply."
+    },
+    "catalog:weapons:d-charges": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7b4fc7929003958f9b575326656a16b079ed0516b421665dcd305c9fb8af740",
+      "reason": "Verified exact catalog identity and Army metadata source ID 17 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. PS 6 AP+EXP ARM/2 three rolls; CC Improvised, shared Disposable (3), separate Demolition Mode (no ARO). N5.3 EN pp. 70/186."
+    },
+    "catalog:weapons:da-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3b09473df7b4f034292a38485ab9b6541e0a95b8b70baa177fc40964b9deda0f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 11 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. DA ARM two rolls and Anti-materiel; compare Normal, EXP, Kobra CC Mode, AP+DA and Trench-Hammer. Kobra CC discrepancy remains scoped."
+    },
+    "catalog:weapons:e-m-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "00f160def203a136ae52c31468afb3295ebb7a2f1d9e552055a3724bb45ee4a1",
+      "reason": "Verified exact catalog identity and Army metadata source ID 7 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. N+E/M BTS/2 two rolls, wounds and applicable disabling States; distinguish Normal and PARA."
+    },
+    "catalog:weapons:exp-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "96560dd20a69ecd5cc34c92128e1bf46932c5a58299f4ac6407191df78a7a4d8",
+      "reason": "Verified exact catalog identity and Army metadata source ID 8 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. EXP ARM three rolls and Anti-materiel; distinguish DA and AP+EXP."
+    },
+    "catalog:weapons:monofilament-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "701183796819fb7bb585b024f5fae74e70b7a170251ab8139bac8c1ef93955b7",
+      "reason": "Verified exact catalog identity and Army metadata source ID 9 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. Normal ARM=0 one roll and State: Dead; direct Vorpal CC comparison."
+    },
+    "catalog:weapons:para-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9068c5cbc7466e0c1a2d4a21c38476d284283c4197770d4da2886cd70b8dc71d",
+      "reason": "Verified exact catalog identity and Army metadata source ID 71 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. No PS; PH-6 one roll and Non-lethal IMM-A; distinguish E/M."
+    },
+    "catalog:weapons:shock-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6711e01f365130dda83f1adddb41a2708c90b465e452e432b84341a5bd839bde",
+      "reason": "Verified exact catalog identity and Army metadata source ID 10 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. Shock ARM one roll; Normal and Viral comparisons plus direct AP+Shock comparison."
+    },
+    "catalog:weapons:t2-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c1a5704504141acf31adb95ffa5fd36cc09e4185648fb59ad2d673614168a896",
+      "reason": "Verified exact catalog identity and Army metadata source ID 153 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. T2 ARM one roll and Anti-materiel; direct AP+T2 comparison and Critical distinction."
+    },
+    "catalog:weapons:trench-hammer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "24b32b80d24a322ef7a19385291fc52a281e2ba72ddc458e69f56f2004a9cafc",
+      "reason": "Verified exact catalog identity and Army metadata source ID 177 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. PS 6 DA ARM two rolls and Anti-materiel; separate PH-based BS and CC modes. Army BS range is incomplete relative to PDF pp. 68/177."
+    },
+    "catalog:weapons:viral-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7ef302a145dff052072cf1e5a743382557228a91c96c69d30d4452c5eb8989d8",
+      "reason": "Verified exact catalog identity and Army metadata source ID 13 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. Normal BTS one-roll baseline and VITA-only BioWeapon DA+Shock; Shock comparison applies."
+    },
+    "catalog:weapons:vorpal-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7359c60bdeb7d7f3f2d86e3d6f5b42e84a96af355bf966dd0c6333266a13ddf4",
+      "reason": "Verified exact catalog identity and Army metadata source ID 149 (2026-11-25 archive), N5.3 EN p. 177 and ES p. 184. Normal ARM=0 one roll and State: Dead; separate PH-based BS and CC modes. Preserve BS range discrepancy."
+    },
     "catalog:weapons:ap-heavy-pistol": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "41bacc22ac03b962edd8edbd9d66da57afc9d8174b996137b93d28635fe19f24",
@@ -7020,6 +7286,210 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:ap-cc-weapon|catalog:weapons:ap-shock-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "2a8d24a8fd9da5f21df343cc869eb1a1df850660e64ca5cf0eaa6c11aec263a1",
+      "reason": "Isolate the additional Shock effect on the AP profile.",
+      "description": "Both have PS 8, Burst 1 and one Saving Roll against halved ARM. AP + Shock adds the applicable Shock effects to the AP effect, including the direct Dead State consequence for a VITA 1 target failing its Saving Roll, subject to exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-cc-weapon|catalog:weapons:ap-t2-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "11145a59c55d6453b2257f9849315346e1a12a7695564e5a4b68f73fc73c2ada",
+      "reason": "Compare ordinary AP damage with the T2 combined effect.",
+      "description": "Both have PS 8, Burst 1 and one Saving Roll against halved ARM. AP + T2 inflicts two Wounds per failed hit Saving Roll instead of one and has Anti-materiel; its additional Critical Saving Roll inflicts only one Wound if failed.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-da-cc-weapon|catalog:weapons:ap-exp-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "a7d26f019a320e244e4ccf7d841e26043415a5ca7c7f070a36697492502b337e",
+      "reason": "Compare the number of Saving Rolls at equal PS, Burst and protection.",
+      "description": "Both have PS 8, Burst 1, use halved ARM and have Anti-materiel and CC. AP + DA requires two Saving Rolls per hit; AP + EXP requires three. A Critical adds one Saving Roll with halved ARM, not another full set.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-da-cc-weapon|catalog:weapons:da-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "577a7950c4fe8c61c3022e9b84b9aeafe32d062552ff9e0ece866b43122e6dce",
+      "reason": "Isolate the AP effect on the DA profile.",
+      "description": "Both have PS 8, Burst 1, two Saving Rolls per hit and Anti-materiel. AP + DA halves ARM (rounding up), whereas DA uses full ARM. The combined profile adds AP to the DA effects rather than adding another Saving Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-shock-cc-weapon|catalog:weapons:shock-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "d0479a6d0608e5e9504ee1ab4aa08b82ab2177b35b6975c2cb13701e0cfc260d",
+      "reason": "Isolate armour penetration on the Shock profile.",
+      "description": "Both have PS 8, Burst 1 and one Saving Roll per hit, applying the same Shock effects where applicable. AP + Shock halves ARM (rounding up); Shock uses full ARM.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-t2-cc-weapon|catalog:weapons:t2-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "c522f14ca95da29ca82f6a08e544b5330a31ef9ba3ef03e1a2c686893054cb59",
+      "reason": "Isolate armour penetration on the T2 profile.",
+      "description": "Both have PS 8, Burst 1, one Saving Roll per hit and Anti-materiel. AP + T2 halves ARM, whereas T2 uses full ARM. Each failed hit Saving Roll inflicts two Wounds; a failed additional Critical Saving Roll inflicts only one.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            67,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:da-cc-weapon|catalog:weapons:trench-hammer": {
+      "status": "accepted",
+      "fingerprint": "ab7bdc17e3730116e89d5049e83ae4f8f5e6ff32d8c0eee04afbaac60d7add1e",
+      "reason": "Compare DA CC profiles and distinguish mixed-weapon modes.",
+      "description": "DA CC Weapon has PS 8 and Trench-Hammer has PS 6. Both CC profiles have Burst 1, DA, two ARM Saving Rolls and Anti-materiel. Trench-Hammer separately has a PH-based BS Mode with Range MODs; do not transfer the CC Trait or attack Attribute to BS Mode. Army metadata supplies only the close BS range band, unlike the PDF mixed-weapon chart.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            68,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:monofilament-cc-weapon|catalog:weapons:vorpal-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "2612434d38a91c3eba719d431bc476edc764526a5a31ff7cd08a1541d3cc5898",
+      "reason": "Compare the matching CC effects and separate the mixed BS mode.",
+      "description": "Both CC profiles have PS 8, Burst 1, Normal Ammunition, one Saving Roll with ARM set to zero, and State: Dead. Vorpal additionally offers a PH-based BS Mode with Range MODs and the same printed Saving Roll and State effects. Do not combine modes. Army metadata lists only the close BS range band, while the bilingual PDFs print additional bands; retain the unresolved range discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            68,
+            177
+          ],
+          "section": "CC Weapons chart; applicable Ammunition and weapon rules"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:breaker-pistol|catalog:weapons:viral-pistol": {
       "status": "accepted",
       "fingerprint": "62cdf650a088d5d1974a9001e28eddf641680b3733ca88865447822b45a212a3",

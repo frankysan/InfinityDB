@@ -2639,6 +2639,41 @@ all four publication hashes unchanged.
 Next, review the mapped CC Weapon families and their source variants,
 then continue with coherent ranged and deployable Weapon families.
 
+### Systematic checkpoint 80 — CC Weapon catalog applicability
+
+Completed seventeen CC-related Weapon catalog entries, including
+D-Charges and Trench-Hammer. Verified Army metadata in
+`local/data/raw/army/JSON 20261125-162328.zip` and N5.3 EN p. 177 /
+ES p. 184, with the D-Charges and mixed-weapon rule pages.
+Recorded twenty-one applicable endpoint decisions across eleven
+existing semantic comparisons and eight new direct comparisons.
+
+AP+DA, AP+Shock and AP+T2 comparisons isolate the combined effects
+rather than creating separate attacks. DA and EXP determine the
+number of hit Saving Rolls; T2 distinguishes hit damage from the
+additional Critical Saving Roll. PARA, E/M and BioWeapon retain
+their separate damage, defense and State effects.
+
+Monofilament and Vorpal have equivalent printed CC profiles.
+Trench-Hammer and DA CC Weapon differ in PS and the former has
+a separate PH-based BS Mode. Both mixed weapons have additional
+BS range bands in the PDFs that are absent from Army metadata;
+preserve the discrepancies without changing profiles.
+D-Charges retain their shared Disposable (3) and CC Improvised
+restrictions. The existing DA/Kobra CC semantic comparison
+applies to DA CC Weapon, not automatically to the Kobra family
+catalog entry; its mode-specific source conflict remains open.
+
+Report: `local/research/catalog-comparisons/systematic-80-final.json`
+(summary lines 61139–61153): 314 accepted and twelve rejected pairs;
+266 applicable and 63 pending applicability decisions. Overall
+677/1,699 items reviewed, including 187/316 catalog entries
+(28/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the deployable Weapon families, including mines
+and related Perimeter devices, then continue with ranged families.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
