@@ -2149,6 +2149,20 @@
         "catalog:skills:scenario-activate-antenna",
         "catalog:skills:scenario-use-inhibitor-antenna"
       ]
+    },
+    {
+      "facet": "scenario-objective-transport",
+      "endpoints": [
+        "catalog:skills:casevac",
+        "catalog:skills:civevac"
+      ]
+    },
+    {
+      "facet": "scenario-objective-extraction",
+      "endpoints": [
+        "catalog:skills:scenario-activate-extraction-console",
+        "catalog:skills:scenario-extract-identified-trooper"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3531,6 +3545,26 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:casevac": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1f2f37a25ae5069b00b8f28d860498cd03dc5b906ca22f01c2afaaec8659fa02",
+      "reason": "Verified both season definitions and direct CivEvac comparison. Retain allied casualty eligibility, Model/reveal, PH with Baggage exception, no-Roll activation, carrier MOV, single ARO, normally one carried Trooper and State-specific cancellation. ITS17 EN calls this a Short Movement Skill, ES a Basic Short Skill; ITS18 calls it a Short Skill in both languages. The State activation text restates PH without the Skill's Baggage exception, and ITS18 EN retains Short Movement Skill terminology for cancellation where ES uses Basic Short Skill."
+    },
+    "catalog:skills:civevac": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bc2010b8a3bf5166732f910c103273d1377d6c2177a222039d250f79429c7e78",
+      "reason": "Verified both season definitions and direct Casevac comparison. Retain WIP+3 or WIP without the +3 MOD for Hostile Civilian, carrier exclusions, two-Civilian limit and cancellation. EN separates enemy Model contact and existing Token exclusions; ES joins them in one clause. ITS17 EN Short Movement Skill versus ES Basic Short Skill; ITS18 both Basic Short Skill. Extraction requires a separate mission action."
+    },
+    "catalog:skills:scenario-activate-extraction-console": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e66f06cddc82c971670044ab42363b64b6dd4eaf8314909f6a262eb5f85078b5",
+      "reason": "Verified both Evacuation definitions and direct Last Launch extraction comparison. Retain Specialist contact, existing CivEvac of Civilian or enemy HVT, Normal WIP and one-model removal. Preserve EN first Game Round versus ES first Game Turn and explicit ES opposing Console reactivation; CivEvac itself is a prerequisite, not an alternative extraction procedure."
+    },
+    "catalog:skills:scenario-extract-identified-trooper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b0a8173019258da7a4ad796bc8a4f8acf30f71db7171bb2ac5cad7dff14d9ef7",
+      "reason": "Verified both Last Launch definitions and direct Evacuation extraction comparison. Retain ID Token and contact, no Roll, Coordinated Order exclusion, removal of Peripherals within the Tower, continued Victory Points and Loss of Lieutenant. Both seasons EN plural versus ES singular removed Trooper cost leaves Peripheral scoring unresolved."
+    },
     "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "78b7e82c9351bfa2af8ba41f72ec481fbbccf8675d402d98dea4fe4fa153f487",
@@ -6920,6 +6954,99 @@
             100
           ],
           "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:casevac|catalog:skills:civevac": {
+      "status": "accepted",
+      "fingerprint": "2ac859e10ddc0d1b976f08a69966776e3e07ebe4f43cbdcf37824a5dbfdc067f",
+      "reason": "Distinguish two season-scoped transport procedures with different targets, activation and cancellation.",
+      "description": "Casevac carries an allied Stunned, Immobilized or Unconscious Trooper without a Roll; the carrier must meet the PH requirement unless Baggage waives it. Normally one casualty is carried, moves using the carrier's MOV, and cannot act independently; recovery of the casualty or specified carrier actions/states cancel transport. CivEvac instead establishes control of up to two eligible Civilians with WIP+3 (WIP without the +3 MOD for Hostile Civilians), with separate carrier eligibility and cancellation conditions. Both use Silhouette contact and reveal a declaring Marker. CivEvac cancellation leaves the Civilian on the table; it is not extraction.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            22,
+            23,
+            25,
+            26
+          ],
+          "section": "CivEvac; Casevac Common Skill and State"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            23,
+            24,
+            26,
+            27
+          ],
+          "section": "CivEvac; Casevac Common Skill and State"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "section": "CivEvac; Casevac Common Skill and State"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "section": "CivEvac; Casevac Common Skill and State"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-activate-extraction-console|catalog:skills:scenario-extract-identified-trooper": {
+      "status": "accepted",
+      "fingerprint": "9d07508f1deeeee2f5e7c2fa7c7d038bb297785306d2c711a5f02d9959c6d22b",
+      "reason": "Compare removal from the table at mission-specific extraction points, not permanent activation ownership.",
+      "description": "In Evacuation, a Specialist in Silhouette contact with an Extraction Console and CivEvacing a Civilian or enemy HVT needs a Normal WIP Roll to remove one such model. EN prohibits first-Game-Round use, ES specifies first Game Turn and expressly allows reactivation after opposing activation. Last Launch instead lets an ID-bearing Trooper in contact with the ID Checker extract itself without a Roll, except in a Coordinated Order; its Peripherals inside the Tower are also removed. Extracted Troopers retain Victory Points, and extracting the Lieutenant triggers Loss of Lieutenant in the Tactical Phase. EN counts removed Troopers' costs toward Extracted Army Points, whereas ES uses the singular Trooper cost in both seasons; Peripheral scoring remains unresolved.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            90,
+            119
+          ],
+          "section": "Evacuation — Activate Extraction Console; Last Launch — Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            90,
+            120
+          ],
+          "section": "Evacuation — Activate Extraction Console; Last Launch — Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            56,
+            57,
+            66
+          ],
+          "section": "Evacuation — Activate Extraction Console; Last Launch — Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            52,
+            79
+          ],
+          "section": "Evacuation — Activate Extraction Console; Last Launch — Extract Identified Trooper"
         }
       ],
       "reviewedOn": "2026-12-01"

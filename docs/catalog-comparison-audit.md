@@ -2457,6 +2457,42 @@ Next, review the scoped evacuation and transport actions, including
 CasEvac, CivEvac and Activate Extraction Console, then the remaining
 ID, Beacon relocation, medical and season-specific Skills.
 
+### Systematic checkpoint 75 — Evacuation and transport actions
+
+Reconciled the season-scoped Casevac and CivEvac Common Skills and
+the Evacuation and Last Launch extraction actions using the pinned
+ITS18 September hotfix and ITS17 V0.2 English and Spanish PDFs.
+Accepted two direct catalog comparisons and completed four item reviews.
+
+Casevac transports an eligible allied casualty without a Roll, subject
+to the PH requirement and Baggage exception. Normally one casualty is
+carried; State effects govern movement, AROs and cancellation. CivEvac
+controls up to two eligible Civilians with WIP+3 (without the +3 MOD
+for Hostile Civilians); cancellation leaves the Civilian on the table.
+Retain the bilingual target-contact/Token wording and Skill type
+differences, the ITS18 English Casevac cancellation terminology and
+the State activation text's omission of the Skill's Baggage exception.
+
+Activate Extraction Console removes one CivEvaced Civilian or enemy
+HVT on successful Specialist Normal WIP. CivEvac is a prerequisite,
+not an alternative extraction action. Retain the first Game Round
+versus first Game Turn wording and the explicit Spanish opposing
+Console reactivation clause. Extract Identified Trooper removes an
+ID-bearing Trooper without a Roll, including its Peripherals inside
+the Tower, with separate points and Loss of Lieutenant effects.
+The EN plural versus ES singular removed Trooper cost discrepancy
+persists in both seasons; Peripheral scoring remains unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-75-validated.json`
+(summary lines 60086–60100): 297 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+639/1,699 items reviewed, including 149/316 catalog entries
+(118/128 Skills). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the remaining Last Launch ID acquisition/transfer actions
+and related objective relocation, then medical and season-specific Skills.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
