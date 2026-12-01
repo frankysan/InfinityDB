@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:a9eb75a98eea735757bc49a810d562cffd505dbe6d5ab6042f5500bab4b019df",
+        "search:c8ab048cd3fd66be6fe9bb58f010807547285019a43ef5110dcc2f36d2b733ef"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:890e55261bc5ac1d4bcff1041cfd83628814d568c0a20ea0380bc654cd19ca95",
+        "search:992b7a3b7b9ae54042ff4d4859da6a6d55714cbe9ebac0715e412f9f519d120f"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:0e757151496a961e18c7a4d0f9e392699dd42c41f4d068e20db2d48761129842",
+        "search:e7695cc05f3c1a78e53325a1d88a2466415c2124c0043e3159bd2beb01d90888"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:a8deaf7fdb255562f0b30a0d82bb4cc153e7d795d83a17d7d268436add87031b",
+        "search:c8ab048cd3fd66be6fe9bb58f010807547285019a43ef5110dcc2f36d2b733ef"
+      ]
+    },
+    {
       "facet": "troop-type-rules",
       "endpoints": [
         "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960",
@@ -4854,6 +4882,46 @@
     }
   },
   "itemReviews": {
+    "search:0e757151496a961e18c7a4d0f9e392699dd42c41f4d068e20db2d48761129842": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "271871d8e1a0e928a8aa573655ad14b363ca76276f9c267425c5fefe0bac2fd2",
+      "reason": "Verified exact application Army ID 102 against generation-matched Army identity audit and 2026-11-25 archive: 31 standard source roster occurrences, 48 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Varuna's distinct roster; retain discontinued source flag separately from application availability."
+    },
+    "search:890e55261bc5ac1d4bcff1041cfd83628814d568c0a20ea0380bc654cd19ca95": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "28f1c7af406ce44e44e057820a215f228c2081c5f8bf1267b8b9e0679b43b4ce",
+      "reason": "Verified exact application Army ID 106 against generation-matched Army identity audit and 2026-11-25 archive: 40 standard source roster occurrences, 44 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Military Orders, including shared Hospitaller identity but different surrounding roster."
+    },
+    "search:992b7a3b7b9ae54042ff4d4859da6a6d55714cbe9ebac0715e412f9f519d120f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42a7ba31e1631be51f9aefea1e0b8fad83a51a523a148b3ed38f2d12092bca07",
+      "reason": "Verified exact application Army ID 103 against generation-matched Army identity audit and 2026-11-25 archive: 38 standard source roster occurrences, 49 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Winter Force; distinct knight and support roster."
+    },
+    "search:a8deaf7fdb255562f0b30a0d82bb4cc153e7d795d83a17d7d268436add87031b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "16976b33f710728b27a3d860508545c57ea389456b1f71d8d13f1ccae204fde1",
+      "reason": "Verified exact application Army ID 107 against generation-matched Army identity audit and 2026-11-25 archive: 42 standard source roster occurrences, 46 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Neoterra, with specific different standard roster entries and shared Squalos."
+    },
+    "search:a9eb75a98eea735757bc49a810d562cffd505dbe6d5ab6042f5500bab4b019df": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "28da91853de17b8e497c6adf59b7439c4e88220973c153325903b4c8c56c03e3",
+      "reason": "Verified exact application Army ID 101 against generation-matched Army identity audit and 2026-11-25 archive: 55 standard source roster occurrences, 49 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Neoterra; main roster is not the union of all sectorials and no Core is allowed by its chart."
+    },
+    "search:b608279cb915061bbe1c27b202a6fa4ae20c8af321c2614747f6402fb368c7a7": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f06d361aba08d023d9972587a7c7bb1b036e1aa2b91693abfbbe98281d08fe45",
+      "reason": "Verified exact application Army ID 199 against generation-matched Army identity audit and 2026-11-25 archive: 13 standard source roster occurrences, 0 optional mercenary occurrences (source role markers, not numeric ID offsets). All seven PanOceanian ordinary list members reference reinforcement ID 199; this pool is not an alternative standalone ordinary Army. No standalone roster comparison established; leave reinforcement chart and cross-pool comparison research separately scoped."
+    },
+    "search:c8ab048cd3fd66be6fe9bb58f010807547285019a43ef5110dcc2f36d2b733ef": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d929679b92b45a0dcd54b5305a7b9959afab84506f951c1d1f469d8656ba1ff1",
+      "reason": "Verified exact application Army ID 104 against generation-matched Army identity audit and 2026-11-25 archive: 38 standard source roster occurrences, 47 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare main PanOceania and Kestrel; preserve army-local roster and Fireteam differences."
+    },
+    "search:e7695cc05f3c1a78e53325a1d88a2466415c2124c0043e3159bd2beb01d90888": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "acd1ecf92c87654b0aed45f4a7fb3e9990b93f446bf42845f11ff53d5f8256be",
+      "reason": "Verified exact application Army ID 105 against generation-matched Army identity audit and 2026-11-25 archive: 29 standard source roster occurrences, 49 optional mercenary occurrences (source role markers, not numeric ID offsets). Compare Acontecimento; retain discontinued source flag separately from application availability."
+    },
     "search:3ff00008a73a28c8c9074c916ba623268502535a108bc45217332dbc29ccdd9c": {
       "status": "reviewed-no-comparison",
       "fingerprint": "9db812b8ba024f8a5c5473de81ed56a0e60b50d3e2f4b1873b689d41989c5836",
@@ -8901,6 +8969,155 @@
     }
   },
   "pairReviews": {
+    "search:0e757151496a961e18c7a4d0f9e392699dd42c41f4d068e20db2d48761129842|search:e7695cc05f3c1a78e53325a1d88a2466415c2124c0043e3159bd2beb01d90888": {
+      "status": "accepted",
+      "fingerprint": "291d50aacfa0b010ec8fde2c29b2e477f29a0354afa54b3da98c30e63b622527",
+      "reason": "Verified pinned Army snapshot and canonical Army scopes. Compare standard roster choices and relevant chart differences, excluding optional mercenary variants; do not infer tactical rankings or shared loadout eligibility.",
+      "description": "Acontecimento includes its Regulars, Bagh-Mari, Tikbalangs and Dragões, while Varuna includes Kamau, Helot Militia, Croc Men and Cutters. Both are distinct PanOceanian sectorial rosters with the same Code: Capital reinforcement source. Neither is simply a renamed version of the other; use their own availability and Fireteam charts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units",
+            "/units/2",
+            "/units/6",
+            "/units/7",
+            "/units/28",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units",
+            "/units/6",
+            "/units/9",
+            "/units/11",
+            "/units/15",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:890e55261bc5ac1d4bcff1041cfd83628814d568c0a20ea0380bc654cd19ca95|search:992b7a3b7b9ae54042ff4d4859da6a6d55714cbe9ebac0715e412f9f519d120f": {
+      "status": "accepted",
+      "fingerprint": "9cbb8f1bcde56539bf0652d161408fec9a0559dfbd94720f16f5bedf93aac920",
+      "reason": "Verified pinned Army snapshot and canonical Army scopes. Compare standard roster choices and relevant chart differences, excluding optional mercenary variants; do not infer tactical rankings or shared loadout eligibility.",
+      "description": "Military Orders offers Coadjutor Crosiers, Knights of Santiago, Holy Sepulchre and Teutonic Knights. Svalarheima's Winter Force instead includes Fusiliers, Nisses, Karhu, Vargar and Jotums. Knights Hospitaller occur in both. The shared knight identity does not make their roster options or Fireteam eligibility interchangeable.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units",
+            "/units/2",
+            "/units/12",
+            "/units/17",
+            "/units/20",
+            "/units/30"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/9",
+            "/units/16",
+            "/units/31",
+            "/units/34",
+            "/units/35"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:a8deaf7fdb255562f0b30a0d82bb4cc153e7d795d83a17d7d268436add87031b|search:c8ab048cd3fd66be6fe9bb58f010807547285019a43ef5110dcc2f36d2b733ef": {
+      "status": "accepted",
+      "fingerprint": "98b696f589bb889c2018e8010d7e3aa62f19d8278498f7dd3be593f489d959c9",
+      "reason": "Verified pinned Army snapshot and canonical Army scopes. Compare standard roster choices and relevant chart differences, excluding optional mercenary variants; do not infer tactical rankings or shared loadout eligibility.",
+      "description": "Kestrel Colonial Force offers Fennec Fusiliers, Scarecrows, Blink Team and Black A.I.R.; Neoterra offers Neoterra Bolts, Auxilia, Aquila Guard and Swiss Guard. Both include Squalos Mk-II. Compare the actual loadouts and army-specific availability rather than treating these technologically equipped PanOceanian sectorials as equivalent.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units",
+            "/units/2",
+            "/units/5",
+            "/units/10",
+            "/units/11",
+            "/units/32"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/1",
+            "/units/12",
+            "/units/20",
+            "/units/37"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:a9eb75a98eea735757bc49a810d562cffd505dbe6d5ab6042f5500bab4b019df|search:c8ab048cd3fd66be6fe9bb58f010807547285019a43ef5110dcc2f36d2b733ef": {
+      "status": "accepted",
+      "fingerprint": "323973bdcd0ac525992232eda9d8cfa2c46d206498700efbc45077112b3b6ffd",
+      "reason": "Verified pinned Army snapshot and canonical Army scopes. Compare standard roster choices and relevant chart differences, excluding optional mercenary variants; do not infer tactical rankings or shared loadout eligibility.",
+      "description": "PanOceania's main list draws from several formations, including Neoterra Bolts, Aquila Guard and Swiss Guard, but the Neoterran Capitaline Army is not merely a strict subset: its standard roster also includes Auxilia and Clausewitz Uhlans, absent from the main list. The main chart allows no Core, whereas Neoterra has a Core allowance. Check the army-specific roster and Fireteam conditions.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/29",
+            "/units/37",
+            "/fireteamChart/spec"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/12",
+            "/units/20",
+            "/units/21",
+            "/units/37",
+            "/fireteamChart/spec"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960|search:795ca6bff6211d9bd5f8dc6286ce5076d22d4176ca83ed8af98d84acec04df6b": {
       "status": "accepted",
       "fingerprint": "985b5e19ab01508ad91bf3dcd98a3a96d27726e82839e56d3b7d43d133247f93",

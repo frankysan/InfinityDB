@@ -3112,6 +3112,39 @@ pairs and 329 applicable endpoints. No review statuses changed.
 Next, use the verified identity report and pinned source archive
 for Army roster and Fireteam comparison batches.
 
+### Systematic checkpoint 95 — PanOceania Army rosters
+
+Reviewed all eight PanOceanian Army entries against the pinned
+2026-11-25 archive and generation-matched Army identity report.
+Standard/optional mercenary source occurrences respectively:
+PanOceania 55/49, Acontecimento 31/48, Military Orders 38/49,
+Neoterra 38/47, Varuna 29/49, Winter Force 40/44, Kestrel 42/46,
+Code: Capital 13/0. These are source occurrences, not logical-unit
+counts or counts of eligible loadouts.
+
+Accepted four roster comparisons: PanOceania/Neoterra, Military
+Orders/Winter Force, Acontecimento/Varuna and Kestrel/Neoterra.
+Use actual standard roster differences and shared identities,
+not subjective tactical rankings. Neoterra includes Auxilia and
+Clausewitz Uhlans absent from the main list; the main chart has
+no Core allowance. Preserve the discontinued metadata for
+Acontecimento and Varuna separately from application availability.
+Code: Capital (199) is the common reinforcement source, not a
+standalone alternative to an ordinary Army. Reviewed without comparison.
+
+The four accepted pairs cite the exact ZIP digest, JSON members
+and inspected record pointers. Fireteam chart and Unit inventory
+reviews remain separate.
+
+Report: `local/research/catalog-comparisons/systematic-95-final.json`
+(summary lines 64776–64789): 398 accepted and twelve rejected pairs;
+329 applicable endpoints. Overall 817/1,699 items reviewed, including
+11/59 Armies. No stale, missing or orphan decisions; all four
+publication hashes unchanged.
+
+Next: PanOceanian Fireteam charts, using their actual composition
+rows, team limits and reinforcement-specific interpretation.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
