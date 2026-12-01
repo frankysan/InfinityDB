@@ -1239,6 +1239,32 @@ rejected; 257 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review troop types, classifications and their functional distinctions.
 
+### Systematic checkpoint 33 — Troop Types and Trooper Classifications
+
+Reviewed all eight embedded Troop Types and eleven embedded classification
+identities. Added three accepted Troop Type comparisons: HI/LI, HI/VH
+and REM/TAG, based on explicit default Hackable, E/M, movement, leadership
+and Hacking Program restrictions. MI, SK and WB do not require additional
+redundant comparisons of the representative type distinctions.
+
+Evidence: verified English N5.3 and English FAQ v0.1 SHA-256 pins;
+English rulebook file pages 8, 18, 32, 59, 61, 64 and 169, and
+RS-BR-UP-003/004. Classifications identify roles and can matter for
+mission composition; no individual combat mechanics are defined by
+the classification list. Preserve the combined Headquarters/Mechanized
+Army filter identity without treating it as another official classification.
+Peripheral is listed as a Troop Type in the rulebook but is not a ninth
+embedded Army filter identity in this inventory; the separate Peripheral
+rules remain authoritative. Do not infer fixed Attributes, Training,
+Skills, Hackable status or tactical quality from descriptive names.
+
+Report: `local/research/catalog-comparisons/systematic-33-final.json`
+(summary lines 50838–50871): 208 candidates, 196 accepted, twelve
+rejected; 276 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,409 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining profile Attributes and related rules vocabulary.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

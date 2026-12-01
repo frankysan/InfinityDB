@@ -1435,9 +1435,125 @@
         "semantic:trait:bs-weapon-ph",
         "semantic:trait:bs-weapon-wip"
       ]
+    },
+    {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "semantic:troop-type:hi",
+        "semantic:troop-type:li"
+      ]
+    },
+    {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "semantic:troop-type:hi",
+        "semantic:troop-type:vh"
+      ]
+    },
+    {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "semantic:troop-type:rem",
+        "semantic:troop-type:tag"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:classification:character": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fdcbfa9d3a86c2c02ef022e47f5cbb8754f57a685b7cb3c71e3d9ec8a56f29e7",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer a Lieutenant Skill, named-weapon loadout or any automatic special rule from Character alone. No standalone mechanical comparison."
+    },
+    "semantic:classification:elite-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9df80068cfe062ad26dd4f87e2af22d09fc68797e50245dba2b00ab27eafe69f",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer a fixed quality of Attributes, Skills, equipment or cost relative to Veteran or Specially Trained Troopers. No standalone mechanical comparison."
+    },
+    "semantic:classification:garrison-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e47759af2a1020488ef33a61a79fe69493b1a58123c59c4dd16ecf737a45cc9c",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. No universal deployment or movement restriction relative to Line Troops is specified. No standalone mechanical comparison."
+    },
+    "semantic:classification:headquarters-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e2c2885426f44f862a812bcb9ec234f8b9678d8525fc8bd9819651ed09713dcd",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer Lieutenant eligibility, Order contribution or command Skills from the classification. No standalone mechanical comparison."
+    },
+    "semantic:classification:headquarters-troops-mechanized-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "02ea503599f71c90f04f7717b77cd44cfe2787c0a8f6efeb7f3d86df0d3630e8",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Preserve the embedded combined Army filter identity; the rulebook enumerates Headquarters and Mechanized separately. Do not invent a separate official composite classification or assume filter membership in either component. No standalone mechanical comparison."
+    },
+    "semantic:classification:line-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fb0d52093117f7024768f2fe732307e569f058ecea62c5d85c0359b7800228f3",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer Regular Training, low cost or any fixed Order contribution from this role. No standalone mechanical comparison."
+    },
+    "semantic:classification:mechanized-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "087dfecc3aaef145eb16eb20ed1847c178f1ec9435b8fecad2d5db90fb5fc986",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer STR, Hackable, REM, TAG or VH Troop Type from the classification. No standalone mechanical comparison."
+    },
+    "semantic:classification:mercenary-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "929fdefd6ee1a3302de088c36361123b552667ef8ff85f165dde2aac285baab6",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer Irregular Training or cross-Army availability from the classification. No standalone mechanical comparison."
+    },
+    "semantic:classification:spec-trained-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "be1d71b754ebb86d791b64ff0a725d39de36a0f4afd050001fe7bf6d7ebb5d02",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer Specialist Trooper status or particular Skills from the classification. No standalone mechanical comparison."
+    },
+    "semantic:classification:support-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d77585088e2a3040025cca6a6f32742b67b3e1f183d669874e21e90a43a89811",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer Supportware, Specialist Trooper eligibility or any particular support Equipment from the classification. No standalone mechanical comparison."
+    },
+    "semantic:classification:veteran-troops": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fc05a25b90660e80075190bfa34a263d0045fee91764b6632453e337fd734133",
+      "reason": "Reviewed N5.3 English file page 8, the embedded classification identity and RS-BR-UP-004. Classifications identify function and operational features and can matter for mission composition; the source does not define individual combat mechanics for this value. Do not infer possession of the Veteran Special Skill or a universal combat-quality ranking from the classification. No standalone mechanical comparison."
+    },
+    "semantic:troop-type:hi": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5df4389d8d0a2f991cf345b6dc00b1277c99f9601f3ea527128addb16c9ebaeb",
+      "reason": "Reviewed N5.3 English file pages 8, 32, 64 and 169. Compare LI and VH: HI is Hackable by default unless otherwise stated, receives additional IMM-B on failed E/M Saving Rolls, and is not categorically prohibited from Cautious Movement or Prone solely by type. Preserve other eligibility restrictions, actual profile Attributes and applicable exceptions."
+    },
+    "semantic:troop-type:li": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20017acd8096ea37c285402f3cc50a8732243769f7d230dba05be973e64b270c",
+      "reason": "Reviewed N5.3 English file pages 8 and 64. Compare HI. LI is not among the automatically Hackable types or the types receiving additional IMM-B from E/M; Hacker status and other applicable rules remain independent. Do not infer fixed armor, movement or training values."
+    },
+    "semantic:troop-type:mi": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2164239d12f83eb68596597b8707c436f32da9c82fcbc71a31145aa369b1e034",
+      "reason": "Reviewed N5.3 English file pages 8 and 64. MI is a distinct Troop Type, not among the listed default Hackable or additional E/M IMM-B types. No additional standalone comparison beyond the representative HI/LI distinction; do not infer intermediate armor, speed or cost solely from the name."
+    },
+    "semantic:troop-type:rem": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "67e56ab3fa1a6fd7537218b0bc873d16cf6b3b9360bd7b31a8665b07feee6b9a",
+      "reason": "Reviewed N5.3 English file pages 8, 18, 32, 59, 61, 64 and 169. Compare TAG. Normally Hackable, receives additional IMM-B from E/M, cannot declare Cautious Movement or be appointed Lieutenant, and is the specific allied target type of Assisted Fire. Preserve applicable target requirements and exceptions."
+    },
+    "semantic:troop-type:sk": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c153f4d19c6324aff43bb03127a896c4a84af9dad3d1440824f4287b9c6e2e34",
+      "reason": "Reviewed N5.3 English file pages 8 and 64. SK is a Troop Type, not a grant of Camouflage, Infiltration or other deployment Skills. It is not among default Hackable or additional E/M IMM-B types. No useful standalone comparison established by the reviewed rules."
+    },
+    "semantic:troop-type:tag": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5682ab5889cd89dab10614e239947fa1ac66ac1e2a6248285af2b1d77398e632",
+      "reason": "Reviewed N5.3 English file pages 8, 18, 32, 59, 61, 64 and 169. Compare REM. Normally Hackable, receives additional IMM-B from E/M, cannot declare Cautious Movement or enter Prone State, and is the target type of Total Control subject to enemy/Possessed conditions. Preserve actual profile and other requirements."
+    },
+    "semantic:troop-type:vh": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "289d0a5b8fd0909e899196deabcda557bcd1d290a7cca9d28b3de54df7b5320a",
+      "reason": "Reviewed N5.3 English file pages 8, 32, 64 and 169. Compare HI: default Hackable and additional E/M IMM-B are shared, but VH cannot declare Cautious Movement or enter Prone State. Do not infer TAG-specific Total Control eligibility from shared restrictions."
+    },
+    "semantic:troop-type:wb": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d9e515afdc331adfb806b810c769ed604e3e4abf5279857ecc349e7f448cbfdb",
+      "reason": "Reviewed N5.3 English file pages 8 and 64. WB is a distinct Troop Type; do not infer Impetuous, Irregular Training or any CC Skill solely from this category. Not among default Hackable or additional E/M IMM-B types. No additional standalone comparison established by the reviewed rules."
+    },
     "semantic:trait:aro": {
       "status": "reviewed-no-comparison",
       "fingerprint": "4398ddb408f26051c9084d11a58a0c81240ca1425a5f3c850b531cec5895381c",
@@ -6690,6 +6806,64 @@
             175
           ],
           "section": "BS Attack (Guided), BS Weapon (PH) and BS Weapon (WIP)"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:troop-type:hi|semantic:troop-type:li": {
+      "status": "accepted",
+      "fingerprint": "8f17088d609b9f7753e3e5e97f140aea73ab32b5f186c2e0700fd4fb97206af9",
+      "reason": "Compare type-specific Hackable and E/M consequences without deriving profile statistics from the category.",
+      "description": "Heavy Infantry (HI) and Light Infantry (LI) are separate Troop Types. HI is Hackable unless otherwise stated; LI is not automatically Hackable by its Troop Type, although Hackers are Hackable regardless of type. Failed E/M Saving Rolls cause Isolated and additionally Immobilized-B on HI, whereas LI does not receive Immobilized-B from the E/M troop-type rule. Use the actual profile and applicable exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            64
+          ],
+          "section": "Trooper Characteristics and E/M Ammunition"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:troop-type:hi|semantic:troop-type:vh": {
+      "status": "accepted",
+      "fingerprint": "32b514c9afd620365dae2fdac37832f046ad35f1bad13b4824fc0df3fe01653a",
+      "reason": "Compare shared hacking and E/M eligibility with distinct movement restrictions.",
+      "description": "Heavy Infantry (HI) and Vehicles (VH) are normally Hackable, and both are among the types that suffer Immobilized-B in addition to Isolated on a failed E/M Saving Roll. Vehicles cannot declare Cautious Movement or enter Prone State. Heavy Infantry is not prohibited from either solely by its Troop Type; other applicable requirements and restrictions still apply.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            32,
+            64,
+            169
+          ],
+          "section": "Trooper Characteristics, Cautious Movement, E/M and Prone State"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:troop-type:rem|semantic:troop-type:tag": {
+      "status": "accepted",
+      "fingerprint": "8b61ea8bb4332a5455606e4c1f6e87f00946a18942a7934d8da4dbc4ca809cd8",
+      "reason": "Compare types with shared vulnerability but different program and leadership eligibility.",
+      "description": "Remotes (REM) and Tactical Armored Gear (TAG) are normally Hackable, share the additional Immobilized-B consequence of E/M and cannot declare Cautious Movement. Assisted Fire specifically targets allied REMs, while Total Control targets enemy TAGs or TAGs in Possessed State. REMs cannot be appointed Lieutenant; TAGs cannot enter Prone State. Individual profiles and the relevant rule restrictions still govern play.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            18,
+            32,
+            59,
+            61,
+            64,
+            169
+          ],
+          "section": "Trooper Characteristics, Loss of Lieutenant, Cautious Movement, Assisted Fire, Total Control, E/M and Prone State"
         }
       ],
       "reviewedOn": "2026-12-01"
