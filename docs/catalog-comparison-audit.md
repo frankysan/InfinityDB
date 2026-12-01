@@ -2792,6 +2792,36 @@ Next, review the high-Burst ranged families: HMG, Spitfire,
 Red Fury and Submachine Gun, including mapped MULTI and HRMC
 comparisons, before continuing with remaining Weapon groups.
 
+### Systematic checkpoint 85 — High-Burst ranged Weapon families
+
+Completed twelve Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN pp. 179, 183, 185, 187 / ES pp. 183, 192, 194.
+Recorded twelve direct comparisons and six applicable endpoints across
+the three established HRMC, MULTI HMG and MULTI Spitfire comparisons.
+
+Fixed AP profiles match their corresponding MULTI AP modes. Ordinary
+HMG, Spitfire and Submachine Gun use Normal Ammunition; ordinary Red
+Fury uses Shock and matches MULTI Red Fury's Shock Mode. HMG has PS 5,
+Spitfire PS 6, Red Fury and Submachine Gun PS 7. HRMC has PS 5 and
+Burst 5 in AP/Shock modes, compared with Burst 4 for HMG, Spitfire
+and Red Fury; Submachine Gun has Burst 3. MULTI HMG's Burst 1 EXP
+Anti-materiel Mode requires three ARM rolls rather than the two of
+the HRMC, MULTI Spitfire and MULTI Red Fury DA modes. Suppressive
+Fire belongs to AP/Shock modes, not the Anti-materiel modes.
+Red Fury retains its -3 range band through 40 inches rather than
+Spitfire's 32; HRMC's longest band is 0 rather than HMG's -3.
+No source-profile corrections were necessary.
+
+Report: `local/research/catalog-comparisons/systematic-85-final.json`
+(summary lines 63089–63103): 358 accepted and twelve rejected pairs;
+312 applicable and 17 pending applicability decisions. Overall
+741/1,699 items reviewed, including 251/316 catalog entries
+(92/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the remaining direct-template and shotgun families,
+followed by launchers, disposable support and unusual ranged profiles.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,90 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-heavy-machine-gun",
+        "catalog:weapons:heavy-machine-gun"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-heavy-machine-gun",
+        "catalog:weapons:multi-heavy-machine-gun"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-spitfire",
+        "catalog:weapons:spitfire"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-spitfire",
+        "catalog:weapons:multi-spitfire"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-red-fury",
+        "catalog:weapons:red-fury"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-red-fury",
+        "catalog:weapons:multi-red-fury"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:multi-red-fury",
+        "catalog:weapons:red-fury"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:ap-submachine-gun",
+        "catalog:weapons:submachine-gun"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-machine-gun",
+        "catalog:weapons:spitfire"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:red-fury",
+        "catalog:weapons:spitfire"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:multi-red-fury",
+        "catalog:weapons:multi-spitfire"
+      ]
+    },
+    {
+      "facet": "high-burst-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:red-fury",
+        "catalog:weapons:submachine-gun"
+      ]
+    },
+    {
       "facet": "airborne-deployment",
       "endpoints": [
         "semantic:skill:combat-jump",
@@ -2509,6 +2593,42 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:hyper-rapid-magnetic-cannon": {
+      "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-heavy-machine-gun": {
+        "status": "applicable",
+        "fingerprint": "4799f24d44b65235286aadb7fc6f0ef2397a1c546f7dae3b57738f2c97a45ff4",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. PS 5; HRMC B5 AP/Shock and B1 DA versus MULTI HMG B4 AP/Shock and B1 EXP; HRMC longest band 0 rather than -3."
+      },
+      "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-spitfire": {
+        "status": "applicable",
+        "fingerprint": "b7af8c6a0d99daf3f1fefdfc294bb91a7736ad0a142cee71b54845bb3169a135",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. HRMC PS 5/B5 versus MULTI Spitfire PS 6/B4 in AP/Shock, both B1 DA Anti-materiel; distinct ranges."
+      }
+    },
+    "catalog:weapons:multi-heavy-machine-gun": {
+      "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-heavy-machine-gun": {
+        "status": "applicable",
+        "fingerprint": "eaec15edf98c8c46d798ca87b2943ba2ddf77803c0218e9b16756d97ee38d27f",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. PS 5; HRMC B5 AP/Shock and B1 DA versus MULTI HMG B4 AP/Shock and B1 EXP; HRMC longest band 0 rather than -3."
+      },
+      "semantic:weapon:multi-heavy-machine-gun|semantic:weapon:multi-spitfire": {
+        "status": "applicable",
+        "fingerprint": "d0497ad631aff059d35b5824f93f8f5127a929d11cbcdf67325d25a504b82a48",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. Both B4 AP/Shock and B1 Anti-materiel; HMG PS 5 EXP three rolls versus Spitfire PS 6 DA two rolls; distinct ranges."
+      }
+    },
+    "catalog:weapons:multi-spitfire": {
+      "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-spitfire": {
+        "status": "applicable",
+        "fingerprint": "21cdc818b0b3cc0ec9aaf090001bb736c0a4a0b6de6c1e5f3cccc49d3d1e2cf0",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. HRMC PS 5/B5 versus MULTI Spitfire PS 6/B4 in AP/Shock, both B1 DA Anti-materiel; distinct ranges."
+      },
+      "semantic:weapon:multi-heavy-machine-gun|semantic:weapon:multi-spitfire": {
+        "status": "applicable",
+        "fingerprint": "56fce2639439365df8c4caf979d6b296a59831d4f668dcbadf1f21c3d3c950fb",
+        "reason": "Verified exact catalog identity and Army mode profiles against N5.3 EN pp. 179, 185, 187 and ES pp. 183, 192, 194. Both B4 AP/Shock and B1 Anti-materiel; HMG PS 5 EXP three rolls versus Spitfire PS 6 DA two rolls; distinct ranges."
+      }
+    },
     "catalog:weapons:breaker-marksman-rifle": {
       "semantic:weapon:breaker-marksman-rifle|semantic:weapon:multi-marksman-rifle": {
         "status": "applicable",
@@ -4373,6 +4493,66 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:ap-heavy-machine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e194b4aaa0a0f4aee1614404391143bc6cf86ee1ec4bc462b3e4781977941c6",
+      "reason": "Verified exact catalog identity and Army metadata source ID 3 (2026-11-25 archive), N5.3 EN p. 179 and ES p. 183. PS 5/B4 AP ARM/2 one roll, Suppressive Fire; matches MULTI AP, contrasts ordinary Normal."
+    },
+    "catalog:weapons:ap-red-fury": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "06302e9716a853d43f53ac7847f40f417b2fe9b95454f9332596f8653d7c8935",
+      "reason": "Verified exact catalog identity and Army metadata source ID 229 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 192. PS 7/B4 AP ARM/2 one roll, Suppressive Fire; matches MULTI AP, contrasts ordinary Shock."
+    },
+    "catalog:weapons:ap-spitfire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0d7d6ff240eb26744115d4a617202dfc334f8a987a9f3a2b1581cda1575dc5c4",
+      "reason": "Verified exact catalog identity and Army metadata source ID 157 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 6/B4 AP ARM/2 one roll, Suppressive Fire; matches MULTI AP, contrasts ordinary Normal."
+    },
+    "catalog:weapons:ap-submachine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "66b0aee6b2417142dddecd0531480935368fcabcdf44c0fd96208b888bbccf68",
+      "reason": "Verified exact catalog identity and Army metadata source ID 214 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 7/B3 AP ARM/2 one roll, Suppressive Fire; same range as ordinary Normal profile."
+    },
+    "catalog:weapons:heavy-machine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c58c8b050749815d7e64f34c2d6bc5c9f13e7a743da1a018cd4d1ce19650ffb0",
+      "reason": "Verified exact catalog identity and Army metadata source ID 2 (2026-11-25 archive), N5.3 EN p. 179 and ES p. 183. PS 5/B4 Normal ARM one roll, Suppressive Fire; AP variant and Spitfire comparisons distinguish ammunition and range."
+    },
+    "catalog:weapons:hyper-rapid-magnetic-cannon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cb826b23a3b4378e6e7529afceaa78a0fbc627b9c26f7dbd92476e6a4aace753",
+      "reason": "Verified exact catalog identity and Army metadata source ID 15 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 194. PS 5/B5 AP and Shock with Suppressive Fire, B1 DA Anti-materiel; longest range band 0. Both semantic comparisons apply."
+    },
+    "catalog:weapons:multi-heavy-machine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "950d6ef172a6af4b188337100b9e6c3507ff091d86bc7a9a03d83fe9f772f7d2",
+      "reason": "Verified exact catalog identity and Army metadata source ID 4 (2026-11-25 archive), N5.3 EN p. 179 and ES p. 183. PS 5/B4 AP and Shock with Suppressive Fire, B1 EXP Anti-materiel three rolls; direct AP and both semantic comparisons apply."
+    },
+    "catalog:weapons:multi-red-fury": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b3baebe058a1f36836adaea7cb345db0a89272670330523608a9d5bca1c10bab",
+      "reason": "Verified exact catalog identity and Army metadata source ID 210 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 192. PS 7/B4 AP and Shock with Suppressive Fire, B1 DA Anti-materiel; corresponding fixed variants and MULTI Spitfire comparison."
+    },
+    "catalog:weapons:multi-spitfire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d4a775d43621d7a95a6e4ed239351f522749e415c1206b30d4941573ef5e1e25",
+      "reason": "Verified exact catalog identity and Army metadata source ID 217 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. Army name Spitfire MULTI; PS 6/B4 AP and Shock with Suppressive Fire, B1 DA Anti-materiel. Both semantic and direct AP/MULTI Red Fury comparisons apply."
+    },
+    "catalog:weapons:red-fury": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ba0ea853826b115a94466bbb9f97cd915f1603db73f1163a71d27aef88b58d27",
+      "reason": "Verified exact catalog identity and Army metadata source ID 152 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 192. PS 7/B4 Shock ARM one roll, Suppressive Fire; matches MULTI Shock. Compare AP, Spitfire and Submachine Gun."
+    },
+    "catalog:weapons:spitfire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4e1d8ad011f7461c1a6c01944273efe8d50e5a31900a8dd5a4f25478bf220cea",
+      "reason": "Verified exact catalog identity and Army metadata source ID 74 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 6/B4 Normal ARM one roll, Suppressive Fire; AP variant, HMG and Red Fury comparisons."
+    },
+    "catalog:weapons:submachine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9a2f0cc2583725e54e81e3946c8622f2dbec20ca06b8c88042ebeb61a97bb64b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 77 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 7/B3 Normal ARM one roll, Suppressive Fire; AP variant and Red Fury comparisons distinguish ammunition, Burst and range."
+    },
     "catalog:weapons:ap-marksman-rifle": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "87465fdc2e0f9e2559c2c6fe1ea02e328a5d81907e89225a3006c4a8988b02ed",
@@ -8020,6 +8200,287 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:ap-heavy-machine-gun|catalog:weapons:heavy-machine-gun": {
+      "status": "accepted",
+      "fingerprint": "b4d0ed2913b6af9fcdb10bea8adb4c8e08ec62f8037a391790b83ac0be3dbabd",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both share PS 5, Burst 4, range bands and Suppressive Fire. Ordinary HMG uses Normal Ammunition against ARM; AP HMG uses AP against halved ARM, rounded up. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            179
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-heavy-machine-gun|catalog:weapons:multi-heavy-machine-gun": {
+      "status": "accepted",
+      "fingerprint": "ce2392c7ea6e0d8c449f504fe162b2490859fcf83729e1d01a4f52da43142d82",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "AP HMG matches MULTI HMG's AP Mode: PS 5, Burst 4, one halved-ARM Saving Roll, identical range and Suppressive Fire. MULTI additionally offers Burst 4 Shock and Burst 1 EXP Anti-materiel Mode with three ARM rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            179
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-spitfire|catalog:weapons:spitfire": {
+      "status": "accepted",
+      "fingerprint": "682f21d67097d9693f607253ac71529f103620eb40b3455db71f83f30759ad7a",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both share PS 6, Burst 4, range and Suppressive Fire. Spitfire uses Normal Ammunition against ARM; AP Spitfire uses AP against halved ARM, rounded up. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-spitfire|catalog:weapons:multi-spitfire": {
+      "status": "accepted",
+      "fingerprint": "432f716b4d72f07d790059c85fc5565c17af7a6b95e836dd668b01dca1db2c0d",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "AP Spitfire matches MULTI Spitfire's AP Mode: PS 6, Burst 4, one halved-ARM roll, identical range and Suppressive Fire. MULTI adds Burst 4 Shock and Burst 1 DA Anti-materiel Mode with two ARM rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-red-fury|catalog:weapons:red-fury": {
+      "status": "accepted",
+      "fingerprint": "c2aadccb6edee35243652bfcb6726094b0f8fd52ca75028a5938726b800de6e1",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both share PS 7, Burst 4, range and Suppressive Fire. Red Fury uses Shock Ammunition against ARM; AP Red Fury uses AP against halved ARM, rounded up. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-red-fury|catalog:weapons:multi-red-fury": {
+      "status": "accepted",
+      "fingerprint": "570c3c6756148424a3dc8313cf75bed62c1a847b5c59a608bc232c4de2a351f0",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "AP Red Fury matches MULTI Red Fury's AP Mode: PS 7, Burst 4, one halved-ARM roll, identical range and Suppressive Fire. MULTI adds Burst 4 Shock and Burst 1 DA Anti-materiel Mode with two ARM rolls.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:multi-red-fury|catalog:weapons:red-fury": {
+      "status": "accepted",
+      "fingerprint": "dcc13eafc7dc701de166dcba89c7149fbbabbc67ab3e194e316c7470b29d7c94",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Red Fury matches MULTI Red Fury's Shock Mode: PS 7, Burst 4, one ARM roll, identical range and Suppressive Fire. MULTI additionally offers Burst 4 AP and Burst 1 DA Anti-materiel Mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:ap-submachine-gun|catalog:weapons:submachine-gun": {
+      "status": "accepted",
+      "fingerprint": "bac6cb3d14857af314754113b059a59473dd67004efacb9b4a42f59fcbb1832a",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both share PS 7, Burst 3, range and Suppressive Fire. Submachine Gun uses Normal Ammunition against ARM; AP Submachine Gun uses AP against halved ARM, rounded up. Both require one Saving Roll per hit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-machine-gun|catalog:weapons:spitfire": {
+      "status": "accepted",
+      "fingerprint": "ae71e773b6198c85a601fae299f2e535db6a5abebbf6f3d2c67796406197ac43",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both use Normal Ammunition, Burst 4, one ARM roll and Suppressive Fire. HMG has PS 5 and a +3 range band beyond 16 through 32 inches; Spitfire has PS 6 and +3 beyond 8 through 24 inches. HMG has a -3 modifier at close range and at its longest band, whereas Spitfire has 0 and -6 respectively.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            179,
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183,
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:red-fury|catalog:weapons:spitfire": {
+      "status": "accepted",
+      "fingerprint": "7a2e2c9b99fef6da4e08dbf97aedafb26bfbf0a46be0ade63eb6ab9be1cad2fe",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both have Burst 4, one ARM roll, Suppressive Fire and +3 beyond 8 through 24 inches. Red Fury uses Shock at PS 7, Spitfire Normal at PS 6. Red Fury retains -3 through 40 inches rather than 32; both then use -6.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183,
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:multi-red-fury|catalog:weapons:multi-spitfire": {
+      "status": "accepted",
+      "fingerprint": "a7b1258114e640651212d50cabefe57a4639458df0cc682fc1df03d0c27f8686",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both offer Burst 4 AP and Shock modes with Suppressive Fire, and Burst 1 DA Anti-materiel Mode with two ARM rolls. MULTI Red Fury has PS 7 and retains its -3 range band through 40 inches; MULTI Spitfire has PS 6 and retains -3 through 32 inches.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183,
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:red-fury|catalog:weapons:submachine-gun": {
+      "status": "accepted",
+      "fingerprint": "37cf5f579c5ee1be58d73507a9bb109c4b280044dd4d36b332d8d896589b1040",
+      "reason": "Compare exact Army catalog profiles and their ammunition, Burst, PS, range or mode differences.",
+      "description": "Both have PS 7, one ARM roll and Suppressive Fire. Red Fury uses Shock and Burst 4, with +3 beyond 8 through 24 inches; Submachine Gun uses Normal and Burst 3, with +3 through 8 inches and a shorter maximum range.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            183,
+            185
+          ],
+          "section": "Weapon Chart: HMG, Red Fury, Spitfire or Submachine Gun profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:ap-marksman-rifle|catalog:weapons:breaker-marksman-rifle": {
       "status": "accepted",
       "fingerprint": "8e77a8e3b268e2bb1dcde8735aa75bbd739bf6d172807b1d582d974f51ec7ae8",
