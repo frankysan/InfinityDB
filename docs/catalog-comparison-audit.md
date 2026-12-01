@@ -1157,6 +1157,34 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review combined-ammunition, combined-saving-roll and weapon-property
 effects, distinguishing them from weapon Traits and printed profiles.
 
+### Systematic checkpoint 30 — Weapon Properties and combined effects
+
+Reviewed all twelve application-owned Weapon Properties: AP+DA, AP+EXP,
+AP+Shock, AP+T2, Breaker, K1, Monofilament, MULTI, N+E/M, Plasma,
+Silenced and Viral. Added eight accepted comparisons; Silenced has no
+useful standalone property alternative. Retained the canonical origins
+and exact reviewed profile membership in the existing Weapon Property
+configuration, without adding official Ammunition or Trait definitions.
+
+Evidence: verified English and Spanish N5.3 and English FAQ v0.1
+SHA-256 pins; English rulebook file pages 63–67, 95–96, 174–175,
+177, 180–183 and 185–186; Spanish file page 67; existing source
+reconciliation and reviewed property profiles. Distinguish combined
+ammunition effects, combined Saving Attributes, selectable modes,
+defense reduction and conditional BioWeapon effects. Preserve T2's
+Critical exception, Silenced Pistol's specific BTS/2 and Silent (-6),
+Monofilament's Immunity example, and the separate Armed Turret E/Mitter
+roll-count discrepancy. Plasma retains both Saving Attributes under
+Immunity (Enhanced); its Critical adds an ARM roll.
+
+Report: `local/research/catalog-comparisons/systematic-30-final.json`
+(summary lines 50600–50633): 201 candidates, 189 accepted, twelve
+rejected; 235 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,450 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining Weapon Traits governing Saving Rolls, damage,
+State effects and target eligibility.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

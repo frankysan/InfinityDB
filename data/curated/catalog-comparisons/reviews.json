@@ -1351,9 +1351,125 @@
         "semantic:weapon:shock-mine",
         "semantic:weapon:viral-mine"
       ]
+    },
+    {
+      "facet": "combined-ammunition",
+      "endpoints": [
+        "semantic:weapon-property:ap-da",
+        "semantic:weapon-property:ap-exp"
+      ]
+    },
+    {
+      "facet": "combined-ammunition",
+      "endpoints": [
+        "semantic:weapon-property:ap-da",
+        "semantic:weapon-property:ap-shock"
+      ]
+    },
+    {
+      "facet": "combined-ammunition",
+      "endpoints": [
+        "semantic:weapon-property:ap-da",
+        "semantic:weapon-property:ap-t2"
+      ]
+    },
+    {
+      "facet": "ammunition-mode-selection",
+      "endpoints": [
+        "semantic:weapon-property:ap-da",
+        "semantic:weapon-property:multi"
+      ]
+    },
+    {
+      "facet": "saving-roll-composition",
+      "endpoints": [
+        "semantic:weapon-property:n-em",
+        "semantic:weapon-property:plasma"
+      ]
+    },
+    {
+      "facet": "saving-roll-composition",
+      "endpoints": [
+        "semantic:weapon-property:plasma",
+        "semantic:weapon-property:viral"
+      ]
+    },
+    {
+      "facet": "defense-attribute",
+      "endpoints": [
+        "semantic:weapon-property:breaker",
+        "semantic:weapon-property:k1"
+      ]
+    },
+    {
+      "facet": "defense-attribute",
+      "endpoints": [
+        "semantic:weapon-property:k1",
+        "semantic:weapon-property:monofilament"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon-property:ap-da": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "89d0e3ae292ea787a132b86ea980f35b3f2f2b0702ea399f95d2289dbc533d63",
+      "reason": "Reviewed N5.3 English file pages 63–67, 177, 183 and 186 and the exact reviewed Weapon Property membership. Compare AP+EXP, AP+Shock, AP+T2 and MULTI: simultaneous halving and two mandatory hit rolls, one extra on a Critical, versus different damage axes or separate selected modes. Preserve applicable Immunity and the printed profile; do not model AP+DA as independently resolved attacks."
+    },
+    "semantic:weapon-property:ap-exp": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "87e2988719cd78cae94349506ed6a2655a99edfade89f30307bacc816d8d9a08",
+      "reason": "Reviewed N5.3 English file pages 63–65, 67, 95–96, 177 and 186 and exact reviewed property membership. Compare AP+DA. Three mandatory halved-Attribute Saving Rolls, one Wound per failed roll and one extra Critical roll. Preserve applicable Immunity and the selected mode. Do not duplicate every EXP or AP weapon as a new ammunition definition."
+    },
+    "semantic:weapon-property:ap-shock": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c7a4048f52ba8da97f73ba5e2007a6b9402fea7aefb2da906a869fdcffd3b1c2",
+      "reason": "Reviewed N5.3 English file pages 63–65, 67, 177 and 182 and exact reviewed property membership. Compare AP+DA. One hit roll against the weapon's applicable halved Attribute, one extra on a Critical, Shock's conditional VITA 1 direct-to-Dead effect on failure. Silenced Pistol uses BTS/2; other reviewed members use ARM/2. Silent remains a distinct Trait."
+    },
+    "semantic:weapon-property:ap-t2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1f544f0d4d9341f8e3d78522d8116dd420547654dd97e215bbb0f942d1f13636",
+      "reason": "Reviewed N5.3 English file pages 63–64, 67 and 177, Spanish file page 67 and exact reviewed property membership. Compare AP+DA: one hit Saving Roll against halved ARM in the reviewed AP+T2 CC Weapon, two Wounds if failed; extra Critical roll causes one Wound if failed. Preserve T2 source wording discrepancy and identify the dice before rolling."
+    },
+    "semantic:weapon-property:breaker": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a41b058e4ea7f81759b82350a64dfcfafcc85d07c93415d07d0c71885ad1a3c9",
+      "reason": "Reviewed N5.3 English file pages 63, 95, 174 and 180 and exact reviewed property membership. Compare K1. AP Ammunition, BTS/2 and one hit roll; rounded-up halving rather than zeroing ARM. Breaker is a property of the reviewed profiles, not an official separate base Ammunition. Do not infer membership from weapon names alone."
+    },
+    "semantic:weapon-property:k1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "507d2c8ba0410b298efa457412b48a27fdbbd99f53ea16b00ea1b277163e0b12",
+      "reason": "Reviewed N5.3 English file pages 63, 95–96, 174–175, 177, 180 and 183 and exact reviewed property membership. Compare Breaker and Monofilament. Normal Ammunition, ARM=0 and one hit roll; not AP, not inherently State: Dead. Retain the weapon's own Traits and the applicable Immunity scope."
+    },
+    "semantic:weapon-property:monofilament": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6d7f60f3bc8e7b15b38321981db6eb28b8ea24fecfbe86c89eaa3b19efd3f4a0",
+      "reason": "Reviewed N5.3 English file pages 63, 95–96, 174–175, 177 and 181 and exact reviewed property membership. Compare K1. Normal Ammunition, one ARM=0 hit roll and State: Dead on failure; no unconditional death. The printed Immunity (ARM) example removes both ARM=0 and State: Dead, retaining the full ARM Saving Roll. Preserve the shared Mine object discrepancy separately."
+    },
+    "semantic:weapon-property:multi": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "16eb1f173aab011b2a6bc0ac084511af12b0f2f30c345226dede892c10c7b74d",
+      "reason": "Reviewed N5.3 English file pages 67 and 183 and exact reviewed property membership. Compare AP+DA: selectable modes, not simultaneous combination. Preserve each selected mode's Burst, Ammunition, Saving Rolls and Traits; Anti-Materiel mode varies by weapon. Do not synthesize a combined profile or infer membership from name prefixes."
+    },
+    "semantic:weapon-property:n-em": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6422085ee0533dbdb2002f87b8b7ee36695b528c19cbcb14c9652ddc71045538",
+      "reason": "Reviewed N5.3 English file pages 63–64, 67, 96 and 177 and exact reviewed property membership. Compare Plasma: two BTS/2 hit rolls combining Wounds and E/M's conditional States versus distinct ARM and BTS rolls. Critical adds one BTS/2 roll. Do not infer a third ARM roll or inherent Non-Lethal from the combination, or alter the separate Armed Turret E/Mitter printed-roll discrepancy."
+    },
+    "semantic:weapon-property:plasma": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b8be4f13008ea238f3d6f999e3fe88512a04ca12d34c2b92660d6ac7d4d4bf9b",
+      "reason": "Reviewed N5.3 English file pages 63–67, 96, 174, 177, 183 and 185 and exact reviewed property membership. Compare N+E/M and Viral: Normal Ammunition with one ARM and one BTS roll, extra ARM roll on Critical, not Combined Ammunition or target-dependent BioWeapon. The printed Immunity (Enhanced) example preserves both Attributes. Retain mode-specific Impact Template and other Traits."
+    },
+    "semantic:weapon-property:silenced": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d1d652a0dea105abe0d7ca899f1b1bf693e828f05dfed33c5d47ca1d89ccabb0",
+      "reason": "Reviewed N5.3 English file pages 175 and 182 and the single reviewed Silenced Pistol member. Its Silent (-6) Trait penalizes only the qualifying Face to Face Dodge when the attacker is inside the target's ZoC and outside LoF. AP+Shock and BTS/2 are specific to its printed profile; the corresponding property is not an alternative to Silenced. No useful standalone property comparison; retain Silent as the canonical rules origin."
+    },
+    "semantic:weapon-property:viral": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "83bd1640d1bbde54fea08b415d1ceb614caf0af43b24cf97b914682b6cd35d5f",
+      "reason": "Reviewed N5.3 English file pages 63–65, 67, 174, 177, 181–183 and 185 and exact reviewed property membership. Compare Plasma. Printed Normal Ammunition and one BTS Saving Roll; BioWeapon adds DA+Shock only against VITA, with the direct-to-Dead effect restricted to qualifying VITA 1 failures. Against STR use the printed baseline. Preserve the separate reviewed Vulnerability (Viral) name-based example; do not generalize it into ammunition composition."
+    },
     "semantic:ammunition:ap": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1cc703a2a619d673ff675271e38e7b89868d73c73571695ae66f24fd9c0ccbbe",
@@ -6195,6 +6311,170 @@
             181
           ],
           "section": "Normal, DA and Shock Ammunition, Mines, BioWeapon and Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:ap-da|semantic:weapon-property:ap-exp": {
+      "status": "accepted",
+      "fingerprint": "fa8849b906db38f80546fa5c073f616d48f459b018ad7312c22ce494da0caaed",
+      "reason": "Compare simultaneous AP and different mandatory damage roll counts in the reviewed profiles.",
+      "description": "Both combine armor piercing with multiple Saving Rolls. AP+DA requires two Saving Rolls using the applicable halved Attribute, rounded up; AP+EXP requires three. Each failed roll causes one Wound. A Critical adds one roll for the combination, giving three and four rolls respectively, subject to applicable Immunity.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            67,
+            177
+          ],
+          "section": "AP, DA, EXP, Combined Ammunition and CC Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:ap-da|semantic:weapon-property:ap-shock": {
+      "status": "accepted",
+      "fingerprint": "cc2ed2de310345aafcc83c430f075e6ac8959769a5086c4802733ee3f5bcdd9b",
+      "reason": "Distinguish additional roll count from Shock's conditional effect while retaining the applicable defense Attribute.",
+      "description": "Both halve the applicable ARM or BTS Attribute, rounding up. AP+DA requires two Saving Rolls per hit, while AP+Shock requires one and adds Shock's direct-to-Dead effect on a failed Saving Roll against VITA 1 targets. The reviewed Silenced Pistol uses BTS/2 rather than ARM/2; use the selected weapon profile and applicable Immunity.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            67,
+            177,
+            182
+          ],
+          "section": "AP, DA, Shock, Combined Ammunition and Weapon Charts"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:ap-da|semantic:weapon-property:ap-t2": {
+      "status": "accepted",
+      "fingerprint": "0dcd7f436240760c22e6a8ac8c3509a481767483b9e6c11a2b71015c1d37be19",
+      "reason": "Compare equal potential ordinary Wounds with different roll structures, preserving the T2 Critical exception.",
+      "description": "Both apply AP's halving to the applicable Saving Roll Attribute. AP+DA requires two Saving Rolls, each causing one Wound on failure; AP+T2 requires one hit roll causing two Wounds on failure. A failed additional Critical roll causes one Wound for either. Identify T2's hit and Critical dice before rolling.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            67,
+            177
+          ],
+          "section": "AP, DA, T2, Combined Ammunition and CC Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:ap-da|semantic:weapon-property:multi": {
+      "status": "accepted",
+      "fingerprint": "0a14c54fc559f1cd76dc2c5df3953eb6c99de7da86b8bb980716d611b8c7fd07",
+      "reason": "Distinguish simultaneous combined effects from alternative selected profiles.",
+      "description": "AP+DA applies both ammunition effects to the same hit: two Saving Rolls against the applicable halved Attribute. MULTI weapons instead offer separate firing modes, such as the MULTI Rifle's AP, DA Anti-Materiel and Shock modes; only the selected mode determines Ammunition, Burst, Saving Rolls and Traits.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            67,
+            183,
+            186
+          ],
+          "section": "Combined Ammunition, MULTI Rifle modes and Feuerbach Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:breaker|semantic:weapon-property:k1": {
+      "status": "accepted",
+      "fingerprint": "90d728833c1fe65b10884291d2e74fe91cfe5ed80d6e183c724db0e2a0827bdf",
+      "reason": "Compare different defense-attribute and reduction mechanisms without treating names as base ammunition types.",
+      "description": "Breaker weapons use AP Ammunition and halve BTS, rounding up, for the printed BTS/2 Saving Roll. K1 weapons instead use Normal Ammunition and ARM=0. Both reviewed properties have one Saving Roll per hit, but they attack different Attributes using different modifiers; applicable Immunity and each weapon's Traits still matter.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            95,
+            174,
+            180,
+            183
+          ],
+          "section": "AP, Immunity, ARM=0 and Breaker/K1 Weapon Charts"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:k1|semantic:weapon-property:monofilament": {
+      "status": "accepted",
+      "fingerprint": "ee5d00e315a581d6cbce3f62297dfd5ed0ea1d7d7d682a16b0688d86333a8079",
+      "reason": "Distinguish the shared ARM=0 profile from the separate State: Dead Trait.",
+      "description": "Both use Normal Ammunition and one ARM=0 Saving Roll per hit. K1 retains ordinary damage and its weapon-specific Traits; Monofilament adds State: Dead on a failed Saving Roll. In the printed Immunity (ARM) Monofilament example, both ARM=0 and State: Dead are ignored and the target rolls against full ARM.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            95,
+            96,
+            174,
+            175,
+            177,
+            183
+          ],
+          "section": "Normal Ammunition, Immunity, ARM=0, State and Weapon Charts"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:n-em|semantic:weapon-property:plasma": {
+      "status": "accepted",
+      "fingerprint": "197cc591db9269e395057471096b0a5baae0a4ec5f24c0f1bbd0e838a308029b",
+      "reason": "Compare two-hit-roll mechanisms: combined ammunition versus combined Saving Attributes.",
+      "description": "Both require two Saving Rolls per ordinary hit in the reviewed profiles. N+E/M combines Normal and E/M on two BTS/2 rolls, with Wounds and conditional Isolated/Immobilized-B effects; its Critical adds one BTS/2 roll. Plasma uses Normal Ammunition with one ARM and one BTS roll, and a Critical adds one ARM roll. Plasma's two Attributes are not Combined Ammunition.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            67,
+            96,
+            177,
+            183
+          ],
+          "section": "Normal, E/M, Combined Ammunition, Combined Saving Roll and Weapon Charts"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon-property:plasma|semantic:weapon-property:viral": {
+      "status": "accepted",
+      "fingerprint": "a6c8bc1917d440a98dabef089c2d1f77c74b16dc84daee982aab609d4da20764",
+      "reason": "Distinguish unconditional combined Saving Attributes from target-dependent BioWeapon effects.",
+      "description": "Both use Normal Ammunition in the printed profiles. Plasma requires one ARM and one BTS Saving Roll per hit, irrespective of whether the target has VITA or STR. Viral prints one BTS Saving Roll, but BioWeapon (DA+Shock) requires two BTS rolls and adds Shock's conditional effects against VITA targets only; against STR the printed one-roll baseline remains. Applicable Immunity still matters.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            67,
+            96,
+            174,
+            177,
+            183
+          ],
+          "section": "Normal, DA, Shock, Combined Saving Roll, BioWeapon and Weapon Charts"
         }
       ],
       "reviewedOn": "2026-12-01"
