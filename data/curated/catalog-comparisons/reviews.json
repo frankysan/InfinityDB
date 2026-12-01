@@ -1869,9 +1869,38 @@
         "semantic:weapon:ap-exp-cc-weapon",
         "semantic:weapon:d-charges"
       ]
+    },
+    {
+      "facet": "assignable-single-use",
+      "endpoints": [
+        "semantic:equipment:symbiomate",
+        "semantic:weapon:symbiobomb"
+      ]
+    },
+    {
+      "facet": "damaging-comms-attacks",
+      "endpoints": [
+        "semantic:hacking-program:trinity",
+        "semantic:weapon:pt-endgame"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:pt": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a0b7b9e3fa287f903c67900a72c857ea91dcca4350321d15c4a773dfa295b09b",
+      "reason": "Reviewed pinned N5.3 English file pages 74 and 182 and Spanish file page 193. This is a family reference, not a standalone attack. Endgame, Eraser and Mirrorball have distinct profiles; SymbioBomb enables one of them rather than supplying a fourth profile. Eraser and Mirrorball have no standalone semantic identities; their concrete comparisons remain catalog/expansion work."
+    },
+    "semantic:weapon:pt-endgame": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df5f178a289f7c1c88145f64857408ee811ae7c1a64969a90b49fa852f7a5c61",
+      "reason": "Reviewed pinned N5.3 English file pages 55, 61, 74 and 182 and Spanish file page 193; compare Trinity. Preserve VITA eligibility, Zone of Control, AP against BTS/2, base Burst 1, Disposable (2) and Double Shot. Retain the imported Army legacy Technical Weapon label and missing Double Shot discrepancy; SymbioBomb is a separate enabling resource."
+    },
+    "semantic:weapon:symbiobomb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f86f0a710c2ae497c3fd147ab56f9972c9871888af8fbff4a9658544bebf8f60",
+      "reason": "Reviewed pinned N5.3 English file pages 74, 126 and 182 and existing curated definitions; compare SymbioMate as a single-use assignable resource. Preserve optional Short Skill/ARO use of one PT profile, the target's -3 Face to Face MOD for Endgame or Eraser only and end-of-Order removal. No independent attack profile."
+    },
     "semantic:weapon:ap-thunderbolt": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7a916eaae042733b7e98ddb435811790157fd1606068dc37a1a2bee1ddcdd49e",
@@ -2994,8 +3023,8 @@
     },
     "semantic:hacking-program:trinity": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d70a3b20d88dbbdf70da4c38aaadbc1b04e92bfd988d92c89bf17a04b98f6a2e",
-      "reason": "Reviewed N5.3 file pages 55, 59 and 61. Retain Carbonite comparison: Short Skill/ARO, enemy Hacker only, active B3, +3 WIP, one BTS Save at PS6 per hit plus one on Critical, Wound per failed Save rather than a non-lethal State. Zero Pain is a defensive declaration, not an alternative damaging Program. Retain profile-specific Upgrades and enemy Repeater Firewall restrictions."
+      "fingerprint": "630d6819261fba90a9ef44e4b22870ed55ae30da4939c356fb80bcc743614231",
+      "reason": "Reviewed N5.3 file pages 55, 59 and 61. Retain Carbonite comparison: Short Skill/ARO, enemy Hacker only, active B3, +3 WIP, one BTS Save at PS6 per hit plus one on Critical, Wound per failed Save rather than a non-lethal State. Zero Pain is a defensive declaration, not an alternative damaging Program. Retain profile-specific Upgrades and enemy Repeater Firewall restrictions. Compare PT: Endgame as a damaging WIP-based Comms Attack with distinct target, range, Saving Attribute and expenditure rules."
     },
     "semantic:hacking-program:white-noise": {
       "status": "reviewed-with-comparisons",
@@ -3564,8 +3593,8 @@
     },
     "semantic:equipment:symbiomate": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1c6bb6ba8529e0ae7701d0c50bb40584e8ee0b3c3bbd7c466750ac8ea8ce3d30",
-      "reason": "Reviewed N5.3 file pages 95–96 and 126 plus prior Immunity review. Immunity (Enhanced) is the relevant persistent-protection comparison; SymbioMate additionally replaces ARM/BTS with 9 for one Order, is mandatory on eligible Saving Roll and is expended. Firewall and Cover modify rolls rather than replacing attributes and do not supply the same special-effect protection. Preserve Comms attribute-only protection and Critical exceptions."
+      "fingerprint": "3996e1779de157d6563a3930e75f6428b9bc488b2bd0e8a977804058f3b9fac8",
+      "reason": "Reviewed N5.3 file pages 95–96 and 126 plus prior Immunity review. Immunity (Enhanced) is the relevant persistent-protection comparison; SymbioMate additionally replaces ARM/BTS with 9 for one Order, is mandatory on eligible Saving Roll and is expended. Firewall and Cover modify rolls rather than replacing attributes and do not supply the same special-effect protection. Preserve Comms attribute-only protection and Critical exceptions. Compare SymbioBomb as an optional offensive/support counterpart sharing single-use assignment."
     },
     "semantic:rule:cover": {
       "status": "reviewed-with-comparisons",
@@ -9134,6 +9163,48 @@
             195
           ],
           "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:equipment:symbiomate|semantic:weapon:symbiobomb": {
+      "status": "accepted",
+      "fingerprint": "df2ee183b92cf97a4a321aae3b22c3f3c9b74f90b303fbcc620427be2d881d13",
+      "reason": "Contrast the two assignable single-use resources rather than treating SymbioBomb as a separate attack profile.",
+      "description": "Both are assigned during Deployment under Assignable (Transmutation) and removed at the end of the Order in which they are used. SymbioMate is obligatory protection when eligible Saving Rolls are required: it sets ARM and BTS to 9 and grants applicable Immunity (Enhanced), except against Comms Attacks where only the Attribute replacement applies. SymbioBomb is optional and lets its user declare one of three Pheroware Tactics using a Short Skill or ARO; Endgame and Eraser impose an additional -3 MOD on the target's opposing Face to Face Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            74,
+            126
+          ],
+          "section": "SymbioBomb and SymbioMate"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:hacking-program:trinity|semantic:weapon:pt-endgame": {
+      "status": "accepted",
+      "fingerprint": "4967b2855861c4970fbc8ab37c93d806e667a1018b9b16e884d9088538bffc98",
+      "reason": "Compare damaging WIP-based Comms Attacks with different target eligibility, area, protection and resource constraints.",
+      "description": "Both are damaging WIP-based Comms Attacks without a Line of Fire requirement. Trinity is a Hacking Program against enemy Hackers within the user's Hacking Area, with +3 WIP, Active-Turn Burst 3 and one BTS Saving Roll at PS 6 per hit. PT: Endgame is a BS Weapon (WIP) against VITA targets within Zone of Control, with AP Ammunition, PS 7, Burst 1 and one Saving Roll against halved BTS per hit. Endgame has Disposable (2) and can expend both uses for +1 Burst in the Active Turn through Double Shot; Trinity has no corresponding printed use limit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            55,
+            61,
+            182
+          ],
+          "section": "Hacking Area, Trinity and Pheroware Tactics"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            193
+          ],
+          "section": "Tácticas Pheroware"
         }
       ],
       "reviewedOn": "2026-12-01"

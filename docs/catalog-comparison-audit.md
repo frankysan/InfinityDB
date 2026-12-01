@@ -1508,6 +1508,66 @@ or orphan reviews. All four publication database hashes are unchanged.
 Continue with the remaining Pheroware and SymbioBomb identities,
 then reconcile the outstanding semantic inventory before catalog review.
 
+### Systematic checkpoint 44 — Pheroware and assignable resources
+
+Reviewed two semantic identities and one supporting identity; refreshed
+Trinity and SymbioMate. Accepted PT: Endgame / Trinity as damaging
+WIP-based Comms Attacks with different targets, range, Saving Attributes
+and expenditure, and SymbioBomb / SymbioMate as optional offensive/support
+versus obligatory defensive single-use assignable resources. The PT family
+is reviewed without a standalone comparison. SymbioBomb enables one PT
+profile, not an additional attack profile.
+
+Evidence: verified English and Spanish N5.3 and English FAQ SHA-256 pins;
+English file pages 55, 61, 74, 126 and 182, Spanish file page 193.
+No matching PT, SymbioBomb, SymbioMate or Trinity terms were found in the
+selected FAQ. Preserve Endgame's printed Double Shot and the existing
+Army legacy-label and missing-Trait discrepancies. Eraser and Mirrorball
+lack standalone semantic identities; their concrete profiles remain for
+catalog and expansion review.
+
+Report: `local/research/catalog-comparisons/systematic-44-final.json`
+(summary lines 53060–53093): 269 candidates, 257 accepted, twelve
+rejected; 387 of 453 semantic and 16 of 37 supporting entries reviewed,
+1,296 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+#### Remaining semantic review groups
+
+The complete 66-item pending semantic inventory in this report is grouped
+below for subsequent bounded reviews. These are review groups, not candidate
+pairs or dispositions. Supporting identities can be reviewed alongside
+their functional group; count them separately from semantic records.
+
+- Equipment (5): Baggage, Bangbomb, Cube, Cube 2.0 and TinBot. Include
+  Reload and Unloaded in the Baggage review; consider the six pending
+  supporting TinBot variants with their parent family.
+- Fireteam terminology (2): Linkable and Pure Fireteam.
+- General rules (22): Access Width, Automatic Reaction Order, Coherency,
+  Deployment Phase, Distances and Measurements, Face to Face Rolls, Game
+  Modes, Game Sequence, General Movement, Initiative Roll, Line of Fire,
+  Modifiers Explained, Moving and Measuring, Order Expenditure Sequence,
+  Reinforcements Extra, Replacing Game Elements, Saving Rolls, Special
+  Dice, Standard Specialist Troops, Standard Game, Template Weapons and
+  Equipment, and Zones and Contact.
+- Profile help (12): Attributes, Classification, Equipment, Hackable, ISC,
+  Peripheral, Profile Options, Skills, Training/Orders, Troop Type, Unit
+  Profile and Weapons.
+- Skill types (6): ARO, Automatic, Basic Short Skill, Deployment Skill,
+  Long Skill and Short Skill.
+- Skills (9): Commlink, Idle, Journalist, Look Out, Non-Hackable, Reload,
+  Request Reinforcements, Specialist Operative and Vulnerability.
+- States (6): Dead, Engaged, Normal, Prone, Unconscious and Unloaded.
+- Templates (3): Circular, Large Teardrop and Small Teardrop.
+- Weapon (1): Feuerbach, still pending after the earlier launcher review.
+
+Continue with Feuerbach and the remaining resource/Equipment groups before
+general rules and vocabulary. Complete the semantic and supporting layers
+before broad catalog review. Catalog coverage must explicitly validate
+applicability of inherited semantic comparisons and variant differences
+without creating duplicate canonical pairs; the existing item disposition
+mechanism does not yet support that inheritance.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
