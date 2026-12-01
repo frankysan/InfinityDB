@@ -2107,6 +2107,35 @@ Next, review the remaining detection and visibility Skills: Discover,
 Sensor, Combat Instinct, Sixth Sense, Surprise Attack, Mimetism and
 Marksmanship. Preserve their target, timing and variant qualifications.
 
+### Systematic checkpoint 63 — Detection and visibility Skills
+
+Reviewed Discover, Sensor, Combat Instinct, Sixth Sense, Surprise Attack,
+Mimetism and Marksmanship. Accepted sixteen applicability decisions covering
+twelve existing canonical pairs using the pinned, previously reconciled
+canonical evidence and current curated definitions.
+
+Discover retains eligible Marker, LoF, WIP and failed-attempt restrictions.
+Sensor separately provides ZoC area detection and a Camouflage-specific
+Discover bonus, including Hidden Deployment scope and Camouflage re-entry
+restrictions. Combat Instinct counters Surprise Attack and Stealth without
+granting unrestricted reaction eligibility. Sixth Sense's attack-specific
+outside-LoF response and specified MOD exceptions differ from continuous
+360-degree LoF. Surprise Attack retains its Active Turn, initial Marker or
+Hidden Deployment, target Face to Face ARO and profile-specific MOD scope.
+Mimetism retains its profile MOD and LoF/Discover scope; Marksmanship
+removes the specified negative BS MODs, not Saving Roll protection.
+The rejected Multispectral Visor/Mimetism comparison remains rejected.
+
+Report: `local/research/catalog-comparisons/systematic-63-final.json`
+(summary lines 58637–58651): 128 applicable and 201 pending applicability
+decisions; 29 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 550 of 1,699 items reviewed, including 60 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, continue with coherent attack and attack-modifier Skills groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

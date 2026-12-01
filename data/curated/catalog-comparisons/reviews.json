@@ -2686,6 +2686,100 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:combat-instinct": {
+      "semantic:equipment:biometric-visor|semantic:skill:combat-instinct": {
+        "status": "applicable",
+        "fingerprint": "b1aeaa1eb76c9785f5501eff2653b7425ce2ad5a8f07306ffad1932589be4534",
+        "reason": "Verified exact catalog mapping. Combat Instinct ignores Surprise Attack MODs generally; Biometric Visor protection is conditional on Impersonation or Holoecho and has separate Discover benefits."
+      },
+      "semantic:skill:combat-instinct|semantic:skill:sixth-sense": {
+        "status": "applicable",
+        "fingerprint": "0aee4b7b38c3d2c4cd50b25bf7bf6a77a249cbef10dae23ad935b54a7d2eb1fc",
+        "reason": "Verified exact catalog mapping. Both counter Stealth; Combat Instinct does not grant Sixth Sense's attack-specific outside-LoF reaction or its other MOD exceptions."
+      },
+      "semantic:skill:combat-instinct|semantic:skill:surprise-attack": {
+        "status": "applicable",
+        "fingerprint": "142fecdea0eb218378bd18acf8d776f95e7c33ee8de4b37a37ff55d4db7ca78c",
+        "reason": "Verified exact catalog mapping. Ignores Surprise Attack MODs, not unrelated penalties, and does not create ARO eligibility."
+      }
+    },
+    "catalog:skills:discover": {
+      "semantic:skill:discover|semantic:skill:sensor": {
+        "status": "applicable",
+        "fingerprint": "1ddb94e37262264663ae5aaed4bcb2e8ef3712f28478fd5e194cdca7b826df9a",
+        "reason": "Verified exact catalog mapping. Discover requires eligible Marker and LoF, uses WIP and applicable MODs and has failed-attempt restrictions; Sensor uses separate area detection and a Camouflage-specific Discover bonus."
+      }
+    },
+    "catalog:skills:marksmanship": {
+      "semantic:equipment:multispectral-visor|semantic:skill:marksmanship": {
+        "status": "applicable",
+        "fingerprint": "b402ac0e6bf7563d46ad45c34a89a5527577d3fd534748c3b91edc33b5ba2723",
+        "reason": "Verified exact catalog mapping. Marksmanship removes only Partial Cover and Nanoscreen BS MODs when declaring BS Attack; preserve MSV level scope and shared countermeasures."
+      },
+      "semantic:equipment:x-visor|semantic:skill:marksmanship": {
+        "status": "applicable",
+        "fingerprint": "b7b401a78fb3dd9b41cca37117da1d131874cd1c6c5233d5db74a281271ff9e6",
+        "reason": "Verified exact catalog mapping. Distinguish BS Attack cover-related MOD removal from X Visor Range MOD changes; neither removes Saving Roll protection."
+      }
+    },
+    "catalog:skills:mimetism": {
+      "semantic:equipment:albedo|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "561c788a92794870a390b0898c0d6e10cc3668a3233e8c9991d84e2d710aacc5",
+        "reason": "Verified exact catalog mapping. Both apply listed MODs to eligible Discover and LoF-requiring BS Attacks, not CC; Albedo specifically targets attackers with MSV or Marksmanship."
+      },
+      "semantic:equipment:nanoscreen|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "79ff5cfa2b69f47041a674f6388ecd455b959c2f8ce8a0e2c84de8966ba52d2f",
+        "reason": "Verified exact catalog mapping. Preserve Mimetism -3/-6 occurrence values, Discover and LoF scope; Nanoscreen has distinct attack scope, Saving Roll benefit and countermeasure."
+      },
+      "semantic:skill:camouflage|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "8e072e97baa5c31dbf42642195f3384b0608c75cbaf47746ab3045904f406f3d",
+        "reason": "Verified exact catalog mapping. Mimetism's profile MOD is independent of Camouflaged State and does not create a Marker; retain Negative Feedback and Camouflage variant scope."
+      },
+      "semantic:skill:mimetism|semantic:skill:surprise-attack": {
+        "status": "applicable",
+        "fingerprint": "f64993503aefb011e1bf3e6834f243499830692994efa402e69f29d4fdc49fcf",
+        "reason": "Verified exact catalog mapping. Mimetism applies to qualifying enemy Rolls in either Turn; Surprise Attack instead applies to targeted Face to Face ARO Rolls in the qualifying Active Turn attack."
+      }
+    },
+    "catalog:skills:sensor": {
+      "semantic:equipment:multispectral-visor|semantic:skill:sensor": {
+        "status": "applicable",
+        "fingerprint": "a1d8ce9d2ab0dd6735f004e1e68d94ca3834899a818d5c182cfb738d33d7273a",
+        "reason": "Verified exact catalog mapping. Sensor's ZoC area detection without LoF is distinct from MSV level-specific detection and Level 3-only Marker targeting exceptions."
+      },
+      "semantic:skill:discover|semantic:skill:sensor": {
+        "status": "applicable",
+        "fingerprint": "5ab3904c9aafa4d509aa997fe7d6d5ca3bc96f36a3a9ed5ba46fb19be90b8368",
+        "reason": "Verified exact catalog mapping. Sensor uses Normal WIP+6 for area detection and separate +6 Discover bonus against Camouflage Markers; retain Hidden Deployment scope and Camouflage re-entry restriction."
+      }
+    },
+    "catalog:skills:sixth-sense": {
+      "semantic:equipment:360o-visor|semantic:skill:sixth-sense": {
+        "status": "applicable",
+        "fingerprint": "321c41a0b48f6f3cedd06ade47473e3e5d29229593595accb01a1d7f3d2fd018",
+        "reason": "Verified exact catalog mapping. Attack-specific 360-degree LoF differs from continuous visor facing; retain Engaged, visibility and reaction requirements."
+      },
+      "semantic:skill:combat-instinct|semantic:skill:sixth-sense": {
+        "status": "applicable",
+        "fingerprint": "b45e398d0455f575b477cb5afa3664c6cab865060f1aad1371030002d137d1cc",
+        "reason": "Verified exact catalog mapping. Both negate Stealth; Sixth Sense grants attack-specific reaction and specified Dodge, Reset and visibility MOD exceptions, including State and FAQ qualifications."
+      }
+    },
+    "catalog:skills:surprise-attack": {
+      "semantic:skill:combat-instinct|semantic:skill:surprise-attack": {
+        "status": "applicable",
+        "fingerprint": "481469ff2974a9c082571a910d96e8d88939737b9e279a558d9c744cce7352a1",
+        "reason": "Verified exact catalog mapping. Combat Instinct counters the listed Surprise Attack MOD, including qualifying attribute-specific effects; no general cancellation of attack MODs or ARO requirements."
+      },
+      "semantic:skill:mimetism|semantic:skill:surprise-attack": {
+        "status": "applicable",
+        "fingerprint": "616d6ddbcc66d0d0f4e23ec570ac12d9bdb5f40db5cfa71a1c8d21a4641a88d8",
+        "reason": "Verified exact catalog mapping. Retain -3/-6 occurrence values, Active Turn CC, BS or Comms Attack from initial Marker or Hidden Deployment, target Face to Face ARO, attribute-specific non-stacking and re-use restrictions."
+      }
+    },
     "catalog:skills:alert": {
       "semantic:skill:alert|semantic:skill:dodge": {
         "status": "applicable",
@@ -2980,6 +3074,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:combat-instinct": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9457a2de810552bbd954103ac092da5555c4034ead17695503173b9be85844c",
+      "reason": "Verified exact catalog identity. All three comparisons apply; distinguish Surprise Attack protection, Stealth countermeasure and ordinary ARO eligibility."
+    },
+    "catalog:skills:discover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a91151ada9972812436903eae0374635e48252cf851759058ed43fe39d27a8da",
+      "reason": "Verified exact catalog identity. The Sensor comparison applies; preserve eligible Marker, LoF, WIP MODs, failed-attempt restriction and Fireteam Discover qualification."
+    },
+    "catalog:skills:marksmanship": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "049adeda5ab36194e58bea6794bca7252546ec6eb6f0436812c6f653f0c8c2c5",
+      "reason": "Verified exact catalog identity. Both comparisons apply; only Partial Cover and Nanoscreen negative BS MODs are ignored during BS Attack, not Saving Roll protection."
+    },
+    "catalog:skills:mimetism": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dbae48042a5f506c28815f982fb27adfbffea771da27e607d3468f63b97e70f1",
+      "reason": "Verified exact catalog identity. All four accepted comparisons apply; retain profile-specific -3/-6, Negative Feedback, Discover and LoF-requiring BS Attack scope, and CC exclusion. The rejected MSV comparison remains rejected."
+    },
+    "catalog:skills:sensor": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "77b89ed7bfc8777453c26df4fe4937a87ec37a6a36b42614e6c82a52aaa811d4",
+      "reason": "Verified exact catalog identity. Both comparisons apply; preserve Normal WIP+6 area detection, Camouflage-specific Discover bonus, Hidden Deployment and Camouflaged State scope, and Camouflage re-entry restriction."
+    },
+    "catalog:skills:sixth-sense": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "648cc85c4f279045e7eaeb1c3b2321833e09f539ed5696bc87ca776eb0eb25f3",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain attack-specific outside-LoF reaction, Stealth countermeasure, visibility, Dodge and Reset exceptions and State/FAQ qualifications."
+    },
+    "catalog:skills:surprise-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ec310358a34dfb6b45d8f6f02c2c0730ac3fb939686e33c1a7c1b744c974e853",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain profile-specific -3/-6, eligible Active Turn attack and initial Marker/Hidden Deployment, target Face to Face ARO, attribute-specific non-stacking and re-use restrictions."
     },
     "catalog:skills:alert": {
       "status": "reviewed-with-comparisons",
