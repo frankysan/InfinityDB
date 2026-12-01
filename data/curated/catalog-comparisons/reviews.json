@@ -1456,9 +1456,109 @@
         "semantic:troop-type:rem",
         "semantic:troop-type:tag"
       ]
+    },
+    {
+      "facet": "saving-attributes",
+      "endpoints": [
+        "semantic:attribute:arm",
+        "semantic:attribute:bts"
+      ]
+    },
+    {
+      "facet": "durability-attributes",
+      "endpoints": [
+        "semantic:attribute:str",
+        "semantic:attribute:vita"
+      ]
+    },
+    {
+      "facet": "attack-attributes",
+      "endpoints": [
+        "semantic:attribute:bs",
+        "semantic:attribute:cc"
+      ]
+    },
+    {
+      "facet": "action-attributes",
+      "endpoints": [
+        "semantic:attribute:ph",
+        "semantic:attribute:wip"
+      ]
+    },
+    {
+      "facet": "army-list-costs",
+      "endpoints": [
+        "semantic:attribute:c",
+        "semantic:attribute:swc"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:attribute:arm": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa135d917f95a3a4758f92b03d9c7c6fe2bf5f3b685a1ba54c5df2b3daf5d1ae",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with BTS; the applicable effect selects the Saving Attribute, and zero is not an absent Attribute."
+    },
+    "semantic:attribute:ava": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "dcb2381f3d26c600f7054343e4deea7b1628349664ff601ccb9bc976ae1c957e",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Availability limits the number of Troopers of the Unit in the selected Army List, including the applicable Sectorial availability. It is not a points expenditure or a combat Roll. No useful standalone alternative; the C/SWC comparison covers expenditure budgets."
+    },
+    "semantic:attribute:bs": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9648d25c15e9a128e147a0edd66f8ca0c5bd6d2642fe2672a6a4f83b3682bfbd",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with CC at the Attribute layer; retain the separate BS Weapon (PH)/(WIP) Trait comparison for substitutions."
+    },
+    "semantic:attribute:bts": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fdb2d54abc17a7b7b7afd46a2e6ce9ca71832cc33238082f91bddd3a35bb3d7a",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with ARM; the applicable effect determines the Saving Attribute or combination."
+    },
+    "semantic:attribute:c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "05409651ffd707e465b6a6e2f2f35c1e8fd1dbd8be98c1742d6b703c34ad8abb",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with SWC as distinct Army List budgets; both are Private Information during play unless disclosed by a rule."
+    },
+    "semantic:attribute:cc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f3e0c095d9b1b32a4b2c3ce003b8bd3acc16e68bd9cbd210bdaeb5a86b9d6848",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with BS; distinguish the Attribute from the CC Attack Skill and CC weapon Trait."
+    },
+    "semantic:attribute:mov": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "921578cbc6474170a39bbb76a70b08b160de46d5d542b77a8523b3cf338575fa",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. MOV describes the movement allowance, usually with separate first and second movement values within the Order. A dash means stationary and immobile, not an ordinary zero movement value. Movement Skill comparisons are reviewed separately; no standalone Attribute alternative."
+    },
+    "semantic:attribute:ph": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a52b1db4321a06bc3da880ee50f7c8fa69672e3d962f903804ee43b8cef0434",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with WIP as different classes of action Attributes; the specific rule determines the Roll, including PH-based Saving Rolls."
+    },
+    "semantic:attribute:s": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "52e7e3df87a0655dc7de8777254a868588db10b1a1d220073e3a6926051c0b44",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Silhouette is a categorical template reference defining three-dimensional game volume rather than an action Roll or durability measure. The numeric identifier does not itself specify a distance or a linear measure of size. No standalone Attribute alternative."
+    },
+    "semantic:attribute:str": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "24fa66d8cd6e9c26ca252eb8cdf1dff072471c867aed97849ce2ecbbab6acf7a",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with VITA as the alternative Wound threshold Attribute; distinguish recovery and target-specific effects without assuming all STR Troopers have Remote Presence."
+    },
+    "semantic:attribute:swc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb27d932c82edee06b5c7eb059f26fe0d4d57c8ad7c94abf44c71b28ca39fd01",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with Cost; preserve the extra SWC convention as a budget increase rather than an ordinary expenditure."
+    },
+    "semantic:attribute:vita": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b8ee92830db20b411066a9f1e998b6a1c84d26244aeb2054284b0529806c7e10",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with STR; preserve the conditional Shock effect on VITA 1 and specific recovery or target eligibility rules."
+    },
+    "semantic:attribute:wip": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a05fe256c014a8b5bccee14a2d7ec1cf7b403108e1183c325e0fc9388384648d",
+      "reason": "Reviewed N5.3 English file page 9 and applicable rules cited in the checkpoint. Compare with PH as different classes of action Attributes; no general substitution or choice between them."
+    },
     "semantic:classification:character": {
       "status": "reviewed-no-comparison",
       "fingerprint": "fdcbfa9d3a86c2c02ef022e47f5cbb8754f57a685b7cb3c71e3d9ec8a56f29e7",
@@ -6864,6 +6964,106 @@
             169
           ],
           "section": "Trooper Characteristics, Loss of Lieutenant, Cautious Movement, Assisted Fire, Total Control, E/M and Prone State"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:attribute:arm|semantic:attribute:bts": {
+      "status": "accepted",
+      "fingerprint": "37c9ad9a44c29e0cb92458572756793e92fda75148e2b019e76dd175c7931e2b",
+      "reason": "Distinguish two defense Attributes, not two alternative Saving Roll procedures.",
+      "description": "ARM represents physical armor, while BTS represents protection against biological, chemical, nanotechnological, electromagnetic and hacking threats. Both can contribute to Saving Rolls; the applicable weapon or effect specifies which Attribute or combination to use. The defender does not freely choose the better value.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            9,
+            37,
+            54,
+            63,
+            64
+          ],
+          "section": "Attributes, Saving Rolls, Weapon Charts, AP and E/M"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:attribute:bs|semantic:attribute:cc": {
+      "status": "accepted",
+      "fingerprint": "1d29cd49a9242bbf77de5088803ccc4734a41c56e3028986f0f73477fb34cb9e",
+      "reason": "Distinguish default ranged and close-combat attack Attributes.",
+      "description": "BS measures ranged-combat proficiency, whereas CC measures hand-to-hand combat proficiency. Their respective Attack Skills determine declaration requirements and MODs; a BS Weapon (PH) or BS Weapon (WIP) can substitute a different Attribute for BS without becoming a CC Attack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            9,
+            36,
+            52,
+            175
+          ],
+          "section": "Attributes, BS Attack, CC Attack and weapon Traits"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:attribute:c|semantic:attribute:swc": {
+      "status": "accepted",
+      "fingerprint": "096a012d7c64d58c226add1a42d0bd1ffb268a6f64aacaf00ced8df4f12d923f",
+      "reason": "Distinguish independent Army List budgets and the extra SWC exception.",
+      "description": "Cost (C) is the Army Points cost of a Trooper option including its Skills and gear. SWC is a separate Support Weapons budget, normally one SWC per 50 Army Points. An option marked with extra SWC increases the available SWC instead of spending it. Both constraints must be satisfied when building an Army List.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            7,
+            9,
+            10
+          ],
+          "section": "Private Information, Attributes and Army List construction"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:attribute:ph|semantic:attribute:wip": {
+      "status": "accepted",
+      "fingerprint": "b47e6586310575c19faea61318695e2b841bf8a83b801386d011b773d2770118",
+      "reason": "Distinguish physical and mental action Attributes without duplicating the weapon Trait comparison.",
+      "description": "PH represents physical abilities such as dodging and throwing; WIP represents mental abilities such as Discover, Doctor and Hacking. Each Skill or effect specifies the Attribute used rather than allowing a choice between PH and WIP. Some ranged weapons substitute either Attribute for BS, and some Saving Rolls use PH.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            9,
+            36,
+            54,
+            65,
+            90
+          ],
+          "section": "Attributes, BS Attack, Weapon Charts, PARA and Doctor"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:attribute:str|semantic:attribute:vita": {
+      "status": "accepted",
+      "fingerprint": "5b3e3f5e7a05573cef4aec7dd82a40c3266cc759aab3b5cf8747f26ced56e493",
+      "reason": "Compare alternative durability Attributes and their distinct recovery and ammunition interactions.",
+      "description": "VITA measures physical endurance; STR is its alternative for mechanical Troopers and structures. Both set the normal Wound threshold for Unconscious and Dead States. Doctor normally heals VITA targets, while Engineer removes Wounds from STR targets. Shock's additional effect applies to VITA 1; BioWeapon and Target (Attribute) also distinguish VITA from STR. Specific Skills and effects can modify these baseline rules.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            9,
+            37,
+            38,
+            65,
+            90,
+            91,
+            174,
+            175
+          ],
+          "section": "Attributes, Wounds, Shock, Doctor, Engineer and target-dependent Traits"
         }
       ],
       "reviewedOn": "2026-12-01"

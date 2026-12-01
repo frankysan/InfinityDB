@@ -1265,6 +1265,35 @@ rejected; 276 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining profile Attributes and related rules vocabulary.
 
+### Systematic checkpoint 34 — Profile Attributes
+
+Reviewed all thirteen embedded Attribute definitions. Accepted five
+comparisons: ARM/BTS, BS/CC, PH/WIP, STR/VITA and Cost/SWC. AVA, MOV
+and Silhouette do not require standalone alternatives. Regular and
+Irregular Training were already reviewed; their Order comparison remains
+canonical. Retain Army Points and Unit Profile for the remaining terminology
+review, where related concepts can be assessed together.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; both rulebooks
+file pages 9–10, English file pages 7–8, 36–38, 52, 54, 63–65,
+90–91 and 174–175. Distinguish defense Attributes from the Saving
+Roll procedure, default attack Attributes from substituted Attributes,
+durability from defense and points budgets from availability. Preserve
+the normal VITA/STR Wound thresholds, recovery eligibility, conditional
+Shock effect on VITA 1, target-specific Traits, extra SWC convention
+and the distinction between an absent Attribute and numeric zero. A
+dash prohibits Skills requiring that Attribute; absent MOV specifically
+means the Trooper cannot move. Silhouette is a template identifier,
+not a linear size measurement.
+
+Report: `local/research/catalog-comparisons/systematic-34-final.json`
+(summary lines 51013–51046): 213 candidates, 201 accepted, twelve
+rejected; 289 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,396 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining profile and Army List terminology, then other
+semantic and supporting identities.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
