@@ -1211,6 +1211,34 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining Weapon Traits governing attack declarations,
 Burst, attack Attributes and Templates.
 
+### Systematic checkpoint 32 — Attack declaration and remaining Weapon Traits
+
+Reviewed fourteen remaining Weapon Traits: ARO, BS Weapon (PH), BS
+Weapon (WIP), Burst (B), Burst: Single Target, CC, Direct Template,
+Impact Template, Improvised, Intuitive Attack, Non-Reloadable, Silent
+(X), Speculative Attack and Zone of Control (ZoC). Added the accepted
+BS Weapon (PH)/BS Weapon (WIP) comparison and retained the existing
+Direct/Impact Template and Disposable/Non-Reloadable comparisons.
+Permission Traits and generic profile fields do not need duplicate
+comparisons of their associated Skills or rules. All 33 Weapon Traits
+now have completed reviews.
+
+Evidence: verified English and Spanish N5.3 and English FAQ v0.1
+SHA-256 pins; English rulebook file pages 39, 43–49, 83, 120,
+174–175 and 182, Spanish file page 182, FAQ file page 2 and prior
+Fireteam and Immunity reconciliation. Preserve Guided restrictions on
+PH/WIP attacks, the WIP-specific BS Attack (Shock) Skill restriction,
+Direct Template secondary-target LoF, separate Impact Template
+opposition, Non-Reloadable precedence and Silent's unresolved
+bilingual wording and Immunity timing questions.
+
+Report: `local/research/catalog-comparisons/systematic-32-final.json`
+(summary lines 50736–50769): 205 candidates, 193 accepted, twelve
+rejected; 257 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,428 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review troop types, classifications and their functional distinctions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

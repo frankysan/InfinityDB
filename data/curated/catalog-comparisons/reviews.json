@@ -1428,9 +1428,86 @@
         "semantic:ammunition:da",
         "semantic:trait:continuous-damage"
       ]
+    },
+    {
+      "facet": "attack-attribute",
+      "endpoints": [
+        "semantic:trait:bs-weapon-ph",
+        "semantic:trait:bs-weapon-wip"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:trait:aro": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "4398ddb408f26051c9084d11a58a0c81240ca1425a5f3c850b531cec5895381c",
+      "reason": "Reviewed N5.3 English file page 174. The Trait restricts the item to ARO use, rather than defining ARO eligibility, declaration timing or the general Reactive Turn. No separate alternative; preserve the distinction from the general ARO rule."
+    },
+    "semantic:trait:bs-weapon-ph": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c125d5b2bc9c747c7bd6ba258cfc8be5f5940346a879353fe801ac6942bf8067",
+      "reason": "Reviewed N5.3 English file pages 39, 48 and 175 and the curated Fireteam bonus reconciliation. Compare BS Weapon (WIP). Uses PH instead of BS with corresponding BS rules and MODs; Guided is prohibited. The Level 4 Fireteam Attribute bonus can apply to this attack type; do not extend it to Discover."
+    },
+    "semantic:trait:bs-weapon-wip": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "36c08b01b678479372e7819a24d7bac3da294af416cf46e3c9f17407e3db7527",
+      "reason": "Reviewed N5.3 English file pages 39 and 175 and curated Fireteam bonus reconciliation. Compare BS Weapon (PH). Uses WIP instead of BS with corresponding BS rules and MODs; cannot use BS Attack (Guided) or the BS Attack (Shock) Skill. Distinguish the latter from printed Shock Ammunition and ordinary WIP-based BS Attacks, not Discover. Preserve Level 4 Fireteam Attribute bonus scope."
+    },
+    "semantic:trait:burst-b": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "0ef65c179253e55cfb3670d3c8d1ff7b4d363c09f0a046d5819d0e87ca9b62a7",
+      "reason": "Reviewed N5.3 English file pages 39, 45 and 175. Burst specifies the number of dice, or template placements as applicable; selection and distribution follow the declaration and weapon rules. Not the number of Saving Rolls or a standalone alternative to Burst: Single Target, which restricts allocation."
+    },
+    "semantic:trait:burst-single-target": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a0cfc037d63ead336a3e75abc0b2c15052711e9f860060b5a3f2429e773a20ec",
+      "reason": "Reviewed N5.3 English file pages 39 and 175. All shots in the Burst must select one target. This modifies target allocation, not Burst itself, and does not erase the applicable template Area of Effect. No useful standalone alternative; preserve the ordinary declaration rules."
+    },
+    "semantic:trait:cc": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a86a95f35b4ecfa45e1d58b3657f42e318cc1d831b494cf2e1b4a7aa6194ddeb",
+      "reason": "Reviewed N5.3 English file page 175 and existing CC Attack and Mixed Weapon reconciliation. CC permits use for CC Attacks; the actual Skill requirements, selected mode and profile determine resolution. No duplicate of the CC Attack versus BS Attack comparison at the permission-Trait level."
+    },
+    "semantic:trait:direct-template": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eaaf44bdcfd3a1ee4454f67ae1f6f4ac1bf7df10a546a0a8464dc2a4a068b940",
+      "reason": "Reviewed N5.3 English file pages 43–47, 49 and 175 and FAQ v0.1 file page 2. Retain Impact Template comparison. Ordinary Direct Templates require no hit roll; a single applicable Normal PH or PH-3 Dodge can avoid all incoming Direct Templates. Preserve LoF requirement for secondary targets, allied/neutral cancellation, multiple placements, attacker exception, and Intuitive Attack's distinct procedure."
+    },
+    "semantic:trait:impact-template": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f972a7bff7527b3ba1e1431bc7ed518d1d1fe6d700861c568d4e2ab94927462d",
+      "reason": "Reviewed N5.3 English file pages 43–47, 48 and 175 and FAQ v0.1 file page 2. Retain Direct Template comparison. Attack Roll MODs derive from the Main Target; compare the result separately with each affected enemy's eligible reaction. Multiple incoming templates require separate comparisons against the Dodge Roll. Preserve Targetless and Speculative Attack placement exceptions and shared template cancellation rules."
+    },
+    "semantic:trait:improvised": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "436d1e7b601dce7252dc7320e102369294880ef4436fc9f36c9b25f16e8c946c",
+      "reason": "Reviewed N5.3 English file page 175. Improvised imposes -6 on the user's corresponding Attribute when using the item in an unintended manner. No independent alternative merely because another Skill has a -6 MOD; preserve the specific profile and attack procedure."
+    },
+    "semantic:trait:intuitive-attack": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c71c88bfdb51073f66d79f26e898be2050cf3c74a72dbc94151893d87e4ae740",
+      "reason": "Reviewed N5.3 English file pages 49 and 175. Trait permits declaration of Intuitive Attack but does not waive its requirements or create a separate attack procedure. Retain the already reviewed Skill-level comparisons with BS Attack and Speculative Attack, rather than duplicating them at the permission-Trait level."
+    },
+    "semantic:trait:non-reloadable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d3642e494c6930c08df5528bbb2454d462ea327532e0e566d83ddefb53135eac",
+      "reason": "Reviewed N5.3 English file pages 83, 120, 174–175 and Spanish file page 182. Retain Disposable comparison: prevents recovery of the item's expended uses and cancellation of its Unloaded State; does not itself specify the use count. Preserve coexistence with Disposable and distinction from ordinary Reload/Baggage recovery."
+    },
+    "semantic:trait:silent-x": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "4348c453edb9f5ade706fcbd7acc1f60883df6154467a5105ecfa8277757f567",
+      "reason": "Reviewed N5.3 English file pages 175 and 182, Spanish file page 182 and existing Order Expenditure Sequence/Immunity reconciliation. Applies bracketed MOD to Face to Face Dodge when the attacker is within the target's ZoC but outside LoF; cumulative with other applicable Dodge MODs. Preserve Spanish omission of the express Face to Face qualifier and unresolved Immunity timing question. No standalone alternative; Silenced is the linked profile property, not a second Trait."
+    },
+    "semantic:trait:speculative-attack": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f75f0258470022981739a20b72b68e4d24c858f8ddc6b46fa71a8a43b2381ca1",
+      "reason": "Reviewed N5.3 English file pages 48 and 175. The Trait permits Speculative Attack without replacing the Skill's Long Skill, B1, trajectory, placement and MOD requirements. Retain existing Skill-level comparisons with BS Attack and Intuitive Attack; avoid duplicate permission-Trait comparisons."
+    },
+    "semantic:trait:zone-of-control-zc": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a3192f1e01cbfe95e54b85d3559d26bb52cc16dd6326f1c4d315ae2364f84657",
+      "reason": "Reviewed N5.3 English file page 175. Specifies the user's Zone of Control as the item's range (8 inches), rather than defining general ZoC measurement, deployment permission or trigger mechanics. No separate standalone alternative; preserve the rule and exact source alias."
+    },
     "semantic:trait:anti-materiel": {
       "status": "reviewed-no-comparison",
       "fingerprint": "3d6baf80fb96384411302863cca28b6420d7bf196a3d09ef90cf831b82fa49d4",
@@ -6596,6 +6673,23 @@
             177
           ],
           "section": "Normal, DA, Shock, BioWeapon, Target (Attribute) and Viral CC Weapon"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:trait:bs-weapon-ph|semantic:trait:bs-weapon-wip": {
+      "status": "accepted",
+      "fingerprint": "f1e4813f81033fa49afc079513ad1b2296cc8703ed8b1a3108ca0ed3c2899678",
+      "reason": "Compare two substitutions of the BS Attack Attribute, distinguishing the named Skill restrictions from the weapon's ammunition.",
+      "description": "Both permit BS Attacks using a different Attribute, with BS rules and MODs applied to that Attribute instead. BS Weapon (PH) uses PH, while BS Weapon (WIP) uses WIP. Neither can use BS Attack (Guided), and WIP-based weapons also cannot use the BS Attack (Shock) Skill. That restriction does not prohibit printed Shock Ammunition.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            39,
+            175
+          ],
+          "section": "BS Attack (Guided), BS Weapon (PH) and BS Weapon (WIP)"
         }
       ],
       "reviewedOn": "2026-12-01"
