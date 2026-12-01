@@ -2047,6 +2047,66 @@
     }
   ],
   "itemReviews": {
+    "semantic:rule:profile-help:attributes": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "23d1f1fa19e3355855c0745637a621d531c57a04bd5731d48dc1280a6679c05d",
+      "reason": "Reviewed N5.3 English file page 9 and curated definition. This is the profile-wide explanation of numeric Attributes and missing values, not another Attribute; individual durability, Roll and army-building distinctions belong to the canonical Attribute comparisons."
+    },
+    "semantic:rule:profile-help:classification": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a671214a300881cf71a8e85fa3c2507129d7bd8927df66a3832436da53d34f41",
+      "reason": "Reviewed N5.3 English file page 8. Trooper Classification describes operational function and can affect mission composition; Troop Type is a separate category axis. Both adjacent Glossary definitions already explain this distinction; no additional pair would add meaningful information."
+    },
+    "semantic:rule:profile-help:equipment": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "aceb168086c32bc23c0675d2bbe23182c241514219712003a23c273085d16090",
+      "reason": "Reviewed N5.3 English file pages 8–9 and curated definition. Profile gear may be shared or option-specific; notation distinguishes Equipment from Weapons and Peripherals. Individual capability comparisons belong to the actual Equipment and Skill identities rather than these category-help entries."
+    },
+    "semantic:rule:profile-help:hackable": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e7f76ca801080337a9bbaf50827acfc48865e92d39d9b171e60efce30c011f2a",
+      "reason": "Reviewed N5.3 English file page 8, Spanish file page 9 and curated definition. Hackable is a targetability characteristic, not the Hacker Skill or a universal permission for every Program. Preserve Troop Type defaults and exceptions and the Hacker qualification. Do not duplicate the canonical hacking and Non-Hackable comparisons through the profile-help anchor."
+    },
+    "semantic:rule:profile-help:isc": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "121f7a445fa0c2b0c84de8aa397f47c698628afaa71bc3601e1a90ce7009d0fd",
+      "reason": "Reviewed N5.3 English file page 8. ISC is a language-independent intelligence-reporting name, not a mechanical classification, profile choice or gameplay ability. No useful standalone comparison."
+    },
+    "semantic:rule:profile-help:peripheral": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "6b349bce3084f54a093f14d0b1ae581f0d528bd33a0944bddeec80020b2cfb11",
+      "reason": "Reviewed N5.3 English file pages 8 and 10. The profile-help entry explains separate notation for a Trooper associated with a Controller, rather than ordinary carried gear. Mechanical comparisons belong to canonical Peripheral identities; do not duplicate them through this Glossary anchor."
+    },
+    "semantic:rule:profile-help:profile-options": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2b8c059685f4fd3f70526641f1a863dfd1bb49148a99c3f69a29a792da704f14",
+      "reason": "Reviewed N5.3 English file pages 8–10. Shared profile characteristics and selectable loadout differences are complementary parts of the same profile presentation. The existing Unit and Unit Profile and Profiles and Loadouts definitions explain the distinction; do not infer interchangeable options or duplicate the explanation."
+    },
+    "semantic:rule:profile-help:skills": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "202e1b8904c9c63314802ce51339901a10c17656fa2fd45aa92c0eaa32b01af3",
+      "reason": "Reviewed N5.3 English file pages 8–9. Skills can be shared or option-specific; this profile-help category is not an individual Skill or a Skill type. Compare actual capabilities and declaration types at their canonical identities rather than repeat category definitions."
+    },
+    "semantic:rule:profile-help:training-orders": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a17490eeadbc6dd88dc4f36b364dead60df5adf7b916eef5610beadca36ec750",
+      "reason": "Reviewed N5.3 English file pages 8 and 11. Regular and Irregular describe Training and ordinary Order contribution; Special Lieutenant and Tactical Orders are separate generated Order types. Existing canonical Order comparisons cover the actual expenditure distinctions; no duplicate comparison for this explanatory anchor."
+    },
+    "semantic:rule:profile-help:troop-type": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f1bb2317c0f23e8cc6eba27f6a5053ff6354a469e9934631ca60f39b58f51273",
+      "reason": "Reviewed N5.3 English file page 8. Troop Type is a category axis separate from operational Trooper Classification. The existing profile-help definitions already distinguish them; individual category restrictions and targetability remain scoped to the applicable rules rather than inferred from the labels."
+    },
+    "semantic:rule:profile-help:unit-profile": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8f4a31e7c4fd9929ae630671b1e841a6c94c328a8302abb31bdadad0a2e2638a",
+      "reason": "Reviewed N5.3 English file page 8. A Unit groups Troopers; its profile represents shared and selectable data. Profiles and Loadouts already explains the common versus option-specific presentation. This is a structural explanation, not a comparison of playable alternatives."
+    },
+    "semantic:rule:profile-help:weapons": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fcfabb56928ab455d8063c7f3b15530b11023a02272d57c5b6c116647ad05b3f",
+      "reason": "Reviewed N5.3 English file pages 8–9. Profile Weapon entries identify attack options, including BS and CC Weapons, with option-specific notation. Actual weapon families and profiles own their functional comparisons; category-help text does not establish interchangeable attack mechanics."
+    },
     "semantic:fireteam-term:linkable": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e768efd3d15217a8ec2fdec9e4d72b1d05ba36b7f04e24df558091d695151ecc",

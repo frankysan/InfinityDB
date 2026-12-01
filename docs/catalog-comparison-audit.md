@@ -1764,6 +1764,33 @@ or orphan reviews. All four publication database hashes are unchanged.
 Only twelve profile-help records remain in the semantic layer. Finish
 these before the supporting layer and explicit catalog applicability work.
 
+### Systematic checkpoint 52 — Profile help and semantic layer completion
+
+Reviewed all twelve profile-help records against N5.3 English file pages
+8–11, Spanish file page 9 (Hackable), and their curated definitions.
+All resolve to Glossary anchors and received reviewed-no-comparison
+dispositions. Troop Type and Trooper Classification are separate axes;
+Unit Profile and Profiles and Loadouts describe complementary levels
+of presentation. Their existing definitions already explain these
+distinctions. Attributes, Training and Orders, Hackable, Peripheral,
+Skills, Equipment and Weapons refer to mechanics or categories whose
+canonical identities own the relevant comparisons. ISC is nomenclature,
+not a mechanic. Preserve shared versus option-specific scope, missing
+Attributes, target-specific Hacking Program requirements and Peripheral
+notation without inventing redundant comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-52-final.json`
+(summary lines 53833–53866): 292 candidates, 280 accepted, twelve
+rejected; all 453 semantic entries reviewed (347 with comparisons,
+106 without), and 22 of 37 supporting entries reviewed. Overall,
+475 of 1,699 entries reviewed; 1,224 pending. No missing endpoints,
+stale decisions or orphan reviews. All four publication database
+hashes are unchanged.
+
+Next, review the fifteen pending supporting identities, then implement
+explicit validated applicability/coverage before broad catalog and
+expansion review. Semantic completion does not imply catalog coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
