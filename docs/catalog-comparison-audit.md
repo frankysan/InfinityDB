@@ -1107,6 +1107,31 @@ rejected; 208 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review named Mine profiles and ammunition-specific differences.
 
+### Systematic checkpoint 28 — Named Mine profiles
+
+Reviewed AP Mine, E/M Mine, Monofilament Mine, PARA Mine, Shock Mine and
+Viral Mine. Added four profile-level comparisons: AP/Shock,
+AP/Monofilament, E/M/PARA and Shock/Viral. These distinguish saving
+attributes, roll counts, damage and resulting States without duplicating
+the shared Mines placement and triggering comparison or constructing
+every possible pair.
+
+Evidence: verified English N5.3 and FAQ v0.1 SHA-256 pins; rulebook file
+pages 63–65, 72, 174–176 and 181, with the existing curated delivery
+and source reconciliation. Preserve Monofilament's printed Normal
+Ammunition, ARM=0 and Dead State effect; Viral's printed one BTS Save
+versus target-dependent BioWeapon (DA+Shock) resolution; and PARA's
+reference-marker discrepancy. Preserve the shared Mine object Silhouette
+discrepancy and existing Cybermine and Chest Mine exceptions.
+
+Report: `local/research/catalog-comparisons/systematic-28-final.json`
+(summary lines 50321–50354): 193 candidates, 181 accepted, twelve
+rejected; 214 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,471 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review the remaining Ammunition definitions and their existing
+comparisons, then related combined-ammunition and weapon-property effects.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

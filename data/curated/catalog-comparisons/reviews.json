@@ -1323,9 +1323,67 @@
         "semantic:equipment:dazer",
         "semantic:rule:difficult-terrain"
       ]
+    },
+    {
+      "facet": "mine-effects",
+      "endpoints": [
+        "semantic:weapon:ap-mine",
+        "semantic:weapon:shock-mine"
+      ]
+    },
+    {
+      "facet": "mine-effects",
+      "endpoints": [
+        "semantic:weapon:ap-mine",
+        "semantic:weapon:monofilament-mine"
+      ]
+    },
+    {
+      "facet": "mine-effects",
+      "endpoints": [
+        "semantic:weapon:e-m-mine",
+        "semantic:weapon:para-mine"
+      ]
+    },
+    {
+      "facet": "mine-effects",
+      "endpoints": [
+        "semantic:weapon:shock-mine",
+        "semantic:weapon:viral-mine"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:ap-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0aa7e8022b2143ff3ffafbb178d0c00c231245617b042324888a998bf99b4233",
+      "reason": "Reviewed N5.3 file pages 63, 65, 72, 174–175 and 181. Compare Shock Mine and Monofilament Mine. Shared Mine placement and triggering, PS 7, B 1, one ARM/2 Save rounded up, one Wound on failure subject to Immunity. Distinguish AP halving from ARM=0 and the printed Dead State effect; preserve shared Mine object Silhouette discrepancy."
+    },
+    "semantic:weapon:e-m-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20bb0c1ba77dd608e598303935f40483290407ec048da07032eeeb65c889b88f",
+      "reason": "Reviewed N5.3 file pages 64–65, 72, 175 and 181. Compare PARA Mine. Shared Mine placement and triggering, PS 7, B 1, two BTS/2 Saves rounded up, Non-Lethal, Isolated on failure plus IMM-B for HI/TAG/REM/VH; retain applicable Immunity and Guts conditions. Cybermine has a distinct Comms Attack and Reset mechanism; do not duplicate the shared Mines/Cybermine comparison."
+    },
+    "semantic:weapon:monofilament-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "de21c06d4aba134838b58d100a82aa743a052f79b84a2dc9c53a73a403ac85b1",
+      "reason": "Reviewed N5.3 file pages 63, 72, 174–175 and 181. Compare AP Mine. Shared Mine mechanics; PS 8, B 1, printed Normal Ammunition, one ARM=0 Save and Dead State effect. Preserve the printed State Trait rather than inferring a Shock or AP ammunition variant or unconditional death on contact."
+    },
+    "semantic:weapon:para-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad2fecef5dffdb4a373cadf5db105aaf0741d7b83d4f092093ce7e65834fec54",
+      "reason": "Reviewed N5.3 file pages 64–65, 72, 175–176 and 181. Compare E/M Mine. Shared Mine mechanics; B 1, Non-Lethal, one PH-6 Save, failed Save causes IMM-A; targets without PH are unaffected. Preserve PDF/Wiki single-asterisk versus Army double-asterisk reference-marker discrepancy; both Mine and PARA rules apply. Do not equate PARA Mine triggering with Boost."
+    },
+    "semantic:weapon:shock-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccd150f228f3845fb6c79f0752ca53d6e9aae1bf728e3b9a9e2b5d77a7bd5eee",
+      "reason": "Reviewed N5.3 file pages 63–65, 72, 174 and 181. Compare AP Mine and Viral Mine. Shared Mine mechanics; PS 7, B 1, one ARM Save, Shock wound and VITA 1 direct-to-Dead effect on failure subject to Immunity. Distinguish full ARM from AP halving and printed Shock from BioWeapon's target-dependent effects."
+    },
+    "semantic:weapon:viral-mine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab2db9b4bd07b6130309531e7e96b006f41f7b60e650f83dcc896e1ac95f4925",
+      "reason": "Reviewed N5.3 file pages 63–65, 72, 174 and 181. Compare Shock Mine. Shared Mine mechanics; PS 7, B 1, printed Normal Ammunition and one BTS Save. BioWeapon (DA+Shock) adds two total Saves and Shock effects only against VITA, subject to applicable Immunity; STR retains the printed baseline. Preserve distinction between printed roll count and target-dependent resolution."
+    },
     "semantic:equipment:dazer": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3a59ebe7bf0f1a7d55787a9e620dfa497e551fb4f15a13433d3d1fe6049bf69d",
@@ -6016,6 +6074,85 @@
         }
       ],
       "reviewedOn": "2026-11-30"
+    },
+    "semantic:weapon:ap-mine|semantic:weapon:monofilament-mine": {
+      "status": "accepted",
+      "fingerprint": "e3986c68ec3c0a8608877a0c5c72688e4749d0449593be0a436aa810415c9284",
+      "reason": "Contrast armor reduction with zero armor and a specific Dead State effect; do not treat Monofilament as AP ammunition.",
+      "description": "Both use the shared Mines mechanics and require one ARM-based Saving Roll. AP Mine has PS 7 and AP Ammunition, halving ARM (rounded up). Monofilament Mine has PS 8, Normal Ammunition, ARM=0 and the printed Dead State effect. They differ in both the saving calculation and the outcome.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            72,
+            174,
+            175,
+            181
+          ],
+          "section": "AP Ammunition, Mines, ARM=0, State and Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-mine|semantic:weapon:shock-mine": {
+      "status": "accepted",
+      "fingerprint": "0f178956c052342c66a794b0ccbc973d9dd4d704cd9af50544d671818b58a6dd",
+      "reason": "Compare the same base PS and roll count with armor reduction versus Shock's target-dependent effect.",
+      "description": "Both use the shared Mines mechanics at PS 7 with one ARM-based Saving Roll. AP Mine halves ARM, rounding up, while Shock Mine uses full ARM and Shock Ammunition, which sends a VITA 1 target directly to Dead State on a failed Saving Roll, subject to applicable exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            72,
+            181
+          ],
+          "section": "AP and Shock Ammunition, Mines and Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:e-m-mine|semantic:weapon:para-mine": {
+      "status": "accepted",
+      "fingerprint": "266c12cf0605fda1c637c6a0a24767af914bc4c2391b5cde5dc2de459c50a2cb",
+      "reason": "Compare two non-lethal Mine profiles by saving attribute and distinct State effects.",
+      "description": "Both are Non-Lethal Mines. E/M Mine has PS 7 and requires two BTS/2 Saving Rolls (rounding BTS up); failure causes Isolated State and also Immobilized-B for HI, TAG, REM and VH targets. PARA Mine requires one PH-6 Saving Roll, causing Immobilized-A on failure, and has no effect on a target without PH.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            72,
+            181
+          ],
+          "section": "E/M and PARA Ammunition, Mines and Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:shock-mine|semantic:weapon:viral-mine": {
+      "status": "accepted",
+      "fingerprint": "feb85d53b9d8e6eedffd11afe64c1cc452d61dea2f0043d99d37888ad062e3bd",
+      "reason": "Contrast unconditional Shock ammunition with BioWeapon's VITA-dependent DA+Shock, preserving the printed Viral profile.",
+      "description": "Both have PS 7 and use the shared Mines mechanics. Shock Mine requires one ARM Saving Roll with Shock Ammunition. Viral Mine instead prints one BTS Saving Roll with Normal Ammunition; its BioWeapon (DA+Shock) Trait requires two BTS Saving Rolls with Shock effects against VITA targets, but adds neither effect against STR targets. Applicable Immunity exceptions still apply.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            72,
+            174,
+            181
+          ],
+          "section": "Normal, DA and Shock Ammunition, Mines, BioWeapon and Weapon Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
     }
   }
 }
