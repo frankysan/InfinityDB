@@ -2270,6 +2270,98 @@
         "fingerprint": "9446ae839676425a5148e45e1eac0c627b6d17ed5c3d43ab5e815c73de59c43f",
         "reason": "Verified exact SymbioMate mapping and obligatory Saving Roll-triggered protection. The existing assignable-resource comparison distinguishes the optional SymbioBomb Pheroware declaration from the single-use defensive effect."
       }
+    },
+    "catalog:equipment:dazer": {
+      "semantic:equipment:dazer|semantic:equipment:deployable-cover": {
+        "status": "applicable",
+        "fingerprint": "ce85d231f06c2f67ac2ee1443591b9b4a7a80e8bef994d3e72e58fd8c9e3a76b",
+        "reason": "Exact Army link and curated contact placement, ZoC effect and Terrain (Total) exception verified; distinct from Perimeter scenery placement. Preserve unresolved Dazer S0/S1 discrepancy RR-AW-OBJECT-002."
+      },
+      "semantic:equipment:dazer|semantic:rule:difficult-terrain": {
+        "status": "applicable",
+        "fingerprint": "7409f04b1198c06819af5057036b61b145c029d4b56858255280a86f0bb4407b",
+        "reason": "Exact Dazer mapping verified; it creates the terrain characteristic during play, with a specific Terrain (Total) exception and removal conditions. Existing Silhouette conflict does not alter this distinction."
+      }
+    },
+    "catalog:equipment:deactivator": {
+      "semantic:equipment:deactivator|semantic:skill:activate-disco-ball": {
+        "status": "applicable",
+        "fingerprint": "f676066243e4ada4b9da636a81b57e497ba759fa2ab1415912030827e18d17f3",
+        "reason": "Exact Deactivator Army link verified; enemy removal and allied Disco Ball reactivation have separate targeting and Roll effects. Preserve Marker exclusion and same-Order trigger restriction."
+      }
+    },
+    "catalog:equipment:deployable-cover": {
+      "semantic:equipment:dazer|semantic:equipment:deployable-cover": {
+        "status": "applicable",
+        "fingerprint": "d81c15389daa50900bfc448433aca8cf3ba9883137f7cf835e846bc1360409df",
+        "reason": "Exact Deployable Cover mapping verified; both Cutting Foam and Vitroferro create Perimeter-placed S3 scenery rather than a Difficult Terrain zone."
+      },
+      "semantic:equipment:deployable-cover|semantic:equipment:nanoscreen": {
+        "status": "applicable",
+        "fingerprint": "09e514e713aae508c739106973a37b583bdc6ca23cf2c4234ba238e1157b59d6",
+        "reason": "Exact family mapping and both variants verified: Cutting Foam denies enemy benefits, Vitroferro replaces ordinary Cover MODs with +6 Saving Roll MOD subject to the 12 defense cap. Neither is equivalent to personal Nanoscreen protection."
+      },
+      "semantic:equipment:deployable-cover|semantic:skill:sapper": {
+        "status": "applicable",
+        "fingerprint": "19cf354598fdb89138b5bbb59905625c351fbc0786389a2117baa178ced29214",
+        "reason": "Exact family mapping verified; both variants require placed scenery, contact and obscuration, whereas Sapper establishes a personal stationary Foxhole State. Preserve variant selection and non-stacking restrictions."
+      }
+    },
+    "catalog:equipment:holomask": {
+      "semantic:equipment:holomask|semantic:equipment:holoprojector": {
+        "status": "applicable",
+        "fingerprint": "803feccfb76a6d4db43d1d2e4b617032b2fbb3e267d083dbd2a3e8afc34b098b",
+        "reason": "Exact HoloMask Army link and linked State verified; real-profile disguise differs from Holoecho duplication. Preserve the canonical combined-use permission."
+      },
+      "semantic:equipment:holomask|semantic:skill:decoy": {
+        "status": "applicable",
+        "fingerprint": "ba35d0c5a900c724450567803b42d8cc6b26350778788a81af3a6bf86ceb3603",
+        "reason": "Exact mapping and HoloMask State verified; same-faction/Sectorial and Silhouette disguise restrictions retain the real profile. Decoy instead conceals the real representation among static deployment replicas."
+      },
+      "semantic:equipment:holomask|semantic:skill:impersonation": {
+        "status": "applicable",
+        "fingerprint": "4451980e59dd6277f0cd3fa51dac12cfc2de6bd8f854b4e987204dbe91c437a0",
+        "reason": "Exact mapping and linked disguise State verified; HoloMask remains a Model representation, not an Impersonation Marker. Retain the canonical distinction and permitted-model restrictions."
+      }
+    },
+    "catalog:equipment:holoprojector": {
+      "semantic:equipment:holomask|semantic:equipment:holoprojector": {
+        "status": "applicable",
+        "fingerprint": "0ba06308fbf43d297212c699bbfe4f975e3aa93c475c727fd073b85d7ec1b526",
+        "reason": "Exact Holoprojector Army link and Holoecho State verified; multiple representations differ from identity disguise, while the established comparison permits combined use."
+      },
+      "semantic:equipment:holoprojector|semantic:skill:camouflage": {
+        "status": "applicable",
+        "fingerprint": "915ec9929449956696f8a9aca7da2c2cda83fc88454b21aff548836378b233fe",
+        "reason": "Exact mapping and NFB label verified; Holoecho duplicates act with the bearer and can be hit, unlike the usual protected Camouflage Marker. Preserve independent duplicate cancellation and Coherency rules."
+      },
+      "semantic:equipment:holoprojector|semantic:skill:decoy": {
+        "status": "applicable",
+        "fingerprint": "f3f9ccd8bfd9ac416f35521eac8d0caf439e017053545752a8f29740a5d9a476",
+        "reason": "Exact mapping and Holoecho activation conditions verified; moving, regenerable representations differ from static deployment replicas. Existing Coherency and cancellation qualifications remain."
+      }
+    },
+    "catalog:equipment:nanoscreen": {
+      "semantic:equipment:deployable-cover|semantic:equipment:nanoscreen": {
+        "status": "applicable",
+        "fingerprint": "ea195754eeeffa4beacd07e98e3cb7729e3487ba2269c402a52aa60dde6a334a",
+        "reason": "Exact Nanoscreen mapping and personal automatic modifiers verified; unlike either Deployable Cover variant, it does not depend on scenery contact or grant actual Partial Cover."
+      },
+      "semantic:equipment:nanoscreen|semantic:rule:cover": {
+        "status": "applicable",
+        "fingerprint": "0e887bad3515f3a5649ac4c3349a6ca395659a8c62741f8ce2288b27671cd703",
+        "reason": "Exact Nanoscreen mapping and -3 BS/+3 Saving Roll effects verified. Retain Comms and CC exclusions and distinguish actual scenery-based Cover from personal protection, without inferring stacking."
+      },
+      "semantic:equipment:nanoscreen|semantic:skill:mimetism": {
+        "status": "applicable",
+        "fingerprint": "ad7b6904068f713546818f2047bded16cf78a6c0cf6eb5c121693f73d2675457",
+        "reason": "Exact Nanoscreen mapping verified; its Saving Roll benefit and eligible BS Attack scope differ from Mimetism's variable attack/Discover penalties. Preserve distinct countermeasures."
+      },
+      "semantic:equipment:nanoscreen|semantic:skill:sapper": {
+        "status": "applicable",
+        "fingerprint": "b0ef1f97e75d3f3f56f64bb3be0858cbd7acd331c4c5dc51dfbc25e4eb176e7a",
+        "reason": "Exact Nanoscreen mapping verified; automatic personal protection does not require stationary Foxhole State or provide Sapper's actual Partial Cover, Courage and Mimetism."
+      }
     }
   },
   "itemReviews": {
@@ -2367,6 +2459,36 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "ae13bc176c24db076670cbae01c58b3ecf36a85bf32e8f18b8b6d53df0332fa0",
       "reason": "Verified exact SymbioMate identity and obligatory single-use protection. Both existing comparisons apply; Immunity (Enhanced) and ARM/BTS replacement have different Comms Attack applicability."
+    },
+    "catalog:equipment:dazer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0fefff25af73693c1f519c6f62b880952a3716099e7fc2207a83c8e6ab85c3d7",
+      "reason": "Verified exact catalog identity, contact placement, generated Difficult Terrain and Terrain (Total) exception. Both existing comparisons apply; retain RR-AW-OBJECT-002."
+    },
+    "catalog:equipment:deactivator": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fdf2c6aae0307e205b6cc5d197faf9d9d9e8513d10fc888d0fa0251d35522def",
+      "reason": "Verified exact Deactivator identity and enemy removal restrictions. The canonical allied Disco Ball reactivation comparison applies."
+    },
+    "catalog:equipment:deployable-cover": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "feb6547bfcfa02f1a7cf1cc90b21282824b9f78e68908bcba87cbebbcb241261",
+      "reason": "Verified exact catalog identity and both Cutting Foam and Vitroferro definitions. All three canonical comparisons apply with variant-specific benefits, defense cap and contact/obscuration requirements."
+    },
+    "catalog:equipment:holomask": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "863fad30b6c88c1d1ade90b91db0ed01e4117615379987d892561d117a50856f",
+      "reason": "Verified exact HoloMask identity and linked State. All three canonical comparisons apply while retaining permitted disguise, real-profile and combined-use distinctions."
+    },
+    "catalog:equipment:holoprojector": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e24d6f850809461886fb916cce02623b0e44f4a2970b5ba76280fd4695b7c379",
+      "reason": "Verified exact Holoprojector identity and linked Holoecho State. All three comparisons apply with activation, mobility, Coherency and separate cancellation qualifications."
+    },
+    "catalog:equipment:nanoscreen": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "edc3a415d5d80f915dba2024dd3f0483a543f6be3452d24e48477a50096b126a",
+      "reason": "Verified exact Nanoscreen identity and eligible BS Attack modifiers. All four canonical comparisons apply; retain Comms and CC exclusions and distinguish personal protection from actual Cover."
     },
     "scoped:scenario:annihilation:rule:scenario:killing": {
       "status": "reviewed-no-comparison",

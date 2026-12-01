@@ -1956,6 +1956,32 @@ Next, review the remaining Equipment groups, including terrain and cover,
 deception, mobility and electronic protection. Check unmapped or
 family-only variant coverage explicitly before completing those items.
 
+### Systematic checkpoint 58 — Terrain, cover and deception Equipment
+
+Reviewed six exact catalog identities: Dazer, Deactivator, Deployable
+Cover, HoloMask, Holoprojector and Nanoscreen. Accepted sixteen
+applicability decisions covering thirteen distinct canonical pairs.
+
+Retain the distinction between contact placement, Perimeter placement,
+generated terrain and actual Partial Cover. Both Cutting Foam and
+Vitroferro are covered, including their different benefits, the defense
+cap and non-stacking restrictions. Nanoscreen remains personal protection
+rather than actual Cover. The Dazer Silhouette discrepancy
+(RR-AW-OBJECT-002) remains unresolved. Deactivator's enemy removal is
+distinct from allied Disco Ball reactivation. HoloMask and Holoecho
+retain their distinct representation, activation and cancellation rules.
+
+Report: `local/research/catalog-comparisons/systematic-58-final.json`
+(summary lines 58078–58092): 49 applicable and 278 pending applicability
+decisions; 25 of 316 catalog entries reviewed. Overall, 515 of 1,699
+items reviewed. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review the six remaining Equipment entries: AI Motorcycle,
+Motorcycle, Bangbomb, Firewall, ECM and TinBot. Check the family-to-variant
+mapping for ECM and TinBot before closing their reviews.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
