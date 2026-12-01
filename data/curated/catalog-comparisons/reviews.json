@@ -1407,9 +1407,70 @@
         "semantic:weapon-property:k1",
         "semantic:weapon-property:monofilament"
       ]
+    },
+    {
+      "facet": "defense-attribute",
+      "endpoints": [
+        "semantic:trait:arm-0",
+        "semantic:trait:bts-0"
+      ]
+    },
+    {
+      "facet": "target-eligibility",
+      "endpoints": [
+        "semantic:trait:bioweapon",
+        "semantic:trait:target-attribute"
+      ]
+    },
+    {
+      "facet": "saving-roll-count",
+      "endpoints": [
+        "semantic:ammunition:da",
+        "semantic:trait:continuous-damage"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:trait:anti-materiel": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "3d6baf80fb96384411302863cca28b6420d7bf196a3d09ef90cf831b82fa49d4",
+      "reason": "Reviewed N5.3 English file pages 174 and 177 and existing source reconciliation. Anti-materiel extends applicable ammunition to structures and scenery; it is not a Saving Roll modifier, a separate damage type or a universal STR-target restriction. Keep the specific scenario and scenery rules and the unresolved Kobra Pistol CC Trait conflict (SRC-021). No useful standalone alternative."
+    },
+    "semantic:trait:arm-0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce94a97159e903ebe3be52e35329d2f6a4b9d7076c6daa82801202d3af6538d2",
+      "reason": "Reviewed N5.3 English file pages 63, 95–96 and 174–175. Compare BTS=0: same zeroing mechanism, different Saving Attribute. Distinguish zeroing from AP halving, automatic failure and State: Dead. Applicable Trait or ARM-based Immunity can remove the modifier while retaining the Saving Roll; preserve the printed Monofilament example."
+    },
+    "semantic:trait:bioweapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "53af6cc6afd7b4d8d77c0e24b39ae63a1d931b610d23b90ab5b993d7bda8ddf3",
+      "reason": "Reviewed N5.3 English file pages 63–65, 174–175 and 177. Compare Target (Attribute): BioWeapon adds DA+Shock against VITA only rather than making STR targets immune to the underlying weapon. Preserve the printed Normal baseline against STR, conditional VITA 1 Shock effect, applicable Immunity, and separate Viral Weapon Property."
+    },
+    "semantic:trait:bts-0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1d899e40d97e9c718e78281533d827b0fcf2bbf497a5a5305268f8af72a51594",
+      "reason": "Reviewed N5.3 English file pages 63, 95–96 and 174–175. Compare ARM=0: same reduction to zero, distinct Attribute. Do not equate BTS=0 with AP halving or automatic failed Saving Rolls; preserve applicable Trait and BTS-based Immunity."
+    },
+    "semantic:trait:continuous-damage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "354a8b99edde5fa6270e0c49ba4d0a9e51f3d0888274d0665fb1872227fb7135",
+      "reason": "Reviewed N5.3 English file pages 64, 95–96 and 175 and curated Critical clarification. Compare DA's two mandatory hit rolls with conditional repetition after a failed hit roll until success or Dead State. A failed extra Critical roll does not initiate a new chain. Applicable Trait or Attribute-based Immunity can negate the repetition without removing the ordinary or extra Critical roll."
+    },
+    "semantic:trait:non-lethal": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c1ac802bfdac8a88164d82b418000d5ddecd3d438c46c5c59e86231141d53c60",
+      "reason": "Reviewed N5.3 English file pages 95–96 and 175. Prevents Wounds even when additional ammunition is combined, but does not automatically remove required Saving Rolls or other effects. Explicit exception to Immunity, including the printed Flash Pulse case. Non-Lethal is a separate effect constraint, not an alternative to an ammunition type or State Trait."
+    },
+    "semantic:trait:state": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2190a904faa588c76f5cb93826c82b06c94979b33260f22b252a7c82d156e7fb",
+      "reason": "Reviewed N5.3 English file pages 95–96, 175 and 177. Generic State Trait identifies the profile-specified State; resolve the particular weapon's conditions and required Saving Rolls rather than infer universal automatic application. Preserve Monofilament and Flash Pulse Immunity examples and explicit State: Stunned exception. No single useful standalone alternative to this generic effect descriptor."
+    },
+    "semantic:trait:target-attribute": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ee677e6031331355cd9fffd2ad822464d22989701f81fd7a78289d133e7870b4",
+      "reason": "Reviewed N5.3 English file pages 174–175 and 177 and curated target-eligibility definition. Compare BioWeapon: Target (Attribute) restricts whether the weapon has any effect to VITA or STR as specified; an ineligible target does not make a Saving Roll. BioWeapon restricts only the added DA+Shock effects. Do not confuse target durability Attribute with the Saving Roll Attribute."
+    },
     "semantic:weapon-property:ap-da": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "89d0e3ae292ea787a132b86ea980f35b3f2f2b0702ea399f95d2289dbc533d63",
@@ -1477,8 +1538,8 @@
     },
     "semantic:ammunition:da": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d164336eaf6f9355f29e2db554e1f87bfa4224028997e8230b6824a1e9f4429a",
-      "reason": "Reviewed N5.3 English file pages 63–65 and 67, Spanish file page 67 and curated Immunity reconciliation. Retain AP, EXP and T2 comparisons: two mandatory Saving Rolls per hit, one Wound per failed roll, and one additional roll per Critical. The second roll remains mandatory after failure or Unconscious. Combined AP+DA changes the applicable Attribute without adding a separate Critical roll for each component. T2 differs in Wounds per failed hit roll."
+      "fingerprint": "f090d7c70859a193a5f01fedff4bb0365f44a65eb55b4c310aa7200ee312f5ad",
+      "reason": "Reviewed N5.3 English file pages 63–65 and 67, Spanish file page 67 and curated Immunity reconciliation. Retain AP, EXP and T2 comparisons: two mandatory Saving Rolls per hit, one Wound per failed roll, and one additional roll per Critical. The second roll remains mandatory after failure or Unconscious. Combined AP+DA changes the applicable Attribute without adding a separate Critical roll for each component. T2 differs in Wounds per failed hit roll. Compare Continuous Damage (N5.3 file page 175): DA has a fixed mandatory roll count rather than repetition conditional on failure; Continuous Damage does not apply to the extra Critical roll."
     },
     "semantic:ammunition:em": {
       "status": "reviewed-with-comparisons",
@@ -6475,6 +6536,66 @@
             183
           ],
           "section": "Normal, DA, Shock, Combined Saving Roll, BioWeapon and Weapon Charts"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:ammunition:da|semantic:trait:continuous-damage": {
+      "status": "accepted",
+      "fingerprint": "5a7cb753761e4a1cb0f01e74901ffedf0e55a5f3087725b9ead18f1c2072cd40",
+      "reason": "Contrast fixed mandatory Saving Roll count with conditional repetition; retain the distinct additional Critical roll.",
+      "description": "Both can cause multiple Wounds from a hit. DA requires two mandatory Saving Rolls per hit, even if the first succeeds or fails. Continuous Damage instead requires another Saving Roll after a failed hit roll, repeating until a roll succeeds or the target enters Dead State. A Critical adds one extra Saving Roll for either; failure of that extra roll does not start a Continuous Damage chain.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            95,
+            96,
+            175
+          ],
+          "section": "DA, Immunity and Continuous Damage"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:trait:arm-0|semantic:trait:bts-0": {
+      "status": "accepted",
+      "fingerprint": "205d15a5671528cb392cf1a95a7fb67828316a347d746e60077ecfdbc28c4eb4",
+      "reason": "Compare identical zeroing mechanisms applied to different Saving Attributes.",
+      "description": "Both reduce a target's specified defense Attribute to zero when making a Saving Roll. ARM=0 affects ARM; BTS=0 affects BTS. Neither is AP's halving mechanic or an automatic failed roll. Applicable Trait or Attribute-based Immunity can negate the reduction without removing the Saving Roll itself.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            95,
+            96,
+            174,
+            175
+          ],
+          "section": "AP, Immunity, ARM=0 and BTS=0"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:trait:bioweapon|semantic:trait:target-attribute": {
+      "status": "accepted",
+      "fingerprint": "ad762423bdd7bbb42eabf24f5033757295e3a52fad1ffb40a466a8401deef656",
+      "reason": "Distinguish a conditional additional ammunition effect from a restriction on whether the weapon has any effect.",
+      "description": "Both distinguish targets by their durability Attribute. BioWeapon applies DA+Shock only to VITA targets; against STR targets it adds neither effect and the printed weapon profile remains applicable. Target (Attribute) instead makes the weapon effective only against targets with its specified VITA or STR Attribute. A target lacking that Attribute makes no Saving Roll against that weapon or equipment.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            175,
+            177
+          ],
+          "section": "Normal, DA, Shock, BioWeapon, Target (Attribute) and Viral CC Weapon"
         }
       ],
       "reviewedOn": "2026-12-01"

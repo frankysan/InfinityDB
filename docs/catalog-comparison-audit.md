@@ -1185,6 +1185,32 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining Weapon Traits governing Saving Rolls, damage,
 State effects and target eligibility.
 
+### Systematic checkpoint 31 — Damage and target-eligibility Traits
+
+Reviewed eight remaining Weapon Traits: Anti-materiel, ARM=0, BioWeapon,
+BTS=0, Continuous Damage, Non-Lethal, State and Target (Attribute).
+Added three accepted comparisons: ARM=0/BTS=0, BioWeapon/Target
+(Attribute), and DA/Continuous Damage. Refreshed the DA review to retain
+its existing ammunition comparisons alongside the new Trait comparison.
+Anti-materiel, Non-Lethal and State have no useful standalone alternative.
+
+Evidence: verified English and Spanish N5.3 and English FAQ v0.1
+SHA-256 pins; English rulebook file pages 63–65, 95–96, 174–175 and 177.
+Distinguish zeroing from halving defense Attributes, fixed mandatory
+Saving Rolls from conditional repetition, and target-dependent additional
+effects from restrictions on target eligibility. Preserve the extra
+Critical roll exception for Continuous Damage, applicable Immunity,
+Non-Lethal precedence, the State: Stunned exception and the unresolved
+Kobra Pistol CC Anti-materiel source conflict (SRC-021).
+
+Report: `local/research/catalog-comparisons/systematic-31-final.json`
+(summary lines 50704–50737): 204 candidates, 192 accepted, twelve
+rejected; 243 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,442 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next review remaining Weapon Traits governing attack declarations,
+Burst, attack Attributes and Templates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
