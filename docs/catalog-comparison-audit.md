@@ -1736,6 +1736,34 @@ Remaining semantic inventory: seven general rules, two Fireteam terms
 and twelve profile-help records. Finish these before the supporting layer
 and explicit catalog comparison applicability work.
 
+### Systematic checkpoint 51 — Game rules and Fireteam terminology
+
+Reviewed seven remaining general rules and two Fireteam terms. Accepted
+Game Modes / Standard Game, Reinforcements Extra / Standard Game, and
+Linkable / Pure Fireteam. Distinguish recommended setup presets from actual
+scoring and ending rules, optional force organization from victory conditions,
+and historical membership shorthand from historical composition terminology.
+
+Deployment Phase, Game Sequence, Replacing Game Elements and Specialist
+Troops received no standalone comparisons: shared procedures or scoped
+classification. Preserve the N4-origin Reinforcements annex warning and
+historical Fireteam terminology provenance; neither Linkable nor Pure
+Fireteam is a current universal binary attribute.
+
+Evidence: verified English N5.3 and ITS Season 18 PDF SHA-256 pins;
+English file pages 6, 15–17, 22, 132–133, 135, 146–147, 152, 154–155,
+ITS18 file page 27 and existing curated reconciliations, including
+RS-FT-TERM-001/002 in [rules semantics](rules-semantics.md).
+
+Report: `local/research/catalog-comparisons/systematic-51-final.json`
+(summary lines 53833–53866): 292 candidates, 280 accepted, twelve
+rejected; 441 of 453 semantic and 22 of 37 supporting entries reviewed,
+1,236 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+
+Only twelve profile-help records remain in the semantic layer. Finish
+these before the supporting layer and explicit catalog applicability work.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

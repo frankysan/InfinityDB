@@ -2023,9 +2023,75 @@
         "semantic:skill-type:aro",
         "semantic:skill-type:automatic"
       ]
+    },
+    {
+      "facet": "game-format-scope",
+      "endpoints": [
+        "semantic:rule:game-modes",
+        "semantic:rule:standard-game"
+      ]
+    },
+    {
+      "facet": "game-format-scope",
+      "endpoints": [
+        "semantic:rule:reinforcements-extra",
+        "semantic:rule:standard-game"
+      ]
+    },
+    {
+      "facet": "fireteam-terminology",
+      "endpoints": [
+        "semantic:fireteam-term:linkable",
+        "semantic:fireteam-term:pure-fireteam"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:fireteam-term:linkable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e768efd3d15217a8ec2fdec9e4d72b1d05ba36b7f04e24df558091d695151ecc",
+      "reason": "Reviewed N5.3 English file pages 132–133 and 135 and existing historical terminology reconciliation RS-FT-TERM-001/002. Compare Pure Fireteam: membership eligibility is contextual to the Army chart, not a universal Unit boolean or an assurance of composition bonuses."
+    },
+    "semantic:fireteam-term:pure-fireteam": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f644c1d221d63d828d2e5b0e49edeb580f2e7c082d9dbed9f27d60944f0d857a",
+      "reason": "Reviewed N5.3 English file pages 132–133 and 135 and existing historical terminology reconciliation RS-FT-TERM-002. Compare Linkable; preserve historical community provenance and current same-Unit/chart-equivalent Fireteam Level rather than an authoritative pure/impure classification."
+    },
+    "semantic:rule:deployment-phase": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8b783a8112f4f44293cbefbae1212c93ffffe33becc1ad58aa6773ad95e5b211",
+      "reason": "Reviewed N5.3 English file pages 15–16 and curated definition. Shared setup phase and reserve sequence, not an independent deployment Skill. Preserve whole-base placement, contact prohibitions, permitted measurements and scoped deployment exceptions; concrete deployment methods have separate comparisons."
+    },
+    "semantic:rule:game-modes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c3717509870210ff9417a1648bce57a1cfdecb9f2fbb06ab310857b077481398",
+      "reason": "Reviewed N5.3 English file pages 6 and 146–147. Compare Standard Game: recommended setup presets and time estimates do not define scoring, duration or end conditions. Preserve scenario overrides and separate army-level Retreat thresholds."
+    },
+    "semantic:rule:game-sequence": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5b31a82be206ec701d86fe87429d9c17065ab68edf33cb56301cc5ca6d488eea",
+      "reason": "Reviewed N5.3 English file pages 16–17. Shared round and turn structure rather than another activation mechanism. Preserve fixed player order, Tactical Phase substep sequence, Impetuous exception in Retreat, both players' States Phase checks, no ARO from those rolls and no carry-over of unused Orders."
+    },
+    "semantic:rule:reinforcements-extra": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccd86a5c33ad084178cb17ebd7f2e36e1908b4249b0d8a71803335b1144b59b8",
+      "reason": "Reviewed N5.3 English file page 6, ITS18 file page 27 and existing curated N4-origin annex reconciliation. Compare Standard Game: an optional force-organization and later-deployment procedure, not replacement scoring. Preserve the unresolved N5-specific procedure status; do not infer universal current allowances from N4."
+    },
+    "semantic:rule:replacing-game-elements": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "683dd6cd0ce187a6dfc18b5125ea881da80ae7d588b9c6ae23349e48938f2aed",
+      "reason": "Reviewed N5.3 English file page 22 and curated definition. Shared positioning procedure when another rule requires replacement, not an independent movement or profile-change effect. Preserve equal/different base placement, new contact without canceling Engaged and mandatory no-fit Immobilized-A with its special cancellation condition or Equipment removal."
+    },
+    "semantic:rule:specialist-troops:standard": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "138c84d424a2e7a5d08f29e10888d19b52045559d8d5da40b389d970dc7087fd",
+      "reason": "Reviewed N5.3 English file pages 152, 154–155 and curated standard eligibility list. Scenario-dependent classification rather than a separate Skill; preserve qualifying roles, Non Specialist exception and prohibition on Doctors/Engineers using Peripherals for specialist tasks. Specialist Operative and concrete roles retain their own mechanics."
+    },
+    "semantic:rule:standard-game": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "98c00804d9cc8dd09780241fd0b76eee0dae19f226084d52996f85e85e6a9c21",
+      "reason": "Reviewed N5.3 English file pages 6 and 146–147, ITS18 file page 27 and existing curated Reinforcements reconciliation. Compare Game Modes and Reinforcements Extra. Preserve three rounds, surviving non-Null Trooper Cost, tie and specific early Retreat ending; do not override scenario victory or end conditions."
+    },
     "semantic:rule:automatic-reaction-order": {
       "status": "reviewed-no-comparison",
       "fingerprint": "452aa03b291a49abdd3bb0c08eb28d548a7ba291a0463f68bfb6e358639e3552",
@@ -9982,6 +10048,66 @@
             76
           ],
           "section": "Automatic Reaction Order; Automatic and ARO Skills"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:game-modes|semantic:rule:standard-game": {
+      "status": "accepted",
+      "fingerprint": "a14363ebd0f754f04b617cd24f0185c400182244bf786651b5c4380f7ec61a31",
+      "reason": "Distinguish recommended setup presets from a specific game's victory and ending rules.",
+      "description": "Game Modes lists recommended Army Points, SWC, table and Deployment Zone sizes, and estimated playing times. A Standard Game instead defines a battle of attrition lasting three Game Rounds, scored by surviving Trooper Cost, with an earlier ending under its Retreat! rule. The Standard Games setup row's estimated playing time is not a game-ending condition; scenario-specific setup and scoring take precedence.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            6,
+            146,
+            147
+          ],
+          "section": "Game Modes; Standard Game; Missions and Free Games"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:rule:reinforcements-extra|semantic:rule:standard-game": {
+      "status": "accepted",
+      "fingerprint": "c7d32a1c39b5e583f30ff0dcaa9dd4f9cea82c99e693ffe5e41bb88bf2c411c8",
+      "reason": "Contrast optional force organization and deployment with the ordinary game's scoring framework, not mutually exclusive formats.",
+      "description": "Standard Game defines the ordinary attrition victory and ending conditions. Reinforcements is an optional Extra that adds a separate Reinforcement Section and a later deployment procedure, rather than a replacement victory condition. N5.3 and ITS Season 18 reference the Extra, but the detailed published annex remains N4-origin; agree on the applicable annex and scenario rules before play.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            6,
+            146
+          ],
+          "section": "Game Modes; Standard Game"
+        },
+        {
+          "sourceId": "reinforcements-its-season-18",
+          "filePages": [
+            27
+          ],
+          "section": "Reinforcements"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:fireteam-term:linkable|semantic:fireteam-term:pure-fireteam": {
+      "status": "accepted",
+      "fingerprint": "02cdf5979bf19f9c963af4c0a9aa2d723e5f64fcf6b577c8f1e00b9417f35a7f",
+      "reason": "Distinguish historical membership shorthand from historical composition shorthand; neither is a current binary classification.",
+      "description": "Linkable is historical official shorthand for a Trooper's ability to participate in Fireteams. Pure Fireteam is community shorthand rooted in the older same-Unit composition bonuses. In N5, membership depends on the Army's Fireteams Chart and applicable restrictions, while Fireteam Level depends on same-Unit or chart-equivalent members. Eligibility to join does not necessarily increase that level; neither historical term is a current universal yes/no property.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            132,
+            133,
+            135
+          ],
+          "section": "Fireteams: Basic Rules; Fireteams Chart; Fireteam Bonuses"
         }
       ],
       "reviewedOn": "2026-12-01"
