@@ -3490,6 +3490,47 @@ The remaining inventory is 738 Units and 40 Scenarios.
 Next: Unit comparison research, starting with source-backed identity
 and profile-equivalence scoping for coherent functional groups.
 
+### Systematic checkpoint 107 — Unit research preparation
+
+Prepared a reusable, non-runtime evidence index using
+`tools.data.prepare_unit_comparisons`. The extractor joins each published
+Unit route to its logical identity and all Army-local source occurrences.
+It validates publication and archive pins, every member hash, source ID,
+and source position. Deduplication preserves exact profile-group and
+top-level option payloads, with all source locators, Army kind and
+availability kind retained. No inferred profile/loadout combinations
+or new accepted comparisons are generated.
+
+Report: `local/research/catalog-comparisons/systematic-107-unit-index-v2.json`.
+SHA-256: `30689d104c3468e4dec59beff74d5c011163ee5246bfec24e6ade8d856b4b39a`.
+All 738 Unit endpoints map to 4,146 source occurrences in 58 archive
+members, reduced to 1,550 distinct exact Unit payload variants.
+There are 341 discovery groups: 103 exact profile-stat groups,
+41 profile-shape groups, 81 profile role-item groups and 116 loadout
+role-item groups. 292 groups have at most twelve members.
+The groups cover 737 Units; Su-Jian needs manual discovery.
+Coverage is not a review disposition.
+
+Use the directory on line two to locate a Unit by logical ID and
+read its single evidence row. Prefer small stat/role groups; inspect
+complete source groups, option qualifiers and availability contexts
+before selecting comparisons. Profile and loadout role hints remain
+separate. Auxiliary profiles can create matches between otherwise
+different Units, so never interpret a shared stat signature as
+whole-Unit equivalence. Reinforcement and ordinary source groups
+remain separate; standard and optional mercenary flags are retained
+at the occurrence level.
+
+Initial promising groups include S4 support REMs and comparable
+line infantry/support specialists. Start with one coherent group;
+select only useful pairs, validate descriptions against exact raw
+source locators, regenerate ledger fingerprints, and commit reviewed
+endpoints incrementally. Review unique or ungrouped Units manually.
+
+No review decisions changed: 921/1,699 items reviewed, 445 accepted
+and twelve rejected pairs. All 738 Units and 40 Scenarios remain
+pending substantive research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -144,9 +144,26 @@ def build_index(
         {"key": json.loads(key), "logicalIds": sorted(ids)}
         for key, ids in sorted(groups.items()) if len(ids) >= 2
     ]
+    covered = {unit_id for candidate in candidates for unit_id in candidate["logicalIds"]}
     counts["units"] = len(rows)
     counts["candidateGroups"] = len(candidates)
+    counts["candidateUnits"] = len(covered)
+    counts["unitsWithoutCandidateGroup"] = len(rows) - len(covered)
     return {"counts": dict(counts), "groups": candidates, "units": rows}
+
+
+def index_text(header: dict[str, Any], index: dict[str, Any]) -> str:
+    """Provide one line per record and an exact directory for bounded reads."""
+    first_unit_line = max(1, len(index["groups"])) + 6
+    directory = {
+        row["logicalId"]: [row["slug"], line]
+        for line, row in enumerate(index["units"], start=first_unit_line)
+    }
+    output = compact(header)[:-1] + ',\n"unitDirectory":' + compact(directory)
+    output += ',\n"groups":[\n'
+    output += ",\n".join(compact(row) for row in index["groups"]) + '\n],\n"units":[\n'
+    output += ",\n".join(compact(row) for row in index["units"]) + "\n]}\n"
+    return output
 
 
 def main() -> None:
@@ -171,11 +188,7 @@ def main() -> None:
     header = {"formatVersion": 1, "archiveSha256": archive_hash,
               "publicationSha256": publication["sha256"],
               "policySha256": report["policySha256"], "counts": index["counts"]}
-    # One record per line: bounded, direct retrieval of an individual unit or group.
-    output = compact(header)[:-1] + ',\n"groups":[\n'
-    output += ",\n".join(compact(row) for row in index["groups"]) + '\n],\n"units":[\n'
-    output += ",\n".join(compact(row) for row in index["units"]) + "\n]}\n"
-    write_audit_text_or_exit(parser, args.output, output)
+    write_audit_text_or_exit(parser, args.output, index_text(header, index))
     print(json.dumps(index["counts"], indent=2))
 
 
