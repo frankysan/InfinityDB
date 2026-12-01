@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26",
+        "search:d7e0d3d02cd6d0cf0e287aab349822b41ad542f134db4adb3698b00e6e513fd0"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26",
+        "search:da033771b18c175ee1e2f1e4177973d8373b5e1b0ef9a3b9bb49ea00020537a7"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:b4c2bc87866a639e7280cdd9078866a703fd4c82bf06feef705ac27b0bf8dcb6",
+        "search:dc794a637a57a867d0aea8642713e100308afb0b085ced9314e3a70c204b2bfc"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:85f41899957d99c0f24feb128db66d703a3cb8a1ee834c73392c7112f042d0d3",
+        "search:ee8c549619e2fc97d38fc836f7f497ab176b7c6f3001898764c8be9f88829b6e"
+      ]
+    },
+    {
       "facet": "army-roster-scope",
       "endpoints": [
         "search:a9eb75a98eea735757bc49a810d562cffd505dbe6d5ab6042f5500bab4b019df",
@@ -4882,6 +4910,46 @@
     }
   },
   "itemReviews": {
+    "search:6ddc5c654303fc331e15f20ed10dd6599df3fd00b6b30875cd356493c3cafca6": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "888bc17ac89fb1c5e9aa7f363edba2e44afcc1325bec6d24fea6b2493d68d5ac",
+      "reason": "Verified exact Army-local chart ID 199 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. Own spec 0/0/0 is not a standalone combined limit. Bolt reinforcement group permits Duo/Haris/Core with 1–4 Bolt Reinf and 0–1 Blocker Reinf; Squalos group permits Duo with exactly one Squalo Reinf and 0–1 Bolt Reinf; separate reinforcement Wildcards. Parent limits retained independently. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:85f41899957d99c0f24feb128db66d703a3cb8a1ee834c73392c7112f042d0d3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3ee07a22b4ec3821d70c741e0665ba8a32a1fb9411554baaf243f0e8051727d4",
+      "reason": "Verified exact Army-local chart ID 105 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, one Haris, unlimited Duo. Varuna and Undertow alternative required groups, Cavalry Duo, Forward Montesa exactly two knights, separate Wildcards. Preserve Varuna Div. profile qualifiers; compare Acontecimento."
+    },
+    "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "57c0d4f74b346c647510baf0730dc3c1a5e8aad347a326bd141acb144bb97154",
+      "reason": "Verified exact Army-local chart ID 104 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, one Haris, unlimited Duo. Fusiliers minimum one, Neoterra ORC/Bolt required alternatives, Ultima Ratio Squalo/Maximus alternatives, CSU Duo and separate Wildcards. Compare main Army and Kestrel."
+    },
+    "search:b4c2bc87866a639e7280cdd9078866a703fd4c82bf06feef705ac27b0bf8dcb6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "caf9e592ce68ede3f68d13b73b86411472dee6e6c13c3152aee56cb6983e2ad2",
+      "reason": "Verified exact Army-local chart ID 106 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, two Haris, unlimited Duo. Fusiliers and Nisses minimum one respective member; Alpha ORC/Varg alternatives; Beta Karhu/Hospitaller FTO/Bøyg alternatives; Bulleteer Duo and separate Wildcards. Compare Military Orders."
+    },
+    "search:d7e0d3d02cd6d0cf0e287aab349822b41ad542f134db4adb3698b00e6e513fd0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a51436570437116766ceb06eb3fb5329b9042b0df8ac598526ff3aa27125bad",
+      "reason": "Verified exact Army-local chart ID 101 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. No Core, one Haris, two Duo. Two composition groups (Duo only and Duo/Haris), no separate Wildcard pool. Compare Neoterra; do not transfer the latter's member options."
+    },
+    "search:da033771b18c175ee1e2f1e4177973d8373b5e1b0ef9a3b9bb49ea00020537a7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43298c863541122b1797afde47a7df8cde3c87552d11b9b9d499b86914e00c21",
+      "reason": "Verified exact Army-local chart ID 107 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, one Haris, unlimited Duo. FENNECS minimum one Fennec; KESTREL Griffin/Firefly/Hetkari alternatives; ARMORED Tikbalang/Squalo alternatives; COLCORP minimum one Magistrate; separate Wildcards. Compare Neoterra."
+    },
+    "search:dc794a637a57a867d0aea8642713e100308afb0b085ced9314e3a70c204b2bfc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "758a11d0a1653d4dd463c6839788a04629fcf74cd106f9108991c74202bcd9cf",
+      "reason": "Verified exact Army-local chart ID 103 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, one Haris, unlimited Duo. Military Orders Crosier/Teutonic/Santiago FTO alternatives; Order Sergeants minimum one FTO; Crusade minimum one Hospitaller FTO; Velox and separate Wildcards. Compare Winter Force."
+    },
+    "search:ee8c549619e2fc97d38fc836f7f497ab176b7c6f3001898764c8be9f88829b6e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0d960115d4b8637f54e5aaf7ee4a3b5173c2c5875eb7212a9d60bda5835389be",
+      "reason": "Verified exact Army-local chart ID 102 in 2026-11-25 archive and N5.3 EN p. 133 chart interpretation. One Core, one Haris, unlimited Duo. Regulars minimum one Regular; Acontecimento ORC/Bagh-Mari alternatives; Forward Montesa exactly two knights; Moto-mecanizados and separate Wildcards. Compare Varuna."
+    },
     "search:0e757151496a961e18c7a4d0f9e392699dd42c41f4d068e20db2d48761129842": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "271871d8e1a0e928a8aa573655ad14b363ca76276f9c267425c5fefe0bac2fd2",
@@ -8969,6 +9037,169 @@
     }
   },
   "pairReviews": {
+    "search:85f41899957d99c0f24feb128db66d703a3cb8a1ee834c73392c7112f042d0d3|search:ee8c549619e2fc97d38fc836f7f497ab176b7c6f3001898764c8be9f88829b6e": {
+      "status": "accepted",
+      "fingerprint": "693c109a3726ea609733981e758a38b6f7330e164124bbb464fbe429027c7198",
+      "reason": "Verified exact source chart rows, type allowances, alternative required-member groups and N5.3 chart interpretation; do not generalize parenthetical notes or transfer army-local eligibility.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos, and both list a Forward Montesa Duo of exactly two Knights of Montesa. Acontecimento's Regulars Fireteam requires at least one Regular; its mixed Acontecimento Fireteam requires an ORC or Bagh-Mari. Varuna's Varuna Fireteam requires a Fusilier or Helot Militiaman FTO, while Undertow requires an ORC Varuna Div. or Kamau. The respective profile restrictions and Wildcard pools remain army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26|search:d7e0d3d02cd6d0cf0e287aab349822b41ad542f134db4adb3698b00e6e513fd0": {
+      "status": "accepted",
+      "fingerprint": "dad5d30bce4d7c9875bc6388a2f122ae77897769b5f10172404f82d40da79f31",
+      "reason": "Verified exact source chart rows, type allowances, alternative required-member groups and N5.3 chart interpretation; do not generalize parenthetical notes or transfer army-local eligibility.",
+      "description": "PanOceania's main chart allows two Duos, one Haris and no Core, with two composition groups and no separate Wildcard pool. Neoterra allows unlimited Duos, one Haris and one Core. Its Fusiliers Fireteam requires a Fusilier; its Neoterra Fireteam requires an ORC or Bolt. Shared Units such as Bolts and ORCs therefore have different chart contexts and team-building options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:95023691a7c21e7378eea4061bee70c1735a9ad0bdf2a73456c89409c6d35d26|search:da033771b18c175ee1e2f1e4177973d8373b5e1b0ef9a3b9bb49ea00020537a7": {
+      "status": "accepted",
+      "fingerprint": "28c38726fc2498ac127c6621992231cb3550d987c57e242b419fc294c53318cb",
+      "reason": "Verified exact source chart rows, type allowances, alternative required-member groups and N5.3 chart interpretation; do not generalize parenthetical notes or transfer army-local eligibility.",
+      "description": "Neoterra and Kestrel have the same type allowances: one Core, one Haris and unlimited Duos. Neoterra's Fusiliers Fireteam requires a Fusilier, while Kestrel's FENNECS Fireteam requires a Fennec. Neoterra's Ultima Ratio Duo requires a Squalo Mk-II or Maximus Optimate; Kestrel's ARMORED Duo requires a Tikbalang or Squalo Mk-II. Other members, FTO eligibility and Wildcard restrictions follow the respective charts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b4c2bc87866a639e7280cdd9078866a703fd4c82bf06feef705ac27b0bf8dcb6|search:dc794a637a57a867d0aea8642713e100308afb0b085ced9314e3a70c204b2bfc": {
+      "status": "accepted",
+      "fingerprint": "23b1830f98d033396cfb4af7191769138896931582791add7a9496d3079d04c9",
+      "reason": "Verified exact source chart rows, type allowances, alternative required-member groups and N5.3 chart interpretation; do not generalize parenthetical notes or transfer army-local eligibility.",
+      "description": "Winter Force allows two Haris compared with Military Orders' one; both allow one Core and unlimited Duos. Military Orders' Crusade Fireteam can be a Duo, Haris or Core and requires at least one Knight Hospitaller FTO. Winter Force's Beta Fireteam allows Duo or Haris and requires a Karhu, Knight Hospitaller FTO or Bøyg. The Hospitaller's shared identity does not transfer composition or FTO eligibility between armies.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:0e757151496a961e18c7a4d0f9e392699dd42c41f4d068e20db2d48761129842|search:e7695cc05f3c1a78e53325a1d88a2466415c2124c0043e3159bd2beb01d90888": {
       "status": "accepted",
       "fingerprint": "291d50aacfa0b010ec8fde2c29b2e477f29a0354afa54b3da98c30e63b622527",

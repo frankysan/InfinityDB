@@ -3145,6 +3145,31 @@ publication hashes unchanged.
 Next: PanOceanian Fireteam charts, using their actual composition
 rows, team limits and reinforcement-specific interpretation.
 
+### Systematic checkpoint 96 — PanOceania Fireteam charts
+
+Reviewed all eight PanOceanian chart identities against their exact
+Army archive members and N5.3 EN pp. 133–135. Main PanOceania
+allows two Duos, one Haris and no Core. All six sectorials allow
+one Core and unlimited Duos (source sentinel 256); Winter Force
+allows two Haris, the other five sectorials one each.
+
+Accepted four chart comparisons: PanOceania/Neoterra, Neoterra/
+Kestrel, Military Orders/Winter Force and Acontecimento/Varuna.
+Preserve alternative required-member groups, numeric minima,
+army-local FTO/profile qualifiers, separate Wildcards and chart
+notes. Shared unit names do not establish identical eligibility.
+Code: Capital has three zero-valued own limits but explicit
+Bolt reinforcement and Squalos composition groups; retain parent
+limits separately. Reviewed without ordinary-chart comparison.
+
+Report: `local/research/catalog-comparisons/systematic-96-final.json`.
+402 accepted and twelve rejected pairs; 329 applicable endpoints.
+825/1,699 items reviewed, including 11/59 Armies and 8/56 charts.
+No pending, stale, missing or orphan comparison decisions;
+all four publication hashes unchanged.
+
+Next: Yu Jing Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
