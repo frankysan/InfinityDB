@@ -3031,6 +3031,48 @@ The primary catalog, semantic and supporting inventory passes are
 complete. Next, inspect the expansion inventory by domain and
 functional group, and continue the scenario inventory review.
 
+### Systematic checkpoint 93 — Expansion inventory and Army identity scope
+
+The 853 expansion entries comprise 738 Units, 59 Armies and 56
+Fireteam charts. These are published search identities, not counts
+of source profiles, roster occurrences or individual Fireteam rows.
+Keep comparisons revision-pinned; shared names, faction membership
+and similar tactical descriptions do not establish equivalence.
+
+Completed three Army dispositions without comparisons: Spiral Corps
+(906) and Foreign Company (907) are reference-only legacy identities
+absent from the selected 2026-11-25 Army archive; Non-Aligned Armies
+(901) is a grouping, not a standalone playable roster. Verified
+the pinned archive, curated legacy identities and application Army
+role derivation. Contracted Back-Up source IDs 998 and 999 share a
+slug; retain their source distinction and resolve the canonical
+mapping before comparative roster research.
+
+The existing Army/faction semantic audit could not run against the
+published Army database: its raw sibling is absent and the retained
+normalized export in `local/work/build/army` failed the publication
+generation check. Do not bypass that check or rebuild publication
+assets solely for comparison research. The pinned source archive
+remains available.
+
+Before accepting structured Army comparisons, extend the ledger's
+PDF-only evidence validation to support explicit archive/member
+and structured record locators. Preserve existing PDF validation.
+Use canonical Army roles and roster occurrences, then Fireteam
+composition and eligibility, then independently useful Unit groups;
+prioritize shared functional alternatives and actual differences
+in current profiles over exhaustive pairwise comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-93-final.json`
+(summary lines 64567–64580): 394 accepted and twelve rejected pairs;
+329 applicable endpoints; 809/1,699 items reviewed, including
+3/853 expansion entries. No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next: implement structured evidence locators and establish a
+generation-matched read-only Army research path before roster and
+Fireteam comparison batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

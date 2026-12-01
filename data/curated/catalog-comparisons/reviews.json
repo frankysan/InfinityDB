@@ -4854,6 +4854,21 @@
     }
   },
   "itemReviews": {
+    "search:3ff00008a73a28c8c9074c916ba623268502535a108bc45217332dbc29ccdd9c": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9db812b8ba024f8a5c5473de81ed56a0e60b50d3e2f4b1873b689d41989c5836",
+      "reason": "Verified legacy Army ID 906 in data/curated/identities/legacy-armies.json and current Army overview. Absent from the 2026-11-25 Army metadata and list archive; reference-only destination, not a current playable roster. No current N5 roster comparison is justified; historical comparison requires a separately scoped historical source."
+    },
+    "search:5999e9362270b9a5413165803cafbb11d20fb36770500888227b03da6f9092c8": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2b4f60415b3c17b786be1bdfe3b3c553d5b3f68524f2ab2e5e837b1f3292e681",
+      "reason": "Verified legacy Army ID 907 in data/curated/identities/legacy-armies.json and current Army overview. Absent from the 2026-11-25 Army metadata and list archive; reference-only destination, not a current playable roster. No current N5 roster comparison is justified; historical comparison requires a separately scoped historical source."
+    },
+    "search:b0ebb223e47245fad4fbd65d8c83e94cffc79d4fab803e7ff73068dcd66c424b": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "50a673556900383fb63f2a5563113be60269cd5e8e3e730b388b97b6993f782e",
+      "reason": "Verified Army metadata ID 901 and child list parent identities in the 2026-11-25 snapshot. Non-Aligned Armies is the application grouping rather than a playable standalone roster (application_armies.py grouping derivation). Do not compare the grouping as an alternative to its constituent playable Armies; retain individual roster reviews separately."
+    },
     "search:17c7281269f5483ed526f5caaf97fdc5d033e6a3614825a3fad03e6bdcdf2bc8": {
       "status": "reviewed-no-comparison",
       "fingerprint": "c75a025567c6c36e2b021107f741a5037e660a3e9f5dfedf13fa247530960217",
