@@ -2420,6 +2420,43 @@ all four publication hashes unchanged.
 Next, review console, antenna and related activation actions, including
 The Dig's Analyze Hyperthermal Tech.
 
+### Systematic checkpoint 74 — Scoped Console and Antenna actions
+
+Reconciled Activate Antenna, Activate Console, Hack Consoles, Analyze
+Hyperthermal Tech and Use Inhibitor Antenna against the pinned ITS18
+September hotfix and archived ITS17 V0.2 English and Spanish PDFs.
+Verified all four source hashes. Accepted four direct catalog comparisons
+and completed five catalog item reviews without new semantic identities
+or applicability decisions.
+
+Ordinary Antenna and Hardlock Console activation replace opposing
+activation. Area of Interest instead normally requires no Roll, with an
+opposing Hacker ARO producing a Face to Face WIP Roll; preserve the
+optional EN versus mandatory ES selection wording and Connected/Activated
+terminology. Double Bind's destroyed Antenna requires a Hacker wholly
+within the Zone of Influence and a Normal WIP-3 Roll.
+
+Superiority retains independent hacking credit for both players, unlike
+Hardlock. B-Pong uses Console activation for Beacon movement rather than
+Control; retain the ITS18 Spanish omission of the Beacon-contact and
+once-per-round restrictions and the differing Magnetize distance wording.
+The Dig excludes Consoles already bearing the player's Token and gives
+the opponent Tech selection below the three Analyzed or Neutralized Tech
+threshold. Critical Intervention's Inhibitor Antenna unlocks the Data
+Console only for the Attacker or operates the Defense System for either
+side. These effects remain mission-specific.
+
+Report: `local/research/catalog-comparisons/systematic-74-final.json`
+(summary lines 59963–59977): 295 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+635/1,699 items reviewed, including 145/316 catalog entries
+(114/128 Skills). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the scoped evacuation and transport actions, including
+CasEvac, CivEvac and Activate Extraction Console, then the remaining
+ID, Beacon relocation, medical and season-specific Skills.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

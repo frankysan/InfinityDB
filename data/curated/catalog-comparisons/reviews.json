@@ -2121,6 +2121,34 @@
         "catalog:skills:scenario-pick-up-beacon",
         "catalog:skills:scenario-pick-up-prototype"
       ]
+    },
+    {
+      "facet": "scenario-objective-activation",
+      "endpoints": [
+        "catalog:skills:scenario-activate-antenna",
+        "catalog:skills:scenario-activate-console"
+      ]
+    },
+    {
+      "facet": "scenario-objective-activation",
+      "endpoints": [
+        "catalog:skills:scenario-activate-console",
+        "catalog:skills:scenario-hack-consoles"
+      ]
+    },
+    {
+      "facet": "scenario-objective-activation",
+      "endpoints": [
+        "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech",
+        "catalog:skills:scenario-activate-console"
+      ]
+    },
+    {
+      "facet": "scenario-objective-activation",
+      "endpoints": [
+        "catalog:skills:scenario-activate-antenna",
+        "catalog:skills:scenario-use-inhibitor-antenna"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3503,6 +3531,31 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "78b7e82c9351bfa2af8ba41f72ec481fbbccf8675d402d98dea4fe4fa153f487",
+      "reason": "Verified scoped catalog identity and direct Console comparison. Retain own-Token exclusion, Specialist Silhouette contact, repeatable Normal WIP Roll, removal of opposing Console Token and opponent selection of an un-Analyzed Tech below the three Analyzed or Neutralized Tech threshold."
+    },
+    "catalog:skills:scenario-activate-antenna": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "89c5ec40710eee43f12468c6aaa38eba9ffdb4d5247053f9090e2bd78d18fcac",
+      "reason": "Verified all reviewed family contexts and direct activation/Inhibitor Antenna comparisons. Retain ordinary Specialist contact and Normal WIP, opposing activation replacement, Area of Interest no-Roll or opposed WIP procedure and bilingual ARO wording, and Double Bind destroyed-Antenna Hacker entirely inside its Zone of Influence with Normal WIP-3."
+    },
+    "catalog:skills:scenario-activate-console": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "77eea9f5731c30a3b20023c269d80253f5b1611bab9a903dc23684ccefcb4fc1",
+      "reason": "Verified Hardlock and B-Pong contexts and all three direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control."
+    },
+    "catalog:skills:scenario-hack-consoles": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4a834e765ab70f275cce50ade14f5d1e5c2d81b59726517f37c7eba81c91f184",
+      "reason": "Verified both ITS Superiority contexts and direct Console comparison. Retain Specialist Silhouette contact, Normal WIP and repeatable failure, independent credit for both players and applicable scenario-specific MODs; do not substitute the core Domination procedure."
+    },
+    "catalog:skills:scenario-use-inhibitor-antenna": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "da3e4c0502243cfcc7fc616a82b54553bf90e9d66694efca660966ce53ec0a98",
+      "reason": "Verified both Critical Intervention contexts and direct Antenna comparison. Retain Specialist Silhouette contact, repeatable Normal WIP, Attacker-only unlocking and either-side Defense System operation rather than generic activation ownership."
+    },
     "catalog:equipment:360o-visor": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "85d2833213308bab4744df89d28d513a3ec45c3e775fc8bfb52f4cb82bb98ae5",
@@ -6655,6 +6708,222 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:scenario-activate-antenna|catalog:skills:scenario-activate-console": {
+      "status": "accepted",
+      "fingerprint": "5f9420607fd0bebbafd45f02d4f4032a5a6aa81a6f6186a67b4d64dc33e5ad09",
+      "reason": "Compare scenario-specific contact activation and the distinct alternatives in the consolidated families.",
+      "description": "In Crossing Lines, Uplink Center and intact Double Bind Antennas, a Specialist in Silhouette contact makes a Normal WIP Roll; Hardlock Console activation uses the same procedure, and opposing success replaces prior activation. Area of Interest instead normally needs no Roll, with an opposing Hacker ARO causing a Face to Face WIP Roll (EN optional, ES mandatory selection wording). Destroyed Double Bind Antennas require a Hacker wholly within their Zone of Influence and Normal WIP-3. B-Pong uses successful Console activation to move the Tracking Beacon, not simply transfer activation; its Beacon contact and once-per-round limits are absent from ITS18 Spanish.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            65,
+            75,
+            122,
+            140
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            65,
+            75,
+            76,
+            123,
+            129,
+            145
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            53,
+            54,
+            61,
+            62,
+            78,
+            94
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            44,
+            45,
+            56,
+            57,
+            81,
+            82,
+            100
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-activate-console|catalog:skills:scenario-hack-consoles": {
+      "status": "accepted",
+      "fingerprint": "7b4b4de22c222d8b6a3d4b5ecb2c8c0fe3de4193b81805e70c4cf0797f786cb3",
+      "reason": "Distinguish exclusive activation, independent hacking credit and beacon manipulation.",
+      "description": "Both use a contact-based Specialist Normal WIP Roll with repeatable failures. In Hardlock, an opponent's successful activation replaces the previous player's activation; Spanish calls initial success Connected. In Superiority, both players retain credit for a Console they have each Hacked. B-Pong activation instead moves the Tracking Beacon and is distinct from end-of-round Console Control; its once-per-round and Beacon contact restrictions differ between ITS18 languages.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            137
+          ],
+          "section": "Hardlock and B-Pong — Activate Console; Superiority — Hack Consoles"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            129,
+            142
+          ],
+          "section": "Hardlock and B-Pong — Activate Console; Superiority — Hack Consoles"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            61,
+            62,
+            90,
+            91
+          ],
+          "section": "Hardlock and B-Pong — Activate Console; Superiority — Hack Consoles"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            56,
+            57,
+            96
+          ],
+          "section": "Hardlock and B-Pong — Activate Console; Superiority — Hack Consoles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech|catalog:skills:scenario-activate-console": {
+      "status": "accepted",
+      "fingerprint": "147e13c58ee5b1adb0eb8ce1d41df70015a8fb368fe8a6051ed663eb56279b12",
+      "reason": "Compare the additional Tech-selection mechanic with ordinary Console activation.",
+      "description": "Both use a Specialist in Silhouette contact and a repeatable Normal WIP Roll. Hardlock transfers Console activation to the successful player. The Dig permits analysis only at a Console without the player's own Token, removes the opposing Token on success and marks the Console; while fewer than three Techs have been Analyzed or Neutralized by that player, the opponent selects an un-Analyzed Tech to mark. B-Pong instead repositions its Tracking Beacon after activation. These are mission-specific outcomes, not interchangeable actions.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            80
+          ],
+          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            80,
+            129
+          ],
+          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            61,
+            62
+          ],
+          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            56,
+            57
+          ],
+          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-activate-antenna|catalog:skills:scenario-use-inhibitor-antenna": {
+      "status": "accepted",
+      "fingerprint": "f7210fba327d3082c5199f01c69c8c5f836797b166b7685eb1bf2c8ba02ac680",
+      "reason": "Distinguish ownership activation from selecting a mission system operation.",
+      "description": "The Inhibitor Antenna uses a Specialist in Silhouette contact and a Normal WIP Roll, as do ordinary Antenna activations. Instead of assigning activation ownership, the Inhibitor Antenna performs the chosen action: unlocking the Data Console (Attacker only) or activating/deactivating the Server Room Defense System (either side). Area of Interest's no-Roll/opposed activation and Double Bind's destroyed-Antenna Hacker WIP-3 procedure do not apply to the Inhibitor Antenna.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            65,
+            75,
+            102,
+            122,
+            140
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            65,
+            75,
+            76,
+            103,
+            123,
+            145
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            49,
+            50,
+            53,
+            54,
+            78,
+            94
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            44,
+            45,
+            68,
+            81,
+            82,
+            100
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:scenario-extract-supply-boxes": {
       "status": "accepted",
       "fingerprint": "c22c42472eeb4e894e5892ad8f65fa199bbd2d3300c5bd266bba9767e7053a7e",
