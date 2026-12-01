@@ -2086,6 +2086,41 @@
         "catalog:skills:its-18-data-harvest-neutralize-data-harvester",
         "catalog:skills:its-18-the-dig-neutralize-hyperthermal-tech"
       ]
+    },
+    {
+      "facet": "scenario-objective-extraction",
+      "endpoints": [
+        "catalog:skills:its-18-data-harvest-extract-data-harvester",
+        "catalog:skills:scenario-extract-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-extraction",
+      "endpoints": [
+        "catalog:skills:scenario-extract-data-pack",
+        "catalog:skills:scenario-extract-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-pickup",
+      "endpoints": [
+        "catalog:skills:its-18-data-harvest-pickup-data-harvester",
+        "catalog:skills:scenario-pick-up-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-pickup",
+      "endpoints": [
+        "catalog:skills:scenario-pick-up-beacon",
+        "catalog:skills:scenario-pick-up-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-pickup",
+      "endpoints": [
+        "catalog:skills:scenario-pick-up-beacon",
+        "catalog:skills:scenario-pick-up-prototype"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3712,6 +3747,61 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:its-18-data-harvest-extract-data-harvester": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "283c8952e218ee3bccdf57f439a78d414c9769bc528412ec852d454ac50fd10f",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist and Normal WIP requirement, two Inactive Harvesters per Tech-Coffin, removal after depletion, repeatable failure and bilingual contact discrepancy."
+    },
+    "catalog:skills:its-18-data-harvest-neutralize-data-harvester": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "52df83af73e5e251ad1b89c4d730de8289f7c8c3c7f90c1b322e68c72c8c49b5",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Dig neutralization comparison applies; retain Engineer/Hacker/Deactivator eligibility, Active target, Normal WIP Roll, removal and bilingual contact discrepancy."
+    },
+    "catalog:skills:its-18-data-harvest-pickup-data-harvester": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f2d07b156aa20ffedf38b9d58ec815de2f604520baee7ea740f68f26c76af501",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain Inactive-only eligibility, no-Roll contact pickup/transfer, Model and Baggage carrying limits, and Null State drop."
+    },
+    "catalog:skills:its-18-neutralization-extract-hyperthermal-tech": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c2384a0aa067f05bc5a0cbcf47ecd33eadc27a33e3bd9df0760c6a1210bf978a",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Data-Harvester extraction comparison applies; retain Specialist, Normal WIP, bilingual contact discrepancy, repeatable failure and unspecified per-Box depletion."
+    },
+    "catalog:skills:its-18-neutralization-pick-up-hyperthermal-tech": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "025b60121588936f9e2fdf9c5bfe17a2f2cb70c3e237ac4d2f145f7ff574824b",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Data-Harvester pickup comparison applies; retain no-Roll contact pickup/transfer, PS 9 BTS Stun hit, Immunity exceptions and shared carrying restrictions."
+    },
+    "catalog:skills:its-18-the-dig-neutralize-hyperthermal-tech": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bfa877f9e7162dc6ba98afe9fe5979a47439b0a757eaceb6c8dc63ce34bde93c",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Data-Harvester neutralization comparison applies; retain own Analyzed Token, any eligible Trooper in Silhouette contact, no Roll and removal, distinct from area-based Neutralization scoring."
+    },
+    "catalog:skills:scenario-extract-data-pack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "54c875a2a441167c9bdea9556d6ea9845d32d9ad1deef642d51a07f85c0b152b",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Supply Boxes extraction comparison applies; retain Attacker Specialist, Data Console contact, WIP-6 unless Unlocked, repeatable failure, Model carrier and Dead State Token removal."
+    },
+    "catalog:skills:scenario-extract-supply-boxes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0976585e99726281045a9a56e948289af3ee0fe931d7ccf60d2efc30a34d4579",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist, Normal WIP, central two/outer one inventory, language-specific contact and season-specific empty-container handling."
+    },
+    "catalog:skills:scenario-pick-up-beacon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43b39949e20498418ba2e839d59574301b51236f0f8afb690d182e05ed837a36",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain enemy Beacon, Activated/Connected Console source distinction, allied Normal State carrier or unattended objective without opposing non-Null contact, and no Roll."
+    },
+    "catalog:skills:scenario-pick-up-prototype": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8a67f2a58425140c1cc188e27849a3ae55185939921023d663dd3b6e171acc1f",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Beacon pickup comparison applies; retain enemy-only objective, no-Roll contact pickup/transfer, carrier second-Move restriction with Baggage exception and distinct control conditions."
+    },
+    "catalog:skills:scenario-pick-up-supply-boxes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e5644ad87e1459df0ae6c2f07225a056bfc8ac33b6de703b4b538df1ef8ff510",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain ordinary no-Roll contact pickup/transfer and Specialist Normal WIP-3 Safe Area exception, including ITS18 English broader wording."
     },
     "catalog:skills:commlink": {
       "status": "reviewed-no-comparison",
@@ -6565,6 +6655,212 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:scenario-extract-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "c22c42472eeb4e894e5892ad8f65fa199bbd2d3300c5bd266bba9767e7053a7e",
+      "reason": "Compare extraction from finite containers; preserve season and language differences.",
+      "description": "Both require a Specialist Troop contacting a Tech-Coffin and a successful Normal WIP Roll to extract one Token. Data-Harvest has two Harvesters in each Tech-Coffin, which is removed after both are extracted. Provisioning has two Boxes in the central Tech-Coffin and one in each outer one. ITS17 marks emptied Tech-Coffins; ITS18 English removes empty Tokens or marks scenery, while Spanish marks the emptied container. The English base-contact and Spanish Silhouette-contact wording must remain distinct.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            68,
+            112
+          ],
+          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            68,
+            112
+          ],
+          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            74
+          ],
+          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            71,
+            72
+          ],
+          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:its-18-data-harvest-pickup-data-harvester|catalog:skills:scenario-pick-up-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "4bec4827f6bc83ec6a8e2383a142a407a64342bd0a99bc227af955b2c4b861e2",
+      "reason": "Compare ordinary objective pickup with the additional Safe Area restriction.",
+      "description": "Both allow a Trooper in Silhouette contact with an uncarried Token or an allied Normal State carrier to pick it up without a Roll, normally carrying one Token or two with Baggage. Data-Harvest requires an Inactive Harvester. Provisioning additionally requires a Specialist Troop and Normal WIP-3 Roll when taking a Box from the opponent's Safe Area; ITS18 English extends that wording to any Safe Area, unlike Spanish and both ITS17 versions.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            69,
+            112
+          ],
+          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            69,
+            112
+          ],
+          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            74
+          ],
+          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            72
+          ],
+          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-extract-data-pack|catalog:skills:scenario-extract-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "fd51b815b3fb4155fef985e0698c4e8868700e9d34d59a1959f7911d450a4ccc",
+      "reason": "Compare WIP-based acquisition with different side, target and carrier rules.",
+      "description": "Both use a Specialist Troop and a repeatable WIP Roll to extract an objective Token. In Critical Intervention, only the Attacker may Extract Data Pack at the Data Console, with WIP-6 unless it has been Unlocked. The extracting Trooper is the relevant carrier, and its Dead State removes the Token. Provisioning instead extracts Supply Boxes at Tech-Coffins with unmodified WIP, limited by their contents; Boxes can subsequently be picked up or transferred under their own rules.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            101,
+            112
+          ],
+          "section": "Extract Data Pack; Extract Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            102,
+            112
+          ],
+          "section": "Extract Data Pack; Extract Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            48,
+            49,
+            74
+          ],
+          "section": "Extract Data Pack; Extract Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            67,
+            71,
+            72
+          ],
+          "section": "Extract Data Pack; Extract Supply Boxes"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-pick-up-beacon|catalog:skills:scenario-pick-up-prototype": {
+      "status": "accepted",
+      "fingerprint": "98d7a48e8c30288b81e389cf69f02c0d2fa70db6a47e7396bb90b162592e4509",
+      "reason": "Compare enemy-objective collection with different access and movement restrictions.",
+      "description": "Both allow no-Roll pickup of an enemy objective in Silhouette contact, including transfer from an allied Normal State carrier. Hardlock additionally requires an Activated Console (Spanish says Connected Console) and excludes an unattended Beacon contacted by an opposing non-Null Trooper. Corporate Appropriation instead restricts a Prototype carrier from declaring Move as the second Basic Short Skill unless it has Baggage. The objectives retain separate control and carrying rules.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            50,
+            55
+          ],
+          "section": "Pick Up Beacon; Pick Up Prototype and Common Rules"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            128,
+            55
+          ],
+          "section": "Pick Up Beacon; Pick Up Prototype and Common Rules"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            60,
+            42,
+            43
+          ],
+          "section": "Pick Up Beacon; Pick Up Prototype and Common Rules"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            55,
+            34,
+            35
+          ],
+          "section": "Pick Up Beacon; Pick Up Prototype and Common Rules"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:scenario-pick-up-beacon|catalog:skills:scenario-pick-up-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "a45fa3956fff108c8e4185655a4ee592f558dc55894d8e8dadc79c24106033ea",
+      "reason": "Compare shared pickup procedure with different objective eligibility and access restrictions.",
+      "description": "Both ordinarily permit no-Roll pickup in Silhouette contact with an uncarried objective or an allied Normal State carrier. Hardlock requires an enemy Beacon and an Activated Console (Spanish says Connected Console), with no opposing non-Null Trooper contacting an unattended Beacon. Provisioning allows Supply Box pickup but requires a Specialist and Normal WIP-3 Roll in the opponent's Safe Area; ITS18 English says any Safe Area. Each scenario has its own scoring and carrying rules.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            50,
+            112
+          ],
+          "section": "Pick Up Beacon; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            128,
+            112
+          ],
+          "section": "Pick Up Beacon; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            60,
+            74
+          ],
+          "section": "Pick Up Beacon; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            55,
+            72
+          ],
+          "section": "Pick Up Beacon; Pick Up Supply Boxes"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:its-18-neutralization-extract-hyperthermal-tech": {
       "status": "accepted",
       "fingerprint": "51d493a61811c186c7f8bee455d9402067c27b751a8cea90830c7b9fe5b6ee54",

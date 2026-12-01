@@ -2388,6 +2388,38 @@ all four publication hashes unchanged.
 Next, compare the remaining extraction and pickup families, including
 Supply Boxes, then the console/antenna and other scoped actions.
 
+### Systematic checkpoint 73 — Scoped extraction and pickup families
+
+Reviewed Provisioning's Extract Supply Boxes and Pick Up Supply Boxes,
+Hardlock's Pick Up Beacon, Corporate Appropriation's Pick Up Prototype
+and Critical Intervention's Extract Data Pack against the current ITS18
+and archived ITS17 V0.2 English and Spanish source definitions. Verified
+both ITS17 PDF hashes and consulted the pinned ITS18 PDFs.
+
+Accepted five direct catalog pairs: Supply Box/Data-Harvester extraction,
+Supply Box/Data-Harvester pickup, Data Pack/Supply Box extraction,
+Beacon/Prototype pickup and Beacon/Supply Box pickup. Retained the
+bilingual contact and emptied Tech-Coffin differences, the Safe Area
+Specialist WIP-3 exception and its broader ITS18 English wording,
+Activated/Connected Console discrepancy, Prototype second-Move
+restriction with Baggage exception, and Attacker-only Data Pack
+WIP-6/unlocked procedure. No transitive equivalence was inferred.
+
+Completed eleven scoped catalog item reviews across the extraction,
+pickup and neutralization families, including six checkpoint 72
+endpoints. The remaining console/antenna and other mission actions
+retain their own scope; Analyze Hyperthermal Tech remains pending.
+
+Report: `local/research/catalog-comparisons/systematic-73-final.json`
+(summary lines 59690–59704): 291 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+630/1,699 items reviewed, including 140/316 catalog entries
+(109/128 Skills). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review console, antenna and related activation actions, including
+The Dig's Analyze Hyperthermal Tech.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
