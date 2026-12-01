@@ -1827,9 +1827,62 @@
         "semantic:weapon:nanopulser",
         "semantic:weapon:pulzar"
       ]
+    },
+    {
+      "facet": "heavy-weapon-modes",
+      "endpoints": [
+        "semantic:weapon:hyper-rapid-magnetic-cannon",
+        "semantic:weapon:multi-heavy-machine-gun"
+      ]
+    },
+    {
+      "facet": "heavy-weapon-modes",
+      "endpoints": [
+        "semantic:weapon:multi-heavy-machine-gun",
+        "semantic:weapon:multi-spitfire"
+      ]
+    },
+    {
+      "facet": "heavy-weapon-modes",
+      "endpoints": [
+        "semantic:weapon:hyper-rapid-magnetic-cannon",
+        "semantic:weapon:multi-spitfire"
+      ]
+    },
+    {
+      "facet": "launcher-modes",
+      "endpoints": [
+        "semantic:weapon:flammenspeer",
+        "semantic:weapon:missile-launcher"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:flammenspeer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9c3c9663cb6c0c9f0c7a7b713e7ce262ede2a8d0191d6e9bc678de30e039be88",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 178 and Spanish file page 184; compare Missile Launcher. Preserve shared Disposable (2), Continuous Damage, and the alternative Normal Blast and AP Hit modes."
+    },
+    "semantic:weapon:hyper-rapid-magnetic-cannon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "80690fd8f7875ee7dd0846dc5c3ae41392265256bc5d0df1c81eea6d5bf5f642",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 187 and Spanish file page 194; compare MULTI Heavy Machine Gun and MULTI Spitfire. Preserve PS 5, Burst 5 AP/Shock, Burst 1 DA, mode-specific Traits and range bands."
+    },
+    "semantic:weapon:missile-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "042b36308cc090ab0c961eb68205f4072be6f2945abc536eee2d1df708b81a20",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 187 and Spanish file page 195; compare Flammenspeer. Preserve EXP Blast and AP+EXP Hit modes, three Saving Rolls and Anti-materiel in both modes."
+    },
+    "semantic:weapon:multi-heavy-machine-gun": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5f3168820f213afc1cb54027f3d982f663593972f6947751df229e07ffbf1839",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 179 and Spanish file page 183; compare Hyper-Rapid Magnetic Cannon and MULTI Spitfire. Preserve PS 5, Burst 4 AP/Shock, Burst 1 EXP and mode-specific Traits."
+    },
+    "semantic:weapon:multi-spitfire": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9fbd34dfb0bd348793346256b09bda9cde5795198e9d68694fe614d17103ba04",
+      "reason": "Reviewed pinned N5.3 weapon charts and existing curated definitions. English file page 185 and Spanish file page 192; compare MULTI Heavy Machine Gun and Hyper-Rapid Magnetic Cannon. Preserve PS 6, Burst 4 AP/Shock, Burst 1 DA and mode-specific Traits."
+    },
     "semantic:weapon:chain-colt": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3ac1e73f0823db78720dfd0679651bf677b33272b6402c99cf148e3daefa67f7",
@@ -8895,6 +8948,106 @@
             196
           ],
           "section": "Tabla de Armas: armas de plantilla directa"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:flammenspeer|semantic:weapon:missile-launcher": {
+      "status": "accepted",
+      "fingerprint": "8902b8b0188eaf1bebe7c4db05dd7e17d09e84552efa68c4636dbd5f5935f198",
+      "reason": "Compare the two alternative ranged impact-template and single-target modes.",
+      "description": "Both have PS 6, Burst 1 and alternative Blast and Hit modes. Flammenspeer uses Normal Ammunition in Blast Mode or AP in Hit Mode, with Continuous Damage and a shared Disposable (2) limit. Missile Launcher instead uses EXP in Blast Mode or AP+EXP in Hit Mode, requiring three Saving Rolls per hit and carrying Anti-materiel in both modes. Only their Blast Modes use a circular Impact Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            187
+          ],
+          "section": "Weapon Chart: alternative firing modes"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            195
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-heavy-machine-gun": {
+      "status": "accepted",
+      "fingerprint": "b4e266a0e57e9c63a2bc5ea8b7a22d413548c26470062f139ae3d822f9274103",
+      "reason": "Distinguish high-Burst AP and Shock modes and different Anti-Materiel ammunition.",
+      "description": "Both have PS 5 and separate AP, Shock and Anti-Materiel modes. Hyper-Rapid Magnetic Cannon has Burst 5 in AP and Shock modes and Burst 1 DA with two ARM Saving Rolls in Anti-Materiel Mode. MULTI Heavy Machine Gun has Burst 4 in AP and Shock modes and Burst 1 EXP with three ARM Saving Rolls in Anti-Materiel Mode. Their range bands differ; only the AP and Shock modes have Suppressive Fire.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            179,
+            187
+          ],
+          "section": "Weapon Chart: alternative firing modes"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183,
+            194
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:hyper-rapid-magnetic-cannon|semantic:weapon:multi-spitfire": {
+      "status": "accepted",
+      "fingerprint": "d8c79bd9b232644f0f09b6d6d97be2111e92f831c1d48478089ddfb782fa7e89",
+      "reason": "Compare corresponding alternative modes with distinct PS, Burst and range profiles.",
+      "description": "Both offer AP and Shock modes with Suppressive Fire, and a Burst 1 DA mode with Anti-materiel and two ARM Saving Rolls per hit. Hyper-Rapid Magnetic Cannon has PS 5 and Burst 5 in AP and Shock modes; MULTI Spitfire has PS 6 and Burst 4 in those modes. Their range bands differ.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            185,
+            187
+          ],
+          "section": "Weapon Chart: alternative firing modes"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192,
+            194
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:multi-heavy-machine-gun|semantic:weapon:multi-spitfire": {
+      "status": "accepted",
+      "fingerprint": "7f12c865b3f6ae3ac76dd3b77e1c25ced258daca4f88404c9833122f6f1966dc",
+      "reason": "Compare the equal Burst AP and Shock modes and different Anti-Materiel modes.",
+      "description": "Both offer Burst 4 AP and Shock modes with Suppressive Fire and a Burst 1 Anti-Materiel Mode. MULTI Heavy Machine Gun has PS 5 and EXP in Anti-Materiel Mode, requiring three ARM Saving Rolls per hit; MULTI Spitfire has PS 6 and DA in that mode, requiring two. They have different printed range bands, and each attack uses only the chosen mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            179,
+            185
+          ],
+          "section": "Weapon Chart: alternative firing modes"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183,
+            192
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
         }
       ],
       "reviewedOn": "2026-12-01"

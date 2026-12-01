@@ -1461,6 +1461,29 @@ or orphan reviews. All four publication database hashes are unchanged.
 Continue with pending ranged weapon groups, including the MULTI heavy
 weapon profiles and launchers.
 
+### Systematic checkpoint 42 — Heavy weapon and launcher modes
+
+Reviewed five semantic identities and accepted four comparisons:
+Hyper-Rapid Magnetic Cannon / MULTI Heavy Machine Gun, Hyper-Rapid
+Magnetic Cannon / MULTI Spitfire, MULTI Heavy Machine Gun / MULTI
+Spitfire, and Flammenspeer / Missile Launcher.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 178, 179, 185 and 187, Spanish file pages 183, 184, 192, 194 and
+195. Preserve the EXP versus DA distinction in Anti-Materiel Mode,
+different Burst and PS profiles, and mode-specific Traits. Flammenspeer
+and Missile Launcher use separate Blast and Hit modes; only the Blast
+modes carry the circular Impact Template. Retain the shared Disposable
+limit and Continuous Damage for Flammenspeer, and three Saving Rolls
+and Anti-materiel for Missile Launcher.
+
+Report: `local/research/catalog-comparisons/systematic-42-final.json`
+(summary lines 52909–52942): 265 candidates, 253 accepted, twelve
+rejected; 381 of 453 semantic and 15 of 37 supporting entries reviewed,
+1,303 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Continue with the remaining ranged and special weapon identities.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
