@@ -2357,6 +2357,37 @@ No stale, missing or orphan decisions.
 Next, reconcile the remaining 30 unmapped Skills with their published
 catalog and scenario sources before assigning completion dispositions.
 
+### Systematic checkpoint 72 — ITS18 scoped objective comparisons
+
+Reconciled the seven distinct ITS18 Data-Harvest, Neutralization and
+The Dig action definitions against the September hotfix English and Spanish
+PDFs, both independently verified against their recorded SHA-256 pins.
+Added three accepted direct catalog pairs: extraction, pickup and
+neutralization. The existing ledger supports direct catalog endpoints;
+no artificial unscoped semantic identities or applicability decisions
+were introduced.
+
+Data-Harvest extraction removes the depleted two-item Tech-Coffin;
+Neutralization has no established per-Box depletion rule. Both retain
+the bilingual base/Silhouette contact discrepancy. Pickup retains the
+Hyperthermal Tech-specific Stun hit, PS 9 BTS Saving Roll and Immunity
+exceptions. Data-Harvest neutralization requires a qualifying Trooper
+and WIP Roll against an Active Harvester; The Dig requires an Analyzed
+Tech bearing the player's Token and no Roll. Distinguish Neutralization's
+separate area-based removal procedure. Analyze Hyperthermal Tech remains
+for the console-action group.
+
+Report: `local/research/catalog-comparisons/systematic-72-final.json`
+(summary lines 59414–59428): 286 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Item completion
+counts remain 619/1,699 overall and 129/316 catalog (98/128 Skills).
+Keep the scoped item reviews pending until adjacent objective-action
+families have been checked. No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, compare the remaining extraction and pickup families, including
+Supply Boxes, then the console/antenna and other scoped actions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

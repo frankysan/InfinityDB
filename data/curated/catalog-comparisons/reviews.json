@@ -2065,6 +2065,27 @@
         "scoped:scenario:domination:rule:scenario:dominate-quadrants",
         "scoped:scenario:supplies:rule:scenario:controlling-supply-boxes"
       ]
+    },
+    {
+      "facet": "scenario-objective-extraction",
+      "endpoints": [
+        "catalog:skills:its-18-data-harvest-extract-data-harvester",
+        "catalog:skills:its-18-neutralization-extract-hyperthermal-tech"
+      ]
+    },
+    {
+      "facet": "scenario-objective-pickup",
+      "endpoints": [
+        "catalog:skills:its-18-data-harvest-pickup-data-harvester",
+        "catalog:skills:its-18-neutralization-pick-up-hyperthermal-tech"
+      ]
+    },
+    {
+      "facet": "scenario-objective-neutralization",
+      "endpoints": [
+        "catalog:skills:its-18-data-harvest-neutralize-data-harvester",
+        "catalog:skills:its-18-the-dig-neutralize-hyperthermal-tech"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -6544,6 +6565,82 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:its-18-neutralization-extract-hyperthermal-tech": {
+      "status": "accepted",
+      "fingerprint": "51d493a61811c186c7f8bee455d9402067c27b751a8cea90830c7b9fe5b6ee54",
+      "reason": "Comparable mission-specific acquisition actions; preserve distinct container depletion and contact evidence.",
+      "description": "In ITS18 Data-Harvest and Neutralization, a Specialist Troop uses a Scenario Short Skill and a Normal WIP Roll at the relevant container to extract and carry one objective Token. A Data-Harvest Tech-Coffin contains two Harvesters and is removed when both are extracted; Neutralization does not specify a per-Box extraction limit or depletion procedure. Both actions have an English base-contact versus Spanish Silhouette-contact discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            68,
+            106
+          ],
+          "section": "Extract Data-Harvester; Extract Hyperthermal Tech"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            68,
+            107
+          ],
+          "section": "Extraer Data-Harvester; Extraer Hyperthermal Tech"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:its-18-data-harvest-neutralize-data-harvester|catalog:skills:its-18-the-dig-neutralize-hyperthermal-tech": {
+      "status": "accepted",
+      "fingerprint": "19b61ebeb2c79dd734d9747dd5f0d54d8127e202e34dfcd9f25fda66e865ec07",
+      "reason": "Comparable removal of mission objectives with materially different prerequisites, ownership and resolution.",
+      "description": "Both Skills remove a neutralized objective Token from the table. In Data-Harvest, an Engineer, Hacker or Trooper with Deactivator contacts an Active Data-Harvester and makes a Normal WIP Roll; English specifies base contact and Spanish Silhouette contact. In The Dig, any Trooper in Silhouette contact with a Hyperthermal Tech already Analyzed and marked with that player's Token can Neutralize it without a Roll. The separate Neutralization mission instead neutralizes carried Tech in its designated areas under its own rules.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            70,
+            80,
+            107
+          ],
+          "section": "Neutralize Data-Harvester; Neutralize Hyperthermal Tech; Neutralization Area"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            70,
+            80
+          ],
+          "section": "Neutralizar Data-Harvester; Neutralizar Hyperthermal Tech"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:its-18-data-harvest-pickup-data-harvester|catalog:skills:its-18-neutralization-pick-up-hyperthermal-tech": {
+      "status": "accepted",
+      "fingerprint": "033e6ab4d0462adbfda200a4c34b98d7fc9a997bb8e6781b63dba29e0431dc00",
+      "reason": "Comparable transfer and collection actions; retain the Hyperthermal Tech-specific Stun hit and immunity exceptions.",
+      "description": "Both allow a Trooper in Silhouette contact with an uncarried objective or an allied Normal State carrier to pick it up using a Short Skill without a Roll. Data-Harvest requires an Inactive Data-Harvester. In Neutralization, picking up Hyperthermal Tech additionally causes a Stun Ammunition hit with one BTS Saving Roll at PS 9; Immunity (Enhanced) and Immunity (BTS) do not apply. Both missions limit carrying to Models and normally one Token, or two with Baggage; each retains its own carrying and scoring rules.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            69,
+            107
+          ],
+          "section": "Pick Up Data-Harvester; Pick Up Hyperthermal Tech; common carrying rules"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            69,
+            107
+          ],
+          "section": "Recoger Data-Harvester; Recoger Hyperthermal Tech"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "semantic:skill:booty|semantic:skill:metachemistry": {
       "status": "accepted",
       "fingerprint": "9f57375eb8eb4335c603b76681a4928e518157ccb5862a987feb187c99b9691a",
