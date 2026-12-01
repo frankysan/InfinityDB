@@ -2936,6 +2936,39 @@ all four publication hashes unchanged.
 Next, review the eight remaining Weapon catalog entries, including
 SymbioBomb's outstanding semantic applicability decision.
 
+### Systematic checkpoint 90 — Remaining Weapon catalog profiles
+
+Completed eight Weapon catalog reviews, five direct comparisons,
+one applicable endpoint and three refreshed item reviews.
+Reviewed the 2026-11-25 Army metadata and N5.3 EN pp. 74, 126,
+176, 182–183, 185–187 / ES pp. 183, 185–186, 192–195.
+
+Contender and Ohotnik share Burst 2 T2 and Anti-materiel; distinguish
+PS and range. Mk12 and Spitfire share Normal Ammunition and
+Suppressive Fire, but differ in PS and Burst. Plasma Carbine shares
+range bands with E/M Carbine, and combined ARM/BTS resolution and
+Blast/Hit mode PS with Plasma Rifle. Tactical Bow uses DA; Viral
+Tactical Bow uses base Normal Ammunition and conditional Bioweapon.
+PT is a family reference, not a standalone attack, and is reviewed
+without a comparison. Preserve the legacy Army PT Trait labels
+and Endgame's omitted Double Shot. SymbioBomb's assignable
+single-use resource comparison with SymbioMate applies.
+
+Retain Mk12's extra printed -6 range entry and the Spanish Plasma
+Rifle Blast Mode omission of Suppressive Fire for source
+reconciliation. No published profile corrections were made.
+
+Report: `local/research/catalog-comparisons/systematic-90-final.json`
+(summary lines 64398–64411): 389 accepted and twelve rejected pairs;
+329 applicable endpoints and no pending applicability decisions.
+Overall 782/1,699 items reviewed, including 292/316 catalog entries
+(133/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+The Weapon catalog pass is complete. Next, review the remaining
+24 catalog entries: States, Templates, Troop Types and Trooper
+Classifications, before proceeding to the expansion inventory.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "remaining-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:contender",
+        "catalog:weapons:ohotnik"
+      ]
+    },
+    {
+      "facet": "remaining-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:mk12",
+        "catalog:weapons:spitfire"
+      ]
+    },
+    {
+      "facet": "remaining-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:plasma-carbine",
+        "catalog:weapons:plasma-rifle"
+      ]
+    },
+    {
+      "facet": "remaining-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:e-m-carbine",
+        "catalog:weapons:plasma-carbine"
+      ]
+    },
+    {
+      "facet": "remaining-ranged-profile",
+      "endpoints": [
+        "catalog:weapons:tactical-bow",
+        "catalog:weapons:viral-tactical-bow"
+      ]
+    },
+    {
       "facet": "ranged-disabling-profile",
       "endpoints": [
         "catalog:weapons:akrylat-kanone",
@@ -2775,6 +2810,13 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:symbiobomb": {
+      "semantic:equipment:symbiomate|semantic:weapon:symbiobomb": {
+        "status": "applicable",
+        "fingerprint": "2780e028f53fed6c1bb7081cf95c47a0c5be589df74342fa1638e57d7fd78a8d",
+        "reason": "Verified exact catalog identity as a rules-derived assignable Weapon, N5.3 EN pp. 74 and 126. SymbioBomb enables one Pheroware Tactic, not an independent attack profile; SymbioMate provides obligatory protection. Both are single-use and assigned during Deployment."
+      }
+    },
     "catalog:weapons:ap-thunderbolt": {
       "semantic:weapon:ap-thunderbolt|semantic:weapon:e-mitter": {
         "status": "applicable",
@@ -4777,6 +4819,46 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:contender": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c802668b4c19c75ee20486747bbf75749b15a02aa9797cec2eb8fd2c87d07927",
+      "reason": "Verified Army ID 19 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 194. PS 7/B2 T2 ARM one roll, Anti-materiel; compare Ohotnik's PS and range."
+    },
+    "catalog:weapons:mk12": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e479ea134e4d6519abbbdbb2d4b0af3c8c8b5b4b44dcaac65b714c0518d16e1",
+      "reason": "Verified Army ID 64 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 5/B3 Normal ARM one roll, Suppressive Fire; compare Spitfire. Printed charts have an additional -6 range entry beyond Army's 120 cm maximum; retain discrepancy."
+    },
+    "catalog:weapons:ohotnik": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5597b2975b61a82983ab9d7b0c199a47ef08cba5ac2021cb12e3b93dd4c5b734",
+      "reason": "Verified Army ID 67 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 6/B2 T2 ARM one roll and Anti-materiel; compare Contender's shorter range and PS 7."
+    },
+    "catalog:weapons:plasma-carbine": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9120307f0c25b58aae6adf44aaa1a623c082fcce2e4fbd599239bc6f8ff1ff29",
+      "reason": "Verified Army ID 111 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 185. B2 Normal, one ARM and one BTS roll, PS 7 Blast with Circular Impact Template or PS 6 Hit without it. Compare E/M Carbine and Plasma Rifle."
+    },
+    "catalog:weapons:pt": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d07414bbea739fec96ded2e94e0bc80cd497a12002b5d02c2ee0441040b7543b",
+      "reason": "Verified rules-derived family identity and Army IDs 203, 204, 205 (2026-11-25 archive), N5.3 EN pp. 74, 182 and ES p. 193. PT is a family, not a standalone attack; Endgame, Eraser and Mirrorball have distinct profiles. Retain legacy Technical Weapon labels and Endgame's missing Double Shot in Army. SymbioBomb enables one tactic, not a fourth attack. Concrete variant review belongs to expansion."
+    },
+    "catalog:weapons:symbiobomb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4aa494d6e45f242bbebe5a0b95775880b6791be897c8243cb093b3fd74308d58",
+      "reason": "Verified rules-derived Weapon identity against N5.3 EN pp. 74 and 126 and the Army-linked semantic record. Assignable (Transmutation), Comms Attack, Optional; single use, enables Endgame, Eraser or Mirrorball without separate attack statistics. Existing SymbioMate comparison applies."
+    },
+    "catalog:weapons:tactical-bow": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b400ee681ac62ea7dc0a3bbcaf6c3bf10f4f841fc3d96e9ebe1ea50d12e66c2b",
+      "reason": "Verified Army ID 193 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 183. PS 8/B1 DA ARM two rolls, Anti-materiel and Silent (-6). Compare Viral Tactical Bow."
+    },
+    "catalog:weapons:viral-tactical-bow": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3b0c3e302e050fe03a880ae07966182b719b78b6389253365dc51313488d1874",
+      "reason": "Verified Army ID 179 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 183. PS 8/B1 Normal BTS one roll, Bioweapon (DA+Shock) and Silent (-6); preserve conditional Bioweapon effects rather than replacing base ammunition. Compare Tactical Bow."
+    },
     "catalog:weapons:akrylat-kanone": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "62d8643f13a35767cc97ca2bd7a02b0b5cfa4fa8a4c19eccbcca6ec59302cf3f",
@@ -4794,8 +4876,8 @@
     },
     "catalog:weapons:e-m-carbine": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "49db886533fd30f1cdcd0223e27d6b23a4806cb642eb87185dc6d19da9b15c37",
-      "reason": "Verified exact catalog identity and Army metadata source ID 213 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 185. PS 7/B2 E/M BTS/2 two rolls, Non-Lethal, [**]; compare E/Mitter's different range bands."
+      "fingerprint": "5cc4d597e0bd448deb87fe1465473433cea452540f1f0a499798a03690afff06",
+      "reason": "Verified exact catalog identity and Army metadata source ID 213 (2026-11-25 archive), N5.3 EN p. 176 and ES p. 185. PS 7/B2 E/M BTS/2 two rolls, Non-Lethal, [**]; compare E/Mitter's different range bands. Also compare Plasma Carbine's shared range and different ammunition and modes."
     },
     "catalog:weapons:e-mitter": {
       "status": "reviewed-with-comparisons",
@@ -4994,8 +5076,8 @@
     },
     "catalog:weapons:spitfire": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "4e1d8ad011f7461c1a6c01944273efe8d50e5a31900a8dd5a4f25478bf220cea",
-      "reason": "Verified exact catalog identity and Army metadata source ID 74 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 6/B4 Normal ARM one roll, Suppressive Fire; AP variant, HMG and Red Fury comparisons."
+      "fingerprint": "e12e50e1859871646eb1dae01e8db5a21e70754ce30fa8fa547e60f29eb6a91d",
+      "reason": "Verified exact catalog identity and Army metadata source ID 74 (2026-11-25 archive), N5.3 EN p. 185 and ES p. 192. PS 6/B4 Normal ARM one roll, Suppressive Fire; AP variant, HMG and Red Fury comparisons. Mk12 comparison added; distinguish PS and Burst."
     },
     "catalog:weapons:submachine-gun": {
       "status": "reviewed-with-comparisons",
@@ -5114,8 +5196,8 @@
     },
     "catalog:weapons:plasma-rifle": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "30a651f5adf81a6c324c5f26debdce21cc836de417d37cc79c6def500c1a20df",
-      "reason": "Verified exact catalog identity and Army metadata source ID 40 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. B3 Normal, one ARM and one BTS Saving Roll per hit, PS 7 Blast and PS 6 Hit; separate Circular Template and Critical handling, direct Combi comparison."
+      "fingerprint": "1f4fcaa32c9b71557cad599933516a33707a05b7cf346fc8892e988e26b7ba8c",
+      "reason": "Verified exact catalog identity and Army metadata source ID 40 (2026-11-25 archive), N5.3 EN p. 183 and ES p. 186. B3 Normal, one ARM and one BTS Saving Roll per hit, PS 7 Blast and PS 6 Hit; separate Circular Template and Critical handling, direct Combi comparison. Plasma Carbine comparison added. Spanish chart omits Suppressive Fire from Blast Mode, present in Army and English chart; preserve discrepancy."
     },
     "catalog:weapons:rifle": {
       "status": "reviewed-with-comparisons",
@@ -8649,6 +8731,127 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:contender|catalog:weapons:ohotnik": {
+      "status": "accepted",
+      "fingerprint": "49d2dfed2dc03333dd04909a9247e7a72a9cc32fd113e10f2549068de2880657",
+      "reason": "Compare exact N5.3 ranged profiles with shared mechanics, preserving distinct Ammunition, modes, Saving Rolls, range bands and Traits.",
+      "description": "Both use Burst 2 T2 Ammunition, one ARM Saving Roll per hit and Anti-materiel. Ohotnik has PS 6 rather than Contender's PS 7, with a longer +3 band and greater maximum range.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Weapon Chart: ranged profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            194,
+            195
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-m-carbine|catalog:weapons:plasma-carbine": {
+      "status": "accepted",
+      "fingerprint": "3a2ebf8cb48b558e47d8264abbe18806a892e4f025e3949995450d4745992216",
+      "reason": "Compare exact N5.3 ranged profiles with shared mechanics, preserving distinct Ammunition, modes, Saving Rolls, range bands and Traits.",
+      "description": "Both share Burst 2 and the same range bands. E/M Carbine uses PS 7 Non-Lethal E/M with two halved-BTS Saving Rolls per hit. Plasma Carbine instead uses Normal Ammunition, one ARM and one BTS Saving Roll per hit, PS 7 in Blast Mode with a Circular Impact Template or PS 6 in Hit Mode without the Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            176
+          ],
+          "section": "Weapon Chart: ranged profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:mk12|catalog:weapons:spitfire": {
+      "status": "accepted",
+      "fingerprint": "da0b9113b6ecc488a91207804fcffd1f703fb730656761cc2f9e4302f1193f37",
+      "reason": "Compare exact N5.3 ranged profiles with shared mechanics, preserving distinct Ammunition, modes, Saving Rolls, range bands and Traits.",
+      "description": "Both use Normal Ammunition, one ARM Saving Roll per hit and Suppressive Fire, with the same listed Army range bands. Mk12 has PS 5 and Burst 3, while Spitfire has PS 6 and Burst 4. Both printed Mk12 charts list an additional -6 range entry beyond the Army profile's maximum.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            185,
+            187
+          ],
+          "section": "Weapon Chart: ranged profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            192,
+            195
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:plasma-carbine|catalog:weapons:plasma-rifle": {
+      "status": "accepted",
+      "fingerprint": "8d712375010466585ed1f4861b5f619e13aa30a4d0b2ab475ac158a3cfb6a478",
+      "reason": "Compare exact N5.3 ranged profiles with shared mechanics, preserving distinct Ammunition, modes, Saving Rolls, range bands and Traits.",
+      "description": "Both use Normal Ammunition with one ARM and one BTS Saving Roll per hit, PS 7 Blast Mode with a Circular Impact Template and PS 6 Hit Mode without a Template. Plasma Carbine has Burst 2 and no Suppressive Fire; Plasma Rifle has Burst 3 and a longer final range band. Army and the English chart give Plasma Rifle Suppressive Fire in both modes; the Spanish Blast Mode omits it.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            176,
+            183
+          ],
+          "section": "Weapon Chart: ranged profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            185,
+            186
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:tactical-bow|catalog:weapons:viral-tactical-bow": {
+      "status": "accepted",
+      "fingerprint": "3355891d0e7a9971ea6ba3c1eccaaef4a95a1a9d14054d9f0f00efffb3596910",
+      "reason": "Compare exact N5.3 ranged profiles with shared mechanics, preserving distinct Ammunition, modes, Saving Rolls, range bands and Traits.",
+      "description": "Both have PS 8, Burst 1, identical range bands and Silent (-6). Tactical Bow uses DA Ammunition with two ARM Saving Rolls and Anti-materiel; Viral Tactical Bow has a base Normal Ammunition profile with one BTS Saving Roll and Bioweapon (DA+Shock), whose additional effects depend on target eligibility.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            176
+          ],
+          "section": "Weapon Chart: ranged profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            183
+          ],
+          "section": "Tabla de Armas"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:akrylat-kanone|catalog:weapons:blitzen": {
       "status": "accepted",
       "fingerprint": "8cea1b236ca29454c3dd1305fe85dd1bbb9589fb44d38b8e634b6adb6b307844",
