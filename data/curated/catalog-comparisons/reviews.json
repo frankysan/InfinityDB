@@ -2191,6 +2191,34 @@
         "catalog:skills:scenario-emit-akial-interference",
         "catalog:skills:scenario-filter-signal"
       ]
+    },
+    {
+      "facet": "equipment-acquisition",
+      "endpoints": [
+        "catalog:skills:booty",
+        "catalog:skills:scenario-use-panoply"
+      ]
+    },
+    {
+      "facet": "list-customization",
+      "endpoints": [
+        "catalog:skills:infinity-spec-ops",
+        "catalog:skills:team-ops"
+      ]
+    },
+    {
+      "facet": "tactical-support-drop",
+      "endpoints": [
+        "catalog:skills:request-specball",
+        "catalog:skills:request-tacball"
+      ]
+    },
+    {
+      "facet": "tactical-support-drop",
+      "endpoints": [
+        "catalog:skills:request-speedball",
+        "catalog:skills:request-tacball"
+      ]
     }
   ],
   "applicabilityReviews": {
@@ -3573,6 +3601,21 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:request-tacball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e925582fe134903136c34c2f542583cb2e8057619bf314eb844906cbae807ff",
+      "reason": "Verified ITS18 Extra scope and comparisons with Request SpecBall and Request Speedball. Preserve Round 2, eligible Team-Ops Trooper, Short Skill without Roll, route-contact 55 mm placement, one selected item applied at Order end, unique non-transferable items, persistent stationary reactive deployable and once-per-player-per-game limit."
+    },
+    "catalog:skills:scenario-use-panoply": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "901cf9964f3de85d79a7a3ac72eb923aeb8c5efa2dd416fc38304287c303967d",
+      "reason": "Verified both seasons and Booty comparison. Preserve contact, Short Skill, WIP acquisition (ES explicitly Normal), D-Charges or chart choice, Booty or explicitly granted WIP exemption, once-successful-per-Panoply restriction, optional duplicate chart reroll and distinct Short Skill to cancel Unloaded State. ITS18 chart artwork was not reverified."
+    },
+    "catalog:skills:team-ops": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "568d2817a10bd8ab31b92c7fd11e40e3a9e4b42a1829db41b785ebd9cb583b2d",
+      "reason": "Verified ITS18 Extra and Infinity Spec-Ops comparison. Preserve obligatory Skill under optional Extra, all three LI/HI/REM Units or equivalents, ordinary option plus one distinct chart choice per member, one group per list, fixed configuration per tournament list, Spec-Ops exclusion and separately governed Tacball support."
+    },
     "catalog:skills:scenario-emit-akial-interference": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "4b93a16fe4d9e90d75244c489560a1377b863394705959d096a7e191b8f19cfb",
@@ -4000,8 +4043,8 @@
     },
     "catalog:skills:booty": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6029d80b4cf8c49331fa9f6b93bf4024cd1ebb7229c10deee714a16e09a40321",
-      "reason": "Verified exact catalog identity. The MetaChemistry comparison applies; retain optional one-roll Deployment Chart benefit after Model placement and additive equipment."
+      "fingerprint": "35f3900388ac7f53b9e3e5d6a6b5f5ea54ce4336376fe6075e12dda17b2ffc2c",
+      "reason": "Verified exact catalog identity. The MetaChemistry comparison applies; retain optional one-roll Deployment Chart benefit after Model placement and additive equipment. Checkpoint 78 adds the direct Panoply comparison, including the explicit WIP exemption."
     },
     "catalog:skills:g-jumper": {
       "status": "reviewed-with-comparisons",
@@ -4010,8 +4053,8 @@
     },
     "catalog:skills:infinity-spec-ops": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2406c11b1d9db9ac27ca3152c5ffb9dc4050560263133e28e328d4b8129b01e5",
-      "reason": "Verified exact catalog identity. The Transmutation comparison applies; retain one per list, customization of both profiles, Initial deployment, SpecBall Enhanced transition and shared Wounds and applicable States."
+      "fingerprint": "6b76cc90b1da587cab1e54806b24ed014566ad939c62f6fbf12b7a8903e5577d",
+      "reason": "Verified exact catalog identity. The Transmutation comparison applies; retain one per list, customization of both profiles, Initial deployment, SpecBall Enhanced transition and shared Wounds and applicable States. Checkpoint 78 adds the ITS18 Team-Ops comparison, distinguishing individual versus mandatory group customization and Extra exclusion."
     },
     "catalog:skills:metachemistry": {
       "status": "reviewed-with-comparisons",
@@ -4050,13 +4093,13 @@
     },
     "catalog:skills:request-specball": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f08d731bb07dd3d5720dd04e5a74f60a9eec4378331fb5753baec839df5bfaf2",
-      "reason": "Verified exact catalog identity. The Request Speedball comparison applies; retain eligible Spec-Ops, Round 2/3 Active Turn, single PH 15 drop outside Order sequence, two different chosen items, once per game and collection-driven profile change. Preserve printing discrepancy."
+      "fingerprint": "6c37c3952ca993f3d36a110e3893f7acc804f665a4a9c4451f09fd7bde4a8589",
+      "reason": "Verified exact catalog identity. The Request Speedball comparison applies; retain eligible Spec-Ops, Round 2/3 Active Turn, single PH 15 drop outside Order sequence, two different chosen items, once per game and collection-driven profile change. Preserve printing discrepancy. Checkpoint 78 adds the Tacball comparison, preserving placement, timing, item and persistent-token distinctions."
     },
     "catalog:skills:request-speedball": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ec5adb0e41442538168dc1b94b5eb1e2bcd8c8ba81449740809c45b37e9af905",
-      "reason": "Verified exact catalog identity. The Request SpecBall comparison applies; retain two Tokens and PH 15 drops, distinct chosen and random contents, placement outside Order sequence and Controlled Jump FAQ exception."
+      "fingerprint": "0ea124400e8e0c0fb3c925fca405a53181810e60d724b0d1216d6b6f449791c0",
+      "reason": "Verified exact catalog identity. The Request SpecBall comparison applies; retain two Tokens and PH 15 drops, distinct chosen and random contents, placement outside Order sequence and Controlled Jump FAQ exception. Checkpoint 78 adds the Tacball comparison, distinguishing Command Token access, placement Rolls, item collection and persistent deployable."
     },
     "catalog:skills:tagcom": {
       "status": "reviewed-with-comparisons",
@@ -6805,6 +6848,165 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:booty|catalog:skills:scenario-use-panoply": {
+      "status": "accepted",
+      "fingerprint": "f58bc210666a21055531cb75cf7f95e74559e00f608b799ac4c0db51944ce532",
+      "reason": "Compare extra gear acquisition via deployment Skill and mission-specific scenery, including the explicit Booty exception.",
+      "description": "Booty is an optional Deployment Skill: after placing the Trooper as a Model, roll on the Booty Chart and add the result to existing gear. Use Panoply instead requires Silhouette contact with a Panoply and an Attack, Scenario Short Skill, succeeding at WIP to obtain D-Charges or roll for a different item on the Panoply Chart. Booty and other Skills explicitly granting the exception waive that WIP Roll, not the Panoply action or contact requirement. Each Trooper is limited to one successful acquisition from that Panoply; an already-owned chart item can be rerolled. A separate Short Skill in contact can cancel Unloaded State. ES expressly calls the WIP Roll Normal.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            86,
+            87
+          ],
+          "section": "Booty; Booty Chart"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            57
+          ],
+          "section": "Use Panoplies"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            56
+          ],
+          "section": "Usar Panoplia"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            43,
+            44
+          ],
+          "section": "Use Panoplies; Panoply Chart"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            36
+          ],
+          "section": "Usar Panoplia; Tabla de Panoplia"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:infinity-spec-ops|catalog:skills:team-ops": {
+      "status": "accepted",
+      "fingerprint": "d23a508996fe231a48846c38089ba6f871ef83f71efcef56b0dac36a41c17a5b",
+      "reason": "Compare distinct list-construction customization systems and their tournament scope.",
+      "description": "Both customize Unit Profiles during Army List creation, first selecting an ordinary Skill, weapon or equipment option. Infinity Spec-Ops is optional, limited to one Trooper per list, with two distinct Spec-Ops Chart choices applying to both Initial and Enhanced Profiles; the latter is reached by collecting a SpecBall. Team-Ops is obligatory for its members within the optional ITS18 Extra: include all three distinct LI, HI and REM Units or equivalents, each choosing one different Team-Ops Chart option, and no more than one group per list. Configurations may differ across the two tournament lists but cannot change during the tournament. The Team-Ops Extra excludes Spec-Ops.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            98
+          ],
+          "section": "Infinity Spec-Ops"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Team-Ops Extra; Team-Ops"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Team-Ops Extra; Team-Ops"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:request-specball|catalog:skills:request-tacball": {
+      "status": "accepted",
+      "fingerprint": "76fe23523952220ffb6d63557d5a857c327d02b095fe201f545aa0c34a75a03d",
+      "reason": "Compare specialized supply drops, distinguishing order timing, placement, contents and retained token effects.",
+      "description": "Request SpecBall needs a non-Null Spec-Ops Trooper and the player's Active Turn in Round 2 or 3. Outside the Order Expenditure Sequence, deploy one 55 mm State Token using PH 15 Combat Jump placement, selecting two different items. An eligible Spec-Ops collector removes it and changes to the Enhanced Profile at Order end. Request a Tacball instead needs an active Team-Ops Trooper in Round 2 under the ITS18 Extra, spends a Short Skill without a Roll, places a 55 mm Token in contact with any part of that Trooper's route and selects one support item. The requester applies it at Order end, leaving a stationary reactive deployable Tacball on the table until destruction, removal or game end. Both are once per game with unique non-transferable items; they are not interchangeable under the Team-Ops Extra. The core EN SpecBall effects entry prints Speedball in its opening sentence.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            98
+          ],
+          "section": "Request a SpecBall; Infinity Spec-Ops"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Team-Ops Extra; Team-Ops"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Team-Ops Extra; Team-Ops"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Request a Tacball; Tacball"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            31,
+            32
+          ],
+          "section": "Solicitar Tacball; Tacball"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:skills:request-speedball|catalog:skills:request-tacball": {
+      "status": "accepted",
+      "fingerprint": "69f4399d822232bbbf25ce4618724d1d428b48ec8f0127b7d75e2fbb5da73832",
+      "reason": "Compare general and Team-Ops tactical supply drops, distinguishing collection from immediate application and persistent deployment.",
+      "description": "Request Speedball uses two Speedball Tokens acquired through Strategic Use of a Command Token, and PH 15 Combat Jump placement for each during the Active Turn outside the Order Expenditure Sequence. Choose the first item's contents and roll for the second. Eligible non-Null allied Troopers collect these single-use, non-transferable items, removing the State Tokens; each Trooper can carry only one item at a time. Request a Tacball is an ITS18 Team-Ops Round 2 Short Skill, once per player per game, requiring no Roll. Place one 55 mm Token in contact with any part of the requesting Trooper's route, choose one unique non-transferable support item and apply it to that Trooper at Order end. Unlike Speedball collection, the stationary reactive deployable Tacball remains on the table until destroyed, removed or game end.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            84,
+            128
+          ],
+          "section": "Request Speedball; Command Tokens Strategic Use"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Request a Tacball; Tacball"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            31,
+            32
+          ],
+          "section": "Solicitar Tacball; Tacball"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:scenario-emit-akial-interference|catalog:skills:scenario-filter-signal": {
       "status": "accepted",
       "fingerprint": "609790ddc1d65d86e4fc2dbcfd02b64eea81a2d34427e9a69c73ffe07cd73f1c",

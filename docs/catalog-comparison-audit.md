@@ -2565,6 +2565,45 @@ all four publication hashes unchanged.
 Next, complete the remaining three Skill entries: Use Panoply,
 Request TACBall and Team-Ops.
 
+### Systematic checkpoint 78 — Complete the Skill catalog
+
+Completed Use Panoply, Request a Tacball and Team-Ops against
+the pinned N5.3 English core and relevant ITS17 V0.2 and ITS18
+September hotfix English and Spanish originals. Accepted four direct
+catalog comparisons and refreshed the existing Booty, Infinity Spec-Ops,
+Request SpecBall and Request Speedball item reviews.
+
+Use Panoply and Booty both grant extra equipment, but have different
+timing and eligibility. Booty waives the Panoply WIP Roll, not its
+contact or Short Skill requirement. Preserve the Panoply acquisition
+limit, duplicate-result reroll and distinct Unloaded cancellation.
+Both ES editions explicitly specify Normal WIP. The ITS18 Panoply
+Chart artwork was not independently reverified in this checkpoint.
+
+Team-Ops and Infinity Spec-Ops both customize profiles at list
+creation, but differ in group size, chart selections and applicability.
+Team-Ops requires all three distinct Units or equivalents and one
+different chart choice per member under its optional Extra, which
+excludes Spec-Ops. Request a Tacball differs from both Request
+SpecBall and Request Speedball: Round 2, no Roll, one route-contact
+Token and one chosen item applied at Order end, leaving a stationary
+reactive deployable. Preserve SpecBall's two choices, profile transition
+and EN opening-sentence naming discrepancy, and Speedball's two
+Tokens, strategic Command Token access and collection mechanics.
+
+Report: `local/research/catalog-comparisons/systematic-78-final.json`
+(summary lines 60534–60548): 305 accepted and twelve rejected pairs;
+227 applicable and 102 pending applicability decisions. Overall
+649/1,699 items reviewed, including 159/316 catalog entries
+(128/128 Skills and 31/31 Equipment). No stale, missing or orphan
+decisions; all four publication hashes unchanged.
+
+The Skill and Equipment catalog passes are complete. Next, begin the
+133-entry Weapon catalog applicability and item review, using the
+already-reviewed semantic comparisons and exact catalog identities
+rather than repeating the semantic research. The remaining 24 other
+catalog entries, expansion and scenario passes remain outstanding.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
