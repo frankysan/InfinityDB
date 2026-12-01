@@ -2219,9 +2219,126 @@
         "catalog:skills:request-speedball",
         "catalog:skills:request-tacball"
       ]
+    },
+    {
+      "facet": "pistol-defense-and-ammunition",
+      "endpoints": [
+        "catalog:weapons:breaker-pistol",
+        "catalog:weapons:viral-pistol"
+      ]
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:ap-heavy-pistol": {
+      "semantic:weapon:ap-heavy-pistol|semantic:weapon:breaker-pistol": {
+        "status": "applicable",
+        "fingerprint": "20f203127a8dbf02853c07c9d6966b6c93e44a1518278e81d04187b2cd767b13",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. PS 6 AP ARM/2 versus PS 8 AP BTS/2, both B2 and one Saving Roll; identical distinction in Army metadata and N5.3 EN p. 182."
+      },
+      "semantic:weapon:ap-heavy-pistol|semantic:weapon:heavy-pistol": {
+        "status": "applicable",
+        "fingerprint": "ca75d3331274ab5e4e5a75cb3a5e5a87c1b0df8ca32272a8ce86d4d2d171edab",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 6 B2; AP ARM/2 versus Shock ARM, one Saving Roll each, verified in metadata and EN p. 182."
+      }
+    },
+    "catalog:weapons:assault-pistol": {
+      "semantic:weapon:assault-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "77e8921fef97fc1838a0af5fa69347cabaf5643d9aae222a95fd714e02d374fd",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Normal ARM single Saving Roll profiles differ at PS 7/B4 versus PS 9/B2, verified in metadata and EN p. 182."
+      }
+    },
+    "catalog:weapons:boarding-pistol": {
+      "semantic:weapon:boarding-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "949b849e7680fc80683fb282e4d031df3a243b86cf2d8775c28616af130fdaec",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Boarding Hit PS 7/B2 versus Pistol PS 9/B2; Blast PS 7/B1 has Small Teardrop Direct Template and Intuitive Attack, not Hit Mode traits. Both source modes checked against EN p. 182 and metadata."
+      }
+    },
+    "catalog:weapons:breaker-pistol": {
+      "semantic:weapon:ap-heavy-pistol|semantic:weapon:breaker-pistol": {
+        "status": "applicable",
+        "fingerprint": "d4e9ec606bd3129b9e4ef3a1f7239acdb073227219e1ee4c888265db95c542ce",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. PS 6 AP ARM/2 versus PS 8 AP BTS/2, both B2 and one Saving Roll; identical distinction in Army metadata and N5.3 EN p. 182."
+      },
+      "semantic:weapon:breaker-pistol|semantic:weapon:silenced-pistol": {
+        "status": "applicable",
+        "fingerprint": "13b8e80b5729268cefdaad8dd51d15d19316c0c53cad55464748ded5ad46847a",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 8/B2 AP BTS/2, Silenced adds Shock and Silent (-6). Verified EN p. 182 and metadata; retain scoped Dodge and unresolved Immunity/Silent interaction."
+      },
+      "semantic:weapon:breaker-pistol|semantic:weapon:stun-pistol": {
+        "status": "applicable",
+        "fingerprint": "ec2ccd4d5d84a059ce0b185031f436bc7554a600fa533f1665f461482c4e4e97",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 8/B2, AP BTS/2 versus Stun BTS with Non-lethal and State: Stunned. EN p. 182 and Army agree; retain documented Spanish Wiki conflict."
+      }
+    },
+    "catalog:weapons:heavy-pistol": {
+      "semantic:weapon:ap-heavy-pistol|semantic:weapon:heavy-pistol": {
+        "status": "applicable",
+        "fingerprint": "6f60a472391214ce2557443b2412b3bf1cc407f4465eccad0eadc7652d4a37f8",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 6 B2; AP ARM/2 versus Shock ARM, one Saving Roll each, verified in metadata and EN p. 182."
+      },
+      "semantic:weapon:heavy-pistol|semantic:weapon:kobra-pistol": {
+        "status": "applicable",
+        "fingerprint": "2bfc96ed376831c29b58325c15f7d3e88e1d6aa296b7e345984052f9d36fdb88",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus Kobra BS PS 7/B2 Shock, ARM one roll. Verified EN p. 182 and metadata. Kobra CC PS 7/B1 DA is separate; Army lists two rolls and Anti-materiel while PDF lists one roll and omits the Trait. Preserve reviewed DA rule and unresolved Trait conflict."
+      },
+      "semantic:weapon:heavy-pistol|semantic:weapon:multi-pistol": {
+        "status": "applicable",
+        "fingerprint": "be3662c74d11cb4a80564d5b6cdf25a3ab345142271e4bd33ba8dc165bb4daff",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus MULTI PS 7 modes B2 AP, B2 Shock or B1 DA Anti-materiel. EN p. 182 and metadata agree; do not combine modes."
+      },
+      "semantic:weapon:heavy-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "b81e934933bdafa017ea58b75e1f6b68e59f9b1ca5a607b964d2fd1cb073b122",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus Pistol PS 9/B2 Normal, one ARM roll; metadata and EN p. 182 agree."
+      }
+    },
+    "catalog:weapons:kobra-pistol": {
+      "semantic:weapon:heavy-pistol|semantic:weapon:kobra-pistol": {
+        "status": "applicable",
+        "fingerprint": "afea86725e93b622d11665307ce9546ebf53c9cd63dd4f86e7c9bcb4f7cdcdd9",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus Kobra BS PS 7/B2 Shock, ARM one roll. Verified EN p. 182 and metadata. Kobra CC PS 7/B1 DA is separate; Army lists two rolls and Anti-materiel while PDF lists one roll and omits the Trait. Preserve reviewed DA rule and unresolved Trait conflict."
+      }
+    },
+    "catalog:weapons:multi-pistol": {
+      "semantic:weapon:heavy-pistol|semantic:weapon:multi-pistol": {
+        "status": "applicable",
+        "fingerprint": "ca94f327951635a8ab34a9f25336ff916b05846acc8f42a63b9fea08d70e57fc",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus MULTI PS 7 modes B2 AP, B2 Shock or B1 DA Anti-materiel. EN p. 182 and metadata agree; do not combine modes."
+      }
+    },
+    "catalog:weapons:pistol": {
+      "semantic:weapon:assault-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "e0de59bc6cb2a4197e7b53eeb30b5e0863d12388d1f821dbbab65cd8c6c22dbc",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Normal ARM single Saving Roll profiles differ at PS 7/B4 versus PS 9/B2, verified in metadata and EN p. 182."
+      },
+      "semantic:weapon:boarding-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "7ccd447dec4a08d583f8d7498be73141357ac0ebf4d22efc0140f4df4629bb30",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Boarding Hit PS 7/B2 versus Pistol PS 9/B2; Blast PS 7/B1 has Small Teardrop Direct Template and Intuitive Attack, not Hit Mode traits. Both source modes checked against EN p. 182 and metadata."
+      },
+      "semantic:weapon:heavy-pistol|semantic:weapon:pistol": {
+        "status": "applicable",
+        "fingerprint": "53c13543b4931007d8f8729239ca5aeca576e42f0fe09a9d1c4926ce189a847d",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Heavy PS 6/B2 Shock versus Pistol PS 9/B2 Normal, one ARM roll; metadata and EN p. 182 agree."
+      }
+    },
+    "catalog:weapons:silenced-pistol": {
+      "semantic:weapon:breaker-pistol|semantic:weapon:silenced-pistol": {
+        "status": "applicable",
+        "fingerprint": "0b4ab07c92acec627b838fcd09b4032e6c2071ef36e2554009dfda97777feef7",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 8/B2 AP BTS/2, Silenced adds Shock and Silent (-6). Verified EN p. 182 and metadata; retain scoped Dodge and unresolved Immunity/Silent interaction."
+      }
+    },
+    "catalog:weapons:stun-pistol": {
+      "semantic:weapon:breaker-pistol|semantic:weapon:stun-pistol": {
+        "status": "applicable",
+        "fingerprint": "a6934040e1d7f78b64af52d95910cf7a3436be9dfc6b43c06d92f269046a19df",
+        "reason": "Verified exact catalog identity and single matched semantic endpoint. Both PS 8/B2, AP BTS/2 versus Stun BTS with Non-lethal and State: Stunned. EN p. 182 and Army agree; retain documented Spanish Wiki conflict."
+      }
+    },
     "catalog:equipment:360o-visor": {
       "semantic:equipment:360o-visor|semantic:skill:sixth-sense": {
         "status": "applicable",
@@ -3601,6 +3718,61 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:ap-heavy-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "41bacc22ac03b962edd8edbd9d66da57afc9d8174b996137b93d28635fe19f24",
+      "reason": "Verified exact catalog identity, Army metadata source ID 100 from the 2026-11-25 archive and N5.3 EN p. 182. PS 6/B2 AP against ARM/2, one Saving Roll; both AP comparison counterparts verified."
+    },
+    "catalog:weapons:assault-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4afa3bc1fd8a5c1689a3f048ce78f36502919c5cf2fd2ba3ee7122dbb71c0972",
+      "reason": "Verified exact catalog identity, Army metadata source ID 70 from the 2026-11-25 archive and N5.3 EN p. 182. PS 7/B4 Normal against ARM, one Saving Roll; distinguish the ordinary Pistol."
+    },
+    "catalog:weapons:boarding-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "35bf40f44bc423fe6c543519e4c381c24d89a18a1165d049bf46878725c41ce4",
+      "reason": "Verified exact catalog identity, Army metadata source ID 212 from the 2026-11-25 archive and N5.3 EN p. 182. Both PS 7 Normal ARM profiles; Hit B2 and range versus Blast B1, Small Teardrop Direct Template and Intuitive Attack. Preserve mode isolation."
+    },
+    "catalog:weapons:breaker-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "058c266129185d7d2448cd3bc9824d7ff636ab0c4288cdedb68aa0bd50af8280",
+      "reason": "Verified exact catalog identity, Army metadata source ID 98 from the 2026-11-25 archive and N5.3 EN p. 182. PS 8/B2 AP BTS/2, one Saving Roll. Three mapped comparisons and the direct Viral Pistol comparison distinguish armor defense, Shock/Silent, Stun and target-dependent BioWeapon."
+    },
+    "catalog:weapons:heavy-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "798070ee0aa7a732e8e5d1e95c3c29549761a8e0dd3152646a48cb021cc1668c",
+      "reason": "Verified exact catalog identity, Army metadata source ID 107 from the 2026-11-25 archive and N5.3 EN p. 182. PS 6/B2 Shock ARM, one Saving Roll. Four mapped comparisons apply; Kobra BS and MULTI modes remain isolated."
+    },
+    "catalog:weapons:kobra-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d4f4665c829b1e73d6408b9cc9f8fa8b722fab87be8525446a462c003e7fd15",
+      "reason": "Verified exact catalog identity, Army metadata source ID 221 from the 2026-11-25 archive and N5.3 EN p. 182. BS PS 7/B2 Shock ARM; separate CC PS 7/B1 DA mode. Preserve the mechanically established DA two-roll correction and unresolved Anti-materiel source conflict; the family comparison does not imply inheritance of the separate CC semantic comparison."
+    },
+    "catalog:weapons:multi-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2fee70ee8def1ce86ae067d81fe84d50783d2f07575722c7b1f267cabaf0b560",
+      "reason": "Verified exact catalog identity, Army metadata source ID 189 from the 2026-11-25 archive and N5.3 EN p. 182. All three PS 7 modes; B2 AP ARM/2, B2 Shock ARM or B1 DA ARM with two rolls and Anti-materiel. No mode combination."
+    },
+    "catalog:weapons:pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4615ef8dc4d035563aac17556527d88f2236d435d4cd9996155e6b2a55dabdf",
+      "reason": "Verified exact catalog identity, Army metadata source ID 69 from the 2026-11-25 archive and N5.3 EN p. 182. PS 9/B2 Normal ARM, one roll. All three mapped comparisons apply, with distinct PS, Burst and Boarding mode effects."
+    },
+    "catalog:weapons:silenced-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ed4062cff8834f124663e8a942fbcd910233ad02ad6c589a6f0ea013adf22414",
+      "reason": "Verified exact catalog identity, Army metadata source ID 211 from the 2026-11-25 archive and N5.3 EN p. 182. PS 8/B2 AP+Shock BTS/2, one roll and Silent (-6). Preserve the scoped Dodge MOD and unresolved Immunity/Silent interaction."
+    },
+    "catalog:weapons:stun-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "746f698610ff9f3b8bd41f05c3210faaaebc1a90fb98e5d3c238c847a828926c",
+      "reason": "Verified exact catalog identity, Army metadata source ID 92 from the 2026-11-25 archive and N5.3 EN p. 182. PS 8/B2 Stun BTS, one roll, Non-lethal and State: Stunned. Preserve the documented Spanish Wiki discrepancy."
+    },
+    "catalog:weapons:viral-pistol": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "15a52f3db1b6dc547c4ee88e7173dae8c14617c0c82b5c5b9fc909a0aadb2743",
+      "reason": "Verified exact catalog identity, Army metadata source ID 156 from the 2026-11-25 archive and N5.3 EN p. 182. No mapped semantic weapon identity. Direct Breaker comparison checked against baseline PS 8/B2 Normal BTS, one roll and conditional BioWeapon (DA+Shock) against VITA only. Do not infer unconditional DA or alter the profile."
+    },
     "catalog:skills:request-tacball": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7e925582fe134903136c34c2f542583cb2e8057619bf314eb844906cbae807ff",
@@ -6848,6 +7020,23 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:breaker-pistol|catalog:weapons:viral-pistol": {
+      "status": "accepted",
+      "fingerprint": "62cdf650a088d5d1974a9001e28eddf641680b3733ca88865447822b45a212a3",
+      "reason": "Compare two BTS-targeting sidearms with identical PS, Burst and range bands but different defense and target-dependent ammunition effects.",
+      "description": "Breaker Pistol and Viral Pistol both have PS 8 and Burst 2. Breaker uses AP against halved BTS, requiring one Saving Roll per hit. Viral uses Normal Ammunition against full BTS as its baseline; BioWeapon (DA+Shock) applies DA and Shock against VITA targets, requiring two Saving Rolls per hit and imposing the applicable Shock effects. Against STR targets BioWeapon adds neither DA nor Shock. Do not treat Viral's printed Normal Ammunition and one Saving Roll as an unconditional DA profile or a chart error.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174,
+            182
+          ],
+          "section": "BioWeapon; Pistols"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:skills:booty|catalog:skills:scenario-use-panoply": {
       "status": "accepted",
       "fingerprint": "f58bc210666a21055531cb75cf7f95e74559e00f608b799ac4c0db51944ce532",

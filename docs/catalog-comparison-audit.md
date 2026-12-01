@@ -2604,6 +2604,41 @@ already-reviewed semantic comparisons and exact catalog identities
 rather than repeating the semantic research. The remaining 24 other
 catalog entries, expansion and scenario passes remain outstanding.
 
+### Systematic checkpoint 79 — Pistol catalog applicability
+
+Completed all eleven Pistol catalog entries using the Army metadata
+in `local/data/raw/army/JSON 20261125-162328.zip` and the pinned
+N5.3 English Weapon Chart (file page 182). The ten mapped entries
+have eighteen applicable endpoint decisions across nine existing
+semantic comparisons. No semantic comparisons were repeated or
+changed. Viral Pistol has no mapped semantic weapon identity, so
+a direct Breaker Pistol comparison was accepted.
+
+Preserve the AP Heavy, Breaker, Heavy and ordinary Pistol defense,
+Ammunition, PS and Burst distinctions; Boarding and MULTI modes
+remain independent. The Kobra comparison concerns BS Mode, not
+its CC Mode. Army lists two CC Saving Rolls and Anti-materiel while
+the PDFs print one roll and omit that Trait; retain the established
+DA two-roll rule and unresolved Anti-materiel source conflict.
+The separately reviewed Kobra CC semantic comparison is not
+automatically inherited by the catalog family. Preserve the existing
+Silenced Immunity/Silent and Spanish Wiki Stun discrepancies.
+
+Viral Pistol retains its printed Normal Ammunition, full BTS and
+single-roll baseline. BioWeapon applies DA and Shock against VITA
+targets only (N5.3 EN file page 174), unlike Breaker Pistol's AP
+against halved BTS. Neither source profile requires modification.
+
+Report: `local/research/catalog-comparisons/systematic-79-final.json`
+(summary lines 60684–60698): 306 accepted and twelve rejected pairs;
+245 applicable and 84 pending applicability decisions. Overall
+660/1,699 items reviewed, including 170/316 catalog entries
+(11/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the mapped CC Weapon families and their source variants,
+then continue with coherent ranged and deployable Weapon families.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
