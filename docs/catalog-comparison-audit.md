@@ -3329,6 +3329,36 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: ALEPH Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 102 — ALEPH Armies and Fireteam charts
+
+Reviewed all four Army and four chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: ALEPH 55/46, Steel Phalanx 36/49,
+Operations Subsection 50/46, Ank Program 13/0.
+
+Accepted roster and chart comparisons for ALEPH/Operations Subsection
+and Steel Phalanx/Operations Subsection. Main ALEPH allows two Duos,
+one Haris and no Core. Operations Subsection allows unlimited Duos,
+one Haris and one Core. Steel Phalanx allows unlimited Duos, Haris
+and Cores, but the chart explicitly limits each Core to four members.
+Its Myrmidon and Thorakitai groups are Core-only. Operations Subsection
+has distinct Dikpala/Deva, Samarthan, Asura, Bounty Hunter, MAX-OP and
+OPTIMATES compositions; preserve required alternatives, numeric minima,
+exact FTO qualifiers and separate Wildcard pools.
+
+Ank Program (799) is the common reinforcement pool for all three
+ordinary lists. Its own chart limits are zero; Ank Teams has
+Riksha/Dawon FTO required alternatives, and its Maximus Duo requires
+exactly one Maximus. Preserve parent limits separately. Both
+reinforcement identities were reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-102-final.json`.
+430 accepted and twelve rejected pairs; 329 applicable endpoints.
+889/1,699 items reviewed, including 43/59 Armies and 40/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Tohaa Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

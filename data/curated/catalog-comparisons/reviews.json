@@ -4,6 +4,34 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:44e30f463f1c90848a7e5f00dc23f83a8ebbd4b82bc244075d34a5756169c0db",
+        "search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:32e2aa5a8ae0590b24dfe5241ccfdcc97ee3455573812fd10b3f7d363ded3d9a",
+        "search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:a422c5ad81789856dfd9da9342d5830d7e7e28f796efceb1dcbade1a02a71e25",
+        "search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052",
+        "search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:8244df3df8a2b33d77a883dc8c87cf2a46ee2599055df561179bf982a329928a",
         "search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9"
       ]
@@ -5078,6 +5106,46 @@
     }
   },
   "itemReviews": {
+    "search:0222ad55725e1887881684ffde1d0372491f092e742261a6de8415a2bb9e0b33": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "06eb0d03a028fb4e1735cbfb97035b52a5af8f0c00d640794b69be4644fe0c8c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 799: 13 standard reinforcement source occurrences, no optional mercenary occurrences. All three ordinary ALEPH lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:32e2aa5a8ae0590b24dfe5241ccfdcc97ee3455573812fd10b3f7d363ded3d9a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d279f2caf78df78afdac6dca15412982649564c61d0a2d5b15bbb455391df0df",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 702: 36 standard and 49 optional mercenary source occurrences. Compare Operations Subsection; distinguish Myrmidons, Dactyls, Hoplites and Agamemnon."
+    },
+    "search:44e30f463f1c90848a7e5f00dc23f83a8ebbd4b82bc244075d34a5756169c0db": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "78fbc4669b721b8bc89c6116504a376f70ffcbe5a806d28480a3c1ec5b7dd1b1",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 701: 55 standard and 46 optional mercenary source occurrences. Compare Operations Subsection; not a union of sectorial rosters."
+    },
+    "search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a44f285e0cf575d15fdabab45e49685774f4eccfc21119c540c066309b088a6a",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 703: 50 standard and 46 optional mercenary source occurrences. Compare main ALEPH and Steel Phalanx; distinguish Shakti, Asuras, Posthumans, Maruts and standard mercenary choices."
+    },
+    "search:70122eb3d4c9551fd99097e6a6af828afeb87ec099480ba8082283fbbcb31de7": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f56b2c6a6e2d1925dfd1dda4ce290e38b4b6e7f1fcd58727e2ee9a09ef024205",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 799: own limits all zero; Ank Teams Riksha/Dawon FTO required alternatives, Maximus Duo requires exactly one Maximus, and separate reinforcement Wildcards. Preserve parent limits separately. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:a422c5ad81789856dfd9da9342d5830d7e7e28f796efceb1dcbade1a02a71e25": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "57607a6a085d57337d15a799eb353c551b12c9719994b6da983e2d668ff80d3a",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 701: no Core, one Haris, two Duos. Distinct Duo and Duo/Haris mixed composition groups, separate Wildcards. Compare Operations Subsection."
+    },
+    "search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42479eac08d055ec12b9a414628ecedba4ee512525441588b5d7e54af9009ae3",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 702: unlimited Core, Haris and Duo, but maximum four members per Core. Myrmidon required alternatives and Thorakitai minima in Core-only groups; Dactyl minimum, Makhe/Hoplite and armored Agamemnon/Hoplite alternatives; separate Wildcards. Compare Operations Subsection."
+    },
+    "search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c9a3c0d9de3b28b849a94b0a68326383e5164080f29821b14fa9242cb59facd7",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 703: one Core, one Haris, unlimited Duo. Distinct Dikpala/Deva, Samarthan, Bounty Hunter, MAX-OP and OPTIMATES required alternatives; Asura numeric minimum; separate Wildcards and exact FTO restrictions. Compare main ALEPH and Steel Phalanx."
+    },
     "search:1d4f35ee53b4671f0fa7b7f46b02c58328e8ced7f85ed807dd73ab8175cd6d62": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "316f9f7f7d9bbfbafabf4042c03b549f037e52ac1327c65df3e9472d068f273b",
@@ -9485,6 +9553,200 @@
     }
   },
   "pairReviews": {
+    "search:44e30f463f1c90848a7e5f00dc23f83a8ebbd4b82bc244075d34a5756169c0db|search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd": {
+      "status": "accepted",
+      "fingerprint": "2b321d0ef85f1c804c1ec0a64e1ba74e2b7ef8d9c8be5f9055c34902a81fcdb6",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "ALEPH and Operations Subsection share Yadu, Asuras, Deva Functionaries, Danavas, Posthumans and Maruts. Main ALEPH also includes Myrmidons, Hoplites, Penthesilea and Hippolyta; Operations Subsection includes Shakti, Andromeda, corporate security units and authorized bounty hunters in its standard roster. Shared Unit identities do not establish identical army-local profiles or Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/9",
+            "/units/13",
+            "/units/17",
+            "/units/18",
+            "/units/29",
+            "/units/36",
+            "/units/37",
+            "/units/47",
+            "/units/49",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/4",
+            "/units/5",
+            "/units/9",
+            "/units/11",
+            "/units/12",
+            "/units/13",
+            "/units/14",
+            "/units/21",
+            "/units/43",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:32e2aa5a8ae0590b24dfe5241ccfdcc97ee3455573812fd10b3f7d363ded3d9a|search:5ed0797d2213417aae51581ae451263609d375d5f657838c0f0cc4da8a3f2bbd": {
+      "status": "accepted",
+      "fingerprint": "6b1a80c0e8426216f1066e5c5fde3e93bb13a6c8bb161a0d25d0c28201ee50a7",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Steel Phalanx and Operations Subsection share Thorakitai, Arjuna, Andromeda and several Rebots. Steel Phalanx includes Myrmidons, Dactyls, Hoplites and Agamemnon; Operations Subsection includes Deva Functionaries, Yadu, Asuras, Posthumans and Maruts. Their standard roster choices and army-local Fireteam eligibility remain distinct.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/3",
+            "/units/16",
+            "/units/17",
+            "/units/21",
+            "/units/24",
+            "/units/28",
+            "/units/30",
+            "/units/33",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/4",
+            "/units/7",
+            "/units/12",
+            "/units/14",
+            "/units/16",
+            "/units/21",
+            "/units/28",
+            "/units/29",
+            "/units/43",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:a422c5ad81789856dfd9da9342d5830d7e7e28f796efceb1dcbade1a02a71e25|search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249": {
+      "status": "accepted",
+      "fingerprint": "2f125aa54828277c6b2a22955fd4699437bee5c81962d9b335fe93eb6c5231fc",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main ALEPH allows two Duos, one Haris and no Core; Operations Subsection allows unlimited Duos, one Haris and one Core. Operations Subsection has separate Dikpala/Deva and Samarthan groups with required-member alternatives, an Asura group requiring at least one Asura, and dedicated Bounty Hunters, MAX-OP and OPTIMATES groups. Main ALEPH instead uses two broadly mixed composition groups and its own Wildcard pool. Profile qualifiers and composition notes remain army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:ee4f78d5e28d8092068c45eb8f7640bbaf032a98ae4dabefdb5a8d8aca87d052|search:f3b5d26a9d87c1ff8927aef12402979c2f95373306fb60d650e20a1484716249": {
+      "status": "accepted",
+      "fingerprint": "ed1059f746b9696dafe55c5e6770c71ddc9db0d2d8fccdde0057643efac42367",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Steel Phalanx allows unlimited Duos, Haris and Cores, but explicitly limits each Core to four members. Operations Subsection allows unlimited Duos, one Haris and one Core without that chart-specific four-member limit. Steel Phalanx's Myrmidon and Thorakitai groups are Core-only; its Dactyl and Steel Phalanx groups support Duo/Haris. Operations Subsection instead offers Duo/Haris/Core groups for Dikpala/Deva, Samarthan and Optimates. The two charts have distinct required-member alternatives and Wildcard pools.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/desc",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:8244df3df8a2b33d77a883dc8c87cf2a46ee2599055df561179bf982a329928a|search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9": {
       "status": "accepted",
       "fingerprint": "38d31752db0d50780e9d7b2b0104b39f6e37e8d38fb2a5cf7a10882f98ac8af4",
