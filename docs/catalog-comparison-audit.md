@@ -2877,6 +2877,36 @@ all four publication hashes unchanged.
 Next, review the launcher families and related disposable support
 weapons, then remaining unusual ranged and non-lethal profiles.
 
+### Systematic checkpoint 88 — Launcher and ranged support Weapons
+
+Completed nine Weapon catalog reviews against the 2026-11-25
+Army metadata and N5.3 EN pp. 178, 184, 186–188 /
+ES pp. 184, 189, 194–196. Recorded nine direct comparisons and
+four applicable endpoints across two existing semantic comparisons.
+
+Rocket Launchers share Normal Ammunition, Burst 2 and Continuous
+Damage, with a Circular Impact Template only in Blast Mode.
+Flammenspeer has Burst 1, Disposable (2) and AP Hit Mode.
+Missile Launcher uses EXP Blast and AP+EXP Hit Modes; Feuerbach
+uses EXP and AP+DA without Templates. Panzerfaust shares Missile
+Launcher Hit Mode resolution, but is Disposable (2); Portable
+Autocannon has PS 5/B2 AP+EXP. Katyusha MRL uses DA and
+Anti-materiel; Uragan MRL uses AP+Shock and Burst: Single Target.
+Both MRLs have Speculative Attack in their Template profiles.
+The Spanish MRL charts contain an additional -6 range entry
+beyond the Army profiles' 120 cm maximum; retain the discrepancy
+for reconciliation without changing published profiles.
+
+Report: `local/research/catalog-comparisons/systematic-88-final.json`
+(summary lines 63976–63990): 379 accepted and twelve rejected pairs;
+324 applicable and five pending applicability decisions. Overall
+765/1,699 items reviewed, including 275/316 catalog entries
+(116/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the remaining unusual ranged and non-lethal Weapon
+profiles, including E/M variants and Sepsitors.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

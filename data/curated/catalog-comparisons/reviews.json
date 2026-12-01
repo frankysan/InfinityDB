@@ -2,6 +2,69 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-rocket-launcher",
+        "catalog:weapons:light-rocket-launcher"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:flammenspeer",
+        "catalog:weapons:heavy-rocket-launcher"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-rocket-launcher",
+        "catalog:weapons:missile-launcher"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:missile-launcher",
+        "catalog:weapons:panzerfaust"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:panzerfaust",
+        "catalog:weapons:portable-autocannon"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:feuerbach",
+        "catalog:weapons:portable-autocannon"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:katyusha-mrl",
+        "catalog:weapons:uragan-mrl"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:katyusha-mrl",
+        "catalog:weapons:missile-launcher"
+      ]
+    },
+    {
+      "facet": "launcher-profile",
+      "endpoints": [
+        "catalog:weapons:heavy-rocket-launcher",
+        "catalog:weapons:uragan-mrl"
+      ]
+    },
+    {
       "facet": "shotgun-profile",
       "endpoints": [
         "catalog:weapons:boarding-shotgun",
@@ -2677,6 +2740,32 @@
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:feuerbach": {
+      "semantic:weapon:feuerbach|semantic:weapon:missile-launcher": {
+        "status": "applicable",
+        "fingerprint": "a8595c7aed8c57db6663871a8f666d00974b8f5bcd7af16364e579da8db3b53c",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 178, 186–187 and ES pp. 184, 195. PS 6 and Anti-materiel in both modes; EXP resolution shared, Feuerbach AP+DA Burst Mode versus Missile Launcher AP+EXP Hit Mode, Blast Template only on Missile Launcher."
+      }
+    },
+    "catalog:weapons:missile-launcher": {
+      "semantic:weapon:feuerbach|semantic:weapon:missile-launcher": {
+        "status": "applicable",
+        "fingerprint": "3b55c5698d4c282ccafa35fcc1ebda7e52e8fd50c78044813a7032f19ce1ae3a",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 178, 186–187 and ES pp. 184, 195. PS 6 and Anti-materiel in both modes; EXP resolution shared, Feuerbach AP+DA Burst Mode versus Missile Launcher AP+EXP Hit Mode, Blast Template only on Missile Launcher."
+      },
+      "semantic:weapon:flammenspeer|semantic:weapon:missile-launcher": {
+        "status": "applicable",
+        "fingerprint": "09c0b2d30eb381a9df62aa6bd411715aa228daa6f78b8a5563747413308720f0",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 178, 186–187 and ES pp. 184, 195. PS 6/B1 with Blast/Hit alternatives; Flammenspeer Normal/AP, Continuous Damage and Disposable (2), versus Missile Launcher EXP/AP+EXP and Anti-materiel."
+      }
+    },
+    "catalog:weapons:flammenspeer": {
+      "semantic:weapon:flammenspeer|semantic:weapon:missile-launcher": {
+        "status": "applicable",
+        "fingerprint": "d854ffee190181548fef1e182ae7e39dbad16782a260a4f4e246053c226b272c",
+        "reason": "Verified exact catalog identity and Army profile against N5.3 EN pp. 178, 186–187 and ES pp. 184, 195. PS 6/B1 with Blast/Hit alternatives; Flammenspeer Normal/AP, Continuous Damage and Disposable (2), versus Missile Launcher EXP/AP+EXP and Anti-materiel."
+      }
+    },
     "catalog:weapons:chain-colt": {
       "semantic:weapon:chain-colt|semantic:weapon:chain-rifle": {
         "status": "applicable",
@@ -4625,6 +4714,51 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:feuerbach": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cd23a50ae4de5e8a49af2038f70887ed28d05a7f90ceedd133dc73bc2a9cac6a",
+      "reason": "Verified exact catalog identity and Army metadata source ID 30 (2026-11-25 archive), N5.3 EN p. 186 and ES p. 195. PS 6 and Anti-materiel both modes, B2 AP+DA ARM/2 two rolls or B1 EXP ARM three rolls, no Template. Missile Launcher semantic comparison and Portable Autocannon direct comparison apply."
+    },
+    "catalog:weapons:flammenspeer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "68c2a196c5fff56616983e4402cac09ce016edc7806644b2548917d259b8f413",
+      "reason": "Verified exact catalog identity and Army metadata source ID 82 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 184. PS 6/B1, Continuous Damage and Disposable (2) both modes; Normal ARM with Circular Impact Template in Blast Mode, AP ARM/2 in Hit Mode, one initial roll. Missile Launcher semantic comparison and Heavy Rocket Launcher direct comparison apply."
+    },
+    "catalog:weapons:heavy-rocket-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b9f7882e348a0ec8ccf30bf642b3c0524537c320e0bbf78e46af5a5cc4a3e2f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 89 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 189. B2 Normal ARM one initial roll, Continuous Damage both modes, PS 6 Blast with Circular Impact Template or PS 5 Hit without Template. Compare Light Rocket Launcher, Flammenspeer, Missile Launcher and Uragan MRL."
+    },
+    "catalog:weapons:katyusha-mrl": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "55b5862a383aff482ad37881df13298203d714ae50ed5f837f0253fbc4199cea",
+      "reason": "Verified exact catalog identity and Army metadata source ID 49 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 6/B1 DA ARM two rolls, Anti-materiel, Speculative Attack and Circular Impact Template. Compare Uragan MRL and Missile Launcher. Preserve Spanish chart's additional -6 range entry beyond the Army profile's 120 cm maximum; no range correction made."
+    },
+    "catalog:weapons:light-rocket-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13251ca97488a52b3482e429bd8563f28c0a3c3bb05b262640f8c78886514968",
+      "reason": "Verified exact catalog identity and Army metadata source ID 88 (2026-11-25 archive), N5.3 EN p. 184 and ES p. 189. B2 Normal ARM one initial roll, Continuous Damage both modes, PS 7 Blast with Circular Impact Template or PS 6 Hit without Template; shorter optimal range than Heavy Rocket Launcher."
+    },
+    "catalog:weapons:missile-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "52c3584bbbdc6b1642a76a8e5bfcf35adda566bb4932f7ccbedc3f11bbfdc11b",
+      "reason": "Verified exact catalog identity and Army metadata source ID 58 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 195. PS 6/B1 and Anti-materiel both modes; EXP ARM three rolls and Circular Impact Template in Blast Mode, AP+EXP ARM/2 three rolls in Hit Mode. Feuerbach and Flammenspeer semantic comparisons apply; direct Heavy Rocket Launcher, Katyusha and Panzerfaust comparisons added."
+    },
+    "catalog:weapons:panzerfaust": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1a116d95792fe5251854efe562bc0c3a39d42c09e724b419d5b797b6d9649bdb",
+      "reason": "Verified exact catalog identity and Army metadata source ID 68 (2026-11-25 archive), N5.3 EN p. 178 and ES p. 184. PS 6/B1 AP+EXP ARM/2 three rolls, Anti-materiel, Disposable (2), no Template. Compare Missile Launcher Hit Mode and Portable Autocannon."
+    },
+    "catalog:weapons:portable-autocannon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a1fbdb3c22904e9a99b8dc91b241d6542d5fd7565b81b24ce729d5f01b75e001",
+      "reason": "Verified exact catalog identity and Army metadata source ID 16 (2026-11-25 archive), N5.3 EN p. 187 and ES p. 194. PS 5/B2 AP+EXP ARM/2 three rolls, Anti-materiel, no Template or Disposable. Compare Panzerfaust and Feuerbach."
+    },
+    "catalog:weapons:uragan-mrl": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "93d3ea76c65fc0624c265a02a6757055518f108019d85150507d846e02b456aa",
+      "reason": "Verified exact catalog identity and Army metadata source ID 75 (2026-11-25 archive), N5.3 EN p. 188 and ES p. 196. B3 AP+Shock ARM/2 one roll, Burst: Single Target in both modes; PS 6 Blast with Speculative Attack and Circular Impact Template, PS 5 Hit without either Trait. Compare Katyusha MRL and Heavy Rocket Launcher. Preserve Spanish chart's additional -6 range entry beyond the Army profile's 120 cm maximum; no range correction made."
+    },
     "catalog:weapons:boarding-shotgun": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6de8d1195c0ce0e0bd7919d12ecb9a64ba201f97d9a6ca0904aaa36389a5f999",
@@ -8407,6 +8541,227 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:feuerbach|catalog:weapons:portable-autocannon": {
+      "status": "accepted",
+      "fingerprint": "3d795d3af41c7d379c55a88af97cffb52a5f9386e08b19af45a253bd17898bd9",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both have a Burst 2 Anti-materiel profile against halved ARM. Feuerbach's Burst Mode uses PS 6 AP+DA with two Saving Rolls per hit; Portable Autocannon uses PS 5 AP+EXP with three. Feuerbach also has a Burst 1 EXP mode against full ARM and a different longest range band.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            186,
+            187
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            194,
+            195
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:flammenspeer|catalog:weapons:heavy-rocket-launcher": {
+      "status": "accepted",
+      "fingerprint": "936f100f4e3b989e29bf4a750c4a245e0653ab1ecfb3dcd2e4df46219a1a8348",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both have Continuous Damage, matching range bands and a PS 6 Normal Ammunition Blast Mode using a Circular Impact Template. Flammenspeer has Burst 1 and Disposable (2), with PS 6 AP in Hit Mode; Heavy Rocket Launcher has Burst 2 without a Disposable limit, and PS 5 Normal in Hit Mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            184
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            189
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-rocket-launcher|catalog:weapons:light-rocket-launcher": {
+      "status": "accepted",
+      "fingerprint": "2dbf7f51a26f928e5af7d0daa2e5f40810c2fafb378fccca5ac4e9634cf70307",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both have Burst 2, Normal Ammunition, one initial ARM Saving Roll per hit and Continuous Damage in both modes. Only Blast Mode uses a Circular Impact Template. Heavy Rocket Launcher has PS 6/5 in Blast/Hit Mode, versus Light Rocket Launcher's PS 7/6; their range bands differ.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-rocket-launcher|catalog:weapons:missile-launcher": {
+      "status": "accepted",
+      "fingerprint": "ba610f5cacaf5303499e1bb25099263b7f31553f2fc6afe7b71d2b49171bea55",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both have a PS 6 Blast Mode with a Circular Impact Template and a separate Hit Mode without it. Heavy Rocket Launcher has Burst 2 Normal Ammunition and Continuous Damage, with PS 5 in Hit Mode. Missile Launcher has Burst 1, PS 6, Anti-materiel and three Saving Rolls per hit in both modes: EXP against ARM in Blast Mode, AP+EXP against halved ARM in Hit Mode.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184,
+            187
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189,
+            195
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:heavy-rocket-launcher|catalog:weapons:uragan-mrl": {
+      "status": "accepted",
+      "fingerprint": "5f520b5b3d8c256d055eea1bcaf08239a6a90949026c07f742d5fe2a4722498c",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both have PS 6 Blast Mode with a Circular Impact Template and PS 5 Hit Mode without one. Heavy Rocket Launcher uses Burst 2 Normal Ammunition and Continuous Damage; Uragan MRL uses Burst 3 AP+Shock, Burst: Single Target in both modes, and Speculative Attack only in Blast Mode. Their Saving Attributes and range bands differ.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            184,
+            188
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            189,
+            196
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:katyusha-mrl|catalog:weapons:missile-launcher": {
+      "status": "accepted",
+      "fingerprint": "677720d6de55f8912b7b121a0363335e13b2a02ee5624ef479a6ee754960293b",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Katyusha MRL and Missile Launcher's Blast Mode share PS 6, Burst 1, Anti-materiel and Circular Impact Template. Katyusha uses DA with two ARM Saving Rolls and Speculative Attack; Missile Launcher uses EXP with three ARM rolls and also offers a separate AP+EXP Hit Mode. Their range bands differ.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            187
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:katyusha-mrl|catalog:weapons:uragan-mrl": {
+      "status": "accepted",
+      "fingerprint": "889cabb382413b6546549318cb77143e513ef9d312992c3aa075271c1e1bb5db",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Katyusha MRL and Uragan MRL's Blast Mode share PS 6, Speculative Attack and a Circular Impact Template. Katyusha uses Burst 1 DA, two ARM Saving Rolls and Anti-materiel; Uragan uses Burst 3 AP+Shock, one halved-ARM roll and Burst: Single Target, with an additional PS 5 Hit Mode lacking the Template and Speculative Attack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            187,
+            188
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            195,
+            196
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:missile-launcher|catalog:weapons:panzerfaust": {
+      "status": "accepted",
+      "fingerprint": "833f9b6bc99a48889d3b5a89537a7eee04232bb2036ebe41c4762722e4c59b1c",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Panzerfaust matches Missile Launcher's Hit Mode in PS 6, Burst 1, AP+EXP, three halved-ARM Saving Rolls and Anti-materiel. Panzerfaust has Disposable (2), different range bands and no Blast Mode; Missile Launcher also has an EXP Blast Mode with a Circular Impact Template.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            187
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            195
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:panzerfaust|catalog:weapons:portable-autocannon": {
+      "status": "accepted",
+      "fingerprint": "7df011099980b72ae20ad31583bb62c74942af4c1e54685a15a118d6af9a9c84",
+      "reason": "Compare exact launcher and ranged support profiles, preserving mode-specific Traits, Ammunition, Burst and Saving Rolls.",
+      "description": "Both use AP+EXP, three halved-ARM Saving Rolls per hit, Anti-materiel and identical range bands without an Impact Template. Panzerfaust has PS 6, Burst 1 and Disposable (2); Portable Autocannon has PS 5, Burst 2 and no Disposable limit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            178,
+            187
+          ],
+          "section": "Weapon Chart: launcher and ranged support profiles"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184,
+            194
+          ],
+          "section": "Tabla de Armas: perfiles y modos"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:boarding-shotgun|catalog:weapons:heavy-shotgun": {
       "status": "accepted",
       "fingerprint": "7d2769a8fa5ae6f07c042d2e8f95d1947402c4bc190bbd2f79e76dacebd6d63d",
