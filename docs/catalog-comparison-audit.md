@@ -3424,6 +3424,37 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: O-12 Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 105 — O-12 Armies and Fireteam charts
+
+Reviewed all four Army and four chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional mercenary
+source occurrences: O-12 52/49, Starmada 44/48, Torchlight Brigade
+38/49 and Teams Gladius 13/0.
+
+Accepted roster and chart comparisons for O-12/Starmada and
+O-12/Torchlight Brigade. Main O-12 allows two Duos, one Haris and
+no Core; both sectorials allow unlimited Duos, one Haris and one
+Core. Main O-12 uses two mixed composition groups without separate
+Wildcards. Starmada has Security Kappa/Bluecoat alternatives,
+Nyoka FTO, Betatrooper, Bronze and Varangian minima, and
+Lawkeeper/Roadbot alternatives. Torchlight has Silverstar/Hellblazer
+alternatives, a required Kludger entry, Wrecker minimum, and
+specifically qualified Stormbot and Jamie Rover FTO Wildcards.
+Preserve army-specific composition and Fireteam Level annotations.
+
+Teams Gladius (1099) is the common reinforcement pool for all three
+ordinary lists. Its own chart limits are zero; Jackboot and Bronze
+minima, Dikpala/Deva alternatives and separate reinforcement Wildcards
+remain distinct from parent limits. Both reinforcement identities were
+reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-105-final.json`.
+441 accepted and twelve rejected pairs; 329 applicable endpoints.
+913/1,699 items reviewed, including 55/59 Armies and 52/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: JSA Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

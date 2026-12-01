@@ -4,6 +4,34 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3",
+        "search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a",
+        "search:ca43292d9ecf525be4716a4c30dd98ef3872007d7685e1cfa7244529c5917eec"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:6c16f3f7a507558877e011fbcbf22cd149cf33490ecd985e0b880424220d2f69",
+        "search:90243a32726c5972c8da3e167946597c9acad007387bf867fd9fdc092385d284"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:6c16f3f7a507558877e011fbcbf22cd149cf33490ecd985e0b880424220d2f69",
+        "search:f33e8083748c7ee2c91a97c27d1689e01f307443d7799fa5ec62ba2b50dd7e8a"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:af5af3e489bfadb2e4e6c6ed778e233decf6cea7993d8f708f706d0a6e8ac950",
         "search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e"
       ]
@@ -5155,6 +5183,46 @@
     }
   },
   "itemReviews": {
+    "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7d3ae037b0be6ac738c46a9c78f6ad00e3f9dca6a67ed9e785127fb933a56f96",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1002: 44 standard and 48 optional mercenary source occurrences. Compare O-12; distinguish Nyokas, Betatroopers, Bronzes, Sekudroids and Knights of Santiago."
+    },
+    "search:4327311accb3438f31d539b4044c5f523b89b9d6384ea34ad5d9d9bab7db75f3": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "1c1c51300bc12ae410cb93322a6a5480012faf82cbc0be9644c488940f7b496a",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1099: own limits all zero; Jackboot and Bronze minima, Dikpala/Deva required alternatives, separate reinforcement Wildcards. Preserve parent limits separately. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:6c16f3f7a507558877e011fbcbf22cd149cf33490ecd985e0b880424220d2f69": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a45242b0b1ad5baf5a79c86059ecd007fa5103933c41ce406bb3155c3eb3d92b",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1001: no Core, one Haris, two Duos. Two mixed composition groups, no separate Wildcard group. Compare Starmada and Torchlight Brigade."
+    },
+    "search:90243a32726c5972c8da3e167946597c9acad007387bf867fd9fdc092385d284": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "22864c02675b104e9d351626b1c7cd8d3003bcae9609e45c75155e103111d231",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1002: one Core, one Haris, unlimited Duo. Kappa/Bluecoat alternatives, Nyoka FTO, Betatrooper, Bronze and Varangian minima, Lawkeeper/Roadbot alternatives; separate Wildcards. Compare O-12."
+    },
+    "search:98e26ca85f92896ebda186b08ca6fac3dfe59d5dbb6e17baceeb987575c02e87": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "bcee168295796b609cc542791c25345b9c0f7e7deb2545a4722ae909a61b6ce9",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1099: 13 standard reinforcement source occurrences, no optional mercenaries. All three ordinary O-12 lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c3917e0e8b0e36c8d1917a427474c6430b9276eba561fd3235a58d3840e2885c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1001: 52 standard and 49 optional mercenary source occurrences. Compare Starmada and Torchlight Brigade; distinguish Omega, Gamma, Alpha and Team Sirius."
+    },
+    "search:ca43292d9ecf525be4716a4c30dd98ef3872007d7685e1cfa7244529c5917eec": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "02bb219216a1243a80fcd9d175ad83223cc27e6113606b12a6b4f1d22e5bdb9c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1003: 38 standard and 49 optional mercenary source occurrences. Compare O-12; distinguish Waveriders, Kludgers, Silverstar Prime, Striders and Yellowjackets."
+    },
+    "search:f33e8083748c7ee2c91a97c27d1689e01f307443d7799fa5ec62ba2b50dd7e8a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "89ac75b4c31dbbab3c14bbdfc8f6112688eaf8cb8625e337d9ca290a01898386",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1003: one Core, one Haris, unlimited Duo. Silverstar/Hellblazer alternatives, Kludger required entry, Wrecker minimum; separate Wildcards with Stormbot and Jamie Rover FTO qualifiers. Compare O-12."
+    },
     "search:3bc28f534a1e355e2944b27d00a23cb8a00d3cd00cb8f0d5ca52ee86ff5f9ea4": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d01c891c3f690acb7e4e0a02d870b6e7592105a5fe9f0f44cf7ee6e73b4e3b9b",
@@ -9682,6 +9750,193 @@
     }
   },
   "pairReviews": {
+    "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3|search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a": {
+      "status": "accepted",
+      "fingerprint": "43280c87a7606a04c57eb62d86efb45f2a11211b1ad7bcbd4647484a35986650",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "O-12 and Starmada share Kappa, Bluecoats, Raveneye, Jackboots, Vidocq, Roadbots and Lawkeepers. Main O-12 includes Omega, Gamma, Alpha and Silverstar Rovers in its standard roster; Starmada instead includes Nyokas, Betatroopers, Bronzes, Sekudroids and Knights of Santiago. Neither roster establishes identical army-local profiles or Fireteam access.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units",
+            "/units/3",
+            "/units/17",
+            "/units/19",
+            "/units/23",
+            "/units/28",
+            "/units/33",
+            "/units/37",
+            "/units/40",
+            "/units/45",
+            "/units/46",
+            "/units/48",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/3",
+            "/units/5",
+            "/units/9",
+            "/units/14",
+            "/units/15",
+            "/units/17",
+            "/units/18",
+            "/units/32",
+            "/units/36",
+            "/units/37",
+            "/units/38",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a|search:ca43292d9ecf525be4716a4c30dd98ef3872007d7685e1cfa7244529c5917eec": {
+      "status": "accepted",
+      "fingerprint": "5387fbf9353d5db24db70db8c9360af264ec57590351f514af9de66123d5b8e2",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "O-12 and Torchlight Brigade share Silverstar Rovers, Hellblazers, Wreckers, Nimrods, Jackboots and Vidocq. Main O-12 also fields Omega, Gamma, Alpha and Team Sirius; Torchlight Brigade has Waveriders, Kludgers, Silverstar Prime, Striders and Yellowjackets in its standard roster. Shared units do not establish equal local profiles or Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/14",
+            "/units/17",
+            "/units/19",
+            "/units/20",
+            "/units/28",
+            "/units/33",
+            "/units/40",
+            "/units/41",
+            "/units/46",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/1",
+            "/units/9",
+            "/units/12",
+            "/units/17",
+            "/units/18",
+            "/units/21",
+            "/units/22",
+            "/units/31",
+            "/units/32",
+            "/units/33",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:6c16f3f7a507558877e011fbcbf22cd149cf33490ecd985e0b880424220d2f69|search:90243a32726c5972c8da3e167946597c9acad007387bf867fd9fdc092385d284": {
+      "status": "accepted",
+      "fingerprint": "db0741b6947a8c3902ea8c5112af103d690a19c10310664493458b4181af64f7",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "Main O-12 permits two Duos, one Haris and no Core, using two mixed composition groups without a separate Wildcard group. Starmada permits unlimited Duos, one Haris and one Core. Its Security group has Kappa/Bluecoat required alternatives; Nyoka FTO and Betatrooper groups have numeric minima, with additional Bronze, Varangian and Road groups. Starmada has separate Wildcards. Preserve exact profile qualifications and Fireteam Level annotations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:6c16f3f7a507558877e011fbcbf22cd149cf33490ecd985e0b880424220d2f69|search:f33e8083748c7ee2c91a97c27d1689e01f307443d7799fa5ec62ba2b50dd7e8a": {
+      "status": "accepted",
+      "fingerprint": "a515f07571be825837124ffa517b13da546d8e056501be294041d3a30dfdef2f",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "Main O-12 permits two Duos, one Haris and no Core. Torchlight Brigade permits unlimited Duos, one Haris and one Core. Torchlight's Silverstars group uses Silverstar/Hellblazer required alternatives; its Mobility group lists a required Kludger entry, and Wreckers requires at least one Wrecker. Unlike main O-12, Torchlight has separate Wildcards, including specifically qualified Stormbot and Jamie Rover FTO entries. Preserve army-specific composition and Fireteam Level annotations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:af5af3e489bfadb2e4e6c6ed778e233decf6cea7993d8f708f706d0a6e8ac950|search:fab004fa14cc75baa89465ffff4acd036db8b239ded9f0e80351668f54b4875e": {
       "status": "accepted",
       "fingerprint": "2f1eafd003f4ad462f652e718429ed8fc5c1dbc1b73a2df076195ae69ff850ea",
