@@ -4,6 +4,34 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:804b881de1af5f3efce02d24bf2e68b9cf44598239f075c649bc54830524fbc5",
+        "search:d88b71b023742c68c50d019514332da3f0af609ebb648665da62203fb6d01dfb"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:1bef8d789b24071120f5d77480096c09e069347eefc9ead8313536a5af8503aa",
+        "search:f57ee7faaff63ff53bd448bce79ad6157eff1771a1eaeef357adda1a2321c2c8"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:8a0edf5aca2c71ad20d12317d94d2fa4efe2e7fbf64d29e0c7711666fd02b24f",
+        "search:a191325797e62d6c68bc30bcab073743adc2ec3badddf0e043db8a17288a82a8"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:8458378bd1bd414ab0930b6c1fc6d8d7e6fdb5ed688e2a7b72385f1971830771",
+        "search:d2153c4b2c2ec22b94ce85ae6e174afb6978c782fc6f158fbaf09d0439aceaf3"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:409e18fd97155daa256db4f566a554610e66030ad95ed4c5dedc0a84148483d4",
         "search:a6b943b8df26789f8952d402ea1054da7338534f89fa723677c645d0fe5ea290"
       ]
@@ -5008,6 +5036,56 @@
     }
   },
   "itemReviews": {
+    "search:12d1f2e094048a2854ed8b8990439763c6049b3d1a6b50089036f1bfb680d540": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d916e7a9457eb0d32430125fba34c3f46a83f9569a81c5f904798a9075b6902a",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 599: own limits all zero; Vipera reinforcement group lists Duo/Haris/Core with Marspider/Kulak required alternatives, Lizard reinforcement Duo requires exactly one Lizard; separate reinforcement Wildcards. Preserve parent limits separately. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:1bef8d789b24071120f5d77480096c09e069347eefc9ead8313536a5af8503aa": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "966bed2fb1fa1477138488e32ab1a94e020c26c01b410c536be903cd7823a2f4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 503: 50 standard and 45 optional mercenary source occurrences. Compare Tunguska; distinguish Observance and Riot Grrl roster choices."
+    },
+    "search:804b881de1af5f3efce02d24bf2e68b9cf44598239f075c649bc54830524fbc5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "04cba2d59c0a8e4b1d52b722abce6334e70887960d1099138528fab70e7be4e3",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 502: 42 standard and 46 optional mercenary source occurrences. Compare main Nomads; distinguish Wildcats, Tomcats, Jaguars and Iguana."
+    },
+    "search:8458378bd1bd414ab0930b6c1fc6d8d7e6fdb5ed688e2a7b72385f1971830771": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "15f5d0f3a71c0b6920118de165291427d86641c68cbe47d845aa66b89cca7251",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 503: one Core, one Haris, unlimited Duo. Moderator, Riot Grrl and Taskmaster minima; Reverends Moira/Healer/Custodier alternatives; Observance Orphan/Penitent alternatives; armored Stigmaton/Lizard alternatives and separate Wildcards. Compare Tunguska."
+    },
+    "search:856bb3abc7dea1b11c9fc67df3e68d79fa24199c0a425cbcaafc7cd886bbc568": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "ffff65ad5645573964f24d3d2b875be56783044ee175b249ab1ebcc7658d32d4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 599: 12 standard reinforcement source occurrences, no optional mercenary occurrences. All four ordinary Nomads lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:8a0edf5aca2c71ad20d12317d94d2fa4efe2e7fbf64d29e0c7711666fd02b24f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "495224220a2f026fc9d84ade7f123ce5e1390a509b3e7e1ddfe6a2b471f74bd5",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 502: one Core, one Haris, unlimited Duo. Separate Surface and Deepspace composition and Wildcard groups; distinct Iguana/Gator armored Duo requirements and Gecko support options; Correctional Lobo/Diablo/Jaguar alternatives. Preserve named contexts without inferring combined eligibility. Compare main Nomads."
+    },
+    "search:a191325797e62d6c68bc30bcab073743adc2ec3badddf0e043db8a17288a82a8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "47525d4a5d1ad4d6f60dad341a1e25bb222079911baa3478b41b73159e564507",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 501: no Core, one Haris, two Duos; Duo and Duo/Haris groups, Wolfgang and Perseus separate Wildcards. Compare Corregidor."
+    },
+    "search:d2153c4b2c2ec22b94ce85ae6e174afb6978c782fc6f158fbaf09d0439aceaf3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1db6358ea785588a0ebe2bef304a3909ba55e61eed21237cdf9ebc5f9a5316a7",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 504: one Core, one Haris, unlimited Duo. Securitate and Hollow Men minima; Spetskorp Cheerkiller/Grenzer alternatives; VATRA Kriza Borac/Anaconda alternatives; Bounty Hunters and Nayemnik alternatives, separate Wildcards. Compare Bakunin."
+    },
+    "search:d88b71b023742c68c50d019514332da3f0af609ebb648665da62203fb6d01dfb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4619e18d633eb157f5c94c67f72d37ba2608423c2c6ebed0fc330c9996ce4735",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 501: 56 standard and 48 optional mercenary source occurrences. Compare Corregidor; not a union of sectorial rosters."
+    },
+    "search:f57ee7faaff63ff53bd448bce79ad6157eff1771a1eaeef357adda1a2321c2c8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2c40f44b03e7ea8e99afad4be34c730d7255d1db6c1e600f17d3e551d06522ac",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 504: 46 standard and 44 optional mercenary source occurrences. Compare Bakunin; distinguish Securitate, Interventors, Hollow Men and Szalamandra."
+    },
     "search:2b6ded638299a656ed607374fff4a0f7a0a9516fc70f2c7a55a2ad61be320ac5": {
       "status": "reviewed-no-comparison",
       "fingerprint": "51aed3dc68de3e93adb9fa809b038b456f4b38f3b15e5ad5de2f4cdcc11db26f",
@@ -9305,6 +9383,189 @@
     }
   },
   "pairReviews": {
+    "search:804b881de1af5f3efce02d24bf2e68b9cf44598239f075c649bc54830524fbc5|search:d88b71b023742c68c50d019514332da3f0af609ebb648665da62203fb6d01dfb": {
+      "status": "accepted",
+      "fingerprint": "ba2da5b5607612c38b2bb20e8f2feeddd5c64da4263ec7db8849f6d66da7016f",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Nomads and Corregidor share Alguaciles, Mobile Brigada, Evaders, Geckos and Gator. The main Army also includes Interventors, Moderators and Kriza Boracs, while Corregidor includes Wildcats, Tomcats, Jaguars and Iguana, absent from the main list. Corregidor is not simply a restricted subset of Nomads; standard roster availability and Fireteam eligibility differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/17",
+            "/units/18",
+            "/units/27",
+            "/units/31",
+            "/units/34",
+            "/units/39",
+            "/units/53",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units",
+            "/units/10",
+            "/units/12",
+            "/units/13",
+            "/units/14",
+            "/units/22",
+            "/units/30",
+            "/units/31",
+            "/units/39",
+            "/units/41",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:1bef8d789b24071120f5d77480096c09e069347eefc9ead8313536a5af8503aa|search:f57ee7faaff63ff53bd448bce79ad6157eff1771a1eaeef357adda1a2321c2c8": {
+      "status": "accepted",
+      "fingerprint": "a0430af40ea56efea026393f559c19fd1c819fe959e07a3b43abb3455d890dc8",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Bakunin includes Moderators, Reverend Moiras, Custodiers, Riot Grrls, Taskmasters and Lizard; Tunguska includes Securitate, Interventors, Grenzers, Hollow Men, Kriza Boracs and Szalamandra. Both include Clockmakers, Mobile Brigada and Tsyklon Sputniks. Their standard roster choices and army-local Fireteam eligibility remain distinct.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units",
+            "/units/13",
+            "/units/19",
+            "/units/23",
+            "/units/26",
+            "/units/27",
+            "/units/30",
+            "/units/42",
+            "/units/43",
+            "/units/47",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/7",
+            "/units/9",
+            "/units/10",
+            "/units/11",
+            "/units/13",
+            "/units/20",
+            "/units/25",
+            "/units/40",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:8a0edf5aca2c71ad20d12317d94d2fa4efe2e7fbf64d29e0c7711666fd02b24f|search:a191325797e62d6c68bc30bcab073743adc2ec3badddf0e043db8a17288a82a8": {
+      "status": "accepted",
+      "fingerprint": "1e9709af48516b0e19a893cf87f16ef99dfaf0e92e1ba064b02a18e06067523d",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Nomads allows two Duos, one Haris and no Core; Corregidor allows unlimited Duos, one Haris and one Core. Corregidor lists distinct Surface and Deepspace composition groups and Wildcard pools. Its Surface armored Duo requires an Iguana; its Deepspace armored Duo requires a Gator. Both Gecko groups require at least one Gecko but list different supporting members. Preserve the named source contexts rather than combining their eligibility or inferring additional type allowances.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6",
+            "/fireteamChart/teams/7",
+            "/fireteamChart/teams/8"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:8458378bd1bd414ab0930b6c1fc6d8d7e6fdb5ed688e2a7b72385f1971830771|search:d2153c4b2c2ec22b94ce85ae6e174afb6978c782fc6f158fbaf09d0439aceaf3": {
+      "status": "accepted",
+      "fingerprint": "f4349636f2d5faab3a48d84e33ab9d4b6752aca090247128a8cf42c77ae08c95",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both charts allow one Core, one Haris and unlimited Duos. Bakunin's Moderators group requires a Moderator; its Reverends group requires a Moira, Healer or Custodier. Tunguska's Securitate group requires a Securitate and its Hollow Men group requires a Hollow Men member. Bakunin's armored Duo requires a Stigmaton or Lizard, while Tunguska's VATRA Duo requires a Kriza Borac or Anaconda. Shared member identities and Wildcards do not transfer between these charts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:409e18fd97155daa256db4f566a554610e66030ad95ed4c5dedc0a84148483d4|search:a6b943b8df26789f8952d402ea1054da7338534f89fa723677c645d0fe5ea290": {
       "status": "accepted",
       "fingerprint": "1935313159a976fa6ff78b8d8120476c6914495a571821a5476ed05a04745bd3",

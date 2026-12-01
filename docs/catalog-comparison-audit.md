@@ -3263,6 +3263,38 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Nomads Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 100 — Nomads Armies and Fireteam charts
+
+Reviewed all five Army and five chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Nomads 56/48, Corregidor 42/46,
+Bakunin 50/45, Tunguska 46/44, Vipera Pursuit Force 12/0.
+
+Accepted roster and chart comparisons for Nomads/Corregidor
+and Bakunin/Tunguska. Main Nomads allows two Duos, one Haris
+and no Core; all three sectorials allow one Core, one Haris and
+unlimited Duos. Corregidor explicitly names Surface and Deepspace
+composition groups and separate Wildcard pools, including Iguana
+and Gator armored Duo requirements and different Gecko support
+options. Preserve these source contexts without assuming that
+eligibility or limits can be combined. Bakunin's armored Duo
+requires a Stigmaton or Lizard, while Tunguska's VATRA Duo
+requires a Kriza Borac or Anaconda.
+
+Vipera Pursuit Force (599) is the common reinforcement pool for
+all four ordinary lists. Its own chart limits are zero, with Vipera
+Marspider/Kulak required alternatives, a Lizard Duo requiring
+exactly one Lizard, and separate reinforcement Wildcards. Preserve
+parent limits separately. Both reinforcement identities were
+reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-100-final.json`.
+420 accepted and twelve rejected pairs; 329 applicable endpoints.
+869/1,699 items reviewed, including 33/59 Armies and 30/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Combined Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
