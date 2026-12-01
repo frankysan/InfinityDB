@@ -3607,6 +3607,33 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: S3 Total Reaction REM family.
 
+### Systematic checkpoint 111 — S3 Total Reaction REMs
+
+Reviewed Sierra, Husong, Shihab, Reaktion, Q-Drone, Zayin, Peeler and
+Garon across 40 Army-local occurrences and 18 exact payload variants.
+Accepted seven pairs with Sierra as the reference.
+
+All eight ordinary REMs share matching profile statistics, Total Reaction,
+360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Sierra,
+Husong and Shihab offer 23-point HMG (1 SWC) and 18-point Thunderbolt
+(+1B) (0 SWC) options. Husong, Shihab and ordinary Q-Drone explicitly
+list No Cube. Shihab adds Immunity (Shock) outside main Haqqislam in
+its reviewed rosters. Reaktion, Zayin and Peeler add Climbing Plus and
+cost one point more for the corresponding options. Q-Drone adds
+Mimetism (-3), costs more and offers Plasma Rifle; Garon adds Mk12
+and offers Thunderbolt with Smoke Grenade Launcher instead of +1B.
+Preserve Army-local AVA 1–3, exact costs and SWC, and Zayin's absent
+explicit Not Impetuous annotation without inferring an Impetuous Order.
+The Exrah Q-Drone and Hayabusa Garon reinforcement variants lack
+Total Reaction and have distinct loadouts and costs.
+
+Report: `local/research/catalog-comparisons/systematic-111-final.json`.
+471 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+951/1,699 items reviewed, including 30/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: S3 Sensor/Forward Observer REM family.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,55 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1",
+        "search:e147c203e09cea81f8f37daf494e67000d19b560eacd68ba2eeb5aa629982764"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:13b4d2f8c2920ed508d7a57483e9addbfdcfaf792da0dae6ef060688fccba2db",
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:8158067a20d19e83c98f2b52db2ddfe38db949bf878aec7af7fd45cbd3d0f4d5",
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1",
+        "search:f4906521dd25b0faf8ae968a01283e92efc61cafe3b0e9cec844bd42a16544bc"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:1e01818cc5bfb51f0f5c2ea8768e03d078463055871e4114a95f430c9203d7d9",
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1",
+        "search:913dde0d0800306f8c03f7fb9ceb84bf75b044fe8ae3ed8008b56d3f19a1d49a"
+      ]
+    },
+    {
+      "facet": "unit-total-reaction-remote",
+      "endpoints": [
+        "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1",
+        "search:e0e5c173b6fd7a6d82e9ff5d69c78358679e2ff21bfa86e61f164f73ccd74f35"
+      ]
+    },
+    {
       "facet": "unit-fast-repeater-remote",
       "endpoints": [
         "search:b06055b10267ed3167d5d785fca301f614c7501fd2461be7ea332995fd6e2f1f",
@@ -5344,6 +5393,46 @@
     }
   },
   "itemReviews": {
+    "search:13b4d2f8c2920ed508d7a57483e9addbfdcfaf792da0dae6ef060688fccba2db": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0ec8a4d4d02cd78153dc8dcacac1a30625860969729bd9e5a2348c453a0ced4",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Shihab: three exact variants, five occurrences; matching Sierra costs, explicit No Cube and Army-local Immunity (Shock), AVA 1 or 2. Compare Sierra."
+    },
+    "search:1e01818cc5bfb51f0f5c2ea8768e03d078463055871e4114a95f430c9203d7d9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a0ecb2c69413658c7113f96571a3299c33f7514e5a489afc1122382590aa23c",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Zayin: two exact variants, three occurrences; Climbing Plus, 24-point HMG and 19-point Thunderbolt (+1B), AVA 1 or 2; explicit Not Impetuous absent, Regular Order unchanged. Compare Sierra."
+    },
+    "search:8158067a20d19e83c98f2b52db2ddfe38db949bf878aec7af7fd45cbd3d0f4d5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6057087e1e59b3b7fffece02d500cd916ac5e2d40f8a7681fef8ebdab14e0806",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Reaktion: one variant, five occurrences; Climbing Plus, 24-point HMG and 19-point Thunderbolt (+1B), AVA 1. Compare Sierra."
+    },
+    "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e6fb6cfe321a0045d3d3b34d340bd9a2416c99006eab39d2b365d60951c289b2",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Sierra: two variants, ten occurrences; 23-point HMG (1 SWC) and 18-point Thunderbolt (+1B) (0 SWC), AVA 1 or 2. Reference peer for seven S3 Total Reaction REMs."
+    },
+    "search:913dde0d0800306f8c03f7fb9ceb84bf75b044fe8ae3ed8008b56d3f19a1d49a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "14889f7388105703ce01de38bef1e887dfab56193a4d0b608ca6f8e1eb24d8c9",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Peeler: two variants, three occurrences; Climbing Plus, 24-point HMG and 19-point Thunderbolt (+1B), AVA 1 or 2. Compare Sierra."
+    },
+    "search:e0e5c173b6fd7a6d82e9ff5d69c78358679e2ff21bfa86e61f164f73ccd74f35": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fd04c63d64ebd16689aac4822b65fc671bacec2b487db62d4ec7168c2c62546d",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Garon: three variants, four occurrences; ordinary 23-point HMG, 21-point Mk12 and 16-point Thunderbolt/Smoke Grenade Launcher, AVA 1 or 2. Hayabusa reinforcement variant lacks Total Reaction. Compare Sierra."
+    },
+    "search:e147c203e09cea81f8f37daf494e67000d19b560eacd68ba2eeb5aa629982764": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b50d94bc8bc10e8e88a5f7a5cda9797393ff4dac3d035883c30e16c34b550507",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Husong: two variants, four occurrences; matching Sierra loadouts and costs, explicit No Cube, AVA 2 or 3. Compare Sierra."
+    },
+    "search:f4906521dd25b0faf8ae968a01283e92efc61cafe3b0e9cec844bd42a16544bc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "186c3f52f77adc50948149ab670dc9e79fb86ae86c73b74310de2cc4e61b4a2b",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Q-Drone: three variants, six occurrences; ordinary Mimetism (-3), explicit No Cube, 25-point HMG, 24-point Plasma Rifle and 20-point Thunderbolt (+1B), AVA 1 or 2. Exrah reinforcement variant lacks Total Reaction and substitutes Mk12 (+1B) for Thunderbolt. Compare Sierra."
+    },
     "search:263ffebe2bc6505e686b72f4026a7ca356e47b163591e7062cf19166aaf6c0ed": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "680a99445f318395daa81882745ea867be2ddf02778c985ad88988f4752719ac",
@@ -10061,6 +10150,529 @@
     }
   },
   "pairReviews": {
+    "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1|search:e147c203e09cea81f8f37daf494e67000d19b560eacd68ba2eeb5aa629982764": {
+      "status": "accepted",
+      "fingerprint": "fb31db7f895894025b7a3f2ec50bd55947bfdecdcb6a867f5757cb4199512711",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Both offer HMG at 23 points/1 SWC and Thunderbolt (+1B) at 18 points/0 SWC. Husong explicitly lists No Cube and has AVA 2 in Yu Jing or 3 in its sectorials; Sierra has AVA 1 or 2. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:13b4d2f8c2920ed508d7a57483e9addbfdcfaf792da0dae6ef060688fccba2db|search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1": {
+      "status": "accepted",
+      "fingerprint": "d99b261c55609e8868558c272e80fc979e6ba0153c1c3d1f766f2049132bab49",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Both offer HMG at 23 points/1 SWC and Thunderbolt (+1B) at 18 points/0 SWC. Shihab explicitly lists No Cube and adds Immunity (Shock) outside main Haqqislam in its reviewed rosters, with AVA 1 or 2 as on Sierra. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/chars/5"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/chars/5",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/chars/5",
+            "/filters/extras/51"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/skills/58"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:8158067a20d19e83c98f2b52db2ddfe38db949bf878aec7af7fd45cbd3d0f4d5|search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1": {
+      "status": "accepted",
+      "fingerprint": "82331922fdfa797867215410f98b0484d8f42a4038748df6499e2094ff3c617f",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Reaktion adds Climbing Plus and costs one point more for either corresponding HMG (24 points/1 SWC) or Thunderbolt (+1B) (19 points/0 SWC) option. Reaktion has AVA 1; Sierra has AVA 1 or 2. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/skills/38"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1|search:f4906521dd25b0faf8ae968a01283e92efc61cafe3b0e9cec844bd42a16544bc": {
+      "status": "accepted",
+      "fingerprint": "407fe51c22ef218385bd69b7960ec90495c247b62fee4f190d12eed4ce999922",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Ordinary Q-Drone adds Mimetism (-3) and explicit No Cube; its HMG costs 25 points/1 SWC, Plasma Rifle 24 points/1 SWC and Thunderbolt (+1B) 20 points/0.5 SWC, versus Sierra's 23-point HMG and 18-point Thunderbolt (+1B). AVA is 1 or 2 for both. The Exrah reinforcement Q-Drone lacks Total Reaction and offers a distinct 21-point HMG, 20-point Plasma Rifle and 21-point Mk12 (+1B) loadout. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/chars/5"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/chars/4"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/2"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/skills/8",
+            "/weapons/104",
+            "/weapons/134",
+            "/weapons/135"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:1e01818cc5bfb51f0f5c2ea8768e03d078463055871e4114a95f430c9203d7d9|search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1": {
+      "status": "accepted",
+      "fingerprint": "9d73e2c1ef2b3858b0ed478fac7aac13be23fd11df42720b615b34ad56742e5e",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Zayin adds Climbing Plus and costs one point more for either HMG (24 points/1 SWC) or Thunderbolt (+1B) (19 points/0 SWC). Its sources omit Sierra's explicit Not Impetuous annotation; this does not establish an Impetuous Order. Both have Army-dependent AVA 1 or 2. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/chars/7"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/skills/38"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1|search:913dde0d0800306f8c03f7fb9ceb84bf75b044fe8ae3ed8008b56d3f19a1d49a": {
+      "status": "accepted",
+      "fingerprint": "ce0bf2643ae83ca4625f0d9ac2ef2fea17da67d2f98eea00c0a3663e394e1195",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Peeler adds Climbing Plus and costs one point more for either HMG (24 points/1 SWC) or Thunderbolt (+1B) (19 points/0 SWC). Both have Army-dependent AVA 1 or 2. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/7"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/skills/38"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1|search:e0e5c173b6fd7a6d82e9ff5d69c78358679e2ff21bfa86e61f164f73ccd74f35": {
+      "status": "accepted",
+      "fingerprint": "d259aace93797bee3ee713a89fa0caac4a6ab507de16192dd01f346112990ff9",
+      "reason": "Reviewed every exact indexed variant and verified representative source identities and qualifier mappings. Preserve reinforcement scope and Army-local availability; ordering and explicit single quantities do not establish gameplay differences.",
+      "description": "Both ordinary REMs share matching profile statistics, Total Reaction, 360º Visor, Courage, Remote Presence and PARA CC Weapon (-3). Both ordinary HMG options cost 23 points/1 SWC. Garon instead offers a 21-point Mk12 or 16-point Thunderbolt with Smoke Grenade Launcher (both 0 SWC), rather than Sierra's 18-point Thunderbolt (+1B). Both have AVA 1 or 2. Hayabusa reinforcement Garon lacks Total Reaction and has 19-point HMG and 16-point Mk12 options. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Total Reaction REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/equips/11",
+            "/weapons/77",
+            "/weapons/128",
+            "/weapons/167",
+            "/weapons/104",
+            "/weapons/151"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:b06055b10267ed3167d5d785fca301f614c7501fd2461be7ea332995fd6e2f1f|search:c43b3817e8c6637e31fbd8fad2fec099135267c65509bcffac63c355b74279b5": {
       "status": "accepted",
       "fingerprint": "a24cb8494a833836776de11ae2a5fe8f872511592505fec66ac63d99ccab8808",
