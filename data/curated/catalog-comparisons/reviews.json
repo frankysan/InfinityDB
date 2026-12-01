@@ -4,6 +4,34 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c",
+        "search:748c5c46ab5f1c3ae183502793da88ad067d29f6df6b6ef46b6be6794be3b7bc"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c",
+        "search:c07eecebb902cd2b3dad57b52e4c4a63d45bf32d7523c636d680f9ba92e8ad36"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:35cb8c22b6aac36eaa49243d33192933ec7b321aed68eed5ef6a4185390d4379",
+        "search:7cd8f571724eab4e2266651a913760b080457ff1d5ed55262d1f221dfc139ce3"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:48ff2ca5fdbcda807cdcbbd8663db4d70090618449632cc47deb43b12eaf2a72",
+        "search:7cd8f571724eab4e2266651a913760b080457ff1d5ed55262d1f221dfc139ce3"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3",
         "search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a"
       ]
@@ -5183,6 +5211,46 @@
     }
   },
   "itemReviews": {
+    "search:35cb8c22b6aac36eaa49243d33192933ec7b321aed68eed5ef6a4185390d4379": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab32e9e07f93efd7a992575a98e256df0cc727dbae529c5ae9f55abd8828b0ad",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1102: one Core, one Haris, unlimited Duo. Senku and Jizamurai minima; Sayō Tanuki required entry and Shizoku Strategic Deployment qualification; Yamabushi FTO and Mechazoid minima; separate Wildcards. Compare JSA."
+    },
+    "search:48ff2ca5fdbcda807cdcbbd8663db4d70090618449632cc47deb43b12eaf2a72": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "45556cb0eaa664ff771b87b5dc77bf0941629add4d4323e54b7356073b0850f3",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1103: one Core, one Haris, unlimited Duo. Keisotsu and Domaru minima, Ōban Domaru/Karakuri/Shikami required alternatives, Banzai Tankō and Aragoto minima; separate Wildcards. Compare JSA."
+    },
+    "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1e1b5879b8b6e42dc63239c8b74559cbe86ec1b979674d2d3f282ae6d989ff08",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1101: 46 standard and 47 optional mercenary source occurrences. Compare Shindenbutai and Ōban; distinguish army-local profiles and composition."
+    },
+    "search:69bbfddf9c05ecf1b5d48e643bef56851eb7b9fc1e1cb13f50675385a730cd5e": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "9594897b73b49bf45b3673bb1867df8ce5e36b1c9e252f71d25cea762a015f70",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1199: 12 standard reinforcement source occurrences, no optional mercenaries. All three ordinary JSA lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:748c5c46ab5f1c3ae183502793da88ad067d29f6df6b6ef46b6be6794be3b7bc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d899df963d90c3d97ea8fb986c08306f2233de9ba784e8707fc1c03bb11e2f2",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1102: 38 standard and 45 optional mercenary source occurrences. Compare JSA; distinguish Yamabushi, Metsuke Officers and S.T.R.S. Tanuki Team."
+    },
+    "search:7cd8f571724eab4e2266651a913760b080457ff1d5ed55262d1f221dfc139ce3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ff44c60e96ace16dd7b560fe64b3ed5eb8275469ea206d31d41087ce7bea2d0f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1101: no Core, one Haris, two Duos. Two mixed composition groups and a separate Shadowcrow FTO Wildcard. Compare Shindenbutai and Ōban."
+    },
+    "search:c07eecebb902cd2b3dad57b52e4c4a63d45bf32d7523c636d680f9ba92e8ad36": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "04361abffe21a0d3a9b0d78e9b51b6eef3332a55d36f3727eaee86bb34875485",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 1103: 37 standard and 44 optional mercenary source occurrences. Compare JSA; distinguish Kuroshi Rider, Samsa and Yuan Yuan."
+    },
+    "search:fc4bd7375d9c5aeb8334025b8f97859cbc4806d2bf95baff9a05a2604f0fefa9": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "253cf1ac9b0171eacb7c81d245eb42dd40152734ad9ff997753928cf6bc41b36",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 1199: source explicitly lists one Core, one Haris and one Duo, unlike zero-valued reinforcement charts. Genbutai and Shōhei numeric minima and separate reinforcement Wildcards. Preserve source-specific limits separately from parent limits; do not infer permission to exceed parent or Reinforcement rules. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
     "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7d3ae037b0be6ac738c46a9c78f6ad00e3f9dca6a67ed9e785127fb933a56f96",
@@ -9750,6 +9818,194 @@
     }
   },
   "pairReviews": {
+    "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c|search:748c5c46ab5f1c3ae183502793da88ad067d29f6df6b6ef46b6be6794be3b7bc": {
+      "status": "accepted",
+      "fingerprint": "fa3938efbc11c4a52bc650e45868f2eb5ad8425bebf2dfa87d41817998492059",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "JSA and Shindenbutai share Senku, Jizamurai, Hatamoto, Shizoku, Mechazoid and several Aibots. Main JSA includes Domaru, Daiyokai, Karakuri, Keisotsu and O-Yoroi in its standard roster; Shindenbutai instead includes Yamabushi, Metsuke Officers and the S.T.R.S. Tanuki Team. Shared unit identities do not establish equal army-local profiles or Fireteam access.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/6",
+            "/units/16",
+            "/units/21",
+            "/units/24",
+            "/units/25",
+            "/units/27",
+            "/units/30",
+            "/units/31",
+            "/units/44",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/4",
+            "/units/5",
+            "/units/8",
+            "/units/12",
+            "/units/14",
+            "/units/26",
+            "/units/27",
+            "/units/29",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:66b500c25184449baef81503b281b8368eb9dbcad70c7f54d117a43f0c37021c|search:c07eecebb902cd2b3dad57b52e4c4a63d45bf32d7523c636d680f9ba92e8ad36": {
+      "status": "accepted",
+      "fingerprint": "90c1d7f6f541cd9707f755f9b59540fe39843d28fa88ca3be8f7739dc97d4791",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "JSA and Ōban share Keisotsu, Domaru, Tankō, Daiyōkai, Karakuri, Shikami and O-Yoroi. Main JSA also fields Senku, Jizamurai, Hatamoto, Shizoku and Mechazoid; Ōban has Kuroshi Rider, Samsa and Yuan Yuan in its standard roster. Shared units do not establish equal local profiles or Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/6",
+            "/units/16",
+            "/units/21",
+            "/units/24",
+            "/units/25",
+            "/units/26",
+            "/units/27",
+            "/units/30",
+            "/units/31",
+            "/units/44",
+            "/units/45",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/6",
+            "/units/8",
+            "/units/10",
+            "/units/14",
+            "/units/16",
+            "/units/17",
+            "/units/25",
+            "/units/30",
+            "/units/31",
+            "/units/32",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:35cb8c22b6aac36eaa49243d33192933ec7b321aed68eed5ef6a4185390d4379|search:7cd8f571724eab4e2266651a913760b080457ff1d5ed55262d1f221dfc139ce3": {
+      "status": "accepted",
+      "fingerprint": "17589b36401a754e03319ba014a3e58c85eda6c1dc401403cdffc9bc99cd60f5",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "Main JSA permits two Duos, one Haris and no Core. Shindenbutai permits unlimited Duos, one Haris and one Core, with Senku and Jizamurai numeric minima in Core-capable groups. Its Sayō composition includes a required Tanuki entry and an explicit Strategic Deployment qualification for Shizoku; Yamabushi FTO and Mechazoid have their own Duo minima. Main JSA has a separate Shadowcrow FTO Wildcard, while Shindenbutai lists Shurayuki and Yuriko Oda FTO. Preserve army-specific profile qualifications and Fireteam Level annotations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:48ff2ca5fdbcda807cdcbbd8663db4d70090618449632cc47deb43b12eaf2a72|search:7cd8f571724eab4e2266651a913760b080457ff1d5ed55262d1f221dfc139ce3": {
+      "status": "accepted",
+      "fingerprint": "d5cdbf5ff8529c187ea11d6a9f24947a3f754f54d23890d300ca25f09d2dc075",
+      "reason": "Verified pinned Army source records and army-local scope; distinguish roster availability and exact Fireteam qualifiers.",
+      "description": "Main JSA permits two Duos, one Haris and no Core. Ōban permits unlimited Duos, one Haris and one Core. Its Keisotsu and Domaru Core-capable groups have numeric minima; the Ōban group uses Domaru, Karakuri and Shikami required alternatives. Banzai and Aragoto have their own Duo/Haris minima. Ōban's Wildcards are Kempei and Yuriko Oda FTO rather than main JSA's Shadowcrow FTO. Preserve exact profile qualifications and Fireteam Level annotations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:290d7267bf84770a9b3bf164c291110ebecf0fd0d66c2a219e727303164e0cd3|search:b23dadfca79c84255e62c248f967116a24164b5354c9776519bc8bfc2d33fa3a": {
       "status": "accepted",
       "fingerprint": "43280c87a7606a04c57eb62d86efb45f2a11211b1ad7bcbd4647484a35986650",

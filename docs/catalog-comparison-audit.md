@@ -3455,6 +3455,41 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: JSA Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 106 — JSA Armies and Fireteam charts
+
+Reviewed all four Army and four chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional mercenary
+source occurrences: JSA 46/47, Shindenbutai 38/45, Ōban 37/44 and
+Hayabusa 12/0.
+
+Accepted roster and chart comparisons for JSA/Shindenbutai and
+JSA/Ōban. Main JSA allows two Duos, one Haris and no Core;
+both sectorials allow unlimited Duos, one Haris and one Core.
+Shindenbutai has Senku and Jizamurai minima, Sayō Tanuki required
+entry and Shizoku Strategic Deployment qualification, and Yamabushi
+FTO and Mechazoid Duo minima. Ōban has Keisotsu and Domaru minima,
+Domaru/Karakuri/Shikami required alternatives, and Banzai and
+Aragoto minima. Preserve distinct Wildcard pools, profile
+qualifications and Fireteam Level annotations.
+
+Hayabusa (1199) is the common reinforcement pool for all three
+ordinary lists. Unlike zero-valued reinforcement charts, its own
+source chart specifies one Core, one Haris and one Duo. Preserve
+these values separately from parent limits; do not infer permission
+to exceed parent or Reinforcement rules. Its Genbutai and Shōhei
+groups have numeric minima and separate reinforcement Wildcards.
+Both reinforcement identities were reviewed without ordinary-list
+comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-106-final.json`.
+445 accepted and twelve rejected pairs; 329 applicable endpoints.
+921/1,699 items reviewed, including all 59 Armies and all 56 charts.
+No pending, stale, missing or orphan comparison decisions.
+The remaining inventory is 738 Units and 40 Scenarios.
+
+Next: Unit comparison research, starting with source-backed identity
+and profile-equivalence scoping for coherent functional groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
