@@ -2282,9 +2282,103 @@
         "catalog:weapons:da-cc-weapon",
         "catalog:weapons:trench-hammer"
       ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:grenade-launcher",
+        "catalog:weapons:grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:e-m-grenade-launcher",
+        "catalog:weapons:e-m-grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:smoke-grenade-launcher",
+        "catalog:weapons:smoke-grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:eclipse-grenade-launcher",
+        "catalog:weapons:eclipse-grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:eclipse-grenades",
+        "catalog:weapons:smoke-grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:eclipse-grenade-launcher",
+        "catalog:weapons:smoke-grenade-launcher"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:e-m-grenades",
+        "catalog:weapons:grenades"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:e-m-grenade-launcher",
+        "catalog:weapons:grenade-launcher"
+      ]
+    },
+    {
+      "facet": "ranged-support-delivery",
+      "endpoints": [
+        "catalog:weapons:disco-baller",
+        "catalog:weapons:eclipse-grenade-launcher"
+      ]
     }
   ],
   "applicabilityReviews": {
+    "catalog:weapons:disco-baller": {
+      "semantic:weapon:disco-baller|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "29f898b5b330ecbce982ba4e5d0024f4c4d6eeb8428fd36ba378416dcce0247c",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN source profiles and rules. Both Targetless BS delivery with Disposable (2) and Speculative Attack; Repeater versus persistent Disco Ball with temporary reactivatable Eclipse zone and Double Shot."
+      }
+    },
+    "catalog:weapons:flash-pulse": {
+      "semantic:skill:forward-observer|semantic:weapon:flash-pulse": {
+        "status": "applicable",
+        "fingerprint": "b1759280d9d2e1b30baf1a06ab9d27514dcdaea14066b35948897e8ba3d266fc",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN source profiles and rules. WIP-based non-lethal ranged attacks: Flash Pulse PS 7/B1 Stun BTS one roll versus Forward Observer B2 Targeted without saving roll."
+      }
+    },
+    "catalog:weapons:pitcher": {
+      "semantic:equipment:deployable-repeater|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "6b914ace03a6452443586e45d2bb72f9dd409fdbaaa466ecad073ad6b3ad37c2",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN source profiles and rules. BS delivery of the same Repeater Token versus normal contact placement; successful roll required and use spent on failure."
+      },
+      "semantic:equipment:fastpanda|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "aa1b58f5be654a6bc68e9140444696b07c091ac6f369111c76ee6175b3cdeee9",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN source profiles and rules. Remote Repeater delivery uses BS, range and two uses versus no-roll Perimeter placement and one use."
+      },
+      "semantic:weapon:disco-baller|semantic:weapon:pitcher": {
+        "status": "applicable",
+        "fingerprint": "1397882f1556aff9551c11df83c7bfc575e889e348ad47c6f976b1775be4c825",
+        "reason": "Verified exact catalog identity and matched semantic endpoint against Army metadata and N5.3 EN source profiles and rules. Both Targetless BS delivery with Disposable (2) and Speculative Attack; Repeater versus persistent Disco Ball with temporary reactivatable Eclipse zone and Double Shot."
+      }
+    },
     "catalog:weapons:ap-mine": {
       "semantic:weapon:ap-mine|semantic:weapon:monofilament-mine": {
         "status": "applicable",
@@ -4022,6 +4116,61 @@
     }
   },
   "itemReviews": {
+    "catalog:weapons:disco-baller": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3da98603854e8d73bdfc654a8789fb373bada29387f62e1fc59a321e1374db9a",
+      "reason": "Verified exact catalog identity and Army metadata source ID 208 (2026-11-25 archive), N5.3 EN source profiles and rules. BS delivery of persistent Disco Ball, temporary Eclipse zone, allied Deactivator reactivation, Disposable (2) and Double Shot; distinguish Pitcher and Eclipse Grenade Launcher."
+    },
+    "catalog:weapons:e-m-grenade-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "78e1767ab8ed1468b62891322a430062312ac071347443245c4d059bfbcd2b43",
+      "reason": "Verified exact catalog identity and Army metadata source ID 201 (2026-11-25 archive), N5.3 EN source profiles and rules. PS 7/B1 E/M BTS/2 two rolls, non-lethal, BS delivery; compare thrown E/M and conventional launcher."
+    },
+    "catalog:weapons:e-m-grenades": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb49f6ad5bd04d09c9d252dbbda1c4fe5e43b2ae937e6ef75c570c3d49a59e30",
+      "reason": "Verified exact catalog identity and Army metadata source ID 47 (2026-11-25 archive), N5.3 EN source profiles and rules. PS 7/B1 E/M BTS/2 two rolls, non-lethal, PH delivery; compare launcher and conventional Grenades."
+    },
+    "catalog:weapons:eclipse-grenade-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "becf25cb349b89269dc74089815120617e5c47a6d5a1ce7fea6d5efff7e86aa3",
+      "reason": "Verified exact catalog identity and Army metadata source ID 76 (2026-11-25 archive), N5.3 EN source profiles and rules. Burst 1, Eclipse, Reflective, BS delivery, no printed PS or Saving Roll. Preserve Army savingNum 1 discrepancy. Compare thrown Eclipse, Smoke launcher and persistent Disco Ball."
+    },
+    "catalog:weapons:eclipse-grenades": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b538be4889efe2662a31e347d062d1785ccae49ad4ee6ce68c0322aeee3faea",
+      "reason": "Verified exact catalog identity and Army metadata source ID 46 (2026-11-25 archive), N5.3 EN source profiles and rules. Burst 1, Eclipse, Reflective, PH delivery, no PS or Saving Roll; compare launcher and Smoke Grenades."
+    },
+    "catalog:weapons:flash-pulse": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ff308b42999e02786b70a685e88d5660e00dc798ad58b297d799d5e3c7be605f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 72 (2026-11-25 archive), N5.3 EN source profiles and rules. WIP-based PS 7/B1 Stun BTS one-roll profile; contrast Forward Observer's no-saving-roll Targeted effect."
+    },
+    "catalog:weapons:grenade-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9130a22e24e0d3aa1d7a5b45d47fc5a9a58244aeae110b9c780793ee66acb431",
+      "reason": "Verified exact catalog identity and Army metadata source ID 194 (2026-11-25 archive), N5.3 EN source profiles and rules. PS 7/B1 Normal ARM one roll, BS delivery, Circular Impact Template and Speculative Attack; compare thrown Grenades and E/M launcher."
+    },
+    "catalog:weapons:grenades": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "39bc2daefdc329965b10ed3416d53494bbf424ac8db3dabe3782688459da4821",
+      "reason": "Verified exact catalog identity and Army metadata source ID 44 (2026-11-25 archive), N5.3 EN source profiles and rules. PS 7/B1 Normal ARM one roll, PH delivery; compare launcher and E/M Grenades."
+    },
+    "catalog:weapons:pitcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4fdaa0f627e04d9795d804ab83a12e546df35b79fa46f1a006cc49a8d2c684d9",
+      "reason": "Verified exact catalog identity and Army metadata source ID 154 (2026-11-25 archive), N5.3 EN source profiles and rules. BS delivery of Deployable Repeater, Disposable (2), Speculative Attack; distinguish contact deployment, FastPanda Perimeter deployment and Disco Baller."
+    },
+    "catalog:weapons:smoke-grenade-launcher": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0f15543bd07e254f184fc096fea5181bd07e1ef52d1d94062bdab32b1fb3846f",
+      "reason": "Verified exact catalog identity and Army metadata source ID 195 (2026-11-25 archive), N5.3 EN source profiles and rules. Burst 1, Smoke, BS delivery, no PS or Saving Roll; compare thrown Smoke and Eclipse launcher."
+    },
+    "catalog:weapons:smoke-grenades": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f5604a357f81bb4d6d8c5ef54f0c7396f24000962c39a7d3acfe36c99d0c78bd",
+      "reason": "Verified exact catalog identity and Army metadata source ID 45 (2026-11-25 archive), N5.3 EN source profiles and rules. Burst 1, Smoke, PH delivery, no PS or Saving Roll; compare launcher and Reflective Eclipse Grenades."
+    },
     "catalog:weapons:ap-mine": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "81fc8fb1d48b684fa7e22c48d8a757cccd8f4eae255db3185cccacb8be54a271",
@@ -7479,6 +7628,175 @@
     }
   },
   "pairReviews": {
+    "catalog:weapons:disco-baller|catalog:weapons:eclipse-grenade-launcher": {
+      "status": "accepted",
+      "fingerprint": "b53fc6621b569834ce8193dca722a57487fb7c616cd5585c2449625851628d6f",
+      "reason": "Distinguish two delivery mechanisms that create Eclipse zones.",
+      "description": "Both are targetless BS Weapons permitting Speculative Attack. Eclipse Grenade Launcher generates a Reflective Zero Visibility Zone with its Circular Impact Template, without a persistent object or Saving Roll. Disco Baller instead deploys a separate Disco Ball on a successful Normal BS Roll and centers an Eclipse template on it. The zone ends at the start of the States Phase, but the Ball persists until destroyed or game end and can be reactivated with Deactivator. Disco Baller has Disposable (2) and Double Shot; Eclipse Grenade Launcher has neither. Army lists savingNum 1 for the latter despite the PDF's no-roll entry.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            66,
+            71,
+            179,
+            186
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-m-grenade-launcher|catalog:weapons:e-m-grenades": {
+      "status": "accepted",
+      "fingerprint": "7a7182ad4f1f839e027f8691f9e32625f20369e59f5dbbd93b07e15b9ce2234f",
+      "reason": "Compare delivery attributes and range with identical E/M effects.",
+      "description": "Both are PS 7, Burst 1, non-lethal E/M Circular Impact Template Weapons requiring two BTS/2 Saving Rolls, with Isolated and applicable Immobilized-B on failure. E/M Grenades use PH with close-range modifiers; E/M Grenade Launcher uses BS and extends the range. Both permit Speculative Attack; their delivery profiles are not interchangeable.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            64,
+            178,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-m-grenade-launcher|catalog:weapons:grenade-launcher": {
+      "status": "accepted",
+      "fingerprint": "2619a0f5817c496289266cd24cf969887cdc557aff02f7dfdaf5d094ddbc8c0c",
+      "reason": "Distinguish non-lethal disruption from conventional damage at the same delivery profile.",
+      "description": "Both use BS, have PS 7, Burst 1, identical range bands, Circular Impact Template and Speculative Attack. Grenade Launcher uses Normal Ammunition against ARM with one Saving Roll; E/M Grenade Launcher uses non-lethal E/M against halved BTS with two Saving Rolls, causing Isolated and, for applicable troop types, Immobilized-B on failure.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:e-m-grenades|catalog:weapons:grenades": {
+      "status": "accepted",
+      "fingerprint": "37c37f65d312fcdffb59960ed530776503d6d985fcd4cd59cad567f5481f4f54",
+      "reason": "Distinguish ammunition effects at the same PH-based delivery profile.",
+      "description": "Both use PH, have PS 7, Burst 1, identical range bands, Circular Impact Template and Speculative Attack. Grenades inflict Normal Ammunition damage against ARM with one Saving Roll; E/M Grenades require two BTS/2 Saving Rolls and are non-lethal, inflicting Isolated and applicable Immobilized-B instead.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            178
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:eclipse-grenade-launcher|catalog:weapons:eclipse-grenades": {
+      "status": "accepted",
+      "fingerprint": "274ca3ce4e2e6e19978c1d2b7c4a97be8b886e5e98e35b6298af818f0ca8b5aa",
+      "reason": "Distinguish delivery attributes while preserving identical Eclipse effects.",
+      "description": "Both are Burst 1, non-lethal, Targetless Circular Impact Template Weapons with Reflective and Speculative Attack, generating a Zero Visibility Zone that also affects Multispectral Visors. Eclipse Grenades use PH; Eclipse Grenade Launcher uses BS and longer range bands. Neither has a PS or Saving Roll in the printed profile; Army lists savingNum 1 for the Launcher.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            64,
+            66,
+            178,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:eclipse-grenade-launcher|catalog:weapons:smoke-grenade-launcher": {
+      "status": "accepted",
+      "fingerprint": "963494dc668daff287db02d2a20b43ea21cb9a202080ed0576a634da89426128",
+      "reason": "Compare equivalent delivery profiles with distinct visibility effects.",
+      "description": "Both use BS, Burst 1, identical range bands, Targetless, Non-lethal, Speculative Attack and a Circular Impact Template. Both create Zero Visibility Zones with no Saving Roll. Eclipse additionally has Reflective, blocking Multispectral Visors as well; do not infer an attack Saving Roll from the Army Eclipse Launcher savingNum discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            66,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:eclipse-grenades|catalog:weapons:smoke-grenades": {
+      "status": "accepted",
+      "fingerprint": "e2f2176d822554f5a067ec7a1dff4abe5bb04521c6a42f550538bf526dee3a95",
+      "reason": "Compare equivalent thrown profiles with different visibility effects.",
+      "description": "Both use PH, Burst 1, identical range bands, Targetless, Non-lethal, Speculative Attack and Circular Impact Template. Both create Zero Visibility Zones without Saving Rolls. Eclipse additionally has Reflective and affects Multispectral Visors regardless of level.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            66,
+            178
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:grenade-launcher|catalog:weapons:grenades": {
+      "status": "accepted",
+      "fingerprint": "8b7467b3a78d1a4b944a47d9404ec465ef81bd26a9252498ba136d563cb92414",
+      "reason": "Distinguish delivery attributes and range of conventional Circular Impact Template profiles.",
+      "description": "Both have PS 7, Burst 1, Normal Ammunition, one ARM Saving Roll, Circular Impact Template and Speculative Attack. Grenades use PH and close-range bands; Grenade Launcher uses BS and longer range bands. Shared attack effects do not imply shared delivery modifiers.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            63,
+            178,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "catalog:weapons:smoke-grenade-launcher|catalog:weapons:smoke-grenades": {
+      "status": "accepted",
+      "fingerprint": "73a106a24e7c0da6f8b150f1f4e80847f6f050cfbc1b5fcc7b28b35875994c86",
+      "reason": "Distinguish delivery attributes and range while preserving shared Smoke effects.",
+      "description": "Both are Burst 1, Targetless, Non-lethal Circular Impact Template Weapons, permitting Speculative Attack and creating Smoke Zero Visibility Zones without a Saving Roll. Smoke Grenades use PH with close-range modifiers; Smoke Grenade Launcher uses BS with longer range bands. Neither has Reflective.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            48,
+            66,
+            178,
+            179
+          ],
+          "section": "Relevant ammunition, delivery rules and Weapon Chart profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "catalog:weapons:ap-cc-weapon|catalog:weapons:ap-shock-cc-weapon": {
       "status": "accepted",
       "fingerprint": "2a8d24a8fd9da5f21df343cc869eb1a1df850660e64ca5cf0eaa6c11aec263a1",

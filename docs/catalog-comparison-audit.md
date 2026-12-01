@@ -2705,6 +2705,36 @@ all four publication hashes unchanged.
 Next, review the mapped ranged delivery and support weapons,
 including Pitcher and Disco Baller, and continue by functional family.
 
+### Systematic checkpoint 82 — Ranged delivery and support weapons
+
+Completed eleven Weapon catalog reviews using the 2026-11-25 Army
+metadata and the N5.3 English rules and Weapon Chart profiles.
+Recorded five applicable endpoint decisions across four existing
+semantic comparisons and nine new direct comparisons.
+
+Pitcher delivers a Repeater, unlike contact or Perimeter placement;
+Disco Baller delivers a persistent Disco Ball with a temporary
+reactivatable Eclipse zone. Flash Pulse uses WIP and a Stun Saving
+Roll rather than Forward Observer's direct Targeted effect.
+
+Distinguish thrown PH-based Grenades from BS-based launchers for
+Normal, E/M, Smoke and Eclipse ammunition. Normal and E/M share
+delivery characteristics but not defense Attributes or effects;
+Smoke and Eclipse differ through Reflective. Preserve the Eclipse
+Grenade Launcher Army savingNum 1 discrepancy against the printed
+no-roll profile. Its comparison with Disco Baller distinguishes
+temporary visibility zones from persistent deployed objects.
+
+Report: `local/research/catalog-comparisons/systematic-82-final.json`
+(summary lines 61595–61609): 323 accepted and twelve rejected pairs;
+290 applicable and 39 pending applicability decisions. Overall
+702/1,699 items reviewed, including 212/316 catalog entries
+(53/133 Weapons). No stale, missing or orphan decisions;
+all four publication hashes unchanged.
+
+Next, review the rifle families and related ranged profiles, including
+the mapped K1 and MULTI weapons, in coherent functional groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
