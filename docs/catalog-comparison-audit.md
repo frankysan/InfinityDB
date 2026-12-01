@@ -2281,6 +2281,33 @@ No stale, missing or orphan decisions.
 
 Next, review morale and resistance-related Skills.
 
+### Systematic checkpoint 69 — Morale and resistance Skills
+
+Reviewed Courage, Journalist, Religious Troop, Warhorse, Immunity,
+Vulnerability and Non-Hackable. Accepted twelve applicability decisions
+covering seven existing canonical pairs against previously reconciled
+source evidence and current curated definitions.
+
+Courage, Religious Troop and Journalist retain distinct optional or
+obligatory Guts procedures and nearby Roll modifiers. Warhorse retains
+Regular status, Isolation protection and specific BS Attack (-X) protection
+without a Guts modifier. Immunity retains its profile-specific categories,
+Saving Roll and State triggers and exceptions; SymbioMate grants Enhanced
+specifically and Vulnerability restricts the listed protection.
+Non-Hackable restricts eligible Hacking Attack targets rather than
+granting Firewall-style Roll protection. Journalist (+3) (SRC-027),
+Religious Troop (Total) (SRC-028) and Silent/Immunity timing remain unresolved.
+
+Report: `local/research/catalog-comparisons/systematic-69-final.json`
+(summary lines 59169–59183): 209 applicable and 120 pending applicability
+decisions; 75 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 596 of 1,699 items reviewed, including 106 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review remaining support, profile-changing and deployment-related Skills.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

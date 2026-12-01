@@ -2686,6 +2686,80 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:courage": {
+      "semantic:skill:courage|semantic:skill:journalist": {
+        "status": "applicable",
+        "fingerprint": "4ab7e9aba6aca08af463d6f199426c4c1f733dde71945035aee9fff5887c6cc4",
+        "reason": "Verified exact catalog mapping. Optional personal automatic Guts success and Retreat protection differ from Journalist's non-cumulative allied/enemy Guts Roll MODs in ZoC and campaign benefits. Courage still permits choosing failed Guts effects and does not prevent Loss of Lieutenant."
+      },
+      "semantic:skill:courage|semantic:skill:religious-troop": {
+        "status": "applicable",
+        "fingerprint": "5a6ac667236ff0e6e0b44849e7e0cbc1453c96bef2c8b781e30f067703429697",
+        "reason": "Verified exact catalog mapping. Both ignore Retreat but remain affected by Loss of Lieutenant; Courage permits automatic pass or ordinary choice to fail, whereas Religious Troop automatically passes and requires successful WIP to apply failed-Guts effects."
+      },
+      "semantic:skill:courage|semantic:skill:warhorse": {
+        "status": "applicable",
+        "fingerprint": "41ce8f864672a002659b1c15b5d3790ab698198def2add31844d2c147d174703",
+        "reason": "Verified exact catalog mapping. Personal optional automatic Guts pass and Retreat protection differ from Warhorse's Regular status preservation, Isolated prevention and BS Attack (-X) protection. Courage remains affected by Loss of Lieutenant."
+      }
+    },
+    "catalog:skills:immunity": {
+      "semantic:equipment:symbiomate|semantic:skill:immunity": {
+        "status": "applicable",
+        "fingerprint": "5cb07dc18379f02d8fac31743aa4ea3c09353e9207c2e135bec5b7126031c448",
+        "reason": "Verified exact catalog mapping. Compare specifically Immunity (Enhanced) with one-Order SymbioMate, which grants Enhanced and replacement ARM/BTS 9 then is expended. Against Comms Attacks only the attribute replacement applies; preserve category-specific exceptions and ordinary Saving Rolls."
+      },
+      "semantic:skill:immunity|semantic:skill:vulnerability": {
+        "status": "applicable",
+        "fingerprint": "f45dc7add7e4d0baff220c749f8e8ac45da99a0c6f2f787ba185541decebd35f",
+        "reason": "Verified exact catalog mapping. Profile-listed Immunity category governs protection; Vulnerability disables that protection against the named Attack, weapon or Ammunition. Preserve State-only Comms exception, Non-Lethal and Stunned exceptions, Critical additional Save unless separately covered, and unresolved Silent timing."
+      }
+    },
+    "catalog:skills:journalist": {
+      "semantic:skill:courage|semantic:skill:journalist": {
+        "status": "applicable",
+        "fingerprint": "96ce6008ff7346615331faeeaa74a868b9abc51f941f92222af854c4fc830014",
+        "reason": "Verified exact catalog mapping. ZoC allied +3 and enemy -3 Guts MODs do not stack; campaign +3 CUBEVAC/Promotion requires on-table non-Null Journalist at scenario end. Unlike Courage, no personal automatic Guts success or inherent Retreat protection. SRC-027 +3 qualifier remains unresolved."
+      }
+    },
+    "catalog:skills:non-hackable": {
+      "semantic:equipment:firewall|semantic:skill:non-hackable": {
+        "status": "applicable",
+        "fingerprint": "f942de1b5865884875bb0cf3c8dac0bd406f9bf4c560ef4902bccc5df2554ded",
+        "reason": "Verified exact catalog mapping. Unit-Type-dependent Hacking Attack targeting restriction remains active in Null State; does not prevent all Hacking or Comms effects. Firewall modifies enemy Comms WIP and protected Saving Rolls, not target eligibility; only one Firewall applies."
+      }
+    },
+    "catalog:skills:religious-troop": {
+      "semantic:skill:courage|semantic:skill:religious-troop": {
+        "status": "applicable",
+        "fingerprint": "7463bac66b6a998b087ef259227701fcc1bdba3e06f64a9bbf48f0a47ee16711",
+        "reason": "Verified exact catalog mapping. Obligatory Guts pass with successful WIP to apply failed-Guts effects differs from optional Courage. Both ignore Retreat but remain affected by Loss of Lieutenant; retain Religious Troop voluntary table-exit restriction and unresolved Total qualifier."
+      },
+      "semantic:skill:religious-troop|semantic:skill:warhorse": {
+        "status": "applicable",
+        "fingerprint": "28b23323dc57ac9a0ec6e418d9de93f82a59ed7fcf8fb38740fd87e6bdf7cba6",
+        "reason": "Verified exact catalog mapping. Shared Retreat protection does not imply shared Loss of Lieutenant, Isolated or BS Attack (-X) protection. Religious Troop retains compulsory Guts pass, WIP alternative and scenario-dependent voluntary Retreat exit; SRC-028 Total remains unresolved."
+      }
+    },
+    "catalog:skills:vulnerability": {
+      "semantic:skill:immunity|semantic:skill:vulnerability": {
+        "status": "applicable",
+        "fingerprint": "c174673989e77d4b00dcd0bf7f02340435d098e90697ca7f564737ec180c8ac5",
+        "reason": "Verified exact catalog mapping. Obligatory restriction disables Immunity against profile-listed Attack, weapon or Ammunition; Viral occurrence matches weapon name containing Viral. Do not infer extra Wounds, Saving Roll MOD or general combined-ammunition component matching."
+      }
+    },
+    "catalog:skills:warhorse": {
+      "semantic:skill:courage|semantic:skill:warhorse": {
+        "status": "applicable",
+        "fingerprint": "3e1c2c234d1879749dad02044cb59841d5d980929b74a11f20809dd82d0c40fa",
+        "reason": "Verified exact catalog mapping. Retain Regular status during Loss of Lieutenant and Retreat, Isolated prevention and specifically enemy BS Attack (-X) Special Skill MOD negation. Unlike Courage, Warhorse does not itself modify Guts Rolls."
+      },
+      "semantic:skill:religious-troop|semantic:skill:warhorse": {
+        "status": "applicable",
+        "fingerprint": "621fba240441a890e0a55ca8147c7ae457a2658d9f36ae38105fb770635dd93f",
+        "reason": "Verified exact catalog mapping. Shared Retreat protection but Warhorse retains Regular status during Loss of Lieutenant, prevents Isolated and negates BS Attack (-X) Special Skill MODs. It does not impose Religious Troop's Guts procedure."
+      }
+    },
     "catalog:skills:chain-of-command": {
       "semantic:skill:chain-of-command|semantic:skill:mnemonica": {
         "status": "applicable",
@@ -3497,6 +3571,41 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:courage": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "62cf808631f1e1c919caeb5090f3f76d49d34c561dc4d03cd15970acce0bff0e",
+      "reason": "Verified exact catalog identity. All three comparisons apply; retain optional automatic Guts pass, ordinary choice to fail, Retreat protection and continued Loss of Lieutenant effects."
+    },
+    "catalog:skills:immunity": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d6b054659ff8bbb2d5a6902162b0767a3d71186f03bcb7a7a476ed6ffbbcd395",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain exact profile category, Saving Roll and State triggers, ammunition and Trait distinctions, Comms and Non-Lethal/Stunned exceptions, Critical protection only when specified, and unresolved Silent timing. SymbioMate grants Enhanced specifically."
+    },
+    "catalog:skills:journalist": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "995f94c49942abaf38730a0a31ac820f893ae05514c721a1812393041371e553",
+      "reason": "Verified exact catalog identity. The Courage comparison applies; retain non-cumulative allied +3/enemy -3 Guts MODs in ZoC, conditional campaign CUBEVAC/Promotion bonuses and unresolved SRC-027 qualifier."
+    },
+    "catalog:skills:non-hackable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0b993bfc8380eb760d8ab4eb198d8b97351419b1f2147a465c859eb3fdc0e662",
+      "reason": "Verified exact catalog identity. The Firewall comparison applies; retain Unit-Type-dependent Hacking Attack targeting restriction and Null State activity without implying general Hacking immunity."
+    },
+    "catalog:skills:religious-troop": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "41182e263664537a8b5207adab081b930c2b736d395c25d42838e614fa23786c",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain obligatory Guts success, WIP alternative for failed-Guts effects, Retreat protection, voluntary table-exit restriction, Loss of Lieutenant and unresolved SRC-028 qualifier."
+    },
+    "catalog:skills:vulnerability": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dbd5d8c3e2533777019bfe1d6abb214489e307aa536c7f7a1c746e9131cf753b",
+      "reason": "Verified exact catalog identity. The Immunity comparison applies; retain listed Attack, weapon or Ammunition restriction and exact Viral weapon-name occurrence without inferring generic component matching or additional damage."
+    },
+    "catalog:skills:warhorse": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "50a2ea7c31ef6978783962acb7f45194bab48354dc9f0402c997412a24b1c93a",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain Regular status during Loss of Lieutenant and Retreat, Isolated prevention and specific BS Attack (-X) protection without general Guts or BS MOD immunity."
     },
     "catalog:skills:chain-of-command": {
       "status": "reviewed-with-comparisons",
