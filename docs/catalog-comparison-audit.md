@@ -1364,6 +1364,31 @@ or orphan reviews. All four publication database hashes are unchanged.
 Next reconcile the remaining semantic identities and continue the
 weapon and other unreviewed catalog groups.
 
+### Systematic checkpoint 38 — Close-combat weapon profiles
+
+Reviewed nine semantic CC weapon identities and accepted nine comparisons:
+Normal / AP, AP / AP+EXP, AP+EXP / EXP, Normal / DA, DA / EXP,
+Normal / E/M, E/M / PARA, Normal / Shock, and Shock / Viral.
+
+Evidence: verified English and Spanish N5.3 SHA-256 pins; English file
+pages 63–67, 174 and 177, Spanish file page 184. Both weapon charts
+agree on these profiles. Preserve the differences between Saving Roll
+count, protection Attribute and combined Ammunition; E/M CC Weapon has
+the Normal component, PARA has no PS and targets PH-6, and Viral applies
+BioWeapon (DA+Shock) only to VITA targets. Keep the existing Immunity
+qualifications and the additional Saving Roll for Critical hits.
+Printed variants without standalone semantic identities remain in the
+expansion layer; this is not a review of every printed CC profile.
+
+Report: `local/research/catalog-comparisons/systematic-38-final.json`
+(summary lines 51960–51993): 241 candidates, 229 accepted, twelve
+rejected; 350 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,335 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+The remaining semantic inventory was inspected in the weapon section,
+not fully categorized. Continue with pistol families and other pending
+weapon groups, then reconcile the remaining semantic identities.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

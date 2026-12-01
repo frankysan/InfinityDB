@@ -1624,9 +1624,117 @@
         "semantic:label:private-information",
         "semantic:term:open-information"
       ]
+    },
+    {
+      "facet": "cc-weapon-armour",
+      "endpoints": [
+        "semantic:weapon:ap-cc-weapon",
+        "semantic:weapon:cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-combined",
+      "endpoints": [
+        "semantic:weapon:ap-cc-weapon",
+        "semantic:weapon:ap-exp-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-combined",
+      "endpoints": [
+        "semantic:weapon:ap-exp-cc-weapon",
+        "semantic:weapon:exp-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-saving-rolls",
+      "endpoints": [
+        "semantic:weapon:cc-weapon",
+        "semantic:weapon:da-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-saving-rolls",
+      "endpoints": [
+        "semantic:weapon:da-cc-weapon",
+        "semantic:weapon:exp-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-states",
+      "endpoints": [
+        "semantic:weapon:cc-weapon",
+        "semantic:weapon:e-m-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-states",
+      "endpoints": [
+        "semantic:weapon:e-m-cc-weapon",
+        "semantic:weapon:para-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-shock",
+      "endpoints": [
+        "semantic:weapon:cc-weapon",
+        "semantic:weapon:shock-cc-weapon"
+      ]
+    },
+    {
+      "facet": "cc-weapon-shock",
+      "endpoints": [
+        "semantic:weapon:shock-cc-weapon",
+        "semantic:weapon:viral-cc-weapon"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:weapon:ap-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cbac4ce8110f53f4a677953ed1175104893597617319d4bdb3c85183bbeb6848",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare the Normal baseline and AP+EXP; retain rounded-up half ARM and the distinct number of Saving Rolls."
+    },
+    "semantic:weapon:ap-exp-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ea78b044a5dfa2c15abe94cfc2d04ff4d639f4d44119e6e480ced3a6468c7ca6",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare AP CC Weapon and EXP CC Weapon; combined effects apply together, and Anti-materiel is present."
+    },
+    "semantic:weapon:cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f4705df8c63c1f40f26a1fd2b00a967b4add1a2b80f0fd1c8b62e1f0be1c8734",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Normal baseline for AP, DA, E/M and Shock comparisons; retain the shared PS 8 and Burst 1."
+    },
+    "semantic:weapon:da-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e38ddf658df2ea815318d50f2321a09d87fd36c5b4ca9425448cb8aa410d4f3",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare CC Weapon and EXP CC Weapon; two mandatory Saving Rolls, one Wound per failure and Anti-materiel."
+    },
+    "semantic:weapon:e-m-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cf04b383ce54bebf0b3934c0840d725feff9e0994b86175573ac594cf39576b2",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare CC Weapon and PARA CC Weapon; preserve N+E/M damage, halved BTS and the type-specific Immobilized-B condition."
+    },
+    "semantic:weapon:exp-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "28e39242632e51cde2974c82e6b25cc8b2a777d68d809d191c8fdbdabaddd08a",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare DA and AP+EXP; distinguish the Saving Roll count and protection reduction."
+    },
+    "semantic:weapon:para-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "37a80f7f5473416c7e86006f6de6228d66d4cb7b85610bb77ead2078dbb2d180",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare E/M CC Weapon; distinguish PH-6, Immobilized-A, Non-Lethal and absence of PS, including targets without PH."
+    },
+    "semantic:weapon:shock-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7c7e1037ad3390f02f5224923a18f3ad198004abeae6a66397c5401e6ad15f80",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare Normal and Viral profiles; preserve Shock's VITA 1 qualification and applicable Immunity."
+    },
+    "semantic:weapon:viral-cc-weapon": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2a13eadf13bed30262f69ae35aba6a5b0e46cda84237a6707ddafb505f1b9fcf",
+      "reason": "Reviewed N5.3 English file pages 63–67, 174 and 177 as applicable; Spanish file page 184 confirms the chart. Compare Shock CC Weapon; preserve printed Normal/BTS profile and BioWeapon (DA+Shock) against VITA, not STR."
+    },
     "semantic:label:airborne-deployment": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "904d36a5c5c1c82ae117609b1823f95ecdd1bf22013c5c17304f73c17fd3e336",
@@ -7770,6 +7878,236 @@
             174
           ],
           "section": "Open and Private Information; Labels — Private Information"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-cc-weapon|semantic:weapon:ap-exp-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "63410eb4a41c2f5eab201e0461afbf46224a17f7ee645e48da0bc175d30f4478",
+      "reason": "Compare single AP and combined AP+EXP on the same base CC profile.",
+      "description": "Both have PS 8 and Burst 1, use halved ARM, and carry the CC Trait. AP CC Weapon requires one Saving Roll per hit; AP + EXP CC Weapon requires three and also has Anti-materiel. Combined Ammunition applies its effects together, not as separate attacks.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            67,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-cc-weapon|semantic:weapon:cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "4dfed71109806f3ee524f47e23b53ebf34c66f625be8bf87205415ff065f9507",
+      "reason": "Contrast armour penetration with the normal CC baseline.",
+      "description": "Both have PS 8, Burst 1 and one Saving Roll per hit. CC Weapon uses Normal Ammunition against ARM; AP CC Weapon halves ARM, rounding up. Each failed Saving Roll inflicts one Wound, subject to applicable exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:ap-exp-cc-weapon|semantic:weapon:exp-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "956cba4edd7be1f1c688db819a4a2a5e43f2d75aa7f4e417c7cc10fbd2ad1597",
+      "reason": "Isolate the AP effect on the EXP profile.",
+      "description": "Both have PS 8, Burst 1, three Saving Rolls per hit and Anti-materiel. AP + EXP CC Weapon halves ARM, while EXP CC Weapon uses full ARM. The combined profile adds AP to the EXP effects rather than adding another Saving Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            67,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:cc-weapon|semantic:weapon:da-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "01d1ac65f2b551b536c3b610533fa70942506c11d3b1c735aee7c06869b49618",
+      "reason": "Distinguish Normal and DA on otherwise comparable base profiles.",
+      "description": "Both have PS 8, Burst 1 and use ARM. CC Weapon requires one Saving Roll per hit; DA CC Weapon requires two mandatory Saving Rolls and has Anti-materiel. Each failed Saving Roll inflicts one Wound.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:da-cc-weapon|semantic:weapon:exp-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "1c0f37d1372e35a89ccb7f5001c3a809b6437ccc16b24c1e26d34a04bf82293a",
+      "reason": "Compare the number of Saving Rolls at equal PS, Burst and protection.",
+      "description": "Both have PS 8, Burst 1, use ARM and have Anti-materiel. DA requires two Saving Rolls per hit and EXP requires three. Each failure inflicts one Wound; a Critical adds one Saving Roll, not another full set.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:cc-weapon|semantic:weapon:e-m-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "24b4b72ef222e21f1d530c389739fc8c20950e6b30bcc1fd8203abc246fc89b2",
+      "reason": "Compare conventional damage and combined damage/disruption.",
+      "description": "Both have PS 8 and Burst 1. CC Weapon requires one Normal Ammunition Saving Roll against ARM. E/M CC Weapon uses N+E/M, requiring two Saving Rolls against halved BTS; each failed Roll inflicts a Wound, and failure also causes Isolated and, for HI, TAG, REM or VH, Immobilized-B, subject to applicable exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            67,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:e-m-cc-weapon|semantic:weapon:para-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "04d3c46f087adce7c1a9f3cd55aa01e92406e3549c5ae49a9402acf50af9cd16",
+      "reason": "Compare distinct disabling effects; retain the Normal component of E/M CC Weapon.",
+      "description": "Both have Burst 1 and can impose States, but E/M CC Weapon has PS 8 and uses N+E/M, with two Saving Rolls against halved BTS, Wounds and Isolated plus Immobilized-B for the applicable Troop Types. PARA CC Weapon has no PS, requires a PH-6 Roll and imposes Immobilized-A without inflicting Wounds; targets without PH ignore PARA.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            64,
+            65,
+            67,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:cc-weapon|semantic:weapon:shock-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "3a86f8d49ae563b6dc566cd3f2b7e8ccf35b2f35a6351dd6613c39e6cceb4119",
+      "reason": "Compare the normal baseline with Shock's additional effect.",
+      "description": "Both have PS 8, Burst 1 and one Saving Roll against ARM per hit. Shock CC Weapon also applies Shock Ammunition, which cancels the relevant Unconscious effects and sends a target with VITA 1 directly to Dead State on failure, subject to applicable exceptions.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            65,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:weapon:shock-cc-weapon|semantic:weapon:viral-cc-weapon": {
+      "status": "accepted",
+      "fingerprint": "b17fa61de2bdbc1cfc2a515e45c795229a6a1f4bcfc36d81c24a170ae72b0120",
+      "reason": "Distinguish ordinary Shock from BioWeapon's target-dependent effect and different protection.",
+      "description": "Both have PS 8 and Burst 1. Shock CC Weapon uses Shock Ammunition with one ARM Saving Roll. Viral CC Weapon prints Normal Ammunition with one BTS Saving Roll and BioWeapon (DA+Shock): against VITA targets it instead applies DA+Shock, requiring two BTS Saving Rolls; against STR targets it retains the printed Normal profile. Applicable Immunity exceptions still apply.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            174,
+            177
+          ],
+          "section": "Ammunition, applicable Traits and CC Weapons chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            184
+          ],
+          "section": "Armas cuerpo a cuerpo"
         }
       ],
       "reviewedOn": "2026-12-01"
