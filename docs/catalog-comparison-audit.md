@@ -1338,6 +1338,32 @@ rejected; 311 of 453 semantic and 14 of 37 supporting entries reviewed,
 or orphan reviews. All four publication database hashes are unchanged.
 Next review remaining embedded terminology and Labels.
 
+### Systematic checkpoint 37 — Embedded terminology and Labels
+
+Reviewed the six remaining embedded terms and all 24 Labels. Accepted
+eight comparisons: Airborne Deployment / Superior Deployment, BS Attack /
+CC Attack, CC Attack / CC Special Skill, Comms Attack / Comms Equipment,
+Comms Equipment / Hackable, No LoF / No Roll, Obligatory / Optional, and
+Private Information (Label) / Open Information (term).
+
+Evidence: verified English N5.3 SHA-256 pin; file pages 7, 133 and 174;
+existing curated definitions and review evidence. Preserve distinctions
+between action classification, targeting, resolution, declaration choice
+and information disclosure. Do not duplicate comparisons of separately
+scoped terms, Traits or Skills. FAQs is a reference classification, not a
+gameplay effect. Preserve the Assignable (Transmutation) bilingual timing
+discrepancy and existing FTO option restrictions. Community terminology
+dispositions rely on the existing reviewed secondary-source definitions;
+the community source was not freshly rechecked.
+
+Report: `local/research/catalog-comparisons/systematic-37-final.json`
+(summary lines 51604–51637): 232 candidates, 220 accepted, twelve
+rejected; 341 of 453 semantic and 14 of 37 supporting entries reviewed,
+1,344 inventory entries pending. No missing endpoints, stale decisions
+or orphan reviews. All four publication database hashes are unchanged.
+Next reconcile the remaining semantic identities and continue the
+weapon and other unreviewed catalog groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

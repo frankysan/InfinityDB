@@ -1568,9 +1568,215 @@
         "semantic:term:deployable-equipment",
         "semantic:term:deployable-weapon"
       ]
+    },
+    {
+      "facet": "deployment-classification",
+      "endpoints": [
+        "semantic:label:airborne-deployment",
+        "semantic:label:superior-deployment"
+      ]
+    },
+    {
+      "facet": "attack-classification",
+      "endpoints": [
+        "semantic:label:bs-attack",
+        "semantic:label:cc-attack"
+      ]
+    },
+    {
+      "facet": "attack-classification",
+      "endpoints": [
+        "semantic:label:cc-attack",
+        "semantic:label:cc-special-skill"
+      ]
+    },
+    {
+      "facet": "comms-classification",
+      "endpoints": [
+        "semantic:label:comms-attack",
+        "semantic:label:comms-equipment"
+      ]
+    },
+    {
+      "facet": "comms-classification",
+      "endpoints": [
+        "semantic:label:comms-equipment",
+        "semantic:label:hackable"
+      ]
+    },
+    {
+      "facet": "declaration-requirements",
+      "endpoints": [
+        "semantic:label:no-lof",
+        "semantic:label:no-roll"
+      ]
+    },
+    {
+      "facet": "declaration-choice",
+      "endpoints": [
+        "semantic:label:obligatory",
+        "semantic:label:optional"
+      ]
+    },
+    {
+      "facet": "information-disclosure",
+      "endpoints": [
+        "semantic:label:private-information",
+        "semantic:term:open-information"
+      ]
     }
   ],
   "itemReviews": {
+    "semantic:label:airborne-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "904d36a5c5c1c82ae117609b1823f95ecdd1bf22013c5c17304f73c17fd3e336",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Superior Deployment as a separately defined deployment Label; do not infer Label membership from geometry alone."
+    },
+    "semantic:label:assignable-transmutation": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "85d1457a8f541c3539a67d6749618e7b9dd2aaae91a0d1cfd577dfd1dda52d56",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Preserve deployment timing, recipient eligibility, one per type, State Token representation and the existing bilingual timing discrepancy. No alternative Label with the same assignment function."
+    },
+    "semantic:label:attack": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "77febe70d5cfd4a264f9a0b81491bb9aad1a39bbe3a769663c27bf93522c6195",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. General attack classification with Ally and Neutral restrictions; the specific BS Attack, CC Attack and Comms comparisons cover distinct mechanics. No mutually exclusive alternative at this broad level."
+    },
+    "semantic:label:bs-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f8f464fd40c71e904881f804e0032f2838813b9f92f4d47884c6b49ba9d0ffbf",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with CC Attack as action classifications; distinguish the Label from the Skill and the BS Attribute."
+    },
+    "semantic:label:cc-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ff91b05ce1e28028c678799f12a7f2227473a201b02e684b988929ade3008f90",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with BS Attack and CC Special Skill; distinguish attack type from contact and MOD rules."
+    },
+    "semantic:label:cc-special-skill": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b7aa53160a0f9cc9e44a39735e2b446f12be232254657df3a17c771105ca2461",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with CC Attack; the contact requirement and MOD combination are not themselves a separate attack declaration."
+    },
+    "semantic:label:comms-attack": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "440105161ee472e70f7487377ced3b4d71f70d47f18f5d7d732dea020c8d656b",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Comms Equipment; preserve Reset instead of Dodge and absence of Partial Cover effects."
+    },
+    "semantic:label:comms-equipment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a782e1f511f68e44c83e65d1a2c2c93cd618b3fb77ef338ffbad8ca985401a6e",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Comms Attack and Hackable; distinguish vulnerability from attack resolution and target eligibility."
+    },
+    "semantic:label:faqs": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "1b2af8d49d46ab2237e15d6eef0b204120eb5921d3b407d899e6e59508eb4b42",
+      "reason": "Reviewed the curated FAQs label definition; this is a reference classification, not a gameplay effect. It is not enumerated as a gameplay Label on N5.3 English file page 174. No standalone comparison."
+    },
+    "semantic:label:hackable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "48caacb0d50c59c93c932f4470a1e7518fef376fbd91d4c20ae5c5f1ab987156",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Comms Equipment; retain the Characteristic/Label distinction and program-specific target requirements."
+    },
+    "semantic:label:hostile": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "8fe5dc9ffe9e31ac9a83d08c1980c97e60f734104ef243ae7d7f7ce9bb6844c3",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. The same classification meaning is already compared through the Hostile alignment term. Preserve scoped identities without duplicating its Enemy and Neutral comparisons."
+    },
+    "semantic:label:marker": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "bc80623218f52f253e11f250f70641edeb9e23d5141d8340f594a3ab584b03dd",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Indicates permission for Marker representation; the Marker game-element term owns the existing comparison with Model and Token. No duplicate standalone comparison."
+    },
+    "semantic:label:movement": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d1f72ae0c0e1727fdb7badd2d0d4087b7fd558a353ca35a13bb289b510f99eb3",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. General classification of movement actions; concrete movement Skill comparisons already address the useful alternatives. No implication that every action has exactly one Label."
+    },
+    "semantic:label:negative-feedback": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "357abf3b22d57b50d9d09bc3ae6b2e8017206c25710bb79e611c90fcf02a6e8c",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Activation overrides other active NFB effects on the same Trooper. This specific exclusivity rule is not an alternative to Supportware; retain the separate effect-specific coexistence and cancellation rules."
+    },
+    "semantic:label:no-lof": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dd09a69f00eae923f41bac066c10f5aad6365822381317d9c24d9ae24044aac9",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with No Roll; no Line of Fire requirement does not imply automatic success or removal of other conditions."
+    },
+    "semantic:label:no-roll": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f42fd2d373ebdd2f895ac5bf83f13fb0f163aa976d5c89bd6bfc1d4686ef28cc",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with No LoF; fixed resolution without a Roll does not imply absence of targeting requirements."
+    },
+    "semantic:label:non-reloadable": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "6614aef78e6a4a089e6e919096f0997c5c307432bacc315c751492e592fe8084",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Preserve prohibition on recovering expended Disposable uses and canceling Unloaded. The same named weapon Trait already has reviewed comparisons; avoid duplication at the Label layer."
+    },
+    "semantic:label:null": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "4f4d53dfd86bf2e43964e53e8d4eb85dbc02fc4df1c0fb48962a0d4eee143766",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. State classification concerns Orders and Victory Points; preserve the listed Null States and their specific exceptions and effects. Concrete State comparisons already distinguish them; no duplicate classification pair."
+    },
+    "semantic:label:obligatory": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7620c6191952bde3d038ac166bdcdd8b66184a630f26ccb1229d0eb3661c8c64",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Optional; compulsory use remains subject to applicable requirements and timing."
+    },
+    "semantic:label:optional": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0770ca92f80444302b159ee2569550a60cd35f9e3eba0d12c8f7247f5a14da0",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Obligatory; ability to decline is not independent permission to declare."
+    },
+    "semantic:label:private-information": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "33b8821b54408b3f03ed88cf1d3a2d0216ee30141d10594c23ea281fcbe504d0",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Open Information using English file pages 7 and 174; distinguish the specific Label from the broader Private Information rules."
+    },
+    "semantic:label:states-phase": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "ab328076eb78b5e883be83e4b7f753ef2b64103eabfb658cf16ea73b42fded4b",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Timing restriction to the States Phase unless stated otherwise; no standalone alternative Label. Preserve explicit exceptions."
+    },
+    "semantic:label:superior-deployment": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "939177a8c9b8e77dafc6e7966a9be8cefb8bd9644f8add03398a72b0cb553978",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Compare with Airborne Deployment; retain distinct applicability of the actual Labels."
+    },
+    "semantic:label:supportware": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e62b89858b19b6262a5692adc459b307c1d0b8db679b866f4d5d1f8d80cedd3d",
+      "reason": "Reviewed N5.3 English file page 174 and curated Label definition. Identify supporting and interfering Hacking Programs; their individual comparisons and Supportware rules govern effects, duration and cancellation. No duplicate standalone alternative Label."
+    },
+    "semantic:term:cheerleader": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "3b34445b50c67c91e93ac347be8b3ed532adf62c7382041ef19a7b65e17f2238",
+      "reason": "Existing curated secondary-source definition distinguishes an Order-contributing tactical role, not an official Skill or Classification. No independent mechanical alternative; the community source was not freshly rechecked."
+    },
+    "semantic:term:fto": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e3a69a0bc23c9d9e84b4b38be42a8f5a01175b83020cf62c5a4130f565a40c32",
+      "reason": "English file page 133 and existing reviewed Wiki citation distinguish profile-option naming and chart eligibility from independent Skills. Preserve specific FTO suffix restrictions; no standalone alternative."
+    },
+    "semantic:term:null-state": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "2fe03046623831d08c3737a9ea350115c608b9c9585f209cd93393381cc26a8c",
+      "reason": "English file page 174 defines the Null classification and enumerates its members. Existing State comparisons distinguish individual consequences; do not equate all Null States with complete inability to act."
+    },
+    "semantic:term:open-information": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "09045273a56892fd23cd5fcec71095fc459a1516940e6510b462ce58b22b03e2",
+      "reason": "English file pages 7 and 174; compare with the specific Private Information Label while preserving the general default disclosure rule."
+    },
+    "semantic:term:rambo": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "88a0116341d4c0d6ba91e988bfe5a817c5d1a75d2ab0a52ab75882a9fe4c816f",
+      "reason": "Existing curated secondary-source definition describes concentrating Orders on a Trooper, not an official rule. No independent mechanical comparison; the community source was not freshly rechecked."
+    },
+    "semantic:term:wysiwyg": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "56811f569b59d883d4d6553f481834b1440bf6253715e28fdc65c9642f4d2a81",
+      "reason": "Existing curated secondary-source definition describes miniature representation; it does not establish event proxy legality. No independent mechanical comparison; the community source was not freshly rechecked."
+    },
     "semantic:term:ally": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "743c42dd2392905fa9552ba427488e7ad2fea1d9e89e407c1e8f9e3f9ab71f04",
@@ -7435,6 +7641,135 @@
             173
           ],
           "section": "Terminology — Deployable Equipment and Deployable Weapon"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:airborne-deployment|semantic:label:superior-deployment": {
+      "status": "accepted",
+      "fingerprint": "f7926ab72902bb59d601e0b9e39e03ba84dd84bb6037ee7f26516038eb4c42c6",
+      "reason": "Distinguish two deployment-related classifications rather than inferring membership from deployment geometry.",
+      "description": "Airborne Deployment groups Skills associated with Airborne Infantry, while Superior Deployment groups Skills allowing deployment outside the Deployment Zone. A rule referring to either classification applies to Skills carrying that particular Label. Check the actual Skill's Labels and deployment conditions rather than assuming either classification from its name.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — Airborne Deployment and Superior Deployment"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:bs-attack|semantic:label:cc-attack": {
+      "status": "accepted",
+      "fingerprint": "59840537b6399d656fb4cddb90c4d22c2c446e4ffc19276e4e517cb7b16d7083",
+      "reason": "Distinguish the categories of an action, not the numerical attack Attributes.",
+      "description": "The BS Attack Label identifies a use of a Skill or piece of Equipment as a form of BS Attack, while the CC Attack Label identifies it as a form of CC Attack. Consult the corresponding Attack rules and the particular Skill's conditions and exceptions; neither Label alone specifies the Roll, weapon profile or eligible target.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — BS Attack and CC Attack"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:cc-attack|semantic:label:cc-special-skill": {
+      "status": "accepted",
+      "fingerprint": "302dbde106331431df1278d690a0057196994f8fe3078637606ccfd48aea96d7",
+      "reason": "Distinguish an attack category from a special-skill contact and MOD contract.",
+      "description": "CC Attack identifies a form of close-combat attack. CC Special Skill instead identifies a Skill used in Silhouette contact with the target, whose MODs can combine with other CC Special Skills and normally apply in both turns. A CC Special Skill is not necessarily a separate attack declaration; follow its individual rule.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — CC Attack and CC Special Skill"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:comms-attack|semantic:label:comms-equipment": {
+      "status": "accepted",
+      "fingerprint": "b317696970125995621278687888445b2e7704975b0e3821adf982cfef2bd449",
+      "reason": "Distinguish an attack's resolution properties from equipment vulnerability.",
+      "description": "A Comms Attack is resisted using Reset rather than Dodge and is unaffected by Partial Cover. Comms Equipment is Equipment susceptible to certain Hacking Programs and Ammunition. One Label describes an attack, the other describes vulnerability; possessing Comms Equipment does not itself grant a Comms Attack.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — Comms Attack and Comms Equipment"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:comms-equipment|semantic:label:hackable": {
+      "status": "accepted",
+      "fingerprint": "602a786e451b8c34b5d9381fccdc8ace4759a8f39dae17f591b0488413de9a7f",
+      "reason": "Distinguish equipment vulnerability from program-specific targeting eligibility.",
+      "description": "Comms Equipment is vulnerable to certain Hacking Programs and Ammunition. Hackable identifies Troopers, Peripherals, Weapons or Equipment that may be targeted by certain allied or enemy Hacking Programs. Neither establishes eligibility for every Program; consult the particular effect rather than treating the two Labels as interchangeable.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — Comms Equipment and Hackable"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:no-lof|semantic:label:no-roll": {
+      "status": "accepted",
+      "fingerprint": "ae6b67bd73ee559e416529cdb1c501273d904e5c1485227d8504d4d18fbf30c7",
+      "reason": "Distinguish a targeting requirement from an automatic resolution property.",
+      "description": "No LoF removes a Skill's requirement for Line of Fire to its target. No Roll means the specified Weapon, Skill or Equipment works without a Roll; any result it supplies is fixed as specified. Neither Label implies the other, and all remaining applicable requirements still apply.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — No LoF and No Roll"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:obligatory|semantic:label:optional": {
+      "status": "accepted",
+      "fingerprint": "3c3da029f39a468749d01ddc49a242f21e7fe5f5536872dc37e0c80a5d1eaa31",
+      "reason": "Distinguish mandatory use from player choice when the rule applies.",
+      "description": "An Obligatory Special Skill or piece of Equipment cannot be waived, while an Optional one may be declined. Both remain governed by their individual requirements and timing. Neither Label alone establishes when a Skill can be declared or whether it requires a Roll.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            174
+          ],
+          "section": "Labels — Obligatory and Optional"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "semantic:label:private-information|semantic:term:open-information": {
+      "status": "accepted",
+      "fingerprint": "837e02bf52ce05e85ec6b3b90d2ccbaf837dbb7fcc77f80a814c0f68ce443f2b",
+      "reason": "Distinguish the general default disclosure rule from the specific Label on Skills or Equipment.",
+      "description": "Open Information is Army List information not explicitly designated Private and must be disclosed during deployment and on request during play. The Private Information Label specifically protects whether a Trooper possesses the labeled Skill or Equipment until use or game end. Other Private Information, such as Cost and SWC, is defined separately; the Label does not exhaust the general category.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            7,
+            174
+          ],
+          "section": "Open and Private Information; Labels — Private Information"
         }
       ],
       "reviewedOn": "2026-12-01"
