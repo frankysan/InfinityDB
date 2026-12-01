@@ -4,6 +4,34 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:409e18fd97155daa256db4f566a554610e66030ad95ed4c5dedc0a84148483d4",
+        "search:a6b943b8df26789f8952d402ea1054da7338534f89fa723677c645d0fe5ea290"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:3e3f987d1734fa7be23ff8b1699f11fce8d1a65bcf84e8d05d03179738554db5",
+        "search:e17b61e5e6b7fe9be704acb048f5149dc3712a542c9b0ffdb2c9ec575620544d"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:2c7fd093fba0f68a515ff0a7fe43825a9f0dea605cc4209de36be4041e0c95d1",
+        "search:bf81d06547ed6b6412a824f1b7c22796756aac4a483256f2ffe43590e0a2ee0d"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:2d3a0cd1b4007db20fbcd8b7a2359fe85fe33a0500d5950883989dee7aac17a0",
+        "search:f39d7c86377c80635959908517458aa61a6c38a3b5682e8358bd2d826fdc166f"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:457462501ecd5730af27c4d68198bdcc02229d34c3490b01cae493661545620b",
         "search:77a5b60631ce5979cf6abb75525142c4be8f70a5e9d331d45855a8c4ea65c2ca"
       ]
@@ -4980,6 +5008,56 @@
     }
   },
   "itemReviews": {
+    "search:2b6ded638299a656ed607374fff4a0f7a0a9516fc70f2c7a55a2ad61be320ac5": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "51aed3dc68de3e93adb9fa809b038b456f4b38f3b15e5ad5de2f4cdcc11db26f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 499: own limits all zero; Sekban reinforcement group lists Duo/Haris/Core with minimum one Sekban, Azra'il reinforcement Duo requires minimum one Azra'il; separate reinforcement Wildcards. Preserve parent limits separately. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
+    "search:2c7fd093fba0f68a515ff0a7fe43825a9f0dea605cc4209de36be4041e0c95d1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eeee15c5aa2b198b38ad47dd79cc4bca337e24c427a4fc155c144e903df43665",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 402: one Core, one Haris, unlimited Duo. Ghulam minimum one; Bahram Govad/Muyib/Lasiq/Bokhtar FTO required alternatives; Shakush minimum one; separate Wildcards. Compare main Haqqislam."
+    },
+    "search:2d3a0cd1b4007db20fbcd8b7a2359fe85fe33a0500d5950883989dee7aac17a0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fddc45f80005415807f4de4e31449c926eefb2aaabbdabf1b620d7d533230ea5",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 403: one Core, two Haris, unlimited Duo. Ghulam minimum one; mixed Odalisque/Sekban/Djanbazan/Azra'il alternatives; armored Shakush/Triphammer/Iguana/Scarface/Cordelia alternatives; Bekcileri Janissary/Kaplan alternatives, Druze minimum one and separate Wildcards. Compare Ramah."
+    },
+    "search:369b9ec964e3cba564a62ed7c8d946173f01c73248c784ef2cfe8c480e7ba058": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "a15a68b329d087b0f5bcf1ee136608f124ea3793d2d9b162053638852a54cccb",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 499: 13 standard reinforcement source occurrences, no optional mercenary occurrences. All four ordinary Haqqislam lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:3e3f987d1734fa7be23ff8b1699f11fce8d1a65bcf84e8d05d03179738554db5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "515539b9a5c9f904a142d97aba3c59d8bbcc427206030e55818903c0d71438f4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 404: 39 standard and 45 optional mercenary source occurrences. Compare Qapu Khalqi; distinguish Khawarij, Mukhtar, Namurr, Hortlak and Maghariba availability."
+    },
+    "search:409e18fd97155daa256db4f566a554610e66030ad95ed4c5dedc0a84148483d4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "17f6c16fe4602173b76b31c92098cee1bec6a4e46c5f64cb850a361be969466f",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 401: 59 standard and 46 optional mercenary source occurrences. Compare Hassassin Bahram; not a union of sectorial rosters."
+    },
+    "search:a6b943b8df26789f8952d402ea1054da7338534f89fa723677c645d0fe5ea290": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9358f500a70dc62363ca1ef4d13bb035738b11c39aa51efc1cf65f5d391bd833",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 402: 35 standard and 47 optional mercenary source occurrences. Compare main Haqqislam, preserving distinct Hassassin roster choices."
+    },
+    "search:bf81d06547ed6b6412a824f1b7c22796756aac4a483256f2ffe43590e0a2ee0d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d85b559513f372c31dc4ddcc9a270b80dbbc5f9c51ea397afdd424ce97ef86f5",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 401: no Core, one Haris, two Duos; Duo and Duo/Haris groups, separate Shadowcrow FTO Wildcard. Compare Hassassin Bahram."
+    },
+    "search:e17b61e5e6b7fe9be704acb048f5149dc3712a542c9b0ffdb2c9ec575620544d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8f26992432299310b3492b7bf9a54207e6705cedd964de1b6c4493733f6742ae",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 403: 40 standard and 44 optional mercenary source occurrences. Compare Ramah; preserve standard access to mercenary and naval roster choices."
+    },
+    "search:f39d7c86377c80635959908517458aa61a6c38a3b5682e8358bd2d826fdc166f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43885f1def2718a10bbbc0a08bef06c8dcfadf2ccce67de53d1b638981f1e767",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 404: one Core, one Haris, unlimited Duo. Mixed Ghulam/Naffatun/Zhayedan/Khawarij alternatives; Mukhtar and Janissary minima; Mudrae Maghariba/Rafiq FTO alternatives; separate Wildcards. Compare Qapu Khalqi."
+    },
     "search:30bfe29f349be1e5d193188d3cdfd6ec49f0192bf3a1063c1a3f386a59b3ab48": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "562b5730bb74ae7ceb1e58ae3263b7554f2ea97327cfcb34c2fe102104423aeb",
@@ -9227,6 +9305,184 @@
     }
   },
   "pairReviews": {
+    "search:409e18fd97155daa256db4f566a554610e66030ad95ed4c5dedc0a84148483d4|search:a6b943b8df26789f8952d402ea1054da7338534f89fa723677c645d0fe5ea290": {
+      "status": "accepted",
+      "fingerprint": "1935313159a976fa6ff78b8d8120476c6914495a571821a5476ed05a04745bd3",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Haqqislam and Hassassin Bahram share Fiday, Muyibs, Barids, Asawira and Shakush. The main Army also includes Maghariba Guard, Janissaries, Mukhtars and Sekban, while Bahram includes Govads, Áyyār, Shujae and Hussein Al-Djabel, absent from the main list. Bahram is not simply a restricted subset of Haqqislam: standard roster availability and Fireteam eligibility differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/10",
+            "/units/16",
+            "/units/17",
+            "/units/20",
+            "/units/24",
+            "/units/25",
+            "/units/39",
+            "/units/57",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/6",
+            "/units/8",
+            "/units/9",
+            "/units/12",
+            "/units/19",
+            "/units/20",
+            "/units/23",
+            "/units/33",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:3e3f987d1734fa7be23ff8b1699f11fce8d1a65bcf84e8d05d03179738554db5|search:e17b61e5e6b7fe9be704acb048f5149dc3712a542c9b0ffdb2c9ec575620544d": {
+      "status": "accepted",
+      "fingerprint": "3ce16cc2066da14521f3929fb639ddaf1e93623bbdde71329ef5f22e1c62581e",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Qapu Khalqi includes Hafza, Odalisques, Sekban, Djanbazan and standard roster access to Iguana, Scarface and Triphammers. Ramah instead includes Khawarijs, Mukhtars, Namurr, Hortlak Janissaries and Maghariba Guard. Both include Ghulam, Janissaries and Shakush, but their surrounding standard roster and army-local Fireteam options differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units",
+            "/units/2",
+            "/units/7",
+            "/units/12",
+            "/units/15",
+            "/units/18",
+            "/units/21",
+            "/units/22",
+            "/units/28",
+            "/units/35",
+            "/units/37",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units",
+            "/units/6",
+            "/units/7",
+            "/units/11",
+            "/units/13",
+            "/units/21",
+            "/units/32",
+            "/units/33",
+            "/units/34",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:2c7fd093fba0f68a515ff0a7fe43825a9f0dea605cc4209de36be4041e0c95d1|search:bf81d06547ed6b6412a824f1b7c22796756aac4a483256f2ffe43590e0a2ee0d": {
+      "status": "accepted",
+      "fingerprint": "bc5f8ba3e80278538c6e7aaafe4d90bd5aeaaa753ba70393cc6f83168747e2e4",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Haqqislam allows two Duos, one Haris and no Core; Hassassin Bahram allows unlimited Duos, one Haris and one Core. The Bahram Ghulam group requires at least one Ghulam, its mixed Hassassin group requires a Govad, Muyib, Lasiq or Bokhtar FTO, and its Shakush Duo requires a Shakush. The main Army's mixed groups and Shadowcrow FTO Wildcard differ from Bahram's composition and Wildcard pool.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:2d3a0cd1b4007db20fbcd8b7a2359fe85fe33a0500d5950883989dee7aac17a0|search:f39d7c86377c80635959908517458aa61a6c38a3b5682e8358bd2d826fdc166f": {
+      "status": "accepted",
+      "fingerprint": "67475cd56c85026acc94387204451882ca364343af202d05830f75988c85e750",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both charts allow one Core and unlimited Duos; Qapu Khalqi allows two Haris, Ramah one. Qapu Khalqi's Ghulam group requires a Ghulam and its mixed group requires an Odalisque, Sekban, Djanbazan or Azra'il. Ramah's mixed group requires a Ghulam, Naffatûn, Zhayedan or Khawarij. Qapu Khalqi's Zırhlı Duo requires at least one of Shakush, Triphammer, Iguana, Scarface or Cordelia Turner; Ramah's Mudrae Duo requires a Maghariba or Rafiq FTO. Apply each chart's separate membership limits and Wildcards.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/5"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:457462501ecd5730af27c4d68198bdcc02229d34c3490b01cae493661545620b|search:77a5b60631ce5979cf6abb75525142c4be8f70a5e9d331d45855a8c4ea65c2ca": {
       "status": "accepted",
       "fingerprint": "8dd6558f9cd36ac2b86e505435087421f155b3f0fe5a613f85f7924a9a3556e8",

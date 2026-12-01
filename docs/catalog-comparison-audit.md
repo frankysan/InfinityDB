@@ -3231,6 +3231,38 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Haqqislam Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 99 — Haqqislam Armies and Fireteam charts
+
+Reviewed all five Army and five chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Haqqislam 59/46, Hassassin Bahram
+35/47, Qapu Khalqi 40/44, Ramah Taskforce 39/45, Melek Reaction
+Group 13/0.
+
+Accepted roster and chart comparisons for Haqqislam/Hassassin
+Bahram and Qapu Khalqi/Ramah Taskforce. Main Haqqislam allows
+two Duos, one Haris and no Core. All three sectorials allow one
+Core and unlimited Duos; Qapu Khalqi allows two Haris, Bahram
+and Ramah one each. Distinguish standard mercenary access from
+optional mercenary occurrences and preserve required-member
+alternatives, FTO qualifiers and chart-specific Wildcards.
+Qapu Khalqi's armored Duo requires a Shakush, Triphammer, Iguana,
+Scarface or Cordelia Turner; Ramah's requires a Maghariba or
+Rafiq FTO.
+
+Melek Reaction Group (499) is the common reinforcement pool for
+all four ordinary lists. Its own chart limits are zero, with Sekban
+and Azra'il reinforcement groups and separate Wildcards. Preserve
+parent limits separately. Both reinforcement identities were
+reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-99-final.json`.
+416 accepted and twelve rejected pairs; 329 applicable endpoints.
+859/1,699 items reviewed, including 28/59 Armies and 25/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: Nomads Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
