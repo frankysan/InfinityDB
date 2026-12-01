@@ -1791,6 +1791,39 @@ Next, review the fifteen pending supporting identities, then implement
 explicit validated applicability/coverage before broad catalog and
 expansion review. Semantic completion does not imply catalog coverage.
 
+### Systematic checkpoint 53 — Core scenarios and supporting layer completion
+
+Reviewed four supporting core-scenario definitions and eleven scoped
+rules or Skills against N5.3 English file pages 149–156 and existing
+curated source reconciliations. Accepted three scoped comparisons:
+
+- Hack Consoles / Pick Up Supply Boxes: contact-based Specialist
+  actions, with a Normal WIP Roll versus roll-free acquisition.
+- Carrying Supply Boxes / Controlling Supply Boxes: physical possession
+  versus additional game-end scoring requirements.
+- Dominate Quadrants / Controlling Supply Boxes: round-end eligible
+  Victory Point superiority versus game-end qualifying possession.
+
+The two scoped Killing definitions are identical; preserve their
+individual mission scopes without duplicating a comparison. Console
+and Supply Box placement rules, Designated Landing Area and Reinforced
+Tactical Link received no standalone comparisons. The four supporting
+scenario definitions also received no standalone comparisons: reserve
+whole-mission comparisons for their distinct versioned scenario
+inventory entries. The English 350-point Annihilation survival-band
+discrepancy and existing Spanish-derived curated bands remain unchanged.
+
+Report: `local/research/catalog-comparisons/systematic-53-final.json`
+(summary lines 53926–53958): 295 candidates, 283 accepted, twelve
+rejected; all 453 semantic and 37 supporting entries reviewed. Overall,
+490 of 1,699 entries reviewed; 1,209 pending. No missing endpoints,
+stale decisions or orphan reviews. All four publication database
+hashes are unchanged.
+
+Next, implement explicit validated comparison applicability/coverage
+before catalog and expansion review. Scoped comparisons remain bound
+to their source missions; the versioned scenario layer is still pending.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

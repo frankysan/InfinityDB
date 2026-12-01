@@ -2044,9 +2044,105 @@
         "semantic:fireteam-term:linkable",
         "semantic:fireteam-term:pure-fireteam"
       ]
+    },
+    {
+      "facet": "scenario-objective-interaction",
+      "endpoints": [
+        "scoped:scenario:domination:skill:hack-consoles",
+        "scoped:scenario:supplies:skill:pick-up-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-possession",
+      "endpoints": [
+        "scoped:scenario:supplies:rule:scenario:carrying-supply-boxes",
+        "scoped:scenario:supplies:rule:scenario:controlling-supply-boxes"
+      ]
+    },
+    {
+      "facet": "scenario-objective-control",
+      "endpoints": [
+        "scoped:scenario:domination:rule:scenario:dominate-quadrants",
+        "scoped:scenario:supplies:rule:scenario:controlling-supply-boxes"
+      ]
     }
   ],
   "itemReviews": {
+    "scoped:scenario:annihilation:rule:scenario:killing": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7ab67ba729ccafcd7df2c3e161ac628ed208e9c8498a8d17fe1a5998d56683b1",
+      "reason": "Reviewed N5.3 English file pages 150 and 155. Identical Killing definition in core Annihilation and Firefight; a Dead Trooper, a Trooper Null at game end, or one never deployed counts as killed. This is a scoring definition, not an alternative to Dead or other Null States. Retain the two scenario scopes without duplicating the rule as a comparison."
+    },
+    "scoped:scenario:domination:rule:scenario:consoles": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c138ea45d3d5d628b5363cd5d4cabe12a536567536eb849ae2af746b12bc574e",
+      "reason": "Reviewed N5.3 English file page 151. Defines placement and physical representation of the four Consoles; the actual objective action is compared at Hack Consoles. No additional pair for the object placement rule."
+    },
+    "scoped:scenario:domination:rule:scenario:dominate-quadrants": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cabe5847940773627a2c591642259ec7ff671a9b12cf4bb3ace5f0aa487abcab",
+      "reason": "Reviewed N5.3 English file page 151. Compare Controlling Supply Boxes: relative eligible Victory Points at each round end versus qualifying physical possession at game end. Preserve majority-base geometry, non-Trooper exclusions, and Shasvastii exception."
+    },
+    "scoped:scenario:domination:skill:hack-consoles": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fafee0f73a6e7ffe0a3c8438a6f0233e878fe0e5634dc8c476384b3938cc5e0a",
+      "reason": "Reviewed N5.3 English file pages 151–154. Compare Pick Up Supply Boxes: contact-based Specialist action with a WIP Roll and recapture versus roll-free acquisition of a movable objective. Preserve the Hacker +3 MOD, retries and last successful player's credit. Prior rejection of the Activate Disco Ball comparison remains unchanged."
+    },
+    "scoped:scenario:firefight:rule:scenario:designated-landing-area": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "30bb068a7c6f069959bd34f207af246654229d4d94e613f3d8864677c78e457d",
+      "reason": "Reviewed N5.3 English file page 155. Mission-specific modifier to Combat Jump and AD deployment restrictions, not a separate deployment method. Preserve cumulative +3 PH MOD and enemy Deployment Zone permission; canonical airborne comparisons already distinguish the methods."
+    },
+    "scoped:scenario:firefight:rule:scenario:killing": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "7ab67ba729ccafcd7df2c3e161ac628ed208e9c8498a8d17fe1a5998d56683b1",
+      "reason": "Reviewed N5.3 English file pages 150 and 155. Same scoring definition as core Annihilation, including Troopers never deployed and those Null at game end. Scope is separate but no mechanical distinction warrants a pair."
+    },
+    "scoped:scenario:firefight:rule:scenario:reinforced-tactical-link": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "54083904a431d55468f74ee0e28ed14cec4bb9dd9e5478b48e1af73c75f45183",
+      "reason": "Reviewed N5.3 English file page 155. Mission-specific command continuity override, not an independent Lieutenant Skill. Preserve Open Information, on-table first-round and replacement requirements, Tactical Phase timing and free appointment. Canonical command comparisons do not imply this mission override elsewhere."
+    },
+    "scoped:scenario:supplies:rule:scenario:carrying-supply-boxes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "09c633c8e7ff29cc0e84258906bdf15c1499c03711a48e484abbad027fba620b",
+      "reason": "Reviewed N5.3 English file page 153. Compare Controlling Supply Boxes: possession is distinct from game-end scoring eligibility. Preserve one box per Specialist, Model-only carrying and Token persistence after the carrier becomes Null."
+    },
+    "scoped:scenario:supplies:rule:scenario:controlling-supply-boxes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d35096d1fa665df69f72a779dab30352e3228c1f6444fa075cb4dad7cb8e7385",
+      "reason": "Reviewed N5.3 English file pages 151 and 153. Compare Carrying Supply Boxes and Dominate Quadrants: additional scoring conditions on possession versus area-based point superiority. Preserve non-Null Model carrier, enemy Silhouette contact exclusion and game-end timing."
+    },
+    "scoped:scenario:supplies:rule:scenario:supply-boxes": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5cec4059d00c05f485a352fcc27e7bf30e41e550580ddd917519a8265f9110b4",
+      "reason": "Reviewed N5.3 English file pages 153–154 and curated geometry. Placement and representation of three objectives, plus deployment-contact restriction; acquisition, possession and scoring have separate scoped comparisons. No additional object-placement comparison."
+    },
+    "scoped:scenario:supplies:skill:pick-up-supply-boxes": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bc6f811f1d70937eb0f79477a97531ffc90d30ef411233bd32a14f8f8d70a97a",
+      "reason": "Reviewed N5.3 English file pages 151–154. Compare Hack Consoles: a Specialist contact action that transfers a movable objective without a Roll rather than claiming a fixed Console by WIP. Preserve eligible uncarried Token, Null carrier or allied Normal carrier and common box restrictions."
+    },
+    "semantic:scenario:annihilation": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "86087b3b85367afba132b681967031df3e158431d2660ec5003c844556e48b4c",
+      "reason": "Reviewed N5.3 English file pages 149–150 and existing curated 350-point survival-band reconciliation. Supporting definition for the core scenario; whole-mission comparisons belong to the separate scenario:n5-core@5.3:annihilation publication identity. Preserve the English scoring discrepancy and Spanish-derived curated bands."
+    },
+    "semantic:scenario:domination": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "3f43bd5e6b9f7b4755d371265d8420420088a2345e32038905bc00ae2ff84809",
+      "reason": "Reviewed N5.3 English file pages 151–152. Supporting definition for round-end quadrant scoring and game-end hacked Consoles. Whole-mission comparisons belong to scenario:n5-core@5.3:domination; scoped objective mechanics reviewed separately. Preserve the distinction between the core scenario and ITS missions."
+    },
+    "semantic:scenario:firefight": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "07846461aa6a5b8f70c09567acbe8a604e4543c03f888d36e72944b5e3e2ddbb",
+      "reason": "Reviewed N5.3 English file pages 155–156. Supporting definition for relative Specialist, Lieutenant and Army Point objectives, with scenario-specific command and deployment overrides. Whole-mission comparisons belong to scenario:n5-core@5.3:firefight rather than duplicate supporting pairs."
+    },
+    "semantic:scenario:supplies": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "920457c5bb1c4d2736024deb6cefb46eab9b43d279d1b9d3f4dc00d08e085e49",
+      "reason": "Reviewed N5.3 English file pages 153–154. Supporting definition for core game-end Supply Box control and majority/all-box scoring. Whole-mission comparisons belong to scenario:n5-core@5.3:supplies; scoped pickup, possession and control rules have separate reviews. Do not equate this with similarly named seasonal missions."
+    },
     "semantic:rule:profile-help:attributes": {
       "status": "reviewed-no-comparison",
       "fingerprint": "23d1f1fa19e3355855c0745637a621d531c57a04bd5731d48dc1280a6679c05d",
@@ -10168,6 +10264,56 @@
             135
           ],
           "section": "Fireteams: Basic Rules; Fireteams Chart; Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "scoped:scenario:domination:rule:scenario:dominate-quadrants|scoped:scenario:supplies:rule:scenario:controlling-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "9e01b9a518daf09e2f4be5ff9605c92ebff81a103ca370f2d3991444a530e739",
+      "reason": "Distinguish area superiority from possession of movable objectives, including scoring timing and eligible representations.",
+      "description": "In core Domination, quadrant dominance compares eligible Trooper Victory Points in an area at each round end, counting Models and Markers with more than half their base inside and applying the Shasvastii exception. In core Supplies, control is assessed at game end for each box carried by a non-Null Model not touching an enemy Model. Having more points nearby does not control a Supply Box.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            151,
+            153
+          ],
+          "section": "Domination — Dominate Quadrants; Supplies — Controlling the Supply Boxes"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "scoped:scenario:domination:skill:hack-consoles|scoped:scenario:supplies:skill:pick-up-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "0329d295c6ff680bfb92ac890e790d7476b2ca2e61d69241ea2cd3627d2c382b",
+      "reason": "Compare two core-scenario contact-based Specialist objective actions, not general Hacking Programs.",
+      "description": "Both are scenario-specific Short Skills for Specialist Troops. In core Domination, hacking a stationary Console requires a successful Normal WIP Roll (Hackers gain +3), and only the last player to hack it receives credit. In core Supplies, picking up a box from an eligible Token or carrier requires no Roll; it transfers a movable objective subject to carrying restrictions. Neither grants the other mission's Skill.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            151,
+            153
+          ],
+          "section": "Domination — Hack Consoles; Supplies — Pick Up Supply Boxes"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "scoped:scenario:supplies:rule:scenario:carrying-supply-boxes|scoped:scenario:supplies:rule:scenario:controlling-supply-boxes": {
+      "status": "accepted",
+      "fingerprint": "6231c0d1d40482e7a1b0c7fe7a394f0a0360e77d1fb55954efaacfd3a874f792",
+      "reason": "Distinguish physical possession from the additional conditions for scoring in core Supplies.",
+      "description": "A Specialist Model can carry at most one Supply Box, and the Token remains on the table even if its carrier becomes Null. To control that box for scoring at game end, the carrying Model must not be Null or in Silhouette contact with an enemy Model. Possession alone therefore does not guarantee control; Markers cannot carry or control boxes.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            153
+          ],
+          "section": "Supplies — Common Rules of Supply Boxes; Controlling the Supply Boxes"
         }
       ],
       "reviewedOn": "2026-12-01"
