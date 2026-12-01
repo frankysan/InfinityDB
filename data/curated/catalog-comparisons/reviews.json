@@ -4,6 +4,48 @@
     {
       "facet": "army-roster-scope",
       "endpoints": [
+        "search:8244df3df8a2b33d77a883dc8c87cf2a46ee2599055df561179bf982a329928a",
+        "search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:28c1a994294ab9608de6028c483c5dc7c525182b2565d0b135d814e94c38068a",
+        "search:624bebff6219a6883c6e7e64c78682828836337887958a8be0fd84629b975778"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
+        "search:1d4f35ee53b4671f0fa7b7f46b02c58328e8ced7f85ed807dd73ab8175cd6d62",
+        "search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:a7ba1296ed4bc4e5e7f66d003bc39b01a08c547c4b9d0879bf428d3ed4fb5225",
+        "search:b81ceb203f5ca514343d2ba6960b15a58661e1f8d975b6298154f4e6427bdf41"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:40365d19902b4d394c9770f5b5792edb73a240096443e24808f9895a0a267203",
+        "search:646295a97123c4a05ece8c942efc168be207bce98b2e15d8487a7a9003fc7883"
+      ]
+    },
+    {
+      "facet": "fireteam-chart-composition",
+      "endpoints": [
+        "search:620d79f10265fbe5f49089a5737b4dd2559e262a80ea81c1e7ddcfc9c0c2578a",
+        "search:a7ba1296ed4bc4e5e7f66d003bc39b01a08c547c4b9d0879bf428d3ed4fb5225"
+      ]
+    },
+    {
+      "facet": "army-roster-scope",
+      "endpoints": [
         "search:804b881de1af5f3efce02d24bf2e68b9cf44598239f075c649bc54830524fbc5",
         "search:d88b71b023742c68c50d019514332da3f0af609ebb648665da62203fb6d01dfb"
       ]
@@ -5036,6 +5078,66 @@
     }
   },
   "itemReviews": {
+    "search:1d4f35ee53b4671f0fa7b7f46b02c58328e8ced7f85ed807dd73ab8175cd6d62": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "316f9f7f7d9bbfbafabf4042c03b549f037e52ac1327c65df3e9472d068f273b",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 605: 39 standard and 49 optional mercenary source occurrences. Compare main Combined Army; distinguish Team Achilles and Next Wave roster choices."
+    },
+    "search:28c1a994294ab9608de6028c483c5dc7c525182b2565d0b135d814e94c38068a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c4244b49cc34b9d2e397f5de6b8513190d9f092b5ef74e5bf9fda79d1e6bd734",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 603: 32 standard and 47 optional mercenary source occurrences. Compare Morat; distinguish Nox, Shrouded, Malignos, Speculo Killers and Sphinx."
+    },
+    "search:40365d19902b4d394c9770f5b5792edb73a240096443e24808f9895a0a267203": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4b04554d5551642c031858110eca335b0ec50ec52d51f45066148954dc6e755e",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 602: one Core, two Haris, unlimited Duo. Morat and Tarlok required alternatives; Tarlok Terrain (Jungle) note; Rodok/Krakot alternatives; Daturazi and Oznat FTO minima; armored Raicho/Bultrak/Sogarat alternatives. Compare Shasvastii."
+    },
+    "search:620d79f10265fbe5f49089a5737b4dd2559e262a80ea81c1e7ddcfc9c0c2578a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ecd6a8c03e00bd50f82553f517457980800d944d9c4dd42a1bcc6dafc137cd46",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 605: one Core, two Haris, unlimited Duo. Team Achilles exactly one Achilles and no Wildcards; distinguish Shadow alternatives, Research Pandora, Harbingers, Dragon Drakios FTO, Heavies and Control alternatives. Preserve FTO and FTO-2 restrictions. Compare main Combined Army."
+    },
+    "search:624bebff6219a6883c6e7e64c78682828836337887958a8be0fd84629b975778": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "840cf9c3cc1c0692d3f5eb16fb252f78b4697e9d37dc8bec14fd9b71dce36b6c",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 602: 37 standard and 49 optional mercenary source occurrences. Compare Shasvastii; distinguish Morat Vanguard, Suryats, Daturazi, Raicho and Bultrak."
+    },
+    "search:646295a97123c4a05ece8c942efc168be207bce98b2e15d8487a7a9003fc7883": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1dc546ea5f74aae20695cf3b4b244122c50cb10f450387fc63c6bbf1e0149b72",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 603: one Core, one Haris, unlimited Duo. Nox and Haiduk numeric minima; Shaveshii Shock Jayth Cutthroats FTO/Gwailo required alternatives; separate Wildcards. Compare Morat."
+    },
+    "search:8244df3df8a2b33d77a883dc8c87cf2a46ee2599055df561179bf982a329928a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a0f0daffffed275b1af2599040f4ac2aa2230ede042bd4b9b34367eccbf0bb06",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 604: 37 standard and 49 optional mercenary source occurrences. Compare main Combined Army; distinguish Xeodrons, Umbra Samaritans, Maakrep Trackers and Fraacta."
+    },
+    "search:a7ba1296ed4bc4e5e7f66d003bc39b01a08c547c4b9d0879bf428d3ed4fb5225": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6df656c330a96843cdd2be729375b4e211a464f551a2a4b641bcc18fc4b79d8d",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 601: no Core, one Haris, two Duos. Combined Unidron/Exrah and Morat Duo/Haris groups, Overdron Duo requires exactly one Overdron, separate Wildcards. Compare Onyx and Next Wave."
+    },
+    "search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e79da268d6c37b0981b9f3f71ba0d355e76eb00b643ed0387cab94a4bf49a5d4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 601: 55 standard and 47 optional mercenary source occurrences. Compare Onyx and Next Wave; not a union of sectorial rosters."
+    },
+    "search:b81ceb203f5ca514343d2ba6960b15a58661e1f8d975b6298154f4e6427bdf41": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "590a99396f1d0f74d5ac4a5d5129b00c01b97018cbd2914279f469a9efb759f4",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 604: one Core, two Haris, unlimited Duo. Distinct Unidron and Exrah groups, Onyx required alternatives, Rodok and Xeodron minima, Overdron Duo and separate Wildcards. Compare main Combined Army."
+    },
+    "search:bb2d8e99125a1f592759296fe102c3e07ca02c445f873b14e5679516a738b6c6": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "d41dad8f635dc810bd82af3e144a98126f8ba9eb904c9db9cdeb5f28baa35150",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Army 699: 12 standard reinforcement source occurrences, no optional mercenary occurrences. All five ordinary Combined Army lists reference this pool. No standalone ordinary roster comparison; cross-pool comparison separately scoped."
+    },
+    "search:e159929df15e7a56f5d83de5c160425e0df1e9e4d26665d9e1966a9c9d0ac4d6": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "fe0b71f5760f4e925062eda2bb1035f45828afed62ab8fbeaa924b30ae346aba",
+      "reason": "Verified exact 2026-11-25 Army source and canonical identity. Chart 699: own limits all zero; distinct reinforcement groups and Wildcards. Preserve parent limits separately, without inferring combined eligibility. No ordinary-chart comparison; cross-pool comparison separately scoped."
+    },
     "search:12d1f2e094048a2854ed8b8990439763c6049b3d1a6b50089036f1bfb680d540": {
       "status": "reviewed-no-comparison",
       "fingerprint": "d916e7a9457eb0d32430125fba34c3f46a83f9569a81c5f904798a9075b6902a",
@@ -9383,6 +9485,291 @@
     }
   },
   "pairReviews": {
+    "search:8244df3df8a2b33d77a883dc8c87cf2a46ee2599055df561179bf982a329928a|search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9": {
+      "status": "accepted",
+      "fingerprint": "38d31752db0d50780e9d7b2b0104b39f6e37e8d38fb2a5cf7a10882f98ac8af4",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Combined Army and Onyx share Unidrons, Nexus Operatives, Exrah Base, Void and Vector Operators, Overdrons and Nourkias. The main Army also includes Avatar, Charontids, Anathematics and Speculo Killers; Onyx includes Xeodrons, Umbra Samaritans, Maakrep Trackers and Fraacta, absent from the main standard roster. Onyx is not merely a restricted subset of Combined Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/4",
+            "/units/5",
+            "/units/12",
+            "/units/22",
+            "/units/26",
+            "/units/39",
+            "/units/40",
+            "/units/41",
+            "/units/46",
+            "/units/50",
+            "/units/54",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units",
+            "/units/0",
+            "/units/1",
+            "/units/5",
+            "/units/18",
+            "/units/22",
+            "/units/24",
+            "/units/26",
+            "/units/27",
+            "/units/30",
+            "/units/32",
+            "/units/34",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:28c1a994294ab9608de6028c483c5dc7c525182b2565d0b135d814e94c38068a|search:624bebff6219a6883c6e7e64c78682828836337887958a8be0fd84629b975778": {
+      "status": "accepted",
+      "fingerprint": "8850569e9d6a81daf5abeeb8ad94e62d87281e6a8ab8ff4abfb4e1a8f6037150",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Morat Aggression Forces includes Morat Vanguard, Suryats, Daturazi, Raicho and Bultrak; Shasvastii Expeditionary Force includes Nox, Shrouded, Malignos, Speculo Killers and Sphinx. Both have shared support choices such as Med-Tech Obsidon Medchanoids, Slave Drones and Q-Drones. Their standard roster choices and Army-local Fireteam eligibility differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units",
+            "/units/7",
+            "/units/8",
+            "/units/10",
+            "/units/23",
+            "/units/24",
+            "/units/25",
+            "/units/30",
+            "/units/35",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units",
+            "/units/1",
+            "/units/2",
+            "/units/3",
+            "/units/10",
+            "/units/13",
+            "/units/14",
+            "/units/26",
+            "/units/31",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:1d4f35ee53b4671f0fa7b7f46b02c58328e8ced7f85ed807dd73ab8175cd6d62|search:b2908e83929968028c5b4cc27e55401a2faed5483b06661b8ab9ab83c4ddeed9": {
+      "status": "accepted",
+      "fingerprint": "bb3e69f04b72df00143772c4b523794664bd3a1fad6db77e2920863aee284e11",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Combined Army and Next Wave share Achilles, Ko Dali, Unidrons, Nexus Operatives and both Sartroid units. The main Army includes Avatar, Charontids and Anathematics, whereas Next Wave adds Team Achilles members Patroclus, Pandora, Teucer and Drakios, plus Harbingers and Raindancers. Shared Unit identities do not imply identical Army-local profiles or Fireteam eligibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units",
+            "/units/5",
+            "/units/12",
+            "/units/13",
+            "/units/15",
+            "/units/26",
+            "/units/33",
+            "/units/41",
+            "/units/43",
+            "/units/54",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units",
+            "/units/2",
+            "/units/3",
+            "/units/4",
+            "/units/8",
+            "/units/9",
+            "/units/10",
+            "/units/17",
+            "/units/23",
+            "/units/24",
+            "/units/25",
+            "/units/29",
+            "/units/35",
+            "/reinforcements"
+          ],
+          "section": "Standard roster identity and selected source records"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:a7ba1296ed4bc4e5e7f66d003bc39b01a08c547c4b9d0879bf428d3ed4fb5225|search:b81ceb203f5ca514343d2ba6960b15a58661e1f8d975b6298154f4e6427bdf41": {
+      "status": "accepted",
+      "fingerprint": "f92b50be538baf56a3d56bdb54dcc55768de22bcc0372b1abd9558e1a60d728b",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Combined Army allows two Duos, one Haris and no Core; Onyx allows unlimited Duos, two Haris and one Core. Main Combined Army combines Unidrons and Exrah operators in a Duo/Haris group, whereas Onyx has distinct Unidron and Exrah groups plus a Xeodron Duo/Haris. Both have Overdron Duos, but the main Army requires exactly one Overdron and lists supporting members; Onyx permits one or two Overdrons. Their Wildcard pools differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:40365d19902b4d394c9770f5b5792edb73a240096443e24808f9895a0a267203|search:646295a97123c4a05ece8c942efc168be207bce98b2e15d8487a7a9003fc7883": {
+      "status": "accepted",
+      "fingerprint": "5b34c7ea2ca746f73addd9d771fc8e16f27ae41a6133687d7f28aa1856c416f1",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Both sectorials allow one Core and unlimited Duos; Morat allows two Haris, Shasvastii one. Morat has several alternative required members in its Morat and Tarlok groups, with an explicit Terrain (Jungle) provision for Tarlok Fireteams. Its Hungries group requires at least one Oznat FTO. Shasvastii has a Nox Haris/Core requiring at least one Nox, Shaveshii Shock Duo/Haris requiring a Jayth Cutthroats FTO or Gwailo, and a Haiduk Duo/Haris requiring a Haiduk. Their Wildcards and profile qualifications remain distinct.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:620d79f10265fbe5f49089a5737b4dd2559e262a80ea81c1e7ddcfc9c0c2578a|search:a7ba1296ed4bc4e5e7f66d003bc39b01a08c547c4b9d0879bf428d3ed4fb5225": {
+      "status": "accepted",
+      "fingerprint": "3df540aa8aae4a32c3700aa356470565800b9d49564b9f5422d5aed22a87fdcc",
+      "reason": "Verified pinned Army source records and army-local scope; preserve standard versus optional mercenary availability, chart composition and exact profile qualifiers as applicable.",
+      "description": "Main Combined Army allows two Duos, one Haris and no Core; Next Wave allows unlimited Duos, two Haris and one Core. Next Wave provides several distinct Duo/Haris/Core compositions, including Team Achilles requiring exactly one Achilles and explicitly excluding Wildcards. Its Research group requires Pandora, Dragon requires Drakios FTO, and Harbingers requires at least one Harbinger. Unidrons are listed in Next Wave's Control group instead of the main Army's combined Unidron/Exrah group; profile qualifiers and Wildcards differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/fireteamChart/spec",
+            "/fireteamChart/teams/0",
+            "/fireteamChart/teams/1",
+            "/fireteamChart/teams/2",
+            "/fireteamChart/teams/3",
+            "/fireteamChart/teams/4",
+            "/fireteamChart/teams/5",
+            "/fireteamChart/teams/6",
+            "/fireteamChart/teams/7"
+          ],
+          "section": "Fireteam type allowances and composition"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            133,
+            135
+          ],
+          "section": "Fireteams Chart and Fireteam Bonuses"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:804b881de1af5f3efce02d24bf2e68b9cf44598239f075c649bc54830524fbc5|search:d88b71b023742c68c50d019514332da3f0af609ebb648665da62203fb6d01dfb": {
       "status": "accepted",
       "fingerprint": "ba2da5b5607612c38b2bb20e8f2feeddd5c64da4263ec7db8849f6d66da7016f",

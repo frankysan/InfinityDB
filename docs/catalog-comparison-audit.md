@@ -3295,6 +3295,40 @@ No pending, stale, missing or orphan comparison decisions.
 
 Next: Combined Army and Fireteam chart comparison research.
 
+### Systematic checkpoint 101 — Combined Army and Fireteam charts
+
+Reviewed all six Army and six chart identities against the pinned
+2026-11-25 archive and N5.3 EN pp. 133–135. Standard/optional
+mercenary source occurrences: Combined Army 55/47, Morat 37/49,
+Shasvastii 32/47, Onyx 37/49, Next Wave 39/49, The Exrah
+Comissariat 12/0.
+
+Accepted roster and chart comparisons for Combined Army/Onyx,
+Morat/Shasvastii and Combined Army/Next Wave. The main Army
+allows two Duos, one Haris and no Core. Morat, Onyx and Next Wave
+allow one Core, two Haris and unlimited Duos; Shasvastii allows
+one Core, one Haris and unlimited Duos. Onyx splits Unidron and
+Exrah groups and permits one or two Overdrons in its dedicated
+Duo, unlike the main Army's exactly one Overdron with listed
+supporting members. Morat has an explicit Tarlok Terrain (Jungle)
+provision; Shasvastii distinguishes Nox and Haiduk numeric minima
+from Shaveshii Shock required alternatives. Next Wave's Team
+Achilles composition explicitly prohibits Wildcards; preserve
+the exact FTO and FTO-2 restrictions.
+
+The Exrah Comissariat (699) is the common reinforcement pool for
+all five ordinary lists. Its own chart limits are zero; its Void,
+Base and Caskuda groups and separate reinforcement Wildcards
+remain distinct from the parent limits. Both reinforcement
+identities were reviewed without ordinary-list comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-101-final.json`.
+426 accepted and twelve rejected pairs; 329 applicable endpoints.
+881/1,699 items reviewed, including 39/59 Armies and 36/56 charts.
+No pending, stale, missing or orphan comparison decisions.
+
+Next: ALEPH Army and Fireteam chart comparison research.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
