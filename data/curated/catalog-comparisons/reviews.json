@@ -2686,6 +2686,126 @@
         "reason": "Verified Strategic Deployment Fireteam requirements and specified +4/+8 extension; distinguish individual Infiltration's wider placement and conditional Roll."
       }
     },
+    "catalog:skills:activate-disco-ball": {
+      "semantic:equipment:deactivator|semantic:skill:activate-disco-ball": {
+        "status": "applicable",
+        "fingerprint": "d32ff7ea31ec2e825c3ef6cb6162b058334136c3463bb0c3ef18043cc534a3be",
+        "reason": "Verified exact catalog mapping. Short Attack Skill requires Deactivator and allied deployed Ball in LoF or ZoC; WIP +3 with range MODs restores centered Eclipse at Conclusion, removed at next States Phase start or destruction. Distinguish enemy Deployable removal."
+      }
+    },
+    "catalog:skills:booty": {
+      "semantic:skill:booty|semantic:skill:metachemistry": {
+        "status": "applicable",
+        "fingerprint": "4679ee479c4cb4cc26bb0d189ceb9bc010479c783ec6cc081d89e274c408f655",
+        "reason": "Verified exact catalog mapping. Optional Deployment roll after placement in Model form gives one Booty Chart item or bonus, adding gear rather than replacing it. Distinguish MetaChemistry's own Attribute and Skill chart."
+      }
+    },
+    "catalog:skills:metachemistry": {
+      "semantic:skill:booty|semantic:skill:metachemistry": {
+        "status": "applicable",
+        "fingerprint": "22a6a0aebc08827f4c4be08ef32483bf551cc44236f135187e16c70d78a46ac5",
+        "reason": "Verified exact catalog mapping. Optional single roll immediately after placement in Model form gives chart-defined Attribute MOD or additional Special Skill, not Booty equipment replacement."
+      }
+    },
+    "catalog:skills:g-jumper": {
+      "semantic:skill:g-jumper|semantic:skill:peripheral": {
+        "status": "applicable",
+        "fingerprint": "61e4297bb3b49aa9d827e938bedd5593ca9d9a5e8039a3379b976f5dc0e7b931",
+        "reason": "Verified exact catalog mapping. Two or three Proxies count as one Trooper and generate one Order; only selected Active Proxy acts normally, other eligible reacting Proxies limited to Dodge/Reset. Preserve Isolated/Null eligibility, reassignment, Marker/Hidden Deployment and group transfer rules."
+      }
+    },
+    "catalog:skills:peripheral": {
+      "semantic:skill:g-jumper|semantic:skill:peripheral": {
+        "status": "applicable",
+        "fingerprint": "7a94bbb253d5a482ea125abd85773237fa98295c7b33e4019e358aba73aa253f",
+        "reason": "Verified exact catalog mapping. Controller and Peripherals count as one Trooper for list/group capacity and normally activate together with shared declarations and separate targets, unlike one Active Proxy. Preserve subtype activation, Coherency and Disconnected exceptions."
+      },
+      "semantic:rule:fireteam-general|semantic:skill:peripheral": {
+        "status": "applicable",
+        "fingerprint": "3f92a1cbd54e12aed4f1cee04eefe6af355d4b5b062e8916545b86329c64f6bb",
+        "reason": "Verified exact catalog mapping. Controller/Peripheral linked activation differs from chart-defined Fireteam membership, Leader and bonuses. Retain one target per reacting enemy, separate declarations' targets, capacity accounting and explicit Ancillary exception to Fireteam prohibition."
+      }
+    },
+    "catalog:skills:infinity-spec-ops": {
+      "semantic:skill:infinity-spec-ops|semantic:skill:transmutation": {
+        "status": "applicable",
+        "fingerprint": "16a101d8fe6de5a2f274251fbd3c046174b4edc39a634784bf109977593b27f4",
+        "reason": "Verified exact catalog mapping. One Spec-Ops per list; choose one normal option and two different chart options for both profiles. Deploy Initial, collect SpecBall to become Enhanced while retaining Wounds and applicable States; distinct from variant-triggered Transmutation."
+      }
+    },
+    "catalog:skills:transmutation": {
+      "semantic:skill:infinity-spec-ops|semantic:skill:transmutation": {
+        "status": "applicable",
+        "fingerprint": "aa2783d533cb499a4e40b0c9f5ee3f2d23085ee48f18ce2ac72c36e367827f02",
+        "reason": "Verified exact catalog mapping. Profile and representation replacement shares VITA/STR points, Wounds and applicable States; triggers are variant-specific, not Spec-Ops list customization or SpecBall collection. Preserve threshold, Escape System, Hatching, Auto and WIP conditions."
+      },
+      "semantic:skill:morpho-scan|semantic:skill:transmutation": {
+        "status": "applicable",
+        "fingerprint": "552b653d742434913a653a4a8239f3f4b269674c05ed56911e351d50ef9f824d",
+        "reason": "Verified exact catalog mapping. Variant-defined profile replacement with shared Wounds and applicable States differs from permanent copying of four Attributes from enemy VITA Model. Preserve each exact trigger and temporary WIP variant duration."
+      }
+    },
+    "catalog:skills:morpho-scan": {
+      "semantic:skill:morpho-scan|semantic:skill:transmutation": {
+        "status": "applicable",
+        "fingerprint": "b369783706019d8cc8f58c37eee643a851d863730deed068312c1ccef9f078a6",
+        "reason": "Verified exact catalog mapping. No-roll Short Comms Attack copies MOV/CC/BS/PH of enemy VITA Model in ZoC; Reset -9 can oppose even without LoF, no reuse after successful scan. Excludes STR and Markers; no predefined profile transition."
+      }
+    },
+    "catalog:skills:minelayer": {
+      "semantic:skill:minelayer|semantic:skill:place-deployable": {
+        "status": "applicable",
+        "fingerprint": "481360ccf904ef1dbe41c9bf8602da376d37ae64a86648e7dccb59574560c94f",
+        "reason": "Verified exact catalog mapping. Deployment-time ZoC and permitted area placement, Minelayer (X) count, enemy Trooper/Camouflage exclusion including Perimeter ZoC, Disposable cost and failed Superior Deployment loss differ from in-play placement."
+      },
+      "semantic:skill:minelayer|semantic:trait:prior-deployment": {
+        "status": "applicable",
+        "fingerprint": "751b1ac3979d737ff1d6c864e62e018510be1ade993b8417164f67125613e139",
+        "reason": "Verified exact catalog mapping. Optional Trooper deployment placement within ZoC and permitted area under Minelayer's constraints differs from item Trait requiring Deployment Phase placement; no implied transfer of Minelayer permission."
+      }
+    },
+    "catalog:skills:place-deployable": {
+      "semantic:skill:minelayer|semantic:skill:place-deployable": {
+        "status": "applicable",
+        "fingerprint": "4f99b99d774324f6e5328274c00427701c0cd27af1ca51b6ba4f2e54e22480cd",
+        "reason": "Verified exact catalog mapping. No-roll Short Skill or eligible ARO places one item at Conclusion; active contact or movement path, reactive LoF/contact, Perimeter placement and Camouflage exceptions, surface support and blocked-placement FAQ remain distinct from Minelayer."
+      }
+    },
+    "catalog:skills:reload": {
+      "semantic:equipment:baggage|semantic:skill:reload": {
+        "status": "applicable",
+        "fingerprint": "6177f92c9b40a4dbf769765fb259080fecded00d48724957bcd347f35f104465",
+        "reason": "Verified exact catalog mapping. Declared no-roll Short Skill/eligible ARO requires both user and allied Baggage holder non-Null and user within ZoC; restore eligible Disposable uses or cancel Unloaded, one recipient per Order. Distinguish automatic States Phase Baggage recovery and Non-Reloadable exclusion."
+      }
+    },
+    "catalog:skills:remdriver": {
+      "semantic:skill:remdriver|semantic:skill:tagcom": {
+        "status": "applicable",
+        "fingerprint": "abf771b30a3faa8443bf874735a9ce2b7d6a47056f3aac86b15f65e9a8d48054",
+        "reason": "Verified exact catalog mapping. Optional Deployment Skill assigns profile-listed MODs to one already deployed Remote in same Army List, maximum one Token; remove at end of Order entering Null State. Unlike TAGCom's operational Combat Group scope."
+      }
+    },
+    "catalog:skills:tagcom": {
+      "semantic:skill:remdriver|semantic:skill:tagcom": {
+        "status": "applicable",
+        "fingerprint": "c6afc0fbee2f46e9047f144fe79f701031e35e6b59cb1d18c3eb6307606adf0c",
+        "reason": "Verified exact catalog mapping. Optional Automatic Skill applies profile-listed MODs to TAGs in same Combat Group while deployed and non-Null; identical MODs do not stack, different can combine. Distinguish REMDriver's single deployment assignment."
+      }
+    },
+    "catalog:skills:request-specball": {
+      "semantic:skill:request-specball|semantic:skill:request-speedball": {
+        "status": "applicable",
+        "fingerprint": "2fcd0cb9205e0db7f26e63fa9e88ace38ef75b43422a7cfc5a0c08facc6bed88",
+        "reason": "Verified exact catalog mapping. Round 2/3 Active Turn, eligible non-Null Spec-Ops, one PH 15 drop outside Order sequence, two different chosen non-transferable items, once per game; eligible collection in contact changes profile at Order end. Retain Token and placement restrictions, English printing discrepancy."
+      }
+    },
+    "catalog:skills:request-speedball": {
+      "semantic:skill:request-specball|semantic:skill:request-speedball": {
+        "status": "applicable",
+        "fingerprint": "986198449e52e4bc9d4949c409986a7df81ad03f03710fc586fea2bc657b6b0a",
+        "reason": "Verified exact catalog mapping. Active Turn two Speedball Tokens, each PH 15 Combat Jump placement outside Order sequence; one chosen and one rolled item, eligible allied collection. Controlled Jump does not modify Token rolls per FAQ. Distinguish SpecBall single drop and profile transition."
+      }
+    },
     "catalog:skills:courage": {
       "semantic:skill:courage|semantic:skill:journalist": {
         "status": "applicable",
@@ -3571,6 +3691,81 @@
       "status": "reviewed-with-comparisons",
       "fingerprint": "155fbf757bbfdd8131df8aec110b07fc15dd55bc5281827ead745ed0b030efa3",
       "reason": "Verified exact Strategic Deployment identity and first Team Leader requirement, Fireteam-wide +4 extension and conditional scenario/tournament +8. Both existing comparisons apply."
+    },
+    "catalog:skills:activate-disco-ball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1c611622f31c258ef808144aa37e92c2f1fef90db891cac49982b31331c57e3c",
+      "reason": "Verified exact catalog identity. The Deactivator comparison applies; preserve allied deployed Ball eligibility, LoF/ZoC, WIP +3 with range MODs, Eclipse placement and removal timing."
+    },
+    "catalog:skills:booty": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6029d80b4cf8c49331fa9f6b93bf4024cd1ebb7229c10deee714a16e09a40321",
+      "reason": "Verified exact catalog identity. The MetaChemistry comparison applies; retain optional one-roll Deployment Chart benefit after Model placement and additive equipment."
+    },
+    "catalog:skills:g-jumper": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bd2c6085c9d46981cf1dc33e42a9e68c6a648e95be9e288f75b5c6bebd7e0b3e",
+      "reason": "Verified exact catalog identity. The Peripheral comparison applies; preserve two or three Proxies, single Order, one Active Proxy, limited other AROs, eligibility, reassignment and shared Combat Group accounting."
+    },
+    "catalog:skills:infinity-spec-ops": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2406c11b1d9db9ac27ca3152c5ffb9dc4050560263133e28e328d4b8129b01e5",
+      "reason": "Verified exact catalog identity. The Transmutation comparison applies; retain one per list, customization of both profiles, Initial deployment, SpecBall Enhanced transition and shared Wounds and applicable States."
+    },
+    "catalog:skills:metachemistry": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fd864a6678d5545ca31d2a05d28cda2fa57fcb172966ac54558157aad9b67890",
+      "reason": "Verified exact catalog identity. The Booty comparison applies; retain optional one-roll Deployment Chart benefit immediately after Model placement and additive Special Skills."
+    },
+    "catalog:skills:minelayer": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce700ec144baba37f9c97bfc68c332f7b81907019c045cf05cf2efdf661da6b9",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain optional deployment placement, exact count, permitted area and ZoC, enemy exclusions, Disposable consumption and failed Superior Deployment consequence."
+    },
+    "catalog:skills:morpho-scan": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bcc464fed57e7a451b855790e8099b0fa0a38b22880dde30812ea67f07e2f514",
+      "reason": "Verified exact catalog identity. The Transmutation comparison applies; retain eligible enemy VITA Model, ZoC, four copied Attributes, no-roll Comms Attack, Reset -9 and no reuse after success."
+    },
+    "catalog:skills:peripheral": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccd0669f8e4036bda69b70028f55463dac67a1939626ae0ed2676c7a2887a27c",
+      "reason": "Verified exact catalog identity. Both comparisons apply; preserve one-Trooper capacity accounting, linked activation and separate targets, subtype-specific Coherency and Disconnected rules, and explicit Ancillary Fireteam exception."
+    },
+    "catalog:skills:place-deployable": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "82b31674582fc44601ead897bd67276c7adf780f7405458b5d55504842dd8dc5",
+      "reason": "Verified exact catalog identity. The Minelayer comparison applies; retain active movement-path/contact and reactive LoF/contact requirements, eligible Ancillary items, Perimeter and Camouflage exceptions, surface support, Conclusion timing and blocked-placement FAQ."
+    },
+    "catalog:skills:reload": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e6fa7ea90af8da02814055dd976b38ad822af0049deae63062455cd07cc674e1",
+      "reason": "Verified exact catalog identity. The Baggage comparison applies; retain eligible ARO/Short Skill, non-Null allies and ZoC, expended or Unloaded condition, one recipient per Order and Non-Reloadable exclusion."
+    },
+    "catalog:skills:remdriver": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1f3c0a1c12cb396d6117a5b29048346b032db1acf4df320eebd568128892573e",
+      "reason": "Verified exact catalog identity. The TAGCom comparison applies; retain profile MODs, single previously deployed Remote in same list, one Token and end-of-Order Null State removal."
+    },
+    "catalog:skills:request-specball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f08d731bb07dd3d5720dd04e5a74f60a9eec4378331fb5753baec839df5bfaf2",
+      "reason": "Verified exact catalog identity. The Request Speedball comparison applies; retain eligible Spec-Ops, Round 2/3 Active Turn, single PH 15 drop outside Order sequence, two different chosen items, once per game and collection-driven profile change. Preserve printing discrepancy."
+    },
+    "catalog:skills:request-speedball": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ec5adb0e41442538168dc1b94b5eb1e2bcd8c8ba81449740809c45b37e9af905",
+      "reason": "Verified exact catalog identity. The Request SpecBall comparison applies; retain two Tokens and PH 15 drops, distinct chosen and random contents, placement outside Order sequence and Controlled Jump FAQ exception."
+    },
+    "catalog:skills:tagcom": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d8611b99feb18b3a6a1f4ce22f9e52407865c1aef54670d128d28a060b9bcade",
+      "reason": "Verified exact catalog identity. The REMDriver comparison applies; retain operational deployed user, same Combat Group TAG recipients, profile MODs and non-cumulative identical MODs."
+    },
+    "catalog:skills:transmutation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bec1ce0eae7e2fddeffd51443284363b89cf51377fed9f77cd3a976f5dcd4ed",
+      "reason": "Verified exact catalog identity. Both comparisons apply; retain exact variant-specific triggers, representation and profile replacement, shared VITA/STR points, Wounds and applicable States, Escape System and temporary WIP effects."
     },
     "catalog:skills:courage": {
       "status": "reviewed-with-comparisons",

@@ -2308,6 +2308,33 @@ No stale, missing or orphan decisions.
 
 Next, review remaining support, profile-changing and deployment-related Skills.
 
+### Systematic checkpoint 70 — Remaining comparison-bearing Skills
+
+Reviewed Activate Disco Ball, Booty, MetaChemistry, G: Jumper, Peripheral,
+Infinity Spec-Ops, Transmutation, Morpho-Scan, Minelayer, Place Deployable,
+Reload, REMDriver, TAGCom, Request SpecBall and Request Speedball.
+Accepted eighteen applicability decisions covering eleven existing
+canonical pairs against the reconciled evidence and curated definitions.
+
+Preserved deployment and in-play placement restrictions, optional
+chart benefits, distinct linked activation and Combat Group accounting,
+exact profile transition and copied Attribute effects, Baggage recovery
+timing, REMDriver/TAGCom scope and supply Token procedures. The English
+SpecBall printing discrepancy and Controlled Jump Speedball FAQ exception
+remain explicit. Corrected one stale Infinity Spec-Ops completion
+fingerprint after the initial audit; retained that report separately.
+
+Report: `local/research/catalog-comparisons/systematic-70-validated.json`
+(summary lines 59292–59306): 227 applicable and 102 pending applicability
+decisions; 90 Skills and all 31 Equipment catalog entries reviewed.
+Overall, 611 of 1,699 items reviewed, including 121 of 316 catalog
+entries. All 283 accepted and twelve rejected pairs, completed
+semantic/supporting reviews and four publication hashes remain unchanged.
+No stale, missing or orphan decisions.
+
+Next, review remaining Skills without accepted comparisons, distinguishing
+mapped semantic records from scenario-specific and unmapped catalog entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
