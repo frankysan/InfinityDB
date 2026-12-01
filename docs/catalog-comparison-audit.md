@@ -2998,6 +2998,39 @@ unchanged.
 Next, review eight Troop Types and eleven Trooper Classifications
 to complete the catalog inventory before expansion research.
 
+### Systematic checkpoint 92 — Troop Types and Trooper Classifications
+
+Completed all eight Troop Type and eleven Trooper Classification
+catalog entries. Verified the Army 2026-11-25 type and category
+IDs against the exact published filter identities. Reviewed N5.3
+EN pp. 8, 18, 32, 59, 61, 64, 169 and the existing semantic comparisons.
+
+Accepted three catalog-level Troop Type comparisons: HI/LI, HI/VH
+and REM/TAG, preserving default Hackable eligibility, additional
+E/M Immobilized-B, Cautious Movement and Prone restrictions,
+Lieutenant restrictions, and Assisted Fire/Total Control targets.
+MI, SK and WB do not require additional standalone comparisons.
+
+All eleven classifications were reviewed without standalone mechanical
+comparisons. They describe operational function and can affect
+mission composition, but do not grant Skills or fixed Attributes.
+Preserve the combined Headquarters/Mechanized Army category 12
+as an imported filter identity rather than a new rules category.
+ITS17 EN p. 21 and ITS18 EN p. 26 Long Service grant Character
+troopers Veteran classification within the respective seasons;
+this does not grant the Veteran Special Skill.
+
+Report: `local/research/catalog-comparisons/systematic-92-final.json`
+(summary lines 64566–64579): 394 accepted and twelve rejected pairs;
+329 applicable endpoints, no pending applicability decisions.
+Overall 806/1,699 items reviewed, including all 316 catalog entries
+(291 with comparisons, 25 without). No stale, missing or orphan
+decisions; all four publication hashes unchanged.
+
+The primary catalog, semantic and supporting inventory passes are
+complete. Next, inspect the expansion inventory by domain and
+functional group, and continue the scenario inventory review.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

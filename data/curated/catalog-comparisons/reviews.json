@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960",
+        "search:795ca6bff6211d9bd5f8dc6286ce5076d22d4176ca83ed8af98d84acec04df6b"
+      ]
+    },
+    {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960",
+        "search:98cbd1e1c0766d5c3c55adc22d777faab68d115ff7f3951926a328427a3863d1"
+      ]
+    },
+    {
+      "facet": "troop-type-rules",
+      "endpoints": [
+        "search:92f119d0b9fdb7d15b16eff6c877e1fcbd6754cb833b64c1d30d8eb0ab4d72fb",
+        "search:d169dbceaad2b5b3f6cf6e69988866238f2817d01975a391260235ffff186319"
+      ]
+    },
+    {
       "facet": "template-geometry",
       "endpoints": [
         "search:bebaef7c10a07cc20210aeb4083ec77b265f6b9942f304836d0f1e381207acdb",
@@ -4833,6 +4854,101 @@
     }
   },
   "itemReviews": {
+    "search:17c7281269f5483ed526f5caaf97fdc5d033e6a3614825a3fad03e6bdcdf2bc8": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "c75a025567c6c36e2b021107f741a5037e660a3e9f5dfedf13fa247530960217",
+      "reason": "Verified exact classification filter spec-trained-troops, Army category ID 3 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Not the Specialist Trooper mission designation and does not confer particular Skills. No standalone mechanical comparison."
+    },
+    "search:23bfcdda308e89814fed204c61bdae0a4b8ef30652318c72a56ff0e0f69b1d52": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5e3602670235684d33609c7d0563396f54971cdae19388ac29188d51bcf1cf5e",
+      "reason": "Verified exact classification filter garrison-troops, Army category ID 1 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. No universal deployment or movement restriction relative to Line Troops. No standalone mechanical comparison."
+    },
+    "search:28b4dbf19b87a91de40f6f20a4faccc1d7e0487d67757642ad1d813777de2d58": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "dacbabc5a840f4163be1e4aa7cc0abdb0773b134b6008ee5adb66612d2398f32",
+      "reason": "Verified exact Troop Type filter wb, Army type ID 7 (2026-11-25 archive). N5.3 EN pp. 8, 64. Not among default Hackable or additional E/M Immobilized-B types; no automatic Impetuous, Irregular or CC Skill. No distinct mechanical alternative established."
+    },
+    "search:46231995ac94dfb657a44f55fe71038e0f1e83278a830dc0492ae2ac064fff39": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "258432c1bb019bc2c0b9b416b2521c7de5fa42f5bd8f26132559156bac60fdab",
+      "reason": "Verified exact classification filter mercenary-troops, Army category ID 11 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Does not establish Irregular Training or availability in another Army. No standalone mechanical comparison."
+    },
+    "search:555b7209ad75bccf4c11e349533c39d22f014ad459b839740681a674eea7dcc5": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "33e52c6b134f6aae4a244b23b8bedf5f85ff575724238cab0fa1bfa3276647b6",
+      "reason": "Verified exact classification filter headquarters-troops, Army category ID 6 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. No automatic Lieutenant eligibility, command Skills or Order contribution. No standalone mechanical comparison."
+    },
+    "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "374e656b213b70d35810dc880391ce675b2196a50d84c967cf02264c9f5d7875",
+      "reason": "Verified exact Troop Type filter hi, Army type ID 3 (2026-11-25 archive). N5.3 EN pp. 8, 32, 64, 169. Normally Hackable, additional E/M Immobilized-B, no type-only Cautious Movement or Prone prohibition. Compare LI and VH."
+    },
+    "search:58fea06cf57d9f0863090ace9545f22afde69babe268cca688ab63ea6ff2cbf4": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "b1235b70a5681a27f463ba7936f6bb7b349c090389cbb13be3c3b1d5c5c9147f",
+      "reason": "Verified exact classification filter headquarters-troops-mechanized-troops, Army category ID 12 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Preserve the exact combined imported filter identity; N5.3 lists Headquarters and Mechanized separately. Do not invent a separate official composite classification or assume membership in either component filter. No standalone mechanical comparison."
+    },
+    "search:6969e3510973ea3129153241ac5da5e5dbc5b838ccc75b5153a686f8e0726a24": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "306188a0f005cf37b3f3e0ff9e622319f4fdd73bd1dcc496d6e44898b2c87cc0",
+      "reason": "Verified exact Troop Type filter mi, Army type ID 2 (2026-11-25 archive). N5.3 EN pp. 8, 64. Not among default Hackable or additional E/M Immobilized-B types. No separate mechanical contrast beyond representative HI/LI comparison; do not infer intermediate Attributes, cost or speed."
+    },
+    "search:795ca6bff6211d9bd5f8dc6286ce5076d22d4176ca83ed8af98d84acec04df6b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a69e77c89f4623878b3e295d1c04c982c3a97081c0ba6cef527183f78c98f9e9",
+      "reason": "Verified exact Troop Type filter li, Army type ID 1 (2026-11-25 archive). N5.3 EN pp. 8, 64. Not automatically Hackable and no additional E/M Immobilized-B solely from type; compare HI. Preserve Hacker status, exceptions and profile-specific Attributes."
+    },
+    "search:7b423429d17ef984857066004fdb54ad3f05398579f661563db30fe73699f414": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "5849670cc43f7401c1bb388de16f8a49ed51e393600dea29388b6631e88113b5",
+      "reason": "Verified exact classification filter mechanized-troops, Army category ID 7 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Does not determine STR, Hackable, REM, TAG or VH type. No standalone mechanical comparison."
+    },
+    "search:8e2c84bc2a9a1e4fafe02898174fa0ecbf686bb64668484943c5de64b67819da": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "eaef8d8a6080d60b1f836be2edbc93f3ae64a31d15fb8de7097cccb4ee03e6ab",
+      "reason": "Verified exact Troop Type filter sk, Army type ID 6 (2026-11-25 archive). N5.3 EN pp. 8, 64. Not among default Hackable or additional E/M Immobilized-B types; no automatic Camouflage, Infiltration or other deployment Skill. No distinct mechanical alternative established."
+    },
+    "search:92f119d0b9fdb7d15b16eff6c877e1fcbd6754cb833b64c1d30d8eb0ab4d72fb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7d86f4d9382a8e9c5dea6617df03c93526895b4a2ec885f2dd8336e9ebc71d72",
+      "reason": "Verified exact Troop Type filter tag, Army type ID 4 (2026-11-25 archive). N5.3 EN pp. 8, 32, 59, 61, 64, 169. Normally Hackable, additional E/M Immobilized-B, no Cautious Movement or Prone, Total Control target subject to its requirements. Compare REM."
+    },
+    "search:98cbd1e1c0766d5c3c55adc22d777faab68d115ff7f3951926a328427a3863d1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4641b2e41147664e3b3267e3e0f26985d3c9c2ba4bea5e23674958a96a56d750",
+      "reason": "Verified exact Troop Type filter vh, Army type ID 8 (2026-11-25 archive). N5.3 EN pp. 8, 32, 64, 169. Normally Hackable, additional E/M Immobilized-B, no Cautious Movement or Prone. Compare HI; do not infer TAG-specific Total Control eligibility."
+    },
+    "search:b45603fb28f01f323ae137bc1dcabd1236d1c04a56ee25e9c0576949a0b34025": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "bd34e68e3b419284acf97daac8102b7daec10b7c9d2a86301147ed92bd663b65",
+      "reason": "Verified exact classification filter support-troops, Army category ID 8 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Does not confer Supportware, Specialist Trooper status or support Equipment. No standalone mechanical comparison."
+    },
+    "search:c249f0bc9fc42a10520872df5f11b5a1e6ac6f5b49b6a48b2e57714d25b819e4": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "93073f82c0cbd9edeeca2f204a0960696099cd3e0d231ca7e45057cb0b30e6ea",
+      "reason": "Verified exact classification filter veteran-troops, Army category ID 4 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. Distinct from the Veteran Skill and not a universal combat-quality ranking. ITS17 EN p. 21 and ITS18 EN p. 26 Long Service also grant this classification to Characters within their season scope. No standalone mechanical comparison."
+    },
+    "search:d169dbceaad2b5b3f6cf6e69988866238f2817d01975a391260235ffff186319": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ba8698af5fc8080fbf1e03c4e959be4af824f99b2f14494d4686d2bcace76d0c",
+      "reason": "Verified exact Troop Type filter rem, Army type ID 5 (2026-11-25 archive). N5.3 EN pp. 8, 18, 32, 59, 61, 64. Normally Hackable, additional E/M Immobilized-B, no Cautious Movement or Lieutenant appointment; Assisted Fire target subject to its requirements. Compare TAG."
+    },
+    "search:f319e3586b2149e5baeb0a7ac75ab16239b507c6e49009f2010c2a4d79ce4d46": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "f8c581229e2d7c4b68c98449b6d03fcaa2140ee2e44777536745b22fb69d31a4",
+      "reason": "Verified exact classification filter line-troops, Army category ID 2 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. No automatic Regular Training, fixed Order contribution or low cost. No standalone mechanical comparison."
+    },
+    "search:f98dbfe430369d61a124d149e8634b6bbd27f5aff0a3e69d7e39d8e77ff00b00": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "e8dde9d30468bf9ccc2017a66b9d010487c9f9a84c0b5e9e4de667aca1a22e8b",
+      "reason": "Verified exact classification filter elite-troops, Army category ID 5 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. No fixed hierarchy of Attributes, cost or Skills relative to Veteran or Specially Trained Troops. No standalone mechanical comparison."
+    },
+    "search:fd62e274cbee4df844c0d71be7eb6bef11f07cfa9ea01ba9b588b5967dde4847": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "aefdaf01931ad23a1bed59f83cdd14ab4bd50fde584cb28730dcee3a85040aa7",
+      "reason": "Verified exact classification filter character, Army category ID 10 (2026-11-25 archive). N5.3 EN p. 8: operational function and mission composition, separate from Troop Type. No automatic Lieutenant Skill or named-weapon loadout. ITS17 EN p. 21 and ITS18 EN p. 26 Long Service additionally confer Veteran classification within each season, not the Veteran Skill. No standalone mechanical comparison."
+    },
     "search:76e724cc4825fdf58731ac0ac34ffd16a2d7f79eb6c64850230fd69e52f09f89": {
       "status": "reviewed-no-comparison",
       "fingerprint": "73d8659453c3cf79a207df08c5fd080faf5f5a3a6272ba7c51706514a7c93452",
@@ -8770,6 +8886,64 @@
     }
   },
   "pairReviews": {
+    "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960|search:795ca6bff6211d9bd5f8dc6286ce5076d22d4176ca83ed8af98d84acec04df6b": {
+      "status": "accepted",
+      "fingerprint": "985b5e19ab01508ad91bf3dcd98a3a96d27726e82839e56d3b7d43d133247f93",
+      "reason": "Verified Army filter identity against the core rule and existing semantic comparison. Preserve type-specific effects without assuming fixed profile Attributes or Skills.",
+      "description": "Heavy Infantry is Hackable unless otherwise stated; Light Infantry is not automatically Hackable by type. Hackers are Hackable regardless of type. Failed E/M Saving Rolls cause Isolated and additionally Immobilized-B on Heavy Infantry, while Light Infantry does not receive that additional State solely from its type. Actual profiles and exceptions govern play.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            64
+          ],
+          "section": "Trooper Characteristics and applicable type-specific restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:57ab7ebfbc21b0c07193ea37db81c0ee12d08123f8cc95eb9e0e35be1c917960|search:98cbd1e1c0766d5c3c55adc22d777faab68d115ff7f3951926a328427a3863d1": {
+      "status": "accepted",
+      "fingerprint": "4854a94e722491d389f1a658be4583df1c179eef2138583ef1ccfe9ba377024d",
+      "reason": "Verified Army filter identity against the core rule and existing semantic comparison. Preserve type-specific effects without assuming fixed profile Attributes or Skills.",
+      "description": "Heavy Infantry and Vehicles are normally Hackable and both suffer additional Immobilized-B on failed E/M Saving Rolls. Vehicles cannot declare Cautious Movement or enter Prone State; Heavy Infantry is not prohibited from either solely by type.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            32,
+            64,
+            169
+          ],
+          "section": "Trooper Characteristics and applicable type-specific restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:92f119d0b9fdb7d15b16eff6c877e1fcbd6754cb833b64c1d30d8eb0ab4d72fb|search:d169dbceaad2b5b3f6cf6e69988866238f2817d01975a391260235ffff186319": {
+      "status": "accepted",
+      "fingerprint": "5d00a95297a5f255953ac0e5cd83acec177e360706d9fe5f0894c8d54d80444c",
+      "reason": "Verified Army filter identity against the core rule and existing semantic comparison. Preserve type-specific effects without assuming fixed profile Attributes or Skills.",
+      "description": "Remotes and TAGs are normally Hackable, suffer additional Immobilized-B from E/M and cannot declare Cautious Movement. Assisted Fire targets allied Remotes, while Total Control targets enemy TAGs or TAGs in Possessed State. Remotes cannot be appointed Lieutenant; TAGs cannot enter Prone State. Other requirements and exceptions still apply.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            8,
+            18,
+            32,
+            59,
+            61,
+            64,
+            169
+          ],
+          "section": "Trooper Characteristics and applicable type-specific restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:bebaef7c10a07cc20210aeb4083ec77b265f6b9942f304836d0f1e381207acdb|search:d95d82f34d4ca8cf1e584dc82500d381967a986772ae29f0c910606c5294f490": {
       "status": "accepted",
       "fingerprint": "a7773569b5a0e223e103116c6d6cbc86999dd9091c29c0329be8a3aab0bdaff9",
