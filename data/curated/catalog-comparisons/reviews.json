@@ -2,6 +2,55 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:1cf41b51f389c067a04b41150777d30cb05d9674551e7b1aab053c615b0067bf",
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0",
+        "search:f7e3cb1ee1834591e3699e4aec9b108a1a91f6e6be9712ca130e862aa65aa336"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:5c84078a8211a7fcd15bc1bd44462b2e1e6e452ba3e88f1b7910f8367e52f38e",
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0",
+        "search:c716a8efa1a24bc7868ecfd8b33d9e82b783353d2f0cd7c3ad27122d695baa8c"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:7fd9711e05cf92ee26a8ad5b4352bc5403a3948cd978e41ca68d9a76c779c7bb",
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0",
+        "search:f4f12ef22ddfa3039455eefe602df62ee7b3f9fdc11cf427138d7e38e5ffd97c"
+      ]
+    },
+    {
+      "facet": "unit-missile-remote",
+      "endpoints": [
+        "search:8f8e47ae405e9eab972cf9c03667c39c21dda880f165a529646670e5d9d4dc67",
+        "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0"
+      ]
+    },
+    {
       "facet": "unit-support-remote",
       "endpoints": [
         "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345",
@@ -5246,6 +5295,46 @@
     }
   },
   "itemReviews": {
+    "search:1cf41b51f389c067a04b41150777d30cb05d9674551e7b1aab053c615b0067bf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab42503570c1fcdd4ede3c5547f85e92a6c13fc43d7152e0c4ea63aa46456f71",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Son-Bae: three exact variants, five occurrences. Ordinary 16-point Guided and 19-point Missile Launcher (+1B) FTO, No Cube, AVA 1 or 2; Daebak Mk12 options separately scoped. Compare Clipper."
+    },
+    "search:5c84078a8211a7fcd15bc1bd44462b2e1e6e452ba3e88f1b7910f8367e52f38e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "58906339ad5ccae88fe8e21be027730571119358cf3ba0bef62827840fe69dc0",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Vertigo: one variant, five occurrences. Profile-level Guided, one 16-point option and AVA 1. Compare Clipper."
+    },
+    "search:7fd9711e05cf92ee26a8ad5b4352bc5403a3948cd978e41ca68d9a76c779c7bb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cc3902a2e9bdebcaa6f07034f6c6e8806f3b0a3ba9b206182905f6023ffb4939",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Samekh: four variants, four occurrences. AVA 2 in ALEPH, 1 in sectorials; Operations Missile Launcher/Flash Pulse FTO, separate Ank Program reinforcement options. Compare Clipper."
+    },
+    "search:8f8e47ae405e9eab972cf9c03667c39c21dda880f165a529646670e5d9d4dc67": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b5d7149e6bf902a50a04f2e2068027a1a47592bf01e8c5668d2fdb52a7b79054",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Uran: one variant, three occurrences. Profile-level Guided, one 16-point option and AVA 1. Compare Clipper."
+    },
+    "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e66bde98996c29971a9ada4081b9cb5b9d14a6dec532eaa85fd058188998ad96",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Clipper: two variants, ten occurrences. Loadout-level Guided at 16 points, Missile Launcher (+1B) FTO at 19 points, both 1.5 SWC; AVA 1 or 2. Reference peer for seven S3 missile REMs."
+    },
+    "search:c716a8efa1a24bc7868ecfd8b33d9e82b783353d2f0cd7c3ad27122d695baa8c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a463274e6972660b08557002a5a73ef3d73874e4116dd8257088b7f0c3755978",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. T-Drone: three variants, six occurrences. Ordinary Guided option, Shasvastii Missile Launcher/Flash Pulse FTO and No Cube; separate Exrah profile-level Guided and Light Rocket Launcher/Contender option. AVA 1. Compare Clipper."
+    },
+    "search:f4f12ef22ddfa3039455eefe602df62ee7b3f9fdc11cf427138d7e38e5ffd97c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9f81b4aa89c4c20de21a3e4f920cdf14416cec1e1067148b57e29bf5a68c300b",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Millicent: one variant, three occurrences. Profile-level Guided, explicit No Cube, one 16-point option and AVA 1. Compare Clipper."
+    },
+    "search:f7e3cb1ee1834591e3699e4aec9b108a1a91f6e6be9712ca130e862aa65aa336": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dfb6c894987d60fdd08e5f8a068a483accda84378569813fc83f29a7546a2fe2",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Shaytaniyah: one variant, five occurrences. 16-point Guided and 19-point Missile Launcher (+1B) without FTO label; explicit No Cube and AVA 1. Compare Clipper."
+    },
     "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "230562ee5c0e2a72dc155164a81cd9626c77b94a4e845ff8e7d7d652c7b9e5d7",
@@ -9883,6 +9972,469 @@
     }
   },
   "pairReviews": {
+    "search:1cf41b51f389c067a04b41150777d30cb05d9674551e7b1aab053c615b0067bf|search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0": {
+      "status": "accepted",
+      "fingerprint": "8d52e0ec80ff9a2a438ff5e486ef503ecf22b0e41d0725ad3ba5a8d6babc5a2f",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Both ordinary rosters also list a 19-point FTO with Missile Launcher (+1B), without Guided. Son-Bae explicitly lists No Cube in ordinary Armies, has AVA 2 in main Yu Jing and AVA 1 in its sectorials, and separately offers reinforcement Mk12 variants in Daebak Force. Clipper's AVA varies between 1 and 2 by Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/51"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/25"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/6"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0|search:f7e3cb1ee1834591e3699e4aec9b108a1a91f6e6be9712ca130e862aa65aa336": {
+      "status": "accepted",
+      "fingerprint": "7ebc9eb8cd460da74cffc6017c666de036c32c93440e69f87c8d8751cd78d4f5",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Both offer a 19-point Missile Launcher (+1B) option without Guided; Clipper labels it FTO, whereas Shaytaniyah does not. Shaytaniyah explicitly lists No Cube and has AVA 1 throughout its reviewed Armies. Clipper has Army-dependent AVA 1 or 2. Fireteam eligibility remains Army-specific.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/45"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:5c84078a8211a7fcd15bc1bd44462b2e1e6e452ba3e88f1b7910f8367e52f38e|search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0": {
+      "status": "accepted",
+      "fingerprint": "7d065ed572da3e7e2e843c5ede931c5c44610afe555c6611b14bc8adc4a5892e",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Vertigo carries Guided on the profile and has only that loadout, with AVA 1. Clipper carries Guided on its baseline loadout and also offers a 19-point non-Guided Missile Launcher (+1B) FTO, with AVA 1 or 2 depending on Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/36"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0|search:c716a8efa1a24bc7868ecfd8b33d9e82b783353d2f0cd7c3ad27122d695baa8c": {
+      "status": "accepted",
+      "fingerprint": "67add4467e510570fde5c0d602ed4238858545cac81b3d72b8c722c1e12ece0e",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Ordinary T-Drone has AVA 1 and explicitly lists No Cube; Shasvastii additionally offers a 15-point non-Guided Missile Launcher/Flash Pulse FTO. Clipper instead offers a 19-point non-Guided Missile Launcher (+1B) FTO. The Exrah Commissariat T-Drone has profile-level Guided and a separate Light Rocket Launcher/Contender reinforcement option; keep that pool separate from ordinary availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/24"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/15"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/8"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:7fd9711e05cf92ee26a8ad5b4352bc5403a3948cd978e41ca68d9a76c779c7bb|search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0": {
+      "status": "accepted",
+      "fingerprint": "a3532abd46b64695941124d3febd7275daf5d58e69da251daff99bf394ea12b2",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Samekh has AVA 2 in main ALEPH and 1 in its sectorials. Operations additionally offers a 15-point non-Guided Missile Launcher/Flash Pulse FTO, unlike Clipper's 19-point Missile Launcher (+1B) FTO. Ank Program has a distinct reinforcement 19-point Missile Launcher (+1B) option without Guided.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/45"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/20"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/31"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/6"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0|search:f4f12ef22ddfa3039455eefe602df62ee7b3f9fdc11cf427138d7e38e5ffd97c": {
+      "status": "accepted",
+      "fingerprint": "106374932d41e5bcd2353f34e40afc5724cbd3038af45df3485aada023444ef9",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Millicent explicitly lists No Cube, has profile-level Guided and only one loadout, with AVA 1. Clipper's Guided is loadout-specific; it also offers a 19-point non-Guided Missile Launcher (+1B) FTO and has Army-dependent AVA 1 or 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/9"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
+    "search:8f8e47ae405e9eab972cf9c03667c39c21dda880f165a529646670e5d9d4dc67|search:b452a3f1f1780a8b90aeb336d9944769f419be6a541971d8f7b337e8e1bbcbc0": {
+      "status": "accepted",
+      "fingerprint": "5e859038f1516ba74691c0ae0092e9d52184e18513cd87141f0829d76494a681",
+      "reason": "Reviewed every indexed source variant, separating ordinary and reinforcement loadouts and preserving Army-local AVA and profile qualifiers.",
+      "description": "Both have matching profile statistics and a 16-point Missile Launcher option with BS Attack (Guided), costing 1.5 SWC. Uran has profile-level Guided, only one loadout and AVA 1 in all three JSA lists. Clipper's Guided is loadout-specific; it also offers a 19-point non-Guided Missile Launcher (+1B) FTO, with AVA 1 or 2 depending on Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/8"
+          ],
+          "section": "Army-local missile REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/104",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/42"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-01"
+    },
     "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345|search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
       "status": "accepted",
       "fingerprint": "401a33e31fdfd0fb3d61b7808dc5f943bb459b1cd7ac13163121de4921027862",

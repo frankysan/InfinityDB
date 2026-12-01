@@ -3559,6 +3559,32 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: comparable S3/S4 REM families or line infantry/support specialists
 from the indexed discovery groups.
 
+### Systematic checkpoint 109 — S3 missile REMs
+
+Reviewed Clipper, Son-Bae, Shaytaniyah, Vertigo, T-Drone, Samekh,
+Millicent and Uran across 41 Army-local occurrences and 16 distinct
+payload variants. Accepted seven pairs with Clipper as the reference.
+
+All eight share identical profile statistics and a 16-point,
+1.5 SWC Guided Missile Launcher option. Preserve the distinction
+between profile-level Guided on Vertigo, Millicent and Uran and
+loadout-level Guided on the other ordinary REMs. Clipper and Son-Bae
+offer 19-point Missile Launcher (+1B) FTOs; Shaytaniyah offers the
+same weapon option without an FTO label. Shasvastii T-Drone and
+Operations Samekh offer 15-point Missile Launcher/Flash Pulse FTOs.
+Son-Bae, Shaytaniyah, T-Drone and Millicent explicitly list No Cube
+in ordinary sources. Preserve Army-local AVA 1 or 2 and Fireteam
+eligibility. Daebak Son-Bae Mk12, Exrah T-Drone Light Rocket
+Launcher/Contender and Ank Program Samekh alternate loadouts remain
+reinforcement-specific.
+
+Report: `local/research/catalog-comparisons/systematic-109-final.json`.
+457 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+935/1,699 items reviewed, including 14/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: S3 fast Repeater/Flash Pulse REM family.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
