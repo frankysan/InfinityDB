@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-disruption-team",
+      "endpoints": [
+        "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e",
+        "search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df"
+      ]
+    },
+    {
       "facet": "unit-synchronized-infantry-team",
       "endpoints": [
         "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6",
@@ -5666,6 +5673,16 @@
     }
   },
   "itemReviews": {
+    "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fa9ac856e4213c9aa62289b9a1881f0bc11b99289b99e55354515471e24e1143",
+      "reason": "Reviewed the sole exact O-12 variant and archive occurrence: mandatory Synchronized Siriusbot with Repeater and Heavy Riotstopper, shared Forward Deployment (+20 cm) and Mimetism (-3), and distinct combat, Hacker and Forward Observer packages. Accepted comparison with Bit & Kiss!."
+    },
+    "search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "887b78edfbc825432f5959d2080e3365a171f03e856d40f47651bcf1ef2f675f",
+      "reason": "Reviewed all three exact variants and archive occurrences: mandatory Synchronized Kiss!, Hacking Device with Trinity upgrade, Killer Hacking Device with Oblivion upgrade restricted to Combined Army and Onyx, differing included REM prices and Pitcher (+1B) in Onyx. Preserve KISS! (Repeater) label without inferring missing equipment. Accepted comparison with Team Sirius."
+    },
     "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e407de0ce95d4c9d434f5f7a9b9d7565b2f5fe544842d2a62be47b1709370642",
@@ -10678,6 +10695,109 @@
     }
   },
   "pairReviews": {
+    "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e|search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
+      "status": "accepted",
+      "fingerprint": "d52d767e88a09e845029c3f83685036374b5d3880d2815d0d255081279a66660",
+      "reason": "Reviewed all four exact indexed variants and archive occurrences, resolved actual included Peripheral options and local qualifier identities, and checked N5.3 Synchronized rules. Compare mandatory infantry/REM disruption teams with non-lethal weapons and hacking support, distinguishing the forward-deployed Siriusbot from Bit's specialized hacking packages. Preserve the KISS! (Repeater) loadout label without inferring unlisted Repeater equipment.",
+      "description": "Team Sirius and Bit & Kiss! both combine light infantry with a mandatory Synchronized REM carrying a non-lethal weapon. In O-12, Team Sirius has ARM 2, BS 12, WIP 13, Forward Deployment (+20 cm) and Mimetism (-3); its 20–28-point packages all include the same 5-point S3 Siriusbot with Forward Deployment (+20 cm), Mimetism (-3), Repeater and Heavy Riotstopper. Controller options include Boarding Shotgun, Red Fury, Hacking Device and Forward Observer with D-Charges. Bit instead has ARM 0, BTS 6, WIP 13 and Minelayer, and every package includes a Hacker with Submachine Gun, Pitcher and Deployable Repeater plus an S2 Kiss! with Adhesive Launcher Rifle. The 25-point Hacking Device (Trinity upgrade) package is available in Combined Army, Onyx and Next Wave and includes the 6-point option named KISS! (Repeater), whose pinned payload does not explicitly list Repeater equipment. The Killer Hacking Device (Oblivion upgrade) package costs 22 points in Combined Army with a 5-point Kiss! and 24 in Onyx with a 7-point Kiss!; both included REM options carry Deployable Repeater and Pitcher, with Pitcher (+1B) in Onyx. Next Wave lacks the Killer Hacker option. Team Sirius emphasizes forward positioning, short-range control and varied controller roles, while Bit emphasizes specialized hacking and repeater-network deployment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/10",
+            "/filters/extras/0",
+            "/filters/peripheral/4",
+            "/filters/extras/49"
+          ],
+          "section": "Team Sirius and mandatory Siriusbot, deployment and Mimetism qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/peripheral/3",
+            "/filters/extras/64",
+            "/filters/peripheral/2",
+            "/filters/extras/58",
+            "/filters/extras/52",
+            "/filters/extras/0"
+          ],
+          "section": "Combined Army Bit and both included Kiss! options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/peripheral/3",
+            "/filters/extras/59",
+            "/filters/peripheral/2",
+            "/filters/extras/54",
+            "/filters/extras/49",
+            "/filters/extras/6",
+            "/filters/extras/0"
+          ],
+          "section": "Onyx Bit and modified Pitcher option"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/2",
+            "/filters/extras/61",
+            "/filters/extras/52",
+            "/filters/extras/0"
+          ],
+          "section": "Next Wave single Bit and Kiss! package"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/113",
+            "/skills/77",
+            "/skills/40",
+            "/skills/57",
+            "/skills/8",
+            "/skills/24",
+            "/equips/10",
+            "/equips/3",
+            "/equips/17",
+            "/equips/1",
+            "/weapons/159",
+            "/weapons/131",
+            "/weapons/130",
+            "/weapons/36",
+            "/weapons/128",
+            "/weapons/0",
+            "/weapons/79",
+            "/weapons/31",
+            "/weapons/143",
+            "/weapons/71",
+            "/weapons/45"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6|search:e959b406144c11d8005aa730162c125d5b51f01ebf5baed13c5ea30d4660fedf": {
       "status": "accepted",
       "fingerprint": "b17c74c1b95a1c81a713822147fdf3a0311f83e3f6bb53cba2844300e46acccf",

@@ -4095,6 +4095,28 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining Synchronized infantry/Peripheral teams, including Team
 Sirius and Bit & Kiss!, subject to exact source evidence and current coverage.
 
+### Systematic checkpoint 130 — Team Sirius and Bit & Kiss! teams
+
+Reviewed four exact payload variants and all corresponding Army-local
+occurrences, actual included Peripheral options, local qualifiers and
+pinned metadata, using N5.3 file page 106 for the shared Peripheral rules.
+Accepted one comparison of mandatory Synchronized infantry/REM disruption
+teams. Team Sirius emphasizes Forward Deployment and Mimetism on both
+models, an explicit Repeater and Heavy Riotstopper on Siriusbot, and varied
+controller roles. Bit emphasizes Minelayer, Pitcher, Deployable Repeater
+and upgraded hacking programs with an Adhesive Launcher Rifle Peripheral.
+Preserve the different Combined Army and Onyx Killer Hacker packages,
+Next Wave's restricted selection, and the KISS! (Repeater) option label
+without inferring Repeater equipment absent from the pinned payload.
+
+Report: `local/research/catalog-comparisons/systematic-130-final.json`.
+511 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,004/1,699 items reviewed, including 83/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: combat-oriented Synchronized teams, including Drakios, and remaining
+functionally distinct controller/Peripheral groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
