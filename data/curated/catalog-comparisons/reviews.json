@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-attack-remote",
+      "endpoints": [
+        "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81",
+        "search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882"
+      ]
+    },
+    {
+      "facet": "unit-heavy-attack-remote",
+      "endpoints": [
+        "search:b3e56160d69bad6a932c555c62d7690ff2b6e9a243cd8dcf86be62b275e224eb",
+        "search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882"
+      ]
+    },
+    {
+      "facet": "unit-heavy-attack-remote",
+      "endpoints": [
+        "search:b3e56160d69bad6a932c555c62d7690ff2b6e9a243cd8dcf86be62b275e224eb",
+        "search:d9cc8ca5e610e9d2ff8546112a54a1361847e75c8fa21aaa3a4aba56eaa4093b"
+      ]
+    },
+    {
+      "facet": "unit-heavy-attack-remote",
+      "endpoints": [
+        "search:d9cc8ca5e610e9d2ff8546112a54a1361847e75c8fa21aaa3a4aba56eaa4093b",
+        "search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882"
+      ]
+    },
+    {
       "facet": "unit-light-attack-remote",
       "endpoints": [
         "search:46832773a7d527b5630347c84f140e2f0823ad7652b9863cac665a3ba4bdb01d",
@@ -5519,6 +5547,26 @@
     }
   },
   "itemReviews": {
+    "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "011577c91c6012f4ae993749b4f5f7b1c5535f413bacc1d213cf6f5707217507",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Tsyklon: four variants, five occurrences. One STR, ARM 3, 360º Visor, X Visor, profile Repeater and Climbing Plus. Preserve Forward Deployment/Minelayer alternatives and reinforcement Pitcher omission. Compare Vostok."
+    },
+    "search:b3e56160d69bad6a932c555c62d7690ff2b6e9a243cd8dcf86be62b275e224eb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aba55015494c96505fff92be05212bf100094fc72e5105f054536a156899bbee",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Rudras: three variants, three occurrences. Two STR, ARM 4, BS 13, Immunity (AP), Climbing Plus, ECM: Hacker (-3), BS Attack (-3), BS Attack (SR-1), Tech-recovery, profile Repeater. Preserve Panzerfaust and reinforcement Red Fury modifiers. Compare Vostok and Stormbot."
+    },
+    "search:d9cc8ca5e610e9d2ff8546112a54a1361847e75c8fa21aaa3a4aba56eaa4093b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "299c0e30d74657b87642bcb103c577d0d519d609619146c82888843ce55cac10",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Stormbot: two variants, two occurrences. Two STR, ARM 3, BS 13, BS Attack (SR-1), profile Repeater, Heavy Rocket Launcher and Combi Rifle packages, with AVA differences. Compare Rudras and Vostok."
+    },
+    "search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f9fe83bcd385330f53862bc72b089aeb6e2ee72418d0c00367d1e3b79aecc192",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Vostok: three variants, five occurrences. Two STR, ARM 3, Mimetism (-6), Immunity (AP), Climbing Plus, ordinary loadout-specific Repeater and distinct reinforcement equipment and weapons. Compare Tsyklon, Rudras and Stormbot."
+    },
     "search:0683c280d76929a695d59a51c6d24e40d3598f1c5c754ed710ca4f07e1021b19": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "4834fe16d944a65f06bc6dfd72d03ff0ad93a3a2b09f2a0ab7b1408c54c57aa9",
@@ -10381,6 +10429,435 @@
     }
   },
   "pairReviews": {
+    "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81|search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882": {
+      "status": "accepted",
+      "fingerprint": "8defd031ebe87678996d2599a68ddf3539d4698929cb169b359295584b85d83b",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both Sputniks share S4, ARM 3, BTS 6, BS 12, MOV, Courage, Remote Presence and Climbing Plus. Tsyklon has one STR, profile-level Repeater, 360º Visor, X Visor and Spitfire or Feuerbach options with Chain Rifle and (ordinary profiles) Pitcher. Ordinary non-FTO alternatives in Nomads, Tunguska and Starco add Forward Deployment (+10), with the Spitfire alternative also gaining Minelayer (2) and Crazykoala. Vostok has two STR, Mimetism (-6) and Immunity (AP), with ordinary Mk12/Light Shotgun or Spitfire options; ordinary FTOs lack Repeater, unlike the non-FTOs. Vipera reinforcement Vostok has profile-level Repeater and Mk12 (PS=4) or AP Spitfire, while reinforcement Tsyklon lacks Pitcher.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/1"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/1"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/17"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/14"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/11"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/equips/1",
+            "/weapons/128",
+            "/skills/8",
+            "/skills/22",
+            "/skills/38",
+            "/skills/57",
+            "/skills/58",
+            "/equips/11",
+            "/equips/15",
+            "/weapons/14",
+            "/weapons/37",
+            "/weapons/43",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/131",
+            "/weapons/154"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:b3e56160d69bad6a932c555c62d7690ff2b6e9a243cd8dcf86be62b275e224eb|search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882": {
+      "status": "accepted",
+      "fingerprint": "1e92e33782ba0a6d5dae125dc628778794e741b5d495ab5aacb9bc567019ff3a",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both are two-STR S4 REMs with BTS 6, Courage, Remote Presence, Climbing Plus and Immunity (AP). Rudras trades Vostok's Mimetism (-6) for ARM 4, BS 13, ECM: Hacker (-3), BS Attack (-3), BS Attack (SR-1) and Tech-recovery; it has lower second MOV, CC and WIP, higher PH and a profile-level Repeater. Rudras offers K1 Marksman Rifle or Red Fury with Pulzar, Panzerfaust and Heavy Pistol, with Panzerfaust (+1SD) on the ordinary non-FTO Red Fury and both Ank reinforcement options; reinforcement Red Fury additionally has PS=6. Vostok has ordinary Mk12/Light Shotgun or Spitfire, with Repeater only on the ordinary non-FTOs; Vipera reinforcement instead has profile-level Repeater, Mk12 (PS=4) or AP Spitfire.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/11"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/extras/19",
+            "/filters/extras/25"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/21",
+            "/filters/extras/60"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/21",
+            "/filters/extras/62"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/equips/1",
+            "/weapons/128",
+            "/skills/8",
+            "/skills/38",
+            "/skills/58",
+            "/skills/63",
+            "/skills/105",
+            "/equips/31",
+            "/weapons/14",
+            "/weapons/78",
+            "/weapons/88",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/127",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:b3e56160d69bad6a932c555c62d7690ff2b6e9a243cd8dcf86be62b275e224eb|search:d9cc8ca5e610e9d2ff8546112a54a1361847e75c8fa21aaa3a4aba56eaa4093b": {
+      "status": "accepted",
+      "fingerprint": "bc04e87ac74d913474a238d080d1b9c2fe5910434f2bc9fd9bfde4bab7188de1",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both are two-STR S4 REMs with BS 13, BTS 6, Repeater, Courage, Remote Presence and BS Attack (SR-1). Rudras adds ARM 4, Climbing Plus, Immunity (AP), ECM: Hacker (-3), BS Attack (-3) and Tech-recovery. Stormbot has ARM 3, higher second MOV, CC and WIP but lower PH. Stormbot offers Heavy Rocket Launcher (+1B), Heavy Rocket Launcher FTO with E/M Mine, or Combi Rifle (+1B) FTO, all with Pulzar. Rudras instead offers K1 Marksman Rifle or Red Fury with Pulzar, Panzerfaust and Heavy Pistol; preserve ordinary and Ank reinforcement weapon modifiers and costs.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/extras/19",
+            "/filters/extras/25"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/21",
+            "/filters/extras/60"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/21",
+            "/filters/extras/62"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/equips/1",
+            "/weapons/128",
+            "/skills/38",
+            "/skills/58",
+            "/skills/63",
+            "/skills/105",
+            "/equips/31",
+            "/weapons/41",
+            "/weapons/60",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/88",
+            "/weapons/127",
+            "/weapons/142",
+            "/weapons/143"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:d9cc8ca5e610e9d2ff8546112a54a1361847e75c8fa21aaa3a4aba56eaa4093b|search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882": {
+      "status": "accepted",
+      "fingerprint": "3ed36776e07d4e46474a97f8743dfbe565b14f1e48f3baa51492f8d860d746a9",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both are two-STR S4 REMs with ARM 3, BTS 6, matching MOV, Courage and Remote Presence. Stormbot has BS 13 and BS Attack (SR-1), with a profile-level Repeater; Vostok has BS 12, one higher CC, Mimetism (-6), Immunity (AP) and Climbing Plus. Ordinary Vostok offers Mk12/Light Shotgun or Spitfire with Repeater on the non-FTOs only; its Vipera reinforcement has profile-level Repeater and Mk12 (PS=4) or AP Spitfire. Stormbot instead offers Heavy Rocket Launcher (+1B), Heavy Rocket Launcher FTO with E/M Mine, or Combi Rifle (+1B) FTO, all with Pulzar.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/11"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/21"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local heavy attack REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/equips/1",
+            "/weapons/128",
+            "/skills/8",
+            "/skills/38",
+            "/skills/58",
+            "/skills/63",
+            "/weapons/14",
+            "/weapons/41",
+            "/weapons/60",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/142",
+            "/weapons/154"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:46832773a7d527b5630347c84f140e2f0823ad7652b9863cac665a3ba4bdb01d|search:4f773d10f900bbb184bee059e264f9b5b59ed8856ddd5a8ad6b4539211a1bb8e": {
       "status": "accepted",
       "fingerprint": "ce614addfe1a6d030bf0b41d776db999b4594b3dd54e7cab2be8306f51192e03",

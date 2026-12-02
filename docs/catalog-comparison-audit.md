@@ -3743,6 +3743,31 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: heavier S4 attack REMs (Tsyklon, Vostok, Rudras and Stormbot).
 
+### Systematic checkpoint 116 — heavier S4 attack REMs
+
+Reviewed Tsyklon, Vostok, Rudras and Stormbot across 15 Army-local
+occurrences and twelve exact payload variants. Accepted four comparisons:
+Tsyklon–Vostok, Vostok–Rudras, Rudras–Stormbot and Vostok–Stormbot.
+
+Tsyklon has one STR, 360º Visor, X Visor, Climbing Plus and Repeater;
+its ordinary non-FTO alternatives add Forward Deployment (+10), with
+Minelayer (2) and Crazykoala on the Spitfire alternative. Vostok has two
+STR, Mimetism (-6), Immunity (AP) and Climbing Plus, with Repeater only
+on ordinary non-FTO loadouts. Rudras has two STR, ARM 4, BS 13,
+Immunity (AP), Climbing Plus, ECM: Hacker (-3), BS Attack (-3),
+BS Attack (SR-1), Tech-recovery and Repeater. Stormbot shares two STR,
+BS 13 and BS Attack (SR-1), but has ARM 3 and distinct Heavy Rocket
+Launcher and Combi Rifle packages. Preserve weapon modifiers, FTO
+scope, Army-local AVA and reinforcement loadouts, including profile-level
+Repeater on reinforcement Vostok.
+
+Report: `local/research/catalog-comparisons/systematic-116-final.json`.
+493 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+976/1,699 items reviewed, including 55/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining specialist REMs and comparable peripheral teams.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
