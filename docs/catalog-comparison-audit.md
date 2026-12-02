@@ -3692,6 +3692,30 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: servant REM family.
 
+### Systematic checkpoint 114 — servant REMs
+
+Reviewed Palbot, Yaozao, Yudbot, Nasmat, Zondbot, Slave Drone and
+Elektronik across 49 Army-local occurrences and 21 exact payload variants.
+Accepted six comparisons with Palbot as the reference.
+
+All seven have S1, Peripheral (Servant), Mimetism (-3), Courage and
+PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order
+listed. The first six share identical numeric profile attributes and cost
+3 points. Elektronik costs 2 points and has lower MOV, CC, PH, WIP and
+BTS. Preserve Army-local AVA 1–4, Yaozao's explicit ordinary No Cube
+and Not Impetuous, and Slave Drone's explicit ordinary Not Impetuous.
+The reinforcement variants retain their respective loadout and cost;
+Yaozao and Slave Drone omit those ordinary characteristic annotations.
+Do not infer opposite characteristics from absent annotations.
+Embedded servants remain scoped to their parent Unit and loadouts.
+
+Report: `local/research/catalog-comparisons/systematic-114-final.json`.
+486 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+968/1,699 items reviewed, including 47/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: guided missile REM family (check existing review coverage first).
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,48 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698",
+        "search:7defc70abee30af917903af061f5b57e91b77c3a75482e9805320c6c9c2f3374"
+      ]
+    },
+    {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:2471dc246bde2693e8a0e1a6718d3db19c1c933c04fe9429790db42fb8fa514d",
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698"
+      ]
+    },
+    {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698",
+        "search:84dfdf822ccf173aa07fb661df41a17194890ad62d226a3ca9aa8018b8f3e6ad"
+      ]
+    },
+    {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698",
+        "search:8059e7c897856a4e8600bc96a08d5b4251dbd5707383149f7eb0ddcf06e457ab"
+      ]
+    },
+    {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698",
+        "search:94cd1cd3869b615070074bc57f0d1783eb2285f37bfdea2d84421aa19c78e3bf"
+      ]
+    },
+    {
+      "facet": "unit-servant-remote",
+      "endpoints": [
+        "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698",
+        "search:eac4d53f911ccb9831e5110667e3c9c998483a01798ebf1af8ba339a2aa5edda"
+      ]
+    },
+    {
       "facet": "unit-baggage-support-remote",
       "endpoints": [
         "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2",
@@ -5456,6 +5498,41 @@
     }
   },
   "itemReviews": {
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "680b63f019e44cb3f4f0c45ada7db243a6de4d9e7679d29879f6675d3201c6b5",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Palbot: four variants, eight occurrences; 3-point S1 servant profile, AVA 3 in PanOceania, 4 in Acontecimento, otherwise 2. Reference peer for six standalone servant REMs."
+    },
+    "search:7defc70abee30af917903af061f5b57e91b77c3a75482e9805320c6c9c2f3374": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7a721cd7ead0491cd255d96425c87206db1c05beeba4b0e6161d5d2d2fb2f17c",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Yaozao: four variants, eleven occurrences. Ordinary explicit No Cube and Not Impetuous, AVA 2–4. Reinforcement variants omit both annotations, AVA 2. Compare Palbot."
+    },
+    "search:2471dc246bde2693e8a0e1a6718d3db19c1c933c04fe9429790db42fb8fa514d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8959536ab70fbae65029f2102c4b07c9da56f2dd37e8f9f1c3259d39ec8728db",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Yudbot: three variants, eight occurrences. Matching 3-point profile and loadout; AVA 2 or 4, including AVA 2 reinforcements. Compare Palbot."
+    },
+    "search:84dfdf822ccf173aa07fb661df41a17194890ad62d226a3ca9aa8018b8f3e6ad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "17d659c26a9dfd1e6bea87d5d5ac0156a71dad8ee7ab89e6cd22cd8381d2009a",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Nasmat: three variants, seven occurrences. Matching 3-point profile and loadout; AVA 2 or 4, including AVA 2 Melek reinforcement. Compare Palbot."
+    },
+    "search:8059e7c897856a4e8600bc96a08d5b4251dbd5707383149f7eb0ddcf06e457ab": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d03025b684dfd058d1983acdcbf0c7e85fd3bce20727b5820d7c4aae40781f6a",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Zondbot: three variants, six occurrences. Matching 3-point profile and loadout; AVA 4 in Bakunin and Vipera reinforcement, otherwise 2. Compare Palbot."
+    },
+    "search:94cd1cd3869b615070074bc57f0d1783eb2285f37bfdea2d84421aa19c78e3bf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2bcac38c82f9956d94ed854b93699b6f531bd1fbb7769e53f61e284c4d6df758",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Slave Drone: two variants, six occurrences. Matching 3-point profile and loadout; AVA 2, ordinary explicit Not Impetuous absent in Exrah reinforcement. Compare Palbot."
+    },
+    "search:eac4d53f911ccb9831e5110667e3c9c998483a01798ebf1af8ba339a2aa5edda": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5927360b31389ad3acad1454a4e637e8760fc23d31522da4381ae7052b8e0582",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Elektronik: two variants, three occurrences. 2-point servant REM with lower MOV, CC, PH, WIP and BTS; AVA 1 in Tartary, 2 elsewhere. Compare Palbot."
+    },
     "search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "48e26bacf261fd73c32a2cfe853ba7677963d4a658af83fc68f1ad6da7d22082",
@@ -10263,6 +10340,590 @@
     }
   },
   "pairReviews": {
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698|search:7defc70abee30af917903af061f5b57e91b77c3a75482e9805320c6c9c2f3374": {
+      "status": "accepted",
+      "fingerprint": "2094982ec362bd9884902ff4974a3fcfcad20aa3e35e12d033bfd4cc1a7eb3ed",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Both have matching profile statistics and cost 3 points. Ordinary Yaozao explicitly lists No Cube and Not Impetuous, unlike Palbot; its Daebak and Hayabusa reinforcement variants omit both annotations. Yaozao has AVA 4 in Invincible Army, 3 in Yu Jing, White Banner and the three JSA Armies, or 2 elsewhere, including reinforcements. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/chars/5",
+            "/filters/chars/7"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/53",
+            "/filters/chars/6",
+            "/filters/chars/8"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/chars/6",
+            "/filters/chars/7"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/14"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:2471dc246bde2693e8a0e1a6718d3db19c1c933c04fe9429790db42fb8fa514d|search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698": {
+      "status": "accepted",
+      "fingerprint": "706c1c620ab348dece0781bff4ac75afc9cfaa2de9b35fb9218cf5a42f82dce5",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Both have matching profile statistics and cost 3 points. Yudbot has AVA 4 in Steel Phalanx, Operations and O-12, or 2 in ALEPH, Starmada, Torchlight Brigade and its reinforcement groups. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/42"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/57"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/23"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698|search:84dfdf822ccf173aa07fb661df41a17194890ad62d226a3ca9aa8018b8f3e6ad": {
+      "status": "accepted",
+      "fingerprint": "295930879c4439442953f261c3e9645225b0b0c282cbfd6c9873d785f99f9a4c",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Both have matching profile statistics and cost 3 points. Nasmat has AVA 4 in Haqqislam, Ramah Taskforce and Dahshat, or 2 in Hassassin Bahram, Qapu Khalqi, Druze and Melek reinforcements. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/10"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/51"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/43"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698|search:8059e7c897856a4e8600bc96a08d5b4251dbd5707383149f7eb0ddcf06e457ab": {
+      "status": "accepted",
+      "fingerprint": "2511028bc6b5e23c8ebcad2b824cedb6157c3fb869e6de766e7de594daa95a26",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Both have matching profile statistics and cost 3 points. Zondbot has AVA 4 in Bakunin and Vipera reinforcements, or 2 in the remaining reviewed Armies. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/49"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/46"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/15"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698|search:94cd1cd3869b615070074bc57f0d1783eb2285f37bfdea2d84421aa19c78e3bf": {
+      "status": "accepted",
+      "fingerprint": "e40501cab000ee0640ee6e656c2283349a177872b4c30ffddbdcd6b2e2cbde2f",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Both have matching profile statistics and cost 3 points. Slave Drone has AVA 2 throughout; ordinary profiles explicitly list Not Impetuous, unlike Palbot, but the Exrah reinforcement profile omits that annotation. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/chars/7"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/12"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:5385bd511650f806673e69062e4884c60247942a1ec5680692cf70141c56c698|search:eac4d53f911ccb9831e5110667e3c9c998483a01798ebf1af8ba339a2aa5edda": {
+      "status": "accepted",
+      "fingerprint": "70081b3150bc2bf10f81d6a95074c37352e6bcba19bd433ab5db9b1835e47b80",
+      "reason": "Verified every exact indexed Army variant and representative source identity and qualifier mappings. Empty extras, ordering and explicit single quantities do not establish gameplay differences; absent characteristic annotations are not positive claims of the opposite characteristic.",
+      "description": "Both are S1 Peripheral (Servant) REMs with Mimetism (-3), Courage and PARA CC Weapon (-3), a single 0 SWC loadout and no independent Order listed. Elektronik costs 2 rather than 3 points, with MOV 4-4 rather than 6-4, CC 10 rather than 11, PH 9 rather than 10, WIP 12 rather than 13 and BTS 0 rather than 3. Other numeric profile attributes match. Elektronik has AVA 1 in Tartary and 2 in Ariadna and Kosmoflot. Palbot has AVA 3 in PanOceania, 4 in Acontecimento and 2 in other reviewed Armies, including Code Capital reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/41"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Army-local servant REM profile and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/77",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2|search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a": {
       "status": "accepted",
       "fingerprint": "347732616c701d9a160a61241453be4f80183c33b70776733bebfcd263b65bad",
