@@ -5101,6 +5101,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 assault infantry, including Crane Agents and
 Knights of Montesa where meaningful comparisons fit.
 
+### Systematic checkpoint 185 — specialized S2 assault and concealed deployment
+
+Reconciled eleven exact Army occurrences and thirty-five selectable
+packages across six Units. Accepted Crane Agents versus Asawira for elite
+melee and command roles, Domaru versus non-motorized Montesa for low-cost
+assault roles, and DaoFei versus Ayyar for concealed-deployment specialists.
+Compared all retrieved profile groups with the pinned normalized index;
+all matched, and all referenced metadata identities and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-185-final.json`.
+579 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,118/1,699 items reviewed, including 197/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints where source complexity permits;
+consider remaining assault, deployment and specialist infantry cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

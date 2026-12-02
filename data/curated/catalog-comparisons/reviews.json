@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-elite-melee-command-heavy-infantry",
+      "endpoints": [
+        "search:24137f7153661d0ad72b03108bde2f2a9014c2edeb3a05e9f63e9b974920ce68",
+        "search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334"
+      ]
+    },
+    {
+      "facet": "unit-s2-low-cost-melee-assault-heavy-infantry",
+      "endpoints": [
+        "search:486bf0d8ef1e6d0ed6f411486dbaec5d2f75b16789f41143c40b9b16736b9d60",
+        "search:617165b929d050ee3493c63c24605f5e669c7664cd0e8c519f799d82a803c1e0"
+      ]
+    },
+    {
+      "facet": "unit-s2-concealed-deployment-specialist-heavy-infantry",
+      "endpoints": [
+        "search:12284def0ea4c91a0f3fc551fbd79b1887e3b16ab905537391d320fbf14d54f7",
+        "search:6a34766de064862105f8789bf5749956cc799397af72f811f543e28d1f0fe9df"
+      ]
+    },
+    {
       "facet": "unit-s2-mimetism-close-combat-specialists",
       "endpoints": [
         "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0",
@@ -6128,6 +6149,36 @@
     }
   },
   "itemReviews": {
+    "search:12284def0ea4c91a0f3fc551fbd79b1887e3b16ab905537391d320fbf14d54f7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "705220aec28bd76a6bae67cda8593de00d7e3fe7e3108689d8e8d3290e59412c",
+      "reason": "Reconciled two Army occurrences and four packages, Camouflage, Infiltration, Surprise Attack, Mimetism, Specialist Operative, hacking and Lieutenant options. Accepted comparison with Hassassin Ayyar."
+    },
+    "search:24137f7153661d0ad72b03108bde2f2a9014c2edeb3a05e9f63e9b974920ce68": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e52eb25341536fa028c017ead081b5bfb4506c967315e3293ab0b5065d4b269",
+      "reason": "Reconciled two Army occurrences and eight packages, Martial Arts L2, Frenzy, Berserk, Regeneration, Doctor, weapon and Lieutenant options. Accepted comparison with Crane Agents."
+    },
+    "search:486bf0d8ef1e6d0ed6f411486dbaec5d2f75b16789f41143c40b9b16736b9d60": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7b5650da0f9dc3e2d2d3098cf7605f150746ff493baec0a97ea210699e9ca865",
+      "reason": "Reconciled two Army occurrences and seven packages, Martial Arts L3, CC and BS Attack modifiers, Frenzy, Berserk, Forward Observer and additional Lieutenant Order options. Accepted comparison with non-motorized Knights of Montesa."
+    },
+    "search:617165b929d050ee3493c63c24605f5e669c7664cd0e8c519f799d82a803c1e0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d88ee791f6b72d35fb24b6244911b477839145f9a3f7ad71e46f097410d7a82b",
+      "reason": "Reconciled three non-motorized Army occurrences and four packages, Limited Cover, Impetuous, Mimetism, ranged modifiers, forward deployment and Paramedic options. Accepted comparison with Domaru."
+    },
+    "search:6a34766de064862105f8789bf5749956cc799397af72f811f543e28d1f0fe9df": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "26d824c4567f8f788038c4a3f0147768dcf5ccd8441eff4ce90aaa5c3d585f92",
+      "reason": "Reconciled Hassassin Bahram occurrence and five packages, Holoprojector, Bangbomb, Hidden Deployment, Surprise Attack, Specialist Operative, shooting modifiers and optional Forward Deployment. Accepted comparison with DaoFei."
+    },
+    "search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b0d259450fdc69006ce6ca3679e0a30a038843cb86d3f5358e50badff13dc2d6",
+      "reason": "Reconciled Imperial Service occurrence and seven packages, Martial Arts L3, Dodge, Combat Instinct, Sensor, X Visor, hacking, command and local SWC distinctions. Accepted comparison with Asawira."
+    },
     "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3ffaddf4ef38b21c6fbcefe114e7018408d0b47ed5f2f3c68f19bb49a1f1b1eb",
@@ -11690,6 +11741,315 @@
     }
   },
   "pairReviews": {
+    "search:12284def0ea4c91a0f3fc551fbd79b1887e3b16ab905537391d320fbf14d54f7|search:6a34766de064862105f8789bf5749956cc799397af72f811f543e28d1f0fe9df": {
+      "status": "accepted",
+      "fingerprint": "16ba549633ec13b6f60df55036e2a634494bee97e2d9ade10f9a159c74aedf63",
+      "reason": "Reconciled three Army occurrences and nine selectable packages. Shared two-VITA heavy infantry Surprise Attack and concealed deployment roles, contrasting Camouflage/Infiltration with Hidden Deployment/Holoprojector and specialist packages.",
+      "description": "DaoFei and Hassassin Ayyar are S2 heavy infantry with BS 13, BTS 3, two VITA, MOV 15-5 cm, Stealth and Surprise Attack. DaoFei have CC 19, PH 14, WIP 13, ARM 4, Surprise Attack (-3), Camouflage, Dodge (+2.5 cm), Infiltration, Mimetism (-3) and Terrain (Total). They offer AP Spitfire Specialist Operative (52 points/1.5 SWC) or MULTI Rifle (PS=6) Hacker with Hacking Device (52/0.5), each also available as Lieutenant at identical cost. All carry D-Charges, Kobra Pistol (PS=6) and CC Weapon. Ayyar have CC 17, PH 13, WIP 14, ARM 3, Surprise Attack (-6), Triangulated Fire, Hidden Deployment, Specialist Operative, Religious Troop, Holoprojector and Bangbomb (+4). They offer AP Rifle/E/Mitter (40/0) or Thunderbolt (AP)/Zapper (39/0) with BS Attack (+1B); Forward Deployment (+10 cm) packages are Breaker Rifle/Zapper/Panzerfaust/Drop Bears (38/0), AP Marksman Rifle/Zapper/Drop Bears (39/0), or Breaker Rifle/Zapper/Panzerfaust/Disco Baller (38/0). All carry Viral Pistol (+1B) and CC Weapon. DaoFei emphasize stronger armour and PH, Infiltration and Camouflage, powerful ranged weapons, hacking and Lieutenant options; Ayyar emphasize lower points and zero SWC, stronger Surprise Attack, Hidden Deployment and Holoprojector, universal specialist access and varied close- and mid-range utility. All generate one Regular Order; DaoFei Lieutenant alternatives add one Lieutenant Order. DaoFei are AVA 1 in Yu Jing and 2 in White Banner; Ayyar are AVA 2 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/42",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/50",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/23",
+            "/skills/39",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/76",
+            "/skills/113",
+            "/equips/3",
+            "/equips/6",
+            "/equips/36",
+            "/weapons/9",
+            "/weapons/12",
+            "/weapons/14",
+            "/weapons/35",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/62",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/167",
+            "/weapons/176",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:24137f7153661d0ad72b03108bde2f2a9014c2edeb3a05e9f63e9b974920ce68|search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334": {
+      "status": "accepted",
+      "fingerprint": "35a2dc14b770c0663010b335e1e74e3311b084b5239959994fe49d00ffde8093",
+      "reason": "Reconciled three Army occurrences and fifteen selectable packages. Shared elite two-VITA assault and Lieutenant roles with high melee attributes, differentiated by command, specialist, recovery and weapon options.",
+      "description": "Crane Agents and Asawira are S2 heavy infantry with ARM 4, WIP 14, two VITA, MOV 15-5 cm and Stealth. Crane Agents have CC 24, BS 13, PH 13, BTS 6, Martial Arts L3, Courage, Dodge (+7.5 cm), Combat Instinct and X Visor. They offer AP HMG (49 points/1.5 SWC), AP Spitfire (47/1), MULTI Rifle with Sensor and Triangulated Fire (41/0), or MULTI Rifle Hacker with Hacking Device (45/0.5). Lieutenant alternatives are AP HMG (49/1), AP Spitfire (47/0) and MULTI Rifle with Sensor and Triangulated Fire (41/+1.5 SWC as represented by Army). All carry Pulzar (+1B), MULTI Pistol and DA CC Weapon (PS=5). Asawira have CC 23, BS 14, PH 14, BTS 9, Martial Arts L2, Frenzy, Berserk (+3), Dodge (+5 cm), Regeneration and Religious Troop. They offer AP Rifle/Light Shotgun (33/0), Viral Rifle (PS=6)/Light Shotgun (35/0), Boarding Shotgun (+1B)/Disco Baller (32/0), AP Spitfire (38/1.5), AP Rifle/Light Shotgun Doctor (+3) with MediKit (37/0), or Boarding Shotgun (+1B) Doctor (+3) with MediKit (35/0); AP Rifle and AP Spitfire Lieutenant alternatives cost 33/0 and 38/1.5. All carry Nanopulser, Pistol and DA CC Weapon (PS=5). Crane Agents emphasize close-combat training, longer Dodge movement, X Visor, Sensor and hacking, plus discounted or bonus-SWC Lieutenant packages. Asawira emphasize lower points costs, stronger BTS, BS and PH, Regeneration and medical support, with Frenzy as a distinct constraint. All generate one Regular Order; Lieutenant options also generate one Lieutenant Order. Crane Agents are AVA 3 in Imperial Service; Asawira are AVA 1 in Haqqislam and 3 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/39",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/14",
+            "/skills/20",
+            "/skills/27",
+            "/skills/29",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/76",
+            "/skills/82",
+            "/skills/92",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/15",
+            "/weapons/7",
+            "/weapons/12",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/97",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/177"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:486bf0d8ef1e6d0ed6f411486dbaec5d2f75b16789f41143c40b9b16736b9d60|search:617165b929d050ee3493c63c24605f5e669c7664cd0e8c519f799d82a803c1e0": {
+      "status": "accepted",
+      "fingerprint": "ce94bf221415dd5e47ef87fd649e9540415a7e510ddabaf464d168bcee52b61a",
+      "reason": "Reconciled five Army occurrences and eleven selectable packages. Low-cost melee-oriented two-VITA heavy infantry with materially different ranged modifiers, command, objective roles, cover and Order generation.",
+      "description": "Domaru and non-motorized Knights of Montesa are S2 heavy infantry with two VITA and WIP 13, offering inexpensive close-combat-capable assault packages. Domaru have CC 24, BS 12, PH 14, ARM 3, BTS 3, MOV 15-5 cm, Martial Arts L3, CC Attack (Shock), BS Attack (SR-1), Courage, Dodge (+5 cm), Frenzy, Stealth and Berserk. They offer Chain Rifle/Contender/E/M Grenades with AP CC Weapon (PS=4) (19 points/0 SWC) or E/M CC Weapon (PS=4) (20/0), Boarding Shotgun/E/M Grenades (23/0), Spitfire (31/1.5), Combi Rifle/E/M Grenades/Flash Pulse Forward Observer (27/0), or Lieutenant (+1 Order) alternatives of the Chain Rifle/E/M CC Weapon (23/0) and Spitfire (35/1.5). All carry Pistol and the listed AP or E/M CC Weapon (PS=4). Knights of Montesa have CC 23, BS 13, PH 13, ARM 4, BTS 6, MOV 10-10 cm, Martial Arts L2, Limited Cover, Terrain (Aquatic/Jungle), BS Attack (+1SD), Mimetism (-3), Religious Troop and Impetuous. They offer Red Fury (32/1.5), Boarding Shotgun Paramedic with MediKit (26/0), or Spitfire/Drop Bears (35/1.5), all with Forward Deployment (+20 cm); a Boarding Shotgun/Blitzen Paramedic with MediKit (20/0) lacks that deployment skill. All carry Boarding Pistol and DA CC Weapon (PS=6). Domaru emphasize stronger melee training, longer first MOV value, Dodge, low-cost assault, Forward Observer and two-Lieutenant-Order command options; Montesa emphasize stronger armour and BTS, Mimetism, additional Impetuous activation, ranged modifiers and affordable Paramedic packages. Both generate one Regular Order; Domaru Lieutenant packages add two Lieutenant Orders, while Montesa add one Impetuous Order on every package. Domaru are AVA 2 in JSA and 5 in Oban; non-motorized Montesa are AVA 2 in Acontecimento and Varuna and 1 in Military Orders.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/39",
+            "/filters/extras/46",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/38",
+            "/filters/extras/45",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/20",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/24",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/23",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/63",
+            "/skills/74",
+            "/skills/82",
+            "/skills/88",
+            "/skills/98",
+            "/equips/7",
+            "/weapons/6",
+            "/weapons/28",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/47",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/57",
+            "/weapons/59",
+            "/weapons/71",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0|search:f7de816c531b1fd7a03a96f2b9c9a31fdb3badc564cb993f10468e1756f6277a": {
       "status": "accepted",
       "fingerprint": "b3ce75b0e70de59957a9a12aa48353e38e2781e05d7f33ed2ea74221b7202001",
