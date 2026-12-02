@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-bs14-ecm-x-visor-heavy-infantry",
+      "endpoints": [
+        "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907",
+        "search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8"
+      ]
+    },
+    {
       "facet": "unit-s5-religious-warhorse-assault-heavy-infantry",
       "endpoints": [
         "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4",
@@ -5981,6 +5988,16 @@
     }
   },
   "itemReviews": {
+    "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fa58ce501045fafdda7aed25e9035bb02cc97c20bfa4b8ee4671f78e9618c0f9",
+      "reason": "Reconciled exact Svalarheima occurrence, both selectable packages, Albedo, ECM, X Visor, Burst and Terrain modifiers, Orders and AVA. Accepted comparison with the Charontids."
+    },
+    "search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bde0b486d83331defd6cfba3750d3a25bffefb526d54c5f60a607077f2831d4d",
+      "reason": "Reconciled exact Combined Army occurrence, all six selectable packages, visor and upgraded Hacker distinctions, Mnemonica, No Wound Incapacitation, Lieutenant Orders, modifiers and AVA. Accepted comparison with Bøyg."
+    },
     "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8615af045af6bc60d189ea98d2d9bf525d17314dd62646ec0863aadeeec8e768",
@@ -11363,6 +11380,78 @@
     }
   },
   "pairReviews": {
+    "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907|search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8": {
+      "status": "accepted",
+      "fingerprint": "350e4666850949f9682b4bc9beedeefb53b88b81fdd74995fe447d490cd89d49",
+      "reason": "Reconciled both exact Army occurrences and eight selectable loadouts, common profile attributes and equipment, distinct attack and protective modifiers, command and Hacker options, Orders and availability.",
+      "description": "Bøyg Soldiers and the Charontids are S5 heavy infantry with BS 14, ARM 5, BTS 6, two VITA, ECM: Hacker (-3) and X Visor. Bøyg has MOV 10-10 cm, WIP 12, BS Attack (+1B), Albedo (-6) and Terrain (Total). Its two 44-point options provide a Missile Launcher (1.5 SWC) or Mk12 (0 SWC), both with Disco Baller, Heavy Pistol and CC Weapon (PS=7). The Charontids have MOV 15-5 cm, WIP 16, Courage, Mnemonica, No Wound Incapacitation and Dodge (+2.5). The 67-point Plasma Rifle and 70-point AP HMG packages have Multispectral Visor L3 and cost 0 and 1.5 SWC respectively; their matching Lieutenant options cost 0 and 1 SWC. The 69-point/0.5 SWC Hacker instead carries Hacking Device Plus (Upgrade: SR-1), Plasma Rifle and Sepsitor Plus; its 71-point Lieutenant variant costs 0.5 SWC and generates two Lieutenant Orders. All Charontids carry Pulzar (+1B), AP Heavy Pistol and Shock CC Weapon (PS=7). Bøyg emphasizes economical fire support, additional Burst and Albedo; the Charontids combine stronger wound tolerance and WIP with advanced detection or hacking and command options. Both generate one Regular Order, with additional Lieutenant Orders only on the indicated Charontids options. Bøyg is AVA 2 in Svalarheima's Winter Force; the Charontids are AVA 1 in Combined Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/43",
+            "/filters/extras/51"
+          ],
+          "section": "Bøyg profile, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/45",
+            "/filters/extras/60"
+          ],
+          "section": "Charontids profile, selectable packages, Orders and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/63",
+            "/skills/80",
+            "/skills/113",
+            "/equips/4",
+            "/equips/14",
+            "/equips/15",
+            "/equips/20",
+            "/equips/31",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/78",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/142",
+            "/weapons/146",
+            "/weapons/147"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4|search:f4d9fce3163beca560470b7b8d5250a78b017f758cebb7b206a57420ecbb5f4f": {
       "status": "accepted",
       "fingerprint": "ffc8321c993486e3e75b158fc6d00f69cba0845b0876218e27147303988f53c6",

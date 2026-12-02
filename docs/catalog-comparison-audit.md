@@ -4881,6 +4881,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue the remaining S5 heavy infantry cohort.
 
+### Systematic checkpoint 172 — Bøyg Soldiers and the Charontids
+
+Reconciled the two exact Army occurrences and all eight selectable loadouts.
+Accepted their S5 BS 14, ECM and X Visor heavy infantry comparison, contrasting
+Bøyg's lower-cost fire support, Burst and Albedo with the Charontids' wound
+tolerance, WIP, advanced visor or Hacker packages and Lieutenant options.
+Preserved local modifiers, weapon alternatives, Orders and availability.
+
+Report: `local/research/catalog-comparisons/systematic-172-final.json`.
+556 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,078/1,699 items reviewed, including 157/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue the remaining S5 heavy infantry cohort, including AJAX, Kiel-Saan,
+Knights of the Holy Sepulchre, Taskmasters and Sù-Jiàn.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
