@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-nomad-light-heavy-tag",
+      "endpoints": [
+        "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351",
+        "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf"
+      ]
+    },
+    {
       "facet": "unit-panoceania-mobile-mimetism-tag",
       "endpoints": [
         "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e",
@@ -5827,6 +5834,16 @@
     }
   },
   "itemReviews": {
+    "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f6b009aa4d091b0677dc7d3d643629b57328306ce3618c25b177c848585654d4",
+      "reason": "Reviewed both exact Army variants, differing in AVA and Corregidor Deepspace characteristic; sole NCO MULTI HMG selection, AP Mine Dispenser, mandatory Ancillary Robbybot and local modifiers. Accepted comparison with Gecko."
+    },
+    "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eefd6e38a947a79477dfd7a7c9be668f9da876f098d0ada31f624e15507ae9af",
+      "reason": "Reviewed both exact Army variants differing in AVA, all three weapon packages, BS Attack modifiers, Zero-G terrain on TAG and mandatory Ancillary Robbybot, and local modifiers. Accepted comparison with Gator."
+    },
     "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c0a89ed5cc3237b20d0893d6401b58ea8ced462d4a9f82e7de413e06e8dc1931",
@@ -11034,6 +11051,109 @@
     }
   },
   "pairReviews": {
+    "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351|search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf": {
+      "status": "accepted",
+      "fingerprint": "242ae939476183a0f602ce6bf61bb20bce1bf043334f23fd29e3f75ba71876a6",
+      "reason": "Reviewed all four exact Army variants and occurrences, four distinct selectable packages, local modifiers and mandatory two-point Robbybots. Compared cheaper S6 fire support and stronger S7 assault capability, preserving AVA and Corregidor Deepspace differences.",
+      "description": "Gecko and Gator are Nomad three-STR TAGs sharing BTS 6, WIP 13, Tactical Awareness, one Regular and one Tactical Awareness Order, Dodge (PH=11), Gizmokit (PH=11), ECM: Guided (-6), ECM: Hacker (-3) and a mandatory two-point Ancillary Robbybot. Gecko is S6, MOV 15-5 cm, BS 13, CC 15, PH 14, ARM 6, with BS Attack (+1B), BS Attack (SR-2) and Terrain (Zero-G). Its three selections are 54 points/1 SWC (MULTI Marksman Rifle, Panzerfaust), 55 points/1 SWC (Mk12, Blitzen) and 49 points/0 SWC (Vulkan Shotgun, Panzerfaust); all have Chain Rifle and CC Weapon (PS=6). Gator is S7, MOV 15-10 cm, BS 14, CC 21, PH 15, ARM 8, with CC Attack (-3), Dodge (+5 cm), BS Attack (SR-1) and NCO. Its sole 73-point/1.5 SWC selection has MULTI HMG, Chain Rifle (+1B), Mine Dispenser (AP) and E/M CC Weapon (PS=5). Gecko offers lower-cost fire support and shorter-range assault alternatives; Gator offers a more heavily armoured long-range and melee-capable package with NCO and deployable area denial. Both unarmed S1 Robbybots have MOV 15-10 cm, ARM 0, BTS 3, PH 10, WIP 13, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative; Gecko's additionally has Terrain (Zero-G). Gecko has AVA 2 in Nomads and 4 in Corregidor; Gator has AVA 1 and 2 respectively, and has the Deepspace characteristic only in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/18",
+            "/units/39",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/21",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/52",
+            "/filters/extras/53",
+            "/filters/extras/70",
+            "/filters/chars/0",
+            "/filters/chars/1",
+            "/filters/chars/6",
+            "/filters/chars/7",
+            "/filters/chars/8"
+          ],
+          "section": "Gator and Gecko Nomads profiles, selections, Robbybot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/10",
+            "/units/39",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/21",
+            "/filters/extras/37",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/49",
+            "/filters/extras/50",
+            "/filters/extras/63",
+            "/filters/chars/0",
+            "/filters/chars/1",
+            "/filters/chars/2",
+            "/filters/chars/7",
+            "/filters/chars/8",
+            "/filters/chars/9"
+          ],
+          "section": "Gator and Gecko Corregidor profiles, selections, Robbybot, Deepspace and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/74",
+            "/skills/77",
+            "/skills/86",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/28",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/57",
+            "/weapons/101",
+            "/weapons/104",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/127",
+            "/weapons/182"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e|search:78aff64ab1906d6ad853193a1231cc5eea9fcdacf63daaf022909018c2b66fd4": {
       "status": "accepted",
       "fingerprint": "47560e7d4be0b68ad0b46eb4d5779ab3fc7152554b8f62c31aabd556f8f15fca",

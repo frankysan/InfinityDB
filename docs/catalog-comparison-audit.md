@@ -4506,6 +4506,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue lighter TAGs, including Gecko and related low-cost fire-support
 or assault configurations; preserve distinct pilots and reinforcement variants.
 
+### Systematic checkpoint 151 — Gecko and Gator
+
+Reviewed all four exact Army variants and occurrences across Nomads and
+Corregidor, and four distinct selectable packages. Accepted the light/heavy
+Nomad TAG comparison: Gecko's 49–55-point S6 selections with BS Attack
+(+1B), BS Attack (SR-2) and Zero-G terrain versus Gator's 73-point S7
+MULTI HMG package with ARM 8, NCO, melee modifiers and AP Mine Dispenser.
+Preserve distinct AVA, Gator's Corregidor-only Deepspace characteristic,
+and Gecko's Zero-G Robbybot capability. Both include mandatory two-point
+Ancillary Robbybots.
+
+Report: `local/research/catalog-comparisons/systematic-151-final.json`.
+534 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,043/1,699 items reviewed, including 122/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining TAG groups, including Lizard and Bultrak; consider
+Triphammer separately because of its extensive exact variant inventory.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
