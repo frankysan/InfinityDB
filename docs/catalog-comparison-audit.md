@@ -4897,6 +4897,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue the remaining S5 heavy infantry cohort, including AJAX, Kiel-Saan,
 Knights of the Holy Sepulchre, Taskmasters and Sù-Jiàn.
 
+### Systematic checkpoint 173 — remaining S5 heavy infantry
+
+Reconciled seven Army occurrences and thirteen selectable loadouts across five
+Units. Accepted AJAX versus Kiel-Saan for close-combat assault, Taskmasters
+versus Holy Sepulchre for ranged and melee utility, and Sù-Jiàn versus Holy
+Sepulchre for mobile assault and offensive modifiers. Preserved form changes,
+Symbiont Armor, Fireteam and command options, Orders and source-local modifiers.
+All 21 S5 heavy infantry Units identified in checkpoint 165 are now reviewed.
+
+Report: `local/research/catalog-comparisons/systematic-173-final.json`.
+559 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,083/1,699 items reviewed, including 162/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: identify coherent S2 heavy infantry cohorts from the pinned Unit index.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

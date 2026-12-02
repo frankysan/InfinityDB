@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-berserk-martial-arts-assault",
+      "endpoints": [
+        "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76",
+        "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557"
+      ]
+    },
+    {
+      "facet": "unit-s5-stealth-close-combat-ranged-utility",
+      "endpoints": [
+        "search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d",
+        "search:e50d48c88bf4bb63acf16ae41208ebe8d3faf5d022197a7ccaac0aba05d2834e"
+      ]
+    },
+    {
+      "facet": "unit-s5-bs14-sr1-mobile-assault",
+      "endpoints": [
+        "search:a3dd6b4dfd0e2cdff526e30cb1cadd7ca9f06b1c57a7fd3acde6865a35f777b2",
+        "search:e50d48c88bf4bb63acf16ae41208ebe8d3faf5d022197a7ccaac0aba05d2834e"
+      ]
+    },
+    {
       "facet": "unit-s5-bs14-ecm-x-visor-heavy-infantry",
       "endpoints": [
         "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907",
@@ -5988,6 +6009,31 @@
     }
   },
   "itemReviews": {
+    "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "814aa75c1a5711e39a6fe539dde7d5bfbd79f7f52d5cf6e044580d89a41798bb",
+      "reason": "Reconciled exact Steel Phalanx occurrence, both loadouts, Forward Deployment alternative, Impetuous Order and local combat modifiers. Accepted comparison with Kiel-Saan."
+    },
+    "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "675e526c13fa608b20ec8f53009a7fda07391ecfe30ebfebe43a83b8669754ed",
+      "reason": "Reconciled exact Tohaa occurrence, both loadouts, active and inactive Symbiont Armor profiles, local modifiers and Orders. Accepted comparison with AJAX."
+    },
+    "search:e50d48c88bf4bb63acf16ae41208ebe8d3faf5d022197a7ccaac0aba05d2834e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0fd445fa36e1082e3175fb284b7c71bec6c8a22631b92586a266581dafc4559",
+      "reason": "Reconciled exact Military Orders occurrence, both loadouts, visor and NCO distinctions, Holoprojector, modifiers and Orders. Accepted comparisons with Taskmasters and Sù-Jiàn."
+    },
+    "search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "05f46205b4e6802b3a3d69acf2f02a3ce5f5f6d956045c24638bfe76f9110167",
+      "reason": "Reconciled both exact variants and occurrences, all five loadouts, Lieutenant and Strategic Deployment alternatives, FT Master, deployables, modifiers and Orders. Accepted comparison with Holy Sepulchre."
+    },
+    "search:a3dd6b4dfd0e2cdff526e30cb1cadd7ca9f06b1c57a7fd3acde6865a35f777b2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6107f45a9ed46256b20bc5eb72480370e37bba5818d5a32cb33032d2e467eadf",
+      "reason": "Reconciled both exact variants and occurrences, both loadouts, High Mobility and Combat Forms, Remote Presence, local modifiers and Orders. Accepted comparison with Holy Sepulchre."
+    },
     "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fa58ce501045fafdda7aed25e9035bb02cc97c20bfa4b8ee4671f78e9618c0f9",
@@ -11380,6 +11426,253 @@
     }
   },
   "pairReviews": {
+    "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76|search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
+      "status": "accepted",
+      "fingerprint": "afb573cc79d8ce7a77a7b452b7ad888d09d9e041c7ee92958a721f7ae0b1dfa4",
+      "reason": "Reconciled the two exact Army occurrences, four selectable loadouts, distinct survivability profiles, local modifiers and Orders.",
+      "description": "AJAX and Kiel-Saan are S5 assault heavy infantry with BS 13, BTS 6, Courage, Stealth, Berserk, Natural Born Warrior and BS Attack (SR-1). AJAX has ARM 5, CC 24, PH 16, MOV 10-10 cm, two VITA, Martial Arts L3, No Wound Incapacitation, Mimetism (-3), Dodge (+5), BS Attack (+1B), Impetuous and Limited Cover. His 39-point and 45-point options both cost 0 SWC and carry MULTI Rifle, Nanopulser, Smoke Grenades, AP Heavy Pistol and EXP CC Weapon (PS=4); the latter adds Forward Deployment (+20). Kiel-Saan's active profile has ARM 4, CC 21, PH 14, MOV 15-5 cm, three VITA, Martial Arts L2, MetaChemistry, CC Attack (Shock), Warhorse and Transmutation (2). Its inactive Symbiont Armor profile is S2 light infantry with BS 12, ARM 0, BTS 0 and MOV 10-10 cm. Its two 49-point options provide Red Fury (1.5 SWC) or Mk12 (0 SWC), both with E/M Carbine, Heavy Pistol and DA CC Weapon (PS=5). AJAX emphasizes close combat, smoke-assisted assault and extra Impetuous activity, while Kiel-Saan offers greater initial VITA and ranged flexibility with a distinct armor-loss profile. AJAX generates a Regular and Impetuous Order and is AVA 1 in Steel Phalanx; Kiel-Saan generates a Regular Order and is AVA 2 in Tohaa.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/37",
+            "/filters/extras/45"
+          ],
+          "section": "AJAX profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/17",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/49"
+          ],
+          "section": "Kiel-Saan active and inactive profiles, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/21",
+            "/skills/40",
+            "/skills/42",
+            "/skills/57",
+            "/skills/59",
+            "/skills/63",
+            "/skills/74",
+            "/skills/78",
+            "/skills/88",
+            "/skills/97",
+            "/skills/98",
+            "/weapons/8",
+            "/weapons/47",
+            "/weapons/56",
+            "/weapons/65",
+            "/weapons/78",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/143",
+            "/weapons/152"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
+    "search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d|search:e50d48c88bf4bb63acf16ae41208ebe8d3faf5d022197a7ccaac0aba05d2834e": {
+      "status": "accepted",
+      "fingerprint": "c03350b949b3472b069f2c9fbde2be4f49cf22fa2bff3cbf04a02051780ca660",
+      "reason": "Reconciled three Army occurrences, seven selectable packages, option-specific command, deployment and equipment distinctions.",
+      "description": "Taskmasters and Knights of the Holy Sepulchre are S5 heavy infantry with ARM 5, CC 22, two VITA and Stealth. Taskmasters have BS 13, BTS 6, MOV 10-10 cm, Martial Arts L1, Courage, Dodge (+2.5), Minelayer and FT Master (Morlocks, Zellenkriegers, Connolly). Their 40-point HMG (1.5 SWC) carries Shock Mine; the 34-point Heavy Rocket Launcher (1.5 SWC) carries Light Shotgun and Crazykoala. The 39-point Red Fury (1 SWC) carries Pulzar, Crazykoala and TinBot: Firewall (-3), with a 44-point Strategic Deployment alternative and a 39-point Lieutenant alternative. All carry Heavy Pistol and DA CC Weapon (PS=6). Holy Sepulchre has BS 14, BTS 9, MOV 15-5 cm, BS Attack (SR-1), Holoprojector, Surprise Attack (-3), Natural Born Warrior, Religious Troop and Warhorse. Both 53-point options carry Heavy Pistol and Shock CC Weapon (PS=6): MULTI Marksman Rifle (+1B) with Multispectral Visor L1 costs 0 SWC, while AP HMG with NCO costs 1 SWC. Taskmasters emphasize lower-cost area control and deployment or Fireteam support; Holy Sepulchre emphasizes deception, higher BTS and offensive modifiers. Both generate one Regular Order; the Taskmaster Lieutenant adds a Lieutenant Order. Taskmasters are AVA 1 in Nomads and AVA 3 in Bakunin; Holy Sepulchre is AVA 2 in Military Orders.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/36",
+            "/filters/extras/46"
+          ],
+          "section": "Nomads Taskmaster profiles, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/34",
+            "/filters/extras/43"
+          ],
+          "section": "Bakunin Taskmaster occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/45",
+            "/filters/extras/51"
+          ],
+          "section": "Holy Sepulchre profiles, both loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/13",
+            "/skills/14",
+            "/skills/22",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/66",
+            "/skills/83",
+            "/skills/91",
+            "/skills/97",
+            "/equips/6",
+            "/equips/12",
+            "/equips/18",
+            "/weapons/7",
+            "/weapons/43",
+            "/weapons/47",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/147",
+            "/weapons/149"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
+    "search:a3dd6b4dfd0e2cdff526e30cb1cadd7ca9f06b1c57a7fd3acde6865a35f777b2|search:e50d48c88bf4bb63acf16ae41208ebe8d3faf5d022197a7ccaac0aba05d2834e": {
+      "status": "accepted",
+      "fingerprint": "c48935696c568a33a378f00bdb3787a865443c7c270b498df1549c793e2fae03",
+      "reason": "Reconciled three Army occurrences, four selectable packages, Sù-Jiàn form-dependent characteristics, local modifiers and Orders.",
+      "description": "Sù-Jiàn's Combat Form and Knights of the Holy Sepulchre are S5 heavy infantry with BS 14, ARM 5 and BS Attack (SR-1). Sù-Jiàn is a two-STR Remote Presence trooper with BTS 6, Courage, No Wound Incapacitation and Transmutation (Auto). Its S3 High Mobility Form has MOV 20-5 cm, BS 12, CC 9, Terrain (Total), Climbing Plus and Dodge (+5) and Dodge (-3); its S5 Combat Form has MOV 10-10 cm, CC 17 and the saving-roll modifier. Its 50-point Spitfire (1.5 SWC) carries Light Flamethrower and Panzerfaust, while the 46-point Heavy Shotgun (+1B, 0 SWC) carries Light Flamethrower (+1B) and Thunderbolt. Both carry Heavy Pistol and CC Weapon. Holy Sepulchre is a two-VITA trooper with MOV 15-5 cm, BTS 9, CC 22, Holoprojector, Surprise Attack (-3), Natural Born Warrior, Stealth, Religious Troop and Warhorse. Its 53-point MULTI Marksman Rifle (+1B) with Multispectral Visor L1 costs 0 SWC; its 53-point AP HMG with NCO costs 1 SWC. Both carry Heavy Pistol and Shock CC Weapon (PS=6). Sù-Jiàn emphasizes automatic mobility/combat form changes, climbing and short-range assault; Holy Sepulchre emphasizes deception, melee proficiency and long-range firepower. Both generate a Regular Order. Sù-Jiàn is AVA 1 in Yu Jing and AVA 3 in Imperial Service; Holy Sepulchre is AVA 2 in Military Orders.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/55",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/26",
+            "/filters/extras/56",
+            "/filters/extras/59"
+          ],
+          "section": "Yu Jing Sù-Jiàn forms, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/25",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Imperial Service Sù-Jiàn occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/45",
+            "/filters/extras/51"
+          ],
+          "section": "Holy Sepulchre profiles, both loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/13",
+            "/skills/14",
+            "/skills/23",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/66",
+            "/skills/71",
+            "/skills/78",
+            "/skills/97",
+            "/equips/6",
+            "/equips/12",
+            "/weapons/7",
+            "/weapons/36",
+            "/weapons/78",
+            "/weapons/82",
+            "/weapons/93",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/127",
+            "/weapons/147",
+            "/weapons/154",
+            "/weapons/167"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:265c8fb952a84b5ccb2b2b73e1f6e605584f30ca21ea602c48e2fba48a48d907|search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8": {
       "status": "accepted",
       "fingerprint": "350e4666850949f9682b4bc9beedeefb53b88b81fdd74995fe447d490cd89d49",
