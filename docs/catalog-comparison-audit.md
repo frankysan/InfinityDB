@@ -3668,6 +3668,30 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: specialist hacking and support REM families.
 
+### Systematic checkpoint 113 — S4 Baggage and artillery REMs
+
+Confirmed the six previously reviewed EVO support REMs and their five
+accepted comparisons remain current. Reviewed Traktor Mul and Kuryer
+across nine Army-local occurrences and two exact payload variants.
+Accepted Mulebot–Traktor Mul and Traktor Mul–Kuryer comparisons.
+
+Traktor Mul shares S4, ARM 2, AVA 2, Baggage, Courage and Remote Presence
+with Mulebot but has lower BS, BTS, PH and WIP, ECM: Guided (-6), no
+Repeater or EVO Hacking Device, and 5-point Deactivator, 9-point Guided
+Katyusha MRL and 14-point Guided Uragan MRL/Total Reaction options.
+Kuryer shares the artillery chassis and ECM, adds BS 11, Minelayer,
+Warhorse, profile-level BS Attack (Guided), Chest Mine and Shock Mine.
+Its Katyusha costs 15 points and adds BS Attack (-3); its Uragan costs
+18 points and has Total Reaction. Both artillery options cost 1 SWC.
+Kuryer has no basic Deactivator loadout.
+
+Report: `local/research/catalog-comparisons/systematic-113-final.json`.
+480 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+961/1,699 items reviewed, including 40/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: servant REM family.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

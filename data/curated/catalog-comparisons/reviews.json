@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-baggage-support-remote",
+      "endpoints": [
+        "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2",
+        "search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a"
+      ]
+    },
+    {
+      "facet": "unit-baggage-artillery-remote",
+      "endpoints": [
+        "search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36",
+        "search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a"
+      ]
+    },
+    {
       "facet": "unit-sensor-observer-remote",
       "endpoints": [
         "search:7275fced08995d3c4473153e9b12e0251ed203171bcf469e6e56afe530d1beda",
@@ -5442,6 +5456,16 @@
     }
   },
   "itemReviews": {
+    "search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "48e26bacf261fd73c32a2cfe853ba7677963d4a658af83fc68f1ad6da7d22082",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variant across seven Army occurrences. S4 Baggage, ECM: Guided (-6), 5-point Deactivator, 9-point Guided Katyusha MRL and 14-point Guided Uragan MRL/Total Reaction. Compare Mulebot and Kuryer."
+    },
+    "search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1da49c3dfac5911d2761afdfecce41f18eff14f2b801aef1985efe97eb5aafa8",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variant across two Army occurrences. Compared to Traktor Mul: BS 11, Minelayer, Warhorse, profile-level BS Attack (Guided), Chest Mine and Shock Mine; 15-point Katyusha with BS Attack (-3), 18-point Uragan with Total Reaction. No Deactivator option."
+    },
     "search:098671d849ff0f6bc743d12746f567d0a6c533856ffc5cd57bc67961590408c6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c4c943320fdcea085327f5be9b74b8835129bf28d5692226cedfbf4f1e036414",
@@ -5619,8 +5643,8 @@
     },
     "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ab926fdb3f3dd6e0404c371df30b8c83af51e9b4f7c6b04683179abf06c72633",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Mulebot: one exact payload variant across eight standard occurrences. Baggage, Remote Presence, Courage; Deactivator/Repeater, EVO Hacker and Combi Rifle/Total Reaction options at 8, 14 and 17 points, AVA 2. Reference peer for five other S4 support REMs."
+      "fingerprint": "e04d6078e7087783adb7aced09b1f98c555585ba66772db40a5d89ec67b29642",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Mulebot: one exact payload variant across eight standard occurrences. Baggage, Remote Presence, Courage; Deactivator/Repeater, EVO Hacker and Combi Rifle/Total Reaction options at 8, 14 and 17 points, AVA 2. Reference peer for five other S4 support REMs and Traktor Mul (checkpoint 113)."
     },
     "search:f4d8c5ef4380644670bd4f847396bfda2f3bdcccb4744fa3ad91bebd533b5d07": {
       "status": "reviewed-with-comparisons",
@@ -10239,6 +10263,117 @@
     }
   },
   "pairReviews": {
+    "search:735b17b5672c9470821ad5c9adebbd4ad9f59ff66a1a9805566b0d553dffd2f2|search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a": {
+      "status": "accepted",
+      "fingerprint": "347732616c701d9a160a61241453be4f80183c33b70776733bebfcd263b65bad",
+      "reason": "Verified exact indexed payload variants and source identities, including Army-local qualifiers; shared Baggage role is distinct from hacking and artillery options.",
+      "description": "Both are S4, ARM 2, AVA 2 Baggage REMs with Courage, Remote Presence and PARA CC Weapon (-3). Traktor Mul has lower BS, BTS, PH and WIP, plus ECM: Guided (-6). Its 5-point Deactivator option lacks Mulebot's Repeater; its 9-point Katyusha MRL and 14-point Uragan MRL options have BS Attack (Guided), the latter also Total Reaction, each 1 SWC. Mulebot instead offers 8-point Deactivator/Repeater, 14-point EVO Hacker (0.5 SWC) and 17-point Combi Rifle/Total Reaction with Repeater (0 SWC).",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0"
+          ],
+          "section": "Mulebot profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/30"
+          ],
+          "section": "Traktor Mul profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/26",
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/equips/29",
+            "/weapons/41",
+            "/weapons/90",
+            "/weapons/128",
+            "/weapons/170",
+            "/weapons/171"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36|search:fc0983468372a7e52a59e8423da88fb7c152dd46b167fb63290c968f01a4256a": {
+      "status": "accepted",
+      "fingerprint": "9862273286ff6b8332decb8e65d91c5ac76db518d3bc838c46fd09536e18934e",
+      "reason": "Verified all indexed Traktor Mul and Kuryer variants and Army-local qualifier identities; distinguish common profile skills from weapon-specific loadout additions.",
+      "description": "Both share S4 Baggage, ARM 2, AVA 2, Courage, Remote Presence, ECM: Guided (-6) and Katyusha/Uragan MRL options at 1 SWC. Kuryer has BS 11 rather than 10, profile-level BS Attack (Guided), Minelayer and Warhorse, and adds Chest Mine and Shock Mine to both artillery options. Its 15-point Katyusha additionally has BS Attack (-3); its 18-point Uragan has Total Reaction. Traktor Mul's corresponding options cost 9 and 14 points; it also offers a 5-point Deactivator option absent from Kuryer.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/30"
+          ],
+          "section": "Traktor Mul profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/30"
+          ],
+          "section": "Kuryer profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/26",
+            "/skills/40",
+            "/skills/63",
+            "/skills/71",
+            "/skills/97",
+            "/equips/2",
+            "/equips/28",
+            "/equips/29",
+            "/weapons/39",
+            "/weapons/40",
+            "/weapons/90",
+            "/weapons/128",
+            "/weapons/149",
+            "/weapons/170",
+            "/weapons/171"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:7275fced08995d3c4473153e9b12e0251ed203171bcf469e6e56afe530d1beda|search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c": {
       "status": "accepted",
       "fingerprint": "23ca036ccf87d47641a26477e09627fc7c0549b0a529a0c66f3000ba45793bb4",
