@@ -4599,6 +4599,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: identify remaining TAG configurations and meaningful comparison groups.
 
+### Systematic checkpoint 156 — Iguana and Anaconda
+
+Reconciled both exact Iguana variants and occurrences in Corregidor and
+Qapu Khalqi, including both selectable TAG packages and their matched
+non-selectable Operator options. Accepted comparison with Anaconda,
+preserving Escape System-3 versus Escape System-2, shared damage and order
+continuity, profile-specific equipment and skills, and the reinforcement
+Anaconda distinctions. Reused the 53 previously reconciled Anaconda
+occurrences and refreshed its item review.
+
+Report: `local/research/catalog-comparisons/systematic-156-final.json`.
+540 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,050/1,699 items reviewed, including 129/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: investigate Avatar and Marut as high-end BTS 9 TAG alternatives,
+then continue remaining TAG configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
