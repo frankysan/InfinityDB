@@ -4072,6 +4072,29 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining Synchronized infantry/Peripheral teams, prioritizing
 coherent functional comparisons and exact Army source coverage.
 
+### Systematic checkpoint 129 — Auxilia and Deva Functionaries
+
+Reviewed all six exact payload variants across six Army-local occurrences,
+including the Neoterran alternatives, ordinary Deva profiles in ALEPH,
+Imperial Service and Operations, and Teams Gladius reinforcement Deva.
+Resolved the actual included Peripheral options, local attachment IDs and
+qualifiers against the pinned archive and N5.3 file page 106.
+
+Auxilia always include an S1 Synchronized Auxbot with Mimetism (-3) and
+360º Visor, with distinct Forward Observer and Deployable Repeater packages.
+Deva have an optional S2 Devabot, more durable controller profiles and
+controller-only specialist alternatives. Preserve Army-specific Lieutenant
+availability, AVA and the distinct reinforcement profiles without a Devabot.
+Accepted one comparison without inferring interchangeable Army options.
+
+Report: `local/research/catalog-comparisons/systematic-129-final.json`.
+510 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,002/1,699 items reviewed, including 81/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining Synchronized infantry/Peripheral teams, including Team
+Sirius and Bit & Kiss!, subject to exact source evidence and current coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-infantry-team",
+      "endpoints": [
+        "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6",
+        "search:e959b406144c11d8005aa730162c125d5b51f01ebf5baed13c5ea30d4660fedf"
+      ]
+    },
+    {
       "facet": "unit-synchronized-devabot-team",
       "endpoints": [
         "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5",
@@ -5659,6 +5666,16 @@
     }
   },
   "itemReviews": {
+    "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e407de0ce95d4c9d434f5f7a9b9d7565b2f5fe544842d2a62be47b1709370642",
+      "reason": "Reviewed all five exact payload variants and archive occurrences: optional Synchronized Devabot on Combi Rifle loadout, independent controller-only specialist and combat packages, Army-specific Lieutenant options and AVA, and distinct controller-only Teams Gladius reinforcement options. Accepted comparison with Auxilia."
+    },
+    "search:e959b406144c11d8005aa730162c125d5b51f01ebf5baed13c5ea30d4660fedf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c09b9185696128e0bcb065f24355c0e08eb870a0b6d81583cfa9e8961bbaade8",
+      "reason": "Reviewed the sole exact Neoterran variant and archive occurrence: every controller loadout includes a Synchronized Auxbot; distinguished ordinary, Lieutenant, Forward Observer and Deployable Repeater packages with actual included Peripheral options. Accepted comparison with Deva Functionaries."
+    },
     "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f1623365e859eaa90b6b3a72d2b895e21a905b124bf85cddf11ff442fb7a38f9",
@@ -10661,6 +10678,123 @@
     }
   },
   "pairReviews": {
+    "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6|search:e959b406144c11d8005aa730162c125d5b51f01ebf5baed13c5ea30d4660fedf": {
+      "status": "accepted",
+      "fingerprint": "b17c74c1b95a1c81a713822147fdf3a0311f83e3f6bb53cba2844300e46acccf",
+      "reason": "Reviewed all six exact indexed variants and archive occurrences, resolved local attachment and qualifier identities, and checked N5.3 Synchronized rules. Compare Neoterran infantry alternatives with Heavy Flamethrower Peripherals, distinguishing mandatory attachments from optional attachments, controller-only specialists, and Army-specific options.",
+      "description": "In Neoterran Capitaline Army, Auxilia and Deva Functionaries both offer infantry with a Synchronized Heavy Flamethrower REM. Every 15–18-point Auxilia loadout includes one S1 Auxbot with Mimetism (-3) and 360º Visor; Forward Observer packages include the Forward Observer/Flash Pulse Auxbot, with Deployable Repeaters on both models in the Submachine Gun package. A 15-point Lieutenant is also available. Deva are tougher BS 12, WIP 15, ARM 2/BTS 3 medium infantry with No Wound Incapacitation, Courage, Number 2 and Immunity (Isolated). Their 24-point Combi Rifle package includes an S2 Devabot without Mimetism or 360º Visor, while 20–29-point controller-only options include Hacking Device, Killer Hacking Device, Sensor/Triangulated Fire, Forward Observer and MSV L2 Spitfire. Deva Lieutenant options (including Devabot) occur only in ALEPH and Operations; ordinary Deva AVA is 2 in Neoterra and ALEPH, 3 in Imperial Service and 5 in Operations. Teams Gladius reinforcement Deva are light infantry with AVA 1, no Devabot or Lieutenant, and MSV L1 Spitfire at 1.5 SWC instead of the ordinary MSV L2 at 1 SWC. Auxilia emphasize low-cost mandatory paired board control; Deva offer more durable controllers and broader independent specialist roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/20",
+            "/units/33",
+            "/filters/peripheral/0",
+            "/filters/peripheral/1",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/48",
+            "/filters/extras/30"
+          ],
+          "section": "Neoterran Auxilia, mandatory Auxbot options, Deva and optional Devabot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/61",
+            "/filters/extras/38"
+          ],
+          "section": "ALEPH Deva, Lieutenant options and Devabot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/52",
+            "/filters/extras/34"
+          ],
+          "section": "Imperial Service Deva, AVA and attachment"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/63",
+            "/filters/extras/39"
+          ],
+          "section": "Operations Deva, AVA, Lieutenant options and attachment"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/9"
+          ],
+          "section": "Teams Gladius reinforcement Deva, controller-only loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/46",
+            "/skills/40",
+            "/skills/8",
+            "/skills/77",
+            "/skills/49",
+            "/skills/42",
+            "/skills/58",
+            "/skills/113",
+            "/skills/76",
+            "/equips/3",
+            "/equips/17",
+            "/equips/10",
+            "/equips/11",
+            "/equips/13",
+            "/equips/12",
+            "/weapons/41",
+            "/weapons/125",
+            "/weapons/76",
+            "/weapons/128",
+            "/weapons/71",
+            "/weapons/159",
+            "/weapons/154",
+            "/weapons/31",
+            "/weapons/119",
+            "/weapons/130",
+            "/weapons/36"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5|search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
       "status": "accepted",
       "fingerprint": "3a760bd8d4452e06c0054f3b6125bc9be7a39929d2fd969665ec28f8e5e87d68",
