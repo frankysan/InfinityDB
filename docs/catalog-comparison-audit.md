@@ -4378,6 +4378,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue TAGs with Ancillary REMs, alternative profiles and pilots,
 then other distinct multi-profile Units.
 
+### Systematic checkpoint 144 — Sphinx and Cutter
+
+Reviewed five exact standard Army variants and occurrences, resolving all
+local modifiers and attachment identifiers. Both Units normalize to two
+configurations differing in AVA. Accepted a comparison of concealed
+TAGs with Hidden Deployment, Camouflage and Mimetism (-6). Distinguish
+Cutter's armor, MULTI Heavy Machine Gun and NCO/Lieutenant alternatives
+from Sphinx's smaller silhouette, faster movement, Climbing Plus,
+close-range armament and Tactical Awareness. Preserve the mandatory
+Ancillary Crabbot and Scindron differences, exact selection costs,
+order quantities and Army-specific AVA.
+
+Report: `local/research/catalog-comparisons/systematic-144-final.json`.
+526 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,028/1,699 items reviewed, including 107/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: compare heavy and lighter fire-support TAGs, including Jotum
+and Squalo Mk-II, preserving reinforcement-specific configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

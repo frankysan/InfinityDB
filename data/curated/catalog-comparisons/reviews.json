@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-hidden-deployment-camouflaged-tag",
+      "endpoints": [
+        "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4",
+        "search:5a7b02adc95af9ace63b7b031682e7de53028a1e2d9895a2179efa74ae1437eb"
+      ]
+    },
+    {
       "facet": "unit-tag-optional-synchronized-companion",
       "endpoints": [
         "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3",
@@ -5771,6 +5778,16 @@
     }
   },
   "itemReviews": {
+    "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f4c763444fac231250128f40b9defaebf89a3417f1111355967570870d5e9029",
+      "reason": "Reviewed three exact standard Army variants, two AVA configurations, sole TAG selection, mandatory Ancillary Scindron, Tactical Awareness and exact local modifiers. Accepted comparison with Cutter."
+    },
+    "search:5a7b02adc95af9ace63b7b031682e7de53028a1e2d9895a2179efa74ae1437eb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4985e58f43e02b968fe06b38e5c31e1c2755711eaa76ed2afad76241ea79bfc9",
+      "reason": "Reviewed two exact standard Army variants, two AVA configurations, NCO and Lieutenant selections, mandatory Ancillary Crabbot and local modifiers. Accepted comparison with Sphinx."
+    },
     "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d53715567484b0c431163b6f5a6b99ab9a07203d0b7db117d9ea1b10886a27e4",
@@ -10903,6 +10920,153 @@
     }
   },
   "pairReviews": {
+    "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4|search:5a7b02adc95af9ace63b7b031682e7de53028a1e2d9895a2179efa74ae1437eb": {
+      "status": "accepted",
+      "fingerprint": "f6a7a8019c57809567f65e1ede2702500dfb98759bd83dbc1d2f03e1cc76db4e",
+      "reason": "Reviewed all five exact standard Army variants and occurrences, normalized two configurations per Unit differing in AVA, and resolved local modifiers and mandatory Ancillary attachments. Distinguished weapon roles, orders, selection costs and Army availability.",
+      "description": "Sphinx and Cutter are three-STR remote-presence TAGs with Hidden Deployment, Camouflage, Mimetism (-6), Surprise Attack (-3), BS Attack (SR-1), Courage, Dodge (PH=11), Gizmokit (PH=13), ECM: Guided (-6), PH 15, BTS 6 and a mandatory Ancillary Specialist Operative REM. Sphinx is S6 with MOV 15-15 cm, BS 14, ARM 6, CC 20, WIP 13, Climbing Plus, Terrain (Total) and Tactical Awareness. Its sole 93-point, 2-SWC selection has Spitfire, Heavy Flamethrower (+1B), DA CC Weapon (PS=5), one Regular and one Tactical Awareness Order, and one three-point Scindron. Cutter is S7 with MOV 15-10 cm, BS 15, ARM 8, CC 18, WIP 12 and Terrain (Aquatic). Its MULTI Heavy Machine Gun and CC Weapon (PS=5) selections are a 97-point NCO (2 SWC) or 95-point Lieutenant (2.5 SWC), both with one Regular Order and a two-point Crabbot; the Lieutenant also generates its Lieutenant Order. Neither Cutter selection has Tactical Awareness. Both unarmed S1 Ancillary REMs have MOV 15-10 cm, ARM 0, BTS 3, one STR, Courage, Dodge (+3) and Mimetism (-3). Scindron has PH 11, WIP 13 and Terrain (Total); Crabbot has PH 10, WIP 12 and Terrain (Aquatic). These are deployable companions rather than alternate pilot profiles. Cutter emphasizes long-range firepower and armor; Sphinx emphasizes mobility, climbing, close-range attack and its additional Tactical Awareness Order. Cutter has AVA 1 in PanOceania and 2 in Varuna; Sphinx has AVA 1 in Combined Army and Onyx and 2 in Shasvastii.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/22",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/50",
+            "/filters/extras/58"
+          ],
+          "section": "Cutter options, Crabbot and Army-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/19",
+            "/filters/extras/31",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/44"
+          ],
+          "section": "Cutter options, Crabbot and Army-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/33",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Sphinx selection, Scindron and Army-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Sphinx selection, Scindron and Army-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/30",
+            "/filters/extras/31",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/47"
+          ],
+          "section": "Sphinx selection, Scindron and Army-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/73",
+            "/skills/77",
+            "/skills/86",
+            "/equips/29",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/76",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/154"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3|search:7c1acaa6ce1ee965001e6e6574a9202cd2208ff75af2d3d003dc1b85dbc39b0c": {
       "status": "accepted",
       "fingerprint": "b1216e404fd301be7e82f233ab11883b43f5276f7188f7910245fd1398b8021c",
