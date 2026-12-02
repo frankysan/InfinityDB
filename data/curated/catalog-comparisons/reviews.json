@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-mimetism-close-combat-specialists",
+      "endpoints": [
+        "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0",
+        "search:f7de816c531b1fd7a03a96f2b9c9a31fdb3badc564cb993f10468e1756f6277a"
+      ]
+    },
+    {
       "facet": "unit-s2-enhanced-immunity-specialist-heavy-infantry",
       "endpoints": [
         "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a",
@@ -6121,6 +6128,16 @@
     }
   },
   "itemReviews": {
+    "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3ffaddf4ef38b21c6fbcefe114e7018408d0b47ed5f2f3c68f19bb49a1f1b1eb",
+      "reason": "Reconciled three Army occurrences, four packages, NWI, Shock Immunity, Berserk, Combat Instinct, Mimetism, specialist and Minelayer options, local modifiers and availability. Accepted comparison with Shikami."
+    },
+    "search:f7de816c531b1fd7a03a96f2b9c9a31fdb3badc564cb993f10468e1756f6277a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c30ee370cb1716e1eb1072e116424f2980b360ac1a5b2fdccd1b376fb4078a12",
+      "reason": "Reconciled two standard Army occurrences and Hayabusa Reinforcement variant, four variant packages, two VITA, Martial Arts L3, Mimetism, specialist, climbing and jump mobility, Eclipse Grenades, deployment and availability. Accepted comparison with Hulang."
+    },
     "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1abaa84548067ca47de0374cdb362c986a8d4ec5db0be71a9bd5a512aca721ab",
@@ -11673,6 +11690,144 @@
     }
   },
   "pairReviews": {
+    "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0|search:f7de816c531b1fd7a03a96f2b9c9a31fdb3badc564cb993f10468e1756f6277a": {
+      "status": "accepted",
+      "fingerprint": "b3ce75b0e70de59957a9a12aa48353e38e2781e05d7f33ed2ea74221b7202001",
+      "reason": "Reconciled six exact Army and Reinforcement occurrences, eight selectable packages, shared Mimetism and specialist close-combat roles, differing VITA, movement skills, deployment, loadouts, Orders and availability.",
+      "description": "Hulang and Shikami are S2 heavy infantry with WIP 13, ARM 3, BTS 3, MOV 15-5 cm, Courage, Dodge (+5 cm), Mimetism (-6), Specialist Operative and Stealth. Hulang have CC 22, BS 12, PH 12, one VITA, Martial Arts L2, Immunity (Shock), No Wound Incapacitation, Berserk and Combat Instinct. Hulang offer Combi Rifle (+1B)/Light Flamethrower with AP Mine (38 points/0.5 SWC) or Submachine Gun (+1B)/E/Mitter with Crazykoala (38/0), both with Forward Deployment (+20 cm) and Minelayer; Submachine Gun (+1B)/E/Mitter with Disco Baller (31/0) or Combi Rifle (+1B)/Light Flamethrower (33/0) lack those deployment skills. All carry D-Charges, Pistol and Monofilament CC Weapon. Shikami have CC 23, BS 13, PH 14, two VITA, Martial Arts L3, Climbing Plus and Super-Jump (7.5 cm); standard Shikami also have Forward Deployment (+10 cm). Standard Shikami offer Contender/Flash Pulse (+1B)/Assault Pistol (42/0) or MULTI Rifle/D-Charges/Pistol (47/0). Hayabusa Reinforcement Shikami lack Forward Deployment and offer Contender/Flash Pulse (+1B)/Assault Pistol (39/0) or Boarding Shotgun/D-Charges/Pistol (41/0). All Shikami carry Eclipse Grenades and AP + DA CC Weapon (PS=4). Hulang emphasize less expensive close-combat specialists with deployable weapons, optional advanced deployment and Berserk; Shikami emphasize higher physical and melee attributes, two VITA, vertical mobility and Eclipse Grenades. All generate one Regular Order. Hulang are AVA 1 in Yu Jing and Dahshat and 2 in Invincible Army; Shikami are AVA 2 in JSA, Oban and Hayabusa Reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/14",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/8"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/18",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/18",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/22",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/92",
+            "/weapons/2",
+            "/weapons/10",
+            "/weapons/27",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/43",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/64",
+            "/weapons/71",
+            "/weapons/93",
+            "/weapons/105",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a|search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157": {
       "status": "accepted",
       "fingerprint": "9aeb3b32f93d9b2642574da480ce3832ad01d8b8263950d0aeeb0e829d632205",

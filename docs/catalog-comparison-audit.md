@@ -5084,6 +5084,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 infantry, including Hulang and Shikami
 where meaningful comparisons fit.
 
+### Systematic checkpoint 184 — Hulang and Shikami
+
+Reconciled six exact Army and Reinforcement occurrences and eight
+selectable variant packages. Accepted their Mimetism close-combat
+specialist comparison, distinguishing Hulang's NWI, Berserk and Minelayer
+options from Shikami's two VITA, stronger Martial Arts, vertical mobility
+and Eclipse Grenades. Preserved Hayabusa deployment and weapon differences,
+local modifiers, Orders and availability.
+
+Report: `local/research/catalog-comparisons/systematic-184-final.json`.
+576 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,112/1,699 items reviewed, including 191/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 assault infantry, including Crane Agents and
+Knights of Montesa where meaningful comparisons fit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
