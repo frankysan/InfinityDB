@@ -75,7 +75,13 @@ python -m tools.data.audit_catalog_comparisons --output local/research/catalog-c
 The tracked candidate/review policy is
 [`reviews.json`](../data/curated/catalog-comparisons/reviews.json).
 Generated reports are local research artifacts, not runtime input. Use a new
-output path for each run. The report retains distinct catalog, semantic,
+output path for each run. For bounded follow-up questions about published Army
+facts, prefer hash-pinned SQLite queries and batch file identity checks when
+available; see the [MCP research workflow](../.agents/skills/infinity-mcp-workspace/SKILL.md#source-and-artifact-research).
+Reuse unchanged pinned evidence within a review batch. Keep the existing
+inventory and ledger generator for full coverage, fingerprint and source-set
+validation; a SQL sample alone does not establish a comparison disposition.
+The report retains distinct catalog, semantic,
 supporting, scenario and expansion layers; their counts must not be interpreted
 as counts of unique game concepts. Catalog rows retain resolved semantic links.
 

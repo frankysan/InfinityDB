@@ -169,8 +169,14 @@ build step is part of the application's runtime or packaging.
 .\.venv\Scripts\python.exe tools/run_checks.py --stage type
 ```
 
-Positional targets narrow pytest or Ruff, not other stages. Invoke pytest
-directly for `-k`, `-q` and other pytest-specific arguments. Use
+Positional targets narrow pytest or Ruff, not other stages. Group compatible
+focused test files into one runner invocation when they do not require
+independent processes or different options. The connected MCP workspace
+supports local whole-file batches and structured terminal outcomes; follow the
+[MCP workspace skill](../.agents/skills/infinity-mcp-workspace/SKILL.md#development-and-validation)
+for current discovery, batching and output recovery. Keep remote validation
+commit-pinned as described below. Invoke pytest directly for `-k`, `-q` and
+other pytest-specific arguments. Use
 `--source-occupancy-gate` with the rules stage when the applicable source
 presentation gate is required. Do not report Ruff or Pyright as run when
 the tool was unavailable.

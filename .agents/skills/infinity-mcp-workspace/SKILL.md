@@ -11,6 +11,11 @@ MCP is optional direct development access, not a separate source of truth or
 a requirement for terminal-capable agents. The mcp-lab README,
 BROWSER_AUTOMATION.md and SECURITY_RUNBOOK.md own tool contracts and limits.
 Discover the actual client schemas; do not assume planned tools are available.
+At a server update or capability reassessment, call `gateway_capabilities()`
+when discovered. Check startup/current source and HEAD comparisons separately,
+registered tools and effective features. Matching sampled source bytes are not
+loaded-byte attestation; a registered tool is not proof of client discovery or
+successful execution. Use `ping` if connectivity is uncertain.
 
 ## Development and validation
 
@@ -20,14 +25,20 @@ Discover the actual client schemas; do not assume planned tools are available.
   hashes for coherent changes. Review the actual diff; receipts are not
   acceptance evidence by themselves.
 - Run non-test canonical checks through `run_checks` or
-  `run_checks_workspace`. Use `start_test_job` or `start_script_job`
-  for test-bearing workloads and poll terminal results. Use
-  `start_development_job` for a supported named profile when appropriate; do
-  not substitute it for required canonical checks. Recover existing jobs with
-  `list_script_jobs` after disconnect rather than submitting duplicates.
+  `run_checks_workspace`. For compatible focused local tests, prefer one
+  `start_test_job(targets=[...])` invocation for 2–8 distinct tracked whole
+  test files; use `target` for a single file or node. Keep separate jobs when
+  independent outcomes, isolation, different options or workers are needed.
+  Use `start_script_job` for custom test-bearing workloads and
+  `start_development_job` for a supported named profile when appropriate;
+  neither substitutes for required canonical checks. Recover existing jobs
+  with `list_script_jobs` after disconnect rather than submitting duplicates.
 - Use `start_database_build_job` for the integrated build and tracked
-  project tools for specialized research and benchmarks. Review generated
-  artifacts and provenance before staging.
+  project tools for specialized research and benchmarks. For local asynchronous
+  scripts that already accept JSON object arguments, pass objects directly in
+  `args`; retain the returned `script_input` identity when needed. Do not
+  invent JSON parameters or change a script solely to use this feature.
+  Review generated artifacts and provenance before staging.
 - Use `list_workers`, explicit synchronization and expected-commit pinning
   for Linux validation. Keep worker and interactive checkouts distinct.
   Bounded worker file transfers target ignored local paths; use existing
@@ -40,10 +51,14 @@ Discover the actual client schemas; do not assume planned tools are available.
 ### Development job output
 
 Use `poll_script_job` with `output_mode="compact"` at offset zero for routine
-local development checks when the current schema supports it. The gateway may
-use RTK for simple successful pytest output, native compaction for other
-eligible checks, or return raw output unchanged. Inspect terminal status, exit
-code and validation metadata; compression is not additional test evidence.
+local development checks when the current schema supports it. For known local
+non-receipt pytest/unittest jobs, use `wait_seconds=10` instead of repeatedly
+polling immediately; use ordinary polling for other jobs. A bounded wait can
+return a running status and does not cancel the underlying job. Read terminal
+status, exit code, retained selectors and structured `test_outcome` counts,
+duration and availability; inspect raw output when metadata is missing or
+inconsistent. RTK/native compaction may fall back to raw. Compression is not
+additional test evidence.
 Use `output_mode="raw", offset=0` and follow `next_offset` for original output
 when diagnosing failures, investigating timings, verifying detailed results or
 collecting acceptance evidence. Recover the same job; do not rerun it merely to
@@ -78,20 +93,38 @@ for exploratory testing and visual iteration, not instead of tracked tests.
    capture IDs/hashes as appropriate), close sessions and translate stable
    regressions into focused tests.
 
-The external browser currently accepts configured public HTTPS origins,
-not arbitrary local development URLs. Do not bypass a denied origin or
-print restriction. Use the local browser harness or authorized direct
-terminal access for unreachable builds. See
+The external browser accepts configured HTTPS origins, not arbitrary local
+development URLs. Prefer managed Linux previews for exploratory testing of an
+explicitly approved exact revision when `linux_preview_start` and
+`linux_preview_action` are available; confirm the receipt, ownership and
+revision, use the allowed actions and stop the session when finished. Do not
+assume that external `browser_batch` or Windows source-preview browser access
+is available on a Linux preview. Discover preview capabilities separately;
+never treat preview startup as deployment or release acceptance. Do not bypass
+denied origins, revision approval or print restrictions. Use the local browser
+harness or authorized direct access for other builds. See
 [browser acceptance](../infinity-browser-acceptance/SKILL.md).
 
 ## Source and artifact research
 
 - Browse ZIP members and read relevant text without extracting everything.
-  Read selected PDF pages for text and permitted binary chunks for original
-  images, PDFs or databases. Avoid transferring entire large files.
-- Verify file identity with `verify_workspace_files` and SHA-256 when
-  required for provenance. Hash equality is not semantic correctness.
-  Use existing tracked analysis scripts for structured data comparisons.
+  Read selected PDF pages and use native image inspection for permitted static
+  images. Batch 2–4 preview images for comparisons; use hash-pinned exact mode
+  when original bytes are necessary and within its limits. Distinguish source
+  from derived preview identity, and retry only failed or budget-omitted rows.
+  Avoid binary reconstruction and whole-file transfers for visual inspection.
+- Use `verify_workspace_files` for up to 50 explicit files in a single call.
+  Reuse complete observed hashes for unchanged inputs; reverify on suspected
+  changes or at a required evidence gate. Retry only failed/incomplete entries.
+  Hash equality is not semantic correctness.
+- For ad hoc questions about standalone databases, use
+  `inspect_workspace_sqlite` for schema and `query_workspace_sqlite` for a
+  bounded SELECT pinned to the observed source SHA-256. Prefer exact table
+  details, projected columns, grouped counts and bounded ordered samples over
+  broad inventories. Check truncation and source identity. These tools do not
+  replace complete-set validation, domain resolvers, normalized Army evidence
+  or the tracked catalog comparison ledger. For repeated related queries or
+  unsupported SQL/database formats, keep using existing tracked research tools.
 - Render Markdown previews where useful and inspect the actual result.
   Preserve original sources, private evidence and artifact locations.
   Distinguish observed live behavior from authoritative source facts and
@@ -102,13 +135,19 @@ terminal access for unreachable builds. See
 
 ## Capability gaps and feedback
 
-The 2026-11-27 review identified managed local previews, general image/SVG/PDF
-visual previews, read-only SQLite/JSON inspection, richer owned-app diagnostics,
-additional native interactions and persistent experiments as opportunities,
-not assumed available tools. Use existing project runners or direct access
-as needed. Record concrete server limitations and improvements in mcp-lab's
-roadmap, not InfinityDB's release backlog. Keep domain interpretation and
-acceptance expectations in the consuming repository.
+The 2026-12-02 authenticated reassessment verified local multi-file tests,
+structured outcomes, compact/raw recovery, bounded polling, multi-file hashes
+and pinned SQLite inspection/SELECT against InfinityDB. Image and managed
+preview schemas were discovered; use them when relevant and verify actual
+execution before claiming downstream acceptance. Do not assume general SVG/PDF
+visual preview or arbitrary JSON querying is supported. Preserve standalone
+project tools for reproducibility and unsupported operations.
+
+Measure representative workflow improvements by calls, launches, job runtime,
+response volume and useful completed work; distinguish these from complete
+agent elapsed time. Record concrete server limitations and improvements in
+mcp-lab's roadmap, not InfinityDB's release backlog. Keep domain interpretation
+and acceptance expectations in the consuming repository.
 
 Distinguish source implementation, running gateway deployment, refreshed
 client discovery and actual deployed execution. After a server update, verify
