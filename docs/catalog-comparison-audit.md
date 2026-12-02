@@ -3889,6 +3889,29 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Sekudroids and comparable security or disruption REMs; then
 remaining specialist REMs according to exact source and review coverage.
 
+### Systematic checkpoint 122 — Sekudroids and Ikadron
+
+Reviewed two previously pending Units across seven Army-local occurrences
+and three exact payload variants. Revisited RacerBots from checkpoint 121
+and accepted Sekudroid–Ikadron and Sekudroid–RacerBot comparisons.
+
+Sekudroids have two STR, ARM 2, BTS 6, 360º Visor, Mimetism (-3),
+Climbing Plus, non-lethal ranged options and Flash Pulse (+1B).
+Starmada and Teams Gladius share loadouts but have AVA 2 and 1
+respectively. Ikadron offers inexpensive template defense, Dogged,
+Baggage and Repeater support instead. RacerBots emphasize mobility
+and inexpensive non-lethal disruption; retain the earlier Roadbot
+comparison and Bangbomb timing qualification. The new candidate set
+required refreshing the RacerBot item fingerprint.
+
+Report: `local/research/catalog-comparisons/systematic-122-final.json`.
+502 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+990/1,699 items reviewed, including 69/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining specialist REMs, beginning with E-Drones and Dikpala
+where supported by existing coverage and exact source evidence.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

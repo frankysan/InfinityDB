@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-security-disruption-remote",
+      "endpoints": [
+        "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10",
+        "search:283b45db0760e6e1da93930cfb44a014f03b75884191cc600977c69b086b20e4"
+      ]
+    },
+    {
+      "facet": "unit-security-disruption-remote",
+      "endpoints": [
+        "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10",
+        "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2"
+      ]
+    },
+    {
       "facet": "unit-fast-mobile-remote",
       "endpoints": [
         "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2",
@@ -5596,10 +5610,20 @@
     }
   },
   "itemReviews": {
+    "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20b2214ef0ae157c7d2f00c11e36ac47715f2fba5ec093812a7aa6d18d989c73",
+      "reason": "Verified pinned Army source and both exact indexed variants and archive occurrences. Sekudroids: two-STR S2 security REM with 360º Visor, Mimetism (-3), Climbing Plus, non-lethal ranged packages, Flash Pulse (+1B) and PARA CC Weapon (-9). Preserve Starmada AVA 2 versus Teams Gladius AVA 1. Compare Ikadron and RacerBots."
+    },
+    "search:283b45db0760e6e1da93930cfb44a014f03b75884191cc600977c69b086b20e4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5c2fff819fbb844b62014e760aa2eee2fbebe181ec4d532da1566a84c2b80716",
+      "reason": "Verified pinned Army source and exact indexed variant across five occurrences, representative archive record and qualifier mappings. Ikadron: 11-point S2 defensive support REM with Dogged, Discover (+3), Dodge (+2.5), Baggage, Repeater and Light Flamethrower (+1B). Compare Sekudroids."
+    },
     "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b9742e7e51d32649e6c5e2ff2382cc63086f3d487b6aa997a91ed3a4ee71f9a0",
-      "reason": "Verified pinned Army source and exact indexed variant across four occurrences, representative archive record and qualifier mappings. RacerBots: fixed S2 fast 9-point disruption REM with Bangbomb (+4), No Cover, 360º Visor, ECM: Hacker (-3) and two non-lethal weapon packages. Preserve unresolved Bangbomb timing question from existing rules review. Compare Roadbots."
+      "fingerprint": "bfd21bc560947693ef47a28dd5cb6ea3dd10b739da3eb4ffce08ce7cf04f6df7",
+      "reason": "Verified pinned Army source and exact indexed variant across four occurrences, representative archive record and qualifier mappings. RacerBots: fixed S2 fast 9-point disruption REM with Bangbomb (+4), No Cover, 360º Visor, ECM: Hacker (-3) and two non-lethal weapon packages. Preserve unresolved Bangbomb timing question from existing rules review. Compare Roadbots and Sekudroids."
     },
     "search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
       "status": "reviewed-with-comparisons",
@@ -10538,6 +10562,150 @@
     }
   },
   "pairReviews": {
+    "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10|search:283b45db0760e6e1da93930cfb44a014f03b75884191cc600977c69b086b20e4": {
+      "status": "accepted",
+      "fingerprint": "2586537b5e7da22abcad1297a5f2108cd762e37831baeff97c6992491d907877",
+      "reason": "Reviewed all exact indexed variants and representative pinned Army records. Compare durable security REM and inexpensive defensive support REM without treating their different equipment packages as interchangeable.",
+      "description": "Both are S2 REMs with BS 11, WIP 13, BTS 6, Courage and Remote Presence. Sekudroids have two STR, ARM 2, Mimetism (-3), Climbing Plus and 360º Visor, with Flash Pulse (+1B), Heavy Pistol, PARA CC Weapon (-9) and either Adhesive Launcher Rifle (19 points) or Akrylat-Kanone (18 points). Ikadron instead is an 11-point, one-STR REM with ARM 1, Dogged, Discover (+3), Dodge (+2.5), Baggage and Repeater, carrying Light Flamethrower (+1B), Pistol and PARA CC Weapon (-3). Sekudroids emphasize resilient non-lethal control; Ikadron combines close-range template defense with logistical and hacking support. Sekudroid AVA is 2 in Starmada and 1 in Teams Gladius; Ikadron has AVA 2 in its five Army occurrences.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/8"
+          ],
+          "section": "Standard Sekudroid profile, loadouts and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/3"
+          ],
+          "section": "Reinforcement Sekudroid profile and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/11"
+          ],
+          "section": "Ikadron profile, equipment and loadout"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/41",
+            "/skills/53",
+            "/skills/71",
+            "/equips/1",
+            "/equips/2",
+            "/equips/11",
+            "/weapons/0",
+            "/weapons/1",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/128",
+            "/weapons/130"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10|search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2": {
+      "status": "accepted",
+      "fingerprint": "afaf2661e31400047e769ed86eb2b1e0a4806ceb4772d8d89c9741bf7a7d2021",
+      "reason": "Reviewed exact indexed variants and pinned representative sources, including the RacerBots evidence from checkpoint 121. Compare alternative non-lethal disruption packages and preserve reinforcement AVA and existing Bangbomb uncertainty.",
+      "description": "Both are S2 REMs with BS 11, Courage, Remote Presence, 360º Visor and an Adhesive Launcher Rifle option. Sekudroids cost 18–19 points and have two STR, ARM 2, BTS 6, WIP 13, Mimetism (-3) and Climbing Plus. Their loadouts combine Adhesive Launcher Rifle or Akrylat-Kanone with Flash Pulse (+1B), Heavy Pistol and PARA CC Weapon (-9). RacerBots cost 9 points, have MOV 8-4, one STR, ARM 0 and BTS 3, and instead offer Bangbomb (+4), Dodge (+5), No Cover and ECM: Hacker (-3). Their options pair Adhesive Launcher Rifle with PARA Mine or Heavy Riotstopper with Mine Dispenser (PARA). Sekudroids offer greater durability and reactive control; RacerBots emphasize speed and inexpensive disruption.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/8"
+          ],
+          "section": "Standard Sekudroid profile, loadouts and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/3"
+          ],
+          "section": "Reinforcement Sekudroid profile and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/41"
+          ],
+          "section": "RacerBot profile, loadouts and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/71",
+            "/skills/94",
+            "/skills/96",
+            "/equips/11",
+            "/equips/31",
+            "/equips/36",
+            "/weapons/0",
+            "/weapons/1",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/101",
+            "/weapons/128",
+            "/weapons/129"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2|search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
       "status": "accepted",
       "fingerprint": "967da081b2356c0e47080df142e118b2a09559771c5ffb99f7cff188b07eb4cd",
