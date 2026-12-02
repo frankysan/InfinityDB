@@ -4667,6 +4667,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining TAG configurations, including Stigmata, Lóngwáng,
 Caskuda, Chernobog, Wreckers and Maximus (Optimate).
 
+### Systematic checkpoint 160 — Chernobog and Triphammer
+
+Reconciled both exact Chernobog variants and occurrences in Ariadna and
+Kosmoflot, two selectable packages and mandatory Samodelkin companion.
+Accepted comparison with Triphammer, preserving Transmutation (2), shared
+damage, the distinct Battle-Ravaged profiles, local modifiers and availability.
+Reused the 53 previously reconciled Triphammer occurrences and refreshed its
+item review.
+
+Report: `local/research/catalog-comparisons/systematic-160-final.json`.
+544 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,057/1,699 items reviewed, including 136/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining TAG configurations, including Stigmata, Lóngwáng,
+Caskuda, Wreckers and Maximus (Optimate).
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
