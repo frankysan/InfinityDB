@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-jsa-martial-arts-l3-assault",
+      "endpoints": [
+        "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670",
+        "search:486a39ab6dba41e1ef84bdc4e8f032e55e87eca904cb076a2621458aa33dbd82"
+      ]
+    },
+    {
+      "facet": "unit-yadu-officer-medium-infantry",
+      "endpoints": [
+        "search:23b79b09e63f09270dd737ab4959386ec1694d62fddbbd9075e5640dbcf1e34a",
+        "search:e0b7b122ae764585e8b55deb63e7c894fb0522e4ee48d36ed87a652a398b51a0"
+      ]
+    },
+    {
+      "facet": "unit-tohaa-transmutation-2-heavy-infantry",
+      "endpoints": [
+        "search:4c3c5717322aef124d5794bded35ef887136cd9ea689cd0384dc55700a9cffbb",
+        "search:57dc2395f084b2919ef77db54e4aee6396c6e253f32fcbcf65050af0801562fb"
+      ]
+    },
+    {
+      "facet": "unit-tohaa-transmutation-1-light-infantry",
+      "endpoints": [
+        "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2",
+        "search:b56909f7a59b29634324aef0c8910ac8fa2a4fd343be7b3bbf81bcb4ab1f70a1"
+      ]
+    },
+    {
       "facet": "unit-s2-elite-melee-command-heavy-infantry",
       "endpoints": [
         "search:24137f7153661d0ad72b03108bde2f2a9014c2edeb3a05e9f63e9b974920ce68",
@@ -6149,6 +6177,46 @@
     }
   },
   "itemReviews": {
+    "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6cd67ca86954315c6d947f0b872bae822f9446343306090bd2628e5ae8c4f39e",
+      "reason": "Reconciled three Army and Reinforcement occurrences and three variant packages, Martial Arts L3, Tactical Awareness, Berserk variant, weapons and Lieutenant option. Accepted comparison with Jizamurai."
+    },
+    "search:23b79b09e63f09270dd737ab4959386ec1694d62fddbbd9075e5640dbcf1e34a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c7f326147472be1a77458e771340126838992dce800c6f7204e2ce3c5fe6a496",
+      "reason": "Reconciled two Army occurrences and seven packages, NWI, Shock Immunity, Albedo, Number 2, Warhorse, hacking upgrade, NCO and specialist alternatives. Accepted comparison with Shakti."
+    },
+    "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "66399f8c38bb75f268d611f62941e6cedc1f3d55d1bd37ae6b57a12b76f4cab8",
+      "reason": "Reconciled Tohaa occurrence and five packages, both Transmutation profiles, Mimetism, Warhorse, specialist, fire support and Lieutenant alternatives. Accepted comparison with Sakiel."
+    },
+    "search:486a39ab6dba41e1ef84bdc4e8f032e55e87eca904cb076a2621458aa33dbd82": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "45b2b44003f960929751627ed01ca5414c12ff4f7bc4a68fdeda6cdf6fcb24fe",
+      "reason": "Reconciled two Army occurrences and five packages, Martial Arts L3, Mimetism, Dodge, Shock Immunity, climbing and melee weapon alternatives. Accepted comparison with Neko Oyama."
+    },
+    "search:4c3c5717322aef124d5794bded35ef887136cd9ea689cd0384dc55700a9cffbb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2c418592c18d80767b1ad613aa6f1cded3ad89160cba3a1cfcb5e6227fa3e600",
+      "reason": "Reconciled Tohaa and Deras Kaar occurrences and nine variant packages, both Transmutation profiles, fire support, NCO and Lieutenant alternatives. Accepted comparison with Neema Saatar."
+    },
+    "search:57dc2395f084b2919ef77db54e4aee6396c6e253f32fcbcf65050af0801562fb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "903e16abfe729785aca1809d86b2298f52ed3dd207067adde80ae2448e93a61c",
+      "reason": "Reconciled Tohaa and Deras Kaar occurrences and six variant packages, both Transmutation profiles, melee, command, local SWC and duplicate weapon entry. Accepted comparison with Ectros."
+    },
+    "search:b56909f7a59b29634324aef0c8910ac8fa2a4fd343be7b3bbf81bcb4ab1f70a1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0c59f5693e0a7a1cd4ec6729f4f2d3e5d4eaaaead48a02d632a130c062393da3",
+      "reason": "Reconciled Tohaa and Deras Kaar occurrences and ten variant packages, both Transmutation profiles, Frenzy, specialist and command options, local costs and duplicate MediKit entry. Accepted comparison with Sukeul."
+    },
+    "search:e0b7b122ae764585e8b55deb63e7c894fb0522e4ee48d36ed87a652a398b51a0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6bfad7857215c24366ddd31503c3b373af52bf41b1aef483dfd608f8c8e58209",
+      "reason": "Reconciled Operations occurrence and four packages, two VITA, Killer Hacking Device upgrade, Albedo, turret and Lieutenant alternatives. Accepted comparison with Yadu."
+    },
     "search:12284def0ea4c91a0f3fc551fbd79b1887e3b16ab905537391d320fbf14d54f7": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "705220aec28bd76a6bae67cda8593de00d7e3fe7e3108689d8e8d3290e59412c",
@@ -11741,6 +11809,378 @@
     }
   },
   "pairReviews": {
+    "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670|search:486a39ab6dba41e1ef84bdc4e8f032e55e87eca904cb076a2621458aa33dbd82": {
+      "status": "accepted",
+      "fingerprint": "9e10c0ac484bf60edd2ae51079979c8f78d06cad1c26b4ab436d4ad64821a8ea",
+      "reason": "Reconciled five Army and Reinforcement occurrences and eight selectable variant packages. Shared JSA Martial Arts L3 assault role, differentiated by durability, mobility, weapon and Order options.",
+      "description": "Domaru Takeshi 'Neko' Oyama and Jizamurai are S2 infantry with BS 12, ARM 3, MOV 15-5 cm, Martial Arts L3, Courage, Dodge (+5 cm) and Stealth. Neko is heavy infantry with CC 24, PH 14, WIP 14, BTS 6 and two VITA; he adds CC Attack (Shock), BS Attack (SR-1), Frenzy, Tactical Awareness and Berserk (with +3 in Hayabusa Reinforcements). His 28-point/0 SWC package includes Chain Rifle, Contender, E/M Grenades, Breaker Pistol, E/M CC Weapon (PS=4) and DA CC Weapon (PS=4). The standard JSA and Oban Lieutenant alternative costs the same; Hayabusa has only the non-Lieutenant package. Jizamurai are medium infantry with CC 23, PH 13, WIP 13, BTS 3 and one VITA; they add Dodge (+3), Immunity (Shock), Combat Instinct, Mimetism (-3) and Climbing Plus. Their packages are Light Shotgun with DA or E/M CC Weapon (21/0), Light Shotgun with E/Mitter or Thunderbolt (24/0), and Submachine Gun (22/0), all with Pistol and the indicated CC Weapon (PS=5; DA unless E/M specified). Neko emphasizes durability, close combat and additional Tactical activation, with a command option; Jizamurai emphasize lower cost, evasive movement, climbing and wider availability. Both generate one Regular Order; Neko also generates one Tactical Order, plus one Lieutenant Order on the Lieutenant package. Neko is AVA 1 in JSA, Oban and Hayabusa; Jizamurai are AVA 1 in JSA and 5 in Shindenbutai.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/13",
+            "/filters/extras/39",
+            "/filters/extras/46",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/13",
+            "/filters/extras/38",
+            "/filters/extras/45",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/35",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/67",
+            "/skills/74",
+            "/skills/82",
+            "/skills/92",
+            "/weapons/34",
+            "/weapons/37",
+            "/weapons/42",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/59",
+            "/weapons/62",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:23b79b09e63f09270dd737ab4959386ec1694d62fddbbd9075e5640dbcf1e34a|search:e0b7b122ae764585e8b55deb63e7c894fb0522e4ee48d36ed87a652a398b51a0": {
+      "status": "accepted",
+      "fingerprint": "87532d4176663f5c5352a30a762ce462f56ad5290e4baba5cafae480f179f021",
+      "reason": "Reconciled three Army occurrences and eleven selectable packages. Shared Yadu medium infantry profile with differing VITA, Shock/NWI, hacking upgrades, weapon and command options.",
+      "description": "Yadu and Yadu officer Shakti are S2 medium infantry with BS 13, PH 11, WIP 14, ARM 3, BTS 6, MOV 15-5 cm, Courage, Number 2, Warhorse and Albedo (-6). Standard Yadu have CC 15, one VITA, Immunity (Shock) and No Wound Incapacitation; Shakti has CC 16 and two VITA without those two skills, and a Killer Hacking Device upgraded with Trinity (PS=5). Yadu offer MULTI Rifle/Drop Bears (28 points/0 SWC), Heavy Rocket Launcher/Submachine Gun (26/1.5), MULTI Rifle/Disco Baller with Deactivator (28/0), Boarding Shotgun Hacker with Hacking Device upgraded with Carbonite (PS=6) (27/0.5), MULTI Rifle/Flash Pulse Forward Observer (27/0), HMG NCO (34/1.5), or MULTI Rifle/Drop Bears Lieutenant (28/0). All carry E/Marat (+1B on Hacker), Heavy Pistol and CC Weapon. Shakti offers Mk12, E/Marat, AP Mine, Heavy Pistol and CC Weapon (35/0), or the same with Armed Turret (E/Mitter) (37/0); all are Hackers and both have Lieutenant alternatives at the same costs. Yadu emphasize lower cost, broad fire support, specialist and NCO choices; Shakti emphasizes two VITA and specialized Killer Hacking with mine and optional turret utility. All generate one Regular Order; Lieutenant options add one Lieutenant Order. Yadu are AVA 2 in ALEPH and 5 in Operations; Shakti is AVA 1 in Operations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/59",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/61",
+            "/filters/extras/67"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/1",
+            "/filters/extras/32",
+            "/filters/extras/74"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/66",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/equips/20",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2|search:b56909f7a59b29634324aef0c8910ac8fa2a4fd343be7b3bbf81bcb4ab1f70a1": {
+      "status": "accepted",
+      "fingerprint": "4bf1433eb8923c3fbc180ceba03c4961b2ce40624a855644d5db3db7429469a4",
+      "reason": "Reconciled three Army and Reinforcement occurrences and fifteen selectable variant packages. Shared Transmutation (1) light infantry role, with materially different defensive skills, fire support, specialist and command options.",
+      "description": "Sukeul and Sakiel are S2 light infantry with two VITA in both listed profiles, MOV 10-10 cm, WIP 13, ARM 2 initially and ARM 0 in the alternate profile, Courage and initial Transmutation (1). Sukeul have CC 17, BS 13, PH 11 initially and 10 in the alternate profile, BTS 3 initially and 0 in the alternate profile, initial Mimetism (-3), and Stealth, Terrain (Total) and Warhorse in both profiles. Sakiel have CC 18, BS 12, PH 11, BTS 0 and Frenzy in both profiles. Sukeul offer K1 Combi Rifle/Flash Pulse/D-Charges Forward Observer with Deployable Repeater (29 points/0 SWC), HMG/D-Charges (33/1.5), K1 Sniper Rifle (28/1), Missile Launcher/Light Shotgun (34/1.5), or the K1 Combi Rifle Forward Observer Lieutenant (29/0); all carry Pistol, Breaker Pistol (+1B) and CC Weapon. Sakiel offer Viral Combi Rifle/E/M Grenades (19/0 in Tohaa, 23/0 in Deras Kaar), Spitfire (22/1.5 in Tohaa, 22/1 in Deras Kaar), Viral Combi Rifle/E/M Grenades Paramedic with MediKit (21/0), Forward Observer with the same rifle and grenades, Flash Pulse and D-Charges (20/0), Tohaa rifle Lieutenant (19/0), or Deras Kaar Viral Combi Rifle/Light Rocket Launcher (24/1). All carry Pistol and CC Weapon. The Deras Kaar Paramedic repeats the MediKit entry; no extra capability is inferred. Sukeul emphasize higher BS, initial Mimetism, Warhorse, longer-range fire support and repeater-equipped Forward Observer; Sakiel emphasize lower cost, viral weapons, Paramedic options and higher availability in Tohaa. All generate one Regular Order; Lieutenant packages add one Lieutenant Order. Sukeul are AVA 4 in Tohaa; Sakiel are AVA 6 in Tohaa and 3 in Deras Kaar.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/78",
+            "/skills/82",
+            "/skills/97",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/59",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/87",
+            "/weapons/89",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/173"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:4c3c5717322aef124d5794bded35ef887136cd9ea689cd0384dc55700a9cffbb|search:57dc2395f084b2919ef77db54e4aee6396c6e253f32fcbcf65050af0801562fb": {
+      "status": "accepted",
+      "fingerprint": "9b894d73f4e1766cd4c23a1029c3dc210d2dadd1d9cc9128403e2173458126f4",
+      "reason": "Reconciled four Army and Reinforcement occurrences and fifteen selectable variant packages. Shared Transmutation (2) heavy infantry and distinct alternate profiles, with command, weapon and availability differences.",
+      "description": "Ectros and Neema Saatar are S2 heavy infantry in their initial profiles with BS 13, PH 14, ARM 3, three VITA, MOV 15-5 cm, Courage, Dodge (+2.5 cm) and Transmutation (2). Ectros have CC 19, WIP 13 and BTS 6; Neema has CC 22, WIP 15, BTS 9, Martial Arts L2, Frenzy and Stealth. Their alternate light infantry profiles both have BS 12, ARM 0, BTS 0 and MOV 10-10 cm, with PH 11 for Ectros and PH 12 for Neema; each retains the listed CC, WIP and three-VITA profile value. Ectros retain Courage; Neema retains Courage, Martial Arts L2, Frenzy and Stealth. Ectros offer Viral Combi Rifle (33 points/0 SWC), Vulkan Shotgun (+1B) (32/0), HMG (39/1.5 in Tohaa), HMG NCO (41/1.5), Viral Combi Rifle Lieutenant (33/0 in Tohaa), or Red Fury (PS=5) NCO (40/1.5 in Deras Kaar); all carry Pulzar, Pistol and Shock CC Weapon (PS=6). Neema offers Breaker Combi Rifle/Panzerfaust/Viral CC Weapon (PS=5) (32/0) or AP Spitfire/Shock CC Weapon (PS=5) (37/1.5), with Nanopulser and Viral Pistol. Tohaa additionally offers the rifle Lieutenant (+1 Order) (36/+1 SWC as represented by Army) and Spitfire Lieutenant (+1 Command Token) (41/0.5). The Deras Kaar Spitfire record repeats the AP Spitfire entry; no additional weapon capability is inferred. Ectros emphasize higher availability and flexible fire support with NCO; Neema emphasizes melee, higher WIP and BTS, and enhanced Lieutenant options. All generate one Regular Order; Ectros Lieutenant adds one Lieutenant Order, and Neema Lieutenant alternatives add two or one respectively. Ectros are AVA 4 in Tohaa and 2 in Deras Kaar; Neema is AVA 1 in both.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/17",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/3",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/17",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/14",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/66",
+            "/skills/78",
+            "/skills/82",
+            "/weapons/14",
+            "/weapons/32",
+            "/weapons/77",
+            "/weapons/125",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/147",
+            "/weapons/172",
+            "/weapons/173",
+            "/weapons/176",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:12284def0ea4c91a0f3fc551fbd79b1887e3b16ab905537391d320fbf14d54f7|search:6a34766de064862105f8789bf5749956cc799397af72f811f543e28d1f0fe9df": {
       "status": "accepted",
       "fingerprint": "16ba549633ec13b6f60df55036e2a634494bee97e2d9ade10f9a159c74aedf63",

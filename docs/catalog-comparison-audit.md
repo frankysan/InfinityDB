@@ -5118,6 +5118,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints where source complexity permits;
 consider remaining assault, deployment and specialist infantry cohorts.
 
+### Systematic checkpoint 186 — assault officers and Transmutation infantry
+
+Reconciled fifteen exact Army and Reinforcement occurrences and forty-nine
+selectable variant packages across eight Units. Accepted Neko versus
+Jizamurai, Yadu versus Shakti, Ectros versus Neema, and Sukeul versus
+Sakiel. All retrieved profile groups matched the pinned normalized index;
+all referenced metadata identities and local modifiers resolved. Preserved
+alternate Transmutation profiles and sectorial command and cost differences.
+Recorded duplicate AP Spitfire and MediKit entries in Deras Kaar without
+inferring extra weapon or equipment capability.
+
+Report: `local/research/catalog-comparisons/systematic-186-final.json`.
+583 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,126/1,699 items reviewed, including 205/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints, prioritizing remaining mobile
+assault infantry and functional specialist cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
