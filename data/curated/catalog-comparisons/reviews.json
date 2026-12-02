@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-evo-support-remote",
+      "endpoints": [
+        "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d",
+        "search:d7eea21f30d7931146caa34a2304d1ccfec2ad0051e8a52ecd2daf1ffaf4a334"
+      ]
+    },
+    {
+      "facet": "unit-line-combat-remote",
+      "endpoints": [
+        "search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c",
+        "search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b"
+      ]
+    },
+    {
       "facet": "unit-security-disruption-remote",
       "endpoints": [
         "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10",
@@ -5610,6 +5624,16 @@
     }
   },
   "itemReviews": {
+    "search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8b27c197e37bdd1e5e98c9e93f4edb5e18dba0609277214d560c1aa6a382f041",
+      "reason": "Verified pinned Army source, four exact indexed variants and five archive occurrences. Dikpala: S2 line REM with Mimetism (-3), ECM: Hacker (-3), multiple combat and specialist packages. Preserve ALEPH/Operations Commlink and Specialist Operative option, Imperial Service/O-12 omission, AVA differences and restricted Teams Gladius reinforcement options and characteristics. Compare Riksha."
+    },
+    "search:d7eea21f30d7931146caa34a2304d1ccfec2ad0051e8a52ecd2daf1ffaf4a334": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3f89e1c31fd11b57074fe511a66843ffed1f18842c93deac1398d4623759ac28",
+      "reason": "Verified pinned Army source, five exact indexed variants across five occurrences and representative archive records for both AVA values. E-Drone: dedicated S3 EVO Hacker with Terrain (Total), Combi Rifle, 17 points/0.5 SWC; preserve Combined Army/Next Wave AVA 2 versus Morat/Shasvastii/Onyx AVA 1 and non-gameplay order differences. Compare EVO Probot."
+    },
     "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "20b2214ef0ae157c7d2f00c11e36ac47715f2fba5ec093812a7aa6d18d989c73",
@@ -5677,8 +5701,8 @@
     },
     "search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "081be0148b564efbcd08c2b90e27fe58ac6a5b0e14c49011eb1de1b54eb97510",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Riksha: three variants, three occurrences. S2 ground-based REM, ARM 3, BS 13, Dodge (+5), Terrain (Total), Mimetism (-3), ECM: Hacker (-3), and shared weapon packages with Garuda. Preserve Ank reinforcement AVA and loadouts."
+      "fingerprint": "fc308f777f7e47b0a7e7e3b68b9bc5c00eda23b52cf5675e97f4ee3cffe6c3e4",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Riksha: three variants, three occurrences. S2 ground-based REM, ARM 3, BS 13, Dodge (+5), Terrain (Total), Mimetism (-3), ECM: Hacker (-3), and shared weapon packages with Garuda. Preserve Ank reinforcement AVA and loadouts. Compare Garuda and Dikpala."
     },
     "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81": {
       "status": "reviewed-with-comparisons",
@@ -5927,8 +5951,8 @@
     },
     "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "230562ee5c0e2a72dc155164a81cd9626c77b94a4e845ff8e7d7d652c7b9e5d7",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Probot: two exact payload variants across three standard occurrences. Identical ordinary baseline support and Total Reaction loadouts; Steel Phalanx AVA 1, ALEPH/Operations AVA 2. Compare Mulebot."
+      "fingerprint": "cc637ef54e171708d831e0da690d665b284156334d5d5b49593e7959ceca8c81",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Probot: two exact payload variants across three standard occurrences. Identical ordinary baseline support and Total Reaction loadouts; Steel Phalanx AVA 1, ALEPH/Operations AVA 2. Compare Mulebot and E-Drone (EVO option only)."
     },
     "search:27016624cacd5f81fc9c4020959eedb5912145980ce94f1fb98ec80e92b19345": {
       "status": "reviewed-with-comparisons",
@@ -10562,6 +10586,195 @@
     }
   },
   "pairReviews": {
+    "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d|search:d7eea21f30d7931146caa34a2304d1ccfec2ad0051e8a52ecd2daf1ffaf4a334": {
+      "status": "accepted",
+      "fingerprint": "798e824725c20edd034914d7bb1d052925f64493daf40f168d7eff937b79d9e8",
+      "reason": "Reviewed all exact indexed E-Drone and Probot payload variants and representative pinned archive occurrences. Compare the EVO Hacker loadouts rather than treating all Probot configurations as Hackers.",
+      "description": "E-Drones and EVO Probots share WIP 13, BS 11, BTS 3, one STR, Remote Presence, Courage and EVO Hacking Device for 0.5 SWC. The 17-point E-Drone is a dedicated S3 EVO Hacker with MOV 6-4, Terrain (Total), ARM 0 and Combi Rifle. The 14-point EVO Probot is an S4 Baggage REM with MOV 4-4, ARM 2 and no ranged weapon. Probot also offers separate 8-point Deactivator/Repeater and 17-point Total Reaction Combi Rifle/Repeater options without EVO. E-Drone emphasizes mobile hacking support with a ranged weapon; Probot emphasizes cheaper logistics and flexible roster selection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/54"
+          ],
+          "section": "E-Drone dedicated EVO profile and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/47"
+          ],
+          "section": "E-Drone AVA 1 occurrence"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0"
+          ],
+          "section": "Probot Baggage and three loadout packages"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0"
+          ],
+          "section": "Probot AVA 1 occurrence"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/26",
+            "/skills/40",
+            "/skills/71",
+            "/skills/113",
+            "/equips/1",
+            "/equips/2",
+            "/equips/19",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/128"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c|search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
+      "status": "accepted",
+      "fingerprint": "245706ce479edb784ee2dc016468b1e9be81ee9d385aa80d7f1f329bdfd76174",
+      "reason": "Reviewed exact indexed variants and representative standard and reinforcement records. Compare line combat REMs available together in ALEPH and Operations; preserve Army-specific loadouts, AVA and reinforcement characteristics. Commlink identity is established by the Army-local skill filter rather than global metadata.",
+      "description": "Dikpala and Riksha are S2 line combat REMs sharing WIP 13, BTS 3, one STR, Remote Presence, Courage, Mimetism (-3) and ECM: Hacker (-3). Dikpala are lighter and cheaper (ARM 0, BS 11, MOV 6-4, 13–21 points), with Combi Rifle, HMG, MULTI Sniper Rifle, Paramedic/MediKit and Repeater options. ALEPH and Operations additionally offer a Commlink/Specialist Operative option. Teams Gladius retains only HMG, MULTI Sniper Rifle and Paramedic. Riksha instead have ARM 3, BS 13, MOV 6-2, Dodge (+5), Terrain (Total) and 18–24-point Boarding Shotgun, Heavy Rocket Launcher, Red Fury or Forward Observer Combi Rifle/Flash Pulse packages. Riksha emphasize resilient attacks and Forward Observer utility; Dikpala provide economical line troops, ranged support and broader specialist selection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/8",
+            "/units/23",
+            "/filters/skills/41",
+            "/filters/skills/63",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/53",
+            "/filters/extras/63"
+          ],
+          "section": "Both line REM profiles, Commlink and qualifier identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/40",
+            "/units/49",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/55",
+            "/filters/extras/65"
+          ],
+          "section": "Operations availability and shared loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala AVA 3 and absent Commlink option"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala AVA 2 and absent Commlink option"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala reinforcement option and characteristic scope"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/19",
+            "/filters/extras/27"
+          ],
+          "section": "Riksha reinforcement profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/61",
+            "/skills/71",
+            "/equips/1",
+            "/equips/7",
+            "/equips/31",
+            "/weapons/1",
+            "/weapons/31",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/128",
+            "/weapons/143",
+            "/weapons/159"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:2384f42313dbb73733654f4f33479ba7c12e707950c74a436c8b4795856abd10|search:283b45db0760e6e1da93930cfb44a014f03b75884191cc600977c69b086b20e4": {
       "status": "accepted",
       "fingerprint": "2586537b5e7da22abcad1297a5f2108cd762e37831baeff97c6992491d907877",

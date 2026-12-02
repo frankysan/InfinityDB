@@ -3912,6 +3912,34 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining specialist REMs, beginning with E-Drones and Dikpala
 where supported by existing coverage and exact source evidence.
 
+### Systematic checkpoint 123 — E-Drones and Dikpala
+
+Reviewed two pending Units across ten Army-local occurrences and nine
+exact payload variants. Revisited Probots and Riksha (five variants,
+six occurrences); accepted two comparisons and refreshed both existing
+item fingerprints.
+
+E-Drone versus EVO Probot distinguishes mobile armed EVO support from
+cheaper Baggage-based EVO support and alternative non-Hacker loadouts.
+E-Drone has AVA 2 in Combined Army and Next Wave, and AVA 1 in Morat,
+Shasvastii and Onyx; preserve these differences.
+
+Dikpala versus Riksha distinguishes economical line combat and
+specialist selection from higher BS and ARM with Forward Observer.
+Dikpala's Commlink/Specialist Operative option is specific to ALEPH
+and Operations; Imperial Service and O-12 lack it. Teams Gladius
+retains only HMG, MULTI Sniper Rifle and Paramedic options, with
+reinforcement-specific characteristics. The Commlink identity is
+verified through the Army-local skill filter, not global metadata.
+
+Report: `local/research/catalog-comparisons/systematic-123-final.json`.
+504 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+992/1,699 items reviewed, including 71/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Sharvara and Dawon, and comparable close-combat REMs, subject
+to exact source and current review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
