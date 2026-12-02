@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-fast-mobile-remote",
+      "endpoints": [
+        "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2",
+        "search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78"
+      ]
+    },
+    {
       "facet": "unit-peripheral-combat-team",
       "endpoints": [
         "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91",
@@ -5589,6 +5596,16 @@
     }
   },
   "itemReviews": {
+    "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9742e7e51d32649e6c5e2ff2382cc63086f3d487b6aa997a91ed3a4ee71f9a0",
+      "reason": "Verified pinned Army source and exact indexed variant across four occurrences, representative archive record and qualifier mappings. RacerBots: fixed S2 fast 9-point disruption REM with Bangbomb (+4), No Cover, 360º Visor, ECM: Hacker (-3) and two non-lethal weapon packages. Preserve unresolved Bangbomb timing question from existing rules review. Compare Roadbots."
+    },
+    "search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3d4126ed466ddcef4ff9bbf89fcd5a1d998bb0380f47f5b4e97af38ba1203391",
+      "reason": "Verified pinned Army source and both exact indexed variants and archive occurrences; differences are Army-local Sidebot IDs only. Reviewed N5.3 pp. 106 and 117. Preserve High Mobility and Combat Form attributes and skills, Transmutation (Auto), Paramedic loadouts and included Synchronized Sidebot on two specific options. Compare RacerBots."
+    },
     "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "57d09dfb469570130d7b986cb7cbbb47990524e8d0ded9d9ac200b02175430b8",
@@ -10521,6 +10538,108 @@
     }
   },
   "pairReviews": {
+    "search:429cc05da10192f41378a70e6c3077634414152e7f693723b9b3699a352fedc2|search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
+      "status": "accepted",
+      "fingerprint": "967da081b2356c0e47080df142e118b2a09559771c5ffb99f7cff188b07eb4cd",
+      "reason": "Reviewed all exact indexed Army variants, representative archive records, local qualifiers and Transmutation (Auto) and Synchronized rules. Compare fast mobile REMs with different combat and disruption roles; retain form-specific and loadout-specific scope.",
+      "description": "Both have MOV 8-4 in their fast profile, BS 11, BTS 3, one STR, AVA 2, Courage and Remote Presence. Roadbots have ARM 2, Mimetism (-3), No Wound Incapacitation and Transmutation (Auto): their S3 High Mobility Form has Climbing Plus, Terrain (Total) and Dodge bonuses, while the S5 Combat Form trades speed for CC 18 and BS 12. Their 20–31-point loadouts offer conventional ranged weapons or Paramedic with MediKit; the 31-point Red Fury and 24-point Paramedic options include a 4-point Synchronized Sidebot with Heavy Riotstopper. RacerBots instead are fixed S2, ARM 0, 9-point disruption REMs with Bangbomb (+4), Dodge (+5), No Cover, ECM: Hacker (-3) and 360º Visor, carrying Adhesive Launcher Rifle/PARA Mine or Heavy Riotstopper/Mine Dispenser (PARA).",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/27",
+            "/filters/extras/50",
+            "/filters/extras/54",
+            "/filters/peripheral/3"
+          ],
+          "section": "Roadbot forms, options, Sidebot and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/28",
+            "/filters/extras/49",
+            "/filters/extras/53",
+            "/filters/peripheral/3"
+          ],
+          "section": "Roadbot alternate Army occurrence and attachment identity"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/41"
+          ],
+          "section": "RacerBot profile, loadouts and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/71",
+            "/skills/77",
+            "/skills/78",
+            "/skills/94",
+            "/skills/96",
+            "/equips/7",
+            "/equips/11",
+            "/equips/31",
+            "/equips/36",
+            "/weapons/0",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/79",
+            "/weapons/97",
+            "/weapons/99",
+            "/weapons/101",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/159"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            117
+          ],
+          "section": "Peripheral (Synchronized) and Transmutation (Auto)"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91|search:f886210c794f00e50bf2e75ed97385006aefe0dabdba2703e114c21be6dcc052": {
       "status": "accepted",
       "fingerprint": "5dd45cfc26f7fb5ccfb8bb47e6fc5583cb60c702895c96a8906673e523d6d431",

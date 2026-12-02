@@ -3865,6 +3865,30 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Roadbots and functionally comparable alternate-form or specialist
 REMs, subject to exact evidence and current review coverage.
 
+### Systematic checkpoint 121 — Roadbots and RacerBots
+
+Reviewed Roadbots and RacerBots across six Army-local occurrences and
+three exact payload variants. Accepted one comparison of fast mobile
+REMs. Roadbots' two variants differ only in Army-local Sidebot IDs;
+RacerBots have one payload across four armies.
+
+Roadbots have Transmutation (Auto), S3 High Mobility and S5 Combat
+Forms with distinct attributes and skills, plus Paramedic options.
+Two specific loadouts include a Synchronized Sidebot. RacerBots are
+fixed S2, 9-point disruption REMs with Bangbomb (+4), No Cover,
+360º Visor and two non-lethal weapon packages. Preserve the existing
+Bangbomb timing uncertainty rather than extending its interpretation.
+Verified the pinned N5.3 English PDF and consulted file pages 106
+(previous checkpoint) and 117.
+
+Report: `local/research/catalog-comparisons/systematic-121-final.json`.
+500 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+988/1,699 items reviewed, including 67/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Sekudroids and comparable security or disruption REMs; then
+remaining specialist REMs according to exact source and review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
