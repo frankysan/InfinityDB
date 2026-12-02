@@ -5034,6 +5034,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 heavy infantry and assault cohorts; consider
 Hortlak Janissaries, Bronzes and Knight of Justice where comparisons fit.
 
+### Systematic checkpoint 181 — Knight of Justice and Team CRUX
+
+Reconciled five exact Army occurrences and thirteen selectable packages
+(with a sectorial SWC variant for Justice). Accepted their S2 elite knight
+comparison, distinguishing Justice's higher BTS and command options from
+CRUX's deployment flexibility, offensive modifiers and universal specialist
+utility. Resolved the Armed Turret identity from each Army's local weapon
+filter because its ID is absent from shared weapon metadata.
+
+Report: `local/research/catalog-comparisons/systematic-181-final.json`.
+571 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,103/1,699 items reviewed, including 182/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue elite and specialized S2 heavy infantry, including related
+knights, Bronzes and Hortlak Janissaries where comparisons fit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

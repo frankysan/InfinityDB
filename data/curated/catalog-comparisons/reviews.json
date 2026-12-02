@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-martial-arts-elite-knights",
+      "endpoints": [
+        "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f",
+        "search:56eb0255b8ca3db7d9b86c14386db907abad9aa1baca9f3b1c47cf079b909004"
+      ]
+    },
+    {
       "facet": "unit-s2-nwi-engineer-heavy-infantry",
       "endpoints": [
         "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487",
@@ -6086,6 +6093,16 @@
     }
   },
   "itemReviews": {
+    "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "200c714c0e33a2ee83eda330c2fd9cd7d56c167173b3b2128fbb400d099bdf0f",
+      "reason": "Reconciled three Army occurrences, six selectable packages, Albedo, Martial Arts, Berserk, Natural Born Warrior, Specialist Operative, deployment options, modifiers and local Armed Turret identity. Accepted comparison with Knight of Justice."
+    },
+    "search:56eb0255b8ca3db7d9b86c14386db907abad9aa1baca9f3b1c47cf079b909004": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2f059376318f99b29ee9faf8909f63c67b247d5371305399590ca7e064a107bf",
+      "reason": "Reconciled two exact Army variants, seven selectable packages per Army, sectorial SWC differences, Martial Arts, Terrain, Number 2, Hacker, Forward Observer and Lieutenant options. Accepted comparison with Team CRUX Father-Knights."
+    },
     "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8d7b56c53ef5e1ff82f3f68fd9501220537645f62ae2d00be3a5319e5b4cc0cd",
@@ -11593,6 +11610,123 @@
     }
   },
   "pairReviews": {
+    "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f|search:56eb0255b8ca3db7d9b86c14386db907abad9aa1baca9f3b1c47cf079b909004": {
+      "status": "accepted",
+      "fingerprint": "3b2e6ed0deea41d5a284b96cbd60999d3d1ab0c6c7717d9c41952daebd925660",
+      "reason": "Reconciled five exact Army occurrences, standard and sectorial packages, shared elite knight profile, distinct specialist and deployment options, Army-local turret identity, modifiers, Orders and availability.",
+      "description": "Knight of Justice and Team CRUX Father-Knights are S2 heavy infantry with BS 14, PH 14, WIP 13, ARM 5, two VITA, MOV 15-5 cm, Martial Arts L2, Religious Troop and Stealth. Justice has CC 23, BTS 9, Terrain (Mountain) and Number 2; CRUX has CC 22, BTS 6, Albedo (-6), BS Attack (+1SD), Berserk, Natural Born Warrior and Specialist Operative. Justice offers Missile Launcher (+1SD) (46 points/1.5 SWC), Spitfire (42/1.5), MULTI Marksman Rifle (PS=6) Hacker with Pitcher (45/0.5), or Forward Observer with MULTI Marksman Rifle (PS=6) and Flash Pulse (41/0), with Lieutenant alternatives for the Spitfire and Forward Observer. The Forward Deployment (+10 cm) Spitfire with D-Charges costs 45 points and 1 SWC in Military Orders or 1.5 SWC in Svalarheima. All carry Heavy Pistol and DA CC Weapon (PS=5); Hacker and Forward Observer also carry D-Charges. CRUX offers AP Submachine Gun with Flash Pulse, Hidden Deployment, Forward Deployment (+20 cm) and Surprise Attack (-3), with Crazykoala (47/0) or Armed Turret (Combi Rifle) (48/0.5); a Forward Deployment (+20 cm) MULTI Marksman Rifle (PS=5) with Crazykoala (54/0); MULTI Marksman Rifle (PS=5) with Drop Bears (46/0); Spitfire with Drop Bears (49/1.5); or the MULTI Marksman Rifle/Drop Bears with Strategic Deployment (50/0). All CRUX carry D-Charges and DA CC Weapon (PS=5); the AP Submachine Gun options have Pistol, the others MULTI Pistol. Justice emphasizes protection against BTS attacks, command and distinct specialist packages, while CRUX emphasizes deployment flexibility, offensive modifiers and universal specialist utility. All generate one Regular Order; Justice Lieutenant options add one Lieutenant Order. Justice is AVA 2 in Military Orders and Svalarheima; CRUX is AVA 1 in PanOceania, Military Orders and Kestrel.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/weapons/11",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers and identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/31",
+            "/units/32",
+            "/filters/weapons/14",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/35",
+            "/filters/extras/44",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers and identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/33",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers and identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/weapons/11",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers and identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/13",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/83",
+            "/skills/113",
+            "/equips/3",
+            "/equips/20",
+            "/weapons/15",
+            "/weapons/43",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487|search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526": {
       "status": "accepted",
       "fingerprint": "eb6cafc62371f52c487de6749fa4ff4e29f7ad816057f3bdbb20efd904142092",
