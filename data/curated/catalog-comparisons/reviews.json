@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-parachutist-infantry",
+      "endpoints": [
+        "search:640977a630320984736d1e237b1db69085d105c121e5036346ab431d922dce5d",
+        "search:722b850fb68b8fdc7b7173941cdb30caf78f6955dc3a3c456a37d21d730ba365"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-marksmanship-fire-support",
+      "endpoints": [
+        "search:2460e60d1601bd82f0575fb93808a5463cc34c4b795b1283a5c2999676085f55",
+        "search:934d2eb7ea180fb3b8685c202f468f41a180e3ced9289dbdc30b70b9d36ef0e9"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-berserk-assault-characters",
+      "endpoints": [
+        "search:4cdf2262526ddc46269b3b8a923eda31122035f44fd115838f1d01201af2e12b",
+        "search:b20309deb38ae189cb6347a766d5a7644042c18a0ffde2c9b8139edf9a230da4"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-dogged-chain-of-command-specialists",
+      "endpoints": [
+        "search:c0343408515e92afae2559c6622b35128b278d22347a12a36a1af30e3bf3adde",
+        "search:d6cf7aac72cd43146bc9796e1c39216cf1a965a4b2d539c5065a16607635524c"
+      ]
+    },
+    {
       "facet": "unit-ariadna-regular-camouflage-infiltration",
       "endpoints": [
         "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9",
@@ -6289,6 +6317,46 @@
     }
   },
   "itemReviews": {
+    "search:2460e60d1601bd82f0575fb93808a5463cc34c4b795b1283a5c2999676085f55": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b2d71264123a8c632b5ce4f40e7d6e05996713fcc58ce0140abe892d6e886eef",
+      "reason": "Reconciled three Army and Reinforcement occurrences and five distinct packages, BS Attack (SR-1), X Visor, Religious Troop, viral weapons, Marksmanship and Reinforcement cost and package differences. Accepted comparison with Spetsnaz."
+    },
+    "search:4cdf2262526ddc46269b3b8a923eda31122035f44fd115838f1d01201af2e12b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "462f7a236b809c7a134e0edc058f1ee9c36879724d6cbc22b97358062a208606",
+      "reason": "Reconciled two Army occurrences and single package, Martial Arts L3, Berserk, Frenzy, concealment, Forward Deployment, Specialist Operative, Shock Immunity and weapons. Accepted comparison with Wallace."
+    },
+    "search:640977a630320984736d1e237b1db69085d105c121e5036346ab431d922dce5d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e63b393cdedcda9047808b5379855bea2a0b8cb58e32b1f2261f3fc6b64d9876",
+      "reason": "Reconciled USARiadna occurrence and four packages, Parachutist, Martial Arts L2, Courage, Dodge, Stealth, weapons and Forward Observer. Accepted comparison with Para-Commandos."
+    },
+    "search:722b850fb68b8fdc7b7173941cdb30caf78f6955dc3a3c456a37d21d730ba365": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "003d8309dcaa0cca3866baa37cfead6ab0359a9e5e67e42e8e5c525b61c50de4",
+      "reason": "Reconciled four Army and Reinforcement occurrences and eight distinct packages, Parachutist versus NCO, Mimetism, Terrain, Forward Observer, Paramedic and Reinforcement cost differences. Accepted comparison with Airborne Rangers."
+    },
+    "search:934d2eb7ea180fb3b8685c202f468f41a180e3ced9289dbdc30b70b9d36ef0e9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b837628695ccd5d9d5a44a526be7fd165c8810d73321921daec1e0e2f2f992a0",
+      "reason": "Reconciled two Army occurrences and four packages, Marksmanship, Mimetism, BS Attack (Shock), Martial Arts, Decoy, Camouflage and Parachutist alternatives. Accepted comparison with Loup-Garous."
+    },
+    "search:b20309deb38ae189cb6347a766d5a7644042c18a0ffde2c9b8139edf9a230da4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "89806da819d36b4a7572ff7749bac62c8dfea69f4d8bd448dcc62fd54e273d6d",
+      "reason": "Reconciled three Army occurrences and two distinct packages, Berserk, Natural Born Warrior, CC and Dodge modifiers, Inspiring Leadership, Chain of Command (Non Specialist), sectorial Lieutenant and Order differences. Accepted comparison with Pavel."
+    },
+    "search:c0343408515e92afae2559c6622b35128b278d22347a12a36a1af30e3bf3adde": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cb1ff744747c6e5e58162e17d7f7b9af76ca412659e08e2153318b64f1e3853f",
+      "reason": "Reconciled Caledonian occurrence and two packages, Shock Immunity, Dogged, Warhorse, Chain of Command, hacking and weapon choices. Accepted comparison with Rosie."
+    },
+    "search:d6cf7aac72cd43146bc9796e1c39216cf1a965a4b2d539c5065a16607635524c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6359cee5b8f28f1f2e22120b99692dd85cff9a32f907717e831c0879a0789d7a",
+      "reason": "Reconciled USARiadna occurrence and three packages, Shock Immunity, Dogged, Forward Deployment, Specialist Operative, Chain of Command and fire support choices. Accepted comparison with Isobel."
+    },
     "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2d8a0786095da3ee210dbe63bdee2599a9b515f8dce60f99bc1657a52ef4ec5c",
@@ -12081,6 +12149,400 @@
     }
   },
   "pairReviews": {
+    "search:2460e60d1601bd82f0575fb93808a5463cc34c4b795b1283a5c2999676085f55|search:934d2eb7ea180fb3b8685c202f468f41a180e3ced9289dbdc30b70b9d36ef0e9": {
+      "status": "accepted",
+      "fingerprint": "cfe2fc7093eb6951f70e4bfe525e14ee52dfaa44980b5bf2539cbfa157e5a49d",
+      "reason": "Reconciled five Army and Reinforcement occurrences and nine distinct or variant-specific selectable packages. Shared BS 12 and ARM 2 ranged infantry with Marksmanship access, contrasted by deployment, shooting modifiers, ammunition and costs.",
+      "description": "Kazak Spetsnaz and Loup-Garous are S2 infantry with BS 12, WIP 13, ARM 2, BTS 0, one VITA and MOV 10-10 cm. Spetsnaz are medium infantry with CC 21, PH 12, Martial Arts L2, BS Attack (Shock), Courage, Marksmanship, Stealth and Mimetism (-3). They offer HMG (36 points/1.5 SWC) or AP Sniper Rifle (PS=4) (32/0.5), both with Surprise Attack (-3), Camouflage and Decoy (1); Boarding Shotgun (+1B) or AP Submachine Gun (+1B) (both 27/0) instead have Parachutist, Decoy (1), Grenades and D-Charges. All carry Silenced Pistol and AP CC Weapon (PS=7). Loup-Garous are light infantry with CC 16, PH 11, BS Attack (SR-1), Religious Troop and X Visor. They offer Viral Rifle/Light Riotstopper/Smoke Grenade Launcher (17/0), Boarding Shotgun/Adhesive Launcher Rifle (15/0), Viral Sniper Rifle with Marksmanship (24/1), or Viral Marksman Rifle with Marksmanship (24/0.5). L'Equipe Argent retains the two basic packages and offers the Viral Marksman Rifle at 20/0.5, without the sniper option. All carry Heavy Pistol and PARA CC Weapon (-6). Spetsnaz emphasize concealment or airborne entry, universal Marksmanship, Mimetism and stronger melee capability; Loup-Garous emphasize lower costs, X Visor, ranged saving-roll modifiers, viral weapons and control utility. All generate one Regular Order. Spetsnaz are AVA 2 in Ariadna and 4 in Tartary; Loup-Garous are AVA 2 in Ariadna and 5 in Merovingia and L'Equipe Argent.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/15",
+            "/filters/extras/43",
+            "/filters/extras/46",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/14",
+            "/filters/extras/36",
+            "/filters/extras/39",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/1",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/1",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/10",
+            "/skills/39",
+            "/skills/40",
+            "/skills/56",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/equips/15",
+            "/weapons/0",
+            "/weapons/6",
+            "/weapons/13",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/94",
+            "/weapons/128",
+            "/weapons/150",
+            "/weapons/151",
+            "/weapons/174",
+            "/weapons/177",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:4cdf2262526ddc46269b3b8a923eda31122035f44fd115838f1d01201af2e12b|search:b20309deb38ae189cb6347a766d5a7644042c18a0ffde2c9b8139edf9a230da4": {
+      "status": "accepted",
+      "fingerprint": "9309d9e0c05eeebc9622c82b012d4f59c874a2310e50abd7d8ecbab16e5a66c7",
+      "reason": "Reconciled five Army occurrences and three distinct selectable packages. Named Ariadnan melee assault characters with Berserk, Courage and Frenzy, contrasted by leadership, VITA, concealment, deployment and specialist status.",
+      "description": "William Wallace and Pavel Aleksei McMannus are S2 named assault characters with high CC, Courage, Berserk and Frenzy. Wallace is a warband with CC 24, BS 13, PH 14, WIP 15, ARM 3, BTS 0, two VITA and MOV 15-10 cm. He has CC Attack (-3 and +1B), Berserk (+3), Dodge (+5 cm), Natural Born Warrior, Immunity (Critical), Inspiring Leadership and Number 2. His 38-point/0 SWC package includes Chain of Command (Non Specialist), T2 Rifle (PS=6), Light Shotgun, Smoke Grenades, Boarding Pistol (+1B) and EXP CC Weapon (PS=5). Caledonia and Kosmoflot also offer a Lieutenant alternative at the same cost instead of Chain of Command. Pavel is a skirmisher with CC 23, BS 12, PH 12, WIP 13, ARM 1, BTS 0, one VITA and MOV 10-10 cm. He has Martial Arts L3, Surprise Attack (-3), Camouflage, Forward Deployment (+20 cm), Mimetism (-3), Terrain (Total), Specialist Operative, Stealth and Immunity (Shock). His 33/0 package includes Ohotnik, D-Charges, Shock Mine, Boarding Pistol and AP + T2 CC Weapon (PS=5). Wallace emphasizes stronger attributes, durability, smoke and command support; Pavel emphasizes concealed forward deployment, specialist access and close-combat ambush. Both generate one Regular Order; Wallace's Lieutenant package adds one Lieutenant Order. Wallace is AVA 1 in Ariadna, Caledonia and Kosmoflot; Pavel is AVA 1 in Tartary and Kosmoflot.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/25",
+            "/filters/extras/35",
+            "/filters/extras/44",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/24",
+            "/filters/extras/32",
+            "/filters/extras/40",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/26",
+            "/filters/extras/34",
+            "/filters/extras/42",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/7",
+            "/skills/8",
+            "/skills/9",
+            "/skills/13",
+            "/skills/14",
+            "/skills/19",
+            "/skills/23",
+            "/skills/40",
+            "/skills/46",
+            "/skills/49",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/74",
+            "/skills/82",
+            "/weapons/5",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/65",
+            "/weapons/97",
+            "/weapons/126",
+            "/weapons/149",
+            "/weapons/152",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:640977a630320984736d1e237b1db69085d105c121e5036346ab431d922dce5d|search:722b850fb68b8fdc7b7173941cdb30caf78f6955dc3a3c456a37d21d730ba365": {
+      "status": "accepted",
+      "fingerprint": "2de73b62524361dae23f8ea08b851c91fc582d259d6e0d2bc9bcf61ea398efb7",
+      "reason": "Reconciled five Army and Reinforcement occurrences and twelve distinct or variant-specific selectable packages. Shared Parachutist light infantry with AP Spitfire and Forward Observer choices, contrasted by melee, mobility, Mimetism, medical and Reinforcement capabilities.",
+      "description": "6th Airborne Rangers and standard Para-Commandos are S2 light infantry with BS 12, one VITA, MOV 10-10 cm and Parachutist. Airborne Rangers have CC 22, PH 12, WIP 13, ARM 1, BTS 0, Martial Arts L2, Courage, Dodge (+2.5 cm), Stealth and Terrain (Jungle). They offer Submachine Gun (19 points/0 SWC), AP Spitfire (31/1), Boarding Shotgun (20/0), or Submachine Gun/Flash Pulse/D-Charges Forward Observer (20/0); all carry Pistol and AP CC Weapon (PS=7). Para-Commandos have CC 16, PH 11, WIP 14, ARM 2, BTS 3, Mimetism (-3) and Terrain (Zero-G). Their packages are Rifle (18/0), AP Spitfire (29/1), Boarding Shotgun/Flash Pulse/D-Charges Forward Observer with BS Attack (+1SD) (21/0), or Submachine Gun/D-Charges Paramedic with MediKit (19/0), all with Boarding Pistol and CC Weapon. L'Equipe Argent Reinforcement Para-Commandos replace Parachutist with NCO and cost two points less on each corresponding package. Rangers emphasize melee, Dodge, stealth and close-range insertion; Para-Commandos emphasize better protection, WIP, Mimetism and medical or objective utility. All generate one Regular Order. Rangers are AVA 4 in USARiadna; Para-Commandos are AVA 2 in Ariadna and L'Equipe Argent, 3 in Kosmoflot and 4 in Merovingia.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/8",
+            "/filters/extras/30",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/10",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/59",
+            "/skills/63",
+            "/skills/66",
+            "/equips/7",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:c0343408515e92afae2559c6622b35128b278d22347a12a36a1af30e3bf3adde|search:d6cf7aac72cd43146bc9796e1c39216cf1a965a4b2d539c5065a16607635524c": {
+      "status": "accepted",
+      "fingerprint": "5b75712acb9c987737753986502f2031292ba321efd2d7a92455e205419a5faf",
+      "reason": "Reconciled two Army occurrences and five selectable packages. Shared named Ariadnan intelligence infantry with Courage, Shock Immunity, Dogged and Chain of Command access, contrasted by hacking, universal specialist access and weapon roles.",
+      "description": "Volunteer Intel Isobel McGregor and Grunt Intel Rosalind Rosie Munroe are S2 intelligence infantry with BS 12, PH 11, WIP 13, BTS 0, one VITA, MOV 10-10 cm, Courage, Immunity (Shock) and Dogged. Isobel is light infantry with CC 13, ARM 2 and Warhorse. Her two packages share T2 Rifle, D-Charges, E/M Mine, Flash Pulse, Assault Pistol and CC Weapon: Chain of Command (25 points/0 SWC) or Hacker with Hacking Device (25/0.5). Rosie is medium infantry with CC 15, ARM 3, Forward Deployment (+10 cm) and Specialist Operative. She offers Light Rocket Launcher/Light Shotgun/D-Charges/Pistol (21/0), Thunderbolt (+1B)/D-Charges/Boarding Pistol (23/0), or the rocket launcher package with Chain of Command (26/0). All Rosie packages carry CC Weapon. Isobel emphasizes hacking or command continuity with T2 firepower, E/M mines and Warhorse; Rosie emphasizes lower entry costs, forward deployment, armour, universal specialist access and flexible short- or medium-range fire support. Both generate one Regular Order. Isobel is AVA 1 in Caledonia; Rosie is AVA 1 in USARiadna.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/40",
+            "/skills/41",
+            "/skills/57",
+            "/skills/58",
+            "/skills/61",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/164",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9|search:490cfa64add5c4a4cd6b44fe21b0050e08b9f46c7d3fccff95e787f2e61081ca": {
       "status": "accepted",
       "fingerprint": "b6c701c3b33ea8872dbd24e52343f36ec3579d30acc41face3f4188f20085dc0",

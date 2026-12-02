@@ -5209,6 +5209,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan
 fire support, airborne and command cohorts.
 
+### Systematic checkpoint 191 — Ariadnan airborne, fire support and command
+
+Reconciled seventeen exact Army and Reinforcement occurrences and twenty-nine
+distinct or variant-specific selectable packages across eight Units. Accepted
+Airborne Rangers versus Para-Commandos, Spetsnaz versus Loup-Garous, Wallace
+versus Pavel and Isobel versus Rosie. All retrieved profile groups matched
+the pinned normalized index; all referenced metadata identities and local
+modifiers resolved. Preserved Reinforcement deployment and cost differences,
+Wallace's Non Specialist Chain of Command and sectorial Lieutenant access.
+
+Report: `local/research/catalog-comparisons/systematic-191-final.json`.
+603 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,166/1,699 items reviewed, including 245/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with Ariadnan line infantry,
+support and remaining functional cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
