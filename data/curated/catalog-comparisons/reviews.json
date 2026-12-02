@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-specialist-team",
+      "endpoints": [
+        "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b",
+        "search:8ce9fc0b7e0021e4580eb8ecf1df0ad73bbda0453c2d322868523f5c46e69c0a"
+      ]
+    },
+    {
       "facet": "unit-artillery-remote",
       "endpoints": [
         "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224",
@@ -5645,6 +5652,16 @@
     }
   },
   "itemReviews": {
+    "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "255854a4b980e1e2c0bf17560082d1d6b71ced74aaf2730fb7b1d0232069585a",
+      "reason": "Verified pinned Army source, four exact indexed variants and all four archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Standard Arjuna have Tactical Awareness and Specialist Operative, twelve controller options including six with one Synchronized Kiranbot. Preserve Steel Phalanx AVA 1 versus ALEPH/Operations AVA 2, Ank reinforcement CC/BS, controller prices and restricted options, weaker five-point Kiranbot attributes and skills, and the fact that only the first Kiranbot option is included by Ank controller options. Compare Coyotes."
+    },
+    "search:8ce9fc0b7e0021e4580eb8ecf1df0ad73bbda0453c2d322868523f5c46e69c0a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c182b440e2c278a7e07f83c23121e728a5bb713de681bceb5564a88736ed6057",
+      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Coyotes have Forward Observer, MSV L1 and optional Killer Hacking Device with Carbonite upgrade; six controller options include one Synchronized BambaBot. Preserve independent BambaDroid profiles and loadouts, Nomads AVA 1 versus Corregidor AVA 3 for controller and BambaDroid, and Corregidor Surface characteristic across all three profiles. Compare Arjuna."
+    },
     "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "bbc875e3483e04f60afe0ee57ba84ab9cb299559855d6babe827b195a2dd4ded",
@@ -10627,6 +10644,176 @@
     }
   },
   "pairReviews": {
+    "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b|search:8ce9fc0b7e0021e4580eb8ecf1df0ad73bbda0453c2d322868523f5c46e69c0a": {
+      "status": "accepted",
+      "fingerprint": "c0ce06c55f32d6b31d5a5a5d2341475f31d579763b11a6b9782cad3723f59bcb",
+      "reason": "Reviewed all six exact indexed variants and corresponding archive occurrences, including Army-local attachment identities, qualifiers and N5.3 Synchronized rules. Compare forward-deploying specialist infantry/REM teams; preserve controller-only options, reinforcement changes, included Peripheral selection and independent BambaDroid profiles.",
+      "description": "Arjuna and Coyotes are BS 13 specialist infantry in their standard profiles, with options that include one Synchronized REM and Forward Deployment. Standard Arjuna have WIP 14, ARM 3, Mimetism (-3), Immunity (Shock), Specialist Operative and Tactical Awareness; their 21–42-point packages offer Boarding Shotgun, Spitfire or AP Submachine Gun. Their included 7-point Kiranbot has Mimetism (-6), ECM: Hacker (-3), Forward Deployment (+20 cm) and either E/Marat (+1B) with Deployable Repeater or Pulzar (+1B) with Viral Mine. Coyotes have WIP 13, BTS 6, Multispectral Visor L1, BS Attack (+1SD), Forward Observer and Terrain (Total); their 19–33-point packages offer Boarding Shotgun, MULTI Marksman Rifle or Killer Hacker with Carbonite upgrade. Their included 6-point BambaBot has Forward Observer, 360º Visor, Mimetism (-3), Forward Deployment (+10 cm) and either AP Mine Dispenser or Deployable Repeater/Flash Pulse/D-Charges. Coyotes also offer independently selectable 13–16-point BambaDroids, not Synchronized Peripherals. Ank reinforcement Arjuna have CC 19, BS 12, 21–35-point packages without Forward Deployment or Firewall, and a cheaper 5-point Kiranbot with different attributes and skills; only its first option is included by the controller loadouts. Corregidor adds Surface to the Coyote, BambaBot and BambaDroid profiles. Arjuna emphasize Tactical Awareness and combat specialists; Coyotes emphasize reconnaissance, hacking and alternative independent REM support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/4",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/52",
+            "/filters/extras/59",
+            "/filters/extras/61"
+          ],
+          "section": "Standard Arjuna and Kiranbot profiles, packages and attachment identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/peripheral/4",
+            "/filters/peripheral/5",
+            "/filters/extras/8",
+            "/filters/extras/46"
+          ],
+          "section": "Steel Phalanx AVA and Kiranbot identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/peripheral/4",
+            "/filters/peripheral/5",
+            "/filters/extras/8",
+            "/filters/extras/63"
+          ],
+          "section": "Operations Arjuna and Kiranbot identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/24",
+            "/filters/extras/26"
+          ],
+          "section": "Reinforcement-specific controller and Peripheral attributes, packages and attachment selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/peripheral/0",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/21",
+            "/filters/extras/24",
+            "/filters/extras/46",
+            "/filters/extras/54",
+            "/filters/extras/56",
+            "/filters/extras/57"
+          ],
+          "section": "Coyotes, included BambaBots and independent BambaDroids"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/peripheral/0",
+            "/filters/peripheral/1",
+            "/filters/chars/10",
+            "/filters/extras/5",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Corregidor availability, Surface and attachments"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/40",
+            "/skills/57",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/97",
+            "/skills/113",
+            "/equips/10",
+            "/equips/11",
+            "/equips/12",
+            "/equips/17",
+            "/equips/18",
+            "/equips/31",
+            "/weapons/8",
+            "/weapons/9",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/101",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/167",
+            "/weapons/175"
+          ],
+          "section": "Skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized) coherency and shared activation"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224|search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36": {
       "status": "accepted",
       "fingerprint": "cad4882da4eced9ab17e969478b7a3025d1e13bd5be552e8eb62c7e8c33f8837",

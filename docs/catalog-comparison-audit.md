@@ -4019,6 +4019,36 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: mixed infantry/Peripheral teams, beginning with Arjuna and
 Coyotes, subject to exact source and current review coverage.
 
+### Systematic checkpoint 127 — Arjuna and Coyotes
+
+Reviewed six exact payload variants across six Army-local occurrences,
+inspecting every corresponding archive record and the Army-local
+Peripheral identities and qualifiers. Accepted one comparison of
+specialist infantry with included Synchronized REM options, supported
+by N5.3 file page 106.
+
+Standard Arjuna emphasize Tactical Awareness, Specialist Operative
+and combat packages with optional Kiranbots. Coyotes emphasize
+Forward Observer, reconnaissance and Killer Hacker options with
+optional BambaBots. Both have controller-only alternatives.
+BambaDroids are independently selectable REMs, not included
+Synchronized Peripherals.
+
+Preserve standard Arjuna availability and the materially different
+Ank reinforcement controller and Kiranbot attributes, prices and
+restricted attachment options. Only Kiranbot option 1 is included
+by Ank controller options despite option 2 being listed in its
+Peripheral group. Preserve Corregidor Surface across all three
+Coyote profile groups and the AVA differences from Nomads.
+
+Report: `local/research/catalog-comparisons/systematic-127-final.json`.
+508 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+998/1,699 items reviewed, including 77/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Raptor, Scylla and other Synchronized infantry/Peripheral teams,
+subject to exact source evidence and current review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
