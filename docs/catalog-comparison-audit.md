@@ -4706,6 +4706,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue Lóngwáng, Caskuda and Maximus (Optimate).
 
+### Systematic checkpoint 162 — Lóngwáng and Caskuda
+
+Reconciled both Lóngwáng and all three Caskuda exact variants and five
+occurrences, including selectable packages, local modifiers and mandatory
+Ancillary specialist remotes. Accepted comparison of BS 14, ARM 7 assault
+TAGs: Lóngwáng's control weapons, Biometric Visor and NCO option versus
+Caskuda's airborne entry, enhanced shooting and Remote Presence. Preserved
+Caskuda's separate lower-cost Reinforcement configuration without Combat Jump
+and checked the Explosion variant against the selected N5.3 rules.
+
+Report: `local/research/catalog-comparisons/systematic-162-final.json`.
+546 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,061/1,699 items reviewed, including 140/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue Maximus (Optimate) and related transformation TAGs.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

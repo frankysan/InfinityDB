@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-bs14-arm7-assault-control-tag",
+      "endpoints": [
+        "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8",
+        "search:dcf0a9096318006bf719d51e1552e0be7a380d473fbaed56f61c2bcd1ad1e9c0"
+      ]
+    },
+    {
       "facet": "unit-light-remote-presence-tag-fire-support",
       "endpoints": [
         "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e",
@@ -5911,6 +5918,16 @@
     }
   },
   "itemReviews": {
+    "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d5f73468674c3ee22624d5d6b6649c2c2b02d23766e2830d7d23d3d54759ea7",
+      "reason": "Reconciled both exact variants and occurrences in Yu Jing and Imperial Service, three selectable packages, NCO option, Biometric Visor, mandatory Shàngdiào and all local modifiers. Accepted comparison with Caskuda."
+    },
+    "search:dcf0a9096318006bf719d51e1552e0be7a380d473fbaed56f61c2bcd1ad1e9c0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eb5ad35c665f5743174aa124a4aec398821660b56b1231ded156fc22eacf0050",
+      "reason": "Reconciled all three exact variants and occurrences, standard Combat Jump (PH=14, Explosion), separate Reinforcement selection without Combat Jump, mandatory Staldron and all local modifiers. Accepted comparison with Lóngwáng."
+    },
     "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8b9e036b5124389b904a7d98c766d10a6e4f0e210c6a5c8e4d9a5cd9a22c6f6a",
@@ -11208,6 +11225,145 @@
     }
   },
   "pairReviews": {
+    "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8|search:dcf0a9096318006bf719d51e1552e0be7a380d473fbaed56f61c2bcd1ad1e9c0": {
+      "status": "accepted",
+      "fingerprint": "06d2202cc79e540eeaba769d33074b612de2de2c7372d7bbe7280259675c775f",
+      "reason": "Reconciled both Lóngwáng variants and all three Caskuda variants, including the separate Reinforcement configuration, all five source occurrences, local modifiers, mandatory ancillary specialist remotes and canonical identities. Reviewed Combat Jump and its Explosion variant against the selected N5.3 rules.",
+      "description": "Lóngwáng and Caskuda are three-STR assault TAGs with MOV 15-10 cm, BS 14, CC 18, ARM 7, BTS 6, Courage, ECM: Guided (-6), Tactical Awareness, one Regular and one Tactical Awareness Order, and a mandatory Ancillary specialist remote. Lóngwáng is S6, PH 14, WIP 13, with BS Attack (SR-1), BS Attack (-3), Dodge (PH=11), Gizmokit (PH=12) and Biometric Visor. Its 70-point/1.5 SWC AP HMG selection and 72-point/1.5 SWC NCO version both have Light Riotstopper (+1B); its 68-point/1 SWC Mk12 selection has BS Attack (+1B) and ordinary Light Riotstopper. All three have Adhesive Launcher Rifle and PARA CC Weapon (-6). Caskuda is S7, PH 16, WIP 12, with Remote Presence, BS Attack (SR-2), BS Attack (+1B), Dodge and Gizmokit (PH=12). Its standard 64-point/1 SWC selection has Combat Jump (PH=14), Combat Jump (Explosion), MULTI Rifle, Chain Rifle and E/M CC Weapon (PS=4). Combat Jump permits airborne entry with a PH Roll; the Explosion variant resolves a single-use circular template attack at the final landing location. The 58-point/1 SWC Reinforcement Caskuda has the same weapon package and remaining profile but lacks both Combat Jump entries. Both have unarmed three-point S1 Ancillary remotes with MOV 15-10 cm, ARM 0, BTS 3, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative, with no separate Order: Lóngwáng's Shàngdiào has PH 10/WIP 12, Caskuda's Staldron PH 11/WIP 13. Lóngwáng provides ranged immobilization and detection tools, with long-range or NCO options; standard Caskuda trades those choices for airborne insertion, enhanced shooting, E/M close combat and Remote Presence. Lóngwáng is AVA 1 in Yu Jing and Imperial Service; Caskuda is AVA 1 in Combined Army, Onyx and the separate Exrah Commissariat Reinforcement roster. These scopes do not establish interchangeable roster availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/20",
+            "/filters/extras/38",
+            "/filters/extras/39",
+            "/filters/extras/51"
+          ],
+          "section": "Lóngwáng exact occurrence, three selectable packages, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/20",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/56"
+          ],
+          "section": "Lóngwáng exact occurrence, three selectable packages, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/51"
+          ],
+          "section": "Standard Caskuda exact occurrence, Combat Jump, Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/26",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/39",
+            "/filters/extras/48"
+          ],
+          "section": "Standard Caskuda exact occurrence, Combat Jump, Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/10",
+            "/filters/extras/11",
+            "/filters/extras/14"
+          ],
+          "section": "Reinforcement Caskuda exact occurrence, absent Combat Jump, lower cost, Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/11",
+            "/skills/14",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/86",
+            "/equips/21",
+            "/equips/29",
+            "/weapons/0",
+            "/weapons/7",
+            "/weapons/37",
+            "/weapons/57",
+            "/weapons/94",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/128"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            89
+          ],
+          "section": "Combat Jump and Combat Jump (Explosion): landing Roll, failure and single-use attack at final location"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e|search:a5d7a995bfa8b95aa190c8f4805b6f4a6468048106ee7577da320af0c42698a1": {
       "status": "accepted",
       "fingerprint": "f1381544c355695319ff97c31fe4948b83f5e226d69b8551c92c410ff6d1546f",
