@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-optimate-synchronized-rem-team",
+      "endpoints": [
+        "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e",
+        "search:a8f2167f72a956a7fbd2a44f8570b1ebb78da4df825bef54c408675bc972f744"
+      ]
+    },
+    {
       "facet": "unit-living-peripheral-antipode-assault",
       "endpoints": [
         "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e",
@@ -5750,6 +5757,16 @@
     }
   },
   "itemReviews": {
+    "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "baf543f699ed1ae8831aba835d432d3d5f6da3fde35f118a81f2c36ec0b720ec",
+      "reason": "Reviewed five exact standard Army variants, normalized four equivalent selections and the distinct Neoterra configuration, optional Minimus and Tinbot FTO alternatives, Lieutenant and Inspiring Leadership scope, order quantities and local modifiers. Accepted comparison with Dart."
+    },
+    "search:a8f2167f72a956a7fbd2a44f8570b1ebb78da4df825bef54c408675bc972f744": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7f94a508e47fcedfdf45c13b4e9ed7d94ddd53ec7f3292ba8ad291ddccb1c390",
+      "reason": "Reviewed five exact standard Army variants, normalized one configuration, three solo options and Minelayer with mandatory Sharvara in that option, companion attributes and exact local modifiers. Accepted comparison with Optimate Agent Maximus."
+    },
     "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "28476a91b63443f10f92427fa0f364b26b161e5d698b976bfe7b762d43182696",
@@ -10857,6 +10874,233 @@
     }
   },
   "pairReviews": {
+    "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e|search:a8f2167f72a956a7fbd2a44f8570b1ebb78da4df825bef54c408675bc972f744": {
+      "status": "accepted",
+      "fingerprint": "3c8b781cb58b678e1185ac9b329c66f2dd06515a4e3a1e8de9d16a413e405a5a",
+      "reason": "Reviewed all ten exact payload variants and archive occurrences across seven Army members. Resolved local modifiers and attachment identifiers, normalized one Dart configuration and two Maximus configurations, and distinguished the Neoterra-specific Lieutenant FTO, optional REMs, solo options, costs and order quantities.",
+      "description": "Dart and Optimate Agent Maximus are BS 13, BTS 3, WIP 13 Specialist Operatives with No Wound Incapacitation and optional six-point Synchronized REM companions. Both companions have MOV 15-10 cm, ARM 0, BTS 3, one STR, WIP 12, Mimetism (-3), Courage, CC Attack (-6), Dodge (+3) and Dodge (+5 cm), Flash Pulse, E/Marat, DA CC Weapon (PS=7) and PARA CC Weapon. Dart is an S2 ARM 1 skirmisher with Camouflage, Surprise Attack (-3), Forward Deployment (+20 cm), Decoy (1), Climbing Plus, Terrain (Total), Mimetism (-3), Immunity (Shock), Stealth and MSV L1. Her AP Submachine Gun and Viral Tactical Bow (+1SD) selections include two 35-point solo options (E/M Grenades or Shock Mine), a 36-point solo Minelayer and a 42-point Minelayer with one Sharvara_K-9. Sharvara is an S3 REM with BS 11, CC 22, PH 12, Camouflage, Forward Deployment (+20 cm), Stealth, Natural Born Warrior and Heavy Riotstopper in addition to the shared companion weapons. Dart generates one Regular Order. Maximus is an S2 ARM 3 medium infantry controller with MOV 15-5 cm, CC 22, Albedo (-3), CC Attack (-6), Dodge (+2.5 cm), Natural Born Warrior, Immunity (ARM), Courage and Number 2. His AP Thunderbolt (+2B), E/M Carbine, Heavy Pistol and AP + DA CC Weapon (PS=6) selections generate one Regular and one Tactical Awareness Order. The 48-point package includes one S1 Minimus (BS 9, CC 21, PH 11 and Repeater); the 45-point FTO instead has Tinbot (Repeater). PanOceania, Kestrel, ALEPH and Operations offer Lieutenant versions of both packages at the same respective points and +1 SWC, while Neoterra offers a distinct 47-point solo Lieutenant FTO with Inspiring Leadership and +1 SWC. Non-Lieutenant Maximus choices cost 1 SWC. Dart's companion option shares her forward-deployed concealment role; Maximus offers armored assault, extra orders, Repeater support and Army-specific command choices. Neither companion is independently selectable.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/38",
+            "/units/24",
+            "/filters/peripheral/11",
+            "/filters/peripheral/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/47",
+            "/filters/extras/52",
+            "/filters/extras/54",
+            "/filters/extras/56",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/22",
+            "/filters/extras/46"
+          ],
+          "section": "Dart and Maximus standard choices, included REMs and resolved local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/17",
+            "/filters/extras/43",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/51"
+          ],
+          "section": "Dart standard Acontecimento choices"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/50",
+            "/units/20",
+            "/filters/peripheral/7",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/54",
+            "/filters/extras/59",
+            "/filters/extras/61",
+            "/filters/extras/63",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/23",
+            "/filters/extras/53"
+          ],
+          "section": "Both Optimate Agents in ALEPH"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/6",
+            "/units/37",
+            "/filters/peripheral/7",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/56",
+            "/filters/extras/61",
+            "/filters/extras/63",
+            "/filters/extras/65",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/23",
+            "/filters/extras/55"
+          ],
+          "section": "Both Optimate Agents in Operations"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/54"
+          ],
+          "section": "Dart standard Military Orders choices"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/peripheral/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/23",
+            "/filters/extras/51",
+            "/filters/extras/52",
+            "/filters/extras/59"
+          ],
+          "section": "Maximus standard PanOceania choices"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/peripheral/8",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Neoterra-specific Maximus Lieutenant FTO and non-Lieutenant alternatives"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/13",
+            "/skills/14",
+            "/skills/19",
+            "/skills/22",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/67",
+            "/skills/68",
+            "/skills/74",
+            "/skills/77",
+            "/equips/1",
+            "/equips/12",
+            "/equips/20",
+            "/equips/38",
+            "/weapons/2",
+            "/weapons/15",
+            "/weapons/16",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/56",
+            "/weapons/59",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/179"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e|search:669444517b3fcd7dda9556fac30a2bded39cf7fcf36b03ec4115db3c88994896": {
       "status": "accepted",
       "fingerprint": "697c850271709f561eea56d3b8820bdcf3601dd5a106389f364d665f1ea3103d",

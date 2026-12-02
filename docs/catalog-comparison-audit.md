@@ -4319,6 +4319,27 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: check remaining living Peripheral teams, then outstanding
 controller/REM teams and vehicle pilots.
 
+### Systematic checkpoint 141 — Dart and Optimate Agent Maximus
+
+Reviewed ten exact variants across seven standard Army members, resolving
+all used local modifiers and attachment identifiers. Dart has one normalized
+configuration with three solo options and one Minelayer with Sharvara.
+Maximus has two configurations: four Armies share both companion and solo
+Lieutenant options, whereas Neoterra has a distinct Inspiring Leadership
+Lieutenant FTO. Accepted a comparison of the optional six-point Synchronized
+REMs, distinguishing Sharvara's forward-deployed concealment and Heavy
+Riotstopper from Minimus's Repeater, as well as controller roles, order
+quantities and exact selection costs. Do not equate companion component
+cost with the difference between alternative controller selections.
+
+Report: `local/research/catalog-comparisons/systematic-141-final.json`.
+523 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,023/1,699 items reviewed, including 102/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Go-Pod and remaining controller/REM teams; review Gorgos with TAGs
+and Hatail with Spec-Ops rather than forcing living Peripheral pairs.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
