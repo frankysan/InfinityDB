@@ -4436,6 +4436,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: compare Overdron and Xeodron Batroids and continue other TAG
 fire-support and assault configurations.
 
+### Systematic checkpoint 147 — Xeodron and Overdron Batroids
+
+Reviewed three exact Army variants and occurrences, including the two
+Overdron configurations differing in AVA. Accepted the assault versus
+fire-support TAG comparison, preserving all six selectable packages,
+Overdron's Albedo and two TinBot effects, Xeodron's ECM and Super-Jump,
+and the distinct mandatory three-point Staldron profiles. Both supply
+one Regular and one Tactical Awareness Order. Preserve the Xeodron
+companion's Super-Jump separately from the Overdron companion.
+
+Report: `local/research/catalog-comparisons/systematic-147-final.json`.
+530 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,035/1,699 items reviewed, including 114/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue mobile assault TAGs and other distinct TAG configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

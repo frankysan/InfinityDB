@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-batroid-fire-support-assault-tag",
+      "endpoints": [
+        "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5",
+        "search:3dd05a95369a34e91d724de2abc92c174f2ca48d5b42c8aeab1961db81a810c0"
+      ]
+    },
+    {
       "facet": "unit-heavy-hrmc-tag",
       "endpoints": [
         "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba",
@@ -5799,6 +5806,16 @@
     }
   },
   "itemReviews": {
+    "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ba3b637012986037515b98b8dc7030890580911b56f2301821f0056cbe8793d5",
+      "reason": "Reviewed sole exact Onyx variant, three selectable assault packages, Super-Jump on controller and mandatory Ancillary Staldron, exact defensive ECM and local modifiers. Accepted comparison with Overdron."
+    },
+    "search:3dd05a95369a34e91d724de2abc92c174f2ca48d5b42c8aeab1961db81a810c0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "db80bb3961a61410b3c7dce1092d3642833abe1a93a67f48acba7d2c4b4610e4",
+      "reason": "Reviewed both exact Army variants differing in AVA, three fire-support packages, Albedo and both TinBot effects, mandatory Ancillary Staldron and local modifiers. Accepted comparison with Xeodron."
+    },
     "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b27af2de12c963223a89f8d37e0e2363a16a30bb3141e870597442d4d00618f4",
@@ -10966,6 +10983,116 @@
     }
   },
   "pairReviews": {
+    "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5|search:3dd05a95369a34e91d724de2abc92c174f2ca48d5b42c8aeab1961db81a810c0": {
+      "status": "accepted",
+      "fingerprint": "88fbb9f51fc166afa99bb898eee34718979a13edcbe4b5dc9a749864218de49c",
+      "reason": "Reviewed all three exact Army variants and occurrences, including two Overdron configurations differing in AVA. Resolved defensive equipment, local modifiers, all six selectable packages and mandatory Staldron attachments, including the Xeodron companion's Super-Jump.",
+      "description": "Xeodron and Overdron Batroids are S6 three-STR TAGs sharing MOV 15-5 cm, BS 13, PH 13, BTS 6, WIP 13, Courage, Remote Presence, Tactical Awareness, BS Attack (SR-1), one Regular and one Tactical Awareness Order, and a mandatory three-point Ancillary Staldron. Xeodron has ARM 5, CC 17, Super-Jump, Dodge (PH=12) and ECM: Guided (-6). Its 49-point K1 Marksman Rifle and 49-point MULTI Marksman Rifle selections cost 0.5 SWC; its 50-point Red Fury selection costs 1 SWC. All have Blitzen, Heavy Pistol and Shock CC Weapon (PS=7). Overdron has ARM 6, CC 16, Dodge (PH=11), Albedo (-6), TinBot: ECM Guided (-6) and TinBot: Firewall (-3). Its 62-point Hyper-Rapid Magnetic Cannon, 59-point Plasma Sniper Rifle (+1B), and 51-point Heavy Rocket Launcher (+1B) with Submachine Gun selections all cost 1.5 SWC and have Boarding Pistol and AP CC Weapon (PS=6). Both unarmed S1 Staldrons have MOV 15-10 cm, ARM 0, BTS 3, PH 11, WIP 13, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative; Xeodron's Staldron additionally has Super-Jump. Xeodron emphasizes cheaper assault packages, jumping mobility and close-range utility, whereas Overdron emphasizes long-range fire support, greater armor and defensive equipment. Xeodron has AVA 4 in Onyx; Overdron has AVA 2 in Onyx and AVA 1 in Combined Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/44",
+            "/filters/extras/50"
+          ],
+          "section": "Overdron selections, defensive equipment, Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/33",
+            "/filters/extras/41",
+            "/filters/extras/47"
+          ],
+          "section": "Overdron selections, defensive equipment, Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/34",
+            "/filters/extras/42",
+            "/filters/extras/47"
+          ],
+          "section": "Xeodron selections, Super-Jump Staldron and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/37",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/equips/18",
+            "/equips/20",
+            "/equips/29",
+            "/equips/37",
+            "/weapons/6",
+            "/weapons/28",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/83",
+            "/weapons/84",
+            "/weapons/85",
+            "/weapons/88",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/136",
+            "/weapons/137",
+            "/weapons/143",
+            "/weapons/147",
+            "/weapons/159"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba|search:854c9f7d31b56524f7c107978f974f4190eb5a620ad5f7bfd4efa8b07e060f3a": {
       "status": "accepted",
       "fingerprint": "750a6bbdc8909daedea028c9c7f440e93de6d443d734ac75fa362b32934834c0",
