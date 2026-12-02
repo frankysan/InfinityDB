@@ -4398,6 +4398,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: compare heavy and lighter fire-support TAGs, including Jotum
 and Squalo Mk-II, preserving reinforcement-specific configurations.
 
+### Systematic checkpoint 145 — Jotum and Squalo Mk-II
+
+Reviewed six exact Army variants and occurrences, including the distinct
+Code Capital reinforcement source. Reconciled local modifiers and the
+mandatory Crabbot across all eight selections. Accepted a comparison of
+heavy and lighter fire-support TAGs, distinguishing Jotum's armor,
+critical immunity and Lieutenant alternative from Squalo's Combat
+Instinct, cheaper weapon packages and NCO. Preserve the reinforcement
+AP Spitfire substitutions, 60-point NCO, AVA 1 and three-point Crabbot
+rather than conflating them with standard Squalo selections.
+
+Report: `local/research/catalog-comparisons/systematic-145-final.json`.
+527 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,030/1,699 items reviewed, including 109/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue heavy fire-support TAGs and close-assault TAGs, including
+remaining distinct Ancillary and pilot configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

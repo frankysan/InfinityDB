@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-panoceania-fire-support-tag",
+      "endpoints": [
+        "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501",
+        "search:9e9bb0be37d1cf54ecc5c0eba3b52098d3dd0fdd3133ffc1bfc71a7b0d73b4b9"
+      ]
+    },
+    {
       "facet": "unit-hidden-deployment-camouflaged-tag",
       "endpoints": [
         "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4",
@@ -5778,6 +5785,16 @@
     }
   },
   "itemReviews": {
+    "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f1afcc115ddb0b8dd2ffd76b2f28b994d7038ba4a28ff3923d0d607e3b9ba71a",
+      "reason": "Reviewed five exact Army variants, four equivalent standard occurrences and separate Code Capital reinforcement configuration, six selectable packages, mandatory Crabbot and local modifiers. Accepted comparison with Jotum."
+    },
+    "search:9e9bb0be37d1cf54ecc5c0eba3b52098d3dd0fdd3133ffc1bfc71a7b0d73b4b9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ec56712b5aeb81c226abf748fe478d6e7ec8ff9ff664f2f6d89359c96e18de85",
+      "reason": "Reviewed sole exact Svalarheima variant, two selections, Lieutenant order, mandatory mountain Crabbot and local modifiers. Accepted comparison with Squalo Mk-II."
+    },
     "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f4c763444fac231250128f40b9defaebf89a3417f1111355967570870d5e9029",
@@ -10920,6 +10937,187 @@
     }
   },
   "pairReviews": {
+    "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501|search:9e9bb0be37d1cf54ecc5c0eba3b52098d3dd0fdd3133ffc1bfc71a7b0d73b4b9": {
+      "status": "accepted",
+      "fingerprint": "56a757024e34ef4addfe0ece8361a438cb3dccd30e8c6cffea01c4106a2b3728",
+      "reason": "Reviewed all six exact Army variants and occurrences, including the separate Code Capital reinforcement source. Reconciled local modifiers and mandatory single Crabbot attachments. Distinguished one Jotum configuration and two Squalo configurations, all eight selectable packages, component and selection costs, orders and availability.",
+      "description": "Jotum and Squalo Mk-II are three-STR PanOceanian fire-support TAGs sharing MOV 15-10 cm, BS 15, CC 18, WIP 13, Courage, BS Attack (SR-1), Dodge (PH=11), Gizmokit (PH=13), Remote Presence, Tactical Awareness and ECM: Guided (-6). Jotum is an S7 heavy TAG with ARM 10, BTS 9, PH 17, Immunity (Critical) and Terrain (Mountain). Its two 82-point selections have MULTI Heavy Machine Gun, Heavy Flamethrower, Panzerfaust and AP CC Weapon (PS=3); the 1.5-SWC standard selection supplies one Regular and one Tactical Awareness Order, while the 2-SWC Lieutenant adds a Lieutenant Order. Squalo Mk-II is a lighter S6 TAG with ARM 6, BTS 6, PH 15, Dodge (+2.5 cm) and Combat Instinct. Its standard 55-point MULTI Marksman Rifle (1 SWC), 62-point Heavy Machine Gun with Grenade Launcher (PS=6) (1.5 SWC), and 66-point NCO MULTI Heavy Machine Gun (1.5 SWC) selections all have MULTI Pistol (+1B), CC Weapon (PS=5), one Regular and one Tactical Awareness Order. Code Capital reinforcements retain the 55-point Marksman Rifle selection, replace the Heavy Machine Gun with AP Spitfire in the 62-point Grenade Launcher selection, and offer a 60-point NCO AP Spitfire instead of the 66-point NCO MULTI Heavy Machine Gun. All selections include exactly one unarmed S1 Ancillary Crabbot with Specialist Operative, MOV 15-10 cm, PH 10, WIP 12, ARM 0, BTS 3, one STR, Courage, Dodge (+3) and Mimetism (-3). Jotum's two-point Crabbot also has Terrain (Mountain); standard Squalo's Crabbot costs two points and the reinforcement Crabbot costs three. Jotum trades higher cost and larger silhouette for armor, critical immunity and heavier secondary weapons; Squalo offers cheaper and more varied fire-support packages and NCO rather than a Lieutenant option. Jotum has AVA 2 in Svalarheima; Squalo has AVA 2 in PanOceania, Varuna, Neoterra and Kestrel, and AVA 1 in Code Capital.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/19",
+            "/filters/extras/26",
+            "/filters/extras/33",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/48"
+          ],
+          "section": "Jotum standard and Lieutenant selections, mountain Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/50",
+            "/filters/extras/51",
+            "/filters/extras/58"
+          ],
+          "section": "Standard Squalo selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/31",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/44"
+          ],
+          "section": "Standard Squalo selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/17",
+            "/filters/extras/33",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/47"
+          ],
+          "section": "Standard Squalo selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/38",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/53"
+          ],
+          "section": "Standard Squalo selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/18"
+          ],
+          "section": "Code Capital reinforcement-specific Squalo selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/86",
+            "/skills/92",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/74",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/127"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4|search:5a7b02adc95af9ace63b7b031682e7de53028a1e2d9895a2179efa74ae1437eb": {
       "status": "accepted",
       "fingerprint": "f6a7a8019c57809567f65e1ede2702500dfb98759bd83dbc1d2f03e1cc76db4e",
