@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-heavy-infantry-burst-fire-support",
+      "endpoints": [
+        "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b",
+        "search:cbe91e34bd557d7cad9da7c957a7bb1786cca4aa3cc194e02f65b340bfde55d1"
+      ]
+    },
+    {
       "facet": "unit-maximus-agent-optimate-alternative-configurations",
       "endpoints": [
         "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e",
@@ -5932,6 +5939,16 @@
     }
   },
   "itemReviews": {
+    "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c1f24812596466bd36fb58211076e4d81eba37524d68a7c63e8ec91eb7df5bd9",
+      "reason": "Reconciled both exact variants and occurrences, HMG and Lieutenant configurations, zero-SWC Mk12/360º Visor option, local BS Attack and Terrain modifiers, Orders and availability. Accepted comparison with Gamma."
+    },
+    "search:cbe91e34bd557d7cad9da7c957a7bb1786cca4aa3cc194e02f65b340bfde55d1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3425980bd222fd12491a500b2362c40d1c5f7ed7b4fbd57f765c96000c15f24d",
+      "reason": "Reconciled exact O-12 occurrence, all four selectable HMG and Feuerbach packages including Lieutenant options, BS Attack (+1B), No Wound Incapacitation, Orders and availability. Accepted comparison with Kriza Boracs."
+    },
     "search:c6a51172ee0b886749b4e41f4dd0a532709a5c5a55d76908d8349557fee43060": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d293fef9dfbd16cf7ff898a1c204d0ce6e234c9ebc7c296fa3061b787e65f158",
@@ -11244,6 +11261,70 @@
     }
   },
   "pairReviews": {
+    "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b|search:cbe91e34bd557d7cad9da7c957a7bb1786cca4aa3cc194e02f65b340bfde55d1": {
+      "status": "accepted",
+      "fingerprint": "6f193e01ad5877c40c07aaa03194bcefe88c21dadb1a555283e96414ef38ef25",
+      "reason": "Reconciled the two Kriza variants and one Gamma variant across three exact archive occurrences, all selectable packages, local modifiers, command options, Order records and availability.",
+      "description": "Kriza Boracs and Gamma are S5 heavy infantry fire-support platforms with two VITA, WIP 13, BTS 6, Courage and BS Attack (+1B). Both have HMG, Heavy Pistol and CC Weapon selections and one Regular Order, with an HMG Lieutenant option at unchanged cost and an additional Lieutenant Order. Kriza has MOV 10-10 cm, BS 13, CC 19, PH 13, ARM 5, BS Attack (-3) and Terrain (Total). Its HMG and HMG Lieutenant cost 45 points/1.5 SWC; its 48-point/0 SWC alternative has Mk12, Submachine Gun and 360º Visor instead of HMG. Gamma has MOV 15-5 cm, BS 14, CC 16, PH 14, ARM 6, No Wound Incapacitation and Warhorse. Its HMG and Lieutenant HMG cost 50 points/1.5 SWC; its Feuerbach and Lieutenant Feuerbach cost 51 points/1.5 SWC. Gamma emphasizes armor, wound tolerance and a choice of heavy weapon or Lieutenant configuration; Kriza emphasizes the additional BS Attack modifier, terrain mobility and a zero-SWC all-round surveillance package. Kriza is AVA 1 in Nomads and 2 in Tunguska; Gamma is AVA 2 in O-12. Neither has a mandatory companion or included secondary profile in these occurrences.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/56"
+          ],
+          "section": "Kriza standard occurrence, three selectable options, modifiers and orders"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/49"
+          ],
+          "section": "Kriza Tunguska occurrence, AVA and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/7"
+          ],
+          "section": "Gamma occurrence, four selectable heavy weapon and Lieutenant options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/63",
+            "/skills/97",
+            "/equips/11",
+            "/weapons/36",
+            "/weapons/67",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/104",
+            "/weapons/159"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e|search:c6a51172ee0b886749b4e41f4dd0a532709a5c5a55d76908d8349557fee43060": {
       "status": "accepted",
       "fingerprint": "7ab94948768f1f9d2b6e45fa425332efa6119171cbf489f0beee29bbf09c4b6f",

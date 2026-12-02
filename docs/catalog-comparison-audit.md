@@ -4757,6 +4757,27 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: identify remaining unreviewed TAG configurations and continue the Unit audit.
 
+### Systematic checkpoint 165 — TAG coverage closure, Kriza Boracs and Gamma
+
+Queried the pinned publication Army database for distinct logical Units with
+profile type 4 and matched all 38 resulting identities against the pinned
+Unit index and existing item reviews. Initial TAG review coverage is 38/38;
+the grouped discovery inventory alone identified only 34 of these Units.
+The next cohort is the 21 logical Units with type 3, S5 profiles.
+
+Reconciled both Kriza variants and one Gamma variant across three occurrences.
+Accepted comparison of high-Burst S5 heavy infantry fire-support platforms:
+Kriza's additional BS Attack modifier, Terrain and zero-SWC alternative
+versus Gamma's armor, No Wound Incapacitation and Feuerbach options. Preserved
+Lieutenant options, Orders, costs and Army-specific availability.
+
+Report: `local/research/catalog-comparisons/systematic-165-final.json`.
+549 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,064/1,699 items reviewed, including 143/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue S5 heavy infantry fire support with Yān Huǒ and Azra'il.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
