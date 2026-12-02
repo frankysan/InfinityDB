@@ -4650,6 +4650,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: identify meaningful comparison groups among remaining unreviewed TAGs.
 
+### Systematic checkpoint 159 — Agamemnon and Mechazoid
+
+Reconciled all three exact Army variants and occurrences, six distinct
+selectable packages and mandatory Karkata/Kobaruto companions. Accepted an
+S6 melee-capable assault TAG comparison, preserving Agamemnon's Remote
+Presence, Natural Born Warrior and BS Attack (Continuous Damage), and
+Mechazoid's Martial Arts L2, extended Dodge, Climbing Plus, Combat Instinct
+and Stealth. Preserved optional Lieutenant selections and Army availability.
+
+Report: `local/research/catalog-comparisons/systematic-159-final.json`.
+543 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,056/1,699 items reviewed, including 135/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining TAG configurations, including Stigmata, Lóngwáng,
+Caskuda, Chernobog, Wreckers and Maximus (Optimate).
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s6-melee-assault-lieutenant-tag",
+      "endpoints": [
+        "search:00ee317b0b5e0667e0edc097c5b9da147e5f76832d860595764ffe1ff2dbc849",
+        "search:877494ba583608675210676f8b6033cb2b059d8d083ad0e8a7a46928c458532d"
+      ]
+    },
+    {
       "facet": "unit-heavy-arm8-religious-tag",
       "endpoints": [
         "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60",
@@ -5890,6 +5897,16 @@
     }
   },
   "itemReviews": {
+    "search:00ee317b0b5e0667e0edc097c5b9da147e5f76832d860595764ffe1ff2dbc849": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e76381ef3528cc683df870860b040ae5b3234886dc0a2080a8f7546498cf304b",
+      "reason": "Reconciled sole exact Army variant and occurrence, three selectable packages including Lieutenant, BS Attack (Continuous Damage), Natural Born Warrior, Remote Presence, mandatory three-point Ancillary Karkata and all local modifiers. Accepted comparison with Mechazoid."
+    },
+    "search:877494ba583608675210676f8b6033cb2b059d8d083ad0e8a7a46928c458532d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "583f790f368b1186a303a46617377ab9eb4cc077eb2a9b8d4241973b37f73251",
+      "reason": "Reconciled both exact Army variants and occurrences, three selectable packages including Lieutenant, Martial Arts L2, extended Dodge, Climbing Plus, Combat Instinct, Stealth, mandatory three-point Ancillary Kobaruto, AVA differences and local modifiers. Accepted comparison with Agamemnon."
+    },
     "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e8a07a1d1c769ca35b5383b3a9b1f8468c9ffc5c369c6c90bf16c924df6d7446",
@@ -11162,6 +11179,142 @@
     }
   },
   "pairReviews": {
+    "search:00ee317b0b5e0667e0edc097c5b9da147e5f76832d860595764ffe1ff2dbc849|search:877494ba583608675210676f8b6033cb2b059d8d083ad0e8a7a46928c458532d": {
+      "status": "accepted",
+      "fingerprint": "8864f1bd528a7037d6f2140d8d9aa9abc9199e8b97de65ef15c6ad87beff9f64",
+      "reason": "Reconciled the single Agamemnon and both Mechazoid variants against all three exact Army occurrences and local modifiers. Compared six selectable packages, optional Lieutenant configurations, distinct melee and mobility skills, Remote Presence, BS Attack (Continuous Damage) and mandatory ancillary remotes.",
+      "description": "Agamemnon and Mechazoid are S6 assault TAGs sharing MOV 15-10 cm, ARM 6, BTS 6, PH 15, three STR, Religious Troop, Tactical Awareness, BS Attack (SR-1), Dodge and Gizmokit (PH=11), ECM: Guided (-6), AP HMG availability, optional Lieutenant configurations and a mandatory three-point unarmed Ancillary specialist remote. Agamemnon has BS 14, CC 20, WIP 14, Remote Presence, CC Attack (-3), Natural Born Warrior, BS Attack (Continuous Damage) and ECM: Hacker (-3). Its three 1.5 SWC selections cost 65 points with AP HMG, 63 points with AP Spitfire, or 65 points with AP HMG and Lieutenant; all carry Heavy Flamethrower (+1B) and AP + DA CC Weapon (PS=5). Mechazoid has BS 13, CC 23, WIP 13, Martial Arts L2, Dodge (+7.5 cm), Combat Instinct, Stealth and Climbing Plus. Its three 1.5 SWC selections cost 66 points with AP HMG, 69 points with MULTI Spitfire, or 69 points with MULTI Spitfire and Lieutenant; all carry Pulzar, Panzerfaust and EXP CC Weapon (PS=4). Both generate one Regular and one Tactical Awareness Order, with an additional Lieutenant Order on the corresponding Lieutenant selection. Agamemnon's Natural Born Warrior ignores opposing negative MODs in qualifying CC Face to Face Rolls, while Mechazoid's Martial Arts L2 supplies +3 to its own and -3 to its opponent's CC Roll when applicable. Agamemnon's Continuous Damage adds repeated Saving Rolls on failed ordinary hit saves; the additional Critical Saving Roll does not initiate a Continuous Damage chain. Its Remote Presence permits a second Unconscious level and repair from either level with a single successful Engineer or GizmoKit repair roll. Mechazoid instead emphasizes mobility and engagement options through Climbing Plus, extended Dodge movement and Stealth, with Combat Instinct countering Surprise Attack MODs and Stealth against the user. Both remotes have S1, ARM 0, BTS 3, PH 10, one STR, Courage, Dodge (+3), Mimetism (-3), Specialist Operative and no generated Orders. Agamemnon's Karkata has MOV 15-10 cm and WIP 12; Mechazoid's Kobaruto has MOV 10-10 cm, WIP 13 and Climbing Plus. Agamemnon has AVA 1 in Steel Phalanx; Mechazoid has AVA 1 in JSA and 2 in Shindenbutai. These are cross-Army functional comparisons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/21",
+            "/filters/extras/32",
+            "/filters/extras/38",
+            "/filters/extras/45"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/18",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/42"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/32",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/74",
+            "/skills/77",
+            "/skills/86",
+            "/skills/92",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/2",
+            "/weapons/7",
+            "/weapons/14",
+            "/weapons/65",
+            "/weapons/76",
+            "/weapons/127",
+            "/weapons/142",
+            "/weapons/155",
+            "/weapons/156",
+            "/weapons/157"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88
+          ],
+          "section": "Climbing Plus and Combat Instinct"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            100
+          ],
+          "section": "Martial Arts chart"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            103
+          ],
+          "section": "Natural Born Warrior"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            110
+          ],
+          "section": "Remote Presence"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            175
+          ],
+          "section": "Continuous Damage"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60|search:70da79d1cbc871f1dc483535f794dfd8676b3d5bdd568d8290470cde50fe49a9": {
       "status": "accepted",
       "fingerprint": "fd87d5d61021782a1d97a92faea2a6080aa6269a52f3e85af0f615b1f63b5b6d",
