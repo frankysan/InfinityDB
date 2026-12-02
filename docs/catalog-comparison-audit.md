@@ -4258,6 +4258,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining living Peripheral teams, particularly Devil Dog Teams,
 Streloks, Tyrok Hunters, Jayth Cutthroats and Kerail Preceptors.
 
+### Systematic checkpoint 138 — Devil Dog Teams, Streloks and Tyrok Hunters
+
+Reviewed four exact variants and corresponding archive occurrences,
+including living Synchronized companions, local modifiers and N5.3
+Peripheral rules (file page 106). Accepted Devil Dog Teams–Streloks
+and Tyrok Hunters–Streloks comparisons. Preserve the two materially
+different K-9 Antipode profiles, Devil Dog assault and solo FTO choices,
+Strelok camouflage and reconnaissance options, Tartary-specific
+Specialist Operative and Minelayer options, and Tyrok's inexpensive
+forward-deployed Skurgot package. Distinguish the controller and
+companion skills, weapons, attachment costs and order types.
+
+Report: `local/research/catalog-comparisons/systematic-138-final.json`.
+520 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,018/1,699 items reviewed, including 97/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Jayth Cutthroats and Kerail Preceptors, followed by remaining
+living Peripheral and other controller teams.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

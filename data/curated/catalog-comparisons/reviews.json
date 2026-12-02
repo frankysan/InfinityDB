@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-k9-antipode-teams",
+      "endpoints": [
+        "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e",
+        "search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f"
+      ]
+    },
+    {
+      "facet": "unit-forward-deployed-living-peripheral",
+      "endpoints": [
+        "search:5179cdb8fd1a882bb296cc24073c259ba52c1769beb368fee0e41a0dc0767137",
+        "search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f"
+      ]
+    },
+    {
       "facet": "unit-synchronized-warband-team",
       "endpoints": [
         "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb",
@@ -5722,6 +5736,21 @@
     }
   },
   "itemReviews": {
+    "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccedcee3524318ee94edc0d3c25578567184744080010a9488009c7f02d3dedf",
+      "reason": "Reviewed sole USAriadna variant, both mandatory K-9 packages and solo FTO, exact assault and companion modifiers and Irregular/Impetuous order quantities. Accepted comparison with Streloks."
+    },
+    "search:5179cdb8fd1a882bb296cc24073c259ba52c1769beb368fee0e41a0dc0767137": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65482862c0de35a6431ca834c9b963a092ae16b49ca9fc6ff5e96bb46de9e9f1",
+      "reason": "Reviewed sole Morat variant, basic, Minelayer and included Skurgot options, shared forward deployment and terrain, exact modifiers and Regular Order. Accepted comparison with Streloks."
+    },
+    "search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "70b479bcd3df25a337d878c464a1729a395fd493e510679fe73f801ed0a59d54",
+      "reason": "Reviewed both exact Ariadna and Tartary variants, solo and K-9 packages, distinct companion profile, AVA and Tartary Specialist Operative and Minelayer options. Accepted comparisons with Devil Dog Teams and Tyrok Hunters."
+    },
     "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "04db12a8d6be385661440735b9249272ffb31101aa64a8e58f9af46f8eccaf0f",
@@ -10799,6 +10828,229 @@
     }
   },
   "pairReviews": {
+    "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e|search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f": {
+      "status": "accepted",
+      "fingerprint": "ac8c147ea33e4feafbed7446136a436d3b641a5f40b50430dbaf001972f5282d",
+      "reason": "Reviewed three exact variants and corresponding archive occurrences, resolved actual included K-9 options, controller-only alternatives, local modifiers and order quantities. Same companion name and silhouette do not establish profile equivalence.",
+      "description": "Devil Dog Teams and Streloks both offer a Synchronized S5 K-9 Antipode with MOV 15-15 cm, CC 20, PH 15, WIP 13, Mimetism (-3) and Sensor, but the companion profiles and controller roles differ. USAriadna's Devil Dog is an S6 warband with ARM 4, two VITA, PH 16, CC 23, Super-Jump, Terrain (Aquatic), Immunity (ARM), Courage and No Cover. Its 23-point Chain Rifle (+1B) and 28-point Heavy Shotgun packages include a seven-point K-9 with Super-Jump, Terrain (Aquatic), Courage, No Cover, Dodge (+2.5 cm), AP CC Weapon (PS=5) and Grenades (PS=6). The 22-point Heavy Shotgun FTO has no companion and adds Grenades (PS=6). All Devil Dog selections generate one Irregular and one Impetuous Order. Streloks are S2 light infantry with Camouflage, Surprise Attack (-3), Forward Deployment (+20 cm), Decoy (1), Mimetism (-3) and Stealth; their nine-point K-9 has Camouflage, Surprise Attack (-3), Forward Deployment (+20 cm), Stealth, Climbing Plus, Dodge (+5 cm), Tactical Bow, Trench-Hammer and AP CC Weapon, all three weapons with PS=5. The 25-point Ariadna and 26-point Tartary SMG K-9 packages generate one Regular Order; the Tartary controller adds Specialist Operative. Both armies offer solo T2 Marksman Rifle, SMG and Boarding Shotgun Forward Observer choices, with a further Minelayer in Tartary. Devil Dogs favor tough smoke-supported assault; Streloks emphasize concealed forward deployment, mines and reconnaissance.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/13",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/peripheral/2",
+            "/filters/extras/5",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/45",
+            "/filters/extras/8",
+            "/filters/extras/0",
+            "/filters/extras/37"
+          ],
+          "section": "Devil Dog assault and FTO choices, included K-9 profile and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/peripheral/3",
+            "/filters/extras/53",
+            "/filters/extras/13",
+            "/filters/extras/44"
+          ],
+          "section": "Ariadna Strelok solo and K-9 options, exact local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/peripheral/3",
+            "/filters/extras/46",
+            "/filters/extras/13",
+            "/filters/extras/37"
+          ],
+          "section": "Tartary Strelok additional Specialist Operative K-9 and Minelayer options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/14",
+            "/skills/37",
+            "/skills/23",
+            "/skills/88",
+            "/skills/58",
+            "/skills/94",
+            "/skills/77",
+            "/skills/8",
+            "/skills/29",
+            "/skills/62",
+            "/skills/9",
+            "/skills/57",
+            "/skills/68",
+            "/skills/59",
+            "/skills/108",
+            "/skills/24",
+            "/skills/61",
+            "/skills/22",
+            "/skills/38",
+            "/weapons/37",
+            "/weapons/152",
+            "/weapons/8",
+            "/weapons/6",
+            "/weapons/82",
+            "/weapons/29",
+            "/weapons/75",
+            "/weapons/163",
+            "/weapons/130",
+            "/weapons/36",
+            "/weapons/10",
+            "/weapons/159",
+            "/weapons/38",
+            "/weapons/31",
+            "/weapons/71",
+            "/weapons/166",
+            "/weapons/168"
+          ],
+          "section": "Exact skill and weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:5179cdb8fd1a882bb296cc24073c259ba52c1769beb368fee0e41a0dc0767137|search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f": {
+      "status": "accepted",
+      "fingerprint": "f877319aedddea300e1a39e7b150723da7034ebb04beca1a4a8690e066f7fd6d",
+      "reason": "Reviewed three exact variants and corresponding archive occurrences, resolved controller-only and included living Peripheral options and local modifiers. Compare forward-deployed Regular Order reconnaissance and hunting teams, not superficially equivalent animal profiles.",
+      "description": "Tyrok Hunters and Streloks are S2 forward-deployed Regular troops with BS 11, WIP 13, ARM 1, Surprise Attack (-3), Forward Deployment (+20 cm), Decoy (1), mines and optional Synchronized living companions. Morat's Tyrok is a skirmisher with CC 23, PH 14, Martial Arts L1, Frenzy, Dodge (+2.5 cm), Terrain (Total), Religious Troop and Warhorse. All three options carry T2 Rifle, AP Mine (PS=6), AP Heavy Pistol (+1B), Trench-Hammer (PS=5) and CC Weapon (PS=5): a 22-point basic option, a 23-point 0.5 SWC Minelayer, and a 26-point package including a four-point S1 Skurgot. Skurgot has Forward Deployment (+20 cm), Courage, Dodge (+5 cm), Dogged, Terrain (Total), CC 22 and DA CC Weapon (PS=6). Streloks instead have Camouflage, Mimetism (-3), Stealth and CC 16. Their SMG K-9 option includes a nine-point S5 Antipode with shared forward deployment and concealment, Sensor, Climbing Plus, Dodge (+5 cm), Tactical Bow, Trench-Hammer and AP CC Weapon (PS=5 each). Ariadna offers this package for 25 points; Tartary offers a 26-point Specialist Operative version and a separate Minelayer. Solo Strelok selections also include T2 Marksman Rifle, SMG and Boarding Shotgun Forward Observer options. Tyrok favors personal close-combat and T2 Rifle capability with inexpensive melee support, while Streloks emphasize concealment, flexible specialist choices and Sensor-equipped reconnaissance.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/9",
+            "/filters/extras/52",
+            "/filters/extras/15",
+            "/filters/extras/42",
+            "/filters/extras/7",
+            "/filters/extras/41",
+            "/filters/peripheral/3",
+            "/filters/extras/50",
+            "/filters/extras/14"
+          ],
+          "section": "Tyrok basic, Minelayer and included Skurgot packages, local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/peripheral/3",
+            "/filters/extras/53",
+            "/filters/extras/13",
+            "/filters/extras/44"
+          ],
+          "section": "Ariadna Strelok solo and K-9 options, exact local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/peripheral/3",
+            "/filters/extras/46",
+            "/filters/extras/13",
+            "/filters/extras/37"
+          ],
+          "section": "Tartary Strelok additional Specialist Operative K-9 and Minelayer options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/29",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/68",
+            "/skills/77",
+            "/skills/82",
+            "/skills/97",
+            "/skills/108",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/10",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/163",
+            "/weapons/164",
+            "/weapons/166",
+            "/weapons/168",
+            "/weapons/159",
+            "/weapons/31",
+            "/weapons/38",
+            "/weapons/71"
+          ],
+          "section": "Exact skill and weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb|search:64d0202ba64c021a49bd16ea0a5505673afe4a002247923087852adeb74212ad": {
       "status": "accepted",
       "fingerprint": "a654e728aa8906ea52c3513679a0535c1d68db079175bbc86497c8267b5dbd4d",
