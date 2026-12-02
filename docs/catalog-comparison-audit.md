@@ -4488,6 +4488,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining lighter TAGs and mobile fire-support configurations,
 including Tikbalang and Gecko where their roles justify comparisons.
 
+### Systematic checkpoint 150 — Tikbalang and Clausewitz Uhlan
+
+Reviewed five exact Army variants and occurrences, including the exclusive
+Military Orders Montesa selection and distinct Tikbalang AVA configurations.
+Accepted a mobile PanOceanian Mimetism TAG comparison, preserving all five
+selectable packages, Tikbalang's climbing and terrain mobility, double-order
+Lieutenant and Montesa melee alternative, and Uhlan's Camouflage, Surprise
+Attack, Warhorse and option-specific BS Attack effects. Preserve distinct
+three-point Crabbot profiles and their movement or Remote Presence skills.
+
+Report: `local/research/catalog-comparisons/systematic-150-final.json`.
+533 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,041/1,699 items reviewed, including 120/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue lighter TAGs, including Gecko and related low-cost fire-support
+or assault configurations; preserve distinct pilots and reinforcement variants.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

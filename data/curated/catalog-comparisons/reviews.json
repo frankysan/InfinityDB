@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-panoceania-mobile-mimetism-tag",
+      "endpoints": [
+        "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e",
+        "search:78aff64ab1906d6ad853193a1231cc5eea9fcdacf63daaf022909018c2b66fd4"
+      ]
+    },
+    {
       "facet": "unit-light-ap-spitfire-assault-tag",
       "endpoints": [
         "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937",
@@ -5820,6 +5827,16 @@
     }
   },
   "itemReviews": {
+    "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0a89ed5cc3237b20d0893d6401b58ea8ced462d4a9f82e7de413e06e8dc1931",
+      "reason": "Reviewed four exact Army variants, three normalized configurations, standard and double-order Lieutenant selections, exclusive Montesa package, mandatory climbing jungle Crabbot and local modifiers. Accepted comparison with Clausewitz Uhlan."
+    },
+    "search:78aff64ab1906d6ad853193a1231cc5eea9fcdacf63daaf022909018c2b66fd4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4c7ce7a86feb4ca0f6b95bdb2c25c359f9387dc1ca5232ea778d5f303fdbb77",
+      "reason": "Reviewed sole exact Neoterra variant, both weapon packages, option-specific BS Attack effects, Camouflage, Warhorse and mandatory Remote Presence Crabbot. Accepted comparison with Tikbalang."
+    },
     "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "27b7022400f81969b21f6f9a6b79e3273756e11e4e73548fa612b2d99d72c0db",
@@ -11017,6 +11034,166 @@
     }
   },
   "pairReviews": {
+    "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e|search:78aff64ab1906d6ad853193a1231cc5eea9fcdacf63daaf022909018c2b66fd4": {
+      "status": "accepted",
+      "fingerprint": "47560e7d4be0b68ad0b46eb4d5779ab3fc7152554b8f62c31aabd556f8f15fca",
+      "reason": "Reviewed five exact Army variants and occurrences, including the exclusive Montesa selection and distinct Tikbalang AVA configurations. Resolved local modifiers, five selectable packages and mandatory Crabbot profiles. Compared climbing mobility, camouflage, weapon effects and Lieutenant order quantities.",
+      "description": "Tikbalang and Clausewitz Uhlan are S6 three-STR PanOceanian TAGs sharing MOV 15-10 cm, BS 15, ARM 6, BTS 6, PH 15, Mimetism (-3), Courage, BS Attack (SR-1), Remote Presence, Tactical Awareness, Dodge (PH=11), Gizmokit (PH=13), ECM: Guided (-6), one Regular and one Tactical Awareness Order, and a mandatory three-point Ancillary Crabbot. Tikbalang has CC 17, WIP 13, Terrain (Total) and Climbing Plus. Its 69-point standard and 73-point Lieutenant (+1 Order) selections both cost 1.5 SWC and have Heavy Machine Gun, Heavy Flamethrower, Shock Mine and AP CC Weapon (PS=5); the Lieutenant produces two Lieutenant Orders. Military Orders instead has the sole 68-point Tikbalang of Montesa selection (1.5 SWC) with Heavy Machine Gun, Heavy Flamethrower, CC Attack (-3) and DA CC Weapon (PS=5), without Shock Mine or Lieutenant availability. Uhlan has CC 15, WIP 12, Camouflage, Surprise Attack (-3) and Warhorse. Its 80-point Spitfire and Heavy Rocket Launcher (+1B) selection has BS Attack (AP); its 70-point Feuerbach, Panzerfaust, Blitzen and MULTI Pistol selection has BS Attack (+1B). Both cost 1.5 SWC, have AP CC Weapon (PS=5) and lack a Lieutenant alternative. Both unarmed S1 Crabbots have MOV 15-10 cm, ARM 0, BTS 3, PH 10, WIP 12, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Tikbalang's companion has Terrain (Jungle) and Climbing Plus; Uhlan's companion has Remote Presence. Tikbalang emphasizes terrain traversal, climbing and lower-cost HMG fire support with Army-specific command or melee alternatives; Uhlan emphasizes concealment, Surprise Attack, Warhorse and specialized weapon effects. Tikbalang has AVA 1 in PanOceania and Military Orders and 2 in Acontecimento and Kestrel; Uhlan has AVA 2 in Neoterra.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/39",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/50",
+            "/filters/extras/58",
+            "/filters/extras/61"
+          ],
+          "section": "Standard and Lieutenant Tikbalang selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/44",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Montesa Tikbalang selection, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/20",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Standard and Lieutenant Tikbalang selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/53",
+            "/filters/extras/56"
+          ],
+          "section": "Standard and Lieutenant Tikbalang selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/33",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/47"
+          ],
+          "section": "Uhlan selections, Crabbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/74",
+            "/skills/77",
+            "/skills/86",
+            "/skills/97",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/28",
+            "/weapons/47",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/127",
+            "/weapons/149",
+            "/weapons/154"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937|search:e86e11cdb57592dffea855f33e171da01c1f3a077dd2244ce8166668404d7f10": {
       "status": "accepted",
       "fingerprint": "3257590bb470dc158cb5a8ae40e4ebfd88f36284b52e21ed926dd6b7524f7ba7",
