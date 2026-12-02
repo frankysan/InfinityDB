@@ -4582,6 +4582,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: investigate Scarface and Cordelia, including package-level selection,
 mandatory Engineer, Turtlemek and Army-specific variants.
 
+### Systematic checkpoint 155 — Scarface and Cordelia and Triphammer
+
+Reconciled all 46 exact Scarface and Cordelia variants and occurrences across
+46 archive members (five standard and 41 mercenary occurrences). Accepted
+comparison with Triphammer, preserving three selectable team packages,
+non-selectable component options, Cordelia's mandatory Engineer component and
+separate Regular Order, the shared four-point Ancillary Turtlemek, and
+package-level costs. Reused previously reconciled Triphammer evidence and
+refreshed its item review.
+
+Report: `local/research/catalog-comparisons/systematic-155-final.json`.
+539 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,049/1,699 items reviewed, including 128/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: identify remaining TAG configurations and meaningful comparison groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
