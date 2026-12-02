@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-peripheral-combat-team",
+      "endpoints": [
+        "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91",
+        "search:f886210c794f00e50bf2e75ed97385006aefe0dabdba2703e114c21be6dcc052"
+      ]
+    },
+    {
       "facet": "unit-cyberplug-remote",
       "endpoints": [
         "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8",
@@ -5582,6 +5589,16 @@
     }
   },
   "itemReviews": {
+    "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "57d09dfb469570130d7b986cb7cbbb47990524e8d0ded9d9ac200b02175430b8",
+      "reason": "Verified pinned 2026-11-25 Army source and exact indexed variant across two occurrences, N5.3 pp. 106–108 and Army-local qualifier mappings. Puppetactica: separately selected PuppetBots with Peripheral (Control), AVA 3, Full Power/Battle Ravaged profiles and three weapon packages. Preserve Puppet Master and PuppetBot scope. Compare Fiddler."
+    },
+    "search:f886210c794f00e50bf2e75ed97385006aefe0dabdba2703e114c21be6dcc052": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "08c23bf6405bf194efad6d80e10a601b311df7d761292d8bf4fe3b2634322437",
+      "reason": "Verified pinned 2026-11-25 Army source, all 46 indexed variants across 46 occurrences, representative standard and mercenary source identities, and N5.3 pp. 106–108. Payload differences are Army-local attachment IDs and absent versus null notes, not gameplay differences. Preserve FTO without Jackbots and the included one/two Synchronized Jackbot loadouts, point accounting and Engineer controller scope. Compare Puppetactica."
+    },
     "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0ed3fba2b7e5a4c4eb6644df3283adadbcdaec6f252fb78f0fa10335d8bb48be",
@@ -10504,6 +10521,106 @@
     }
   },
   "pairReviews": {
+    "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91|search:f886210c794f00e50bf2e75ed97385006aefe0dabdba2703e114c21be6dcc052": {
+      "status": "accepted",
+      "fingerprint": "5dd45cfc26f7fb5ccfb8bb47e6fc5583cb60c702895c96a8906673e523d6d431",
+      "reason": "Reviewed all exact indexed payload variants and representative standard and mercenary source occurrences. Compare two S1 combat-Peripheral teams with materially different control, coherency and roster construction; preserve Fiddler's non-Peripheral FTO option and PuppetBot profile-specific attributes.",
+      "description": "Puppetactica and Fiddler both offer S1 combat REMs controlled by an infantry Trooper. Puppetactica's 11–16-point Puppet Master has Counterintelligence and may control up to three separately selected 9–16-point PuppetBots (Red Fury, Forward Observer with Boarding Shotgun/Flash Pulse, or AP Marksman Rifle). Peripheral (Control) requires coherency with a selected Spearhead rather than the Controller; only that Spearhead and Controller perform target-requiring Skills in the Active Turn. PuppetBots have two STR and Full Power/Battle Ravaged profiles with different BS, ARM, BTS and skills. Fiddler is an Engineer with GizmoKit and can instead take one or two included 7-point Jackbots with Vulkan Shotgun, Explode and Climbing Plus. These one-STR Synchronized Peripherals maintain coherency with Fiddler and can attack alongside her. Her 29-point FTO option has no Jackbot; the 36- and 43-point options include one and two respectively.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/44",
+            "/units/73",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/29",
+            "/filters/extras/30",
+            "/filters/extras/51",
+            "/filters/extras/54",
+            "/filters/peripheral/4"
+          ],
+          "section": "Puppetactica and mercenary Fiddler profiles, options and qualifier mappings"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/37",
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/14",
+            "/filters/extras/26",
+            "/filters/extras/27",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/peripheral/2"
+          ],
+          "section": "Puppetactica and standard Fiddler profiles, options and qualifier mappings"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/12",
+            "/skills/14",
+            "/skills/18",
+            "/skills/22",
+            "/skills/24",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/63",
+            "/skills/65",
+            "/skills/74",
+            "/skills/77",
+            "/skills/78",
+            "/skills/113",
+            "/equips/3",
+            "/equips/27",
+            "/weapons/9",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/71",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/182"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107,
+            108
+          ],
+          "section": "Peripheral general rules, Synchronized, Control, controller association and AVA"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8|search:b7c183cd8546f8fd07b1cd63d012395a3142ca8439dc1835ce046d63e6b2c83d": {
       "status": "accepted",
       "fingerprint": "fc2fbdbea1c60459a85cb9c19b20ca6c84fb2841ab9536fc76e2121df01e5614",

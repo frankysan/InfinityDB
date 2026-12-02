@@ -3839,6 +3839,32 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Puppetactica and comparable peripheral teams, subject to exact
 source and current review coverage.
 
+### Systematic checkpoint 120 — Puppetactica and Fiddler
+
+Reviewed Puppetactica and Fiddler across 48 Army-local occurrences and
+47 exact payload variants. Accepted one comparison. Puppetactica has one
+variant in Nomads and Tunguska. Fiddler has 46 indexed variants, but
+normalization of Army-local attachment IDs and absent versus null notes
+reduces these to one gameplay payload; representative standard and
+mercenary source occurrences were verified.
+
+Both offer S1 combat REMs controlled by an infantry Trooper. Puppetactica
+uses separately selected PuppetBots with Peripheral (Control), coherency
+to a Spearhead, three weapon packages and Full Power/Battle Ravaged
+profiles. Fiddler instead uses one or two included Synchronized Jackbots,
+with coherency to the Engineer controller; her FTO option has no Jackbot.
+Preserve separate selection versus included costs, profile-specific
+attributes and the distinction between the two Peripheral subtypes.
+Verified the pinned N5.3 English PDF and consulted file pages 106–108.
+
+Report: `local/research/catalog-comparisons/systematic-120-final.json`.
+499 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+986/1,699 items reviewed, including 65/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Roadbots and functionally comparable alternate-form or specialist
+REMs, subject to exact evidence and current review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
