@@ -4961,6 +4961,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: conventional S2 heavy infantry and specialized high-BS alternatives.
 
+### Systematic checkpoint 177 — Hsien, Aquila Guard and Asuras
+
+Reconciled seven Army occurrences and exact variants. Accepted Hsien versus
+Aquila Guard for high-BS visor-equipped heavy infantry, and Aquila Guard
+versus Asuras for MSV3 and ECM. Preserved Reinforcement and sectorial command
+availability, local modifiers, specialist packages, upgraded hacking, Orders
+and wound tolerance.
+
+Report: `local/research/catalog-comparisons/systematic-177-final.json`.
+566 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,094/1,699 items reviewed, including 173/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 heavy infantry; consider Griffin, Swiss Guard,
+Hac Tao, Omega and other coherent groups after checking current coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

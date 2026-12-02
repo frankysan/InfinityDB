@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-high-bs-visor-heavy-infantry",
+      "endpoints": [
+        "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6",
+        "search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977"
+      ]
+    },
+    {
+      "facet": "unit-s2-msv3-ecm-heavy-infantry",
+      "endpoints": [
+        "search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977",
+        "search:ada185341bc71b0a38ce54d35ba7b104fd240d94fdfe515995bc6f3de0356fb6"
+      ]
+    },
+    {
       "facet": "unit-s2-tactical-awareness-heavy-infantry-assault",
       "endpoints": [
         "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164",
@@ -6044,6 +6058,21 @@
     }
   },
   "itemReviews": {
+    "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "63ecdab698b4219642d5c80b7e0ef5f3c10be855deae7b0bece0da7d8ab0ae6c",
+      "reason": "Reconciled both exact variants and occurrences, seven selectable packages, MSV2, melee, Firewall, specialist and Lieutenant alternatives, modifiers, Orders and availability. Accepted comparison with Aquila Guard."
+    },
+    "search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efe0c4968661cf9f54b210db7e406deb24eaafae7d4d80bc7dc4c67dadb83031",
+      "reason": "Reconciled three exact variants and occurrences, distinct standard and Reinforcement loadout sets, MSV3, ECM, Jump, Deactivator, Specialist Operative, Neoterra-exclusive Strategos and Orders. Accepted comparisons with Hsien and Asuras."
+    },
+    "search:ada185341bc71b0a38ce54d35ba7b104fd240d94fdfe515995bc6f3de0356fb6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dec5c6421fd46d974d97860f211fb2151aacb6fe7d719864f1611738710183d3",
+      "reason": "Reconciled both exact variants and occurrences, MSV3, ECM, wound tolerance, upgraded Hacker packages, Operations-exclusive Hacker Lieutenant and Orders. Accepted comparison with Aquila Guard."
+    },
     "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "bf905aa509097316894c7e98bf80176cfa95e511a83798d3ce45f4707374243d",
@@ -11501,6 +11530,216 @@
     }
   },
   "pairReviews": {
+    "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6|search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977": {
+      "status": "accepted",
+      "fingerprint": "01c44c52873b11359cc13ee9a49772382cbe758241e685fdd46b4bcf442fc898",
+      "reason": "Reconciled five exact Army occurrences, seven Hsien and four distinct Aquila selectable packages, Reinforcement and sectorial command availability, equipment, local modifiers and Orders.",
+      "description": "Hsien and Aquila Guard share S2 heavy infantry profiles with PH 14, ARM 4, BTS 6, two VITA, MOV 15-5 cm, Courage and Multispectral Visors. Hsien have BS 14, CC 21, WIP 14, Martial Arts L1, Dodge (+2.5) and Multispectral Visor L2. All seven packages carry Nanopulser (+1B), Pistol and DA CC Weapon (PS=6): MULTI Marksman Rifle with TinBot: Firewall (-6) (47 points/0 SWC), HMG (49/1.5), MULTI Rifle Specialist Operative (44/+1 SWC), MULTI Marksman Rifle/Firewall Lieutenant (47/+1 SWC), HMG Lieutenant (49/1), MULTI Marksman Rifle/Firewall Lieutenant (+1 Order) (51/+1 SWC), and MULTI Rifle Specialist Operative Lieutenant (+1 Order) (48/+1 SWC). Aquila Guard have BS 15, CC 15, WIP 13, ARM 4, Courage, Jump (7.5), Multispectral Visor L3, ECM: Hacker (-3) and Deactivator. Their 52-point HMG (1.5 SWC) and 49-point Specialist Operative with MULTI Marksman Rifle (PS=6) and Disco Baller (0 SWC) carry MULTI Pistol and Shock CC Weapon. The 49-point specialist Lieutenant costs 0 SWC in PanOceania and Neoterra; Neoterra additionally offers a 52-point Strategos L1 specialist Lieutenant granting +1 SWC. Code Capital Reinforcements omit both Lieutenant alternatives. Aquila emphasize higher BS, MSV3, Jump and equipment-based utility; Hsien emphasize close combat, stronger option-specific Firewall and a wider range of command packages. Both generate one Regular Order; Aquila Lieutenants add one Lieutenant Order and Hsien Lieutenants add one or two according to the option. Hsien are AVA 1 in Yu Jing and 2 in Imperial Service; Aquila are AVA 1 in PanOceania and Code Capital, and 3 in Neoterra.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/50"
+          ],
+          "section": "Yu Jing Hsien profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/45"
+          ],
+          "section": "Imperial Service Hsien occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15"
+          ],
+          "section": "Code Capital Aquila Reinforcement options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/41"
+          ],
+          "section": "Neoterra Aquila profile, options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/51"
+          ],
+          "section": "PanOceania Aquila occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/32",
+            "/skills/40",
+            "/skills/46",
+            "/skills/61",
+            "/skills/93",
+            "/equips/13",
+            "/equips/14",
+            "/equips/18",
+            "/equips/28",
+            "/equips/31",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/77",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/147"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
+    "search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977|search:ada185341bc71b0a38ce54d35ba7b104fd240d94fdfe515995bc6f3de0356fb6": {
+      "status": "accepted",
+      "fingerprint": "3a963e33523009145dd240579fd7b0c89873ec3cc448e32115b30f84f30327d2",
+      "reason": "Reconciled five exact Army occurrences and four distinct selectable packages per Unit, shared MSV3 and ECM, Reinforcement scope, upgraded hacking, command alternatives and Orders.",
+      "description": "Aquila Guard and Asuras share S2 heavy infantry profiles with PH 14, BTS 6, two VITA, MOV 15-5 cm, Courage, Multispectral Visor L3 and ECM: Hacker (-3). Aquila Guard have BS 15, CC 15, WIP 13, ARM 4, Courage, Jump (7.5), Multispectral Visor L3, ECM: Hacker (-3) and Deactivator. Their 52-point HMG (1.5 SWC) and 49-point Specialist Operative with MULTI Marksman Rifle (PS=6) and Disco Baller (0 SWC) carry MULTI Pistol and Shock CC Weapon. The 49-point specialist Lieutenant costs 0 SWC in PanOceania and Neoterra; Neoterra additionally offers a 52-point Strategos L1 specialist Lieutenant granting +1 SWC. Code Capital Reinforcements omit both Lieutenant alternatives. Asuras have BS 14, CC 20, WIP 15, ARM 5 and No Wound Incapacitation. Their AP Spitfire (61 points/1.5 SWC), MULTI Marksman Rifle Hacker with Hacking Device Plus (Upgrade: Trinity (+1SD)) (63/0.5), AP Spitfire Lieutenant (+1 Order) (65/1), and Operations-exclusive MULTI Marksman Rifle Hacker Lieutenant (+1 Order) with the same upgrade (67/0) carry Pulzar, MULTI Pistol and AP CC Weapon (PS=6). Aquila emphasize higher BS, Jump, specialist utility and lower cost; Asuras emphasize wound tolerance, armor, WIP, upgraded hacking and two Lieutenant Orders on command options. Both generate a Regular Order; Aquila Lieutenant options add one Lieutenant Order. Aquila are AVA 1 in PanOceania and Code Capital, 3 in Neoterra; Asuras are AVA 2 in ALEPH and 4 in Operations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15"
+          ],
+          "section": "Code Capital Aquila Reinforcement options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/41"
+          ],
+          "section": "Neoterra Aquila profile, options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/51"
+          ],
+          "section": "PanOceania Aquila occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/53",
+            "/filters/extras/71"
+          ],
+          "section": "ALEPH Asura profile, packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/55",
+            "/filters/extras/73"
+          ],
+          "section": "Operations Asura occurrence and Hacker Lieutenant alternative"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/32",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/61",
+            "/skills/93",
+            "/skills/113",
+            "/equips/4",
+            "/equips/14",
+            "/equips/28",
+            "/equips/31",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/77",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/142",
+            "/weapons/147"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164|search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c": {
       "status": "accepted",
       "fingerprint": "d8c49241c5d2193cd3f86c7df34f8c18c6a60a7168c9fc89f40923b0d83c65c4",
