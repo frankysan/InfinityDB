@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-religious-warhorse-assault-heavy-infantry",
+      "endpoints": [
+        "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4",
+        "search:f4d9fce3163beca560470b7b8d5250a78b017f758cebb7b206a57420ecbb5f4f"
+      ]
+    },
+    {
       "facet": "unit-s5-nwi-nco-assault-heavy-infantry",
       "endpoints": [
         "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de",
@@ -5974,6 +5981,16 @@
     }
   },
   "itemReviews": {
+    "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8615af045af6bc60d189ea98d2d9bf525d17314dd62646ec0863aadeeec8e768",
+      "reason": "Reconciled exact Bakunin occurrence, three selectable packages, weapon-local versus profile BS Attack Continuous Damage, E/M options, Mimetism, ECM, morale skills, Orders and AVA. Accepted comparison with Kaitok."
+    },
+    "search:f4d9fce3163beca560470b7b8d5250a78b017f758cebb7b206a57420ecbb5f4f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3f4d61e674afa33d53bd81c697bdb2377cfc1755d89d26a0024934ef00c67c49",
+      "reason": "Reconciled exact Morat occurrence, three selectable packages, Frenzy, Dodge and BS Attack modifiers, visor option, morale skills, Orders and AVA. Accepted comparison with Penitent Observants."
+    },
     "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "779526ca0ece314ac88d0eaac0cfb5c59371bb4e82eadf644d40a5f38a34e811",
@@ -11346,6 +11363,70 @@
     }
   },
   "pairReviews": {
+    "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4|search:f4d9fce3163beca560470b7b8d5250a78b017f758cebb7b206a57420ecbb5f4f": {
+      "status": "accepted",
+      "fingerprint": "ffc8321c993486e3e75b158fc6d00f69cba0845b0876218e27147303988f53c6",
+      "reason": "Reconciled the two exact Army occurrences, all six selectable loadouts, common morale skills, distinct attack and defensive modifiers, Orders and availability.",
+      "description": "Penitent Observants and Kaitok are S5 heavy infantry with ARM 5, BTS 3, two VITA, Religious Troop and Warhorse. Penitent has BS 13, CC 18, MOV 10-10 cm, Mimetism (-3) and ECM: Hacker (-3). Its 34-point Red Fury (Continuous Damage) includes E/Marat; the 38-point alternative replaces that with E/M Grenade Launcher (+1B). Its 37-point AP Spitfire option instead gains BS Attack (Continuous Damage). All three cost 1.5 SWC and include AP Heavy Pistol and CC Weapon. Kaitok has BS 12, PH 14, MOV 15-5 cm, Frenzy, Dodge (+5) and BS Attack (SR-1). Its 19-point/0 SWC Chain Rifle (+2B) includes Flammenspeer; the 20-point Heavy Rocket Launcher and 34-point Feuerbach with Multispectral Visor L1 each cost 1.5 SWC. All carry Heavy Pistol (+1B) and CC Weapon (PS=6). Kaitok emphasizes inexpensive template or heavy-weapon support with offensive saving-roll modification and strong Dodge; Penitent trades higher cost for ranged attack modifiers, protection against shooting and hacking, and E/M or armor-piercing options. Both generate one Regular Order and are AVA 3 in their respective Morat and Bakunin armies.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/27"
+          ],
+          "section": "Penitent profiles, selectable loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Kaitok profiles, selectable loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/39",
+            "/skills/63",
+            "/skills/82",
+            "/skills/97",
+            "/equips/12",
+            "/equips/31",
+            "/weapons/8",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/58",
+            "/weapons/61",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/143"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de|search:5d79a1226c04e0172945214680bd71daa3b59fe20615a382760719d5f64e90c7": {
       "status": "accepted",
       "fingerprint": "69de99110659bccbdf42e5041e77c98b5225ea80937e64e8841439136cb602c4",

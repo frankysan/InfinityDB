@@ -4866,6 +4866,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue S5 heavy infantry with Kaitok, Penitent Observants and relevant alternatives.
 
+### Systematic checkpoint 171 — Kaitok and Penitent Observants
+
+Reconciled the two exact Army occurrences and all six selectable loadouts.
+Accepted their S5 heavy infantry comparison, contrasting Kaitok's inexpensive
+assault and heavy-weapon packages, Dodge and saving-roll modifier with Penitent's
+Mimetism, anti-hacking ECM, Continuous Damage and E/M alternatives. Preserved
+common morale skills, option-specific modifiers, Orders and availability.
+
+Report: `local/research/catalog-comparisons/systematic-171-final.json`.
+555 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,076/1,699 items reviewed, including 155/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue the remaining S5 heavy infantry cohort.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
