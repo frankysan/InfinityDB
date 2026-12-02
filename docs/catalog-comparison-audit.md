@@ -4453,6 +4453,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue mobile assault TAGs and other distinct TAG configurations.
 
+### Systematic checkpoint 148 — O-Yoroi and Guijia
+
+Reviewed six exact Army variants and occurrences, normalizing two AVA
+configurations per Unit. Accepted the heavy Martial Arts L2 TAG
+comparison, distinguishing Guijia's armor and Super-Jump from O-Yoroi's
+higher CC, improved Dodge, Stealth, Minelayer and Crazykoala. Preserve
+both standard and Lieutenant selections, differing Lieutenant SWC,
+mandatory Ancillary Shàngdiào and Kobaruto costs, movement and skills.
+
+Report: `local/research/catalog-comparisons/systematic-148-final.json`.
+531 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,037/1,699 items reviewed, including 116/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue mobile assault TAGs, including Blue Wolf and other
+lighter or close-combat-oriented configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

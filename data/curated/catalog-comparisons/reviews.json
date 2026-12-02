@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-martial-arts-tag",
+      "endpoints": [
+        "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507",
+        "search:fdb27f88af268034f87fe37e7e09d84f2ddcaa2d7663daf941f527336472529b"
+      ]
+    },
+    {
       "facet": "unit-batroid-fire-support-assault-tag",
       "endpoints": [
         "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5",
@@ -5806,6 +5813,16 @@
     }
   },
   "itemReviews": {
+    "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efedb61a8685d3a37ddeb9241e20f13bfd8eb5cc7f8e397426ecf2e12ab83e20",
+      "reason": "Reviewed two exact Army variants differing in AVA, standard and Lieutenant selections at identical SWC, Martial Arts L2, Minelayer and Crazykoala, mandatory Ancillary Kobaruto and local modifiers. Accepted comparison with Guijia."
+    },
+    "search:fdb27f88af268034f87fe37e7e09d84f2ddcaa2d7663daf941f527336472529b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5dc15e366a542d397264b7800056146605c508c15e2200476d32dd6e0dc57891",
+      "reason": "Reviewed four exact Army variants, two normalized configurations differing in AVA, standard and Lieutenant SWC, Super-Jump on controller and mandatory Ancillary Shàngdiào, and local modifiers. Accepted comparison with O-Yoroi."
+    },
     "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ba3b637012986037515b98b8dc7030890580911b56f2301821f0056cbe8793d5",
@@ -10983,6 +11000,158 @@
     }
   },
   "pairReviews": {
+    "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507|search:fdb27f88af268034f87fe37e7e09d84f2ddcaa2d7663daf941f527336472529b": {
+      "status": "accepted",
+      "fingerprint": "7d9a76f9bca0558219a96583db6f59a72b1fbb6c6e545ac7b963f0a53d4e3236",
+      "reason": "Reviewed all six exact Army variants and occurrences, normalized two configurations per Unit differing in AVA, and resolved all local modifiers and mandatory Ancillary attachments. Preserved distinct Lieutenant SWC, movement, melee and perimeter-control capabilities.",
+      "description": "O-Yoroi and Guijia are S7 three-STR assault TAGs sharing MOV 15-10 cm, BS 14, PH 16, BTS 6, WIP 13, Martial Arts L2, Courage, BS Attack (SR-1), Tactical Awareness, Gizmokit (PH=11), ECM: Guided (-6), MULTI Heavy Machine Gun and Heavy Flamethrower. Guijia has ARM 8, CC 22, Super-Jump, Dodge (PH=11) and DA CC Weapon (PS=3). Its standard and Lieutenant selections both cost 77 points, with 1.5 and 2 SWC respectively. O-Yoroi has ARM 7, CC 23, Dodge (+5 cm), Dodge (PH=13), Minelayer, Stealth, Crazykoala and EXP CC Weapon (PS=3). Its standard and Lieutenant selections both cost 78 points and 1.5 SWC. All four selections provide one Regular and one Tactical Awareness Order; the Lieutenant alternatives add their Lieutenant Order. Both include one unarmed S1 Ancillary REM with ARM 0, BTS 3, PH 10, WIP 13, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Guijia's two-point Shàngdiào has MOV 15-10 cm and Super-Jump; O-Yoroi's three-point Kobaruto has MOV 10-10 cm and no Super-Jump. Guijia emphasizes jumping mobility and armor; O-Yoroi emphasizes close combat, improved Dodge, Stealth and deployable perimeter control, without an additional Lieutenant SWC charge. Guijia has AVA 1 in White Banner and White Company, and 2 in Yu Jing and Invincible Army. O-Yoroi has AVA 1 in JSA and 2 in Oban.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/39",
+            "/filters/extras/49"
+          ],
+          "section": "Guijia standard and Lieutenant selections, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/17",
+            "/filters/extras/29",
+            "/filters/extras/31",
+            "/filters/extras/40"
+          ],
+          "section": "Guijia standard and Lieutenant selections, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/20",
+            "/filters/extras/41",
+            "/filters/extras/47",
+            "/filters/extras/56"
+          ],
+          "section": "Guijia standard and Lieutenant selections, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/19",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/51"
+          ],
+          "section": "Guijia standard and Lieutenant selections, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/32",
+            "/filters/extras/34",
+            "/filters/extras/38",
+            "/filters/extras/47"
+          ],
+          "section": "O-Yoroi standard and Lieutenant selections, Kobaruto and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/31",
+            "/filters/extras/33",
+            "/filters/extras/37",
+            "/filters/extras/46"
+          ],
+          "section": "O-Yoroi standard and Lieutenant selections, Kobaruto and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/14",
+            "/skills/22",
+            "/skills/37",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/77",
+            "/skills/86",
+            "/equips/29",
+            "/weapons/43",
+            "/weapons/47",
+            "/weapons/65",
+            "/weapons/76",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:23ee1d51e1e31202ec8a3cc446bf3c9d5f7f9283595bbb0610c210d5545026c5|search:3dd05a95369a34e91d724de2abc92c174f2ca48d5b42c8aeab1961db81a810c0": {
       "status": "accepted",
       "fingerprint": "88fbb9f51fc166afa99bb898eee34718979a13edcbe4b5dc9a749864218de49c",
