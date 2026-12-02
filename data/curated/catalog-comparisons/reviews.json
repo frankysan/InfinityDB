@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-warband-team",
+      "endpoints": [
+        "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb",
+        "search:64d0202ba64c021a49bd16ea0a5505673afe4a002247923087852adeb74212ad"
+      ]
+    },
+    {
       "facet": "unit-mounted-synchronized-team",
       "endpoints": [
         "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606",
@@ -5715,6 +5722,16 @@
     }
   },
   "itemReviews": {
+    "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "04db12a8d6be385661440735b9249272ffb31101aa64a8e58f9af46f8eccaf0f",
+      "reason": "Reviewed sole exact Morat variant, both FT Master (Hungries) FTO selections and the Sensor option with one mandatory Sync Preta, exact modifiers and Regular/Impetuous order quantities. Accepted comparison with Bakunin Überfallkommando."
+    },
+    "search:64d0202ba64c021a49bd16ea0a5505673afe4a002247923087852adeb74212ad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4d5519460adffe656ee16475d8f1936e0154b3b9204649d5e08a0e634a2dff95",
+      "reason": "Reviewed both exact Nomads and Bakunin variants, mandatory three-Pupnik package, local modifiers, Irregular/Impetuous order quantities and AVA differences. Accepted comparison with Oznat."
+    },
     "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c5bf5c0ea23667cdae86c3f03e5183a89f123f09814c6305eac5f0a6778b6d6a",
@@ -10782,6 +10799,106 @@
     }
   },
   "pairReviews": {
+    "search:10a7226d34e1693a6a24d0bec17bb76ad00718a2a37b1c21984bfbc3782bbfcb|search:64d0202ba64c021a49bd16ea0a5505673afe4a002247923087852adeb74212ad": {
+      "status": "accepted",
+      "fingerprint": "a654e728aa8906ea52c3513679a0535c1d68db079175bbc86497c8267b5dbd4d",
+      "reason": "Reviewed three exact indexed variants and archive occurrences, resolved mandatory included Synchronized options and quantities, local modifiers and order types. Compare Impetuous warband controllers with living close-combat companions, distinguishing the mandatory three-Pupnik package from Oznat's solo FTO and single-Preta alternatives.",
+      "description": "Bakunin Überfallkommando and Oznat are S2 Impetuous warband controllers with BS 11, ARM 1, No Cover, Dodge (+2.5 cm) and Synchronized living companions. The 19-point Chimera package generates one Irregular and one Impetuous Order and always includes three one-point Pupniks. Chimera has CC 24, CC Attack (-3), Natural Born Warrior, Climbing Plus, Immunity (Enhanced), Combi Rifle, Nanopulser, Eclipse Grenades and Viral CC Weapon (PS=6). Pupniks share Climbing Plus, Immunity (Enhanced) and No Cover, with Courage, Dodge modifiers and DA CC Weapon (PS=7); they cannot be selected separately. Availability is 1 in Nomads and 3 in Bakunin. Morat's Oznat (AVA 2) has CC 21, Martial Arts L1, Religious Troop and Warhorse. Its 15-point Combi Rifle and 17-point Vulkan Shotgun FTO options have FT Master (Hungries) and no included Peripheral; the 25-point Vulkan Shotgun option instead has Sensor and includes one seven-point Sync Preta. The Preta has MOV 15-15 cm, Climbing Plus, Dogged, Courage, Dodge (+2.5 cm), No Cover, Chain Rifle and AP CC Weapon. Every Oznat selection generates one Regular and one Impetuous Order. Überfallkommando emphasizes Eclipse-supported multi-model close combat and shared mobility and protection, whereas Oznat offers Regular Orders, smoke, and a choice between Hungries Fireteam leadership and Synchronized reconnaissance and assault support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/32",
+            "/filters/peripheral/5",
+            "/filters/extras/46",
+            "/filters/extras/54",
+            "/filters/extras/13",
+            "/filters/extras/47"
+          ],
+          "section": "Nomads Chimera and three mandatory Pupniks, local modifiers and order types"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/30",
+            "/filters/peripheral/3",
+            "/filters/extras/43",
+            "/filters/extras/50",
+            "/filters/extras/15",
+            "/filters/extras/44"
+          ],
+          "section": "Bakunin equivalent package and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/9",
+            "/filters/extras/31",
+            "/filters/extras/43",
+            "/filters/peripheral/4",
+            "/filters/extras/50"
+          ],
+          "section": "Oznat solo FTO options and included Sync Preta package"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/13",
+            "/skills/14",
+            "/skills/29",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/74",
+            "/skills/77",
+            "/skills/88",
+            "/skills/91",
+            "/skills/94",
+            "/skills/97",
+            "/weapons/6",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/64",
+            "/weapons/78",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/172",
+            "/weapons/182"
+          ],
+          "section": "Exact Skill and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606|search:f23db09b347162b8711066bf983e24704172064ce9d0ff59c9aa28dbe3adc2e6": {
       "status": "accepted",
       "fingerprint": "91daaa443430681283c20503c98b89c783e2ba5a3533a498ca6b8ea63c8ccc6e",

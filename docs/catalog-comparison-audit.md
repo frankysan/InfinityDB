@@ -4239,6 +4239,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining controller/Peripheral teams, then vehicle pilots and
 other distinct multi-profile Units.
 
+### Systematic checkpoint 137 — Überfallkommando and Oznat
+
+Reviewed three exact variants and corresponding archive occurrences,
+including living Synchronized companion quantities, local modifiers and
+N5.3 Peripheral rules (file page 106). Accepted one warband-team
+comparison. Distinguish Chimera's mandatory three Pupniks, Eclipse,
+Enhanced Immunity and Irregular Order from Oznat's Regular Order, smoke,
+solo FT Master (Hungries) alternatives and single Sync Preta Sensor
+package. Preserve Nomads versus Bakunin availability and the distinct
+controller and companion skills and weapons.
+
+Report: `local/research/catalog-comparisons/systematic-137-final.json`.
+518 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,015/1,699 items reviewed, including 94/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining living Peripheral teams, particularly Devil Dog Teams,
+Streloks, Tyrok Hunters, Jayth Cutthroats and Kerail Preceptors.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
