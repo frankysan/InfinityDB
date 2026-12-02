@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-heavy-infantry-obscuration-fire-support",
+      "endpoints": [
+        "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276",
+        "search:b8ac5b8154f6e4c7de8f3f8b3c3839e5fe6f2949ae2c66926b50c206ac07984e"
+      ]
+    },
+    {
       "facet": "unit-s5-heavy-infantry-arm5-heavy-weapon-fire-support",
       "endpoints": [
         "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92",
@@ -5946,6 +5953,16 @@
     }
   },
   "itemReviews": {
+    "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "da78e35afccf7c3c500ccf6147339467d66fdcbbe51228994f1f56ff86c36138",
+      "reason": "Reconciled both exact variants and three occurrences, HMG smoke and Heavy Rocket Launcher packages, Minelayer, Sixth Sense, Combat Instinct, Albedo, local attack modifiers, Orders and AVA. Accepted comparison with Sogarat."
+    },
+    "search:b8ac5b8154f6e4c7de8f3f8b3c3839e5fe6f2949ae2c66926b50c206ac07984e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3d45d4fc97fb1530cb8e39b0f2f0b3c7028c5a76643cd7b9d48a9482adada931",
+      "reason": "Reconciled exact Morat occurrence, all six AP HMG and Feuerbach configurations, NCO and Lieutenant distinctions, additional Command Token, No Wound Incapacitation, Disco Baller, modifiers, Orders and AVA. Accepted comparison with Al Fasid."
+    },
     "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fe228055de82996ab2303deddd268a14612f7b98473b3ce708633677409f1656",
@@ -11278,6 +11295,98 @@
     }
   },
   "pairReviews": {
+    "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276|search:b8ac5b8154f6e4c7de8f3f8b3c3839e5fe6f2949ae2c66926b50c206ac07984e": {
+      "status": "accepted",
+      "fingerprint": "251b2adee8c4b24d886ca47912a327a684287fc1c7624c448f7788acc59beb32",
+      "reason": "Reconciled the single Sogarat variant and both Al Fasid variants across four exact archive occurrences, local modifiers, selectable weapon packages, obscuration equipment, command options, Order records and AVA.",
+      "description": "Al Fasid and Sogarat are S5 heavy infantry fire-support platforms with MOV 10-10 cm, BS 13, PH 14, BTS 6, two VITA, Warhorse and one Regular Order, without included secondary profiles or companions. Al Fasid has CC 17, WIP 14, ARM 5, Minelayer, Sixth Sense, Combat Instinct and Albedo (-3). Its 50-point/1.5 SWC HMG selection has BS Attack (SR-1), Grenade Launcher and Smoke Grenade Launcher; its 44-point/1.5 SWC Heavy Rocket Launcher selection has BS Attack (+1SD) and Submachine Gun. Both carry Shock Mine, Heavy Pistol and CC Weapon (PS=6). Sogarat has CC 21, WIP 13, ARM 6, BS Attack (-3), No Wound Incapacitation and Religious Troop. Its AP HMG and Feuerbach (+1B) selections cost 52 and 56 points respectively at 1.5 SWC; corresponding NCO selections cost 54 and 58 points at the same SWC. The 56-point AP HMG Lieutenant costs 1 SWC and adds a Command Token, while the 56-point Feuerbach Lieutenant costs 0.5 SWC. Both Lieutenant selections generate one additional Lieutenant Order. All six Sogarat selections carry Pulzar, Heavy Pistol, DA CC Weapon (PS=5) and Disco Baller. Al Fasid emphasizes deployment control through mines, reactive awareness, Albedo and a smoke-capable HMG package; Sogarat emphasizes greater armor and wound tolerance, armor-piercing weapons, close combat, Disco Baller and command flexibility. Al Fasid is AVA 3 in Ramah Taskforce and 1 in Ikari and Dahshat; Sogarat is AVA 3 in Morat. Al Fasid has no Lieutenant or NCO selection in these occurrences.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/41"
+          ],
+          "section": "Sogarat six selectable packages, NCO and Lieutenant distinctions, modifiers, orders and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Al Fasid standard packages, Albedo, attack modifiers and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/33",
+            "/filters/extras/39"
+          ],
+          "section": "Al Fasid Ikari occurrence, modifiers and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/35",
+            "/filters/extras/41"
+          ],
+          "section": "Al Fasid Dahshat occurrence, modifiers and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/31",
+            "/skills/39",
+            "/skills/42",
+            "/skills/46",
+            "/skills/63",
+            "/skills/66",
+            "/skills/92",
+            "/skills/97",
+            "/equips/20",
+            "/weapons/7",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/67",
+            "/weapons/74",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/142",
+            "/weapons/149",
+            "/weapons/151",
+            "/weapons/159"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92|search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56": {
       "status": "accepted",
       "fingerprint": "80bb398a6a7938a69a15519514d89a26c5e99ef0e4f06dc2a5016181d833b50a",

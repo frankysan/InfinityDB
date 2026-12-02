@@ -4794,6 +4794,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue S5 heavy infantry with Sogarat, Al Fasid and other relevant fire-support alternatives.
 
+### Systematic checkpoint 167 — Al Fasid and Sogarat
+
+Reconciled two Al Fasid variants and one Sogarat variant across four
+occurrences. Accepted S5 heavy infantry fire-support comparison of Al Fasid's
+mine deployment, reactive skills, Albedo and smoke-capable HMG package versus
+Sogarat's armor, wound tolerance, armor-piercing weapons, Disco Baller and
+command flexibility. Preserved all six Sogarat choices, NCO and Lieutenant
+options, additional Command Token, local modifiers, costs, Orders and AVA.
+
+Report: `local/research/catalog-comparisons/systematic-167-final.json`.
+551 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,068/1,699 items reviewed, including 147/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue S5 heavy infantry with Haetae and Silverstar Prime.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
