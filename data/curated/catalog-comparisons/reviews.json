@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-line-combat-remote",
+      "endpoints": [
+        "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6",
+        "search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b"
+      ]
+    },
+    {
       "facet": "unit-close-combat-remote",
       "endpoints": [
         "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188",
@@ -5631,6 +5638,11 @@
     }
   },
   "itemReviews": {
+    "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "de673efcd331d4e85239db227bf1ef25f3832a9962e1f10efe9d23f995f1cc04",
+      "reason": "Verified pinned Army source, all three exact indexed variants and archive occurrences. Unidron: S2 line REM with Dogged, Discover (+3), Dodge (+2.5 cm), plasma and K1 weapons and eight options including Forward Observer, TinBot: Firewall (-3) and Commlink/Specialist Operative. Preserve Onyx Commlink (+1) versus unmodified Combined Army and Next Wave, and AVA 255 (unlimited) versus Next Wave 2. Compare Dikpala."
+    },
     "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "dc0b895f07dbdb6c40e55287019f0580348ef57015a6442c1adad9e52851d78f",
@@ -5643,8 +5655,8 @@
     },
     "search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8b27c197e37bdd1e5e98c9e93f4edb5e18dba0609277214d560c1aa6a382f041",
-      "reason": "Verified pinned Army source, four exact indexed variants and five archive occurrences. Dikpala: S2 line REM with Mimetism (-3), ECM: Hacker (-3), multiple combat and specialist packages. Preserve ALEPH/Operations Commlink and Specialist Operative option, Imperial Service/O-12 omission, AVA differences and restricted Teams Gladius reinforcement options and characteristics. Compare Riksha."
+      "fingerprint": "1bc3b88698fef9fa806eb60ef2eceebca6c90dcd339f258a1ec2c805258adc15",
+      "reason": "Verified pinned Army source, four exact indexed variants and five archive occurrences. Dikpala: S2 line REM with Mimetism (-3), ECM: Hacker (-3), multiple combat and specialist packages. Preserve ALEPH/Operations Commlink and Specialist Operative option, Imperial Service/O-12 omission, AVA differences and restricted Teams Gladius reinforcement options and characteristics. Compare Riksha and Unidron."
     },
     "search:d7eea21f30d7931146caa34a2304d1ccfec2ad0051e8a52ecd2daf1ffaf4a334": {
       "status": "reviewed-with-comparisons",
@@ -10603,6 +10615,147 @@
     }
   },
   "pairReviews": {
+    "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6|search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
+      "status": "accepted",
+      "fingerprint": "dc5a9c447418049bef4beda7d003b184d675b4a4b99b7c2c0bfaf1142985f589",
+      "reason": "Reviewed all three Unidron exact payload variants and archive occurrences; reused verified Dikpala evidence from checkpoint 123. Compare low-cost line REMs with different defensive traits, weapon families and specialist packages. Preserve Commlink qualifier and availability differences.",
+      "description": "Unidron and Dikpala share S2, BS 11, CC 13, PH 10, one STR, Remote Presence and Courage. Unidron have MOV 4-4, WIP 12, ARM 1, BTS 6, Dogged, Discover (+3) and Dodge (+2.5 cm); their 14–24-point packages feature Plasma Carbine, K1 Combi Rifle, Plasma Sniper Rifle, Missile Launcher or Spitfire, with optional TinBot: Firewall (-3), Forward Observer or Commlink/Specialist Operative. Onyx alone has Commlink (+1). Dikpala have MOV 6-4, WIP 13, ARM 0, BTS 3, Mimetism (-3) and ECM: Hacker (-3); their 13–21-point options feature Combi Rifle, HMG, MULTI Sniper Rifle, Repeater/Akrylat-Kanone and Paramedic. Commlink/Specialist Operative is restricted to ALEPH and Operations, while Teams Gladius retains three reinforcement options. Unidron emphasize Dogged, higher BTS and plasma/K1 firepower; Dikpala emphasize speed, attack modifiers and different mission-support tools.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/skills/62",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/11"
+          ],
+          "section": "Unidron profile, eight loadouts and Onyx Commlink (+1)"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/64",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/11"
+          ],
+          "section": "Combined Army Unidron, unmodified Commlink"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/skills/63",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/11"
+          ],
+          "section": "Next Wave Unidron AVA 2 and unmodified Commlink"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/skills/41",
+            "/filters/skills/63",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala standard loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/0"
+          ],
+          "section": "Operations Dikpala"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala restricted standard selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala restricted standard selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0"
+          ],
+          "section": "Dikpala reinforcement selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/41",
+            "/skills/53",
+            "/skills/61",
+            "/skills/71",
+            "/equips/1",
+            "/equips/7",
+            "/equips/18",
+            "/equips/31",
+            "/weapons/1",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/87",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/136",
+            "/weapons/137",
+            "/weapons/154",
+            "/weapons/159"
+          ],
+          "section": "Army skill, equipment and weapon identities; weapon ID 111 resolved in its weapon context as Plasma Carbine"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188|search:f177615ba2b658392c6a32b0df594bc85be2041234bd3e5affdf64369fe305b2": {
       "status": "accepted",
       "fingerprint": "531bc97ecbb9e81ac5885716d27acfb77c1544985984b88dd440d9599d312fc0",

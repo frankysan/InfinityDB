@@ -3967,6 +3967,32 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: review residual REM coverage and select the next coherent
 unreviewed Unit group using the exact index and current audit.
 
+### Systematic checkpoint 125 — Unidron and Dikpala
+
+Checked residual REM-profile coverage against the current audit.
+Many remaining entries are mixed infantry/Peripheral teams, TAGs
+with pilot profiles or customizable Spec-Ops/Team-Ops rather than
+standalone REMs. Unidron and Vystrel are standalone exceptions
+selected for further research. Reviewed Unidron across all three
+exact payload variants and archive occurrences; reused verified
+Dikpala evidence from checkpoint 123 and accepted one comparison.
+
+Unidron emphasize Dogged, higher BTS, plasma/K1 firepower and
+Forward Observer or Firewall options. Dikpala emphasize mobility,
+Mimetism (-3), ECM: Hacker (-3) and different specialist options.
+Preserve Onyx's Commlink (+1) versus unmodified Commlink in Combined
+Army and Next Wave, and Next Wave AVA 2 versus unlimited elsewhere.
+The Dikpala item fingerprint was refreshed; its Riksha comparison
+remains accepted.
+
+Report: `local/research/catalog-comparisons/systematic-125-final.json`.
+506 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+995/1,699 items reviewed, including 74/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Vystrel and comparable artillery REMs, followed by mixed
+infantry/Peripheral teams and other residual profile groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
