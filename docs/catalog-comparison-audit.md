@@ -4117,6 +4117,27 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: combat-oriented Synchronized teams, including Drakios, and remaining
 functionally distinct controller/Peripheral groups.
 
+### Systematic checkpoint 131 — Drakios and Raptor
+
+Reviewed all three exact variants and corresponding archive occurrences,
+Army-local attachment and qualifier identities, pinned metadata and the
+N5.3 Peripheral rules (file page 106). Accepted one comparison of two-VITA
+assault controllers with Synchronized Heavy Flamethrower REMs. Distinguish
+Drakios's mobility, built-in Specialist Operative, close combat and
+Kydoimos's Mine Dispenser and Explode from Raptor's higher BS and ARM,
+NCO, 360º Visor and selectable Forward Observer or Killer Hacker roles.
+Preserve Drakios's three controller-only FTO options and Raptor's mandatory
+Devabot and Army-specific AVA. Retain the prior Raptor–Scylla comparison
+and refresh Raptor's item review fingerprint.
+
+Report: `local/research/catalog-comparisons/systematic-131-final.json`.
+512 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,005/1,699 items reviewed, including 84/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining controller/Peripheral groups, including Jazz & Billie,
+then vehicle pilots and other distinct multi-profile Units.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-assault-team",
+      "endpoints": [
+        "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf",
+        "search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7"
+      ]
+    },
+    {
       "facet": "unit-synchronized-disruption-team",
       "endpoints": [
         "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e",
@@ -5673,6 +5680,11 @@
     }
   },
   "itemReviews": {
+    "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7177d8d7418aa7250f0fbe35bb2380acfb11d57a3796f7a9c5cf32357d091ecf",
+      "reason": "Reviewed sole exact Next Wave variant and archive occurrence, three mandatory Kydoimos packages and three corresponding controller-only FTO options, shared mobility and equipment, and distinct assault and specialist capabilities. Accepted comparison with Raptor."
+    },
     "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fa9ac856e4213c9aa62289b9a1881f0bc11b99289b99e55354515471e24e1143",
@@ -5700,8 +5712,8 @@
     },
     "search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e4c27991ff9ba4bacdcda17c6f8d272b7dff77d350dc26680fa7a856bda3e92b",
-      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Raptor: two-VITA heavy infantry with NCO, 360º Visor, Terrain (Zero-G) and four controller loadouts, each including one Synchronized Devabot. Preserve O-12 AVA 2 versus Starmada AVA 4, and loadout-specific Forward Observer and Killer Hacker options. Compare Scylla."
+      "fingerprint": "2457e6cbdf8cec93c3354af48024443c0836f27359065b35c8904c54a9dfd4f6",
+      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Raptor: two-VITA heavy infantry with NCO, 360º Visor, Terrain (Zero-G) and four controller loadouts, each including one Synchronized Devabot. Preserve O-12 AVA 2 versus Starmada AVA 4, and loadout-specific Forward Observer and Killer Hacker options. Compare Scylla. Reverified both variants for the Drakios assault-team comparison, preserving mandatory Devabot versus Drakios controller-only FTO options."
     },
     "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b": {
       "status": "reviewed-with-comparisons",
@@ -10695,6 +10707,104 @@
     }
   },
   "pairReviews": {
+    "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf|search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
+      "status": "accepted",
+      "fingerprint": "2dff7c9dea0dc5be7fcfe4d0e65138e9f450f346960c5ae1e6e667ef2f598c3f",
+      "reason": "Reviewed all three exact indexed variants and archive occurrences, resolved local attachment and modifier identities, and retained N5.3 Synchronized rules. Both are two-VITA assault controllers with Synchronized Heavy Flamethrower REMs; distinguish controller durability, mobility, weapon and specialist packages, and Drakios's explicit controller-only FTO options.",
+      "description": "Drakios and Raptor both field two-VITA infantry controllers and Synchronized S2 REMs with Heavy Flamethrower, Heavy Pistol, PARA CC Weapon (-3), BS 10, WIP 11 and BTS 3. Next Wave's S5 Drakios has BS 13, ARM 2, CC 21, Martial Arts L1, Specialist Operative, Combat Instinct, BS Attack (Continuous Damage) and Heavy Flamethrower (+1B) on every loadout. Drakios and Kydoimos share Albedo (-6), Bangbomb (+4), Stealth, Terrain (Jungle) and modified Jump; Kydoimos adds Explode and Shock Mine Dispenser. The 37–39-point MULTI Rifle, Mk12 and Red Fury packages include the six-point Kydoimos, while corresponding 31–33-point FTO options omit it. Raptor is S2 heavy infantry with BS 14, ARM 3, NCO and WIP 13; both Raptor and its Devabot have 360º Visor, Courage and Terrain (Zero-G). All four Raptor packages (32–41 points) include the five-point Devabot, with Heavy Shotgun, MULTI Rifle Forward Observer, MULTI Rifle Killer Hacker or Spitfire controller choices. AVA is 2 in O-12 and 4 in Starmada, versus Drakios's AVA 1 in Next Wave. Drakios favors mobile close-range assault and built-in specialist flexibility, while Raptor offers stronger conventional shooting, armor, NCO and selectable specialist roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/24",
+            "/filters/extras/33",
+            "/filters/extras/18",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/peripheral/3",
+            "/filters/extras/6",
+            "/filters/extras/43",
+            "/filters/extras/52",
+            "/filters/extras/49",
+            "/filters/extras/0"
+          ],
+          "section": "Drakios and Kydoimos combat packages, exact attachments and modifiers, and FTO alternatives"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/59",
+            "/filters/peripheral/1",
+            "/filters/extras/49",
+            "/filters/extras/0"
+          ],
+          "section": "O-12 Raptor and included Devabot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/59",
+            "/filters/peripheral/1",
+            "/filters/extras/50",
+            "/filters/extras/0"
+          ],
+          "section": "Starmada Raptor availability and included Devabot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/63",
+            "/skills/61",
+            "/skills/92",
+            "/skills/59",
+            "/skills/23",
+            "/skills/93",
+            "/skills/40",
+            "/skills/12",
+            "/skills/77",
+            "/skills/66",
+            "/skills/24",
+            "/skills/113",
+            "/equips/20",
+            "/equips/36",
+            "/equips/11",
+            "/equips/17",
+            "/weapons/119",
+            "/weapons/76",
+            "/weapons/127",
+            "/weapons/78",
+            "/weapons/57",
+            "/weapons/104",
+            "/weapons/143",
+            "/weapons/101",
+            "/weapons/128",
+            "/weapons/82",
+            "/weapons/154"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:6f016415def3cedaf706f2db801868a876ff2232af9e01cc96b29b9537c9b75e|search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
       "status": "accepted",
       "fingerprint": "d52d767e88a09e845029c3f83685036374b5d3880d2815d0d255081279a66660",
