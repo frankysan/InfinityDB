@@ -4740,6 +4740,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: compare the distinct Optimate Agent Maximus with Maximus Optimate.
 
+### Systematic checkpoint 164 — Optimate Agent Maximus and Maximus Optimate
+
+Reverified five Agent and six TAG occurrences. Accepted their direct
+comparison, preserving the shared character restriction in standard rosters,
+Agent survivability and synchronized Minimus versus Tinbot FTO packages,
+TAG Escape System and included Operator, and Army-specific command choices.
+The Agent is independently selectable, not the TAG's Operator profile.
+Refreshed both existing item reviews while retaining the Dart and Iguana
+comparisons. Neither item is newly counted as reviewed.
+
+Report: `local/research/catalog-comparisons/systematic-164-final.json`.
+548 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,062/1,699 items reviewed, including 141/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: identify remaining unreviewed TAG configurations and continue the Unit audit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
