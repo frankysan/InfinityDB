@@ -4525,6 +4525,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining TAG groups, including Lizard and Bultrak; consider
 Triphammer separately because of its extensive exact variant inventory.
 
+### Systematic checkpoint 152 — Lizard, Gator, Bultrak and Juggernaut
+
+Reviewed four previously unreviewed exact Army variants and occurrences,
+plus both previously reviewed Gator variants. Accepted Lizard/Gator as
+heavy Nomad fire-support alternatives, preserving all three Bakunin and two
+Vipera reinforcement selections, profile-level versus option-level Shock,
+Repeater, NCO, melee and deployable differences. Accepted Bultrak/Juggernaut
+as melee-capable Combined Army TAG alternatives, preserving both Morat
+heavy-weapon selections and all three Next Wave selections, distinct command
+roles, movement and resilience skills, and mandatory Rakdron/Staldron profiles.
+Refreshed Gator's item review without changing the existing Gecko comparison.
+
+Report: `local/research/catalog-comparisons/systematic-152-final.json`.
+536 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,046/1,699 items reviewed, including 125/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining TAG configurations; investigate Triphammer as a
+separate bounded variant-reconciliation batch.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

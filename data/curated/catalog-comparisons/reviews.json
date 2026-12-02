@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-nomad-heavy-multi-hmg-tag",
+      "endpoints": [
+        "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351",
+        "search:84bc5c9b14279aab8403e5be0e7a1b0aac943fa0fd56704357460537772b8965"
+      ]
+    },
+    {
+      "facet": "unit-combined-army-melee-capable-tag",
+      "endpoints": [
+        "search:b2fc269b37636a0aff2c4c255c3d341f9b988fa33e02d2566f30c02769cc5abb",
+        "search:e1ae4ba77ba6bf79da30cf141b39c57ae9a427245a198adf1d3e680ca852fc4c"
+      ]
+    },
+    {
       "facet": "unit-nomad-light-heavy-tag",
       "endpoints": [
         "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351",
@@ -5834,10 +5848,25 @@
     }
   },
   "itemReviews": {
+    "search:84bc5c9b14279aab8403e5be0e7a1b0aac943fa0fd56704357460537772b8965": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "788d73b35f9e500a6c2a832b34794973406ce42f814f07a7a6dac1cb45dfc0cd",
+      "reason": "Reviewed both exact Army variants, all three Bakunin and two Vipera reinforcement selections, profile-level versus option-level Shock, Repeater, mandatory Ancillary Robbybot and local modifiers. Accepted comparison with Gator."
+    },
+    "search:b2fc269b37636a0aff2c4c255c3d341f9b988fa33e02d2566f30c02769cc5abb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a167f6bd79bb43dd5cf8b233597433274c4876146d2cb47f81e6f2395df93021",
+      "reason": "Reviewed sole exact Next Wave variant, all three selections including distinct NCO and Lieutenant options, Guard, Climbing Plus, Technorganic, Remote Presence, mandatory Ancillary Staldron and local modifiers. Accepted comparison with Bultrak."
+    },
+    "search:e1ae4ba77ba6bf79da30cf141b39c57ae9a427245a198adf1d3e680ca852fc4c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3c966b08fded0ea5d308f1ac685c8525de5faecb50911fde02cffbfa9f1fb9c4",
+      "reason": "Reviewed sole exact Morat variant, both heavy weapon selections, NCO, Super-Jump, Religious Troop, Warhorse, Immunity (AP), mandatory Ancillary Rakdron and local modifiers. Accepted comparison with Juggernaut."
+    },
     "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f6b009aa4d091b0677dc7d3d643629b57328306ce3618c25b177c848585654d4",
-      "reason": "Reviewed both exact Army variants, differing in AVA and Corregidor Deepspace characteristic; sole NCO MULTI HMG selection, AP Mine Dispenser, mandatory Ancillary Robbybot and local modifiers. Accepted comparison with Gecko."
+      "fingerprint": "34f50070e52e2faaa000f4d565315a2ccc4ccfe149910adf7345941549aa7349",
+      "reason": "Reviewed both exact Army variants, differing in AVA and Corregidor Deepspace characteristic; sole NCO MULTI HMG selection, AP Mine Dispenser, mandatory Ancillary Robbybot and local modifiers. Accepted comparisons with Gecko and Lizard."
     },
     "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf": {
       "status": "reviewed-with-comparisons",
@@ -11051,6 +11080,218 @@
     }
   },
   "pairReviews": {
+    "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351|search:84bc5c9b14279aab8403e5be0e7a1b0aac943fa0fd56704357460537772b8965": {
+      "status": "accepted",
+      "fingerprint": "97adcd51a8529b80ee9ea2e56d765b4e0604c9efe277d596bab0e14efd384956",
+      "reason": "Compared both exact Lizard variants with both previously reviewed Gator variants. Preserved three standard Lizard selections and two reinforcement selections, profile-level versus option-level Shock, mandatory Robbybots, and distinct Army availability.",
+      "description": "Lizard and Gator are Nomad S7 three-STR TAGs sharing MOV 15-10 cm, BS 14, ARM 8, BTS 6, WIP 13, BS Attack (SR-1), Dodge (PH=11), Gizmokit (PH=11), ECM: Guided (-6), ECM: Hacker (-3), Tactical Awareness, one Regular and one Tactical Awareness Order, and a mandatory two-point Ancillary Robbybot. Lizard has CC 17, PH 17 and a Repeater; Gator has CC 21, PH 15, CC Attack (-3), Dodge (+5 cm) and NCO. Bakunin Lizard selections are 65 points (MULTI HMG, Grenade Launcher, E/M Grenade Launcher), 64 points (MULTI HMG, Heavy Flamethrower), and 60 points (AP Spitfire, Grenade Launcher, E/M Grenade Launcher, E/M Mine, with BS Attack (Shock) on that option). Vipera Pursuit Force instead offers two 60-point reinforcement selections with profile-level BS Attack (Shock): AP Spitfire with either both Grenade Launchers or Heavy Flamethrower, and E/M Mine on both. All five Lizard selections cost 1.5 SWC and have CC Weapon (PS=5). Gator's sole 73-point/1.5 SWC selection has MULTI HMG, Chain Rifle (+1B), Mine Dispenser (AP) and E/M CC Weapon (PS=5). Lizard emphasizes cheaper heavy fire support, hacking infrastructure and alternative E/M or template weapons; Gator emphasizes command-order flexibility and melee with deployable area denial. Their unarmed Robbybots have matching MOV 15-10 cm, ARM 0, BTS 3, PH 10, WIP 13, S1, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Lizard has AVA 1 in Bakunin and Vipera; Gator has AVA 1 in Nomads and 2 in Corregidor, with Deepspace only in Corregidor. These are cross-Army functional comparisons, not shared roster availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/21",
+            "/filters/extras/36",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/49"
+          ],
+          "section": "Standard Lizard selections, Repeater, Robbybot and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/16",
+            "/filters/extras/17"
+          ],
+          "section": "Reinforcement Lizard selections, profile-level Shock and Robbybot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/21",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/52",
+            "/filters/extras/53"
+          ],
+          "section": "Gator Nomads selection and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/21",
+            "/filters/extras/37",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/49",
+            "/filters/extras/50",
+            "/filters/chars/1"
+          ],
+          "section": "Gator Corregidor selection and Army-specific characteristic"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/74",
+            "/skills/77",
+            "/skills/86",
+            "/equips/1",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/57",
+            "/weapons/58",
+            "/weapons/60",
+            "/weapons/74",
+            "/weapons/76",
+            "/weapons/101",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:b2fc269b37636a0aff2c4c255c3d341f9b988fa33e02d2566f30c02769cc5abb|search:e1ae4ba77ba6bf79da30cf141b39c57ae9a427245a198adf1d3e680ca852fc4c": {
+      "status": "accepted",
+      "fingerprint": "31120963164a0289b8a8a2cc7fc16d46c42f3cc83d80158705ae5df694b35226",
+      "reason": "Reviewed the sole exact Morat Bultrak and Next Wave Juggernaut variants, five selectable packages, different mobility and resilience skills, command choices, mandatory Rakdron and Staldron, and local modifiers.",
+      "description": "Bultrak and Juggernaut are Combined Army S7 three-STR TAGs sharing BTS 6, PH 15, AVA 2 in their respective Armies, BS Attack (SR-1), CC Attack (+1B), Tactical Awareness, one Regular and one Tactical Awareness Order, Heavy Pistol and mandatory three-point Ancillary remotes. Bultrak has MOV 15-10 cm, BS 13, CC 21, ARM 5, WIP 12, Cube, ECM: Guided (-6), Dodge and Gizmokit (PH=11), Super-Jump, NCO, Religious Troop, Warhorse and Immunity (AP). Its two Morat selections both cost 69 points/1.5 SWC, with Hyper-Rapid Magnetic Cannon or Portable Autocannon (+1B), and CC Weapon (PS=5). Juggernaut has MOV 20-5 cm, BS 14, CC 22, ARM 8, WIP 13, ECM: Guided (-8), Dodge, Gizmokit and MediKit (PH=12), Guard, Climbing Plus, Courage, Technorganic and Remote Presence. Its Next Wave selections are 82 points (Plasma Rifle (+1B), Heavy Rocket Launcher), 81 points (MULTI HMG with NCO) and 78 points (MULTI HMG with Lieutenant and one Lieutenant Order); all cost 1.5 SWC and include DA CC Weapon (PS=4). Bultrak offers lower-cost heavy ranged firepower with Super-Jump, NCO and AP Immunity; Juggernaut offers higher armour, climbing mobility, Guard and alternative command roles. Both unarmed S1 remotes have MOV 15-10 cm, ARM 0, BTS 3, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Bultrak's Rakdron has PH 10, WIP 12 and Super-Jump; Juggernaut's Staldron has PH 11, WIP 13 and Climbing Plus. These configurations belong to different Army lists.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/21",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/48"
+          ],
+          "section": "Bultrak selections, skills, Rakdron and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/19",
+            "/filters/extras/36",
+            "/filters/extras/42",
+            "/filters/extras/50"
+          ],
+          "section": "Juggernaut selections, command alternatives, Staldron and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/37",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/74",
+            "/skills/77",
+            "/skills/79",
+            "/skills/86",
+            "/skills/97",
+            "/skills/103",
+            "/skills/106",
+            "/equips/29",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/83",
+            "/weapons/84",
+            "/weapons/85",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/138"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351|search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf": {
       "status": "accepted",
       "fingerprint": "242ae939476183a0f602ce6bf61bb20bce1bf043334f23fd29e3f75ba71876a6",
