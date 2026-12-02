@@ -4417,6 +4417,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue heavy fire-support TAGs and close-assault TAGs, including
 remaining distinct Ancillary and pilot configurations.
 
+### Systematic checkpoint 146 — heavy HRMC TAGs
+
+Reviewed five exact Army variants and occurrences for Szalamandra,
+Dragão and Zeta. Accepted Szalamandra/Dragão and Szalamandra/Zeta,
+covering the functional group without redundant all-pairs comparisons.
+Distinguish Tactical Awareness from NCO and Lieutenant alternatives,
+armor and BTS, continuous damage immunity, guided ECM modifiers,
+climbing and close-range secondary weapons. Preserve mandatory
+Ancillary Robbybot, Crabbot and Zetbot costs, terrain and movement
+skills, specialist status and Army-specific AVA.
+
+Report: `local/research/catalog-comparisons/systematic-146-final.json`.
+529 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,033/1,699 items reviewed, including 112/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: compare Overdron and Xeodron Batroids and continue other TAG
+fire-support and assault configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-hrmc-tag",
+      "endpoints": [
+        "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba",
+        "search:854c9f7d31b56524f7c107978f974f4190eb5a620ad5f7bfd4efa8b07e060f3a"
+      ]
+    },
+    {
+      "facet": "unit-heavy-hrmc-tag",
+      "endpoints": [
+        "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba",
+        "search:4a9613c13e4ce26e09e6bfb58eaf6c37393fea77176b199e01fa1e8fa52f4c2c"
+      ]
+    },
+    {
       "facet": "unit-panoceania-fire-support-tag",
       "endpoints": [
         "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501",
@@ -5785,6 +5799,21 @@
     }
   },
   "itemReviews": {
+    "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b27af2de12c963223a89f8d37e0e2363a16a30bb3141e870597442d4d00618f4",
+      "reason": "Reviewed two exact Army variants differing in AVA, sole NCO HRMC selection, mandatory Ancillary Robbybot, orders and local modifiers. Accepted comparisons with Dragao and Zeta."
+    },
+    "search:4a9613c13e4ce26e09e6bfb58eaf6c37393fea77176b199e01fa1e8fa52f4c2c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6041bcda3e9ce72badb39ba4dca162cc38ebd3fecd4e7ab75b32265b0b33c4ea",
+      "reason": "Reviewed two exact standard Army variants, one normalized configuration, NCO and Lieutenant alternatives, guided ECM, mandatory climbing Zetbot and local modifiers. Accepted comparison with Szalamandra."
+    },
+    "search:854c9f7d31b56524f7c107978f974f4190eb5a620ad5f7bfd4efa8b07e060f3a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "48f060837dce371d4378e14d44eacbaeee1fd8bf7e4a82ee08fd5a30bf1027b3",
+      "reason": "Reviewed sole exact Acontecimento variant, HRMC and enhanced flamethrower package, Tactical Awareness, mandatory jungle Crabbot and local modifiers. Accepted comparison with Szalamandra."
+    },
     "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f1afcc115ddb0b8dd2ffd76b2f28b994d7038ba4a28ff3923d0d607e3b9ba71a",
@@ -10937,6 +10966,219 @@
     }
   },
   "pairReviews": {
+    "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba|search:854c9f7d31b56524f7c107978f974f4190eb5a620ad5f7bfd4efa8b07e060f3a": {
+      "status": "accepted",
+      "fingerprint": "750a6bbdc8909daedea028c9c7f440e93de6d443d734ac75fa362b32934834c0",
+      "reason": "Reviewed three exact Army variants and occurrences, resolved local modifiers and mandatory Ancillary attachments, and normalized one Dragao and two Szalamandra AVA configurations. Preserved distinct Tactical Awareness and NCO order economy.",
+      "description": "Szalamandra and Dragão are S7 three-STR heavy TAGs with MOV 15-10 cm, ARM 8, WIP 13, Hyper-Rapid Magnetic Cannon, Heavy Flamethrower, BS Attack (SR-1), Dodge (PH=11), ECM: Guided (-6) and one mandatory Ancillary specialist REM. Szalamandra costs 68 points and 2 SWC, has BS 14, BTS 9, CC 17, PH 16, Gizmokit (PH=11), NCO, CC Weapon (PS=5) and one Regular Order. Dragão costs 76 points and 1.5 SWC, has BS 15, BTS 6, CC 18, PH 15, Courage, Remote Presence, Tactical Awareness, Gizmokit (PH=13), Immunity (Continuous Damage), Terrain (Jungle), Heavy Flamethrower (+1B), AP CC Weapon (PS=5) and one Regular plus one Tactical Awareness Order. Both unarmed S1 companions have MOV 15-10 cm, ARM 0, BTS 3, PH 10, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Szalamandra's Robbybot costs two points and has WIP 13; Dragão's Crabbot costs three points, has WIP 12 and Terrain (Jungle). Szalamandra offers cheaper long-range firepower, higher BTS and NCO; Dragão offers higher BS, extra Tactical Awareness Order, Remote Presence and stronger close-range secondary armament. Szalamandra has AVA 1 in Nomads and 2 in Tunguska; Dragão has AVA 1 in Acontecimento.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/19",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/52"
+          ],
+          "section": "Szalamandra selection and Robbybot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/18",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/46"
+          ],
+          "section": "Szalamandra selection and Robbybot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/20",
+            "/filters/extras/26",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/48"
+          ],
+          "section": "Dragao selection and Crabbot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/86",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/36",
+            "/weapons/76",
+            "/weapons/83",
+            "/weapons/84",
+            "/weapons/85"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:45b9824feb9999c0bfa7d2041c6b7bdd957926ad582fd38e886642f102c1bcba|search:4a9613c13e4ce26e09e6bfb58eaf6c37393fea77176b199e01fa1e8fa52f4c2c": {
+      "status": "accepted",
+      "fingerprint": "468b90e00d0b54b676d3db3dc6286993d0e13097aeb10e23f57e98855eb3317b",
+      "reason": "Reviewed four exact Army variants and occurrences, resolved local modifiers and mandatory Ancillary attachments, normalized Szalamandra AVA variations and one Zeta configuration. Preserved Lieutenant and NCO alternatives and distinct guided protection.",
+      "description": "Szalamandra and Zeta are S7 three-STR heavy TAGs sharing MOV 15-10 cm, BS 14, ARM 8, CC 17, PH 16, WIP 13, Hyper-Rapid Magnetic Cannon, BS Attack (SR-1), Dodge (PH=11), NCO availability and mandatory Ancillary specialist REMs. Szalamandra costs 68 points and 2 SWC, has BTS 9, ECM: Guided (-6), Gizmokit (PH=11), Heavy Flamethrower and CC Weapon (PS=5); its only selection has NCO and one Regular Order. Zeta has BTS 6, ECM: Guided (-8), Gizmokit (PH=13), Remote Presence, Courage, Climbing Plus, Heavy Riotstopper and AP CC Weapon (PS=4). Its 73-point NCO and 70-point Lieutenant selections both cost 2 SWC; each supplies one Regular Order, with the Lieutenant supplying its Lieutenant Order. Neither TAG has Tactical Awareness. Both unarmed S1 companions have MOV 15-10 cm, ARM 0, BTS 3, PH 10, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. The two-point Robbybot has WIP 13; the three-point Zetbot has WIP 12 and Climbing Plus. Szalamandra emphasizes lower cost, BTS and damaging close-range template coverage; Zeta emphasizes climbing mobility, stronger guided ECM, Remote Presence, immobilizing secondary armament and a Lieutenant alternative. Szalamandra has AVA 1 in Nomads and 2 in Tunguska; Zeta has AVA 1 in O-12 and Starmada.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/19",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/52"
+          ],
+          "section": "Szalamandra selection and Robbybot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/18",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/46"
+          ],
+          "section": "Szalamandra selection and Robbybot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/35",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/49"
+          ],
+          "section": "Zeta NCO and Lieutenant selections and Zetbot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/12",
+            "/filters/extras/23",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Zeta NCO and Lieutenant selections and Zetbot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/71",
+            "/skills/77",
+            "/skills/86",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/36",
+            "/weapons/76",
+            "/weapons/79",
+            "/weapons/83",
+            "/weapons/84",
+            "/weapons/85"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:27c28cc71afff95cbbc2ed1c337bb7295cad90d45d4a2df8b28f31173b8b4501|search:9e9bb0be37d1cf54ecc5c0eba3b52098d3dd0fdd3133ffc1bfc71a7b0d73b4b9": {
       "status": "accepted",
       "fingerprint": "56a757024e34ef4addfe0ece8361a438cb3dccd30e8c6cffea01c4106a2b3728",
