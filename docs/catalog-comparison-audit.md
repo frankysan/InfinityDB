@@ -4723,6 +4723,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue Maximus (Optimate) and related transformation TAGs.
 
+### Systematic checkpoint 163 — Maximus Optimate and Iguana
+
+Reconciled all three Maximus variants and six occurrences and reverified both
+Iguana occurrences. Accepted comparison of Escape System-3 TAGs with retained
+Operator weapon packages, shared damage, Eclipse and Possessed cancellation.
+Preserved Maximus's standard Lieutenant, Neoterran Inspiring Leadership and
+ANK Reinforcement Chain of Command options, including the distinct Reinforcement
+Operator order records. Refreshed Iguana's item review without removing its
+accepted Anaconda comparison.
+
+Report: `local/research/catalog-comparisons/systematic-163-final.json`.
+547 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,062/1,699 items reviewed, including 141/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: compare the distinct Optimate Agent Maximus with Maximus Optimate.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

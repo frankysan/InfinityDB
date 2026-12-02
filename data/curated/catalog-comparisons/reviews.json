@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-escape-system-3-retained-armament-tag",
+      "endpoints": [
+        "search:c6a51172ee0b886749b4e41f4dd0a532709a5c5a55d76908d8349557fee43060",
+        "search:f09bdc78a054dfece8d5279bc7c5c8940329281c61fc72fa885845b9be4e5aad"
+      ]
+    },
+    {
       "facet": "unit-bs14-arm7-assault-control-tag",
       "endpoints": [
         "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8",
@@ -5918,6 +5925,11 @@
     }
   },
   "itemReviews": {
+    "search:c6a51172ee0b886749b4e41f4dd0a532709a5c5a55d76908d8349557fee43060": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4752a28df3125972eac2200559f3c4f7039fdf04bf5aa70a3c295da73950d513",
+      "reason": "Reconciled all three exact variants and six occurrences, standard and Neoterran Lieutenant options, ANK Reinforcement and Chain of Command, matched Operator weapons and order records, Escape System-3 and all local modifiers. Accepted comparison with Iguana."
+    },
     "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "5d5f73468674c3ee22624d5d6b6649c2c2b02d23766e2830d7d23d3d54759ea7",
@@ -5975,8 +5987,8 @@
     },
     "search:f09bdc78a054dfece8d5279bc7c5c8940329281c61fc72fa885845b9be4e5aad": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "fe071c86c97bd40dc3d97d551ffc1ed7dc802a306d2dc2640fc7da779c97f704",
-      "reason": "Reconciled both exact Army variants and occurrences, both selectable TAG packages and matched Operator options, Escape System-3, shared damage and order continuity, Repeater, No Wound Incapacitation, AVA and all local modifiers. Accepted comparison with Anaconda."
+      "fingerprint": "a7db4742e1e4493e8bc922c086ca2de4904476b84f14983aac398b47b5af068a",
+      "reason": "Reconciled both exact Army variants and occurrences, both selectable TAG packages and matched Operator options, Escape System-3, shared damage and order continuity, Repeater, No Wound Incapacitation, AVA and all local modifiers. Accepted comparisons with Anaconda and Maximus Optimate; both exact occurrences reverified."
     },
     "search:089bb97ad4e691c90a634b8643f00d9eb18ed1249b60154c9d5e0b13936956a4": {
       "status": "reviewed-with-comparisons",
@@ -11225,6 +11237,208 @@
     }
   },
   "pairReviews": {
+    "search:c6a51172ee0b886749b4e41f4dd0a532709a5c5a55d76908d8349557fee43060|search:f09bdc78a054dfece8d5279bc7c5c8940329281c61fc72fa885845b9be4e5aad": {
+      "status": "accepted",
+      "fingerprint": "77e72aa192e7c5bfb5ecba733847cb0100cfe034953c4daa7ddcca67c20b33fc",
+      "reason": "Reconciled all three Maximus exact variants and six occurrences, plus both previously reviewed Iguana variants and occurrences against the pinned archive. Compared Escape System-3, shared damage, retained Operator capabilities, order records, command variants and local modifiers using the selected N5.3 rules.",
+      "description": "Maximus Optimate and Iguana are four-STR TAGs with MOV 15-10 cm, BS 14, WIP 13, ARM 6, BTS 6, BS Attack (SR-1), Tactical Awareness, ECM: Guided (-6) and Transmutation (Escape System-3), without an ancillary remote. At the end of the Order reaching three Wounds they change to their S2 Operator profile, placing Eclipse and cancelling Possessed State if applicable; Wounds and applicable States carry across, rather than providing a fresh four-point VITA pool. Maximus is S6, CC 24, PH 13, with CC Attack (-6), Courage, Dodge (+5 cm), Natural Born Warrior, Immunity (ARM), Immunity (POS), and 82-point/1.5 SWC AP HMG or 80-point/1 SWC AP Thunderbolt (+2B) options, both with E/M Carbine, Heavy Pistol and AP + DA CC Weapon (PS=4). The ordinary 82-point/0 SWC Lieutenant version retains the AP HMG; Neoterran's corresponding 84-point Lieutenant adds Inspiring Leadership. The separate ANK Reinforcement selections are 78 points/0 SWC or 83 points/+1 SWC with Chain of Command, both AP Thunderbolt packages. Maximus's included Operator retains the matched weapons (CC Weapon PS=6), MOV 15-5 cm, BS 13, CC 22, PH 13, WIP 13, ARM 3, BTS 3, four VITA capacity, CC Attack (-6), Courage, Dodge (+2.5 cm), Natural Born Warrior, Immunity (ARM), Specialist Operative and Tactical Awareness; the ordinary Lieutenant and Neoterran Inspiring Leadership entries are retained on their corresponding Operator options. The Reinforcement Operator options carry only a Tactical Order in the archived order records, unlike the standard Operator options, and retain Chain of Command where selected. Iguana is S7, CC 17, PH 16, with Dodge and Gizmokit (PH=11), ECM: Hacker (-3), Repeater and No Wound Incapacitation; its 64-point/1.5 SWC AP HMG selection has Mine Dispenser (Shock), while the 68-point/1.5 SWC selection has BS Attack (-3). Both have Heavy Flamethrower (+1B) and CC Weapon (PS=6). Iguana's Operator has MOV 15-5 cm, BS 13, CC 16, PH 12, WIP 13, ARM 4, BTS 3, four VITA capacity, Immunity (Shock), Tactical Awareness, Dodge (+3), Specialist Operative, No Wound Incapacitation, ECM: Hacker (-3) and Repeater. It retains AP HMG, gains Light Flamethrower (+1B), AP Heavy Pistol (+1B) and CC Weapon; the 64-point option has Shock Mine and the 68-point option retains BS Attack (-3). Maximus emphasizes melee, ARM immunity and command options; Iguana provides a less expensive shooting and repeater platform with stronger Operator ARM and No Wound Incapacitation. Maximus is AVA 1 in PanOceania, Kestrel, Neoterra, ALEPH, Operations and ANK Reinforcements, with a one-Maximus-per-list note on standard occurrences. Iguana is AVA 1 in Qapu Khalqi and 2 in Corregidor. The Operator profiles are disabled included options rather than separately selectable Troopers.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/23",
+            "/filters/extras/34",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/51",
+            "/filters/extras/58"
+          ],
+          "section": "Maximus standard occurrence, paired Operator options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/31",
+            "/filters/extras/42",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/53"
+          ],
+          "section": "Maximus standard occurrence, paired Operator options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/23",
+            "/filters/extras/35",
+            "/filters/extras/49",
+            "/filters/extras/51",
+            "/filters/extras/53",
+            "/filters/extras/60"
+          ],
+          "section": "Maximus standard occurrence, paired Operator options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/23",
+            "/filters/extras/35",
+            "/filters/extras/51",
+            "/filters/extras/53",
+            "/filters/extras/55",
+            "/filters/extras/62"
+          ],
+          "section": "Maximus standard occurrence, paired Operator options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/28",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/47"
+          ],
+          "section": "Neoterran Maximus, Inspiring Leadership and paired Operator options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/14",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/25"
+          ],
+          "section": "Reinforcement Maximus, Chain of Command and distinct Operator order records"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/34",
+            "/filters/extras/38",
+            "/filters/extras/46",
+            "/filters/extras/51",
+            "/filters/extras/52"
+          ],
+          "section": "Iguana exact occurrence, selectable and included Operator options and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/32",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/48",
+            "/filters/extras/49"
+          ],
+          "section": "Iguana exact occurrence, selectable and included Operator options and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/13",
+            "/skills/14",
+            "/skills/19",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/74",
+            "/skills/78",
+            "/skills/86",
+            "/equips/1",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/2",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/16",
+            "/weapons/36",
+            "/weapons/56",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/101",
+            "/weapons/149"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            117
+          ],
+          "section": "Transmutation (Escape System-X): shared damage and States, Order-end threshold, Eclipse and Possessed cancellation"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:4bde69815490bcc5f46a1cccc13acd43396872ea19c9437f8b6cdede34f283d8|search:dcf0a9096318006bf719d51e1552e0be7a380d473fbaed56f61c2bcd1ad1e9c0": {
       "status": "accepted",
       "fingerprint": "06d2202cc79e540eeaba769d33074b612de2de2c7372d7bbe7280259675c775f",
