@@ -4564,6 +4564,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: investigate Anaconda, including its operator and Escape System, as a
 separate bounded variant-reconciliation batch.
 
+### Systematic checkpoint 154 — Anaconda and Triphammer
+
+Reconciled four exact Anaconda variants and all 53 occurrences across 48
+archive members (46 mercenary, five standard Army and two reinforcement
+occurrences). Accepted comparison with Triphammer, preserving both 59-point
+Anaconda selections, reinforcement-specific Escape System equipment and AP
+CC Weapon, parent-profile Operator inclusion, AVA differences and the
+Transmutation threshold, shared damage and Escape System effects. Reused
+previously reconciled Triphammer evidence and refreshed its item review.
+
+Report: `local/research/catalog-comparisons/systematic-154-final.json`.
+538 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,048/1,699 items reviewed, including 127/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: investigate Scarface and Cordelia, including package-level selection,
+mandatory Engineer, Turtlemek and Army-specific variants.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
