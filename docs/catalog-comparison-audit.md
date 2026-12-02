@@ -4634,6 +4634,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: investigate Maghariba Guard and Raicho as heavy ARM 8 TAG alternatives,
 then continue remaining TAG configurations.
 
+### Systematic checkpoint 158 — Maghariba Guard and Raicho
+
+Reconciled all four exact Army variants and occurrences, with five distinct
+selectable packages and mandatory Jandab/Rakdron companions. Accepted a heavy
+ARM 8 TAG comparison, preserving Maghariba's Baggage, 360-degree Visor and
+weapon alternatives, Raicho's Warhorse, Combat Instinct, Immunity (Critical)
+and NCO selection, the distinction between generated and converted Orders,
+and the different ancillary remote attributes and Army availability.
+
+Report: `local/research/catalog-comparisons/systematic-158-final.json`.
+542 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,054/1,699 items reviewed, including 133/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: identify meaningful comparison groups among remaining unreviewed TAGs.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

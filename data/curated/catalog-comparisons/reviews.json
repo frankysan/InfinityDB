@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-arm8-religious-tag",
+      "endpoints": [
+        "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60",
+        "search:70da79d1cbc871f1dc483535f794dfd8676b3d5bdd568d8290470cde50fe49a9"
+      ]
+    },
+    {
       "facet": "unit-elite-bts9-strategos-tag",
       "endpoints": [
         "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a",
@@ -5883,6 +5890,16 @@
     }
   },
   "itemReviews": {
+    "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e8a07a1d1c769ca35b5383b3a9b1f8468c9ffc5c369c6c90bf16c924df6d7446",
+      "reason": "Reconciled sole exact Army variant and occurrence, both selectable packages, NCO on the 75-point selection, Warhorse, Combat Instinct, Immunity (Critical), mandatory three-point Ancillary Rakdron and all local modifiers. Accepted comparison with Maghariba Guard."
+    },
+    "search:70da79d1cbc871f1dc483535f794dfd8676b3d5bdd568d8290470cde50fe49a9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ece73847ca68731bb360591e12e92f4c2cb5320137abd977beeb59bef811ff6f",
+      "reason": "Reconciled all three exact Army variants and occurrences, three selectable packages, Baggage, 360-degree Visor, Terrain (Desert), mandatory two-point Ancillary Jandab, AVA differences and local modifiers. Accepted comparison with Raicho."
+    },
     "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8ef55924fe3afdae02a2d4a455bd0e2a591910ec37abf35c99d01cc5d4e1e7b5",
@@ -11145,6 +11162,174 @@
     }
   },
   "pairReviews": {
+    "search:516d261777ba3ea1585c5ea7cf6ec1acd63ce582db1104d0a985e8a0b8c23a60|search:70da79d1cbc871f1dc483535f794dfd8676b3d5bdd568d8290470cde50fe49a9": {
+      "status": "accepted",
+      "fingerprint": "fd87d5d61021782a1d97a92faea2a6080aa6269a52f3e85af0f615b1f63b5b6d",
+      "reason": "Reconciled all three Maghariba variants and the single Raicho variant against all four exact Army occurrences and local modifiers. Compared five selectable packages, defensive and command skills, Baggage support, and distinct mandatory ancillary remotes.",
+      "description": "Maghariba Guard and Raicho are heavy TAGs sharing MOV 15-10 cm, BS 14, ARM 8, BTS 6, three STR, Religious Troop, Tactical Awareness, BS Attack (SR-1), ECM: Guided (-6), ECM: Hacker (-3), MULTI HMG and a mandatory unarmed Ancillary specialist remote. Maghariba has S8, CC 16, PH 17, WIP 14, Dodge (PH=10), Gizmokit (PH=11), Terrain (Desert), Baggage and 360-degree Visor. All three selections cost 1.5 SWC: 72 points with MULTI HMG, E/M Carbine (+2B), AP Heavy Pistol; 71 points with MULTI HMG, Heavy Rocket Launcher, Grenade Launcher, Heavy Pistol (+1B); and 71 points with MULTI HMG, Heavy Flamethrower (+1B), Mine Dispenser (Shock), AP Heavy Pistol. All have CC Weapon (PS=4). Raicho has S7, CC 17, PH 16, WIP 12, Dodge (PH=11), Gizmokit (PH=12), BS Attack (-3), Warhorse, Immunity (Critical) and Combat Instinct. Its 85-point/1.5 SWC selection has MULTI HMG, Heavy Shotgun (+1B), Mine Dispenser (Shock) and AP CC Weapon (PS=3); its 75-point/2 SWC selection instead has MULTI HMG, Heavy Flamethrower, AP CC Weapon (PS=3) and NCO. Both generate one Regular and one Tactical Awareness Order, with NCO additionally permitting use of generated Special Lieutenant Orders as Tactical Orders, not generating a new Order. Maghariba's Baggage enables eligible nearby allies to replenish Disposable uses or clear Unloaded, and its 360-degree Visor and three weapon combinations provide versatile support. Raicho's Warhorse protects against Isolation, Loss of Lieutenant, Retreat and opposing BS Attack (-X), Combat Instinct ignores Surprise Attack MODs and negates Stealth against the user, and Immunity (Critical) removes the extra Saving Roll from Critical hits. Both remotes have S1, MOV 15-10 cm, ARM 0, PH 10, WIP 12, one STR, Courage, Mimetism (-3), Specialist Operative and no generated Orders. Maghariba's two-point Jandab has BTS 0 and Terrain (Desert); Raicho's three-point Rakdron has BTS 3 and Dodge (+3). Maghariba has AVA 2 in Haqqislam and Ramah Taskforce and AVA 1 in Dahshat; Raicho has AVA 2 in Morat. These are cross-Army functional comparisons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/22",
+            "/filters/extras/31",
+            "/filters/extras/38",
+            "/filters/extras/39",
+            "/filters/extras/46",
+            "/filters/extras/53",
+            "/filters/extras/54"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/17",
+            "/filters/extras/23",
+            "/filters/extras/28",
+            "/filters/extras/29",
+            "/filters/extras/33",
+            "/filters/extras/40",
+            "/filters/extras/41"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/20",
+            "/filters/extras/27",
+            "/filters/extras/33",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/36",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, local modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/77",
+            "/skills/86",
+            "/skills/92",
+            "/skills/97",
+            "/equips/2",
+            "/equips/11",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/56",
+            "/weapons/74",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/82",
+            "/weapons/101",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            88
+          ],
+          "section": "Combat Instinct"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            96
+          ],
+          "section": "Immunity and Critical Hits"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            104
+          ],
+          "section": "NCO"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            118
+          ],
+          "section": "Warhorse"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            120
+          ],
+          "section": "Baggage"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a|search:771b3956db58b603cd187e60cb3252b05c285dc504f4d18a3c251093e3a9a37c": {
       "status": "accepted",
       "fingerprint": "886829fde3bad6d0e551ad7f381ba85db8e6d6088634852a6091739a7bd9131f",
