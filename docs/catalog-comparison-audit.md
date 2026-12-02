@@ -3993,6 +3993,32 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Vystrel and comparable artillery REMs, followed by mixed
 infantry/Peripheral teams and other residual profile groups.
 
+### Systematic checkpoint 126 — Vystrel and Kuryer
+
+Reviewed Vystrel across two exact payload variants and three
+Army-local occurrences; rechecked Kuryer's one exact variant
+and two occurrences. Inspected all five corresponding archive
+records and accepted one specialized artillery REM comparison.
+
+Vystrel has two STR, BS 12, Sapper, BS Attack (SR-1 and Shock),
+AP Sniper Rifle or Portable Autocannon with Light Rocket Launcher,
+and loadout-specific Neurocinetics. Kuryer has one STR, BS 11,
+Baggage, Guided artillery, Minelayer and Warhorse, with Chest Mine
+and Shock Mine. Preserve Neurocinetics versus Total Reaction and
+Vystrel AVA 1 in Ariadna versus AVA 2 in Merovingia and Tartary.
+
+The Kuryer item fingerprint was refreshed; its earlier Traktor Mul
+comparison already covers the inexpensive artillery baseline and
+remains accepted.
+
+Report: `local/research/catalog-comparisons/systematic-126-final.json`.
+507 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+996/1,699 items reviewed, including 75/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: mixed infantry/Peripheral teams, beginning with Arjuna and
+Coyotes, subject to exact source and current review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-artillery-remote",
+      "endpoints": [
+        "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224",
+        "search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36"
+      ]
+    },
+    {
       "facet": "unit-line-combat-remote",
       "endpoints": [
         "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6",
@@ -5638,6 +5645,11 @@
     }
   },
   "itemReviews": {
+    "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bbc875e3483e04f60afe0ee57ba84ab9cb299559855d6babe827b195a2dd4ded",
+      "reason": "Verified pinned Army source, two exact indexed variants and all three archive occurrences. Vystrel: S4 direct-fire artillery REM with two STR, BS 12, Sapper, BS Attack (SR-1 and Shock), ECM: Guided (-6), three weapon packages and loadout-specific Neurocinetics. Preserve Ariadna AVA 1 versus Merovingia/Tartary AVA 2. Compare Kuryer."
+    },
     "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "de673efcd331d4e85239db227bf1ef25f3832a9962e1f10efe9d23f995f1cc04",
@@ -5815,8 +5827,8 @@
     },
     "search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1da49c3dfac5911d2761afdfecce41f18eff14f2b801aef1985efe97eb5aafa8",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variant across two Army occurrences. Compared to Traktor Mul: BS 11, Minelayer, Warhorse, profile-level BS Attack (Guided), Chest Mine and Shock Mine; 15-point Katyusha with BS Attack (-3), 18-point Uragan with Total Reaction. No Deactivator option."
+      "fingerprint": "447940e499903a4cf9e3578e2d6704425f63abaaa66ea20ffe6cf6ac9eb03d04",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variant across two Army occurrences. Compared to Traktor Mul: BS 11, Minelayer, Warhorse, profile-level BS Attack (Guided), Chest Mine and Shock Mine; 15-point Katyusha with BS Attack (-3), 18-point Uragan with Total Reaction. No Deactivator option. Compare Vystrel for direct-fire artillery and Neurocinetics distinctions."
     },
     "search:098671d849ff0f6bc743d12746f567d0a6c533856ffc5cd57bc67961590408c6": {
       "status": "reviewed-with-comparisons",
@@ -10615,6 +10627,87 @@
     }
   },
   "pairReviews": {
+    "search:0cde8ae0827365d8fa4dff2c967f0add565f3e191d196e5ca5c1db5f8061c224|search:c2f412626e95ec5b41b3812ac27bf378f65fe40943723424badb73f1d500bd36": {
+      "status": "accepted",
+      "fingerprint": "cad4882da4eced9ab17e969478b7a3025d1e13bd5be552e8eb62c7e8c33f8837",
+      "reason": "Reviewed all exact Vystrel and Kuryer variants and all five corresponding archive occurrences. Compare the two specialized Ariadnan artillery REMs available together in Merovingia and Tartary; preserve distinctions between Neurocinetics and Total Reaction, and Guided versus direct-fire weapon packages. Existing Traktor Mul–Kuryer comparison covers the cheaper artillery chassis.",
+      "description": "Vystrel and Kuryer share S4, MOV 4-4, ARM 2, BTS 0, WIP 12, PH 9, Courage, Remote Presence and ECM: Guided (-6). Vystrel has BS 12, two STR, Sapper and BS Attack (SR-1 and Shock). It offers AP Sniper Rifle with Light Rocket Launcher for 23 points, the same package with Neurocinetics for 26 points, or Portable Autocannon with Light Rocket Launcher and Neurocinetics for 32 points. Kuryer has BS 11, one STR, Baggage, Minelayer, Warhorse and BS Attack (Guided), with Chest Mine and Shock Mine in both options: 15-point Katyusha MRL with BS Attack (-3), or 18-point Uragan MRL with Total Reaction. Vystrel emphasizes durable direct-fire artillery and optional reactive specialization; Kuryer emphasizes cheaper Guided artillery, deployable defenses and logistical support. Vystrel has AVA 1 in Ariadna and 2 in Merovingia and Tartary, where Kuryer has AVA 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Vystrel profile, three loadouts and AVA 1"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/12",
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/30",
+            "/filters/extras/46",
+            "/filters/extras/48"
+          ],
+          "section": "Both artillery REMs, Guided and BS Attack qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/3",
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/27",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Both artillery REMs and matching AVA 2 loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/26",
+            "/skills/40",
+            "/skills/44",
+            "/skills/45",
+            "/skills/63",
+            "/skills/71",
+            "/skills/97",
+            "/equips/2",
+            "/equips/29",
+            "/weapons/13",
+            "/weapons/39",
+            "/weapons/40",
+            "/weapons/90",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/128",
+            "/weapons/138",
+            "/weapons/149",
+            "/weapons/170",
+            "/weapons/171"
+          ],
+          "section": "Skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:4aed1c4f599a795e206f3650f3674a83c4ada99dc20bbf42361e2bca156942e6|search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
       "status": "accepted",
       "fingerprint": "dc5a9c447418049bef4beda7d003b184d675b4a4b99b7c2c0bfaf1142985f589",
