@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-light-remote-presence-tag-fire-support",
+      "endpoints": [
+        "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e",
+        "search:a5d7a995bfa8b95aa190c8f4805b6f4a6468048106ee7577da320af0c42698a1"
+      ]
+    },
+    {
       "facet": "unit-battle-ravaged-transmutation-tag",
       "endpoints": [
         "search:2749708609f5aeca657471534eb3a74147cb09758fe704d01bf3a17da2b59d0a",
@@ -5904,6 +5911,16 @@
     }
   },
   "itemReviews": {
+    "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8b9e036b5124389b904a7d98c766d10a6e4f0e210c6a5c8e4d9a5cd9a22c6f6a",
+      "reason": "Reconciled the sole exact Bakunin occurrence, Hacker selection, upgraded Carbonite, Remote Presence, lack of ancillary remote, and all local modifiers. Accepted comparison with Wreckers."
+    },
+    "search:a5d7a995bfa8b95aa190c8f4805b6f4a6468048106ee7577da320af0c42698a1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e74d8d2cccbf996681c0ec0e4a480500ac85ecefe7e0d9ebd593c1c30cc75838",
+      "reason": "Reconciled both exact variants and occurrences in O-12 and Torchlight Brigade, three selections, BS Attack (AP), mandatory three-point Ancillary Zetbot, AVA and local modifiers. Accepted comparison with Stigmata."
+    },
     "search:2749708609f5aeca657471534eb3a74147cb09758fe704d01bf3a17da2b59d0a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0c4190536400a2974cda4250b01b865adfe136dc0b175919277525cb1c2a2f91",
@@ -11191,6 +11208,101 @@
     }
   },
   "pairReviews": {
+    "search:373971719f80be115efa40877be4ad5d22105fb934bdd1aee569a11ca8c0143e|search:a5d7a995bfa8b95aa190c8f4805b6f4a6468048106ee7577da320af0c42698a1": {
+      "status": "accepted",
+      "fingerprint": "f1381544c355695319ff97c31fe4948b83f5e226d69b8551c92c410ff6d1546f",
+      "reason": "Reconciled the single Stigmata occurrence and both Wrecker variants and occurrences against the pinned archive, including every local modifier, mandatory Zetbot and canonical skill, equipment and weapon identity. Compared similarly priced light Remote Presence TAGs and their different specialist and fire-support packages.",
+      "description": "Stigmata and Wreckers are similarly priced S6, three-STR Remote Presence TAGs with MOV 15-10 cm, BS 13, WIP 13, ARM 6, BS Attack (SR-1), Dodge and Gizmokit (PH=11), ECM: Guided (-6), and one Regular plus one Tactical Awareness Order. Stigmata (CC 20, PH 14, BTS 6) has Religious Troop, ECM: Hacker (-3) and one 56-point/1.5 SWC Hacker selection with Hacking Device (UPGRADE: Carbonite (SR-2)), Heavy Flamethrower (+1B), Heavy Rocket Launcher (+1B) and E/M CC Weapon (PS=6); it has no ancillary remote. Wreckers (CC 18, PH 15, BTS 9) have Courage, Terrain (Total) and BS Attack (AP), with 57-point HMG, 55-point Spitfire or 51-point Heavy Rocket Launcher selections, all 1.5 SWC. The HMG and Spitfire options have Chain Rifle (+1B); the rocket option has BS Attack (+1B) and ordinary Chain Rifle. All have CC Weapon (PS=6) and a mandatory included three-point Zetbot: unarmed S1, MOV 10-10 cm, PH 10, WIP 13, ARM 0, BTS 3, one STR, Courage, Dodge (+3), Mimetism (-3), Specialist Operative and Terrain (Total), with no separate Order. Stigmata supplies integrated hacking and E/M close-combat capability; Wreckers provide AP-modified ranged fire, higher BTS, terrain mobility and a separate ancillary specialist. Stigmata is AVA 2 in Bakunin; Wreckers are AVA 1 in O-12 and 2 in Torchlight Brigade, with identical selectable packages but Army-local peripheral IDs.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/49",
+            "/filters/extras/54"
+          ],
+          "section": "Stigmata exact occurrence, Hacker selection and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/20",
+            "/filters/extras/22",
+            "/filters/extras/33",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/49"
+          ],
+          "section": "Wreckers exact occurrence, three selections, Zetbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/23",
+            "/filters/extras/25",
+            "/filters/extras/36",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Wreckers exact occurrence, three selections, Zetbot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/39",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/86",
+            "/skills/113",
+            "/equips/3",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/57",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/154"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:2749708609f5aeca657471534eb3a74147cb09758fe704d01bf3a17da2b59d0a|search:cf234c370d65e29d63ced1427c2b41080e1ae3e93182989011a1e8a3dd9340a8": {
       "status": "accepted",
       "fingerprint": "90c33cd5fa3d5b426de56132ea60fc4524f2229017f3e869c773f009dc4946ec",
@@ -17207,8 +17319,7 @@
             "/units/39",
             "/filters/peripheral/6",
             "/filters/extras/1",
-            "/filters/extras/12",
-            "/filters/extras/21",
+            "/filters/extras/39",
             "/filters/extras/46",
             "/filters/extras/53",
             "/filters/extras/70"
@@ -17235,8 +17346,7 @@
             "/units/10",
             "/filters/peripheral/5",
             "/filters/extras/1",
-            "/filters/extras/13",
-            "/filters/extras/21",
+            "/filters/extras/37",
             "/filters/extras/43",
             "/filters/extras/50",
             "/filters/extras/63"

@@ -4684,6 +4684,28 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining TAG configurations, including Stigmata, Lóngwáng,
 Caskuda, Wreckers and Maximus (Optimate).
 
+### Systematic checkpoint 161 — Stigmata and Wreckers
+
+Reconciled the sole Stigmata occurrence and both Wrecker variants and
+occurrences, including selectable packages and all local modifiers. Accepted
+comparison of similarly priced S6 Remote Presence TAGs: Stigmata's integrated
+Hacker and upgraded Carbonite versus Wreckers' AP firepower, higher BTS,
+Terrain (Total) and mandatory Ancillary Zetbot specialist. Preserved the
+Army-specific AVA and local peripheral identities.
+
+Rechecked checkpoint 153's Gecko evidence in Nomads and Corregidor against
+the pinned archive. Both Unit and Robbybot pointers were correct; removed
+unrelated +5 and AP modifier pointers and added the missing PH=11 pointer
+in each member. The comparison description and review fingerprints remain
+unchanged.
+
+Report: `local/research/catalog-comparisons/systematic-161-final.json`.
+545 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,059/1,699 items reviewed, including 138/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue Lóngwáng, Caskuda and Maximus (Optimate).
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
