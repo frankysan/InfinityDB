@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-living-peripheral-antipode-assault",
+      "endpoints": [
+        "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e",
+        "search:669444517b3fcd7dda9556fac30a2bded39cf7fcf36b03ec4115db3c88994896"
+      ]
+    },
+    {
       "facet": "unit-living-peripheral-assault-team",
       "endpoints": [
         "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757",
@@ -5753,10 +5760,15 @@
       "fingerprint": "815d9f4502a5b90d3399f3bb7bfa22bb74c83ec4315ca02b819df4c0d1eac6f2",
       "reason": "Reviewed sole exact Shasvastii variant, four FTO selections and Pit Patrol with mandatory Taigha, exact local modifiers and controller and companion distinctions. Accepted comparison with Kerail Preceptors."
     },
+    "search:669444517b3fcd7dda9556fac30a2bded39cf7fcf36b03ec4115db3c88994896": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "05e7e5453b0e930ca199b3ac3a4e89d4a27b034e243ba4d0bd175ec575ad3eed",
+      "reason": "Grouped 45 exact payload variants across all 46 occurrences, resolved local attachment and modifier identifiers, verified four identical standard selections and 42 mercenary records with empty factions. Reviewed mandatory single Bâtard, mounted controller and companion profiles and Irregular/Impetuous orders. Accepted comparison with Devil Dog Teams."
+    },
     "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ccedcee3524318ee94edc0d3c25578567184744080010a9488009c7f02d3dedf",
-      "reason": "Reviewed sole USAriadna variant, both mandatory K-9 packages and solo FTO, exact assault and companion modifiers and Irregular/Impetuous order quantities. Accepted comparison with Streloks."
+      "fingerprint": "d4d9fa55f8e13f26f48ed1c53639954473a6038bcc5f9561b2f6d9dff1a42ccb",
+      "reason": "Reviewed sole USAriadna variant, both mandatory K-9 packages and solo FTO, exact assault and companion modifiers and Irregular/Impetuous order quantities. Accepted comparisons with Streloks and Carmen Johns & Bâtard."
     },
     "search:5179cdb8fd1a882bb296cc24073c259ba52c1769beb368fee0e41a0dc0767137": {
       "status": "reviewed-with-comparisons",
@@ -10845,6 +10857,168 @@
     }
   },
   "pairReviews": {
+    "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e|search:669444517b3fcd7dda9556fac30a2bded39cf7fcf36b03ec4115db3c88994896": {
+      "status": "accepted",
+      "fingerprint": "697c850271709f561eea56d3b8820bdcf3601dd5a106389f364d665f1ea3103d",
+      "reason": "Grouped 45 exact Carmen payload variants across all 46 archive occurrences; resolved every attachment and used modifier through Army-local filters. Four standard entries share one selectable package, while 42 mercenary records have empty factions. Compared the sole USAriadna Devil Dog variant and its exact included and solo choices.",
+      "description": "Carmen Johns & Bâtard and Devil Dog Teams both offer smoke-supported assault selections with an Irregular and an Impetuous Order and a living Synchronized S5 Antipode with MOV 15-15 cm, PH 15, WIP 13, Mimetism (-3) and Sensor. Carmen's single 17-point selection includes one five-point Bâtard; Carmen is an S4 Motorcycle rider with MOV 20-10 cm, ARM 1, one VITA, CC 22, Limited Cover, Mimetism (-3), Dogged, Booty, Natural Born Warrior, Dodge (+5 cm) and CC Attack (-6). She carries Chain Rifle (+1B), Smoke Grenades, Smoke Grenade Launcher, AP Heavy Pistol (+1B) and DA CC Weapon (PS=6). Bâtard has ARM 1, CC 22, Dodge (+5 cm), CC Attack (Shock), Courage and Dogged, with Grenades (PS=6), Trench-Hammer (PS=5) and AP CC Weapon (PS=5). Devil Dog is a tougher S6 warband with ARM 4, two VITA, CC 23, PH 16, Super-Jump, Terrain (Aquatic), Immunity (ARM) and No Cover. Its 23-point Chain Rifle (+1B) and 28-point Heavy Shotgun choices include a seven-point K-9 with CC 20, ARM 0, Super-Jump, Terrain (Aquatic), No Cover and Dodge (+2.5 cm); its 22-point Heavy Shotgun FTO is controller-only. Carmen offers faster mounted approach and a mandatory Dogged companion, whereas Devil Dogs offer greater controller resilience and an independent FTO alternative. Standard availability differs: Merovingia, Tartary, Ramah and White Company versus USAriadna; the other 42 Carmen archive occurrences are mercenary records with empty factions, not standard Army selections.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/46",
+            "/filters/extras/49",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Standard Carmen and mandatory Bâtard package, local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/43",
+            "/filters/extras/46",
+            "/filters/extras/37",
+            "/filters/extras/38"
+          ],
+          "section": "Standard Tartary selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Standard Ramah selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/39",
+            "/filters/extras/42",
+            "/filters/extras/33",
+            "/filters/extras/34"
+          ],
+          "section": "Standard White Company selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/74",
+            "/filters/peripheral/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/11",
+            "/filters/extras/37",
+            "/filters/extras/40",
+            "/filters/extras/31",
+            "/filters/extras/32"
+          ],
+          "section": "Representative mercenary occurrence with empty factions; not standard availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/peripheral/2",
+            "/filters/extras/5",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/13",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/8",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/extras/37"
+          ],
+          "section": "Devil Dog assault options, solo FTO and K-9 qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/23",
+            "/skills/29",
+            "/skills/37",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/74",
+            "/skills/77",
+            "/skills/88",
+            "/skills/94",
+            "/skills/98",
+            "/equips/8",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/75",
+            "/weapons/82",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/168",
+            "/weapons/169"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757|search:2665a0a16f0f104d099fe82baa6f7d4dd37df4f0d79e6394358909abae65b0da": {
       "status": "accepted",
       "fingerprint": "5048fa0c28df5a2a5d203685dab49ad891f9ce26ea383622df265b753c0460bd",

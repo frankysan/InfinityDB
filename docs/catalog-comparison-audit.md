@@ -4297,6 +4297,28 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Carmen Johns and other remaining living Peripheral teams, then
 remaining controller/REM teams and vehicle pilots.
 
+### Systematic checkpoint 140 — Carmen Johns & Bâtard and Devil Dog Teams
+
+Grouped 45 exact Carmen payload variants across 46 archive occurrences.
+All attachment IDs resolve to Bâtard and all used local modifiers agree;
+null versus omitted notes do not change gameplay. Four standard Army
+occurrences (Merovingia, Tartary, Ramah and White Company) share one
+17-point controller selection with one mandatory five-point companion.
+The other 42 mercenary occurrences have empty faction lists and do not
+establish standard availability. Accepted one Synchronized living
+Antipode assault comparison with Devil Dog Teams. Distinguish Carmen's
+Motorcycle, Limited Cover, Mimetism and Dogged, Bâtard's CC Attack (Shock)
+and Dogged, and Devil Dog's tougher S6 controller, two K-9 packages and
+solo FTO. Retain the distinct companion attributes, skills and weapons.
+
+Report: `local/research/catalog-comparisons/systematic-140-final.json`.
+522 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,021/1,699 items reviewed, including 100/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: check remaining living Peripheral teams, then outstanding
+controller/REM teams and vehicle pilots.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
