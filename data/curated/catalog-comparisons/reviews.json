@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-yu-jing-line-heavy-infantry-support",
+      "endpoints": [
+        "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9",
+        "search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27"
+      ]
+    },
+    {
+      "facet": "unit-s2-yu-jing-line-heavy-infantry-assault",
+      "endpoints": [
+        "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9",
+        "search:ac174a643c1faef7c5f0104ed552eb96a83cd850fd830afd7c106b8a660655be"
+      ]
+    },
+    {
       "facet": "unit-s5-berserk-martial-arts-assault",
       "endpoints": [
         "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76",
@@ -6009,6 +6023,21 @@
     }
   },
   "itemReviews": {
+    "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "16a7dfb84388fff85e4c179f4cfc75b3faea725eaea384404d50fa4b7edc2f28",
+      "reason": "Reconciled both exact variants and all three occurrences, all eight selectable packages, Number 2, Paramedic, Tactical Awareness, modifiers, Orders and availability. Accepted comparisons with Jujak and Wú Míng."
+    },
+    "search:ac174a643c1faef7c5f0104ed552eb96a83cd850fd830afd7c106b8a660655be": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "26df621c06a2353af5169c75adcf78e7149cd7bfa1d4da7af28340fc4b07b03d",
+      "reason": "Reconciled both exact Army occurrences and all six selectable packages, E/M and AP alternatives, Firewall, modifiers, Orders and AVA. Accepted comparison with Zúyǒng."
+    },
+    "search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "606022874419a062a1842a3f599e9503b7a496ebad454cff4a7e57a0d7c98d86",
+      "reason": "Reconciled both exact variants and all three occurrences, eight standard and seven Reinforcement packages, Lieutenant versus NCO availability, Engineer, weapons, modifiers, Orders and AVA. Accepted comparison with Zúyǒng."
+    },
     "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "814aa75c1a5711e39a6fe539dde7d5bfbd79f7f52d5cf6e044580d89a41798bb",
@@ -11426,6 +11455,226 @@
     }
   },
   "pairReviews": {
+    "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9|search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
+      "status": "accepted",
+      "fingerprint": "7dd3238711e2f0c01a019d3e15e4c97fd26893128e9938e08997dd71ba3ef426",
+      "reason": "Reconciled six Army occurrences, eight Zúyǒng and eight standard plus seven Reinforcement Jujak selectable packages, option-specific Orders and modifiers.",
+      "description": "Zúyǒng and Jujak are S2 heavy infantry with BS 13, ARM 3, BTS 3, two VITA, MOV 15-5 cm and Dodge (+2.5). Zúyǒng has Number 2 and carries Breaker Pistol (+1B) and CC Weapon throughout. Its 22-point Boarding Shotgun/E/Mitter, 24-point MULTI Rifle and 26-point MULTI Rifle with TinBot: Firewall (-6) cost 0 SWC, as do the 26-point MULTI Rifle Paramedic with MediKit and 27-point Combi Rifle Tactical Awareness/TinBot option. HMG (30 points), Missile Launcher with Light Shotgun (31 points) and Tactical Awareness HMG (33 points) each cost 1.5 SWC. Jujak has Courage and carries Pistol and CC Weapon. Its 25-point Combi Rifle (also Lieutenant), 26-point Breaker Combi Rifle and 28-point Breaker Combi Rifle/TinBot (-6) include Heavy Flamethrower; all cost 0 SWC. Its 27-point Vulkan Shotgun/Panzerfaust/TinBot (-6) and 29-point Engineer with Vulkan Shotgun, Panzerfaust, D-Charges, GizmoKit and Deactivator also cost 0 SWC. Its 29-point Missile Launcher/Light Flamethrower and 31-point Spitfire/Heavy Flamethrower cost 1.5 SWC. Daebak Reinforcements omit the Lieutenant and replace the standard Spitfire with a 33-point NCO Spitfire at the same SWC. Both normally provide one Regular Order; Zúyǒng's Tactical Awareness options add a Tactical Order and Jujak's standard Lieutenant adds a Lieutenant Order. Zúyǒng emphasizes Fireteam continuity, additional Orders and medical support; Jujak emphasizes flame weapons, engineering and command alternatives. Zúyǒng is AVA 3 in Yu Jing and 5 in Invincible Army and Dahshat; Jujak is AVA 4 in White Banner and White Company and 3 in Daebak Reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/56",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9"
+          ],
+          "section": "Yu Jing Zúyǒng profiles, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8"
+          ],
+          "section": "Invincible Army Zúyǒng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7"
+          ],
+          "section": "Dahshat Zúyǒng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/1",
+            "/filters/extras/7"
+          ],
+          "section": "White Banner Jujak profile, options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/1",
+            "/filters/extras/7"
+          ],
+          "section": "White Company Jujak occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/1",
+            "/filters/extras/3"
+          ],
+          "section": "Daebak Reinforcement Jujak loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/18",
+            "/skills/28",
+            "/skills/40",
+            "/skills/46",
+            "/skills/49",
+            "/skills/66",
+            "/skills/67",
+            "/equips/7",
+            "/equips/18",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/31",
+            "/weapons/32",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/182"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
+    "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9|search:ac174a643c1faef7c5f0104ed552eb96a83cd850fd830afd7c106b8a660655be": {
+      "status": "accepted",
+      "fingerprint": "85d20c16994c70e0c2880dc9cbad0c59a374b0289c26cfbef06d4508d32820f6",
+      "reason": "Reconciled five Army occurrences, fourteen selectable packages, profile and local modifiers, specialist and Order distinctions.",
+      "description": "Zúyǒng and Wú Míng share BS 13, BTS 3, CC 17, two VITA and Dodge (+2.5) on S2 heavy infantry profiles. Zúyǒng trades ARM 3 for MOV 15-5 cm, WIP 13 and Number 2; Wú Míng has ARM 4, MOV 10-10 cm and WIP 12. Zúyǒng carries Breaker Pistol (+1B) and CC Weapon on all options: 22-point Boarding Shotgun/E/Mitter, 24-point MULTI Rifle, 26-point MULTI Rifle/TinBot: Firewall (-6), 26-point MULTI Rifle Paramedic/MediKit and 27-point Combi Rifle/TinBot (-6) Tactical Awareness cost 0 SWC. Its 30-point HMG, 31-point Missile Launcher/Light Shotgun and 33-point Tactical Awareness HMG cost 1.5 SWC. Wú Míng carries Boarding Pistol and CC Weapon throughout: 19-point AP Submachine Gun/E/Marat, 22-point AP Submachine Gun/E/Mitter, 22-point Boarding Shotgun/TinBot (-6) and 27-point MULTI Rifle/Grenade Launcher/E/M Grenade Launcher cost 0 SWC; its 23-point Heavy Rocket Launcher/E/M Carbine and 33-point AP HMG cost 1.5 SWC. Wú Míng emphasizes inexpensive E/M and armor-piercing assault packages with higher ARM; Zúyǒng emphasizes mobility, Fireteam continuity, specialist support and additional Orders. Both provide a Regular Order, with a Tactical Order added on the two indicated Zúyǒng options. Zúyǒng is AVA 3 in Yu Jing and 5 in Invincible Army and Dahshat; Wú Míng is AVA 5 in Imperial Service and Ikari.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/56",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9"
+          ],
+          "section": "Yu Jing Zúyǒng profiles, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8"
+          ],
+          "section": "Invincible Army Zúyǒng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7"
+          ],
+          "section": "Dahshat Zúyǒng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/9"
+          ],
+          "section": "Imperial Service Wú Míng profiles, options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/1",
+            "/filters/extras/6"
+          ],
+          "section": "Ikari Wú Míng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/28",
+            "/skills/49",
+            "/skills/67",
+            "/equips/7",
+            "/equips/18",
+            "/weapons/7",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/56",
+            "/weapons/58",
+            "/weapons/61",
+            "/weapons/62",
+            "/weapons/74",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76|search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
       "status": "accepted",
       "fingerprint": "afb573cc79d8ce7a77a7b452b7ad888d09d9e041c7ee92958a721f7ae0b1dfa4",

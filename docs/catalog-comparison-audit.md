@@ -4913,6 +4913,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: identify coherent S2 heavy infantry cohorts from the pinned Unit index.
 
+### Systematic checkpoint 174 — Zúyǒng, Jujak and Wú Míng
+
+The pinned Unit index identifies 132 logical Units with at least one S2 heavy
+infantry profile, including mixed-profile and special-format entries. Selected
+three previously unreviewed conventional Yu Jing heavy infantry Units and
+reconciled eight Army occurrences. Accepted Zúyǒng versus Jujak for line and
+specialist support, and Zúyǒng versus Wú Míng for assault alternatives. Preserved
+all 29 selectable packages across distinct standard and Reinforcement loadout
+sets, local modifiers, command and specialist options, Orders and availability.
+
+Report: `local/research/catalog-comparisons/systematic-174-final.json`.
+561 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,086/1,699 items reviewed, including 165/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: conventional S2 heavy infantry including ORC Troops and Mobile Brigada.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
