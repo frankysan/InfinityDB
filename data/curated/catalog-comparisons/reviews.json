@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-heavy-infantry-arm5-heavy-weapon-fire-support",
+      "endpoints": [
+        "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92",
+        "search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56"
+      ]
+    },
+    {
       "facet": "unit-s5-heavy-infantry-burst-fire-support",
       "endpoints": [
         "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b",
@@ -5939,6 +5946,16 @@
     }
   },
   "itemReviews": {
+    "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fe228055de82996ab2303deddd268a14612f7b98473b3ce708633677409f1656",
+      "reason": "Reconciled both exact variants and occurrences, all four selectable heavy weapon packages, FTO and Neurocinetics distinctions, Immunity (ARM), Warhorse, Religious Troop, modifiers, Orders and AVA. Accepted comparison with Azra'il."
+    },
+    "search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "422dc6d0a6884341ed72b52d61ebc7cfed69745755e4567145400a00c5af1910",
+      "reason": "Reconciled all three exact variants and occurrences, standard AP HMG and Feuerbach packages, distinct Reinforcement AP Spitfire and Heavy Shotgun selections, damage and Burst modifiers, Orders and AVA. Accepted comparison with Yān Huǒ."
+    },
     "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c1f24812596466bd36fb58211076e4d81eba37524d68a7c63e8ec91eb7df5bd9",
@@ -11261,6 +11278,102 @@
     }
   },
   "pairReviews": {
+    "search:adb6d05985b468048ffe1b263f0588f8570ca7fdde0d3ecd531a504eb9192b92|search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56": {
+      "status": "accepted",
+      "fingerprint": "80bb398a6a7938a69a15519514d89a26c5e99ef0e4f06dc2a5016181d833b50a",
+      "reason": "Reconciled both Yān Huǒ variants and all three Azra'il variants across five exact occurrences, local modifiers, selectable weapon packages, Fireteam-option labels, Reinforcement differences, Order records and AVA.",
+      "description": "Yān Huǒ and Azra'il are S5 heavy infantry fire-support platforms with MOV 10-10 cm, ARM 5, BTS 3, two VITA and one Regular Order, without included secondary profiles or companions. Yān Huǒ has BS 14, CC 18, PH 13, WIP 13, Immunity (ARM), Warhorse and Religious Troop. Its four selections all cost 1.5 SWC: 45-point MULTI HMG FTO, 47-point Hyper-Rapid Magnetic Cannon, 41-point Missile Launcher (+1B) FTO with Mine Dispenser (Shock), and 42-point Missile Launcher with Neurocinetics (+1B). All carry Heavy Pistol and CC Weapon (PS=7). Azra'il has BS 13, CC 15, PH 11, WIP 14, BS Attack (SR-1) and BS Attack (Continuous Damage). Its standard 37-point AP HMG and 41-point Feuerbach with BS Attack (+1B) each cost 1.5 SWC and include Chain Rifle, AP Heavy Pistol and CC Weapon. The separate Melek Reaction Group Reinforcement configuration instead offers a 35-point/1.5 SWC AP Spitfire or 30-point/0 SWC Heavy Shotgun with BS Attack (+1B), retaining the secondary weapons and base modifiers. Yān Huǒ emphasizes higher BS, ARM immunity, morale resilience and heavy active or reactive fire-support options; Azra'il emphasizes less expensive AP firepower and additional damage modifiers, with distinct shorter-range Reinforcement selections. Yān Huǒ is AVA 2 in Yu Jing and 4 in Invincible Army; Azra'il is AVA 1 in Haqqislam, 3 in Qapu Khalqi and 2 in Melek Reinforcements. Neither has a Lieutenant selection in these occurrences.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/7",
+            "/filters/extras/24",
+            "/filters/extras/51",
+            "/filters/extras/55"
+          ],
+          "section": "Yān Huǒ four selectable configurations, modifiers, orders and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/6",
+            "/filters/extras/24",
+            "/filters/extras/45",
+            "/filters/extras/50"
+          ],
+          "section": "Invincible Army Yān Huǒ occurrence and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/6",
+            "/filters/extras/27",
+            "/filters/extras/52"
+          ],
+          "section": "Azra'il standard packages, damage modifiers and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/12"
+          ],
+          "section": "Azra'il Reinforcement-only loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/54"
+          ],
+          "section": "Haqqislam Azra'il occurrence and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/39",
+            "/skills/45",
+            "/skills/58",
+            "/skills/63",
+            "/skills/97",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/67",
+            "/weapons/78",
+            "/weapons/82",
+            "/weapons/83",
+            "/weapons/101",
+            "/weapons/102",
+            "/weapons/107"
+          ],
+          "section": "Canonical skill and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b|search:cbe91e34bd557d7cad9da7c957a7bb1786cca4aa3cc194e02f65b340bfde55d1": {
       "status": "accepted",
       "fingerprint": "6f193e01ad5877c40c07aaa03194bcefe88c21dadb1a555283e96414ef38ef25",

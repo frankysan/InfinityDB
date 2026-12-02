@@ -4778,6 +4778,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue S5 heavy infantry fire support with Yān Huǒ and Azra'il.
 
+### Systematic checkpoint 166 — Yān Huǒ and Azra'il
+
+Reconciled two Yān Huǒ variants and three Azra'il variants across five
+occurrences. Accepted S5 ARM 5 heavy infantry fire-support comparison:
+Yān Huǒ's ARM immunity, morale skills and heavy active/reactive selections
+versus Azra'il's lower-cost armor-piercing weapons, SR-1 and Continuous Damage.
+Preserved FTO and Neurocinetics choices, the distinct Melek Reinforcement
+loadouts, costs, Orders and Army-specific AVA.
+
+Report: `local/research/catalog-comparisons/systematic-166-final.json`.
+550 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,066/1,699 items reviewed, including 145/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue S5 heavy infantry with Sogarat, Al Fasid and other relevant fire-support alternatives.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
