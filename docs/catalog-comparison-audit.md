@@ -4832,6 +4832,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue S5 heavy infantry with Blackjacks, Ratnik and relevant alternatives.
 
+### Systematic checkpoint 169 — Blackjacks and Ratnik
+
+Reconciled one Blackjack and two Ratnik variants across three Army occurrences.
+Accepted their S5 Transmutation heavy infantry comparison, contrasting the
+Blackjacks' lower-cost long-range support against Ratnik's Tactical Awareness,
+initial armor, Dogged and assault-oriented weapon options. Preserved Battle
+Ravaged profiles, modifiers, selectable loadouts, Orders and Army-specific AVA.
+Reused the hash-verified Unit evidence index, confirmed both identities with a
+pinned SQLite query and checked the exact archive occurrences and metadata.
+
+Report: `local/research/catalog-comparisons/systematic-169-final.json`.
+553 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,072/1,699 items reviewed, including 151/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue the remaining S5 heavy infantry cohort.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

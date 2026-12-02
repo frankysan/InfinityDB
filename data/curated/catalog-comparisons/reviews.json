@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-ariadna-transmutation-fire-support",
+      "endpoints": [
+        "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1",
+        "search:658216f6e5505eeccaceafb95df0fef26a8b25b57d242ea6b8757ecf8283493a"
+      ]
+    },
+    {
       "facet": "unit-s5-bs14-tactical-awareness-heavy-infantry",
       "endpoints": [
         "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844",
@@ -5960,6 +5967,16 @@
     }
   },
   "itemReviews": {
+    "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "895c917678ce837a7f08c0265617969e352ea89de74717209a5a31b49fb11c62",
+      "reason": "Reconciled exact USAriadna occurrence, both selectable loadouts, full-power and Battle Ravaged profiles, Transmutation, local modifiers, Orders and AVA. Accepted comparison with Ratnik."
+    },
+    "search:658216f6e5505eeccaceafb95df0fef26a8b25b57d242ea6b8757ecf8283493a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d21f3de34cc222401fb6ac17fdd59a22dcae9898bf176b220eb5d70b1c438c51",
+      "reason": "Reconciled both exact variants and occurrences, both selectable loadouts, full-power and Battle Ravaged profiles, Tactical Awareness, Dogged, Transmutation, Deactivator, modifiers, Orders and AVA. Accepted comparison with Blackjacks."
+    },
     "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "84a32f806c96b6a63fc580b2b5a44fdce00fe7cda4e0568f0bd86b0491182530",
@@ -11312,6 +11329,84 @@
     }
   },
   "pairReviews": {
+    "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1|search:658216f6e5505eeccaceafb95df0fef26a8b25b57d242ea6b8757ecf8283493a": {
+      "status": "accepted",
+      "fingerprint": "3bbded0a77ac4a857e7b556c07275749e1be545681068956ec6fe115864b88d9",
+      "reason": "Reconciled the exact Blackjack variant and both Ratnik variants across three Army occurrences, both selectable loadouts per Unit, full-power and Battle Ravaged profiles, local modifiers, Orders and availability.",
+      "description": "Blackjacks and Ratnik are S5 Ariadnan heavy infantry with BS 13, two VITA, Courage and Transmutation (1), with reduced ARM and BTS in their Battle Ravaged profiles. Blackjacks begin at ARM 5 and have BS Attack (-3); their two 35-point options provide an AP HMG and Panzerfaust (1.5 SWC), or a T2 Sniper Rifle with BS Attack (AP) and Submachine Gun (1 SWC). Both carry Chest Mine, Heavy Pistol and CC Weapon (PS=6) and generate one Regular Order. Ratnik begins at ARM 6, has BS Attack (+1B), Tactical Awareness, Dogged and Deactivator, and generates a Regular and Tactical Order. Its 46-point AP Spitfire package adds Panzerfaust and Flammenspeer, while its 41-point option combines Heavy Rocket Launcher and Heavy Shotgun; both cost 1.5 SWC and carry AP Heavy Pistol, Trench-Hammer (PS=4) and CC Weapon (PS=6). Ratnik retains Dogged and Tactical Awareness when Battle Ravaged but drops to MOV 10-5 cm; Blackjacks retain MOV 10-10 cm. Blackjacks emphasize less expensive long-range support, while Ratnik offers extra Orders, initial armor and more assault-oriented weapon choices. Blackjacks are AVA 3 in USAriadna; Ratnik is AVA 1 in Ariadna and AVA 3 in Tartary.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/38"
+          ],
+          "section": "Blackjacks profiles, selectable loadouts, Orders and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/5",
+            "/filters/extras/15",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Ratnik standard profiles, selectable loadouts, Orders and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/5",
+            "/filters/extras/14",
+            "/filters/extras/36",
+            "/filters/extras/38"
+          ],
+          "section": "Tartary Ratnik occurrence and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/41",
+            "/skills/63",
+            "/skills/67",
+            "/skills/78",
+            "/equips/28",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/39",
+            "/weapons/40",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/82",
+            "/weapons/127",
+            "/weapons/159",
+            "/weapons/165",
+            "/weapons/168",
+            "/weapons/169"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844|search:c666c4c924f32e5eb57b9c8e8282113dfe96f9fefaf2452d3ed7a3fc572d13f6": {
       "status": "accepted",
       "fingerprint": "ea7d51b4505d104aafaba340946abe805df80ee6b011a9c903b287cbd61bad5c",
