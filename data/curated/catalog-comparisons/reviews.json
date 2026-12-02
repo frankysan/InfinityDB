@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-hidden-deployment-heavy-infantry",
+      "endpoints": [
+        "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65",
+        "search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd"
+      ]
+    },
+    {
+      "facet": "unit-s2-mimetism-6-heavy-infantry-fire-support",
+      "endpoints": [
+        "search:af7874323960be89f4d4e20eddd849043ae0bfb957a89d272a1a4033c2ce1415",
+        "search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd"
+      ]
+    },
+    {
       "facet": "unit-s2-high-bs-visor-heavy-infantry",
       "endpoints": [
         "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6",
@@ -6058,6 +6072,21 @@
     }
   },
   "itemReviews": {
+    "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ed69d68597bc27b3c7304e19e7dee904bf86ccf95cdb7219e95693525da3356a",
+      "reason": "Reconciled both exact variants and three occurrences, Camouflage, Hidden Deployment, Mimetism, Dodge, NCO, upgraded Hacker and White Banner-specific SWC, modifiers, Orders and availability. Accepted comparison with Swiss Guard."
+    },
+    "search:af7874323960be89f4d4e20eddd849043ae0bfb957a89d272a1a4033c2ce1415": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "51d5c860681b2deb355a9b05d5f9076d8a8597d555a1e036106547c39ee2ad3a",
+      "reason": "Reconciled exact O-12 occurrence, four selectable packages, Mimetism, option-specific Firewall, Forward Observer and Lieutenant, Orders and availability. Accepted comparison with Swiss Guard."
+    },
+    "search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a155d5f06df5e5d3464567de22d13bbc663d65202b8b36fd6ea4e6b282d7817",
+      "reason": "Reconciled three exact variants and occurrences, five standard and four Reinforcement packages, concealment distinctions, missile modifiers, Hacker and Killer Hacker packages, Forward Deployment scope, Orders and availability. Accepted comparisons with Hac Tao and Omega."
+    },
     "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "63ecdab698b4219642d5c80b7e0ef5f3c10be855deae7b0bece0da7d8ab0ae6c",
@@ -11530,6 +11559,240 @@
     }
   },
   "pairReviews": {
+    "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65|search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd": {
+      "status": "accepted",
+      "fingerprint": "63ddb5f343fd51e2ba581c9e9ed2c3b89e30825391c105b516e9eb28a27f689c",
+      "reason": "Reconciled six exact Army occurrences, shared concealed heavy infantry role, distinct Reinforcement and White Banner variants, selectable weapon and Hacker packages, local modifiers and Orders.",
+      "description": "Standard Swiss Guard and Hac Tao are S2 heavy infantry with ARM 5, BTS 6, PH 14, two VITA, Camouflage, Hidden Deployment, Mimetism (-6), Surprise Attack (-3) and Stealth. Swiss Guard have BS 15, CC 15, WIP 13 and MOV 10-10 cm; Hac Tao have BS 14, CC 19, WIP 14, MOV 15-5 cm and Dodge (+2.5). Standard Swiss Guard offer HMG (56 points/1.5 SWC), Missile Launcher (+1SD) (60/2) or (+1B) (61/1.5), MULTI Rifle Hacker with Hacking Device and X Visor (56/0.5), and AP Submachine Gun Killer Hacker with Firewall (-3), Martial Arts L1, CC=21 and Forward Deployment (+10) (47/0). All carry Pulzar, Heavy Pistol and AP CC Weapon (PS=6); missile options add Light Shotgun and Hacker options add Flammenspeer. Code Capital Reinforcements lose Camouflage, Hidden Deployment and Surprise Attack but retain Mimetism (-6) and Stealth, with HMG (47/1.5), AP Submachine Gun/Firewall/Martial Arts/CC=21 (41/0), MULTI Rifle Hacker/X Visor (47/0.5), or AP Submachine Gun Killer Hacker/Firewall/Martial Arts/CC=21 (44/0); the AP Submachine Gun options lack Forward Deployment and all three non-HMG packages carry Flammenspeer. Hac Tao offer Missile Launcher (+1B) (60/1.5), MULTI Rifle (PS=6) Hacker with Hacking Device (Upgrade: Trinity) (58/0.5), or HMG NCO (59/1.5); White Banner offers only the Hacker at 58/1. All carry Nanopulser, Pistol and Shock CC Weapon (PS=6). Swiss Guard emphasize BS and more specialized weapon/Hacker alternatives; Hac Tao emphasize movement, Dodge, WIP and the NCO or upgraded hacking packages. All generate one Regular Order; Swiss Guard are AVA 1 in PanOceania and Code Capital, 2 in Neoterra, and Hac Tao are AVA 1 in Yu Jing, Invincible Army and White Banner.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/50",
+            "/filters/extras/65"
+          ],
+          "section": "Yu Jing Hac Tao profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/44",
+            "/filters/extras/58"
+          ],
+          "section": "Invincible Army Hac Tao profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/42",
+            "/filters/extras/58"
+          ],
+          "section": "White Banner Hac Tao exclusive Hacker package and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/51"
+          ],
+          "section": "PanOceania Swiss Guard profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/41"
+          ],
+          "section": "Neoterra Swiss Guard profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/15"
+          ],
+          "section": "Code Capital Swiss Guard Reinforcement profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/66",
+            "/skills/73",
+            "/skills/104",
+            "/skills/113",
+            "/equips/3",
+            "/equips/15",
+            "/equips/17",
+            "/equips/18",
+            "/weapons/6",
+            "/weapons/15",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/147"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:af7874323960be89f4d4e20eddd849043ae0bfb957a89d272a1a4033c2ce1415|search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd": {
+      "status": "accepted",
+      "fingerprint": "e1a094c57908b23a4df442183814024d08bc82b8019aede6ddb164804e2a1fc4",
+      "reason": "Reconciled four exact Army occurrences, shared Mimetism (-6) shooting role, concealed versus non-concealed profiles, Reinforcement scope, specialist and command packages, modifiers and Orders.",
+      "description": "Swiss Guard and Omega share S2 heavy infantry profiles with two VITA, MOV 10-10 cm and Mimetism (-6), including HMG and MULTI Rifle alternatives. Omega have BS 14, CC 16, PH 13, WIP 14, ARM 4 and BTS 3, without Swiss Guard's standard Camouflage, Hidden Deployment, Surprise Attack (-3) or Stealth. Omega offer HMG (42 points/1.5 SWC), MULTI Rifle with Heavy Riotstopper and Firewall (-3) (37/0), MULTI Rifle/Heavy Riotstopper Forward Observer with Flash Pulse (37/0), or MULTI Rifle/Heavy Riotstopper/Firewall Lieutenant (37/0); all carry Pistol and CC Weapon. Swiss Guard have BS 15, CC 15, PH 14, WIP 13, ARM 5 and BTS 6. Standard options include HMG (56/1.5), Missile Launcher (+1SD) (60/2) or (+1B) (61/1.5), MULTI Rifle Hacker with X Visor (56/0.5), and AP Submachine Gun Killer Hacker with Firewall (-3), Martial Arts L1, CC=21 and Forward Deployment (+10) (47/0). Code Capital Reinforcements retain Mimetism (-6) and Stealth but lack Camouflage, Hidden Deployment and Surprise Attack; their HMG (47/1.5), AP Submachine Gun/Firewall/Martial Arts/CC=21 (41/0), MULTI Rifle Hacker/X Visor (47/0.5), and AP Submachine Gun Killer Hacker/Firewall/Martial Arts/CC=21 (44/0) lack Forward Deployment. Swiss Guard carry Pulzar, Heavy Pistol and AP CC Weapon (PS=6), with Light Shotgun on standard missile options and Flammenspeer on the relevant short-range and Hacker packages. Omega emphasize lower-cost direct fire, Forward Observer and Lieutenant utility; Swiss Guard emphasize stronger armor and BS, concealment in standard lists, heavier missile fire and hacking alternatives. All generate a Regular Order, with an additional Lieutenant Order on Omega's command option. Omega are AVA 3 in O-12; Swiss Guard are AVA 1 in PanOceania and Code Capital, 2 in Neoterra.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/0",
+            "/filters/extras/1"
+          ],
+          "section": "O-12 Omega profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/51"
+          ],
+          "section": "PanOceania Swiss Guard profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/41"
+          ],
+          "section": "Neoterra Swiss Guard profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/15"
+          ],
+          "section": "Code Capital Swiss Guard Reinforcement profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/9",
+            "/skills/24",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/104",
+            "/skills/113",
+            "/equips/3",
+            "/equips/15",
+            "/equips/17",
+            "/equips/18",
+            "/weapons/6",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:5fe2894629d3aaa24c2f973b15434cb9d3a77d5cdd896b56ceac514c9f37eda6|search:a992109915b83b82e5823cd4c5676fae0048eb98d4e0dd1b3b7a0312296a5977": {
       "status": "accepted",
       "fingerprint": "01c44c52873b11359cc13ee9a49772382cbe758241e685fdd46b4bcf442fc898",

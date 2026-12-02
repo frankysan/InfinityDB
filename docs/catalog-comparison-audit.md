@@ -4977,6 +4977,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 heavy infantry; consider Griffin, Swiss Guard,
 Hac Tao, Omega and other coherent groups after checking current coverage.
 
+### Systematic checkpoint 178 — Swiss Guard, Hac Tao and Omega
+
+Reconciled seven Army occurrences and exact variants. Accepted Swiss Guard
+versus Hac Tao for concealed heavy infantry and Swiss Guard versus Omega for
+Mimetism (-6) fire support. Preserved Reinforcement concealment differences,
+White Banner-specific Hacker availability and SWC, missile modifiers, option-
+specific Firewall, specialist and command alternatives, Orders and AVA.
+
+Report: `local/research/catalog-comparisons/systematic-178-final.json`.
+568 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,097/1,699 items reviewed, including 176/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 heavy infantry; consider Griffin and other
+coherent functional groups after checking current coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
