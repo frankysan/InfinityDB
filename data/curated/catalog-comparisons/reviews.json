@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-forward-deployment-remote",
+      "endpoints": [
+        "search:5ca240de0d86bddfddb009c0a22e33a9f8397431a967e9f4263320065bab2153",
+        "search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18"
+      ]
+    },
+    {
+      "facet": "unit-forward-deployment-remote",
+      "endpoints": [
+        "search:064b828b420ab1347cd76a5d9923b021c976a130a654fe848544eece8188f95f",
+        "search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18"
+      ]
+    },
+    {
       "facet": "unit-specialist-attack-remote",
       "endpoints": [
         "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61",
@@ -5561,6 +5575,21 @@
     }
   },
   "itemReviews": {
+    "search:064b828b420ab1347cd76a5d9923b021c976a130a654fe848544eece8188f95f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6e6521284452f9302a86696c1140aa5c9a58bd23a3aada8bc5a79a27b0ad7e54",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Kinnara: one variant, two occurrences. S2 scout REM with Martial Arts L2, Sensor, Decoy (2), Stealth, Climbing Plus, profile-level Specialist Operative, and loadout-specific Infiltration or Parachutist. Compare Yaksha."
+    },
+    "search:5ca240de0d86bddfddb009c0a22e33a9f8397431a967e9f4263320065bab2153": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ff6bead8c2fc5cdcf87dc114d2a7927f37b34e9a0066acfcd0fcf6c60037edde",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Moonraker: one variant, two occurrences. S2 forward-deployment REM with Camouflage (1 Use), Mimetism (-3), Shock Mine and optional Minelayer; 14 or 15 points. Compare Yaksha."
+    },
+    "search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad871f14136481ba78c75a39ca56240cfe2abe74a6cd8697e26b013862e4c061",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Yaksha: one variant, two occurrences. S2 forward-deployment REM with ARM 4, Camouflage (1 Use), Terrain (Total), ECM: Hacker (-3), and loadout-specific Minelayer or Specialist Operative. Compare Moonraker and Kinnara."
+    },
     "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e734d70bee781bf22ede89101077dd9de86ef4cc27b461574bf4ccd4894656dd",
@@ -10458,6 +10487,148 @@
     }
   },
   "pairReviews": {
+    "search:5ca240de0d86bddfddb009c0a22e33a9f8397431a967e9f4263320065bab2153|search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18": {
+      "status": "accepted",
+      "fingerprint": "385b6959f264396d62bb36d0369ee6e96650c746040685de2b2e5465bb83740d",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope.",
+      "description": "Both are S2, one-STR REMs with AVA 2, Courage, Remote Presence, Camouflage (1 Use), Surprise Attack (-3), Mimetism (-3) and Forward Deployment (+20). Moonraker has ARM 0, BS 11, BTS 6, MOV 4-4 and WIP 12, offering Heavy Shotgun, Adhesive Launcher Rifle and Shock Mine for 14 points, or Minelayer for 15 points/0.5 SWC. Yaksha has ARM 4, BS 13, BTS 3, MOV 6-2, WIP 13, Terrain (Total) and ECM: Hacker (-3). Its 23–31-point options all have Light Flamethrower and PARA CC Weapon (-6), with AP Submachine Gun/Mine Dispenser (Shock), E/M Carbine (+1SD)/Madtraps/Minelayer, Boarding Shotgun (+1SD)/Mine Dispenser (Shock)/Specialist Operative or Red Fury/D-Charges/Specialist Operative.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/18"
+          ],
+          "section": "Moonraker profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/59",
+            "/filters/extras/63"
+          ],
+          "section": "Yaksha profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/22",
+            "/skills/23",
+            "/skills/40",
+            "/skills/57",
+            "/skills/61",
+            "/skills/62",
+            "/skills/71",
+            "/equips/31",
+            "/weapons/0",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/82",
+            "/weapons/93",
+            "/weapons/98",
+            "/weapons/101",
+            "/weapons/128",
+            "/weapons/143",
+            "/weapons/149"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:064b828b420ab1347cd76a5d9923b021c976a130a654fe848544eece8188f95f|search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18": {
+      "status": "accepted",
+      "fingerprint": "c27baa5a9770691390e36467942e78e7314fee5ce0f80475669b4c880d2903ac",
+      "reason": "Reviewed all exact indexed Army variants and verified representative archive identities and qualifier mappings. Compare alternative scout deployment and specialist packages rather than treating them as equivalent.",
+      "description": "Both ALEPH S2 REMs have one STR, AVA 2, MOV 6-2, BTS 3, Courage, Remote Presence, Mimetism (-3), Surprise Attack (-3), Terrain (Total) and ECM: Hacker (-3). Yaksha has ARM 4, BS 13, WIP 13, Camouflage (1 Use) and Forward Deployment (+20). Kinnara instead has ARM 1, BS 12, WIP 12, CC 23, PH 12, Martial Arts L2, Dodge (+5), Sensor, Decoy (2), Stealth, Climbing Plus and profile-level Specialist Operative. Kinnara offers 25-point Infiltration/Minelayer with Vulkan Shotgun, Heavy Flamethrower and E/M Mine, or 24-point Parachutist options with Eclipse Grenades; all have D-Charges and Monofilament CC Weapon. Yaksha offers 23–31-point ranged packages with Light Flamethrower, and Specialist Operative only on its Boarding Shotgun and Red Fury options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/59",
+            "/filters/extras/63"
+          ],
+          "section": "Yaksha profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/12",
+            "/filters/extras/16",
+            "/filters/extras/63"
+          ],
+          "section": "Kinnara profile and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/10",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/29",
+            "/skills/38",
+            "/skills/40",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/68",
+            "/skills/71",
+            "/equips/31",
+            "/weapons/31",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/64",
+            "/weapons/76",
+            "/weapons/93",
+            "/weapons/105",
+            "/weapons/143",
+            "/weapons/182"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61|search:38dcd61fbd6059b4eddc6d3e49dace8a47a03b47b25488eb349b763a6c93564d": {
       "status": "accepted",
       "fingerprint": "63d77d68f74d3fe90e763ed902ae5e62592089ef8ff05a7a2ec3ec14c1c2dfe6",

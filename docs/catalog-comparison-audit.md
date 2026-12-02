@@ -3790,6 +3790,29 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: forward-deployment REMs and cyberplugged peripheral teams.
 
+### Systematic checkpoint 118 — forward-deployment scout REMs
+
+Reviewed Moonraker, Yaksha and Kinnara across six Army-local occurrences
+and three exact payload variants. Accepted Moonraker–Yaksha and
+Yaksha–Kinnara comparisons.
+
+Moonraker and Yaksha share Camouflage (1 Use), Surprise Attack (-3),
+Mimetism (-3) and Forward Deployment (+20). Moonraker is a 14–15-point
+mine-carrying REM; Yaksha adds ARM 4, BS 13, Terrain (Total), ECM:
+Hacker (-3) and 23–31-point weapon and specialist packages. Kinnara
+shares the S2 scout role but has CC 23, Martial Arts L2, Sensor,
+Decoy (2), Stealth, Climbing Plus, profile-level Specialist Operative,
+and loadout-specific Infiltration or Parachutist. Preserve the different
+deployment options and specialist scope.
+
+Report: `local/research/catalog-comparisons/systematic-118-final.json`.
+497 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+982/1,699 items reviewed, including 61/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: cyberplugged peripheral teams, beginning with Sartroid Puzzlers
+and Ranters.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
