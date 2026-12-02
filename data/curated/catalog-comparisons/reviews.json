@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-hacker-remote-team",
+      "endpoints": [
+        "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a",
+        "search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df"
+      ]
+    },
+    {
       "facet": "unit-synchronized-assault-team",
       "endpoints": [
         "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf",
@@ -5680,6 +5687,11 @@
     }
   },
   "itemReviews": {
+    "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dd35d37982987ab8e7eb3726199d5e0104f37dc5d204710f56f213ec6f9a0cd0",
+      "reason": "Reviewed the sole exact variant across Nomads and Corregidor, including the two-Regular-Order composite package, solo Jazz FTO option, disabled component selections, and exact hacking modifier. Accepted comparison with Bit & Kiss!, distinguishing ordinary separately activated models from Synchronized Peripheral teams."
+    },
     "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7177d8d7418aa7250f0fbe35bb2380acfb11d57a3796f7a9c5cf32357d091ecf",
@@ -5692,8 +5704,8 @@
     },
     "search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "887b78edfbc825432f5959d2080e3365a171f03e856d40f47651bcf1ef2f675f",
-      "reason": "Reviewed all three exact variants and archive occurrences: mandatory Synchronized Kiss!, Hacking Device with Trinity upgrade, Killer Hacking Device with Oblivion upgrade restricted to Combined Army and Onyx, differing included REM prices and Pitcher (+1B) in Onyx. Preserve KISS! (Repeater) label without inferring missing equipment. Accepted comparison with Team Sirius."
+      "fingerprint": "51b4e0540fe686d6b4aa1a9332b5b91b3611c6580ab15dde0470a4413d23df0d",
+      "reason": "Reviewed all three exact variants and archive occurrences: mandatory Synchronized Kiss!, Hacking Device with Trinity upgrade, Killer Hacking Device with Oblivion upgrade restricted to Combined Army and Onyx, differing included REM prices and Pitcher (+1B) in Onyx. Preserve KISS! (Repeater) label without inferring missing equipment. Accepted comparison with Team Sirius. Reverified all variants for Jazz & Billie comparison, distinguishing one Regular Order with a Synchronized Peripheral from the two-order composite package."
     },
     "search:a1fa624c0f434a84a100b5cbb1fb3560eea4366f5b4c6e17dd17e85cf31719d6": {
       "status": "reviewed-with-comparisons",
@@ -10707,6 +10719,117 @@
     }
   },
   "pairReviews": {
+    "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a|search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
+      "status": "accepted",
+      "fingerprint": "8f1cd565bf1de7177b76662156dfa35f61dc146b63660da74da3e07d6fc8d230",
+      "reason": "Reviewed all four exact indexed variants and five archive occurrences, resolved top-level package inclusion versus Peripheral attachment, local modifiers and order quantities. Compare named Hacker/REM packages while preserving the distinction between two Regular Order-generating models and a controller with a mandatory Synchronized REM.",
+      "description": "Jazz & Billie and Bit & Kiss! combine BTS 6 light infantry Hackers, Pitchers and support REMs, but their army-list and activation structures differ. In Nomads and Corregidor, Jazz has WIP 14 and Hacking Device Plus (Trinity SR-1 upgrade); the 25-point, 0.5 SWC pair includes Jazz with Submachine Gun and Cybermine and the seven-point S1 Billie with Remote Presence, Courage, Repeater, Flash Pulse and E/M Mine. Both models generate a Regular Order, and neither is designated a Peripheral. The 22-point, 0.5 SWC solo Jazz FTO option replaces the Submachine Gun with Combi Rifle and adds Number 2; Billie has no independently selectable option. Bit has WIP 13, Minelayer, Submachine Gun, Pitcher and Deployable Repeater; the 25-point Hacking Device (Trinity upgrade) package is available in Combined Army, Onyx and Next Wave. Combined Army and Onyx also offer Killer Hacking Device (Oblivion upgrade) packages for 22 and 24 points respectively, with different included Kiss! options. All Bit options generate one Regular Order and require the S2 Synchronized Kiss! with Adhesive Launcher Rifle. The KISS! (Repeater) label does not explicitly establish Repeater equipment in the pinned payload; the Killer Hacker's included Kiss! options instead explicitly carry Deployable Repeater and Pitcher, with Pitcher (+1B) in Onyx. Jazz offers a higher-WIP, expanded hacking device and separately activated order-generating support model or solo FTO; Bit emphasizes Minelayer, deployable hacking coverage and synchronized non-lethal support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/66",
+            "/filters/extras/0"
+          ],
+          "section": "Nomads Jazz and Billie two-order composite and solo FTO selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/60",
+            "/filters/extras/0"
+          ],
+          "section": "Corregidor identical composite and solo FTO selection"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/peripheral/3",
+            "/filters/extras/64",
+            "/filters/peripheral/2",
+            "/filters/extras/58",
+            "/filters/extras/52",
+            "/filters/extras/0"
+          ],
+          "section": "Combined Army Bit and both included Kiss! options"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/peripheral/3",
+            "/filters/extras/59",
+            "/filters/peripheral/2",
+            "/filters/extras/54",
+            "/filters/extras/49",
+            "/filters/extras/6",
+            "/filters/extras/0"
+          ],
+          "section": "Onyx Bit and modified Pitcher option"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/2",
+            "/filters/extras/61",
+            "/filters/extras/52",
+            "/filters/extras/0"
+          ],
+          "section": "Next Wave single Bit and Kiss! package"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/113",
+            "/skills/49",
+            "/skills/71",
+            "/skills/40",
+            "/skills/22",
+            "/skills/77",
+            "/equips/4",
+            "/equips/1",
+            "/equips/10",
+            "/equips/3",
+            "/equips/17",
+            "/weapons/159",
+            "/weapons/131",
+            "/weapons/44",
+            "/weapons/128",
+            "/weapons/29",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/60",
+            "/weapons/78",
+            "/weapons/0"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf|search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
       "status": "accepted",
       "fingerprint": "2dff7c9dea0dc5be7fcfe4d0e65138e9f450f346960c5ae1e6e667ef2f598c3f",

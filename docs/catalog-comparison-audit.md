@@ -4138,6 +4138,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining controller/Peripheral groups, including Jazz & Billie,
 then vehicle pilots and other distinct multi-profile Units.
 
+### Systematic checkpoint 132 — Jazz & Billie and Bit & Kiss! teams
+
+Reviewed four exact variants and five archive occurrences, including the
+composite package order quantities, disabled component options, Army-local
+qualifiers and N5.3 Peripheral rules (file page 106). Accepted one Hacker/REM
+comparison. Distinguish the two independently activated Regular Order models
+in Jazz & Billie from Bit's one-order Synchronized team. Preserve Jazz's
+solo FTO option, the absence of an independently selectable Billie option,
+and exact hacking upgrades, repeater equipment and Army-specific Kiss!
+loadouts. Retain the prior Bit & Kiss!–Team Sirius comparison and refresh
+the Bit & Kiss! item review fingerprint.
+
+Report: `local/research/catalog-comparisons/systematic-132-final.json`.
+513 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,006/1,699 items reviewed, including 85/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: vehicle pilots and other distinct multi-profile Units, after checking
+for remaining controller/Peripheral groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
