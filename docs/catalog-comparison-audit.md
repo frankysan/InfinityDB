@@ -4930,6 +4930,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: conventional S2 heavy infantry including ORC Troops and Mobile Brigada.
 
+### Systematic checkpoint 175 — ORC Troops and Mobile Brigada
+
+Reconciled thirteen Army occurrences across nine exact variants. Accepted
+ORC Troops versus Mobile Brigada for conventional S2 heavy infantry fire
+support, preserving standard, Reinforcement and sectorial packages, local
+modifiers, command and Hacker alternatives, Orders and availability. Recorded
+the StarCo Hacker's duplicate CC Weapon source entry without treating it as
+a separate weapon choice.
+
+Report: `local/research/catalog-comparisons/systematic-175-verified.json`.
+562 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,088/1,699 items reviewed, including 167/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: conventional S2 heavy infantry, including Janissaries and Suryats.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

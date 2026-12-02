@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-conventional-heavy-infantry-fire-support",
+      "endpoints": [
+        "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643",
+        "search:f0377c76580f36444e5a6aec300a5a134153a6f38c372762b4ccd10d88b98f0b"
+      ]
+    },
+    {
       "facet": "unit-s2-yu-jing-line-heavy-infantry-support",
       "endpoints": [
         "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9",
@@ -6023,6 +6030,16 @@
     }
   },
   "itemReviews": {
+    "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bba8f8310adc3e090295617ec8ae47cd772a6dda1bb422ca8af1a03375810310",
+      "reason": "Reconciled all five exact variants and seven Army occurrences, baseline, Reinforcement, Varuna and Svalarheima loadouts, local modifiers, Hacker and Lieutenant options, Orders and availability. Accepted comparison with Mobile Brigada."
+    },
+    "search:f0377c76580f36444e5a6aec300a5a134153a6f38c372762b4ccd10d88b98f0b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6c7e9e7c7a52f56f4d323836fd7c35e0fa75080c6829c7c8493b965b7fa4d3cf",
+      "reason": "Reconciled all four exact variants and six Army occurrences, shared and Corregidor-exclusive selectable packages, StarCo source duplication, Jump, visor, Firewall, Hacker and Lieutenant distinctions, Orders and availability. Accepted comparison with ORC Troops."
+    },
     "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "16a7dfb84388fff85e4c179f4cfc75b3faea725eaea384404d50fa4b7edc2f28",
@@ -11455,6 +11472,200 @@
     }
   },
   "pairReviews": {
+    "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643|search:f0377c76580f36444e5a6aec300a5a134153a6f38c372762b4ccd10d88b98f0b": {
+      "status": "accepted",
+      "fingerprint": "3c96156d94d913b567ef15d5c5159f2bffbb126dd34a522eb9b13f1f1695a536",
+      "reason": "Reconciled all thirteen Army occurrences, standard and Reinforcement ORC packages, sectorial terrain options, Mobile Brigada equipment and Corregidor command option. Preserved the StarCo duplicate source weapon entry without interpreting it as a new choice.",
+      "description": "ORC Troops and Mobile Brigada are conventional S2 heavy infantry with MOV 15-5 cm, BTS 3 and two VITA. ORCs have BS 14, PH 14, ARM 4, CC 15 and WIP 12; Mobile Brigada have BS 13, PH 13, ARM 5, CC 18, WIP 13, Courage, Jump (7.5) and 360º Visor. Baseline ORCs carry Pistol and CC Weapon. Their MULTI Rifle (28 points), MULTI Rifle/TinBot: Firewall (-3) (29), Boarding Shotgun (+1B) (26), and its Firewall alternative (27) cost 0 SWC; HMG (34) and Feuerbach (35) cost 1.5 SWC; MULTI Rifle Hacker (33) costs 0.5 SWC. Lieutenant alternatives are MULTI Rifle (28/0 SWC) and HMG (34/1 SWC). Code Capital Reinforcements omit Lieutenants and replace the Hacker with a 31-point Combi Rifle Hacker at 0.5 SWC. Varuna options add Stealth, Terrain (Aquatic/Jungle) and Warhorse: Feuerbach (36/1.5 SWC), Boarding Shotgun (+1B) with Firewall (28/0), MULTI Rifle/Firewall (30/0), HMG (35/1.5), MULTI Rifle Hacker (34/0.5) and HMG or MULTI Rifle/Firewall Lieutenants (35/1 and 30/0). Svalarheima options add Terrain (Mountain) and Climbing Plus: MULTI Rifle (30/0), MULTI Rifle/Firewall (31/0), Boarding Shotgun (+1B)/Firewall (28/0), HMG (36/1.5), Feuerbach (37/1.5), and MULTI Rifle/Firewall or HMG Lieutenants (31/0 and 36/1). Mobile Brigada carry Boarding Pistol (+1B) and CC Weapon; MULTI Rifle/Firewall (-6) (33/0), Boarding Shotgun (27/0), HMG (38/1.5), Missile Launcher (35/1.5) and Combi Rifle Hacker with D-Charges and Firewall (-6) (36/0.5). Lieutenant alternatives are MULTI Rifle/Firewall (33/0) and Boarding Shotgun (27/0), plus HMG (38/1) in Corregidor. StarCo's Hacker source duplicates the same CC Weapon entry, not a distinct weapon choice. ORCs emphasize higher BS and specialized sectorial mobility or terrain packages; Mobile Brigada emphasize armor, all-round vision, Jump and stronger option-specific Firewall. All provide a Regular Order, with a Lieutenant Order only on indicated options. ORC AVA is 2 in PanOceania and Code Capital, 5 in Acontecimento, Neoterra, White Company, Varuna and Svalarheima. Mobile Brigada AVA is 5 in Nomads and StarCo, 1 in Qapu Khalqi, Bakunin and Tunguska, and 6 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/8"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/4"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/7"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/20"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/33"
+          ],
+          "section": "ORC occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/18"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/15"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/21"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/20"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/17"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/18"
+          ],
+          "section": "Mobile Brigada occurrence, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/93",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/11",
+            "/equips/18",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9|search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
       "status": "accepted",
       "fingerprint": "7dd3238711e2f0c01a019d3e15e4c97fd26893128e9938e08997dd71ba3ef426",
