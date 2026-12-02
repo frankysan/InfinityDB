@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-bs14-tactical-awareness-heavy-infantry",
+      "endpoints": [
+        "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844",
+        "search:c666c4c924f32e5eb57b9c8e8282113dfe96f9fefaf2452d3ed7a3fc572d13f6"
+      ]
+    },
+    {
       "facet": "unit-s5-heavy-infantry-obscuration-fire-support",
       "endpoints": [
         "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276",
@@ -5953,6 +5960,16 @@
     }
   },
   "itemReviews": {
+    "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84a32f806c96b6a63fc580b2b5a44fdce00fe7cda4e0568f0bd86b0491182530",
+      "reason": "Reconciled both exact variants and three occurrences, AP HMG and Guided Heavy Rocket Launcher packages, matching standard and Reinforcement loadouts, Tactical Awareness, morale skills, modifiers, Orders and AVA. Accepted comparison with Silverstar Prime."
+    },
+    "search:c666c4c924f32e5eb57b9c8e8282113dfe96f9fefaf2452d3ed7a3fc572d13f6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13cc0d86128e08f54b22c8df4b0d22c5678094fa1fa5c7905809c1b9651cc1f2",
+      "reason": "Reconciled exact Torchlight Brigade occurrence, HMG and Lieutenant packages, Multispectral Visor L1, BS Attack modifier, Tactical Awareness, Heavy Riotstopper, weapon modifiers, Orders and AVA. Accepted comparison with Haetae."
+    },
     "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "da78e35afccf7c3c500ccf6147339467d66fdcbbe51228994f1f56ff86c36138",
@@ -11295,6 +11312,86 @@
     }
   },
   "pairReviews": {
+    "search:41641dddf646d2a8db979251910b86be7bc1e5213f6f710f11e057b7e83b6844|search:c666c4c924f32e5eb57b9c8e8282113dfe96f9fefaf2452d3ed7a3fc572d13f6": {
+      "status": "accepted",
+      "fingerprint": "ea7d51b4505d104aafaba340946abe805df80ee6b011a9c903b287cbd61bad5c",
+      "reason": "Reconciled both Haetae exact variants and the Silverstar Prime variant across four archive occurrences, all selectable packages, Guided and other local modifiers, Tactical Awareness Orders, command options and availability.",
+      "description": "Haetae and Silverstar Prime are S5 heavy infantry with BS 14, ARM 5, two VITA and Tactical Awareness, generating one Regular and one Tactical Order without included companions or secondary profiles. Haetae has MOV 10-10 cm, CC 15, PH 12, WIP 12, BTS 6, Religious Troop and Warhorse. Its 40-point AP HMG and 36-point Heavy Rocket Launcher (+1B) with BS Attack (Guided) each cost 1.5 SWC; both carry Assault Pistol and PARA CC Weapon (-6). The Daebak Reinforcement configuration retains the same attributes, skills, costs, weapons and Orders. Silverstar Prime has MOV 15-5 cm, CC 18, PH 13, WIP 13, BTS 9, Courage, BS Attack (-3) and Multispectral Visor L1. Its 53-point/1.5 SWC HMG (PS=4) selection includes Heavy Riotstopper, Heavy Pistol and Shock CC Weapon (PS=6). The otherwise matching 53-point Lieutenant costs 1 SWC and generates one additional Lieutenant Order. Haetae emphasizes lower-cost order-efficient fire support with a choice between armor-piercing HMG and Guided rocket fire; Silverstar Prime emphasizes direct-fire modifiers, visor support, higher BTS, close-range immobilization and a Lieutenant option. Haetae is AVA 1 in Yu Jing, White Banner and Daebak Reinforcements; Silverstar Prime is AVA 2 in Torchlight Brigade.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/10"
+          ],
+          "section": "Haetae Reinforcement configuration and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/35"
+          ],
+          "section": "Haetae standard occurrence, both weapon packages, Orders and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/30"
+          ],
+          "section": "White Banner Haetae occurrence and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/37",
+            "/filters/extras/39"
+          ],
+          "section": "Silverstar Prime, Lieutenant, weapon modifiers, Orders and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/63",
+            "/skills/67",
+            "/skills/97",
+            "/equips/12",
+            "/weapons/7",
+            "/weapons/27",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/80",
+            "/weapons/128",
+            "/weapons/147"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:2a40db860e0eca1a1b9ec1cea8b8aad4e193d7cf8dc7b52d20b6d7cca99ff276|search:b8ac5b8154f6e4c7de8f3f8b3c3839e5fe6f2949ae2c66926b50c206ac07984e": {
       "status": "accepted",
       "fingerprint": "251b2adee8c4b24d886ca47912a327a684287fc1c7624c448f7788acc59beb32",

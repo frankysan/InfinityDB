@@ -4810,6 +4810,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue S5 heavy infantry with Haetae and Silverstar Prime.
 
+### Systematic checkpoint 168 — Haetae and Silverstar Prime
+
+Reconciled two Haetae variants and one Silverstar Prime variant across four
+occurrences. Accepted S5 BS 14 Tactical Awareness heavy infantry comparison:
+Haetae's cheaper AP HMG and Guided Heavy Rocket Launcher choices versus
+Silverstar Prime's MSV L1, BS Attack modifier, BTS 9, Heavy Riotstopper and
+Lieutenant option. Preserved equivalent standard and Reinforcement Haetae
+packages, weapon modifiers, costs, Orders and Army-specific AVA.
+
+Report: `local/research/catalog-comparisons/systematic-168-final.json`.
+552 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,070/1,699 items reviewed, including 149/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue S5 heavy infantry with Blackjacks, Ratnik and relevant alternatives.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
