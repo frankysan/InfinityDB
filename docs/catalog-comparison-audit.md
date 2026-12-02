@@ -4470,6 +4470,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue mobile assault TAGs, including Blue Wolf and other
 lighter or close-combat-oriented configurations.
 
+### Systematic checkpoint 149 — Blue Wolf and Shakush
+
+Reviewed six exact Army variants and occurrences, normalizing two Blue
+Wolf AVA configurations and one Shakush configuration. Accepted the
+light AP Spitfire assault TAG comparison, distinguishing Blue Wolf's
+Berserk, extra Burst, movement, melee and Terrain (Total) from Shakush's
+lower cost, Warhorse, defensive BS modifier and HMG alternative. Preserve
+all three selections and the distinct two-point Ancillary Shàngdiào and
+Jandab profiles, including BTS, WIP, Dodge and Terrain differences.
+
+Report: `local/research/catalog-comparisons/systematic-149-final.json`.
+532 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,039/1,699 items reviewed, including 118/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining lighter TAGs and mobile fire-support configurations,
+including Tikbalang and Gecko where their roles justify comparisons.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

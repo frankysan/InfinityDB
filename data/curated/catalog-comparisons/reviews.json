@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-light-ap-spitfire-assault-tag",
+      "endpoints": [
+        "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937",
+        "search:e86e11cdb57592dffea855f33e171da01c1f3a077dd2244ce8166668404d7f10"
+      ]
+    },
+    {
       "facet": "unit-heavy-martial-arts-tag",
       "endpoints": [
         "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507",
@@ -5813,6 +5820,16 @@
     }
   },
   "itemReviews": {
+    "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "27b7022400f81969b21f6f9a6b79e3273756e11e4e73548fa612b2d99d72c0db",
+      "reason": "Reviewed four exact Army variants with one normalized configuration, both selectable weapon packages, Warhorse and defensive BS modifier, mandatory Ancillary Jandab and local modifiers. Accepted comparison with Blue Wolf."
+    },
+    "search:e86e11cdb57592dffea855f33e171da01c1f3a077dd2244ce8166668404d7f10": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4f400354fc47ec255a0bfe185984c9a2a33345aae2103097e3b2733ba948aba2",
+      "reason": "Reviewed both exact Army variants differing in AVA, sole assault selection, Berserk, extra Burst, total terrain on TAG and mandatory Ancillary Shàngdiào, and local modifiers. Accepted comparison with Shakush."
+    },
     "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "efedb61a8685d3a37ddeb9241e20f13bfd8eb5cc7f8e397426ecf2e12ab83e20",
@@ -11000,6 +11017,155 @@
     }
   },
   "pairReviews": {
+    "search:0ceb8b8e7ce6892b96645a12b3f9d9bbd582b7dbe48ec11d0cf1f7d52571d937|search:e86e11cdb57592dffea855f33e171da01c1f3a077dd2244ce8166668404d7f10": {
+      "status": "accepted",
+      "fingerprint": "3257590bb470dc158cb5a8ae40e4ebfd88f36284b52e21ed926dd6b7524f7ba7",
+      "reason": "Reviewed all six exact Army variants and occurrences, two Blue Wolf configurations differing in AVA and one normalized Shakush configuration. Resolved local modifiers, all three selectable packages and mandatory Ancillary REMs, distinguishing offensive Burst, defensive BS modifier and Warhorse.",
+      "description": "Shakush and Blue Wolf are S6 three-STR assault TAGs sharing BS 14, ARM 6, BTS 6, Courage, BS Attack (SR-1), Gizmokit (PH=11), Tactical Awareness, AP Spitfire and Heavy Flamethrower availability, one Regular and one Tactical Awareness Order, and a mandatory two-point Ancillary specialist REM. Blue Wolf has MOV 15-10 cm, CC 23, PH 15, WIP 13, Berserk, BS Attack (+1B), Dodge (PH=13), Dodge (+2.5 cm), Terrain (Total) and ECM: Guided (-6). Its sole 70-point, 1.5-SWC selection has AP Spitfire, Heavy Flamethrower, Panzerfaust and DA CC Weapon (PS=5). Shakush has MOV 15-5 cm, CC 17, PH 13, WIP 14, BS Attack (-3), Dodge (PH=11) and Warhorse. Its 58-point AP Spitfire and 60-point Heavy Machine Gun (Continuous Damage) selections both cost 1.5 SWC and have Heavy Flamethrower and AP CC Weapon (PS=6). Both unarmed S1 companions have MOV 15-10 cm, ARM 0, PH 10, one STR, Courage, Mimetism (-3) and Specialist Operative. Blue Wolf's Shàngdiào has BTS 3, WIP 13, Dodge (+3) and Terrain (Total); Shakush's Jandab has BTS 0 and WIP 12 and lacks those Dodge and Terrain modifiers. Blue Wolf emphasizes high-Burst assault, movement and melee, while Shakush emphasizes lower cost, defensive BS pressure, Warhorse and an alternative long-range weapon package. Blue Wolf has AVA 1 in Yu Jing and 2 in White Banner; Shakush has AVA 2 in Haqqislam, Hassassin Bahram, Qapu Khalqi and Ramah Taskforce.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/20",
+            "/filters/extras/41",
+            "/filters/extras/43",
+            "/filters/extras/49",
+            "/filters/extras/56",
+            "/filters/extras/59"
+          ],
+          "section": "Blue Wolf assault selection, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Blue Wolf assault selection, Shàngdiào and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/20",
+            "/filters/extras/25",
+            "/filters/extras/34",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Shakush assault and fire-support selections, Jandab and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/22",
+            "/filters/extras/27",
+            "/filters/extras/38",
+            "/filters/extras/46",
+            "/filters/extras/52"
+          ],
+          "section": "Shakush assault and fire-support selections, Jandab and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/24",
+            "/filters/extras/33",
+            "/filters/extras/40",
+            "/filters/extras/46"
+          ],
+          "section": "Shakush assault and fire-support selections, Jandab and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/57",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/22",
+            "/filters/extras/28",
+            "/filters/extras/39",
+            "/filters/extras/48",
+            "/filters/extras/54"
+          ],
+          "section": "Shakush assault and fire-support selections, Jandab and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/77",
+            "/skills/86",
+            "/skills/97",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/47",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/127"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral and Ancillary deployment, order and operating-distance rules"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:2b1409d2bdb5dec16e23bcdda687e54ea572a94fd114c96a66a94e6d0d13a507|search:fdb27f88af268034f87fe37e7e09d84f2ddcaa2d7663daf941f527336472529b": {
       "status": "accepted",
       "fingerprint": "7d9a76f9bca0558219a96583db6f59a72b1fbb6c6e545ac7b963f0a53d4e3236",
