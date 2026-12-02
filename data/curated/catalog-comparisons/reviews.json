@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-msv1-heavy-infantry",
+      "endpoints": [
+        "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6",
+        "search:d32af4aca553e6bd332f654f625f5f2257bc31d9e9fb7f84c66c2338c41f2d36"
+      ]
+    },
+    {
       "facet": "unit-s2-hidden-deployment-heavy-infantry",
       "endpoints": [
         "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65",
@@ -6072,6 +6079,16 @@
     }
   },
   "itemReviews": {
+    "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9c0608aa9e5bf4822a3582698c776bf0d1628efc1f148c976bf1275902064e79",
+      "reason": "Reconciled both exact Army occurrences and five packages, Frenzy, MSV1, Dodge, BS Attack modifier, Combat Instinct, Firewall, specialist option, Orders and availability. Accepted comparison with Griffin Troops."
+    },
+    "search:d32af4aca553e6bd332f654f625f5f2257bc31d9e9fb7f84c66c2338c41f2d36": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eac65be0f3818bfe1563370fa3ddd135052023778dfe008ace78c897e9af878c",
+      "reason": "Reconciled both exact variants and occurrences, four packages, MSV1, Courage, Terrain, Jump modifier, Lieutenant, Orders and availability. Accepted comparison with Riot Grrls."
+    },
     "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ed69d68597bc27b3c7304e19e7dee904bf86ccf95cdb7219e95693525da3356a",
@@ -11559,6 +11576,98 @@
     }
   },
   "pairReviews": {
+    "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6|search:d32af4aca553e6bd332f654f625f5f2257bc31d9e9fb7f84c66c2338c41f2d36": {
+      "status": "accepted",
+      "fingerprint": "412f29f3d99fef410289dba1dd2e16b4b71f2aec04f0d57ffe958b1a462dea47",
+      "reason": "Reconciled four exact Army occurrences and nine distinct selectable packages, shared MSV1 heavy infantry role, local modifiers, command and specialist alternatives, Orders and availability.",
+      "description": "Griffin Troops and Riot Grrls are S2 heavy infantry with two VITA, MOV 15-5 cm and Multispectral Visor L1. Griffins have BS 14, CC 16, PH 12, WIP 12, ARM 4 and BTS 6, with Courage, Terrain (Desert) and Jump (7.5); Riot Grrls have BS 13, CC 17, PH 13, WIP 13, ARM 3 and BTS 3, with Frenzy, Dodge (+3), BS Attack (SR-1) and Combat Instinct. Griffins offer MULTI Rifle (31 points/0 SWC), HMG (37/1.5), Feuerbach (38/1.5) or HMG Lieutenant (37/1), all with Pulzar, Pistol and CC Weapon. Riot Grrls offer Boarding Shotgun with Firewall (-6) (24/0), MULTI Rifle with Disco Baller (29/0), Missile Launcher (30/1.5), Spitfire (31/1.5), or Combi Rifle/E/Mitter Specialist Operative (29/0), all with Boarding Pistol and CC Weapon. Griffins emphasize higher BS and protection, long-range firepower and a Lieutenant option; Riot Grrls trade those for cheaper packages, offensive saving-roll modification, Dodge and specialist utility, with Frenzy. All generate one Regular Order; Griffins are AVA 2 in PanOceania and 3 in Kestrel, while Riot Grrls are AVA 5 in Bakunin and StarCo.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/18",
+            "/filters/extras/29"
+          ],
+          "section": "PanOceania Griffin profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/17",
+            "/filters/extras/26"
+          ],
+          "section": "Kestrel Griffin profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/49"
+          ],
+          "section": "Bakunin Riot Grrls profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/38"
+          ],
+          "section": "StarCo Riot Grrls profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/46",
+            "/skills/61",
+            "/skills/63",
+            "/skills/82",
+            "/skills/92",
+            "/skills/93",
+            "/equips/12",
+            "/equips/18",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/154"
+          ],
+          "section": "Skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:2b8967ff21b310a824b9a8721a39a13567aadaeec686cba49aaa158567701e65|search:d21b83316085c476346b31981c8dc30c5a32bab1d45d8656350175a11719cabd": {
       "status": "accepted",
       "fingerprint": "63ddb5f343fd51e2ba581c9e9ed2c3b89e30825391c105b516e9eb28a27f689c",

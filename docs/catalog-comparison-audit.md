@@ -5001,6 +5001,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 heavy infantry; consider Griffin and other
 coherent functional groups after checking current coverage.
 
+### Systematic checkpoint 179 — Griffin Troops and Riot Grrls
+
+Reconciled four exact Army occurrences and nine distinct selectable packages.
+Accepted their S2 MSV1 heavy infantry comparison, contrasting Griffin's BS,
+protection, Jump and long-range command/fire support with Riot Grrls' lower
+cost, Dodge, offensive saving-roll modifier, Frenzy and specialist utility.
+Used hash-pinned targeted selections of the latest ledger, normalized Unit
+index, exact Army ZIP records and metadata, retaining source-local pointers.
+
+Report: `local/research/catalog-comparisons/systematic-179-final.json`.
+569 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,099/1,699 items reviewed, including 178/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 heavy infantry, including suitable specialist
+and assault cohorts after checking current coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
