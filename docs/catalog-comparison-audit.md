@@ -4849,6 +4849,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue the remaining S5 heavy infantry cohort.
 
+### Systematic checkpoint 170 — Mówáng and Daiyōkai
+
+Reconciled two Mówáng and three Daiyōkai variants across six Army occurrences.
+Accepted their S5 assault heavy infantry comparison, contrasting Mówáng's
+Mimetism, higher BTS and command flexibility with Daiyōkai's Martial Arts,
+offensive saving-roll modifier and universal NCO. Preserved all seven selectable
+packages, matching Hayabusa Reinforcement loadouts, Orders and Army-specific AVA.
+Used the verified Unit index to select the cohort and read each relevant archive
+member once for the exact source records and local modifier pointers.
+
+Report: `local/research/catalog-comparisons/systematic-170-final.json`.
+554 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,074/1,699 items reviewed, including 153/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue S5 heavy infantry with Kaitok, Penitent Observants and relevant alternatives.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s5-nwi-nco-assault-heavy-infantry",
+      "endpoints": [
+        "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de",
+        "search:5d79a1226c04e0172945214680bd71daa3b59fe20615a382760719d5f64e90c7"
+      ]
+    },
+    {
       "facet": "unit-s5-ariadna-transmutation-fire-support",
       "endpoints": [
         "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1",
@@ -5967,6 +5974,16 @@
     }
   },
   "itemReviews": {
+    "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "779526ca0ece314ac88d0eaac0cfb5c59371bb4e82eadf644d40a5f38a34e811",
+      "reason": "Reconciled both exact variants and occurrences, all four selectable packages, NCO and Lieutenant distinctions, Mimetism, Terrain, Combat Instinct, No Wound Incapacitation, modifiers, Orders and AVA. Accepted comparison with Daiyōkai."
+    },
+    "search:5d79a1226c04e0172945214680bd71daa3b59fe20615a382760719d5f64e90c7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2702572267a4b33e8ee86259fbf46bdb59bc8fb3858fe215bdd60a237cc94a68",
+      "reason": "Reconciled all three exact variants across four occurrences, all three selectable packages including the matching Hayabusa Reinforcement configuration, NCO, Martial Arts, saving-roll modifier, No Wound Incapacitation, Orders and AVA. Accepted comparison with Mówáng."
+    },
     "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "895c917678ce837a7f08c0265617969e352ea89de74717209a5a31b49fb11c62",
@@ -11329,6 +11346,115 @@
     }
   },
   "pairReviews": {
+    "search:28199c2e289214267991efd4bc220f7b8189bad309f6ba289165fdce742612de|search:5d79a1226c04e0172945214680bd71daa3b59fe20615a382760719d5f64e90c7": {
+      "status": "accepted",
+      "fingerprint": "69de99110659bccbdf42e5041e77c98b5225ea80937e64e8841439136cb602c4",
+      "reason": "Reconciled both Mówáng and all three Daiyōkai variants across six Army occurrences, four Mówáng and three Daiyōkai selectable packages, local modifiers, command options, Reinforcement configuration and availability.",
+      "description": "Mówáng and Daiyōkai are S5 heavy infantry with BS 13, ARM 5, two VITA, Courage, Stealth and No Wound Incapacitation. Mówáng has MOV 15-5 cm, BTS 6, Mimetism (-3), Terrain (Total) and Combat Instinct. Its 42-point Spitfire (1.5 SWC) is also available as a Lieutenant for 1 SWC or as NCO for 44 points and 1.5 SWC. The 44-point/1 SWC Red Fury NCO adds a Disco Baller; all four carry Flammenspeer, AP Heavy Pistol and CC Weapon (PS=7). Daiyōkai has MOV 10-10 cm, BTS 3, CC 21, PH 14, Martial Arts L2, BS Attack (SR-1) and NCO on every option. Its 46-point/0 SWC MULTI Marksman Rifle, 47-point/1 SWC Red Fury and 50-point/1 SWC HMG all include Panzerfaust, Pistol and AP + DA CC Weapon (PS=4). Mówáng offers stronger defensive modifiers, BTS, a Lieutenant option and flexible NCO packages; Daiyōkai emphasizes melee, offensive saving-roll modification and consistently available NCO with a zero-SWC ranged alternative. Both normally generate a Regular Order; the Mówáng Lieutenant adds a Lieutenant Order. Mówáng is AVA 1 in Yu Jing and AVA 3 in Invincible Army; Daiyōkai is AVA 1 in JSA, Ikari and Hayabusa Reinforcements, and AVA 2 in Oban. Hayabusa retains the same three weapon packages, costs, skills and Orders.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/51",
+            "/filters/extras/59"
+          ],
+          "section": "Mówáng standard profiles, four loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/extras/54"
+          ],
+          "section": "Invincible Army Mówáng occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/38",
+            "/filters/extras/46"
+          ],
+          "section": "Oban Daiyōkai profiles, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/31",
+            "/filters/extras/39"
+          ],
+          "section": "Ikari Daiyōkai occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "JSA Daiyōkai occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/8",
+            "/filters/extras/13"
+          ],
+          "section": "Hayabusa Reinforcement Daiyōkai occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/23",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/59",
+            "/skills/63",
+            "/skills/66",
+            "/skills/92",
+            "/weapons/2",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/77",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Shared metadata identities for skills and weapons"
+        }
+      ]
+    },
     "search:018cfcda0706a3f2022f0ad22794d7dd03d3505b2ea97cfe0aa97c51131d21c1|search:658216f6e5505eeccaceafb95df0fef26a8b25b57d242ea6b8757ecf8283493a": {
       "status": "accepted",
       "fingerprint": "3bbded0a77ac4a857e7b556c07275749e1be545681068956ec6fe115864b88d9",
