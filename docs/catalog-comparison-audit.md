@@ -4340,6 +4340,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Go-Pod and remaining controller/REM teams; review Gorgos with TAGs
 and Hatail with Spec-Ops rather than forcing living Peripheral pairs.
 
+### Systematic checkpoint 142 — Go-Pod and Peacemaker Armbots
+
+Reviewed twelve exact variants and corresponding archive occurrences.
+Resolved all local attachment identifiers and modifiers, yielding one
+Go-Pod configuration and two Peacemaker configurations differing in AVA.
+Accepted a STR-based assault team comparison, distinguishing Go-Pod's
+S7 aerial Vehicle, Jet Propulsion, Tech-recovery and mandatory Go-Bot
+from Peacemaker's forward-deployed REM, Repeater, Remote Presence and
+optional Auxbot or Minelayer Auxbot choices. Preserve both Go-Pod weapon
+packages, all four Peacemaker choices and exact companion quantities.
+
+Report: `local/research/catalog-comparisons/systematic-142-final.json`.
+524 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,024/1,699 items reviewed, including 103/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: reconcile remaining unreviewed controller groups and transition
+into TAGs and vehicle pilots, including Gorgos and Seraphs.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
