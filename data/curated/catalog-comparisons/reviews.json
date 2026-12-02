@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-nwi-engineer-heavy-infantry",
+      "endpoints": [
+        "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487",
+        "search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526"
+      ]
+    },
+    {
       "facet": "unit-s2-msv1-heavy-infantry",
       "endpoints": [
         "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6",
@@ -6079,6 +6086,16 @@
     }
   },
   "itemReviews": {
+    "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8d7b56c53ef5e1ff82f3f68fd9501220537645f62ae2d00be3a5319e5b4cc0cd",
+      "reason": "Reconciled three Army occurrences, five selectable packages, NWI, Shock Immunity, Engineer, Chain of Command, Killer Hacker and MSV2 options, local modifiers and availability. Accepted comparison with Evaders."
+    },
+    "search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e2c8035fe5dd9f4a5ca5afb431537e4d08bdbacf532368721ff21566cdd02323",
+      "reason": "Reconciled two Army occurrences, six selectable packages, NWI, Shock Immunity, Climbing Plus, Albedo, Deactivator, Engineer and Specialist Operative options, local modifiers and availability. Accepted comparison with Hǎidào."
+    },
     "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9c0608aa9e5bf4822a3582698c776bf0d1628efc1f148c976bf1275902064e79",
@@ -11576,6 +11593,121 @@
     }
   },
   "pairReviews": {
+    "search:2c3f151f7a05ba7bd2432f7157ecbb8dd44426727af3ee60d22a6b87167a2487|search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526": {
+      "status": "accepted",
+      "fingerprint": "eb6cafc62371f52c487de6749fa4ff4e29f7ad816057f3bdbb20efd904142092",
+      "reason": "Reconciled five exact Army occurrences and eleven selectable packages, shared NWI and Engineer role, local modifiers, command, hacking and specialist options, Orders and availability.",
+      "description": "Hǎidào and Evaders are S2 heavy infantry with BS 13, WIP 13, ARM 3, BTS 3, MOV 10-10 cm, one VITA, No Wound Incapacitation, Immunity (Shock), Courage and Terrain (Zero-G). Hǎidào have CC 18 and PH 11; Evaders have CC 15 and PH 12, plus Climbing Plus, Albedo (-3) and Deactivator (ReRoll). Hǎidào offer Red Fury (24 points/1 SWC), Combi Rifle Chain of Command (24/0), Boarding Shotgun (+1B) Killer Hacker with Pitcher (22/0), MULTI Rifle Engineer with Deactivator and GizmoKit (25/0), or MULTI Sniper Rifle with MSV2 (29/1.5). All have Breaker Pistol and CC Weapon; Chain of Command, Killer Hacker and Engineer add D-Charges. Evaders offer AP Spitfire (31/1), Boarding Shotgun (+1SD) with AP Mine (23/0), or Feuerbach (32/1.5), each with Specialist Operative and Firewall (-3); their Engineers carry GizmoKit and either MULTI Rifle/Panzerfaust (29/0), Boarding Shotgun/AP Mine (24/0), or AP Spitfire with Firewall (-3) (35/1.5). All Evaders carry D-Charges, Pistol and CC Weapon. Hǎidào emphasize diverse command, hacking and visor support; Evaders emphasize climbing mobility, specialist firepower and engineering. All generate one Regular Order. Hǎidào are AVA 1 in Yu Jing and 3 in Invincible Army and White Company; Evaders are AVA 1 in Nomads and 3 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/6",
+            "/filters/extras/50",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/5",
+            "/filters/extras/39",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/7",
+            "/filters/extras/55",
+            "/filters/extras/67"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/48",
+            "/filters/extras/51",
+            "/filters/extras/70"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/45",
+            "/filters/extras/48",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profile, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/18",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/61",
+            "/skills/113",
+            "/equips/13",
+            "/equips/17",
+            "/equips/18",
+            "/equips/20",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/143"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6|search:d32af4aca553e6bd332f654f625f5f2257bc31d9e9fb7f84c66c2338c41f2d36": {
       "status": "accepted",
       "fingerprint": "412f29f3d99fef410289dba1dd2e16b4b71f2aec04f0d57ffe958b1a462dea47",

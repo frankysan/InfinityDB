@@ -5018,6 +5018,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 heavy infantry, including suitable specialist
 and assault cohorts after checking current coverage.
 
+### Systematic checkpoint 180 — Hǎidào and Evaders
+
+Reconciled five exact Army occurrences and eleven selectable packages.
+Accepted their S2 NWI specialist heavy infantry comparison, contrasting
+Hǎidào command, hacking and visor options with Evaders' climbing, Albedo,
+Deactivator and engineering packages. Preserved shared resilience,
+local modifiers, Orders and Army availability using hash-pinned evidence.
+
+Report: `local/research/catalog-comparisons/systematic-180-final.json`.
+570 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,101/1,699 items reviewed, including 180/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 heavy infantry and assault cohorts; consider
+Hortlak Janissaries, Bronzes and Knight of Justice where comparisons fit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
