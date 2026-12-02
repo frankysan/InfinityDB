@@ -4359,6 +4359,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: reconcile remaining unreviewed controller groups and transition
 into TAGs and vehicle pilots, including Gorgos and Seraphs.
 
+### Systematic checkpoint 143 — Gorgos Squad and Seraphs
+
+Reviewed both exact standard Army variants and all five TAG selections,
+resolving local modifiers and attachment identifiers. Accepted a comparison
+of heavy TAGs with optional Synchronized companions. Distinguish Gorgos's
+living active and inactive Symbiont Armor profiles, optional Chaksa A or B,
+and Seraph's STR-based TAG, mandatory Ancillary Crabbot and optional Auxbot.
+Verify Synchronized and Ancillary deployment and coherency separately against
+N5.3 file pages 106–107; do not treat inactive armor as a separate pilot.
+Preserve weapon packages, component costs, selection totals and AVA.
+
+Report: `local/research/catalog-comparisons/systematic-143-final.json`.
+525 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,026/1,699 items reviewed, including 105/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue TAGs with Ancillary REMs, alternative profiles and pilots,
+then other distinct multi-profile Units.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

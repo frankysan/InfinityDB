@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-tag-optional-synchronized-companion",
+      "endpoints": [
+        "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3",
+        "search:7c1acaa6ce1ee965001e6e6574a9202cd2208ff75af2d3d003dc1b85dbc39b0c"
+      ]
+    },
+    {
       "facet": "unit-structure-assault-peripheral-team",
       "endpoints": [
         "search:46832773a7d527b5630347c84f140e2f0823ad7652b9863cac665a3ba4bdb01d",
@@ -5764,6 +5771,16 @@
     }
   },
   "itemReviews": {
+    "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d53715567484b0c431163b6f5a6b99ab9a07203d0b7db117d9ea1b10886a27e4",
+      "reason": "Reviewed sole exact Tohaa variant, three selectable TAG packages, active and inactive Symbiont Armor profiles, optional living Chaksa A and B, exact component costs and modifiers. Accepted comparison with Seraphs."
+    },
+    "search:7c1acaa6ce1ee965001e6e6574a9202cd2208ff75af2d3d003dc1b85dbc39b0c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6226b93247b025ab33adc810e149349877c2251ef39e8d9553344ce37a647781",
+      "reason": "Reviewed sole exact Military Orders variant, both TAG selections, mandatory Ancillary Crabbot and optional Synchronized Auxbot, distinct deployment and operating distance, exact local modifiers and order quantities. Accepted comparison with Gorgos Squad."
+    },
     "search:1542f1b8c785ec2e816cf5b642376340794f6cd1dfd48c0fa6a390a70123e74e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "baf543f699ed1ae8831aba835d432d3d5f6da3fde35f118a81f2c36ec0b720ec",
@@ -10886,6 +10903,108 @@
     }
   },
   "pairReviews": {
+    "search:1ecaf75c248115ddb9af041fdc71320cfb06b538c8afb69dccdeb22ec342d6a3|search:7c1acaa6ce1ee965001e6e6574a9202cd2208ff75af2d3d003dc1b85dbc39b0c": {
+      "status": "accepted",
+      "fingerprint": "b1216e404fd301be7e82f233ab11883b43f5276f7188f7910245fd1398b8021c",
+      "reason": "Reviewed both exact standard Army variants, all five controller selections, inactive Symbiont Armor profile, Synchronized living and robotic companions, Ancillary deployment distinction and resolved local modifiers. Compared component costs separately from selection totals.",
+      "description": "Gorgos Squad and Seraphs are S7 TAGs with MOV 15-10 cm, ARM 7, PH 16, WIP 13, BS Attack (SR-1), ECM: Guided (-6), Tactical Awareness, one Regular and one Tactical Awareness Order, 1.5 SWC selections and optional Synchronized companions. Gorgos is a living TAG with BS 14, BTS 9, CC 19, four VITA, Transmutation (3), Immunity (POS), Dodge (+2.5 cm) and Dodge (PH=13). Its inactive Symbiont Armor profile is S2 with MOV 10-10 cm, ARM 1, BTS 0, BS 13, CC 17, PH 11 and Specialist Operative, retaining Tactical Awareness; it is an alternate profile, not a separately selectable pilot. All Gorgos selections have AP Heavy Machine Gun, Flammenspeer, Pulzar, Heavy Pistol and Viral CC Weapon (PS=4). The 63-point selection has no companion; the 70-point and 67-point selections include one Chaksa Peripheral A or B respectively. Both living S2 Chaksa profiles have MOV 15-10 cm, BS 11, CC 17, ARM 0, one VITA, Courage, Mimetism (-3), E/M Grenades, Pistol and AP CC Weapon; A adds Light Shotgun and B adds Pulzar. Seraph is a STR-based TAG with BS 15, BTS 6, CC 23, three STR, Remote Presence, Martial Arts L1, NCO, Religious Troop, Super-Jump (Jet Propulsion), Super-Jump (7.5 cm), Dodge (+5 cm), Dodge (PH=12) and Gizmokit (PH=13). The 72-point AP Spitfire and Pulzar selection includes one four-point Synchronized Auxbot_2 and one two-point Ancillary Crabbot; the 74-point MULTI Heavy Machine Gun and Pulzar (+1B) selection includes only the Crabbot. Both have EXP CC Weapon (PS=4). The S1 Auxbot has Heavy Flamethrower and PARA CC Weapon (-3); the unarmed S1 Crabbot has Specialist Operative, Mimetism (-3) and Dodge (+3). Both robotic companions have one STR, MOV 15-10 cm and the same Super-Jump modifiers as Seraph. The Crabbot is not deployed with its controller, unlike Synchronized attachments, and has no operating-distance limit. Gorgos offers living armor transformation and optional living escorts; Seraph offers robotic durability, jumping mobility and mandatory deployable specialist support. Standard availability is Tohaa (AVA 1) versus Military Orders (AVA 2).",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/peripheral/2",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/49",
+            "/filters/extras/50"
+          ],
+          "section": "Gorgos TAG and inactive Symbiont Armor profiles, all three selections and Chaksa attachments"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/peripheral/1",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/32",
+            "/filters/extras/39",
+            "/filters/extras/40",
+            "/filters/extras/43",
+            "/filters/extras/51",
+            "/filters/extras/52"
+          ],
+          "section": "Seraph TAG, mandatory Crabbot and optional Auxbot, local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/14",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/71",
+            "/skills/77",
+            "/skills/78",
+            "/skills/86",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/7",
+            "/weapons/14",
+            "/weapons/59",
+            "/weapons/65",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/172"
+          ],
+          "section": "Canonical skill, equipment and weapon identifiers"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106,
+            107
+          ],
+          "section": "Peripheral (Synchronized) and (Ancillary): activation, coherency, deployment and eligibility restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:46832773a7d527b5630347c84f140e2f0823ad7652b9863cac665a3ba4bdb01d|search:83d45fcfe08c0fae5d4a303defe811c8c22aa035bae508a58eaae7694b77edba": {
       "status": "accepted",
       "fingerprint": "2295dd1f93e132a0a4210f81bca78b6f03c0e24bb4969cc438f0b85fd66509a3",
