@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-devabot-team",
+      "endpoints": [
+        "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5",
+        "search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7"
+      ]
+    },
+    {
       "facet": "unit-synchronized-specialist-team",
       "endpoints": [
         "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b",
@@ -5652,6 +5659,16 @@
     }
   },
   "itemReviews": {
+    "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f1623365e859eaa90b6b3a72d2b895e21a905b124bf85cddf11ff442fb7a38f9",
+      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Scylla has Hacking Device or EVO Hacking Device with source-listed Trinity (SR-2) upgrade; two options include one Synchronized Charybdis, one is controller-only. Preserve source upgrade without inferring additional program availability and independently selectable Charybdis FTO. Compare Raptor."
+    },
+    "search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4c27991ff9ba4bacdcda17c6f8d272b7dff77d350dc26680fa7a856bda3e92b",
+      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences, local attachment and qualifier identities, and N5.3 p. 106. Raptor: two-VITA heavy infantry with NCO, 360º Visor, Terrain (Zero-G) and four controller loadouts, each including one Synchronized Devabot. Preserve O-12 AVA 2 versus Starmada AVA 4, and loadout-specific Forward Observer and Killer Hacker options. Compare Scylla."
+    },
     "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "255854a4b980e1e2c0bf17560082d1d6b71ced74aaf2730fb7b1d0232069585a",
@@ -10644,6 +10661,121 @@
     }
   },
   "pairReviews": {
+    "search:7e3f6b0889004be44eece6aedf276ba70d04e80f7a57538d522a3c54587d05d5|search:fcda211a8110151b80262a2f4dcdda53fd40b40e89585d0d6beff473b23a21a7": {
+      "status": "accepted",
+      "fingerprint": "3a760bd8d4452e06c0054f3b6125bc9be7a39929d2fd969665ec28f8e5e87d68",
+      "reason": "Reviewed all four exact indexed variants and archive occurrences, local attachment and qualifier identities, and N5.3 Synchronized rules. Compare infantry teams with Heavy Flamethrower Devabots while preserving different controller roles, mandatory versus optional attachment, and independent Charybdis FTO. Retain the source-listed Trinity (SR-2) upgrade on Scylla's EVO option without inferring additional program availability.",
+      "description": "Raptor and Scylla combine infantry with Synchronized Heavy Flamethrower Devabots. Raptor is a two-VITA heavy infantry controller with BS 14, ARM 3, NCO, 360º Visor and Terrain (Zero-G). All four 32–41-point packages include a 5-point Devabot with 360º Visor, Terrain (Zero-G) and Heavy Pistol; controller options include Heavy Shotgun/Panzerfaust, MULTI Rifle with Forward Observer or Killer Hacking Device, and Spitfire. Scylla is a one-VITA specialist Hacker with WIP 13, BTS 6, Immunity (Shock), ECM: Hacker (-3) and Terrain (Jungle). She offers a 25-point Hacking Device option without a Peripheral or 32-point Hacking Device/EVO options with a 7-point Charybdis carrying a Repeater and ECM: Hacker (-3). All three controller options list the Trinity (SR-2) upgrade, including EVO. A separate 12-point Charybdis FTO has Remote Presence, Repeater and Heavy Pistol rather than Peripheral (Synchronized). Raptor emphasizes durable direct combat and optional specialists; Scylla emphasizes hacking support and flexible REM selection. Raptor AVA is 2 in O-12 and 4 in Starmada; Scylla and Charybdis FTO each have AVA 1 in both listed armies.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/50",
+            "/filters/extras/59"
+          ],
+          "section": "Raptor controller and mandatory Devabot, Starmada AVA and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/49",
+            "/filters/extras/59"
+          ],
+          "section": "O-12 Raptor profile and attachment"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/29",
+            "/filters/extras/40",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/54"
+          ],
+          "section": "Scylla, Charybdis and independent FTO with exact upgrade qualifier"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/34",
+            "/filters/extras/43",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/56"
+          ],
+          "section": "Acontecimento Scylla and both REM profiles"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/58",
+            "/skills/66",
+            "/skills/71",
+            "/skills/77",
+            "/skills/113",
+            "/equips/1",
+            "/equips/3",
+            "/equips/11",
+            "/equips/17",
+            "/equips/19",
+            "/equips/31",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/56",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/82",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/147",
+            "/weapons/154"
+          ],
+          "section": "Skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized) coherency and shared activation"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:256346d15d9eccf84453e773d53ca07e4a7169fbf73de4fc71a44bde4ac21a0b|search:8ce9fc0b7e0021e4580eb8ecf1df0ad73bbda0453c2d322868523f5c46e69c0a": {
       "status": "accepted",
       "fingerprint": "c0ce06c55f32d6b31d5a5a5d2341475f31d579763b11a6b9782cad3723f59bcb",

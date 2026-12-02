@@ -4049,6 +4049,29 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Raptor, Scylla and other Synchronized infantry/Peripheral teams,
 subject to exact source evidence and current review coverage.
 
+### Systematic checkpoint 128 — Raptor and Scylla
+
+Reviewed four exact payload variants across four Army-local occurrences,
+inspecting every corresponding archive record and the Army-local
+Peripheral identities and qualifiers. Accepted one comparison supported
+by N5.3 file page 106.
+
+Raptor emphasizes heavy infantry combat with NCO and a mandatory
+Synchronized Devabot across all four loadouts. Scylla emphasizes hacking
+support with optional Charybdis and independently selectable Charybdis
+FTO. Preserve the different Terrain qualifiers, weapon and equipment
+packages, Raptor availability and the source-listed Trinity (SR-2)
+upgrade on Scylla's EVO option without inferring additional program
+availability.
+
+Report: `local/research/catalog-comparisons/systematic-128-final.json`.
+509 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,000/1,699 items reviewed, including 79/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining Synchronized infantry/Peripheral teams, prioritizing
+coherent functional comparisons and exact Army source coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
