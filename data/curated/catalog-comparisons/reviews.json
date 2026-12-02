@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-living-peripheral-assault-team",
+      "endpoints": [
+        "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757",
+        "search:2665a0a16f0f104d099fe82baa6f7d4dd37df4f0d79e6394358909abae65b0da"
+      ]
+    },
+    {
       "facet": "unit-k9-antipode-teams",
       "endpoints": [
         "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e",
@@ -5736,6 +5743,16 @@
     }
   },
   "itemReviews": {
+    "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "28476a91b63443f10f92427fa0f364b26b161e5d698b976bfe7b762d43182696",
+      "reason": "Reviewed sole exact Tohaa variant, active and inactive Symbiont Armor profiles, all three mandatory single or double SymbioBeast packages, distinct Surda and Mutan profiles and exact modifiers. Accepted comparison with Jayth Cutthroats."
+    },
+    "search:2665a0a16f0f104d099fe82baa6f7d4dd37df4f0d79e6394358909abae65b0da": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "815d9f4502a5b90d3399f3bb7bfa22bb74c83ec4315ca02b819df4c0d1eac6f2",
+      "reason": "Reviewed sole exact Shasvastii variant, four FTO selections and Pit Patrol with mandatory Taigha, exact local modifiers and controller and companion distinctions. Accepted comparison with Kerail Preceptors."
+    },
     "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ccedcee3524318ee94edc0d3c25578567184744080010a9488009c7f02d3dedf",
@@ -10828,6 +10845,104 @@
     }
   },
   "pairReviews": {
+    "search:13aea4d2782c441671768917c72c0f49410dd8d30d425dd3a357bc3ff6ad3757|search:2665a0a16f0f104d099fe82baa6f7d4dd37df4f0d79e6394358909abae65b0da": {
+      "status": "accepted",
+      "fingerprint": "5048fa0c28df5a2a5d203685dab49ad891f9ce26ea383622df265b753c0460bd",
+      "reason": "Reviewed both exact indexed variants and corresponding archive occurrences, resolved mandatory and optional living Synchronized attachments, quantities, active and inactive controller profiles, local modifiers and order quantities. Compare close-range infantry assault teams with different companion selection structures and defensive capabilities.",
+      "description": "Jayth Cutthroats and Kerail Preceptors are S2 Regular light infantry offering living Synchronized assault companions, but differ in protection, mobility and package structure. Shasvastii's Jayth (AVA 4) has BS 12, WIP 13, CC 23, BTS 6, Martial Arts L3, Mimetism (-6), Multispectral Visor L1, Berserk, Dodge (+5 cm), Combat Instinct, Stealth, Courage, Immunity (Shock) and Shasvastii. Its four 21–34-point FTO choices include Chain Rifle (+1B), SMG, Red Fury and Specialist Operative alternatives; the 30-point Pit Patrol instead adds Discover (ReRoll) and a six-point S1 Taigha with Berserk, Courage, Stealth, No Cover, Dodge (+3) and Dodge (+5 cm), Chain-colt and Viral CC Weapon (PS=7). Tohaa's Kerail (AVA 2) has BS 11, WIP 13, CC 21, ARM 1, BTS 3, two VITA, CC Attack (-6), Transmutation (1) and Super-Jump (7.5 cm); its inactive Symbiont Armor profile has ARM 0, BTS 0, PH 10 instead of 11, MOV 10-10 instead of 15-10 cm and CC Attack (-3), retaining Super-Jump (7.5 cm). All Kerail packages carry SMG, Smoke Grenades, Kobra Pistol and CC Weapon and include either one Surda (25 points), two Surdas (33 points) or one Mutan (30 points). Both S3 SymbioBeasts have Courage, Dogged, Super-Jump (7.5 cm), Dodge (+3) and Dodge (+5 cm), and Pulzar. The eight-point Surda adds CC Attack (-3), CC 22 and Viral CC Weapon (PS=5); the thirteen-point Mutan has BS 11, Contender and AP CC Weapon (PS=6). Each selected package generates one Regular Order, and neither team's companions are independently selectable. Jayth emphasizes visor-assisted, concealed assault and flexible solo or Pit Patrol choices; Kerail emphasizes smoke, shared jumping mobility and mandatory single or dual beast support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/42",
+            "/filters/extras/5",
+            "/filters/extras/36",
+            "/filters/peripheral/3",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/10",
+            "/filters/extras/38"
+          ],
+          "section": "Jayth FTO and Pit Patrol options, included Taigha profile and exact local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/15",
+            "/filters/extras/19",
+            "/filters/extras/0",
+            "/filters/peripheral/6",
+            "/filters/peripheral/5",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/50",
+            "/filters/extras/42",
+            "/filters/extras/43"
+          ],
+          "section": "Kerail active and inactive profiles, mandatory one or two Surdas or one Mutan, and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/72",
+            "/skills/2",
+            "/skills/8",
+            "/skills/5",
+            "/skills/14",
+            "/skills/92",
+            "/skills/59",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/53",
+            "/skills/77",
+            "/skills/94",
+            "/skills/74",
+            "/skills/78",
+            "/skills/37",
+            "/skills/41",
+            "/equips/12",
+            "/weapons/37",
+            "/weapons/59",
+            "/weapons/60",
+            "/weapons/51",
+            "/weapons/78",
+            "/weapons/47",
+            "/weapons/159",
+            "/weapons/143",
+            "/weapons/10",
+            "/weapons/38",
+            "/weapons/172",
+            "/weapons/152",
+            "/weapons/91",
+            "/weapons/36",
+            "/weapons/142",
+            "/weapons/42",
+            "/weapons/6"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:28773e0394e3de3eae9b716ed9fcf3e4515bc7416109c2381e3cc8512143829e|search:53505536e70dcc73374b54287881336ed77c36aa6cc6427922959059c1524d3f": {
       "status": "accepted",
       "fingerprint": "ac8c147ea33e4feafbed7446136a436d3b641a5f40b50430dbaf001972f5282d",

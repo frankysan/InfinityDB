@@ -4278,6 +4278,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Jayth Cutthroats and Kerail Preceptors, followed by remaining
 living Peripheral and other controller teams.
 
+### Systematic checkpoint 139 — Jayth Cutthroats and Kerail Preceptors
+
+Reviewed both exact variants and corresponding archive occurrences,
+including living Synchronized attachment quantities, local modifiers and
+N5.3 Peripheral rules (file page 106). Accepted one assault-team
+comparison. Distinguish Jayth's four controller-only FTO options and
+Pit Patrol with Taigha from Kerail's mandatory one or two Surdas or one
+Mutan. Preserve Kerail's active and inactive Symbiont Armor differences,
+shared Super-Jump modifier, smoke and distinct beast weapon choices,
+and Jayth's visor, Mimetism, Berserk and Discover modifier.
+
+Report: `local/research/catalog-comparisons/systematic-139-final.json`.
+521 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,020/1,699 items reviewed, including 99/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Carmen Johns and other remaining living Peripheral teams, then
+remaining controller/REM teams and vehicle pilots.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
