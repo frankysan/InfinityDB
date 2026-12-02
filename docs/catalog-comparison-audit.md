@@ -3634,6 +3634,40 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: S3 Sensor/Forward Observer REM family.
 
+### Systematic checkpoint 112 — S3 Sensor/Forward Observer REMs
+
+Reviewed Pathfinder, Weibing, Rafiq, Stempler, M-Drone, Daleth, Oko
+and Atom across 46 Army-local occurrences and 23 exact payload variants.
+Accepted seven pairs with Pathfinder as the reference.
+
+All eight ordinary REMs share matching profile statistics, Forward Observer,
+Repeater, Deactivator, Courage and Remote Presence. Pathfinder and Weibing
+offer 14-point Combi Rifle and 17-point Tactical Awareness options.
+Stempler, Daleth and Oko add Climbing Plus; M-Drone adds Terrain (Total).
+Their corresponding options cost one point more. Preserve Stempler's
+Super-Jump FTO and Thunderbolt (+1B)/BS=12/Tactical Awareness option,
+and Shasvastii's Nanoscreen/No Cover Tactical Awareness M-Drone FTO.
+Rafiq has profile-level Sensor but loadout-level Triangulated Fire, with
+Rifle/Light Shotgun and Red Fury FTO options. Atom has profile-level
+Triangulated Fire but loadout-level Sensor, with an alternate Combi Rifle
+(PS=6)/Flash Pulse (+1B) option. Ordinary Weibing, Rafiq and M-Drone
+explicitly list No Cube. Preserve Army-local AVA 1–3, exact costs,
+SWC and contextual Fireteam eligibility.
+
+All eight have reinforcement variants: Code Capital Pathfinder uses
+MULTI Rifle; Daebak Weibing restricts Sensor to one option; Melek Rafiq
+omits FTO and No Cube annotations; Vipera Stempler and Ank Program
+Daleth have distinct loadout-scoped skills; Exrah M-Drone retains all
+three options without FTO or No Cube; Teams Gladius Oko lacks Sensor,
+Triangulated Fire and Deactivator; Hayabusa Atom retains both options.
+
+Report: `local/research/catalog-comparisons/systematic-112-final.json`.
+478 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+959/1,699 items reviewed, including 38/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: specialist hacking and support REM families.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

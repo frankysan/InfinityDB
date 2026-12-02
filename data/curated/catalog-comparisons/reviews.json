@@ -2,6 +2,55 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:7275fced08995d3c4473153e9b12e0251ed203171bcf469e6e56afe530d1beda",
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:098671d849ff0f6bc743d12746f567d0a6c533856ffc5cd57bc67961590408c6",
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c",
+        "search:ff7483cad9aaa01e7beca04eeb5d8a6a50bef488d76b69a0dabd9fc3471ee08d"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c",
+        "search:d93d5a4cf4282866b2270ba9ff3e8feab23afa548c481cddd3c794b40a670985"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c",
+        "search:ba8ce6bba2f11860bd4c5a3c9c638770ad264492a93408e3969b6b5f448ec377"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c",
+        "search:c019215ab43e6d40888a8fbf4bdc2b0f95d3eb1a94ac4257fe0ef43881af94e2"
+      ]
+    },
+    {
+      "facet": "unit-sensor-observer-remote",
+      "endpoints": [
+        "search:7144a8929297980daaf8207a8550cde092047b8adf2e0613712cef713aef16e6",
+        "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c"
+      ]
+    },
+    {
       "facet": "unit-total-reaction-remote",
       "endpoints": [
         "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1",
@@ -5393,6 +5442,46 @@
     }
   },
   "itemReviews": {
+    "search:098671d849ff0f6bc743d12746f567d0a6c533856ffc5cd57bc67961590408c6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c4c943320fdcea085327f5be9b74b8835129bf28d5692226cedfbf4f1e036414",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Rafiq: three variants, six occurrences. Ordinary No Cube, AVA 1 or 2, 13-point Rifle/Light Shotgun with Triangulated Fire and 19-point Red Fury FTO without it; Melek reinforcement Red Fury lacks FTO label. Compare Pathfinder."
+    },
+    "search:7144a8929297980daaf8207a8550cde092047b8adf2e0613712cef713aef16e6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "66d24c4ecfaf04eb7bf77c1dc4e2203022318818e890b2add5199c619316e34c",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Atom: three variants, four occurrences. Sensor only on 15-point Combi Rifle; 17-point Combi Rifle (PS=6)/Flash Pulse (+1B) without Sensor; neither has Tactical Awareness. AVA 1 or 2; Hayabusa retains both options. Compare Pathfinder."
+    },
+    "search:7275fced08995d3c4473153e9b12e0251ed203171bcf469e6e56afe530d1beda": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b5c7e55e0482fe960f777a3e79a7fb68088d5823d125799e6b62742827d133ed",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Weibing: two variants, five occurrences. Ordinary loadouts match Pathfinder; explicit No Cube and AVA 2. Daebak reinforcement has loadout-specific Sensor and 16-point Combi Rifle (SR-1)/Flash Pulse (+1B) alternative. Compare Pathfinder."
+    },
+    "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "69bfe828781bb234e3a6e04e16adcba707d435bfd19fdca6e253150359de2eef",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Pathfinder: four variants, eleven occurrences. Ordinary 14-point Combi Rifle and 17-point Tactical Awareness, AVA 1–3; Code Capital reinforcement 17-point MULTI Rifle. Reference peer for seven S3 Sensor/Forward Observer REMs."
+    },
+    "search:ba8ce6bba2f11860bd4c5a3c9c638770ad264492a93408e3969b6b5f448ec377": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "caa388e7f8b6be4770a79a6940bbc855b9a7efa1d89e8036b4f0f88f35f66942",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Daleth: two variants, four occurrences. Climbing Plus, 15-point Combi Rifle and 18-point Tactical Awareness, AVA 2. Ank Program reinforcement 15-point Sensor/Triangulated Fire or 17-point BS Attack (+1B). Compare Pathfinder."
+    },
+    "search:c019215ab43e6d40888a8fbf4bdc2b0f95d3eb1a94ac4257fe0ef43881af94e2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "46e689b47b8501ec77dbec398b96b80397dcf22d0d71a83d84f049fc58b24096",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Oko: two variants, four occurrences. Climbing Plus, 15-point Combi Rifle and 18-point Tactical Awareness, AVA 2. Teams Gladius reinforcement lacks Sensor, Triangulated Fire and Deactivator; adds Adhesive Launcher Rifle and AP Mine. Compare Pathfinder."
+    },
+    "search:d93d5a4cf4282866b2270ba9ff3e8feab23afa548c481cddd3c794b40a670985": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3b25be8ffc8360f3fb6c72a0625a49b91ae40c8dee9d2da5875392254f3c6d83",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. M-Drone: four variants, six occurrences. Terrain (Total), ordinary No Cube, 15-point Combi Rifle and 18-point Tactical Awareness; Shasvastii adds 23-point Nanoscreen/No Cover Tactical Awareness FTO. AVA 1 or 2. Exrah reinforcement retains all three options without FTO or No Cube. Compare Pathfinder."
+    },
+    "search:ff7483cad9aaa01e7beca04eeb5d8a6a50bef488d76b69a0dabd9fc3471ee08d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7a428bda5ca5deaec506d6600548a28b76aad0fba310ca803f335edfa20e7fe7",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Stempler: three variants, six occurrences. Climbing Plus, 15-point Combi Rifle, 18-point Tactical Awareness, 17-point Super-Jump FTO and 22-point Thunderbolt (+1B) with BS=12/Tactical Awareness. AVA 1 or 2. Vipera reinforcement has distinct loadout-scoped Sensor/Triangulated Fire and BS Attack (+1B) options. Compare Pathfinder."
+    },
     "search:13b4d2f8c2920ed508d7a57483e9addbfdcfaf792da0dae6ef060688fccba2db": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c0ec8a4d4d02cd78153dc8dcacac1a30625860969729bd9e5a2348c453a0ced4",
@@ -10150,6 +10239,732 @@
     }
   },
   "pairReviews": {
+    "search:7275fced08995d3c4473153e9b12e0251ed203171bcf469e6e56afe530d1beda|search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c": {
+      "status": "accepted",
+      "fingerprint": "23ca036ccf87d47641a26477e09627fc7c0549b0a529a0c66f3000ba45793bb4",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Both ordinary REMs have Sensor and Triangulated Fire, a 14-point Combi Rifle option and a 17-point Tactical Awareness option, both 0 SWC. Weibing explicitly lists No Cube and has AVA 2. Daebak reinforcement Weibing instead places Sensor on its 14-point option; its 16-point Combi Rifle (SR-1)/Flash Pulse (+1B) option lacks Sensor. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/chars/6"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/16"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:098671d849ff0f6bc743d12746f567d0a6c533856ffc5cd57bc67961590408c6|search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c": {
+      "status": "accepted",
+      "fingerprint": "d4eb87aefa02aac1ce4653d575712956f8ab2118ad68b5c874904d6280e17351",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Rafiq shares profile-level Sensor but has Triangulated Fire only on its 13-point Rifle/Light Shotgun option; its 19-point Red Fury FTO costs 0.5 SWC and lacks Triangulated Fire. Pathfinder has 14-point Combi Rifle and 17-point Tactical Awareness options, both 0 SWC. Rafiq explicitly lists No Cube in ordinary Armies, with AVA 1 or 2. Melek reinforcement Rafiq has matching costs but no FTO label on Red Fury and no explicit No Cube. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/chars/5"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/chars/5"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/weapons/97",
+            "/weapons/143",
+            "/weapons/144"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c|search:ff7483cad9aaa01e7beca04eeb5d8a6a50bef488d76b69a0dabd9fc3471ee08d": {
+      "status": "accepted",
+      "fingerprint": "b2a7efbcb564d925abc46cb49d6744405a51dbc49d33285ac965a2ffb9c85b61",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Stempler adds Climbing Plus to the shared ordinary Sensor and Triangulated Fire profile; its corresponding Combi Rifle and Tactical Awareness options cost 15 and 18 points, one more than Pathfinder. Stempler also offers a 17-point Super-Jump FTO and a 22-point Thunderbolt (+1B) option with BS=12 and Tactical Awareness, all 0 SWC. AVA is 1 or 2. Vipera reinforcement Stempler has distinct 12-, 15- and 18-point options, with Sensor and Triangulated Fire restricted to the 15-point option and BS Attack (+1B)/Shock Mine on the 18-point option. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/6"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/2"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/skills/37",
+            "/skills/38",
+            "/skills/63",
+            "/skills/108",
+            "/weapons/149",
+            "/weapons/167"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c|search:d93d5a4cf4282866b2270ba9ff3e8feab23afa548c481cddd3c794b40a670985": {
+      "status": "accepted",
+      "fingerprint": "435a2388b3e1aa5a5fe15995782e0295c3883f23c78925bdd84e9f2f9e6852a1",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Ordinary M-Drone adds Terrain (Total) and explicit No Cube to the shared Sensor and Triangulated Fire profile. The corresponding Combi Rifle and Tactical Awareness options cost 15 and 18 points, one more than Pathfinder; Shasvastii adds a 23-point Tactical Awareness FTO with Nanoscreen and No Cover. All cost 0 SWC. AVA is 1 in Morat, otherwise 2. Exrah reinforcement M-Drone retains all three options without the FTO or No Cube annotations. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/chars/4"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/54",
+            "/filters/chars/5"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/52",
+            "/filters/chars/4"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/15"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/skills/23",
+            "/skills/94",
+            "/equips/9"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c|search:ba8ce6bba2f11860bd4c5a3c9c638770ad264492a93408e3969b6b5f448ec377": {
+      "status": "accepted",
+      "fingerprint": "5e0d4db57c926edcd7fd14524e44ac6036097bec4615883e9fffc2d5d1a3a921",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Daleth adds Climbing Plus to the shared ordinary Sensor and Triangulated Fire profile; its corresponding Combi Rifle and Tactical Awareness options cost 15 and 18 points, one more than Pathfinder, both 0 SWC. Daleth has AVA 2. Ank Program reinforcement Daleth instead has Sensor and Triangulated Fire on its 15-point option and BS Attack (+1B) on its 17-point option. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/2"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/skills/38",
+            "/skills/63"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c|search:c019215ab43e6d40888a8fbf4bdc2b0f95d3eb1a94ac4257fe0ef43881af94e2": {
+      "status": "accepted",
+      "fingerprint": "b3276ba5e829e26809a319a177989174c804faec00ef92984e9297ace785f8e9",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Oko adds Climbing Plus to the shared ordinary Sensor and Triangulated Fire profile; its corresponding Combi Rifle and Tactical Awareness options cost 15 and 18 points, one more than Pathfinder, both 0 SWC. Oko has AVA 2. Teams Gladius reinforcement Oko lacks Sensor, Triangulated Fire and Deactivator; its 18-point option adds Adhesive Launcher Rifle and AP Mine. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/skills/38",
+            "/weapons/0",
+            "/weapons/10"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:7144a8929297980daaf8207a8550cde092047b8adf2e0613712cef713aef16e6|search:783b1ee885bb561d5ef4091505f735a6970433c9d751f43b03a154ff8820901c": {
+      "status": "accepted",
+      "fingerprint": "1296711fea1096115e58764cf381d2e72604d13ed859d62763354bd08a405943",
+      "reason": "Reviewed all exact indexed variants and verified source identity and Army qualifier mappings; distinguish profile and loadout skills, Army-specific availability and reinforcement scope.",
+      "description": "Both ordinary REMs have matching profile statistics, Forward Observer, Repeater, Deactivator, Courage and Remote Presence. Both share Triangulated Fire, but Atom has Sensor only on its 15-point Combi Rifle option, versus Pathfinder's 14-point baseline and 17-point Tactical Awareness options. Atom's 17-point Combi Rifle (PS=6)/Flash Pulse (+1B) option lacks Sensor; neither option has Tactical Awareness. Both Atom options cost 0 SWC. AVA is 1 or 2; Hayabusa reinforcement Atom retains both options. Pathfinder has Army-dependent AVA 1–3; its Code Capital reinforcement variant has a 17-point MULTI Rifle instead of the ordinary options. Fireteam eligibility remains contextual.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/41"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/36"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/10"
+          ],
+          "section": "Army-local Sensor and Forward Observer REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/67",
+            "/skills/71",
+            "/skills/76",
+            "/equips/1",
+            "/equips/28",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:8b9ec583c739ad64ab1d7808c6d727f26d1e4a654213d8a5f9cc787ea88993b1|search:e147c203e09cea81f8f37daf494e67000d19b560eacd68ba2eeb5aa629982764": {
       "status": "accepted",
       "fingerprint": "fb31db7f895894025b7a3f2ec50bd55947bfdecdcb6a867f5757cb4199512711",
