@@ -5067,6 +5067,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue specialized S2 heavy infantry, including Bronzes and Hortlak
 Janissaries where meaningful comparisons fit.
 
+### Systematic checkpoint 183 — Bronzes, Karakuri, Hortlaks and Mukhtars
+
+Reconciled eight exact Army and Reinforcement occurrences and eighteen
+selectable packages. Accepted Bronzes versus Karakuri for Enhanced Immunity
+and durable specialist roles, and Hortlak Janissaries versus Mukhtars for
+NWI and Mimetism across heavy and medium infantry in Ramah. Preserved
+VITA/STR differences, deployment, command, recovery and local modifiers,
+including Reinforcement Bronzes' Red Fury and Tactical Order differences.
+
+Report: `local/research/catalog-comparisons/systematic-183-final.json`.
+575 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,110/1,699 items reviewed, including 189/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 infantry, including Hulang and Shikami
+where meaningful comparisons fit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

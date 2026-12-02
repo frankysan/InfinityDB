@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-enhanced-immunity-specialist-heavy-infantry",
+      "endpoints": [
+        "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a",
+        "search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157"
+      ]
+    },
+    {
+      "facet": "unit-s2-nwi-mimetism-ramah-infantry",
+      "endpoints": [
+        "search:bfb08282a54fa81f754802eecf2ffc0ced9285ae059cce82358a9ea996e1c962",
+        "search:f9c23eeadd38d1d17457fccb859fd66fbccdf95e34c1d328ed08f5bea048bc2f"
+      ]
+    },
+    {
       "facet": "unit-s2-religious-knight-specialist-command",
       "endpoints": [
         "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac",
@@ -6107,6 +6121,26 @@
     }
   },
   "itemReviews": {
+    "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1abaa84548067ca47de0374cdb362c986a8d4ec5db0be71a9bd5a512aca721ab",
+      "reason": "Reconciled Starmada and Teams Gladius Reinforcement variants, four packages each, Enhanced Immunity, climbing, visor, specialist options, local weapon modifiers and Tactical Order differences. Accepted comparison with Karakuri."
+    },
+    "search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a9da8fd0816a4267f0a762a917f803ce2ae7012224d92927e26532b9a5c933e8",
+      "reason": "Reconciled three Army occurrences, four packages, Enhanced Immunity, three STR, Remote Presence, GizmoKit modifier, universal Forward Observer and weapon options. Accepted comparison with Bronzes."
+    },
+    "search:bfb08282a54fa81f754802eecf2ffc0ced9285ae059cce82358a9ea996e1c962": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "921a9c0b3f94e50859fd68db8ec0ceb43306dbf659f8cbbd79de91cf131f3776",
+      "reason": "Reconciled two Army occurrences and five packages, NWI, Shock Immunity, Mimetism, forward deployment, Doctor, Forward Observer, Hacker and MSV2 options. Accepted cross-troop-type comparison with Hortlak Janissaries."
+    },
+    "search:f9c23eeadd38d1d17457fccb859fd66fbccdf95e34c1d328ed08f5bea048bc2f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b60142a2650aa117036d2b86499ef16be31748f08628814ddcbcdc899502da43",
+      "reason": "Reconciled Ramah occurrence and five packages, NWI, Shock Immunity, Mimetism, MSV1, BS Attack modifier, Combat Instinct, command and weapon options. Accepted comparison with Mukhtars."
+    },
     "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "762b697e14d2e84912f114daf352a27ecaccc123d070bb0f0f9f8171b0e5e606",
@@ -11639,6 +11673,200 @@
     }
   },
   "pairReviews": {
+    "search:753501898fd7146ad7f65875118dbeece40e1963e48bafcbe73e215a7bcb0a1a|search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157": {
+      "status": "accepted",
+      "fingerprint": "9aeb3b32f93d9b2642574da480ce3832ad01d8b8263950d0aeeb0e829d632205",
+      "reason": "Reconciled five Army and Reinforcement occurrences, eight loadout packages and variant modifiers. Shared Enhanced Immunity and specialist-capable heavy infantry role, with different VITA/STR, mobility, weapon and recovery packages.",
+      "description": "Bronzes and Karakuri are S2 heavy infantry with BS 13, WIP 13, BTS 6, Courage and Immunity (Enhanced). Bronzes have ARM 4, two VITA, CC 20, PH 13, Martial Arts L1, Dodge (+2.5 cm), Terrain (Zero-G), Climbing Plus and 360° Visor. Starmada Bronzes have MOV 15-5 cm and AVA 3; Teams Gladius Reinforcement Bronzes have MOV 10-10 cm, AVA 2 and Tactical Awareness. Bronzes offer Red Fury (47 points/1 SWC, PS=6 in Starmada or SR-1 in Reinforcements), HMG (48/1.5), Heavy Shotgun/Akrylat-Kanone Paramedic with MediKit (41/0), or MULTI Rifle/Heavy Riotstopper Specialist Operative (43/0). All carry Pistol, E/M CC Weapon (PS=7) and PARA CC Weapon (-6). Karakuri have ARM 3, three STR, CC 10, PH 10, MOV 10-10 cm, GizmoKit (PH=12), Forward Observer and Remote Presence. They offer Heavy Shotgun (31/0), MULTI Rifle (35/0), Mk12 (38/0) or E/Mitter (31/0), all with Chain Rifle, Panzerfaust, Flash Pulse, Pistol and CC Weapon. Bronzes emphasize climbing, close combat and heavier fire support or selected specialist roles; Karakuri provide lower-cost, repairable three-STR specialist platforms with no SWC cost. All generate one Regular Order, with Reinforcement Bronzes also generating one Tactical Order. Karakuri are AVA 2 in JSA and Ikari and AVA 3 in Oban.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/15",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/30",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/26",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/21",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/27",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/67",
+            "/skills/71",
+            "/skills/86",
+            "/equips/7",
+            "/equips/11",
+            "/weapons/1",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/57",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/79",
+            "/weapons/82",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/143"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:bfb08282a54fa81f754802eecf2ffc0ced9285ae059cce82358a9ea996e1c962|search:f9c23eeadd38d1d17457fccb859fd66fbccdf95e34c1d328ed08f5bea048bc2f": {
+      "status": "accepted",
+      "fingerprint": "9234253b5100eeaf3193119b349b1d2fbbf5e5a75bd531976c80fbb7db5109a2",
+      "reason": "Reconciled three Army occurrences and ten loadout packages. Shared NWI, Shock Immunity, Mimetism and Ramah combat/support role across heavy and medium infantry, with distinct visor, command, deployment and specialist packages.",
+      "description": "Hortlak Janissaries and Mukhtars are S2 infantry with BS 13, WIP 14, one VITA, No Wound Incapacitation, Immunity (Shock) and Mimetism (-3). Hortlaks are heavy infantry with CC 15, PH 12, ARM 3, BTS 3, MOV 10-10 cm, MSV1, BS Attack (SR-1), Stealth, Religious Troop and Combat Instinct. Mukhtars are medium infantry with CC 16, PH 11, ARM 2, BTS 6, MOV 15-5 cm, Courage and Forward Deployment (+10 cm). Hortlaks offer AP Submachine Gun/E/Mitter with Pulzar (+1B) (27 points/0 SWC), K1 Marksman Rifle (31/0.5), AP Sniper Rifle (31/0.5), AP Submachine Gun/Blitzen Chain of Command (29/0), or AP Submachine Gun/E/Mitter/Disco Baller with Deactivator (28/0). All carry Pulzar, Viral Pistol and CC Weapon. Mukhtars offer Viral Rifle with Nanopulser (+1B) (25/0), Boarding Shotgun/Nanopulser (+1B) Doctor (+3) with MediKit (26/0), Rifle/Light Shotgun Forward Observer with Flash Pulse and D-Charges (25/0), Rifle/Light Shotgun Hacker with Hacking Device and D-Charges (29/0.5), or Red Fury/Nanopulser (+1B) with MSV2 (34/1). All carry Pistol and CC Weapon. Hortlaks emphasize universal visor and shooting modifiers, command continuity and specialized anti-armour weapon options; Mukhtars emphasize faster forward deployment, higher BTS, medical, hacking and objective utility. Both generate one Regular Order. Hortlaks are AVA 2 in Ramah Taskforce; Mukhtars are AVA 4 in Ramah and 2 in Haqqislam.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/32",
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/20",
+            "/skills/24",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/92",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/12",
+            "/equips/13",
+            "/equips/28",
+            "/weapons/13",
+            "/weapons/15",
+            "/weapons/28",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/88",
+            "/weapons/97",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/144",
+            "/weapons/176",
+            "/weapons/177"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac|search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118": {
       "status": "accepted",
       "fingerprint": "d96fd2aa47fd4ae7f4069667f29365f8f7a4c07f00265de79a06b6ce04572590",
