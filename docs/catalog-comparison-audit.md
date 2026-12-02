@@ -4946,6 +4946,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: conventional S2 heavy infantry, including Janissaries and Suryats.
 
+### Systematic checkpoint 176 — Janissaries, Suryats and Shàng Jí
+
+Reconciled eight Army occurrences across seven exact variants and twenty
+selectable packages. Accepted Janissaries versus Suryats for religious heavy
+infantry fire support and Suryats versus Shàng Jí for assault and Tactical
+Awareness. Preserved AP immunity, attack modifiers, mobility, medical and
+other specialist choices, Firewall and visor packages, Orders and availability.
+
+Report: `local/research/catalog-comparisons/systematic-176-final.json`.
+564 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,091/1,699 items reviewed, including 170/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: conventional S2 heavy infantry and specialized high-BS alternatives.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

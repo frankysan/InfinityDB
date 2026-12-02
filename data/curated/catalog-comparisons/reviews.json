@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-tactical-awareness-heavy-infantry-assault",
+      "endpoints": [
+        "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164",
+        "search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c"
+      ]
+    },
+    {
+      "facet": "unit-s2-religious-heavy-infantry-fire-support",
+      "endpoints": [
+        "search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c",
+        "search:91e2d533c1c6fbd913abcd86c3c83a5f3b0acb39f9f8150ba6495bbe11d073e1"
+      ]
+    },
+    {
       "facet": "unit-s2-conventional-heavy-infantry-fire-support",
       "endpoints": [
         "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643",
@@ -6030,6 +6044,21 @@
     }
   },
   "itemReviews": {
+    "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bf905aa509097316894c7e98bf80176cfa95e511a83798d3ce45f4707374243d",
+      "reason": "Reconciled all three exact variants and occurrences, six selectable packages, shared Tactical Awareness, specialist and Lieutenant alternatives, modifiers, Orders and availability. Accepted comparison with Suryats."
+    },
+    "search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e9d69101dd7ac3f96ba2760978bf56cdfbd9da2f98e6c67844004952ba07329",
+      "reason": "Reconciled both exact variants and occurrences, six selectable packages, AP immunity, Warhorse, visor and Firewall options, Tactical Awareness and Lieutenant Orders. Accepted comparisons with Shàng Jí and Janissaries."
+    },
+    "search:91e2d533c1c6fbd913abcd86c3c83a5f3b0acb39f9f8150ba6495bbe11d073e1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "683dfadddcd82bae1e202766ba8c52cc7d6a271070065ad0457da56f58268f1b",
+      "reason": "Reconciled both exact variants and three occurrences, eight selectable packages, BS Attack modifier, Doctor (2W), Firewall, Lieutenant options, Orders and availability. Accepted comparison with Suryats."
+    },
     "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "bba8f8310adc3e090295617ec8ae47cd772a6dda1bb422ca8af1a03375810310",
@@ -11472,6 +11501,248 @@
     }
   },
   "pairReviews": {
+    "search:45f8c24f94abc8055bf60f9e24c8979953479272293b286fbed9e68558c99164|search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c": {
+      "status": "accepted",
+      "fingerprint": "d8c49241c5d2193cd3f86c7df34f8c18c6a60a7168c9fc89f40923b0d83c65c4",
+      "reason": "Reconciled five exact Army occurrences and twelve selectable packages, local modifiers, distinct Order generation and defensive, mobility and specialist alternatives.",
+      "description": "Shàng Jí and Suryats share S2 heavy infantry profiles with BS 13, ARM 4, BTS 6 and two VITA. Shàng Jí have CC 19, PH 14, WIP 13, MOV 15-5 cm, BS Attack (Shock), Dodge (+5), Number 2, Terrain (Total), Tactical Awareness and Jump (7.5). All six packages carry Boarding Pistol and AP CC Weapon (PS=6): MULTI Rifle with TinBot: Firewall (-6) (37 points/0 SWC), MULTI Rifle Hacker with Hacking Device, Flash Pulse and D-Charges (40/0.5), MULTI Rifle Forward Observer with Flash Pulse (36/0), AP HMG with Firewall (-6) (45/1.5), Heavy Rocket Launcher with Light Shotgun (34/1.5), and AP HMG Lieutenant with Firewall (-6) (45/1). Suryats have BS 13, CC 17, PH 13, WIP 13, MOV 10-10 cm, Religious Troop, Warhorse, Immunity (AP) and Terrain (Jungle). Their six packages carry MULTI Pistol and CC Weapon (PS=7): Vulkan Shotgun (34 points/0 SWC), MULTI Rifle with Light Flamethrower (36/0), Heavy Rocket Launcher with MULTI Pistol (+1B), Multispectral Visor L1 and TinBot: Firewall (-3) (36/1.5), Tactical Awareness HMG (43/1.5) and its Firewall alternative (44/1.5), and HMG Lieutenant (+1 Order) with Firewall (45/1.5). Shàng Jí emphasize movement, Fireteam continuity, specialist flexibility and a Tactical Order on every loadout; Suryats emphasize AP immunity, morale skills and a visor-equipped rocket launcher, with Tactical Orders only on two HMG options. Both generate a Regular Order; their Lieutenant options add one and two Lieutenant Orders respectively. Shàng Jí are AVA 2 in Yu Jing and 5 in White Banner and Invincible Army; Suryats are AVA 3 in Onyx and 5 in Morat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "White Banner Shàng Jí profile, loadouts and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/1",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/50",
+            "/filters/extras/55",
+            "/filters/extras/59"
+          ],
+          "section": "Yu Jing Shàng Jí occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/18",
+            "/filters/extras/44",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Invincible Army Shàng Jí occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/20",
+            "/filters/extras/30",
+            "/filters/extras/42"
+          ],
+          "section": "Onyx Suryat profile, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/21",
+            "/filters/extras/33",
+            "/filters/extras/43"
+          ],
+          "section": "Morat Suryat occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/skills/93",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/12",
+            "/equips/18",
+            "/weapons/6",
+            "/weapons/7",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/182"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
+    "search:470ff9ce2a753949328287ea87345d07285e5a2206ab8c9e7a8e1cfef75b9e2c|search:91e2d533c1c6fbd913abcd86c3c83a5f3b0acb39f9f8150ba6495bbe11d073e1": {
+      "status": "accepted",
+      "fingerprint": "63bb9c6e3e504925c12d48dc2daec73841fd2d1c8506b01c05d3b6cbf92553dc",
+      "reason": "Reconciled five exact Army occurrences and fourteen selectable packages, common Religious Troop and armor, offensive modifiers, medical support, command and Tactical Awareness alternatives.",
+      "description": "Suryats and Janissaries are S2 heavy infantry with ARM 4, BTS 6, two VITA, MOV 10-10 cm and Religious Troop. Suryats have BS 13, CC 17, PH 13, WIP 13, MOV 10-10 cm, Religious Troop, Warhorse, Immunity (AP) and Terrain (Jungle). Their six packages carry MULTI Pistol and CC Weapon (PS=7): Vulkan Shotgun (34 points/0 SWC), MULTI Rifle with Light Flamethrower (36/0), Heavy Rocket Launcher with MULTI Pistol (+1B), Multispectral Visor L1 and TinBot: Firewall (-3) (36/1.5), Tactical Awareness HMG (43/1.5) and its Firewall alternative (44/1.5), and HMG Lieutenant (+1 Order) with Firewall (45/1.5). Janissaries have BS 14, CC 18, PH 14, WIP 14, Dodge (+2.5) and BS Attack (-3). All eight packages carry Pulzar, Heavy Pistol and CC Weapon (PS=6): AP Rifle with Light Shotgun (31 points/0 SWC), its TinBot: Firewall (-3) alternative (32/0), Boarding Shotgun with Firewall (-3) (28/0), HMG (38/1.5), Missile Launcher (36/1.5), AP Rifle/Light Shotgun Doctor (2W) with MediKit (35/0), and AP Rifle/Light Shotgun Lieutenants without or with Firewall (-3) (31/0 and 32/0). Janissaries emphasize higher BS and WIP, the BS Attack penalty and Doctor support; Suryats emphasize AP immunity, Warhorse, terrain adaptation, a visor-equipped rocket launcher and additional Order options. Both generate a Regular Order; only the indicated Suryat Tactical Awareness packages add a Tactical Order, while Lieutenant options add two Lieutenant Orders for Suryat and one for Janissaries. Janissaries are AVA 2 in Haqqislam and 5 in Qapu Khalqi and Ramah; Suryats are AVA 3 in Onyx and 5 in Morat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/20",
+            "/filters/extras/30",
+            "/filters/extras/42"
+          ],
+          "section": "Onyx Suryat profile, selectable packages and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/21",
+            "/filters/extras/33",
+            "/filters/extras/43"
+          ],
+          "section": "Morat Suryat occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/20",
+            "/filters/extras/46"
+          ],
+          "section": "Qapu Khalqi Janissary profile, options and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/18",
+            "/filters/extras/42"
+          ],
+          "section": "Ramah Janissary occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/20",
+            "/filters/extras/48"
+          ],
+          "section": "Haqqislam Janissary occurrence and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/skills/97",
+            "/equips/7",
+            "/equips/12",
+            "/equips/18",
+            "/weapons/12",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/142",
+            "/weapons/182"
+          ],
+          "section": "Shared metadata identities for skills, equipment and weapons"
+        }
+      ]
+    },
     "search:9f2218ce88de39ef53a1fe27357e7bb0979aa6382bdca873518990f4a398c643|search:f0377c76580f36444e5a6aec300a5a134153a6f38c372762b4ccd10d88b98f0b": {
       "status": "accepted",
       "fingerprint": "3c96156d94d913b567ef15d5c5159f2bffbb126dd34a522eb9b13f1f1695a536",
