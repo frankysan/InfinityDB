@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-jet-propulsion-airborne-specialists",
+      "endpoints": [
+        "search:d62c91a1aa3cb9826c23b3335fc88b10c552f499f53d4465f0abdfd22bcb7ce8",
+        "search:ee9ca8bb00833d1329fdfd024c0e07ebbe929d8f3dacf7e0e1eaf97bbfd29505"
+      ]
+    },
+    {
+      "facet": "unit-msv2-medium-infantry-fire-support",
+      "endpoints": [
+        "search:3c0f704f19a5b421ce202bffc539ebfbbf8f7e814d0623ed76a1e60d5f862e1c",
+        "search:e5ba7764b8c90e6f844a30a488c0e6309a11098b305b5cfc7f122bbe2556f686"
+      ]
+    },
+    {
+      "facet": "unit-mimetism-impetuous-assault-officers",
+      "endpoints": [
+        "search:7caf654cb047a4882f57505c2dca8205c77dff924e4c01c2f1f617b5ae01487b",
+        "search:9f7f25f13838f31bfc7ac2f5236bc07cefe9bd532d27a20b2e803f65850abb55"
+      ]
+    },
+    {
+      "facet": "unit-next-wave-achilles-patroclus-assault",
+      "endpoints": [
+        "search:35d67b9ff829966112bf1a4cd00860287307bded217b99d4a352fe5c202aecca",
+        "search:ff989cc9e992834353973989513950ecc870363f0baad9afa93295b5082374b8"
+      ]
+    },
+    {
       "facet": "unit-jsa-martial-arts-l3-assault",
       "endpoints": [
         "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670",
@@ -6177,6 +6205,46 @@
     }
   },
   "itemReviews": {
+    "search:35d67b9ff829966112bf1a4cd00860287307bded217b99d4a352fe5c202aecca": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fa76a24c0359e8273b7406240acce3e0d4a1d8129392ab4d1b8c5c7cfde704e5",
+      "reason": "Reconciled Next Wave occurrence and six packages, Nanoscreen, Holomask, NWI, FT Master, specialist, Holoprojector, Forward Deployment, weapon modifiers and Chain of Command. Accepted comparison with Achilles."
+    },
+    "search:3c0f704f19a5b421ce202bffc539ebfbbf8f7e814d0623ed76a1e60d5f862e1c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5cdd8386154d9b8d642285cd2990ab84208199d0e166b8a62b885c6677589d23",
+      "reason": "Reconciled three Army and Reinforcement occurrences and fourteen variant packages, MSV2, Regeneration, local Warhorse and command differences, medical, hacking and weapon options. Accepted comparison with Gao-Rael."
+    },
+    "search:7caf654cb047a4882f57505c2dca8205c77dff924e4c01c2f1f617b5ae01487b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "701355ca6340f680073271d5548ed1674d6e777a4f7b760487af01265e40507e",
+      "reason": "Reconciled Steel Phalanx occurrence and single package, STR, Mimetism, Martial Arts L4, Impetuous, Limited Cover, Specialist Operative, NCO and weapon modifiers. Accepted comparison with Hippolyta."
+    },
+    "search:9f7f25f13838f31bfc7ac2f5236bc07cefe9bd532d27a20b2e803f65850abb55": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fe6daa91bcd6d22527a732567eb64c7dbb385f9ff8d28187c35fb84ded28b183",
+      "reason": "Reconciled four Army occurrences and single package, Mimetism, Impetuous, Limited Cover, Berserk, Super-Jump and smoke. Accepted comparison with Eudoros."
+    },
+    "search:d62c91a1aa3cb9826c23b3335fc88b10c552f499f53d4465f0abdfd22bcb7ce8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b3cb66f29f5b945b656da04ff9b50ab7ef07ee54a10729524a3558973abfb3a",
+      "reason": "Reconciled Tohaa occurrence and three packages, both Transmutation profiles, Combat Jump, Parachutist, Jet Propulsion and Paramedic options. Accepted comparison with Bokhtar."
+    },
+    "search:e5ba7764b8c90e6f844a30a488c0e6309a11098b305b5cfc7f122bbe2556f686": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "633fba0a1838f812e4813912cb235efd2ef950e6e9df42f5ee1b9bf5a6098020",
+      "reason": "Reconciled Tohaa occurrence and two packages, both Transmutation profiles, retained MSV2, sniper and Spitfire roles. Accepted comparison with Djanbazan."
+    },
+    "search:ee9ca8bb00833d1329fdfd024c0e07ebbe929d8f3dacf7e0e1eaf97bbfd29505": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "985b83f91889b6fa9821b23ffde6dabd238309134aa1a89c9d78eee317636ed3",
+      "reason": "Reconciled two Army occurrences and six packages, Jet Propulsion, Mimetism, MSV1, Tactical Awareness, Parachutist, Paramedic and command options. Accepted comparison with Gao-Tarsos."
+    },
+    "search:ff989cc9e992834353973989513950ecc870363f0baad9afa93295b5082374b8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9a8b2bab626520315cfa24e362b788dd1233427872a9f24f82421370877c808d",
+      "reason": "Reconciled two Army occurrences and six variant packages, Nanoscreen, three VITA, Martial Arts L4, deployment, firing and Lieutenant SWC distinctions. Accepted comparison with Patroclus."
+    },
     "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6cd67ca86954315c6d947f0b872bae822f9446343306090bd2628e5ae8c4f39e",
@@ -11809,6 +11877,367 @@
     }
   },
   "pairReviews": {
+    "search:35d67b9ff829966112bf1a4cd00860287307bded217b99d4a352fe5c202aecca|search:ff989cc9e992834353973989513950ecc870363f0baad9afa93295b5082374b8": {
+      "status": "accepted",
+      "fingerprint": "dc4751b281942d81419aed0c5df3fbd28231f6c3eaa7e35cda135771672d17c1",
+      "reason": "Reconciled three Army occurrences and twelve selectable variant packages. Shared Next Wave mobile Nanoscreen melee heavy infantry roles, contrasting elite combat and Lieutenant options with specialist, deception and Chain of Command support.",
+      "description": "Achilles and Patroclus are S2 heavy infantry with BTS 6, MOV 15-10 cm, Nanoscreen, Courage, Dodge (+5 cm), Stealth, No Cover and Frenzy. Achilles has CC 24, BS 15, PH 15, WIP 15, ARM 3, three VITA, Martial Arts L4, BS Attack (SR-1), Forward Deployment (+10 cm) and Mimetism (-3). He offers AP Spitfire (62 points/1.5 SWC in Next Wave, 62/2 in Combined Army) or Plasma Rifle with X Visor (63/0 in Next Wave, 63/1 in Combined Army), both with Pulzar, Pistol and EXP CC Weapon (PS=5). Next Wave additionally offers the Spitfire Lieutenant (62/1) and Plasma Rifle Lieutenant (63/+1 SWC as represented by Army). Patroclus has CC 22, BS 13, PH 13, WIP 13, ARM 2, one VITA, Martial Arts L3, Specialist Operative, NWI, FT Master and Holomask. He offers Heavy Rocket Launcher with Surprise Attack (-3), Forward Deployment (+10 cm) and Holoprojector (35/1); MULTI Marksman Rifle with those skills and Holoprojector/MediKit (43/0); MULTI Marksman Rifle with MediKit (35/0); Heavy Rocket Launcher with BS Attack (+1B) (31/1.5); Heavy Rocket Launcher with BS Attack (+1B) and Chain of Command (36/1); or MULTI Marksman Rifle with Chain of Command and MediKit (40/0). All carry Pulzar, Smoke Grenades, Heavy Pistol and DA CC Weapon (PS=5 on the first three, PS=6 on the last three). Achilles emphasizes substantially stronger combat attributes, three VITA, universal forward deployment and Lieutenant choices; Patroclus emphasizes less expensive specialist and support packages, deception, smoke, and command continuity. Both generate one Regular Order; Achilles Lieutenant choices add one Lieutenant Order. Achilles is AVA 1 in Combined Army and Next Wave; Patroclus is AVA 1 in Next Wave.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/43",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/43",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/43",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/7",
+            "/skills/8",
+            "/skills/14",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/82",
+            "/skills/91",
+            "/skills/94",
+            "/equips/0",
+            "/equips/6",
+            "/equips/7",
+            "/equips/9",
+            "/equips/15",
+            "/weapons/14",
+            "/weapons/47",
+            "/weapons/65",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/130",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/142",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3c0f704f19a5b421ce202bffc539ebfbbf8f7e814d0623ed76a1e60d5f862e1c|search:e5ba7764b8c90e6f844a30a488c0e6309a11098b305b5cfc7f122bbe2556f686": {
+      "status": "accepted",
+      "fingerprint": "1fd88563c023c3ffbc72d3a76127be1df4d23f884627a7947160d6c76c813049",
+      "reason": "Reconciled four Army and Reinforcement occurrences and sixteen selectable variant packages. Shared MSV2 medium infantry fire support, with contrasting recovery, Transmutation, specialist and weapon options.",
+      "description": "Djanbazan and Gao-Rael are S2 medium infantry in their initial profiles with BS 12, WIP 14, MOV 10-10 cm and MSV2. Djanbazan have CC 14, PH 11, ARM 3, BTS 0, one VITA, Immunity (Shock), Regeneration (PH=13) and Terrain (Total); standard Army variants also have Warhorse. They offer Rifle/Light Shotgun (22 points/0 SWC), HMG (31/1.5), AP Sniper Rifle with BS Attack (Shock) (27/0.5), Rifle/Light Shotgun Hacker with Hacking Device (27/0.5), Rifle/Light Shotgun Doctor (+3) with MediKit (26/0), Rifle/Light Shotgun Lieutenant (22/1), Shock Marksman Rifle (26/0) or Red Fury (28/1). All carry Pistol and CC Weapon. Melek Reinforcements lack Warhorse and omit the basic rifle and Lieutenant packages while retaining the other six at identical costs. Gao-Rael have CC 19, PH 12, ARM 2, BTS 3, two VITA and Transmutation (1); their alternate light infantry profile has ARM 0, BTS 0 and PH 11, retains MSV2, CC, BS, WIP, MOV and the listed two-VITA value. Their options are Sniper Rifle/Shock Mine (29/1) or Spitfire (30/1.5), both with Pistol and CC Weapon. Djanbazan emphasize wider fire support, recovery, hacking and medical roles; Gao-Rael emphasize a Transmutation-based profile and narrower sniper or assault fire support. Both generate one Regular Order; the Djanbazan Lieutenant adds one Lieutenant Order. Djanbazan are AVA 3 in Haqqislam, 5 in Qapu Khalqi and 1 in Melek; Gao-Rael are AVA 4 in Tohaa.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/12",
+            "/filters/extras/39",
+            "/filters/extras/51",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/12",
+            "/filters/extras/41",
+            "/filters/extras/53",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/20",
+            "/skills/23",
+            "/skills/27",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/78",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/13",
+            "/weapons/13",
+            "/weapons/36",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/144",
+            "/weapons/148",
+            "/weapons/149",
+            "/weapons/153",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:7caf654cb047a4882f57505c2dca8205c77dff924e4c01c2f1f617b5ae01487b|search:9f7f25f13838f31bfc7ac2f5236bc07cefe9bd532d27a20b2e803f65850abb55": {
+      "status": "accepted",
+      "fingerprint": "4f374e076c1bd476341f3d1571233dd23ff5d29cffcea533b41e0336358eb271",
+      "reason": "Reconciled five Army occurrences and two selectable packages. Shared Mimetism (-6) Impetuous melee assault officer roles, contrasting STR, command and specialist access with jumping, smoke and Berserk.",
+      "description": "Eudoros and Hippolyta are S2 officers with BS 13, WIP 14, ARM 3, MOV 15-5 cm, Courage, Dodge (+2.5 cm), Mimetism (-6), Stealth, Impetuous and Limited Cover. Eudoros is heavy infantry with CC 23, PH 13, BTS 6, two STR, Martial Arts L4, Number 2, Specialist Operative and NCO. His 36-point/0 SWC package includes Mk12, Nanopulser (+1B), Heavy Pistol (+1B) and DA CC Weapon (PS=4). Hippolyta is a warband with CC 24, PH 14, BTS 3, two VITA, Martial Arts L3, Berserk and Super-Jump. Her 37-point/0 SWC package includes Breaker Combi Rifle, Nanopulser, Flash Pulse, Pistol, Smoke Grenades and EXP CC Weapon (PS=4). Eudoros emphasizes STR-based durability, better BTS, higher Martial Arts level, specialist and command utility and increased Burst on secondary weapons; Hippolyta emphasizes higher physical and close-combat attributes, jump mobility, smoke and Berserk. Both generate one Regular and one Impetuous Order. Eudoros is AVA 1 in Steel Phalanx; Hippolyta is AVA 1 in ALEPH, Steel Phalanx, O-12 and Torchlight Brigade.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/37",
+            "/skills/40",
+            "/skills/49",
+            "/skills/59",
+            "/skills/61",
+            "/skills/66",
+            "/skills/88",
+            "/skills/98",
+            "/weapons/32",
+            "/weapons/47",
+            "/weapons/65",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/104",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:d62c91a1aa3cb9826c23b3335fc88b10c552f499f53d4465f0abdfd22bcb7ce8|search:ee9ca8bb00833d1329fdfd024c0e07ebbe929d8f3dacf7e0e1eaf97bbfd29505": {
+      "status": "accepted",
+      "fingerprint": "d935f0d58b4f35257db38c7c9bc160b8b26f02dde5ba28ce0ed8504e0f3d0c40",
+      "reason": "Reconciled three Army occurrences and nine selectable packages. Shared Super-Jump (Jet Propulsion), airborne and Paramedic options, contrasting heavy infantry Tactical Awareness with Transmutation and Combat Jump.",
+      "description": "Hassassin Bokhtar and Gao-Tarsos are S2 infantry with two VITA in their initial profiles, Super-Jump (Jet Propulsion), Parachutist access and Paramedic packages. Bokhtar are heavy infantry with CC 20, BS 13, PH 13, WIP 14, ARM 4, BTS 3, MOV 15-5 cm, Dodge (+3 and +5 cm), Mimetism (-3), Religious Troop, Tactical Awareness and MSV1. They offer Red Fury (46 points/1.5 SWC), Viral Rifle/Light Shotgun/D-Charges Paramedic with MediKit (45/0), Red Fury Parachutist (52/1.5), Boarding Shotgun (+1B)/D-Charges Parachutist Paramedic with MediKit (49/0), or Lieutenant alternatives of the first two packages (46/1.5 and 45/0). All carry Viral Pistol and Shock CC Weapon (PS=7). Gao-Tarsos initially are medium infantry with CC 17, BS 12, PH 12, WIP 13, ARM 3, BTS 0, MOV 10-10 cm, Parachutist, Combat Jump and Transmutation (1); their alternate light infantry profile retains Super-Jump (Jet Propulsion), CC, BS, WIP, MOV and the listed two-VITA value but has ARM 0 and PH 11 and lacks the deployment skills. They offer Spitfire (31/1.5), Boarding Shotgun/D-Charges (22/0), or the shotgun Paramedic with MediKit (24/0), all with Pistol and CC Weapon. Bokhtar emphasize greater protection, targeting and evasion, additional Tactical activation and command options; Gao-Tarsos emphasize lower cost and universal initial Combat Jump and Parachutist access. Both generate one Regular Order; Bokhtar also generate one Tactical Order and their Lieutenant alternatives add one Lieutenant Order. Bokhtar are AVA 1 in Haqqislam and 2 in Hassassin Bahram; Gao-Tarsos are AVA 3 in Tohaa.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/36",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/31",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/15",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/28",
+            "/skills/37",
+            "/skills/39",
+            "/skills/46",
+            "/skills/67",
+            "/skills/78",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/147",
+            "/weapons/154",
+            "/weapons/176",
+            "/weapons/177"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:1cde8eb7a0e5a7a1bc647f841f617a5388b3473bd1c11502a02d35263f25c670|search:486a39ab6dba41e1ef84bdc4e8f032e55e87eca904cb076a2621458aa33dbd82": {
       "status": "accepted",
       "fingerprint": "9e10c0ac484bf60edd2ae51079979c8f78d06cad1c26b4ab436d4ad64821a8ea",

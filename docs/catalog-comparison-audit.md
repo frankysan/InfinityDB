@@ -5137,6 +5137,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints, prioritizing remaining mobile
 assault infantry and functional specialist cohorts.
 
+### Systematic checkpoint 187 — airborne, visor and assault specialists
+
+Reconciled fifteen exact Army and Reinforcement occurrences and thirty-nine
+selectable variant packages across eight Units. Accepted Bokhtar versus
+Gao-Tarsos, Djanbazan versus Gao-Rael, Eudoros versus Hippolyta and Achilles
+versus Patroclus. All retrieved profile groups matched the pinned normalized
+index; all referenced metadata identities and local modifiers resolved.
+Preserved alternate Transmutation profiles, deployment and Order
+differences, Reinforcement restrictions and local Lieutenant SWC values.
+
+Report: `local/research/catalog-comparisons/systematic-187-final.json`.
+587 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,134/1,699 items reviewed, including 213/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with remaining assault infantry
+and specialist cohorts, including Caledonian and other related units.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
