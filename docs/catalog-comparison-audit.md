@@ -4545,6 +4545,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining TAG configurations; investigate Triphammer as a
 separate bounded variant-reconciliation batch.
 
+### Systematic checkpoint 153 — Triphammer and Gecko
+
+Reconciled all 53 exact Triphammer variants and occurrences across 46 archive
+members (seven standard and 46 mercenary occurrences), including every local
+Turtlemek reference and modifier. Normalized four selectable packages, with
+AVA 2 in standard Qapu Khalqi and AVA 1 elsewhere. Accepted a budget TAG
+comparison with Gecko, preserving Triphammer's Full Power and Battle-Ravaged
+profiles, damage-triggered Transmutation (2), shared STR, four-point Turtlemek,
+and Gecko's contrasting armour, BTS, ECM, weapon effects and two-point Robbybot.
+Refreshed Gecko's item review without changing the existing Gator comparison.
+
+Report: `local/research/catalog-comparisons/systematic-153-final.json`.
+537 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,047/1,699 items reviewed, including 126/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: investigate Anaconda, including its operator and Escape System, as a
+separate bounded variant-reconciliation batch.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

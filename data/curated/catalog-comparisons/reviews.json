@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-budget-ancillary-tag",
+      "endpoints": [
+        "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf",
+        "search:cf234c370d65e29d63ced1427c2b41080e1ae3e93182989011a1e8a3dd9340a8"
+      ]
+    },
+    {
       "facet": "unit-nomad-heavy-multi-hmg-tag",
       "endpoints": [
         "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351",
@@ -5848,6 +5855,11 @@
     }
   },
   "itemReviews": {
+    "search:cf234c370d65e29d63ced1427c2b41080e1ae3e93182989011a1e8a3dd9340a8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "50968a901a46b623f6a4eb031bb126face4c00621247da8ab10a207f0917c2e4",
+      "reason": "Reconciled all 53 exact Army variants and occurrences across 46 archive members, including seven standard and 46 mercenary occurrences; normalized four selectable packages, Full Power and Battle-Ravaged profiles, Transmutation (2), AVA 2 in standard Qapu Khalqi, mandatory four-point Ancillary Turtlemek and all local modifiers. Accepted comparison with Gecko."
+    },
     "search:84bc5c9b14279aab8403e5be0e7a1b0aac943fa0fd56704357460537772b8965": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "788d73b35f9e500a6c2a832b34794973406ce42f814f07a7a6dac1cb45dfc0cd",
@@ -5870,8 +5882,8 @@
     },
     "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "eefd6e38a947a79477dfd7a7c9be668f9da876f098d0ada31f624e15507ae9af",
-      "reason": "Reviewed both exact Army variants differing in AVA, all three weapon packages, BS Attack modifiers, Zero-G terrain on TAG and mandatory Ancillary Robbybot, and local modifiers. Accepted comparison with Gator."
+      "fingerprint": "946239cdff66121b60e41025bebbec8538dee4e4845919b0a79ff5dd9a553d59",
+      "reason": "Reviewed both exact Army variants differing in AVA, all three weapon packages, BS Attack modifiers, Zero-G terrain on TAG and mandatory Ancillary Robbybot, and local modifiers. Accepted comparisons with Gator and Triphammer."
     },
     "search:31e71ce9f3838776f46ce3bd441b684652dd3511a9fa6a4dfe2ccde3dbe5b58e": {
       "status": "reviewed-with-comparisons",
@@ -11080,6 +11092,1004 @@
     }
   },
   "pairReviews": {
+    "search:5bd398139414e74f52d700459bef24df64e5f9ba554dc7010af17f838dcb1bbf|search:cf234c370d65e29d63ced1427c2b41080e1ae3e93182989011a1e8a3dd9340a8": {
+      "status": "accepted",
+      "fingerprint": "792b95c8d8d70835045eef5f886cc9bcbd74dd93169b38c9d2be31da94ab2483",
+      "reason": "Reconciled all 53 exact Triphammer variants and occurrences across 46 archive members against the pinned source, including seven standard and 46 mercenary occurrences; normalized identical gameplay selections and resolved all local modifiers and mandatory Turtlemek references. Compared both previously reviewed Gecko variants and the damage-triggered Transmutation rule.",
+      "description": "Triphammer and Gecko are budget three-STR TAGs with one Regular and one Tactical Awareness Order and a mandatory Ancillary specialist remote. Triphammer's Full Power profile is S7, MOV 15-10 cm, BS 13, CC 17, PH 16, WIP 12, ARM 7 and BTS 3, with Booty, CC Attack (Antimaterial), BS Attack (SR-1), Dodge (PH=9), Gizmokit (PH=10), Tactical Awareness and Transmutation (2). After receiving at least two Wounds it changes to Battle-Ravaged at the end of the triggering Order, sharing STR, Wounds and applicable States rather than gaining a new pool. The second profile retains S7 and three STR capacity but changes to MOV 10-10 cm, BS 12, CC 15, PH 14, ARM 4, BTS 0 and Gizmokit (PH=9); Booty, CC Attack (Antimaterial), BS Attack (SR-1), Dodge (PH=9) and Tactical Awareness remain. Its four selections are 53 points/1.5 SWC (AP Spitfire, Heavy Flamethrower), 52 points/1.5 SWC (AP Spitfire, Chain-colt (+1B)), 52 points/0 SWC (Heavy Shotgun, Thunderbolt (+1B)), and 48 points/0 SWC (Heavy Shotgun, Heavy Rocket Launcher, Panzerfaust (+1B)); all have AP CC Weapon (PS=4). Gecko is S6, MOV 15-5 cm, BS 13, CC 15, PH 14, WIP 13, ARM 6 and BTS 6, with BS Attack (+1B), BS Attack (SR-2), Dodge and Gizmokit (PH=11), Terrain (Zero-G), Tactical Awareness, ECM: Guided (-6) and ECM: Hacker (-3). Its 54-point/1 SWC MULTI Marksman Rifle and Panzerfaust, 55-point/1 SWC Mk12 and Blitzen, and 49-point/0 SWC Vulkan Shotgun and Panzerfaust selections all include Chain Rifle and CC Weapon (PS=6). Triphammer offers cheaper AP Spitfire or Heavy Shotgun packages, Booty and initially higher armour, but its defences and attributes degrade at the Transmutation threshold; Gecko offers smaller silhouette, stronger BTS, ECM, enhanced BS Attack and consistent profile. Both unarmed S1 remotes have MOV 15-10 cm, ARM 0, BTS 3, PH 10, one STR, Courage, Dodge (+3), Mimetism (-3) and Specialist Operative. Triphammer's four-point Turtlemek has WIP 12; Gecko's two-point Robbybot has WIP 13 and Terrain (Zero-G). All Triphammer occurrences share these four selections and profiles apart from Full Power AVA: Qapu Khalqi standard AVA 2, all other occurrences AVA 1. Seven standard occurrences coexist with 46 optional-mercenary occurrences; this does not establish unrestricted roster availability. Gecko has AVA 2 in Nomads and 4 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/58",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/23",
+            "/filters/extras/24",
+            "/filters/extras/35",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/22",
+            "/filters/extras/23",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/49"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/32",
+            "/filters/extras/35",
+            "/filters/extras/37",
+            "/filters/extras/45"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/61",
+            "/filters/peripheral/11",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/42",
+            "/filters/extras/46",
+            "/filters/extras/49",
+            "/filters/extras/58"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/peripheral/8",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/35",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/peripheral/8",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/43",
+            "/filters/extras/51"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/peripheral/9",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/30",
+            "/filters/extras/33",
+            "/filters/extras/35",
+            "/filters/extras/44"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/35",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/peripheral/12",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/44",
+            "/filters/extras/53"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/31",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/44",
+            "/units/22",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/30",
+            "/filters/extras/32",
+            "/filters/extras/34",
+            "/filters/extras/42"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/30",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/46"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/18",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/48",
+            "/filters/extras/56"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/18",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/43",
+            "/filters/extras/51"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/36",
+            "/filters/extras/39",
+            "/filters/extras/42",
+            "/filters/extras/51"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/40",
+            "/filters/extras/49"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/60",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/43",
+            "/filters/extras/52"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/33",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/35",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/44"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/45"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/35",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/50"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/65",
+            "/units/36",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/18",
+            "/filters/extras/22",
+            "/filters/extras/23",
+            "/filters/extras/38",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/54"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/46"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/45",
+            "/units/2",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/18",
+            "/filters/extras/22",
+            "/filters/extras/23",
+            "/filters/extras/37",
+            "/filters/extras/42",
+            "/filters/extras/44",
+            "/filters/extras/52"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/62",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/44",
+            "/filters/extras/52",
+            "/units/39",
+            "/filters/peripheral/6",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/46",
+            "/filters/extras/53",
+            "/filters/extras/70"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers; Gecko selections, Robbybot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/36",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/49",
+            "/units/10",
+            "/filters/peripheral/5",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/43",
+            "/filters/extras/50",
+            "/filters/extras/63"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers; Gecko selections, Robbybot and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/56",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/21",
+            "/filters/extras/22",
+            "/filters/extras/35",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/extras/49"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/33",
+            "/filters/extras/36",
+            "/filters/extras/38",
+            "/filters/extras/46"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/61",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/42",
+            "/filters/extras/50"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/35",
+            "/filters/extras/38",
+            "/filters/extras/40",
+            "/filters/extras/48"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/29",
+            "/filters/extras/33",
+            "/filters/extras/35",
+            "/filters/extras/43"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/19",
+            "/filters/extras/32",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/47"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/42",
+            "/filters/extras/50"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/61",
+            "/filters/peripheral/8",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/51",
+            "/filters/extras/60"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/peripheral/6",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/31",
+            "/filters/extras/35",
+            "/filters/extras/37",
+            "/filters/extras/45"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/55",
+            "/filters/peripheral/8",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/19",
+            "/filters/extras/20",
+            "/filters/extras/43",
+            "/filters/extras/49",
+            "/filters/extras/53",
+            "/filters/extras/62"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/peripheral/7",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/17",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/41",
+            "/filters/extras/49"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "901-non-aligned-armies.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/24",
+            "/filters/extras/26",
+            "/filters/extras/28",
+            "/filters/extras/35"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/43",
+            "/units/23",
+            "/filters/peripheral/4",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/28",
+            "/filters/extras/30",
+            "/filters/extras/32",
+            "/filters/extras/40"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/44",
+            "/units/18",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/26",
+            "/filters/extras/29",
+            "/filters/extras/31",
+            "/filters/extras/39"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/40",
+            "/units/12",
+            "/filters/peripheral/2",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/26",
+            "/filters/extras/28",
+            "/filters/extras/30",
+            "/filters/extras/38"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/46",
+            "/units/14",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/31",
+            "/filters/extras/33",
+            "/filters/extras/41"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/15",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/30",
+            "/filters/extras/32",
+            "/filters/extras/40"
+          ],
+          "section": "Triphammer exact occurrence(s), Full Power and Battle-Ravaged profiles, four selections, Turtlemek and local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/74",
+            "/skills/77",
+            "/skills/78",
+            "/skills/86",
+            "/equips/29",
+            "/equips/31",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/28",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/76",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/82",
+            "/weapons/104",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/127",
+            "/weapons/167",
+            "/weapons/182"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            117
+          ],
+          "section": "Transmutation (X): threshold, Order-end profile change and shared STR"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:03457252eb98f6c450630ca0aacca52a3548cdb64d0db8448bc222556fb16351|search:84bc5c9b14279aab8403e5be0e7a1b0aac943fa0fd56704357460537772b8965": {
       "status": "accepted",
       "fingerprint": "97adcd51a8529b80ee9ea2e56d765b4e0604c9efe277d596bab0e14efd384956",
