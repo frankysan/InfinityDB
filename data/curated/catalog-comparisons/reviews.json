@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-hacker-remote-team",
+      "endpoints": [
+        "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a",
+        "search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3"
+      ]
+    },
+    {
       "facet": "unit-synchronized-boarding-team",
       "endpoints": [
         "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457",
@@ -5694,6 +5701,11 @@
     }
   },
   "itemReviews": {
+    "search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "37e012a63c7d32f08496e6aa9ae2d03ee9584d7f2da68a337030ecd0a6f85acd",
+      "reason": "Reviewed both exact variants and archive occurrences, all solo, two-order composite FTO and one-order Synchronized selections, different Pi-Well profile skills and weapons, and local modifiers. Accepted comparison with Jazz & Billie."
+    },
     "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "bf8e9f91d782fa78c276148ae839739b37219f2e8b44a45be0bebcdc68cb7d00",
@@ -5706,8 +5718,8 @@
     },
     "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "dd35d37982987ab8e7eb3726199d5e0104f37dc5d204710f56f213ec6f9a0cd0",
-      "reason": "Reviewed the sole exact variant across Nomads and Corregidor, including the two-Regular-Order composite package, solo Jazz FTO option, disabled component selections, and exact hacking modifier. Accepted comparison with Bit & Kiss!, distinguishing ordinary separately activated models from Synchronized Peripheral teams."
+      "fingerprint": "63529556f9647edc41f67211b4b17faa6bfd3588e887d26cea734a8bdbb8f44d",
+      "reason": "Reviewed the sole exact variant across Nomads and Corregidor, including the two-Regular-Order composite package, solo Jazz FTO option, disabled component selections, and exact hacking modifier. Accepted comparison with Bit & Kiss!, distinguishing ordinary separately activated models from Synchronized Peripheral teams. Reverified both occurrences for comparison with Zoe & Pi-Well, preserving different solo, composite and synchronized selection structures."
     },
     "search:bb5dc0c9d667fb12ad7f91899e94f83bf2fbad51f15c92ef2b05f26138831baf": {
       "status": "reviewed-with-comparisons",
@@ -10736,6 +10748,114 @@
     }
   },
   "pairReviews": {
+    "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a|search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
+      "status": "accepted",
+      "fingerprint": "7dd0127ecb173678d48967466df45d2b1c1ba875f2cb85f83c42b582b891a165",
+      "reason": "Reviewed all three exact indexed variants and four archive occurrences, resolved top-level composite packages versus direct controller options and Synchronized attachment, and checked order quantities, component restrictions and local modifiers. Compare Nomad Hacker/REM character teams while retaining distinct REM profiles and specialist roles.",
+      "description": "Jazz & Billie and Zoe & Pi-Well both offer Nomad Hacker/REM packages with two Regular Orders, plus solo Hacker FTO alternatives. Jazz (WIP 14, BTS 6) has Hacking Device Plus with Trinity (SR-1), Pitcher and Cybermine; the 25-point pair includes an S1 Billie with Repeater, Remote Presence, Courage, Flash Pulse and E/M Mine, while solo Jazz FTO costs 22 points and adds Number 2 and Combi Rifle. In Nomads and Bakunin, Zoe (WIP 15, ARM 1, BTS 3) combines Hacker and Engineer with Hacking Device (Zero Pain upgrade), Immunity (Shock and BTS), Deactivator and GizmoKit (+1B). Solo Combi Rifle and Boarding Shotgun FTO options cost 26 and 23 points, or 45 and 42 with the 19-point Pi-Well FTO, generating two Regular Orders. Pi-Well FTO has Repeater, ECM: Hacker (-3), Mimetism (-6), Remote Presence, Forward Observer, Sensor and Triangulated Fire, with Combi Rifle, Flash Pulse (+1B) and Pitcher. Zoe additionally offers a 36-point one-order package including the ten-point Pi-Well SYNC, retaining Repeater, ECM: Hacker (-3), Mimetism (-6) and Courage but replacing the FTO-specific skills and weapon selection with Peripheral (Synchronized), BS Attack (+1B), E/Marat, Pitcher and Jammer. Neither REM has a standalone selectable option. Jazz emphasizes inexpensive hacking and order-generating support, while Zoe offers engineering utility and a choice between independently activated specialist support and synchronized close-range disruption.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/51",
+            "/filters/extras/26",
+            "/filters/extras/68",
+            "/filters/extras/5",
+            "/filters/extras/0",
+            "/filters/peripheral/9",
+            "/filters/extras/1",
+            "/filters/extras/54"
+          ],
+          "section": "Nomads Zoe solo, composite FTO and Synchronized selections and exact local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/48",
+            "/filters/extras/26",
+            "/filters/extras/60",
+            "/filters/extras/6",
+            "/filters/extras/0",
+            "/filters/peripheral/6",
+            "/filters/extras/1",
+            "/filters/extras/50"
+          ],
+          "section": "Bakunin equivalent packages with local Peripheral identifier"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/66",
+            "/filters/extras/0"
+          ],
+          "section": "Nomads Jazz and Billie two-order pair and solo FTO"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/60",
+            "/filters/extras/0"
+          ],
+          "section": "Corregidor Jazz and Billie equivalent selections"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/58",
+            "/skills/113",
+            "/skills/71",
+            "/skills/76",
+            "/skills/40",
+            "/skills/8",
+            "/skills/24",
+            "/skills/29",
+            "/skills/77",
+            "/skills/63",
+            "/skills/49",
+            "/equips/28",
+            "/equips/3",
+            "/equips/27",
+            "/equips/1",
+            "/equips/31",
+            "/equips/4",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/31",
+            "/weapons/71",
+            "/weapons/131",
+            "/weapons/61",
+            "/weapons/86",
+            "/weapons/159",
+            "/weapons/44",
+            "/weapons/60"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457|search:7b3101c221dca88cfaa0ee24175aa2c5d26ce550cb7a03808e861c3ce0196ae0": {
       "status": "accepted",
       "fingerprint": "ba399fb59ccac3d066b87093d954e2e31fe44072d531f44a7d2ffd3ff5dd4271",

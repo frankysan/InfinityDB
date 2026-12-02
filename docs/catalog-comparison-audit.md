@@ -4178,6 +4178,27 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Zoe & Pi-Well, Order Sergeants, Drummers and other remaining
 controller/Peripheral groups; then mounted teams and vehicle pilots.
 
+### Systematic checkpoint 134 — Zoe & Pi-Well and Jazz & Billie
+
+Reviewed three exact variants and four archive occurrences, including
+local qualifiers, order quantities and disabled component selections.
+Accepted one Hacker/REM character-team comparison. Preserve Zoe's solo
+FTO choices, two-order composite FTO packages and one-order Synchronized
+package; Pi-Well FTO and SYNC have materially different skill and weapon
+sets. Distinguish Zoe's engineering support and Zero Pain upgrade from
+Jazz's Hacking Device Plus with Trinity (SR-1), lower-cost two-order pair
+and solo FTO. Neither REM has a standalone selectable option. Retain the
+prior Jazz & Billie–Bit & Kiss! comparison and refresh the Jazz & Billie
+item review fingerprint. Peripheral rules: N5.3 file page 106.
+
+Report: `local/research/catalog-comparisons/systematic-134-final.json`.
+515 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,009/1,699 items reviewed, including 88/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Order Sergeants and Drummers, followed by remaining controller and
+mounted Peripheral teams.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
