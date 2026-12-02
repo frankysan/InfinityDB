@@ -3716,6 +3716,33 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: guided missile REM family (check existing review coverage first).
 
+### Systematic checkpoint 115 — light S4 attack REMs
+
+Confirmed all seven guided missile REMs already have current reviews and
+six accepted comparisons; no duplicate candidates added.
+Reviewed Bulleteer, Peacemaker, Rui Shi and Lu Duan across 39 Army-local
+occurrences and 18 exact payload variants. Accepted three comparisons:
+Bulleteer–Peacemaker, Bulleteer–Rui Shi and Rui Shi–Lu Duan.
+
+Bulleteer has Mimetism (-6), Repeater and ordinary Heavy Shotgun (+1B)
+or Spitfire. Peacemaker instead has Mimetism (-3), Forward Deployment
+(+20), Pulzar, Heavy or Boarding Shotgun and optional synchronized
+Auxbot; preserve the included peripheral and Minelayer scopes, rather
+than conflating Army-local peripheral identifiers with game differences.
+Rui Shi has BTS 6 and loadout-specific MSV L2 Spitfire or MSV L1 Red
+Fury with Mine Dispenser (Shock). Lu Duan shares the ordinary Rui Shi
+numeric attributes but has Holoprojector, MSV L1, Surprise Attack (-3)
+and BS Attack (+1B), distinct weapon packages and no Repeater.
+Preserve the different Code Capital, Daebak and Hayabusa reinforcement
+configurations, exact costs, SWC and Army-local AVA.
+
+Report: `local/research/catalog-comparisons/systematic-115-final.json`.
+489 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+972/1,699 items reviewed, including 51/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: heavier S4 attack REMs (Tsyklon, Vostok, Rudras and Stormbot).
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
