@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-regular-camouflage-infiltration",
+      "endpoints": [
+        "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9",
+        "search:490cfa64add5c4a4cd6b44fe21b0050e08b9f46c7d3fccff95e787f2e61081ca"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-camouflage-ambush-reconnaissance",
+      "endpoints": [
+        "search:73bbf903f8b8d54ba1039fd7ae11d34e4e563e8c2971f1e3834c60e6373f8a39",
+        "search:b1db089a24ea0f175455caaceb3e49fe41373ceba6e759819ce8dfb124279b05"
+      ]
+    },
+    {
+      "facet": "unit-merovingian-fire-support-specialist-infantry",
+      "endpoints": [
+        "search:06680e5719168922a952c0a4f0fa38743d3ed6613879613bb080d62d3fdb065c",
+        "search:817182b114a943d8495435507b28cc0579c84dd52f243b936136e12cac4537d0"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-dogged-forward-deployment-infantry",
+      "endpoints": [
+        "search:952f38efbcc08b0801e3a2f0f3b57074455c2197758c01ae67cdfe020f520bd8",
+        "search:af4484ce46e6581df4eca58795db4b838b32f2cd468d85ccd358a7c057345b48"
+      ]
+    },
+    {
       "facet": "unit-ariadna-shock-imm-b-heavy-infantry",
       "endpoints": [
         "search:4beb490d6d10d4842904aab210d54299e632d91b3e9a546185a5fc2d6f8081d2",
@@ -6261,6 +6289,46 @@
     }
   },
   "itemReviews": {
+    "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2d8a0786095da3ee210dbe63bdee2599a9b515f8dce60f99bc1657a52ef4ec5c",
+      "reason": "Reconciled two Army occurrences and seven distinct or variant-specific packages, Camouflage, Infiltration, mines, Forward Observer, Minelayer and local Lieutenant SWC differences. Accepted comparison with Chasseurs."
+    },
+    "search:06680e5719168922a952c0a4f0fa38743d3ed6613879613bb080d62d3fdb065c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "544861162a1874e9682517634f9fbc7bbbbabc0b62b227802d49888ca4f1e24a",
+      "reason": "Reconciled three Army and Reinforcement occurrences and five distinct packages, MSV1, Climbing Plus, Warhorse, MediKit profile modifier, fire support, Forward Observer, Paramedic and command choices. Accepted comparison with Moblots."
+    },
+    "search:490cfa64add5c4a4cd6b44fe21b0050e08b9f46c7d3fccff95e787f2e61081ca": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "175967deca543d90bb20c2830c5377892b1aab343076a58651883ce7317f38bf",
+      "reason": "Reconciled three Army and Reinforcement occurrences and six distinct packages, Sixth Sense, Camouflage, Infiltration, flamethrower and adhesive weapon choices, Minelayer, Forward Observer and Reinforcement deployment differences. Accepted comparison with Foxtrots."
+    },
+    "search:73bbf903f8b8d54ba1039fd7ae11d34e4e563e8c2971f1e3834c60e6373f8a39": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b1d125444e043743529711ccece6db3a58e2f067a3228fd2618e1d76a6b11d76",
+      "reason": "Reconciled two Army occurrences and two packages, Camouflage, Infiltration, Decoy (1), Tactical Bow modifier, weapon choices and Irregular Orders. Accepted comparison with Scouts."
+    },
+    "search:817182b114a943d8495435507b28cc0579c84dd52f243b936136e12cac4537d0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "67e0563d1fcebbc30759fa2cecd7cdfa670841de49de5b852c526d4e1d082007",
+      "reason": "Reconciled three Army and Reinforcement occurrences and nine distinct packages, immunities, Mimetism, Tactical Awareness, shooting and Dodge modifiers, Engineer, Paramedic, command and Reinforcement alternatives. Accepted comparison with Briscards."
+    },
+    "search:952f38efbcc08b0801e3a2f0f3b57074455c2197758c01ae67cdfe020f520bd8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e82331a54bf19f6564aac64f9156a8b3b8984ac5618fd0861a3a7822f0bc9b1",
+      "reason": "Reconciled USARiadna occurrence and seven packages, Forward Deployment, Dogged, Stealth, Terrain, visor and fire support alternatives, medical and command options. Accepted comparison with Zouaves."
+    },
+    "search:af4484ce46e6581df4eca58795db4b838b32f2cd468d85ccd358a7c057345b48": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "295424cfe83c1750173e4c51f8638b49fef46b5dcd7dc6317615c170b5baf8ba",
+      "reason": "Reconciled Merovingian occurrence and six packages, Forward Deployment, Dogged, Dodge modifiers, Warhorse, Religious Troop, Forward Observer, Paramedic, NCO and Sapper alternatives. Accepted comparison with Marauders."
+    },
+    "search:b1db089a24ea0f175455caaceb3e49fe41373ceba6e759819ce8dfb124279b05": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8226d95b98e33d466bc7d36a44f780a89f8831bf980b6957653c13660df68349",
+      "reason": "Reconciled two Army occurrences and seven packages, Camouflage, Infiltration, BS Attack (AP), T2 weapon options, mine types, Minelayer (2), Forward Observer and Lieutenant. Accepted comparison with Hardcases."
+    },
     "search:08ce83495740c01fb72bce3666a318eb73d2dd3b71c53fda6e8b4cf467b426ed": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "269322abee877b6d3de186fe3126e4ef773e3cab37fa758035600311fa5f4ffa",
@@ -12013,6 +12081,412 @@
     }
   },
   "pairReviews": {
+    "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9|search:490cfa64add5c4a4cd6b44fe21b0050e08b9f46c7d3fccff95e787f2e61081ca": {
+      "status": "accepted",
+      "fingerprint": "b6c701c3b33ea8872dbd24e52343f36ec3579d30acc41face3f4188f20085dc0",
+      "reason": "Reconciled five Army and Reinforcement occurrences and thirteen distinct or variant-specific selectable packages. Identical base skirmisher attributes and standard Camouflage/Infiltration skills, contrasted by Sixth Sense, weapons, mine, command and Reinforcement deployment differences.",
+      "description": "Foxtrot Rangers and Chasseurs are S2 skirmishers with identical CC 14, BS 11, PH 13, WIP 13, ARM 0, BTS 0, one VITA and MOV 10-10 cm. Standard profiles share Surprise Attack (-3), Camouflage, Infiltration, Mimetism (-3), Stealth and Terrain (Total); Chasseurs add Sixth Sense. Foxtrots offer Rifle or Boarding Shotgun (both 17 points/0 SWC), Sniper Rifle (20/0.5), Rifle with Flash Pulse and Forward Observer (18/0), and Rifle Lieutenant (17/2 in Ariadna or 17/1 in USARiadna); USARiadna additionally offers Boarding Shotgun Minelayer (18/0.5). All carry Shock Mine, Heavy Pistol and CC Weapon. Standard Chasseurs offer Rifle/Light Flamethrower/Shock Mine (19/0), Rifle/Adhesive Launcher Rifle/D-Charges (20/0), the flamethrower package as Minelayer (20/0.5) or with Flash Pulse and Forward Observer (20/0). All carry Pistol and CC Weapon. L'Equipe Argent Reinforcement Chasseurs lack Surprise Attack, Camouflage and Infiltration but retain Mimetism, Sixth Sense, Stealth and Terrain (Total); they offer the adhesive rifle package (16/0) or flamethrower Forward Observer package (15/0), both with Heavy Pistol instead of Pistol. Foxtrots emphasize economical infiltration, sniper and command choices; Chasseurs emphasize Sixth Sense, template or adhesive weapons, D-Charges and mine deployment. All generate one Regular Order; Foxtrot Lieutenants add one Lieutenant Order. Foxtrots are AVA 1 in Ariadna and 4 in USARiadna; Chasseurs are AVA 2 in Ariadna, 4 in Merovingia and 1 in L'Equipe Argent.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/31",
+            "/skills/46",
+            "/skills/59",
+            "/skills/62",
+            "/weapons/0",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/153"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:06680e5719168922a952c0a4f0fa38743d3ed6613879613bb080d62d3fdb065c|search:817182b114a943d8495435507b28cc0579c84dd52f243b936136e12cac4537d0": {
+      "status": "accepted",
+      "fingerprint": "d678698e5641dd6830614bbb81053a1a8f5c16174a00afeb2b1b8008644a47a3",
+      "reason": "Reconciled six Army and Reinforcement occurrences and fourteen distinct or variant-specific selectable packages. Shared Merovingian fire support, Paramedic and MediKit profile modifiers, contrasted by universal MSV1 and climbing versus armour, Tactical Awareness, Mimetism and Engineer options.",
+      "description": "Briscards and Moblots are S2 infantry with CC 16, PH 12, one VITA, MOV 10-10 cm and the Army profile skill entry MediKit (PH=14). Briscards are medium infantry with BS 12, WIP 13, ARM 2, BTS 0, Courage, Terrain (Mountain), Warhorse, Climbing Plus and MSV1. They offer AP Sniper Rifle with BS Attack (Shock) (24 points/0.5 SWC), Heavy Rocket Launcher (+1B) (20/1.5), AP Marksman Rifle/Flash Pulse Forward Observer (22/0), AP Marksman Rifle Paramedic with MediKit (23/0), or Forward Observer Lieutenant (+1 Command Token) (26/0). All carry Assault Pistol and CC Weapon. L'Equipe Argent omits the Lieutenant package and renumbers its fire support options. Moblots are heavy infantry with BS 13, WIP 14, ARM 3, BTS 3, BS Attack (Shock), Dodge (+1SD), Immunity (Shock), Immunity (IMM-B), Terrain (Jungle), Mimetism (-3), Tactical Awareness and Combat Instinct. Standard Moblots offer HMG (32/1.5), AP Rifle/Light Shotgun/Flammenspeer (27/0), the rifle with E/M Mine/D-Charges and Engineer/Deactivator/GizmoKit (31/0), the rifle Paramedic with MediKit (29/0), Lieutenant alternatives of rifle and HMG (27/0 and 32/1.5), or AP Spitfire (PS=5) (32/1.5). L'Equipe Argent retains the HMG and Spitfire and instead offers AP Rifle/Light Shotgun/E/M Mine/D-Charges Engineer with Deactivator/GizmoKit but no Flammenspeer (30/0), and Boarding Shotgun (+1B) Paramedic with MediKit (27/0). All Moblots carry Boarding Pistol and CC Weapon. Briscards emphasize lower-cost visor-equipped fire support, vertical mobility and Forward Observer/command utility; Moblots emphasize higher attributes, Mimetism, immunities, Tactical activation and engineering. Both generate one Regular Order; Moblots also generate one Tactical Order and standard Lieutenant alternatives add one Lieutenant Order. Briscards are AVA 2 in Ariadna, 5 in Merovingia and 4 in L'Equipe Argent; Moblots are AVA 1, 5 and 2 respectively.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/2",
+            "/filters/extras/10",
+            "/filters/extras/11",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/3",
+            "/filters/extras/5",
+            "/filters/extras/34",
+            "/filters/extras/38",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/31",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/44",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/31",
+            "/filters/extras/33",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/18",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/skills/92",
+            "/skills/97",
+            "/skills/103",
+            "/equips/7",
+            "/equips/12",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/9",
+            "/weapons/12",
+            "/weapons/13",
+            "/weapons/14",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:73bbf903f8b8d54ba1039fd7ae11d34e4e563e8c2971f1e3834c60e6373f8a39|search:b1db089a24ea0f175455caaceb3e49fe41373ceba6e759819ce8dfb124279b05": {
+      "status": "accepted",
+      "fingerprint": "8a47073cc9cf952c8480662a1456e12c76b60c945fba6de7ac7eae8f74db8607",
+      "reason": "Reconciled four Army occurrences and nine selectable packages. Shared Camouflage, Infiltration, Surprise Attack and Mimetism reconnaissance roles, contrasting Regular AP fire support and specialist packages with low-cost Irregular Decoy ambushers.",
+      "description": "Scouts and Hardcases are S2 skirmishers with CC 15, PH 13, BTS 0, one VITA, MOV 10-10 cm, Surprise Attack (-3), Camouflage, Infiltration, Mimetism (-3), Terrain (Total) and Stealth. Scouts have BS 12, WIP 13, ARM 1 and BS Attack (AP); Hardcases have BS 11, WIP 12, ARM 0 and Decoy (1). Scouts offer Ohotnik/D-Charges/Shock Mine or PARA Mine (both 27 points/0 SWC), T2 Boarding Shotgun/D-Charges/Shock Mine (23/0), T2 Sniper Rifle/Shock Mine (25/0.5), Ohotnik/D-Charges/E/M Mine with Minelayer (2) (28/0.5), Ohotnik/D-Charges/Flash Pulse/Shock Mine Forward Observer (28/0), or Ohotnik/D-Charges/PARA Mine Lieutenant (27/0). All carry Silenced Pistol and CC Weapon. Hardcases offer Tactical Bow (+1SD) with Light Shotgun (12/0) or Rifle (14/0), both with Boarding Pistol and CC Weapon. Scouts emphasize stronger ranged attributes, AP fire, mines, objective and command choices; Hardcases emphasize inexpensive deceptive ambush and close-range utility. Scouts generate one Regular Order, with the Lieutenant adding one Lieutenant Order; Hardcases generate one Irregular Order. Scouts are AVA 1 in Ariadna and 4 in Tartary; Hardcases are AVA 3 in USARiadna and 1 in StarCo.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/19",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/20",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/46",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/126",
+            "/weapons/129",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/161",
+            "/weapons/165",
+            "/weapons/166"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:952f38efbcc08b0801e3a2f0f3b57074455c2197758c01ae67cdfe020f520bd8|search:af4484ce46e6581df4eca58795db4b838b32f2cd468d85ccd358a7c057345b48": {
+      "status": "accepted",
+      "fingerprint": "c0c1255e37b574258c9b88e0073424ca6157e3f2d09a22673639d78368cbc083",
+      "reason": "Reconciled two Army occurrences and thirteen selectable packages. Shared Forward Deployment and Dogged assault infantry, contrasting armour, stealth, visor and fire support choices with evasive movement, Warhorse and specialist options.",
+      "description": "Marauders and Zouaves are S2 infantry with BS 12, WIP 13, BTS 0, one VITA, Forward Deployment (+10 cm) and Dogged. Marauders are medium infantry with CC 15, PH 12, ARM 3, MOV 10-10 cm, Stealth, Terrain (Jungle) and Courage. They offer Rifle/Heavy Flamethrower (19 points/0 SWC), AP Spitfire (28/1.5), Boarding Shotgun/AP Mine (18/0), MSV1 Sniper Rifle (+1B) (30/0.5), MSV1 Heavy Rocket Launcher (+1B) (23/1.5), Rifle/Heavy Flamethrower Paramedic with MediKit (21/0), or Rifle/Heavy Flamethrower Lieutenant (19/0). All carry Heavy Pistol and CC Weapon. Zouaves are light infantry with CC 16, PH 11, ARM 2, MOV 15-5 cm, Dodge (+3 and +2.5 cm), Warhorse and Religious Troop. They offer AP Rifle/Panzerfaust (21/0), that rifle package with E/M Mine (22/0), with Flash Pulse and Forward Observer (22/0), or as Paramedic with MediKit (23/0); AP Spitfire NCO (30/1) and T2 Marksman Rifle (PS=6)/Shock Mine with Minelayer and Sapper (30/0.5) are additional choices. All carry Assault Pistol and CC Weapon. Marauders emphasize stronger armour, stealth, economical short-range packages and optional visor-equipped fire support; Zouaves emphasize longer initial movement, enhanced Dodge, anti-armour weapons, objective and NCO roles and a Sapper option. Both generate one Regular Order; the Marauder Lieutenant adds one Lieutenant Order. Marauders are AVA 5 in USARiadna and Zouaves AVA 3 in Merovingia.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/44",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/66",
+            "/skills/97",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/10",
+            "/weapons/12",
+            "/weapons/14",
+            "/weapons/27",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/127",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/153",
+            "/weapons/163"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:08ce83495740c01fb72bce3666a318eb73d2dd3b71c53fda6e8b4cf467b426ed|search:4c920307f8064f3c97c9dc2cf417601f10e2ced85a08544f3a69e5715529a5e8": {
       "status": "accepted",
       "fingerprint": "af2fadd92bf21ca451acb6679b7cae55644a6be2778c66054190d04f6c5635e1",

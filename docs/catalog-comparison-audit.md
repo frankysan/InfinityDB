@@ -5191,6 +5191,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with Ariadnan reconnaissance,
 specialist and command cohorts.
 
+### Systematic checkpoint 190 — Ariadnan reconnaissance and specialist infantry
+
+Reconciled seventeen exact Army and Reinforcement occurrences and forty-nine
+distinct or variant-specific selectable packages across eight Units. Accepted
+Foxtrots versus Chasseurs, Scouts versus Hardcases, Briscards versus Moblots
+and Marauders versus Zouaves. All retrieved profile groups matched the pinned
+normalized index; all referenced metadata identities and local modifiers
+resolved. Preserved Reinforcement deployment and specialist differences,
+profile MediKit modifiers and local Lieutenant SWC values.
+
+Report: `local/research/catalog-comparisons/systematic-190-final.json`.
+599 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,158/1,699 items reviewed, including 237/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan
+fire support, airborne and command cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
