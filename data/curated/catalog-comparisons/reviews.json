@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-s2-religious-knight-specialist-command",
+      "endpoints": [
+        "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac",
+        "search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118"
+      ]
+    },
+    {
+      "facet": "unit-s2-martial-arts-knight-assault",
+      "endpoints": [
+        "search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5",
+        "search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118"
+      ]
+    },
+    {
       "facet": "unit-s2-martial-arts-elite-knights",
       "endpoints": [
         "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f",
@@ -6093,6 +6107,21 @@
     }
   },
   "itemReviews": {
+    "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "762b697e14d2e84912f114daf352a27ecaccc123d070bb0f0f9f8171b0e5e606",
+      "reason": "Reconciled two Army variants and six packages, specialist, airborne, hacking, command and 360-degree visor roles, local modifiers and availability. Accepted comparison with Hospitaller Knights."
+    },
+    "search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "61bafc7cd99702ab2faae086ddf9d4a9a242fe7462f61e530945e9db535dc64b",
+      "reason": "Reconciled two Army variants and six packages, lower-cost Martial Arts L2 assault role, Impetuous, Limited Cover, Dodge, specialist, NCO and Lieutenant options. Accepted comparison with Hospitaller Knights."
+    },
+    "search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3068e66ebe8c9ccd57b43ec99c7fce272b39d576400a5500ee4dd351480663ed",
+      "reason": "Reconciled two Army variants and seven packages, shared religious knight role, Martial Arts L2, higher BTS, medical, forward deployment, Firewall and Lieutenant options. Accepted comparisons with Santiago and Teutonic Knights."
+    },
     "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "200c714c0e33a2ee83eda330c2fd9cd7d56c167173b3b2128fbb400d099bdf0f",
@@ -11610,6 +11639,198 @@
     }
   },
   "pairReviews": {
+    "search:4cfd0fc69bf220d615f84d5dc32f8014d3ab507a1caa9a89ef1dd1972c88c1ac|search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118": {
+      "status": "accepted",
+      "fingerprint": "d96fd2aa47fd4ae7f4069667f29365f8f7a4c07f00265de79a06b6ce04572590",
+      "reason": "Reconciled four Army occurrences and thirteen selectable packages, shared religious knight role, medical, command, hacking and deployment options, modifiers, Orders and availability.",
+      "description": "Hospitaller and Santiago Knights are S2 heavy infantry with BS 14, WIP 13, ARM 4, two VITA, Frenzy, Religious Troop and Stealth. Hospitallers have CC 22, PH 14, BTS 6, MOV 10-10 cm and Martial Arts L2; Santiago have CC 23, PH 13, BTS 3, MOV 15-5 cm, Martial Arts L1, Dodge (+2.5), Terrain (Zero-G), 360° Visor and Specialist Operative. Hospitallers offer MULTI Rifle (PS=6) with Firewall (-3) (27 points/0 SWC), HMG (32/1.5), Boarding Shotgun with E/Mitter (PS=6) (26/0), MULTI Rifle (PS=6) Doctor with MediKit (30/0), or Forward Deployment (+20 cm) Boarding Shotgun with Contender and D-Charges (32/0). The MULTI Rifle/Firewall and HMG Lieutenant alternatives cost 27/0 and 32/1. All carry Pistol and DA CC Weapon (PS=5). Santiago offer Spitfire with E/M Grenades (33/1.5), MULTI Rifle Killer Hacker with Firewall (-3) (31/0), or Combat Jump and Super-Jump (Jet Propulsion) Boarding Shotgun (+1B) with Flash Pulse and Shock Mine (36/0, or 38/0 with Killer Hacking Device). Spitfire and MULTI Rifle Killer Hacker Lieutenant alternatives cost 33/0 and 31/0. All Santiago carry D-Charges, Boarding Pistol and DA CC Weapon (PS=6). Hospitallers emphasize higher BTS, melee training, conventional fire support and medical recovery; Santiago emphasize mobile specialist, airborne and hacking utility. All generate one Regular Order; Lieutenant options add one Lieutenant Order. Hospitallers are AVA 5 in Military Orders and 3 in Svalarheima; Santiago are AVA 3 in Military Orders and 1 in Starmada.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/20",
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/32",
+            "/filters/extras/44",
+            "/filters/extras/45",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/10",
+            "/filters/extras/33",
+            "/filters/extras/43",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/1",
+            "/skills/11",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/37",
+            "/skills/39",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/82",
+            "/skills/113",
+            "/equips/7",
+            "/equips/11",
+            "/equips/17",
+            "/equips/18",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/59",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5|search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118": {
+      "status": "accepted",
+      "fingerprint": "6aea65a5c0d19695e9994c12135efff8f3b7bc526343f1f5c234918308abff0c",
+      "reason": "Reconciled four Army occurrences and thirteen selectable packages, shared Martial Arts L2 and religious knight role, conventional versus Impetuous assault, command and specialist alternatives, modifiers, Orders and availability.",
+      "description": "Hospitaller and Teutonic Knights are S2 heavy infantry with CC 22, PH 14, WIP 13, two VITA, Martial Arts L2 and Religious Troop. Hospitallers have BS 14, ARM 4, BTS 6, MOV 10-10 cm, Stealth and Frenzy; Teutonic Knights have BS 13, ARM 3, BTS 3, MOV 15-5 cm, Limited Cover, Impetuous, Dodge (+3 and +2.5 cm) and Terrain (Jungle). Hospitallers offer MULTI Rifle (PS=6) with Firewall (-3) (27 points/0 SWC), HMG (32/1.5), Boarding Shotgun with E/Mitter (PS=6) (26/0), MULTI Rifle (PS=6) Doctor with MediKit (30/0), or Forward Deployment (+20 cm) Boarding Shotgun with Contender and D-Charges (32/0). The MULTI Rifle/Firewall and HMG Lieutenant alternatives cost 27/0 and 32/1. Teutonic Knights offer Light Shotgun/Panzerfaust (18/0, or 19/0 with Firewall (-3)), Missile Launcher/Zapper with BS Attack (-3) (28/1.5), Submachine Gun/Panzerfaust Specialist Operative (19/0), Spitfire NCO with X Visor (29/1.5), or Light Shotgun/Panzerfaust Lieutenant (18/0). Both carry Pistol and DA CC Weapon (PS=5). Hospitallers provide stronger protection, BS and medical support; Teutonic Knights offer cheaper, faster assault and additional Impetuous activation with more restricted cover. All generate one Regular Order; Teutonic Knights also have one Impetuous Order, and Lieutenant options add one Lieutenant Order. Hospitallers are AVA 5 in Military Orders and 3 in Svalarheima; Teutonic Knights are AVA 3 in Military Orders and 2 in PanOceania.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/20",
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/33",
+            "/filters/extras/44",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/39",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/39",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/82",
+            "/skills/88",
+            "/skills/98",
+            "/equips/7",
+            "/equips/15",
+            "/equips/18",
+            "/weapons/31",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/62",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:4ccafe698380c38c1caff68a732747d7ae458dc45f2c7af02d4a54bad3d8908f|search:56eb0255b8ca3db7d9b86c14386db907abad9aa1baca9f3b1c47cf079b909004": {
       "status": "accepted",
       "fingerprint": "3b2e6ed0deea41d5a284b96cbd60999d3d1ab0c6c7717d9c41952daebd925660",

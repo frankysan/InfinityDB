@@ -5051,6 +5051,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue elite and specialized S2 heavy infantry, including related
 knights, Bronzes and Hortlak Janissaries where comparisons fit.
 
+### Systematic checkpoint 182 — Hospitaller, Santiago and Teutonic Knights
+
+Reconciled six exact Army occurrences and nineteen selectable packages.
+Accepted Hospitaller versus Santiago for specialist and command roles, and
+Hospitaller versus Teutonic for conventional versus lower-cost Impetuous
+assault infantry. Preserved local modifiers, deployment, medical and hacking
+options, command Orders, cover limitations and Army availability.
+
+Report: `local/research/catalog-comparisons/systematic-182-final.json`.
+573 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,106/1,699 items reviewed, including 185/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue specialized S2 heavy infantry, including Bronzes and Hortlak
+Janissaries where meaningful comparisons fit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
