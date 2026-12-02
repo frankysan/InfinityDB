@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-elite-bts9-strategos-tag",
+      "endpoints": [
+        "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a",
+        "search:771b3956db58b603cd187e60cb3252b05c285dc504f4d18a3c251093e3a9a37c"
+      ]
+    },
+    {
       "facet": "unit-escape-system-tag-operator",
       "endpoints": [
         "search:cd7a66733d5d7147c908bea8bc128c4f0ae98b014fa696f3d40e879e8078573d",
@@ -5876,6 +5883,16 @@
     }
   },
   "itemReviews": {
+    "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ef55924fe3afdae02a2d4a455bd0e2a591910ec37abf35c99d01cc5d4e1e7b5",
+      "reason": "Reconciled both exact Army variants and occurrences, ordinary and Lieutenant Strategos L2 selections, MSV2, Remote Presence, mandatory three-point Ancillary Karkata, AVA and all local modifiers. Accepted comparison with Avatar."
+    },
+    "search:771b3956db58b603cd187e60cb3252b05c285dc504f4d18a3c251093e3a9a37c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43501797c25e4e60a8beaf20eb6de24d388165fe009bc935f82e81c2a9cf0470",
+      "reason": "Reconciled sole exact Army variant and occurrence, mandatory Lieutenant with additional Command Token, Strategos L2, Mnemonica, Mimetism (-6), Immunity (Possessed), Sepsitor Plus, mandatory three-point Ancillary Staldron and all local modifiers. Accepted comparison with Marut."
+    },
     "search:f09bdc78a054dfece8d5279bc7c5c8940329281c61fc72fa885845b9be4e5aad": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fe071c86c97bd40dc3d97d551ffc1ed7dc802a306d2dc2640fc7da779c97f704",
@@ -11128,6 +11145,130 @@
     }
   },
   "pairReviews": {
+    "search:658c0924a8f388548a7e856109e19d434a63fdbf972fc5fc1c083e675345160a|search:771b3956db58b603cd187e60cb3252b05c285dc504f4d18a3c251093e3a9a37c": {
+      "status": "accepted",
+      "fingerprint": "886829fde3bad6d0e551ad7f381ba85db8e6d6088634852a6091739a7bd9131f",
+      "reason": "Reconciled the single Avatar and both Marut variants against all three exact Army occurrences and local modifiers. Compared three selectable packages, Strategos scope and Lieutenant Order generation, Mnemonica and Remote Presence, distinct firepower and defensive attributes, and mandatory ancillary remotes.",
+      "description": "Avatar and Marut are elite S7 TAGs sharing MOV 15-10 cm, BS 15, BTS 9, three STR, Courage, BS Attack (SR-1), Dodge (PH=11), Gizmokit (PH=13), Tactical Awareness, ECM: Guided (-6), MULTI HMG and a mandatory three-point unarmed Ancillary specialist remote. Avatar has ARM 9, CC 19, PH 16, WIP 17, Dodge (+2.5 cm), Mimetism (-6), Immunity (Possessed), Strategos L2 and Mnemonica. Its sole 122-point/3 SWC selection is Lieutenant (+1 Command Token), with MULTI HMG, Sepsitor Plus and DA CC Weapon (PS=4). Marut has ARM 8, CC 18, PH 17, WIP 15, CC Attack (+1B), Terrain (Total), Remote Presence and Multispectral Visor L2. Both its 86-point/1.5 SWC ordinary and 90-point/2 SWC Lieutenant selections have MULTI HMG, Heavy Flamethrower, Pulzar and AP CC Weapon (PS=3); only the Lieutenant selection has Strategos L2. All selections list one Regular and one Tactical Awareness Order; the Lieutenant selections also list one Lieutenant Order, converted to a Regular Order by Strategos L2 during Order Count. Strategos L2 also provides two reserve Troopers with their Peripherals and a Combat Group transfer without spending a Command Token in the relevant Tactical Phase step. Avatar can use Mnemonica on entering a Null State to transfer WIP 17, Mnemonica and Lieutenant status with its associated abilities to an eligible allied Cube or REM host; this is a command-continuity mechanism, not repair of the Avatar. Marut instead has Remote Presence, allowing a second Unconscious level and recovery from either level with one successful Engineer or GizmoKit repair roll. Avatar emphasizes Mimetism, higher ARM, Possessed protection, Sepsitor and command continuity; Marut offers substantially lower cost, MSV2 detection and shooting capability, repair resilience and optional command commitment. Both remotes have S1, MOV 15-10 cm, ARM 0, BTS 3, one STR, Courage, Dodge (+3), Mimetism (-3), Specialist Operative and no generated Orders. Avatar's Staldron has PH 11 and WIP 13; Marut's Karkata has PH 10, WIP 12 and Terrain (Total). Avatar has AVA 1 in Combined Army; Marut has AVA 1 in ALEPH and 2 in Operations. These are cross-Army functional comparisons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/peripheral/5",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/37",
+            "/filters/extras/40",
+            "/filters/extras/42",
+            "/filters/extras/50"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, command modifiers, local availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/19",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/52",
+            "/filters/extras/62",
+            "/filters/extras/65"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, command modifiers, local availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/peripheral/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/19",
+            "/filters/extras/43",
+            "/filters/extras/45",
+            "/filters/extras/50",
+            "/filters/extras/60",
+            "/filters/extras/63"
+          ],
+          "section": "Exact TAG and ancillary profiles, selectable loadouts, command modifiers, local availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/33",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/71",
+            "/skills/74",
+            "/skills/77",
+            "/skills/80",
+            "/skills/86",
+            "/equips/13",
+            "/equips/29",
+            "/weapons/6",
+            "/weapons/47",
+            "/weapons/76",
+            "/weapons/107",
+            "/weapons/108",
+            "/weapons/109",
+            "/weapons/142",
+            "/weapons/146"
+          ],
+          "section": "Canonical skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            103
+          ],
+          "section": "Mnemonica: command transfer and eligible host"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            110
+          ],
+          "section": "Remote Presence: second Unconscious level and repair"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            113
+          ],
+          "section": "Strategos L2: deployment, Lieutenant Orders and combat-group transfer"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:cd7a66733d5d7147c908bea8bc128c4f0ae98b014fa696f3d40e879e8078573d|search:f09bdc78a054dfece8d5279bc7c5c8940329281c61fc72fa885845b9be4e5aad": {
       "status": "accepted",
       "fingerprint": "8028f071ba789a43b7212b106148b8c8c3d97e806cf69a2ccf8fdc25982570f7",

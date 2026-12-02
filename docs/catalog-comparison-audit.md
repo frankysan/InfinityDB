@@ -4617,6 +4617,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: investigate Avatar and Marut as high-end BTS 9 TAG alternatives,
 then continue remaining TAG configurations.
 
+### Systematic checkpoint 157 — Avatar and Marut
+
+Reconciled all three exact Avatar and Marut variants and occurrences, with
+three selectable packages and mandatory Staldron/Karkata companions.
+Accepted an elite BTS 9 TAG comparison, preserving Strategos L2 scope,
+Lieutenant Order conversion, Avatar's additional Command Token and Mnemonica,
+Marut's optional command selection, MSV2 and Remote Presence repair behavior,
+and the distinct weapon packages, defensive attributes and Army availability.
+
+Report: `local/research/catalog-comparisons/systematic-157-final.json`.
+541 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,052/1,699 items reviewed, including 131/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: investigate Maghariba Guard and Raicho as heavy ARM 8 TAG alternatives,
+then continue remaining TAG configurations.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
