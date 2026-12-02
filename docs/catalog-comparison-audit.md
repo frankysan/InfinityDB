@@ -3940,6 +3940,33 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Sharvara and Dawon, and comparable close-combat REMs, subject
 to exact source and current review coverage.
 
+### Systematic checkpoint 124 — Sharvara and Dawon
+
+Reviewed two pending Units across five Army-local occurrences and five
+exact payload variants, inspecting every corresponding archive record.
+Accepted one close-combat REM comparison.
+
+Sharvara and Dawon share CC 22, BS 11, WIP 12, BTS 3, one STR,
+Remote Presence and Dodge bonuses. Sharvara emphasize forward
+deployment, mobility, Natural Born Warrior and CC Attack (-6);
+Dawon emphasize Martial Arts L2, Immunity (Enhanced), Dogged and
+close-range weapon packages. Preserve Sharvara's DA CC Weapon
+(PS=7), Dawon's E/M or Shock CC Weapon (PS=6), loadout-specific
+Burst modifiers and distinct silhouette, MOV and ARM attributes.
+
+Sharvara have AVA 1 in ALEPH and 2 in Operations. Dawon have AVA 5
+in ALEPH and Ank Program reinforcements, and 2 in Operations.
+Reinforcement identity and skill ordering do not change the Dawon
+gameplay package.
+
+Report: `local/research/catalog-comparisons/systematic-124-final.json`.
+505 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+994/1,699 items reviewed, including 73/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: review residual REM coverage and select the next coherent
+unreviewed Unit group using the exact index and current audit.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

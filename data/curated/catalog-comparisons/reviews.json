@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-close-combat-remote",
+      "endpoints": [
+        "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188",
+        "search:f177615ba2b658392c6a32b0df594bc85be2041234bd3e5affdf64369fe305b2"
+      ]
+    },
+    {
       "facet": "unit-evo-support-remote",
       "endpoints": [
         "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d",
@@ -5624,6 +5631,16 @@
     }
   },
   "itemReviews": {
+    "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dc0b895f07dbdb6c40e55287019f0580348ef57015a6442c1adad9e52851d78f",
+      "reason": "Verified pinned Army source, three exact indexed variants and all three archive occurrences. Dawon: S2 close-combat REM with Martial Arts L2, Immunity (Enhanced), Dogged, Religious Troop, ECM: Hacker (-3), Dodge bonuses and five distinct weapon packages. Preserve ALEPH/Ank AVA 5 versus Operations AVA 2, reinforcement identity, MULTI Pistol (+1B), loadout-specific Chain Rifle/Pulzar modifiers and PS=6 CC weapons. Compare Sharvara."
+    },
+    "search:f177615ba2b658392c6a32b0df594bc85be2041234bd3e5affdf64369fe305b2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "02249a956e041379f6cfbbc1468ed92584f25935c6ab6a0519a287be10529295",
+      "reason": "Verified pinned Army source, two exact indexed variants and both archive occurrences. Sharvara: S3 mobile close-combat REM with Forward Deployment (+10 cm), Super-Jump, Stealth, Mimetism (-3), Natural Born Warrior, CC Attack (-6) and Dodge bonuses. Preserve three ranged weapon packages, shared E/Marat, DA CC Weapon (PS=7), PARA CC Weapon and ALEPH AVA 1 versus Operations AVA 2. Compare Dawon."
+    },
     "search:bd6c4962ba402d5d0c8056fe499829fcee1457e09235818269e2b8992f56a04b": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8b27c197e37bdd1e5e98c9e93f4edb5e18dba0609277214d560c1aa6a382f041",
@@ -10586,6 +10603,107 @@
     }
   },
   "pairReviews": {
+    "search:e5b6333137a31f0ef85465eb811f06ed89fb15922e091ce04448cccec4144188|search:f177615ba2b658392c6a32b0df594bc85be2041234bd3e5affdf64369fe305b2": {
+      "status": "accepted",
+      "fingerprint": "531bc97ecbb9e81ac5885716d27acfb77c1544985984b88dd440d9599d312fc0",
+      "reason": "Reviewed all five exact payload variants and archive occurrences, including Dawon reinforcement availability, weapon modifiers and Army-local qualifiers. Compare mobile close-combat REMs available together in ALEPH and Operations, retaining distinct combat skills and weapon packages.",
+      "description": "Sharvara and Dawon share CC 22, BS 11, WIP 12, BTS 3, one STR, Remote Presence and Dodge (+3, +5 cm). Sharvara are 15–19-point S3 REMs with MOV 6-6, Forward Deployment (+10 cm), Super-Jump, Stealth, Mimetism (-3), Natural Born Warrior and CC Attack (-6). All three loadouts carry E/Marat, DA CC Weapon (PS=7) and PARA CC Weapon, plus combinations of Light Shotgun, Adhesive Launcher Rifle and Heavy Riotstopper. Dawon are 18–20-point S2 REMs with MOV 6-4, PH 13, ARM 1, Martial Arts L2, Immunity (Enhanced), Dogged, Religious Troop and ECM: Hacker (-3). They carry MULTI Pistol (+1B), E/M or Shock CC Weapon (PS=6) and Chain Rifle/Flammenspeer, Pulzar/Blitzen or Boarding Shotgun packages. Sharvara emphasize early positioning, mobility and close-combat disruption; Dawon emphasize resilient close-range attacks and Martial Arts. Sharvara have AVA 1 in ALEPH and 2 in Operations; Dawon have AVA 5 in ALEPH and Ank Program reinforcements, and 2 in Operations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/6",
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/33",
+            "/filters/extras/53",
+            "/filters/extras/54"
+          ],
+          "section": "Both profiles, options, AVA and qualifier identities"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/46",
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/33",
+            "/filters/extras/55",
+            "/filters/extras/56"
+          ],
+          "section": "Operations availability and matching weapon packages"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/13",
+            "/filters/extras/19"
+          ],
+          "section": "Dawon reinforcement profile, unchanged weapon packages and qualifier mappings"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/71",
+            "/skills/74",
+            "/equips/31",
+            "/weapons/0",
+            "/weapons/28",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/61",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/79",
+            "/weapons/97",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/128",
+            "/weapons/142",
+            "/weapons/147"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:0bceb2ae32ba99f2fb35c0e29c9cb691155fa2a3abe3223091f7de54e51e843d|search:d7eea21f30d7931146caa34a2304d1ccfec2ad0051e8a52ecd2daf1ffaf4a334": {
       "status": "accepted",
       "fingerprint": "798e824725c20edd034914d7bb1d052925f64493daf40f168d7eff937b79d9e8",
