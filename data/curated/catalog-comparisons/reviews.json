@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-mounted-synchronized-team",
+      "endpoints": [
+        "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606",
+        "search:f23db09b347162b8711066bf983e24704172064ce9d0ff59c9aa28dbe3adc2e6"
+      ]
+    },
+    {
       "facet": "unit-synchronized-infantry-support-team",
       "endpoints": [
         "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad",
@@ -5708,6 +5715,16 @@
     }
   },
   "itemReviews": {
+    "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c5bf5c0ea23667cdae86c3f03e5183a89f123f09814c6305eac5f0a6778b6d6a",
+      "reason": "Reviewed both exact O-12 and Starmada variants, seven controller packages, explicit zero, one and two Sidebot configurations, exact Dodge and BS Attack modifiers and mounted profile. Accepted comparison with Zondnautica."
+    },
+    "search:f23db09b347162b8711066bf983e24704172064ce9d0ff59c9aa28dbe3adc2e6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2669cf40dec58383c1b5f958818293c5b0d7230525462571739de94d3c1ecff0",
+      "reason": "Reviewed both exact Nomads and Tunguska variants, three top-level choices with corresponding mounted and dismounted forms, mandatory dismounted Zondmate attachment, local modifiers and AVA differences. Accepted comparison with Lawkeepers."
+    },
     "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8393f9f0d653650f3531a35b042a607ff0f7722d3d9a01291976e6c2856b24ba",
@@ -10765,6 +10782,111 @@
     }
   },
   "pairReviews": {
+    "search:c9f734e66db4ea32649b43cccd4cecd9322fddad0d37d4a819834ee9ab3ec606|search:f23db09b347162b8711066bf983e24704172064ce9d0ff59c9aa28dbe3adc2e6": {
+      "status": "accepted",
+      "fingerprint": "91daaa443430681283c20503c98b89c783e2ba5a3533a498ca6b8ea63c8ccc6e",
+      "reason": "Reviewed all four exact indexed variants and archive occurrences, resolved top-level mounted/dismounted package inclusions and mandatory Zondmate versus optional Sidebot quantities, local modifiers and order quantities. Compare mobile motorcycle units with Synchronized REM support while preserving the distinct transformation and attachment structures.",
+      "description": "Zondnautica and Lawkeepers are Impetuous motorcycle troops with BS 12, WIP 13, Courage, Mimetism (-3) and Limited Cover, generating one Regular and one Impetuous Order per selected package. Zondnautica offers Spitfire (25 points, 1.5 SWC), Boarding Shotgun (17 points) and Combi Rifle Hacker (23 points, 0.5 SWC) packages in Nomads (AVA 1) and Tunguska (AVA 3). Each includes corresponding mounted and dismounted profiles of the same selected troop, not two independently selected infantry models. The mounted S4 profile has ARM 3, MOV 20-10 cm, AI Motorcycle, Chain Rifle and Smoke Grenade Launcher; the dismounted S2 profile has ARM 2, MOV 10-10 cm and includes the S5 Synchronized Zondmate carrying the Chain Rifle and Smoke Grenade Launcher. Both rider forms and Zondmate have Transmutation (Auto); the Zondmate is not independently selectable. Lawkeepers are S4 light infantry with ARM 2, MOV 20-15 cm, Motorcycle, Specialist Operative, BS Attack (SR-1), Dodge (+5 cm) and Dodge (+3), with AVA 2 in O-12 and Starmada. The 18-point Boarding Shotgun option has no Sidebot; Combi Rifle and Red Fury options cost 20 and 25 points without a Sidebot, or four points more per included Sidebot, with explicit single and double Sidebot packages. Each S1 Sidebot has MOV 20-15 cm, Courage, Mimetism (-3) and Heavy Riotstopper. Unlike Zondnautica's form-dependent Zondmate, these optional Synchronized REMs accompany the mounted Lawkeeper; no separate dismounted Lawkeeper profile is listed in the pinned payload. Zondnautica favors smoke-supported mobility, transformation and selectable hacking, while Lawkeepers offer faster mounted movement, built-in specialist capability and optional non-lethal support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/23",
+            "/filters/peripheral/5",
+            "/filters/extras/47"
+          ],
+          "section": "Tunguska mounted/dismounted package and Zondmate, exact local qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/25",
+            "/filters/peripheral/8",
+            "/filters/extras/54"
+          ],
+          "section": "Nomads corresponding Zondnautica variants and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/48",
+            "/filters/extras/14",
+            "/filters/extras/0",
+            "/filters/extras/12",
+            "/filters/peripheral/3",
+            "/filters/extras/49"
+          ],
+          "section": "O-12 Lawkeeper mounted profile and zero, one or two Sidebots"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/49",
+            "/filters/extras/15",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/peripheral/3",
+            "/filters/extras/50"
+          ],
+          "section": "Starmada corresponding Lawkeeper packages and local attachment identity"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/8",
+            "/skills/88",
+            "/skills/98",
+            "/skills/78",
+            "/skills/77",
+            "/skills/63",
+            "/skills/14",
+            "/skills/61",
+            "/skills/113",
+            "/equips/24",
+            "/equips/3",
+            "/equips/8",
+            "/weapons/154",
+            "/weapons/37",
+            "/weapons/151",
+            "/weapons/130",
+            "/weapons/36",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/128",
+            "/weapons/113",
+            "/weapons/143",
+            "/weapons/79"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad|search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
       "status": "accepted",
       "fingerprint": "16c538f695820dc3ca76e768ec46d4e1facc5a1baa3c2accbe6cade5ba028483",

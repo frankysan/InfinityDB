@@ -4218,6 +4218,27 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: remaining controller/Peripheral teams, including mounted teams,
 then vehicle pilots and other distinct multi-profile Units.
 
+### Systematic checkpoint 136 — Zondnautica and Lawkeepers
+
+Reviewed four exact variants and corresponding archive occurrences,
+including mounted/dismounted profile inclusions, attachment quantities,
+Army-local modifiers and N5.3 Peripheral rules (file page 106).
+Accepted one mounted-team comparison. Preserve Zondnautica's three
+selectable packages with corresponding mounted and dismounted forms,
+form-dependent Zondmate, smoke and Hacker option, and Nomads versus
+Tunguska AVA. Distinguish Lawkeepers' mounted-only Army profile and
+explicit zero, one or two Sidebot configurations, Specialist Operative,
+BS Attack and Dodge modifiers. Both units generate one Regular and one
+Impetuous Order per selected package.
+
+Report: `local/research/catalog-comparisons/systematic-136-final.json`.
+517 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,013/1,699 items reviewed, including 92/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining controller/Peripheral teams, then vehicle pilots and
+other distinct multi-profile Units.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
