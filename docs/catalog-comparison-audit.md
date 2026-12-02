@@ -5155,6 +5155,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with remaining assault infantry
 and specialist cohorts, including Caledonian and other related units.
 
+### Systematic checkpoint 188 — Caledonian and Ariadnan assault infantry
+
+Reconciled fourteen exact Army occurrences and thirty-one selectable
+packages across eight Units. Accepted Wulvers versus Cadin, Greys versus
+Mormaers, Cameronians versus Dog-Warriors and Scots Guards versus
+Frontoviks. All retrieved profile groups matched the pinned normalized
+index; all referenced metadata identities and local modifiers resolved.
+Preserved Dog-Warrior Transmutation profiles, differing Order generation,
+and the Scots Guards profile skill entry for MediKit (PH=14).
+
+Report: `local/research/catalog-comparisons/systematic-188-final.json`.
+591 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,142/1,699 items reviewed, including 221/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan
+assault, command and specialist cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

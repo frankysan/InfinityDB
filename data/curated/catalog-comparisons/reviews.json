@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-wulver-cadin-assault",
+      "endpoints": [
+        "search:27090fe045517cdb351dfc8c7409179e5beae4aa16c7e5a427d3e3a2229b7d0a",
+        "search:79b6d48cf4a8972195f94418bac97f764bc90d32d750a9a61245fe6aecd280a5"
+      ]
+    },
+    {
+      "facet": "unit-caledonian-heavy-infantry-fire-support",
+      "endpoints": [
+        "search:42de874c059893cf213d76b2eaa425075b92b977e04cf4405f908333dd6b91b7",
+        "search:c853ef4b1dad36dedf55c0918bbb90b57c053b7b11427c380efcc4aab0b3187e"
+      ]
+    },
+    {
+      "facet": "unit-immunity-arm-impetuous-dog-warriors",
+      "endpoints": [
+        "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279",
+        "search:83c98016c67f8ebe1bf105b6d5260d2250edd32f954996dfa37b2bdc9c63792b"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-mimetism-specialist-fire-support",
+      "endpoints": [
+        "search:7b996658dd1cc8562919c11a91b4cf3dfb06d303d621660847e92889799a8ea4",
+        "search:b60d4c7670e54e8e6d496235de32193a0a448b9dff758e4d67a08c821046378d"
+      ]
+    },
+    {
       "facet": "unit-jet-propulsion-airborne-specialists",
       "endpoints": [
         "search:d62c91a1aa3cb9826c23b3335fc88b10c552f499f53d4465f0abdfd22bcb7ce8",
@@ -6205,6 +6233,46 @@
     }
   },
   "itemReviews": {
+    "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9159b21c64933b5eae97f76062bda2ff5db4201048d5b7f06e334a98d2d937c2",
+      "reason": "Reconciled two Army occurrences and single package, initial and alternate Transmutation profiles, Immunity (ARM), Berserk, jump mobility, smoke and Orders. Accepted comparison with Cameronians."
+    },
+    "search:27090fe045517cdb351dfc8c7409179e5beae4aa16c7e5a427d3e3a2229b7d0a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5e67d1a8a6fb486ae129383bffa11b13ad9ebcba3d2977dcd3748896497dccd6",
+      "reason": "Reconciled Caledonian occurrence and four packages, Martial Arts L3, Berserk, Discover, Natural Born Warrior, Climbing Plus and ranged alternatives. Accepted comparison with Cadin."
+    },
+    "search:42de874c059893cf213d76b2eaa425075b92b977e04cf4405f908333dd6b91b7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fcc89daee89316602d062b726327952ad8df167932e1847731a902927c42f846",
+      "reason": "Reconciled Caledonian occurrence and five packages, Dogged, Frenzy, Warhorse, Immunity modifiers, firing and Lieutenant options. Accepted comparison with Mormaers."
+    },
+    "search:79b6d48cf4a8972195f94418bac97f764bc90d32d750a9a61245fe6aecd280a5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "82271701b2f10970cc057f5196f7883c6cca5ba536193446774997bdd373c020",
+      "reason": "Reconciled three Army occurrences and single package, identical Wulver attributes, Martial Arts L1, Berserk (+6), CC Attack modifier and distinctive weapons. Accepted comparison with Wulvers."
+    },
+    "search:7b996658dd1cc8562919c11a91b4cf3dfb06d303d621660847e92889799a8ea4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bdf89081c56702ae72d32da974678a0b1df0b8b5a3f8860ee783c0dcff116d72",
+      "reason": "Reconciled three Army occurrences and seven packages, Mimetism, Warhorse, fire support, Engineer, Paramedic, MSV1 and Lieutenant options. Accepted comparison with Scots Guards."
+    },
+    "search:83c98016c67f8ebe1bf105b6d5260d2250edd32f954996dfa37b2bdc9c63792b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "36139d70af0f6996d967e1ee39bfb95d88c1d1367ee37eeb22352a4acccf622c",
+      "reason": "Reconciled Caledonian occurrence and single package, S6 warband, Immunity (ARM), Natural Born Warrior, jump mobility, smoke and Orders. Accepted comparison with Dog-Warriors."
+    },
+    "search:b60d4c7670e54e8e6d496235de32193a0a448b9dff758e4d67a08c821046378d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "783ba84b8fb39eeab8c6704d5de503d0105c849463e5be0b0375ce5e40082ec3",
+      "reason": "Reconciled two Army occurrences and eight packages, universal Forward Observer, NCO, Mimetism, profile MediKit modifier, Camouflage, deployment and specialist options. Accepted comparison with Frontoviks."
+    },
+    "search:c853ef4b1dad36dedf55c0918bbb90b57c053b7b11427c380efcc4aab0b3187e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fcd215bc21fa9b16fed585650044ffeca69d4ee26b668f713c43b1dc60aaa63a",
+      "reason": "Reconciled Caledonian occurrence and four packages, NWI, ARM and IMM-B Immunity, firing modifiers, Tactical Awareness and Lieutenant (+1 Order). Accepted comparison with Greys."
+    },
     "search:35d67b9ff829966112bf1a4cd00860287307bded217b99d4a352fe5c202aecca": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fa76a24c0359e8273b7406240acce3e0d4a1d8129392ab4d1b8c5c7cfde704e5",
@@ -11877,6 +11945,353 @@
     }
   },
   "pairReviews": {
+    "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279|search:83c98016c67f8ebe1bf105b6d5260d2250edd32f954996dfa37b2bdc9c63792b": {
+      "status": "accepted",
+      "fingerprint": "03ef666fa817b89ff259d6308d22336059a6df561dc5d2b2ea085baf212a8336",
+      "reason": "Reconciled three Army occurrences and two selectable packages. Shared Irregular Impetuous smoke/chain-rifle warbands, with distinct Transmutation, protection and melee capabilities.",
+      "description": "Cameronians and Dog-Warriors share warband classification, BS 10, WIP 12, MOV 15-10 cm, Courage, Super-Jump, Impetuous, Immunity (ARM), No Cover and Dodge (+2.5 cm). Cameronians have a single S6 profile with CC 23, PH 16, ARM 4, BTS 3, two VITA and Natural Born Warrior. Their 18-point/0 SWC package has Chain Rifle (+1B), Smoke Grenades, Grenades (PS=6) and T2 CC Weapon (PS=4). Dog-Warriors have initial S2 CC 21, PH 14, ARM 1, BTS 0 and three VITA as listed in Army, with Transmutation (1) and Berserk. Their alternate S6 profile has CC 23, PH 16, ARM 3, BTS 3, retains the listed three-VITA value and all initial skills except Transmutation. Their 21/0 package has Chain Rifle (+1B), Grenades (PS=6), Smoke Grenades and AP CC Weapon (PS=4). Cameronians emphasize immediate large-profile protection, Natural Born Warrior and lower cost; Dog-Warriors emphasize two-profile Transmutation, Berserk and distinct melee ammunition. Both generate one Irregular and one Impetuous Order. Cameronians are AVA 3 in Caledonia; Dog-Warriors are AVA 2 in Ariadna and 3 in Tartary.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/22",
+            "/filters/extras/39",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/21",
+            "/filters/extras/36",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/22",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/37",
+            "/skills/40",
+            "/skills/58",
+            "/skills/78",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/6",
+            "/weapons/37",
+            "/weapons/75",
+            "/weapons/152",
+            "/weapons/162"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:27090fe045517cdb351dfc8c7409179e5beae4aa16c7e5a427d3e3a2229b7d0a|search:79b6d48cf4a8972195f94418bac97f764bc90d32d750a9a61245fe6aecd280a5": {
+      "status": "accepted",
+      "fingerprint": "e364d306dee6c70b9d59b77053f74cd68bc69591e6780394ea080be1e2063ed2",
+      "reason": "Reconciled four Army occurrences and five selectable packages. Identical base Wulver attributes and shared assault skills, contrasted by Martial Arts, Berserk, close-combat modifiers, Discover and weapon choices.",
+      "description": "Wulver Grenadiers and Cadin FirstStrike Donn are S2 warbands with identical CC 23, BS 12, PH 14, WIP 13, ARM 3, BTS 3, two VITA and MOV 15-5 cm. Both have Frenzy, Courage, Dodge (+5 cm), Natural Born Warrior and Climbing Plus. Wulvers have Martial Arts L3, Berserk (+3) and Discover (+6); Cadin has Martial Arts L1, Berserk (+6) and CC Attack (+1B). Wulvers offer Heavy Shotgun/Panzerfaust (30 points/0 SWC), Mk12 (34/0), T2 Rifle/Light Shotgun (29/0) or AP Spitfire (37/1); all carry Grenades (+1B), Boarding Pistol (PS=6) and AP + Shock CC Weapon (PS=5). Cadin offers T2 Boarding Shotgun, Flammenspeer, E/M Grenades (+1B), Boarding Pistol (PS=6) and AP + T2 CC Weapon (PS=5) for 30/0. Wulvers emphasize stronger Martial Arts, enhanced Discover and a choice of ranged assault weapons; Cadin emphasizes Berserk and additional close-combat Burst with a distinctive short-range anti-armour and E/M loadout. Both generate one Regular Order. Wulvers are AVA 5 in Caledonia; Cadin is AVA 1 in Ariadna, Caledonia and Kosmoflot.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/40",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/44",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/40",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/42",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/2",
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/53",
+            "/skills/74",
+            "/skills/82",
+            "/weapons/4",
+            "/weapons/5",
+            "/weapons/14",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/59",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/75",
+            "/weapons/82",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/127",
+            "/weapons/161",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:42de874c059893cf213d76b2eaa425075b92b977e04cf4405f908333dd6b91b7|search:c853ef4b1dad36dedf55c0918bbb90b57c053b7b11427c380efcc4aab0b3187e": {
+      "status": "accepted",
+      "fingerprint": "aadf2ab2872444cf3e0dea60b0bbafcbdd83a91782ebc85fe0803b083445d8fb",
+      "reason": "Reconciled two Army occurrences and nine selectable packages. Shared Caledonian one-VITA BS 13 heavy infantry with Courage, IMM-B Immunity and firing modifiers, contrasted by Dogged/NWI, armour, mobility and command options.",
+      "description": "Highlander Greys and Caledonian Mormaers are S2 heavy infantry with BS 13, PH 13, BTS 0, one VITA, Courage, Immunity (IMM-B) and modified BS Attack. Greys have CC 23, WIP 12, ARM 3, MOV 15-5 cm, Frenzy, BS Attack (SR-1), Berserk (+3), Warhorse, Immunity (Shock) and Dogged. They offer T2 Rifle/Light Shotgun (+1B)/Grenades (25 points/0 SWC), HMG (28/1.5) or T2 Boarding Shotgun (+1B)/Grenades (20/0), with Lieutenant alternatives of the rifle and HMG at the same costs. All carry Smoke Grenades, AP Heavy Pistol and AP CC Weapon (PS=6). Mormaers have CC 17, WIP 13, ARM 5, MOV 10-10 cm, BS Attack (SR-2), BS Attack (AP), BS Attack (-3), Immunity (ARM) and No Wound Incapacitation. They offer T2 Rifle with X Visor (41/0) or HMG (49/1.5) with Tactical Awareness; Lieutenant (+1 Order) alternatives cost 41/0 and 49/1. All carry Chain-colt, Heavy Pistol and AP CC Weapon (PS=7). Greys emphasize lower cost, mobile close assault, smoke and Dogged; Mormaers emphasize protection, stronger ranged modifiers, NWI and additional Order generation. All generate one Regular Order; Grey Lieutenants add one Lieutenant Order, while Mormaers add either one Tactical Order or two Lieutenant Orders according to package. Greys are AVA 5 and Mormaers AVA 3 in Caledonia.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/28",
+            "/filters/extras/41",
+            "/filters/extras/45",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/20",
+            "/filters/extras/22",
+            "/filters/extras/28",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/40",
+            "/skills/41",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/skills/82",
+            "/skills/97",
+            "/equips/15",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/38",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/152",
+            "/weapons/161",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:7b996658dd1cc8562919c11a91b4cf3dfb06d303d621660847e92889799a8ea4|search:b60d4c7670e54e8e6d496235de32193a0a448b9dff758e4d67a08c821046378d": {
+      "status": "accepted",
+      "fingerprint": "7293d1bb32ae7fd32ab93c0f11d47a501f950cef7f23cbeb262b187c6c496f58",
+      "reason": "Reconciled five Army occurrences and fifteen selectable packages. Shared S2 Mimetism infantry with similar firing and specialist roles, contrasting universal Forward Observer/NCO and optional Camouflage with economical Engineer, Paramedic and Lieutenant packages.",
+      "description": "Scots Guards and Frontoviks are S2 infantry with BS 12, WIP 13, BTS 0, one VITA, MOV 10-10 cm, Courage and Mimetism (-3). Scots Guards are medium infantry with CC 16, PH 12, ARM 3, Forward Observer, Stealth, NCO, Terrain (Total) and the Army profile skill entry MediKit (PH=14). They offer AP Spitfire (31 points/1.5 SWC), Missile Launcher (31/1.5), T2 Marksman Rifle (26/0), AP Submachine Gun (+1B)/Panzerfaust (22/0), Heavy Rocket Launcher with Surprise Attack (-3), Camouflage and Forward Deployment (+10 cm) (32/1), or AP Submachine Gun (+1B)/Panzerfaust with those same deployment skills (32/0). Additional packages are AP Submachine Gun (+1B)/Panzerfaust Paramedic with MediKit equipment (23/0) and Heavy Rocket Launcher with MSV1 (26/1.5). All have Flash Pulse and CC Weapon; heavy launcher and missile packages carry Assault Pistol, others Pistol. D-Charges occur on all except the Paramedic. Frontoviks are light infantry with CC 17, PH 11, ARM 2 and Warhorse. They offer T2 Rifle (21/0), AP Spitfire (30/1), Heavy Rocket Launcher (19/1.5), T2 Rifle/Panzerfaust/D-Charges Engineer with Deactivator (26/0), T2 Rifle Paramedic with MediKit (23/0), AP Sniper Rifle with MSV1 (28/0.5) or T2 Rifle Lieutenant (21/0). All carry Assault Pistol and CC Weapon. Scots Guards emphasize armour, universal objective and NCO utility, advanced deployment and flexible weapon choices; Frontoviks emphasize lower entry costs, Warhorse, Engineer and Lieutenant options. All generate one Regular Order; the Frontovik Lieutenant also generates one Lieutenant Order. Scots Guards are AVA 5 in Caledonia and Kosmoflot; Frontoviks are AVA 2 in Ariadna and 5 in Tartary and Kosmoflot.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/35",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/37",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/18",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/66",
+            "/skills/97",
+            "/skills/103",
+            "/equips/7",
+            "/equips/12",
+            "/equips/28",
+            "/weapons/13",
+            "/weapons/14",
+            "/weapons/15",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/163",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:35d67b9ff829966112bf1a4cd00860287307bded217b99d4a352fe5c202aecca|search:ff989cc9e992834353973989513950ecc870363f0baad9afa93295b5082374b8": {
       "status": "accepted",
       "fingerprint": "dc4751b281942d81419aed0c5df3fbd28231f6c3eaa7e35cda135771672d17c1",
