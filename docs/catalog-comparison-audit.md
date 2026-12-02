@@ -78,6 +78,14 @@ Generated reports are local research artifacts, not runtime input. Use a new
 output path for each run. For bounded follow-up questions about published Army
 facts, prefer hash-pinned SQLite queries and batch file identity checks when
 available; see the [MCP research workflow](../.agents/skills/infinity-mcp-workspace/SKILL.md#source-and-artifact-research).
+For review coverage, use the latest applicable ledger checkpoint, then select
+`/items` by exact `id` with the needed fingerprint, status and comparison-ID
+fields. Resolve names or slugs through the appropriate index first; exact-file
+search can locate unfamiliar records. Group related endpoints in one selection;
+retain the returned Pointers and source hash. The same targeted retrieval applies
+to normalized Unit evidence and exact Army ZIP members. Historical ledgers may
+legitimately report a superseded disposition. Follow the MCP workflow's omission
+and source-identity checks before interpreting results.
 Reuse unchanged pinned evidence within a review batch. Keep the existing
 inventory and ledger generator for full coverage, fingerprint and source-set
 validation; a SQL sample alone does not establish a comparison disposition.

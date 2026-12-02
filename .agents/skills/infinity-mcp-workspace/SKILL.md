@@ -107,6 +107,27 @@ harness or authorized direct access for other builds. See
 
 ## Source and artifact research
 
+- Prefer exact-file `search_workspace` for known text evidence: batch literal
+  terms in `queries`, request only necessary numbered context, and check
+  `complete`, `truncated` and individual `text_truncated` indicators. Directory
+  search remains useful for discovery. A clipped line is not a complete record.
+- Prefer `select_workspace_json` for known JSON ledgers, normalized Unit indexes
+  and Army snapshot members. Use exact JSON Pointers or exact type-sensitive
+  scalar matches on arrays; project only needed fields and group related
+  selectors from the same source. Prefer stable IDs to display names. For ZIPs,
+  use the exact member path and retain both archive and member identity.
+- Inspect every selector's status, unmatched value indices, missing fields and
+  returned record Pointers; distinguish a missing field from an empty value and
+  an unmatched name from an absent entity. Reuse an observed `expected_sha256`
+  for subsequent reads of the same source revision; do not reuse Pointers across
+  changed bytes without resolving them again. If a live artifact changes,
+  refresh the relevant identity and recheck dependent observations.
+- Stay within discovered limits; use targeted selections for investigation, not
+  full-set or provenance validation. Fall back to the existing tracked readers
+  for unsupported sources, oversized records, exhaustive checks or more complex
+  selection semantics. Do not reconstruct a whole JSON file in chat merely to
+  recover a few fields.
+
 - Browse ZIP members and read relevant text without extracting everything.
   Read selected PDF pages and use native image inspection for permitted static
   images. Batch 2–4 preview images for comparisons; use hash-pinned exact mode
@@ -139,9 +160,16 @@ The 2026-12-02 authenticated reassessment verified local multi-file tests,
 structured outcomes, compact/raw recovery, bounded polling, multi-file hashes
 and pinned SQLite inspection/SELECT against InfinityDB. Image and managed
 preview schemas were discovered; use them when relevant and verify actual
-execution before claiming downstream acceptance. Do not assume general SVG/PDF
-visual preview or arbitrary JSON querying is supported. Preserve standalone
-project tools for reproducibility and unsupported operations.
+execution before claiming downstream acceptance. The subsequent authenticated
+retrieval reassessment selected three Unit review records from the 86,234-line
+`systematic-173-final.json` ledger: 3 numbered reads versus 1 hash-pinned
+selection, 3,566 versus 1,502 UTF-8 response bytes, and 6.49 versus 1.68 seconds
+of measured tool-call elapsed time. The baseline already knew the line locations.
+Exact-file search located all three names; the later `systematic-178-final.json`
+returned their updated reviewed status by exact ID. These are retrieval-stage
+results, not complete audit timings. Prefer this workflow for scoped evidence;
+preserve standalone project tools for full validation and unsupported operations.
+Do not assume arbitrary JSON queries or general SVG/PDF visual previews.
 
 Measure representative workflow improvements by calls, launches, job runtime,
 response volume and useful completed work; distinguish these from complete
