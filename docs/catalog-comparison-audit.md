@@ -5173,6 +5173,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan
 assault, command and specialist cohorts.
 
+### Systematic checkpoint 189 — Ariadnan heavy infantry, infiltrators and warbands
+
+Reconciled twenty exact Army occurrences and thirty-five distinct or
+variant-specific selectable packages across eight Units. Accepted Minutemen
+versus Veteran Kazaks, Volkolaks versus Unknown Ranger, SAS versus Uxia,
+and 45th Highlanders versus Varangians. All retrieved profile groups matched
+the pinned normalized index; all referenced metadata identities and local
+modifiers resolved. Preserved regional visor and weapon alternatives,
+MediKit profile modifiers and Regular/Irregular Order differences.
+
+Report: `local/research/catalog-comparisons/systematic-189-final.json`.
+595 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,150/1,699 items reviewed, including 229/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with Ariadnan reconnaissance,
+specialist and command cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

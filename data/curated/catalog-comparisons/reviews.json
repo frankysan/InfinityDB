@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-shock-imm-b-heavy-infantry",
+      "endpoints": [
+        "search:4beb490d6d10d4842904aab210d54299e632d91b3e9a546185a5fc2d6f8081d2",
+        "search:9eadb47e0e36a1cc1e79ac13f557f2a1a9f245401c240643b71666d553b56954"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-nwi-melee-assault",
+      "endpoints": [
+        "search:08ce83495740c01fb72bce3666a318eb73d2dd3b71c53fda6e8b4cf467b426ed",
+        "search:4c920307f8064f3c97c9dc2cf417601f10e2ced85a08544f3a69e5715529a5e8"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-sas-uxia-infiltration",
+      "endpoints": [
+        "search:42781ab5a1d6dbd16e65b2f2aaf47775968cbd68c5d7c02c051489e7b1cf2b2a",
+        "search:f2e2cc96e3c95864f31d7f7a7196b3ed81ce636889e6073fd3e2d37c39ec63c7"
+      ]
+    },
+    {
+      "facet": "unit-dogged-impetuous-smoke-warband",
+      "endpoints": [
+        "search:4c1006cac7e5791cfbc6259d7070fec4cbdb04eb61da4e0ecaf0cc8b8def57d9",
+        "search:61323c060101defe1ea6dec95f4891a0fe2ec978926bcecb8610f0e6dee9e45b"
+      ]
+    },
+    {
       "facet": "unit-wulver-cadin-assault",
       "endpoints": [
         "search:27090fe045517cdb351dfc8c7409179e5beae4aa16c7e5a427d3e3a2229b7d0a",
@@ -6233,6 +6261,46 @@
     }
   },
   "itemReviews": {
+    "search:08ce83495740c01fb72bce3666a318eb73d2dd3b71c53fda6e8b4cf467b426ed": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "269322abee877b6d3de186fe3126e4ef773e3cab37fa758035600311fa5f4ffa",
+      "reason": "Reconciled three Army occurrences and four distinct packages, NWI, Shock Immunity, Natural Born Warrior, Mimetism, Tactical Awareness, specialist and USARiadna visor options. Accepted comparison with Volkolaks."
+    },
+    "search:42781ab5a1d6dbd16e65b2f2aaf47775968cbd68c5d7c02c051489e7b1cf2b2a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "51257ad3a142b73c7096d04e4ea923871372adbb6d380257565c56219130a1de",
+      "reason": "Reconciled three Army occurrences and two packages, SAS attributes, enhanced Infiltration, Mimetism, shooting modifier, MSV1, smoke and universal specialist access. Accepted comparison with SAS."
+    },
+    "search:4beb490d6d10d4842904aab210d54299e632d91b3e9a546185a5fc2d6f8081d2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "554774232a527e24718ce8d9cd96a008cc5721c6114ab163eddf7b831fa74c30",
+      "reason": "Reconciled two Army occurrences and five packages, NWI, Shock and IMM-B Immunity, Mimetism, Sixth Sense, Warhorse, specialist and Lieutenant options. Accepted comparison with Minutemen."
+    },
+    "search:4c1006cac7e5791cfbc6259d7070fec4cbdb04eb61da4e0ecaf0cc8b8def57d9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d508be95c1cdda1ef17dc942ff73d500683b41b961503770157d38e88f0fcfe9",
+      "reason": "Reconciled five Army occurrences and five distinct packages, Dogged, Berserk, Impetuous, Religious Troop, Regular Orders, smoke and Kosmoflot-specific package. Accepted comparison with Highlanders."
+    },
+    "search:4c920307f8064f3c97c9dc2cf417601f10e2ced85a08544f3a69e5715529a5e8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "234f550f57b477502cc7d4b233d6f9a22e9dc9816aafefe3e2cbdaa652345f30",
+      "reason": "Reconciled Kosmoflot occurrence and four packages, NWI, ARM and IMM-B Immunity, Super-Jump, Natural Born Warrior, CC and Dodge modifiers, weapon and Paramedic choices. Accepted comparison with Unknown Ranger."
+    },
+    "search:61323c060101defe1ea6dec95f4891a0fe2ec978926bcecb8610f0e6dee9e45b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6465a56cfdded3937ff5973f73ae16c26eb1f1ab0a00ff1a0dacb22bc3d777fd",
+      "reason": "Reconciled two Army occurrences and three packages, Dogged, Berserk, Impetuous, No Cover, smoke, Irregular Orders and availability. Accepted comparison with Varangians."
+    },
+    "search:9eadb47e0e36a1cc1e79ac13f557f2a1a9f245401c240643b71666d553b56954": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7d6d70e59ac010bdd8b0eaa4999793aa24144d16feafcd3411402e354a027806",
+      "reason": "Reconciled USARiadna occurrence and five packages, Shock and IMM-B Immunity, offensive modifiers, MediKit profile modifier, NCO, Forward Observer and command options. Accepted comparison with Veteran Kazaks."
+    },
+    "search:f2e2cc96e3c95864f31d7f7a7196b3ed81ce636889e6073fd3e2d37c39ec63c7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "10b7ddf5e73b2b4e955e2e38fd57771538b9d3bfc6ea3d56a156f363db205c77",
+      "reason": "Reconciled three Army occurrences and five packages, Camouflage, Infiltration, melee, Minelayer, Forward Observer and specialist choices. Accepted comparison with Uxia."
+    },
     "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9159b21c64933b5eae97f76062bda2ff5db4201048d5b7f06e334a98d2d937c2",
@@ -11945,6 +12013,453 @@
     }
   },
   "pairReviews": {
+    "search:08ce83495740c01fb72bce3666a318eb73d2dd3b71c53fda6e8b4cf467b426ed|search:4c920307f8064f3c97c9dc2cf417601f10e2ced85a08544f3a69e5715529a5e8": {
+      "status": "accepted",
+      "fingerprint": "af2fadd92bf21ca451acb6679b7cae55644a6be2778c66054190d04f6c5635e1",
+      "reason": "Reconciled four Army occurrences and ten selectable variant packages. Shared ARM 4 one-VITA NWI assault infantry with Natural Born Warrior, contrasted by Immunity, jumping, weapon and specialist packages.",
+      "description": "Volkolaks and the Unknown Ranger are S2 infantry with ARM 4, one VITA, MOV 15-5 cm, Courage, Natural Born Warrior and NWI. Volkolaks are heavy infantry with CC 22, BS 12, PH 14, WIP 12, BTS 6, Immunity (ARM), Immunity (IMM-B), Super-Jump, CC Attack (+1B), Dodge (-3) and Dodge (+5 cm). They offer HMG (38 points/1 SWC), Missile Launcher (35/1.5), T2 Rifle (PS=6) with BS Attack (AP) (31/0), or the rifle Paramedic with MediKit (33/0). All carry Chain-colt (+1B), Drop Bears (+1B), Heavy Pistol (PS=5) and AP + DA CC Weapon (PS=5). The Unknown Ranger is medium infantry with CC 23, BS 13, PH 12, WIP 13, BTS 0, Martial Arts L1, Dodge (+2.5 cm), Immunity (Shock), Mimetism (-3), Specialist Operative, Tactical Awareness and Stealth. He offers Mk12 (39/0) or AP Spitfire (42/1); USARiadna also offers these with MSV1 (42/0 and 45/1 respectively). All carry Chain-colt, Heavy Pistol and T2 CC Weapon (PS=6). Volkolaks emphasize protection, jumping, deployable weapons, enhanced melee Burst and optional medical support; the Ranger emphasizes higher BS and CC, Mimetism, universal specialist access and extra Tactical activation. Both generate one Regular Order, with the Ranger also generating one Tactical Order. Volkolaks are AVA 3 in Kosmoflot; the Ranger is AVA 1 in Ariadna, Kosmoflot and USARiadna.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/23",
+            "/filters/extras/32",
+            "/filters/extras/42",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/45",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/43",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/38",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/28",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/74",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/2",
+            "/weapons/14",
+            "/weapons/38",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/162",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:42781ab5a1d6dbd16e65b2f2aaf47775968cbd68c5d7c02c051489e7b1cf2b2a|search:f2e2cc96e3c95864f31d7f7a7196b3ed81ce636889e6073fd3e2d37c39ec63c7": {
+      "status": "accepted",
+      "fingerprint": "912f1cfae6c1ecce9006d79b5e7bb31d4d4742f934146b208ed1ab7cf37d3d63",
+      "reason": "Reconciled six Army occurrences and seven selectable packages. Identical SAS base attributes and shared concealed infiltration melee skills, contrasted by enhanced infiltration, targeting, weapon and specialist options.",
+      "description": "SAS and Uxia McNeill are S2 skirmishers with identical CC 22, BS 11, PH 13, WIP 13, ARM 0, BTS 0, one VITA and MOV 10-10 cm. Both have Surprise Attack (-3), Martial Arts L2, Camouflage, Courage, Infiltration, Mimetism (-3), Terrain (Total) and Stealth. SAS have Dodge (+2.5 cm); Uxia has Dodge (+5 cm), Infiltration (PH=19), Frenzy, BS Attack (+1B), Specialist Operative and MSV1. SAS offer Chain Rifle/Light Shotgun/D-Charges/Silenced Pistol (20 points/0 SWC), Chain Rifle/Grenades/D-Charges/Assault Pistol (20/0), the first package with Flash Pulse and Forward Observer (21/0), Boarding Shotgun (+1SD)/D-Charges/E/M Mine/Silenced Pistol Specialist Operative (25/0), or Chain Rifle/Light Shotgun/D-Charges/AP Mine/Silenced Pistol Minelayer (22/0.5). All carry AP + Shock CC Weapon (PS=6). Uxia offers Boarding Shotgun/Grenades/Boarding Pistol or Boarding Shotgun/D-Charges/Assault Pistol (both 25/0), both with Smoke Grenades and AP + Shock CC Weapon (PS=5). SAS emphasize lower entry costs, Forward Observer, Minelayer and alternative specialist packages; Uxia emphasizes enhanced infiltration, visor, additional shooting Burst, smoke, and universal specialist access. Both generate one Regular Order. SAS are AVA 1 in Ariadna, 3 in Kosmoflot and 4 in Caledonia; Uxia is AVA 1 in all three.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/45",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/43",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/41",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/extras/44",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/36",
+            "/filters/extras/40",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/82",
+            "/equips/12",
+            "/weapons/4",
+            "/weapons/10",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/97",
+            "/weapons/150",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:4beb490d6d10d4842904aab210d54299e632d91b3e9a546185a5fc2d6f8081d2|search:9eadb47e0e36a1cc1e79ac13f557f2a1a9f245401c240643b71666d553b56954": {
+      "status": "accepted",
+      "fingerprint": "5e1e811a457656a677a66a832726fa4bfe1cca305b113357eaf477fecbf4c70a",
+      "reason": "Reconciled three Army occurrences and ten selectable packages. Shared Ariadnan BS 13 one-VITA heavy infantry with Shock and IMM-B Immunity, Combat Instinct, MediKit profile modifier and AP HMG options, contrasted by NWI, defence, mobility and command choices.",
+      "description": "Minutemen and Veteran Kazaks are S2 heavy infantry with BS 13, one VITA, MOV 15-5 cm, Immunity (IMM-B), Immunity (Shock), Combat Instinct, Terrain (Total) and the Army profile skill entry MediKit (PH=15). Minutemen have CC 20, PH 13, WIP 12, ARM 3, BTS 0, CC Attack (-6), BS Attack (+1SD) and Dodge (+5 cm). Their packages include Missile Launcher/Light Flamethrower (+1B) (27 points/1.5 SWC), T2 Rifle/Light Flamethrower (+1B)/Flash Pulse/D-Charges Forward Observer and NCO (25/0), AP HMG NCO (34/1.5), AP HMG Lieutenant (+1 Command Token) (36/1.5), or the rifle Forward Observer Lieutenant (+1 Command Token) (27/0). All carry AP Heavy Pistol and AP CC Weapon (PS=6). Veteran Kazaks have CC 17, PH 12, WIP 14, ARM 4, BTS 3, Courage, Mimetism (-3), Sixth Sense, NWI, Warhorse and Dodge (+1SD). Their packages include AP HMG (45/1.5), T2 Rifle/Light Flamethrower with X Visor and Paramedic/MediKit (38/0), the rifle with Flash Pulse, X Visor and Forward Observer (36/0), the latter as Lieutenant (36/0), or AP HMG Lieutenant (45/1). All carry Heavy Pistol and CC Weapon. Minutemen emphasize lower cost, offensive modifiers and NCO or additional Command Token options; Veterans emphasize defence, higher WIP, NWI, targeting and medical options. All generate one Regular Order; Lieutenant packages add one Lieutenant Order. Minutemen are AVA 5 in USARiadna; Veterans are AVA 2 in Ariadna and 5 in Tartary.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/28",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/31",
+            "/filters/extras/39",
+            "/filters/extras/50",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/33",
+            "/filters/extras/43",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/31",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/66",
+            "/skills/74",
+            "/skills/92",
+            "/skills/97",
+            "/skills/103",
+            "/equips/7",
+            "/equips/15",
+            "/weapons/6",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:4c1006cac7e5791cfbc6259d7070fec4cbdb04eb61da4e0ecaf0cc8b8def57d9|search:61323c060101defe1ea6dec95f4891a0fe2ec978926bcecb8610f0e6dee9e45b": {
+      "status": "accepted",
+      "fingerprint": "671f52a200be6d86a11b503f93a342d26d03568d5791313f64c08e5257c866fa",
+      "reason": "Reconciled seven Army occurrences and eight distinct selectable packages. Shared low-cost Dogged Impetuous smoke warbands with Berserk, contrasted by Regular versus Irregular Orders, cost, attributes and weapon choices.",
+      "description": "45th Highlanders and Varangian Guard are S2 warbands with BS 10, PH 14, BTS 0, one VITA, MOV 10-10 cm, Berserk (+3), Dogged, Impetuous and No Cover. Highlanders have CC 22, WIP 14, ARM 1, Courage and Dodge (+5 cm). They offer Rifle (10 points/0 SWC), Chain Rifle (5/0) or Boarding Shotgun (10/0), all with Smoke Grenades, Pistol and AP CC Weapon (PS=5). Varangians have CC 23, WIP 13, ARM 2 and Religious Troop. Their packages are Boarding Shotgun (13/0), Submachine Gun/Chain Rifle (12/0), Submachine Gun/Chain-colt (+1B) (13/0), Submachine Gun/Chain Rifle/Trench-Hammer (13/0), plus a Kosmoflot-exclusive Chain Rifle/Grenades package (10/0). All carry Smoke Grenades, Heavy Pistol and AP CC Weapon (PS=6). Highlanders emphasize extremely low cost, Courage and improved Dodge movement; Varangians emphasize Regular Orders, stronger armour and melee attributes, Religious Troop and more varied close-range weapons. Both generate one Impetuous Order; Highlanders generate one Irregular Order and Varangians one Regular Order. Highlanders are AVA 4 in Ariadna and unrestricted in Caledonia (source AVA 255); Varangians are AVA 4 in Ariadna, Kosmoflot and O-12 and 2 in White Company and Starmada.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/14",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/6",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/75",
+            "/weapons/78",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/152",
+            "/weapons/159",
+            "/weapons/168",
+            "/weapons/169"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279|search:83c98016c67f8ebe1bf105b6d5260d2250edd32f954996dfa37b2bdc9c63792b": {
       "status": "accepted",
       "fingerprint": "03ef666fa817b89ff259d6308d22336059a6df561dc5d2b2ea085baf212a8336",
