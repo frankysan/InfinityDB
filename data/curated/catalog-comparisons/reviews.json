@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-boarding-team",
+      "endpoints": [
+        "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457",
+        "search:7b3101c221dca88cfaa0ee24175aa2c5d26ce550cb7a03808e861c3ce0196ae0"
+      ]
+    },
+    {
       "facet": "unit-hacker-remote-team",
       "endpoints": [
         "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a",
@@ -5687,6 +5694,16 @@
     }
   },
   "itemReviews": {
+    "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bf8e9f91d782fa78c276148ae839739b37219f2e8b44a45be0bebcdc68cb7d00",
+      "reason": "Reviewed standard and reinforcement Rasail variants, active and inactive Symbiont Armor profiles, all loadouts and mandatory living Chaksa Peripheral. Preserve reinforcement type, AVA, weapon, SWC and Lieutenant differences. Accepted comparison with Guarda de Assalto."
+    },
+    "search:7b3101c221dca88cfaa0ee24175aa2c5d26ce550cb7a03808e861c3ce0196ae0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "38b78dcc23cf0301c77952e1035de89c927e917c3ea7bf56edae6c482185424a",
+      "reason": "Reviewed sole exact Acontecimento variant, all three controller loadouts, mandatory Auxbot, shared Mimetism and Combat Instinct, and Eclipse Grenade Launcher support. Accepted comparison with Rasail."
+    },
     "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "dd35d37982987ab8e7eb3726199d5e0104f37dc5d204710f56f213ec6f9a0cd0",
@@ -10719,6 +10736,94 @@
     }
   },
   "pairReviews": {
+    "search:08a2b2e57adc8392512ca521f647ba7dc7858bcb6d2a5c4d2064eef8ba1a5457|search:7b3101c221dca88cfaa0ee24175aa2c5d26ce550cb7a03808e861c3ce0196ae0": {
+      "status": "accepted",
+      "fingerprint": "ba399fb59ccac3d066b87093d954e2e31fe44072d531f44a7d2ffd3ff5dd4271",
+      "reason": "Reviewed all three exact indexed variants and archive occurrences, resolved mandatory included Synchronized options and local qualifiers. Compare durable infantry boarding teams with living versus REM companions, different protection and short-range support, and Rasail's reinforcement-specific differences.",
+      "description": "Rasail and Guarda de Assalto both combine durable S2 infantry with a mandatory Synchronized companion for close-range assault. Tohaa's Rasail has BS 12, WIP 13, ARM 1, BTS 3, VITA 3, Courage, Nanoscreen, No Cover and Transmutation (2); its inactive Symbiont Armor profile loses Nanoscreen and has ARM 0 and BTS 0. Its 27–34-point packages include a four-point S2 living Chaksa infantry Peripheral with Mimetism (-3), Courage and Heavy Flamethrower. Controller options feature Viral Combi Rifle, Boarding Shotgun with Shock Mine, Light Shotgun with Contender or Spitfire; Viral Combi Rifle and Spitfire Lieutenant alternatives are available in Tohaa. The reinforcement Rasail is light infantry, has AVA 2 instead of 4, adds Shock Mine to the Viral Combi Rifle option, has Spitfire at 1 rather than 1.5 SWC, and lacks Lieutenant options. Acontecimento's Guarda has BS 15, ARM 3, BTS 3, two VITA, Combat Instinct and Mimetism (-3). Its 40–44-point MULTI Rifle, Spitfire or Heavy Rocket Launcher (+1B) packages all include Heavy Flamethrower and D-Charges on the controller and a six-point S1 Auxbot REM with Combat Instinct, Mimetism (-3), Courage, Light Shotgun, Light Flamethrower and Eclipse Grenade Launcher. Rasail favors lower-cost assault with Symbiont Armor and a living Heavy Flamethrower companion, while Guarda offers higher BS and ARM, shared defensive skills and Eclipse-equipped support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/17",
+            "/filters/peripheral/1",
+            "/filters/extras/0",
+            "/filters/extras/50"
+          ],
+          "section": "Tohaa Rasail active/inactive profiles and mandatory Chaksa, standard and Lieutenant packages"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/7",
+            "/filters/peripheral/0",
+            "/filters/extras/17",
+            "/filters/extras/0"
+          ],
+          "section": "Reinforcement Rasail active/inactive profiles, distinct options and availability"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/peripheral/0",
+            "/filters/extras/42",
+            "/filters/extras/8",
+            "/filters/extras/49"
+          ],
+          "section": "Guarda and mandatory Auxbot, exact weapon modifiers and shared skills"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/40",
+            "/skills/46",
+            "/skills/77",
+            "/skills/78",
+            "/skills/92",
+            "/skills/94",
+            "/equips/9",
+            "/weapons/8",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/63",
+            "/weapons/76",
+            "/weapons/80",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/154",
+            "/weapons/173"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a|search:d1580227081c66a80bb2b968125ba5db83971e4771c683b0fc923270dfd517df": {
       "status": "accepted",
       "fingerprint": "8f1cd565bf1de7177b76662156dfa35f61dc146b63660da74da3e07d6fc8d230",

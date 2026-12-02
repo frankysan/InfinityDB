@@ -4158,6 +4158,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: vehicle pilots and other distinct multi-profile Units, after checking
 for remaining controller/Peripheral groups.
 
+### Systematic checkpoint 133 — Rasail and Guarda de Assalto
+
+The indexed Peripheral discovery keys identify additional unreviewed
+controller teams, so retain this research group before vehicle pilots.
+Reviewed three exact variants and corresponding archive occurrences,
+including active and inactive Rasail profiles, mandatory living Chaksa
+versus REM Auxbot companions, exact loadout qualifiers and N5.3 Peripheral
+rules (file page 106). Accepted one boarding-team comparison. Preserve
+Rasail's standard/reinforcement distinctions in troop type, AVA, Shock
+Mine, Spitfire SWC and Lieutenant selection, and Guarda's shared Combat
+Instinct and Mimetism with Eclipse-equipped Auxbot support.
+
+Report: `local/research/catalog-comparisons/systematic-133-final.json`.
+514 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,008/1,699 items reviewed, including 87/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Zoe & Pi-Well, Order Sergeants, Drummers and other remaining
+controller/Peripheral groups; then mounted teams and vehicle pilots.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
