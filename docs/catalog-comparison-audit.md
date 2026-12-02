@@ -4199,6 +4199,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: Order Sergeants and Drummers, followed by remaining controller and
 mounted Peripheral teams.
 
+### Systematic checkpoint 135 — Order Sergeants and Drummers
+
+Reviewed three exact variants and corresponding archive occurrences,
+including Army-local attachment identifiers, modifiers and the N5.3
+Peripheral rules (file page 106). Accepted one infantry support-team
+comparison. Distinguish inexpensive controller-only Order Sergeant FTO
+options from Escort Sergeant Auxbot packages and mandatory Drummer
+attachments. Preserve the Escort Neurocinetics and FTO Hacker Pitcher
+differences, all five Drumbot options, eight controller packages, two
+specific dual-Peripheral packages, and PanOceania versus Kestrel AVA.
+
+Report: `local/research/catalog-comparisons/systematic-135-final.json`.
+516 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,011/1,699 items reviewed, including 90/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: remaining controller/Peripheral teams, including mounted teams,
+then vehicle pilots and other distinct multi-profile Units.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

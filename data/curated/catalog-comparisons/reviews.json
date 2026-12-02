@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-synchronized-infantry-support-team",
+      "endpoints": [
+        "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad",
+        "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c"
+      ]
+    },
+    {
       "facet": "unit-hacker-remote-team",
       "endpoints": [
         "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a",
@@ -5701,6 +5708,16 @@
     }
   },
   "itemReviews": {
+    "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8393f9f0d653650f3531a35b042a607ff0f7722d3d9a01291976e6c2856b24ba",
+      "reason": "Reviewed both exact PanOceania and Kestrel variants, eight controller packages, five included Drumbot options, two specific dual-Peripheral packages, exact qualifiers and AVA differences. Accepted comparison with Order Sergeants."
+    },
+    "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a7a85dcc49d96bf62b986e796d91079d5a75ace0292e74337de263fc6d80758",
+      "reason": "Reviewed sole exact Military Orders variant, three FTO and three Escort Sergeant options, mandatory Auxbot on Escort packages and loadout-specific Neurocinetics and Pitcher differences. Accepted comparison with Drummers."
+    },
     "search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "37e012a63c7d32f08496e6aa9ae2d03ee9584d7f2da68a337030ecd0a6f85acd",
@@ -10748,6 +10765,105 @@
     }
   },
   "pairReviews": {
+    "search:56cc745a80b507f113985dae16cb160c961d75846975b4c3dd1535af83bdadad|search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
+      "status": "accepted",
+      "fingerprint": "16c538f695820dc3ca76e768ec46d4e1facc5a1baa3c2accbe6cade5ba028483",
+      "reason": "Reviewed all three exact indexed variants and archive occurrences, resolved actual included Synchronized options and local qualifiers, and checked shared Peripheral rules. Compare PanOceanian light infantry support teams, distinguishing inexpensive optional Auxbot packages from mandatory single or dual Drumbot configurations and heavier REM weapons.",
+      "description": "Order Sergeants and Drummers are PanOceanian light infantry with Synchronized REM support options, but allocate combat capability differently. Military Orders' Order Sergeants have BS 12, WIP 13, ARM 1, BTS 3 and Religious Troop. Their 13–18-point FTO selections have no Peripheral; the 17–22-point Escort Sergeant options include a four-point S1 Auxbot with Mimetism (-3), Courage and Heavy Flamethrower. Both sets offer Combi Rifle, Heavy Rocket Launcher and Hacker choices, but Neurocinetics belongs to the Escort Heavy Rocket Launcher option and Pitcher to the FTO Hacker. Drummers have BS 13, WIP 12, ARM 1, BTS 3 and 360º Visor, with AVA 2 in PanOceania and 4 in Kestrel. Every 21–47-point Drummer option includes at least one BS 13, ARM 1, S2 Drumbot with 360º Visor, Mimetism (-3) and Courage. The Marksman Rifle controller can accompany a MULTI Heavy Machine Gun, Hyper-Rapid Magnetic Cannon, Neurocinetics Feuerbach (+1B), or Forward Deployment (+10 cm) Mk12 (+1B) and Heavy Rocket Launcher REM; Forward Deployment also applies to the corresponding controller. The six-point Forward Observer Drumbot carries Heavy Flamethrower and Flash Pulse and accompanies either a Marksman Rifle Forward Observer or MULTI Sniper Rifle Forward Observer with BS Attack (-3). Two 47-point Forward Observer packages pair this support REM with either the MULTI Heavy Machine Gun or Feuerbach Drumbot; each package still generates one Regular Order. Order Sergeants favor inexpensive infantry combat, hacking and optional close-range support, while Drummers emphasize heavier REM firepower, specialist support and selected dual-Peripheral packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/peripheral/0",
+            "/filters/extras/52",
+            "/filters/extras/0"
+          ],
+          "section": "Order Sergeant FTO and Escort options and mandatory Escort Auxbot"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/peripheral/4",
+            "/filters/peripheral/5",
+            "/filters/peripheral/6",
+            "/filters/peripheral/7",
+            "/filters/peripheral/8",
+            "/filters/extras/6",
+            "/filters/extras/0",
+            "/filters/extras/59",
+            "/filters/extras/7"
+          ],
+          "section": "PanOceania Drummers, exact single and dual Drumbot packages and qualifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/peripheral/4",
+            "/filters/peripheral/5",
+            "/filters/peripheral/6",
+            "/filters/peripheral/7",
+            "/filters/peripheral/8",
+            "/filters/extras/5",
+            "/filters/extras/0",
+            "/filters/extras/54",
+            "/filters/extras/6"
+          ],
+          "section": "Kestrel equivalent packages, local attachment IDs and AVA"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/39",
+            "/skills/77",
+            "/skills/40",
+            "/skills/8",
+            "/skills/45",
+            "/skills/113",
+            "/skills/24",
+            "/skills/57",
+            "/skills/63",
+            "/equips/3",
+            "/equips/11",
+            "/weapons/41",
+            "/weapons/130",
+            "/weapons/36",
+            "/weapons/125",
+            "/weapons/80",
+            "/weapons/27",
+            "/weapons/131",
+            "/weapons/76",
+            "/weapons/128",
+            "/weapons/99",
+            "/weapons/122",
+            "/weapons/71",
+            "/weapons/107",
+            "/weapons/83",
+            "/weapons/67",
+            "/weapons/104"
+          ],
+          "section": "Exact Skill, Equipment and Weapon metadata"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            106
+          ],
+          "section": "Peripheral (Synchronized): shared activation, coherency and restrictions"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:88ea33e7295bc7c3fee07c9b4324edd8ee7b5c33fddd8cfcdd0166cab20e0f2a|search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
       "status": "accepted",
       "fingerprint": "7dd0127ecb173678d48967466df45d2b1c1ba875f2cb85f83c42b582b891a165",
