@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-cyberplug-remote",
+      "endpoints": [
+        "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8",
+        "search:b7c183cd8546f8fd07b1cd63d012395a3142ca8439dc1835ce046d63e6b2c83d"
+      ]
+    },
+    {
       "facet": "unit-forward-deployment-remote",
       "endpoints": [
         "search:5ca240de0d86bddfddb009c0a22e33a9f8397431a967e9f4263320065bab2153",
@@ -5575,6 +5582,16 @@
     }
   },
   "itemReviews": {
+    "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0ed3fba2b7e5a4c4eb6644df3283adadbcdaec6f252fb78f0fa10335d8bb48be",
+      "reason": "Verified pinned 2026-11-25 Army source and exact indexed variants (two variants, two occurrences), Cyberplug controller eligibility and N5.3 pp. 107–108. Puzzlers specialize in concealed deployment, non-lethal weapons and Deployable Repeater; preserve loadout-specific Camouflage (1 Use) versus Hidden Deployment, shared profile skills, Connected/Autonomous attributes and Army AVA. Compare Ranters."
+    },
+    "search:b7c183cd8546f8fd07b1cd63d012395a3142ca8439dc1835ce046d63e6b2c83d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4df8e054a47877a6b95920f62157c77e61c11fc8d62002214b233aa3eddc4264",
+      "reason": "Verified pinned 2026-11-25 Army source and exact indexed variants (two variants, two occurrences), Cyberplug controller eligibility and N5.3 pp. 107–108. Ranters specialize in conventional ranged attacks; preserve Connected/Autonomous attributes and Not Impetuous characteristic, profile-level ECM: Hacker (-3), Mimetism (-6) and Forward Deployment (+10), three weapon options and Army AVA. Compare Puzzlers."
+    },
     "search:064b828b420ab1347cd76a5d9923b021c976a130a654fe848544eece8188f95f": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6e6521284452f9302a86696c1140aa5c9a58bd23a3aada8bc5a79a27b0ad7e54",
@@ -10487,6 +10504,100 @@
     }
   },
   "pairReviews": {
+    "search:ac2d8c043f43e2551e60c288e46be79dd4f5689346a6464e770b4d0e26a658f8|search:b7c183cd8546f8fd07b1cd63d012395a3142ca8439dc1835ce046d63e6b2c83d": {
+      "status": "accepted",
+      "fingerprint": "fc2fbdbea1c60459a85cb9c19b20ca6c84fb2841ab9536fc76e2121df01e5614",
+      "reason": "Reviewed all four exact indexed variants and Army-local occurrences, controller eligibility, profile and loadout scope, metadata and N5.3 Cyberplug rules. Both are alternative Cyberplug Peripherals, not independently selectable ordinary REMs or fixed included-loadout attachments.",
+      "description": "Both are S5 Cyberplug REMs with ARM 3, BTS 6, one STR, Connected and Autonomous Profiles, and a required Cyberplug Controller. Puzzlers specialize in forward positioning and non-lethal disruption: Infiltration (PH=12), Surprise Attack (-6), Mimetism (-3), Dodge (+3, +5 distance), Deployable Repeater, E/Marat and either Camouflage (1 Use) with Adhesive Launcher Rifle (13 points) or Hidden Deployment with Akrylat-Kanone (12 points). Ranters instead offer BS 13 Connected/11 Autonomous, Forward Deployment (+10), Mimetism (-6), ECM: Hacker (-3), and Mk12, Spitfire or Submachine Gun/Thunderbolt packages (12–19 points). Both lose some attributes when Autonomous; Ranters also become Not Impetuous. AVA is 1 in Combined Army and 2 in Next Wave for both.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/15",
+            "/units/33",
+            "/units/6/profileGroups/0/options/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/24",
+            "/filters/extras/36",
+            "/filters/chars/8",
+            "/filters/chars/9"
+          ],
+          "section": "Ranter and Puzzler profiles, Combined Army Cyberplug controller and qualifier mappings"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/9",
+            "/units/17",
+            "/units/0/profileGroups/0/options/0",
+            "/units/0/profileGroups/0/options/1",
+            "/units/13/profileGroups/0/options/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/26",
+            "/filters/extras/36",
+            "/filters/chars/6",
+            "/filters/chars/7"
+          ],
+          "section": "Next Wave profiles, Cyberplug controller loadouts and qualifier mappings"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/40",
+            "/skills/57",
+            "/skills/62",
+            "/skills/73",
+            "/skills/77",
+            "/skills/107",
+            "/equips/10",
+            "/equips/31",
+            "/weapons/0",
+            "/weapons/1",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/61",
+            "/weapons/104",
+            "/weapons/128",
+            "/weapons/154",
+            "/weapons/158",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Army skill, equipment and weapon identities"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            107,
+            108
+          ],
+          "section": "Peripheral (Cyberplug), controller association, Connected and Autonomous Profiles"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:5ca240de0d86bddfddb009c0a22e33a9f8397431a967e9f4263320065bab2153|search:9d565b97731d717558609b3294f7ed29b41b62cff0c741dabb0aec268b630f18": {
       "status": "accepted",
       "fingerprint": "385b6959f264396d62bb36d0369ee6e96650c746040685de2b2e5465bb83740d",

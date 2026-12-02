@@ -3813,6 +3813,32 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: cyberplugged peripheral teams, beginning with Sartroid Puzzlers
 and Ranters.
 
+### Systematic checkpoint 119 — Sartroid Cyberplug REMs
+
+Reviewed Puzzlers and Ranters across four Army-local occurrences and four
+exact payload variants. Accepted one direct comparison. Both are S5
+Cyberplug Peripherals with ARM 3, BTS 6, one STR, Connected and Autonomous
+profiles, and AVA 1 in Combined Army versus 2 in Next Wave. Puzzlers
+specialize in concealed deployment and non-lethal disruption; Camouflage
+(1 Use) and Hidden Deployment are distinct loadout options. Ranters offer
+conventional ranged attack packages, Mimetism (-6), ECM: Hacker (-3)
+and Forward Deployment (+10). Preserve profile-specific attributes and
+Ranters' Autonomous Not Impetuous characteristic.
+
+Verified Army-local Cyberplug qualifier and controller loadout scope:
+Med-Tech Obsidon in both armies, and Gearheads in Next Wave. These are
+separately selected Peripherals, not fixed included-loadout attachments.
+Independently verified the N5.3 English PDF and consulted file pages
+107–108 for required controller association and profile switching.
+
+Report: `local/research/catalog-comparisons/systematic-119-final.json`.
+498 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+984/1,699 items reviewed, including 63/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: Puppetactica and comparable peripheral teams, subject to exact
+source and current review coverage.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
