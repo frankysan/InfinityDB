@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-specialist-attack-remote",
+      "endpoints": [
+        "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61",
+        "search:38dcd61fbd6059b4eddc6d3e49dace8a47a03b47b25488eb349b763a6c93564d"
+      ]
+    },
+    {
+      "facet": "unit-specialist-attack-remote",
+      "endpoints": [
+        "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61",
+        "search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c"
+      ]
+    },
+    {
       "facet": "unit-heavy-attack-remote",
       "endpoints": [
         "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81",
@@ -5547,6 +5561,21 @@
     }
   },
   "itemReviews": {
+    "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e734d70bee781bf22ede89101077dd9de86ef4cc27b461574bf4ccd4894656dd",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Garuda: three variants, three occurrences. S2 airborne REM, Mimetism (-3), Jet Propulsion and loadout-specific Forward Observer; compare Meteor and Riksha."
+    },
+    "search:38dcd61fbd6059b4eddc6d3e49dace8a47a03b47b25488eb349b763a6c93564d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "89db508ed6b21d2bf0c1e2ca792d88b1db70e18e768ebd19c38a5ed677f8a913",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Meteor: one variant, four occurrences. S3 airborne REM with Repeater, ECM: Hacker (-3), Sensor, Triangulated Fire and profile-level Forward Observer. Compare Garuda."
+    },
+    "search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "081be0148b564efbcd08c2b90e27fe58ac6a5b0e14c49011eb1de1b54eb97510",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Riksha: three variants, three occurrences. S2 ground-based REM, ARM 3, BS 13, Dodge (+5), Terrain (Total), Mimetism (-3), ECM: Hacker (-3), and shared weapon packages with Garuda. Preserve Ank reinforcement AVA and loadouts."
+    },
     "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "011577c91c6012f4ae993749b4f5f7b1c5535f413bacc1d213cf6f5707217507",
@@ -10429,6 +10458,205 @@
     }
   },
   "pairReviews": {
+    "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61|search:38dcd61fbd6059b4eddc6d3e49dace8a47a03b47b25488eb349b763a6c93564d": {
+      "status": "accepted",
+      "fingerprint": "63d77d68f74d3fe90e763ed902ae5e62592089ef8ff05a7a2ec3ec14c1c2dfe6",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both are one-STR REMs with Combat Jump, Parachutist, Super-Jump (Jet Propulsion), Courage and Remote Presence. Meteor is S3 with MOV 6-4, BS 11, BTS 6, CC 14, PH 12, Repeater, ECM: Hacker (-3), Sensor, Triangulated Fire and profile-level Forward Observer. Garuda is S2 with MOV 8-2, BS 12, BTS 3, CC 13, PH 11 and Mimetism (-3); Forward Observer is confined to its 20-point Combi Rifle loadout. Meteor has 19-point Boarding Shotgun or 21-point Light Shotgun/E/M Carbine, both with Flash Pulse and PARA CC Weapon (-6). Garuda offers 18-point Boarding Shotgun/Chain-colt (PS=6), 25-point Spitfire (1.5 SWC) or Combi Rifle/Flash Pulse, with PARA CC Weapon (-3). Meteor has AVA 1; Garuda has Army-dependent AVA 1–3.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/40",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/31",
+            "/filters/extras/41"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/extras/53"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/35"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/weapons/128",
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/24",
+            "/skills/29",
+            "/skills/37",
+            "/skills/76",
+            "/equips/1",
+            "/equips/31",
+            "/weapons/31",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/154"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
+    "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61|search:8a7cafceb4ecb4526045ea1593b73d3705ab7bf031fb3e66783b26be1e321d6c": {
+      "status": "accepted",
+      "fingerprint": "5531297844d69ed024279f14a4e668683d65bd11277a6f6987fc6c5fa438f290",
+      "reason": "Reviewed all exact indexed Army variants, representative archive identities and qualifier mappings. Preserve profile and loadout scope, Army availability and reinforcement differences.",
+      "description": "Both are one-STR S2 Tacbots with Mimetism (-3), Courage and Remote Presence, sharing 18-point Boarding Shotgun/Chain-colt (PS=6) and 20-point Forward Observer Combi Rifle/Flash Pulse options at 0 SWC. Garuda has MOV 8-2, BS 12, ARM 0, PH 11, Combat Jump, Parachutist and Super-Jump (Jet Propulsion), plus a 25-point Spitfire (1.5 SWC). Riksha instead has MOV 6-2, BS 13, ARM 3, PH 10, Dodge (+5), Terrain (Total), ECM: Hacker (-3), PARA CC Weapon (-6) rather than (-3), and 20-point Heavy Rocket Launcher/Light Shotgun (1.5 SWC) or 24-point Red Fury (1 SWC). Garuda has Army-dependent AVA 1–3; Riksha has AVA 5 in ALEPH and Ank reinforcements or 2 in Operations, with the same four weapon packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/40",
+            "/filters/extras/55"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/31",
+            "/filters/extras/41"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/extras/53"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/53",
+            "/filters/extras/63"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/55",
+            "/filters/extras/65"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/19",
+            "/filters/extras/27"
+          ],
+          "section": "Army-local specialist REM profiles and loadouts"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/71",
+            "/weapons/128",
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/equips/31",
+            "/weapons/31",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Army item identity names"
+        }
+      ],
+      "reviewedOn": "2026-12-02"
+    },
     "search:6aac31ce58b0cea526e926233272176453856dc13d385d1dc9085d9aa2b05f81|search:f93f63baefd9c53771ae8b019d54083be37c77b00ee465c7b707077bc04da882": {
       "status": "accepted",
       "fingerprint": "8defd031ebe87678996d2599a68ddf3539d4698929cb169b359295584b85d83b",

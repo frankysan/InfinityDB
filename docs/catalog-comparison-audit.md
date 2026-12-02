@@ -3768,6 +3768,28 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: remaining specialist REMs and comparable peripheral teams.
 
+### Systematic checkpoint 117 — airborne and ground-based specialist REMs
+
+Reviewed Garuda, Meteor and Riksha across ten Army-local occurrences
+and seven exact payload variants. Accepted two comparisons:
+Garuda–Meteor and Garuda–Riksha.
+
+Garuda and Meteor share Combat Jump, Parachutist and Super-Jump
+(Jet Propulsion). Meteor has S3, profile-level Forward Observer,
+Sensor, Triangulated Fire, Repeater and ECM: Hacker (-3); Garuda
+has S2, Mimetism (-3), higher BS, faster first MOV and loadout-specific
+Forward Observer. Riksha shares Garuda's S2 and two identically
+priced weapon packages, but has ARM 3, BS 13, Dodge (+5), Terrain
+(Total) and ECM: Hacker (-3) instead of airborne deployment.
+Preserve Army-dependent AVA and the Ank reinforcement configuration.
+
+Report: `local/research/catalog-comparisons/systematic-117-final.json`.
+495 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+979/1,699 items reviewed, including 58/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: forward-deployment REMs and cyberplugged peripheral teams.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
