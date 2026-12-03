@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-rear-deployment-characters",
+      "endpoints": [
+        "search:9204f24b083b876c3c167485921bbc6f375994f4b7c15ae09cdb1bc315f06ee9",
+        "search:d26a42b3cfb51b627a0cc59e08f45e61cc8a91b972fcc7ef0036c0b970709aa6"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-antipode-assault-teams",
+      "endpoints": [
+        "search:5c27341e1e0a441ba29bce1b2f9f9192e3804c1f335d9afc9e6d7c30c907d1a1",
+        "search:91fd7c6676f7bc7eb420d8431960bd68527fed53c3dd3bc3b04ff2f454b0b99d"
+      ]
+    },
+    {
+      "facet": "unit-regular-combi-rifle-doctors",
+      "endpoints": [
+        "search:acab9cb49bc7ba48b1b85ebf96790d3ea748b32c531e000906129218f2d8c7bf",
+        "search:bdfc4603f295d287af71fde626eacd410b6b53b3ea90df14c0b3320752f081ce"
+      ]
+    },
+    {
       "facet": "unit-regular-rifle-engineers",
       "endpoints": [
         "search:531d14483615780472ac753b83f62099e3a71a78fd062e547c0582623fc8fdab",
@@ -6373,6 +6394,36 @@
     }
   },
   "itemReviews": {
+    "search:5c27341e1e0a441ba29bce1b2f9f9192e3804c1f335d9afc9e6d7c30c907d1a1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b82ebf5ff247c315d3a1101fceb98518cb6e2e46a650a03aff9c3e4cb2e608c",
+      "reason": "Reconciled Ariadna and Kosmoflot occurrences, Alpha/Beta weapons, two Regular Orders, same-Combat-Group note, Bearpode skills and AVA differences. Accepted comparison with Antipode Assault Pack."
+    },
+    "search:91fd7c6676f7bc7eb420d8431960bd68527fed53c3dd3bc3b04ff2f454b0b99d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5574e8770e348c3efe2cf9fc3d09785e8df3d97a26b24a536b864027d42aead9",
+      "reason": "Reconciled Ariadna and Tartary occurrences, handler plus three included Antipodes, Peripheral (Control), local peripheral reference difference, concealed melee, Sensor and Order generation. Accepted comparison with Polaris Team."
+    },
+    "search:9204f24b083b876c3c167485921bbc6f375994f4b7c15ae09cdb1bc315f06ee9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c10a22b4005bc2ed590d4ca8e1907477ec88139e913775d59aeca332ffa71910",
+      "reason": "Reconciled three standard Army occurrences and L'Equipe Argent Reinforcement occurrence, mandatory Margot/Duroc composition, mixed Orders, standard Parachutist, member skills and loadout differences. Accepted comparison with Van Zant."
+    },
+    "search:acab9cb49bc7ba48b1b85ebf96790d3ea748b32c531e000906129218f2d8c7bf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e52801b0a8dd29756951a6273bbf0b619eb57067f5b0b05ca440aff2f9f3e6e",
+      "reason": "Reconciled six Army occurrences, Doctor, profile-level MediKit, Combi Rifle, attributes, cost and availability. Accepted comparison with Daktaris."
+    },
+    "search:bdfc4603f295d287af71fde626eacd410b6b53b3ea90df14c0b3320752f081ce": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "52e1d1998eeefa414cbf4870ac012a5d5ffbb6480fbef58e8b56d93798a4d1b0",
+      "reason": "Reconciled five Army occurrences, Doctor, option-level MediKit, Combi Rifle, attributes, cost and Corregidor AVA difference. Accepted comparison with Trauma-Docs."
+    },
+    "search:d26a42b3cfb51b627a0cc59e08f45e61cc8a91b972fcc7ef0036c0b970709aa6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b02dedee82ee808225868afa7c2a14dc477063d8fa66efff70de6fbfc98f9fa4",
+      "reason": "Reconciled two Army occurrences and both selectable packages, Parachutist (Dep. Zone), Tactical Awareness, close-combat skills and weapon modifiers. Accepted comparison with Equipe Mirage-5."
+    },
     "search:17f7f97be93f31bc305825f7e4f88884e77138118c4f14e82f6dcb8e49ba0703": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8adc4c2e64e802b531e855323d0c80cb3174955050fd73e291194177a9a08834",
@@ -12285,6 +12336,375 @@
     }
   },
   "pairReviews": {
+    "search:9204f24b083b876c3c167485921bbc6f375994f4b7c15ae09cdb1bc315f06ee9|search:d26a42b3cfb51b627a0cc59e08f45e61cc8a91b972fcc7ef0036c0b970709aa6": {
+      "status": "accepted",
+      "fingerprint": "70bf8b65ff7aefa18bc39ca729a8b1049c97f38eea6c4b69f5fe9922712dc98b",
+      "reason": "Reconciled six Army occurrences, including the Reinforcement pair. Shared standard Parachutist (Dep. Zone) and Tactical Awareness, contrasting a single close-combat-capable character with a mandatory mixed-Order two-character package.",
+      "description": "Van Zant and standard Equipe Mirage-5 bring Parachutist (Dep. Zone) and Tactical Awareness to a rear-area assault. Van Zant is a single Regular S2 light infantry character (CC 22, BS 13, ARM 2, one VITA) with Martial Arts L3, Dogged, Stealth, Berserk (+3), Dodge (+2.5) and Immunity (Shock). His AP Rifle/Chain-colt (+1B) or T2 Boarding Shotgun/Chain-colt with BS Attack (+1B) packages cost 33 or 35 points/0 SWC; both carry an AP Heavy Pistol and AP + T2 CC Weapon (PS=5). Mirage-5 instead bundles Regular Margot (BS 14, ARM 3, AP Rifle, Grenade Launcher, Light Shotgun, D-Charges, Specialist Operative and MediKit (PH=14)) with Irregular Impetuous Duroc (CC 23, PH 16, ARM 3, two VITA, Chain Rifle (+1B), Grenades (PS=6), Smoke Grenades and AP CC Weapon (PS=4)). Both standard members have Parachutist (Dep. Zone); Margot contributes Tactical Awareness. The pair costs 60/2, or 51/2 in L'Equipe Argent Reinforcements, where neither member has Parachutist, Duroc lacks the explicit Impetuous Skill but retains the listed Impetuous Order, and Margot loses D-Charges. Van Zant is available in Ariadna and USAriadna; standard Mirage-5 in Ariadna, Merovingia and Kosmoflot.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/15",
+            "/filters/extras/17",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/3",
+            "/filters/extras/11",
+            "/filters/extras/2",
+            "/filters/extras/14",
+            "/filters/extras/12",
+            "/filters/extras/4",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/50",
+            "/filters/extras/55",
+            "/filters/extras/26",
+            "/filters/extras/0",
+            "/filters/extras/31",
+            "/filters/extras/6",
+            "/filters/extras/38",
+            "/filters/extras/5",
+            "/filters/extras/45",
+            "/filters/extras/43",
+            "/filters/extras/8",
+            "/filters/extras/22",
+            "/units/4",
+            "/filters/extras/44",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/46",
+            "/filters/extras/51",
+            "/filters/extras/27",
+            "/filters/extras/0",
+            "/filters/extras/31",
+            "/filters/extras/8",
+            "/filters/extras/37",
+            "/filters/extras/7",
+            "/filters/extras/42",
+            "/filters/extras/40",
+            "/filters/extras/9",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/48",
+            "/filters/extras/53",
+            "/filters/extras/27",
+            "/filters/extras/0",
+            "/filters/extras/32",
+            "/filters/extras/6",
+            "/filters/extras/37",
+            "/filters/extras/5",
+            "/filters/extras/43",
+            "/filters/extras/41",
+            "/filters/extras/8",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/5",
+            "/filters/extras/37",
+            "/filters/extras/8",
+            "/filters/extras/24",
+            "/filters/extras/11",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/10",
+            "/skills/14",
+            "/skills/23",
+            "/skills/37",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/88",
+            "/skills/92",
+            "/skills/94",
+            "/skills/103",
+            "/weapons/5",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/12",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/74",
+            "/weapons/75",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/152",
+            "/weapons/161"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5c27341e1e0a441ba29bce1b2f9f9192e3804c1f335d9afc9e6d7c30c907d1a1|search:91fd7c6676f7bc7eb420d8431960bd68527fed53c3dd3bc3b04ff2f454b0b99d": {
+      "status": "accepted",
+      "fingerprint": "5cc440ba09097dd18e57843cca62d24cebcd87799e0b8578e9dd0240d04438de",
+      "reason": "Reconciled four Army occurrences. Shared handler plus fast close-assault creature package; distinguish three controlled Peripherals from two Regular troopers and preserve Alpha/Beta and Army-local Peripheral ID differences.",
+      "description": "Antipode Assault Pack and Polaris Team both combine an S2 handler with fast close-assault creatures, but their composition and Order economies differ. The 26-point/0 SWC Assault Pack consists of a Rifle/Smoke Grenade Launcher handler providing one Regular and one Tactical Awareness Order plus three included S5 Antipodes with Peripheral (Control), MOV 15-15 cm, CC 20, PH 15, BS 0, ARM 0, one VITA, Camouflage, Mimetism (-3), Surprise Attack (-3), Sensor, Dodge (+5), Stealth, Super-Jump, Terrain (Jungle), No Cover and AP CC Weapon (PS=5). Polaris instead includes Masha and one S6 Bearpode in the same Combat Group, generating two Regular Orders. The Bearpode has MOV 15-10 cm, CC 24, PH 16, ARM 4, BTS 3, two VITA, Dogged, Climbing Plus, Frenzy, Berserk (+3), Dodge (+5), No Cover and Immunity (ARM). Alpha (32/0) has Chain Rifle (+1B, PS=6), Grenades (PS=6) and Smoke Grenades; Beta (40/0) has BS=11, Heavy Shotgun (PS=4), Chain-colt (PS=6) and Smoke Grenades. Both carry Trench-Hammer and AP CC Weapon (PS=3). The Assault Pack is AVA 2 in Ariadna and Tartary; Polaris is AVA 1 in Ariadna and 2 in Kosmoflot.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/37",
+            "/filters/extras/23",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/44",
+            "/filters/extras/24",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/33",
+            "/units/28",
+            "/filters/extras/5",
+            "/filters/extras/45",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/22",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/5",
+            "/filters/extras/43",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/23",
+            "/filters/extras/11",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/23",
+            "/skills/29",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/59",
+            "/skills/62",
+            "/skills/67",
+            "/skills/77",
+            "/skills/82",
+            "/skills/94",
+            "/skills/109",
+            "/weapons/6",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/75",
+            "/weapons/82",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/168",
+            "/weapons/169"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:acab9cb49bc7ba48b1b85ebf96790d3ea748b32c531e000906129218f2d8c7bf|search:bdfc4603f295d287af71fde626eacd410b6b53b3ea90df14c0b3320752f081ce": {
+      "status": "accepted",
+      "fingerprint": "bddaae445ebe735a385d87a8b7a72864ed4ce1664312ea79d8bc47b4377cadf2",
+      "reason": "Reconciled eleven Army occurrences and the two basic Doctor packages, preserving identical cost and equipment, different WIP/BS/CC, and availability.",
+      "description": "Trauma-Docs and Daktaris are 14-point/0 SWC Regular S2 light infantry Doctors with Combi Rifle, Pistol, CC Weapon, MediKit, MOV 10-10 cm, PH 10, ARM 1, BTS 0 and one VITA. Trauma-Docs trade WIP 12 and CC 13 for BS 12; Daktaris have WIP 13, CC 14 and BS 11. The MediKit is recorded at profile level for Trauma-Docs and option level for Daktaris, with both present in their sole selectable package. Trauma-Docs are AVA 1 in PanOceania, Acontecimento, Neoterra, Varuna, Svalarheima and Kestrel; Daktaris are AVA 2 in Corregidor and 1 in Nomads, Bakunin, Tunguska and StarCo.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/20",
+            "/equips/7",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:17f7f97be93f31bc305825f7e4f88884e77138118c4f14e82f6dcb8e49ba0703|search:479c3406d91ca817354c33b6dc890fbe2ae8f120076649e0057f8d2e8d09cb48": {
       "status": "accepted",
       "fingerprint": "1d449e04190ca65132a4c1bbab7154600c47d87eaad68ae565df310a119dcb81",

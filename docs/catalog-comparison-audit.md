@@ -5263,6 +5263,26 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining Ariadnan specialist and character cohorts;
 handle widely replicated mercenary records in bounded evidence batches.
 
+### Systematic checkpoint 194 — Ariadnan assault teams and regular doctors
+
+Reconciled twenty-one exact Army and Reinforcement occurrences across six
+Units. Accepted Van Zant versus Equipe Mirage-5, Antipode Assault Pack versus
+Polaris Team, and Trauma-Docs versus Daktaris. All selected profile groups
+matched the pinned normalized index. Preserved standard versus Reinforcement
+deployment and Order differences, controlled versus bundled creatures, Alpha
+and Beta loadouts, Army-local Peripheral references and doctor attributes.
+Shared skill, equipment and weapon identities and relevant local modifiers
+resolved. Deferred McMurrough (forty-six occurrences), Highlander Caterans,
+Wardrivers and Monstruckers for dedicated bounded evidence batches.
+
+Report: `local/research/catalog-comparisons/systematic-194-final.json`.
+614 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,188/1,699 items reviewed, including 267/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining Ariadnan characters and specialist cohorts,
+including Brigadier Bruant; address high-fan-out records separately.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
