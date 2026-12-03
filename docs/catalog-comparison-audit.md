@@ -6076,6 +6076,19 @@ Report: `local/research/catalog-comparisons/systematic-245-final.json`.
 1,484/1,699 items reviewed, including 563/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 246 — mercenary martial characters
+
+Reconciled 139 distinct exact Army occurrences across 47 members and three Units.
+Accepted Valkyrie versus Señor Massacre and Wolfgang Amadeus Wolff.
+Preserved shared martial skills, distinct defenses and weapon packages,
+and Wolfgang's standard, optional mercenary and Reinforcement variants.
+Completed three pending Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-246-final.json`.
+785 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,487/1,699 items reviewed, including 566/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
