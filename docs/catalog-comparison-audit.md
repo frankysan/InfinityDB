@@ -6294,6 +6294,19 @@ Report: `local/research/catalog-comparisons/systematic-262-final.json`.
 1,559/1,699 items reviewed, including 638/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 263 — high-fanout transmutation assault comparison
+
+Reconciled 55 exact occurrences across 48 Army and Reinforcement members:
+five standard Army Diggers, 46 mercenary Diggers, two Reinforcement Diggers
+and two Dog-Warriors. Accepted their close-assault comparison, preserving
+Transmutation profiles, distinct identities, AVA, Orders and Reinforcement
+No Cover and AP CC Weapon differences. Refreshed the Dog-Warriors review.
+
+Report: `local/research/catalog-comparisons/systematic-263-final.json`.
+834 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,560/1,699 items reviewed, including 639/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
