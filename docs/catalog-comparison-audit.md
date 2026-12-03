@@ -5680,6 +5680,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 218 — Tohaa support, ambush and assault infantry
+
+Reconciled six exact Army occurrences across six Units. Accepted Kriigel versus
+Kaeltar, Clipsos versus Nikoul, and Diablos versus Makaul. Preserved distinct
+SymbioMate/SymbioBomb and Pheroware options, ambush deployment and profile
+differences, and Regular versus Irregular Impetuous Orders. Resolved
+SymbioBomb identity 144 through the Tohaa-local weapon filter.
+
+Report: `local/research/catalog-comparisons/systematic-218-final.json`.
+707 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,374/1,699 items reviewed, including 453/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

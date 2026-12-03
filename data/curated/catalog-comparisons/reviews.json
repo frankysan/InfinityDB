@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-tohaa-support-agents",
+      "endpoints": [
+        "search:295138a2aff93828e1e904d2ffcf9224217dfd93fb3010f65485428ca88e6e8d",
+        "search:a637fce6ac7fc77759baf20a60480b141e7065f74e72d55eb85bc03ea41736be"
+      ]
+    },
+    {
+      "facet": "unit-tohaa-ambush-minelayers",
+      "endpoints": [
+        "search:b1756e2874be9b12d525d36561e5c6e0704bc71cbbfd63437e5a35ba2894cca6",
+        "search:c53a396f12bec3a13cc6bd3ee7f4f0f4f80277080e7b692fc6180f3cb75d13d5"
+      ]
+    },
+    {
+      "facet": "unit-impetuous-melee-assault",
+      "endpoints": [
+        "search:06ccbabd416c361e7acf31edce5ae83de4935f09a1183f6c2aadcc928dde7867",
+        "search:9ce8fb9f7440689661676b69b1fcd72187a50d324abb9bf58ac3c3585366a780"
+      ]
+    },
+    {
       "facet": "unit-heavy-infantry-missile-launchers",
       "endpoints": [
         "search:04b8e5942d3f0a1166c08afa799c8e86bf23fb744616a82680a801cac33de099",
@@ -7024,6 +7045,36 @@
     }
   },
   "itemReviews": {
+    "search:06ccbabd416c361e7acf31edce5ae83de4935f09a1183f6c2aadcc928dde7867": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2fc2525aaec9044a8dc516ca6c8a5fd583dfdac049ed6188f3b5adf6dcb6c6c2",
+      "reason": "Reconciled Corregidor occurrence; Irregular Impetuous Orders, two STR in both profiles, Transmutation (1), Berserk, Natural Born Warrior and low-cost assault loadouts. Accepted comparison with Makaul Troops."
+    },
+    "search:295138a2aff93828e1e904d2ffcf9224217dfd93fb3010f65485428ca88e6e8d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42f15425481ca31cb81b733b956cdfaa30c15f55cfc60903bae9293bd67ce314",
+      "reason": "Reconciled Tohaa occurrence; Courage, Sixth Sense, Breaker Combi Rifle, Grenade Launcher, PT: Eraser and PT: Mirrorball. Accepted comparison with Kaeltar Specialists."
+    },
+    "search:9ce8fb9f7440689661676b69b1fcd72187a50d324abb9bf58ac3c3585366a780": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "25b7cb8da1dde22c74fe9b87b2d6ecd77b103f77660f04036c08f5443467c844",
+      "reason": "Reconciled Tohaa occurrence; Regular Impetuous Orders, Martial Arts L2, CC Attack (-3), Eclipse Grenades and Viral/DA CC Weapon (PS=6). Accepted comparison with Diablos."
+    },
+    "search:a637fce6ac7fc77759baf20a60480b141e7065f74e72d55eb85bc03ea41736be": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ffee9d5dde2660f0b8e5e4b603c25fb6b37a045cda4fee94890946aedb20dc9",
+      "reason": "Reconciled Tohaa occurrence; SymbioMate, optional Chain of Command and distinct SymbioBomb loadouts, with SymbioBomb identity verified in the Army-local weapon filter. Accepted comparison with Kriigel Agents."
+    },
+    "search:b1756e2874be9b12d525d36561e5c6e0704bc71cbbfd63437e5a35ba2894cca6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84f70057c03a2ddb798c28c3dc6199f529e63c04a70b92acb86242e8b05e6a34",
+      "reason": "Reconciled Tohaa occurrence; Camouflage, Hidden Deployment, Infiltration, Mimetism (-6), Surprise Attack (-3), Minelayer and Forward Observer. Accepted comparison with Nikoul Ambush Unit."
+    },
+    "search:c53a396f12bec3a13cc6bd3ee7f4f0f4f80277080e7b692fc6180f3cb75d13d5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6b969567d8e852d92ddc6ce7e9a1d631b96633e62a9207e54fe319fce20fa011",
+      "reason": "Reconciled Tohaa occurrence; Sapper, MSV L1, Transmutation (1), two VITA in both profiles and Viral Sniper Rifle with optional Minelayer. Accepted comparison with Clipsos Infiltrators."
+    },
     "search:0136112c623063cf9a52ad69fb70be7a50958ec3597b9bfcaf456d30cc7094d5": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7f80af18c2e2816bb7b05a492555832801aec48c2eac0be2eeb677f8a29ab2fe",
@@ -13866,6 +13917,171 @@
     }
   },
   "pairReviews": {
+    "search:295138a2aff93828e1e904d2ffcf9224217dfd93fb3010f65485428ca88e6e8d|search:a637fce6ac7fc77759baf20a60480b141e7065f74e72d55eb85bc03ea41736be": {
+      "status": "accepted",
+      "fingerprint": "7e401f4291bb98c9b1094771a22b0ac62ee381a6155e6ebadfc1e1cbe7cdd0a7",
+      "reason": "Reconciled both Tohaa occurrences; support infantry providing Pheroware or Symbiont-related resources.",
+      "description": "Kriigel Agents and Kaeltar Specialists share ARM 1, BTS 3, CC 14, one VITA, S2, MOV 10-10 cm, AVA 2 and Regular Orders. Kriigel has BS 12, PH 10, WIP 13, Courage and Sixth Sense. Its 21-point, 0.5 SWC option carries Breaker Combi Rifle, Grenade Launcher, PT: Eraser, PT: Mirrorball and Viral Pistol. Kaeltar has BS 11, PH 11 and WIP 14; its 15-point, 0 SWC Light Shotgun option and 21-point, 0.5 SWC Chain of Command option both carry SymbioMate and SymbioBomb. The 28-point, 0.5 SWC Chain of Command option carries Combi Rifle and SymbioMate without SymbioBomb. All Kaeltar options carry Flash Pulse and PARA CC Weapon (-3). Kriigel offers direct Pheroware and shooting support; Kaeltar provides SymbioMate support and optional command continuity.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/0",
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/weapons/86"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/31",
+            "/skills/40",
+            "/equips/32",
+            "/weapons/32",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/140",
+            "/weapons/141",
+            "/weapons/176"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:b1756e2874be9b12d525d36561e5c6e0704bc71cbbfd63437e5a35ba2894cca6|search:c53a396f12bec3a13cc6bd3ee7f4f0f4f80277080e7b692fc6180f3cb75d13d5": {
+      "status": "accepted",
+      "fingerprint": "82d739ee77ac391f8a3710ad02d9cebcd31fa06f7be753e24ffdbb4383412ac0",
+      "reason": "Reconciled both Tohaa occurrences; ambush-oriented Regular infantry with distinct deployment, resilience and sniper options.",
+      "description": "Clipsos Infiltrators and Nikoul Ambush Unit share BS 12, WIP 13, CC 14, MOV 10-10 cm, BTS 3 in their initial profiles, Regular Orders, sniper and Minelayer options. Clipsos has ARM 0, PH 12, one VITA, Camouflage, Hidden Deployment, Infiltration, Mimetism (-6), Surprise Attack (-3), Stealth and Terrain (Total). Its 22–26-point options include Boarding Shotgun, Combi Rifle, Shock Mine, Sniper Rifle (24 points, 1 SWC), Minelayer (23 points, 0.5 SWC) and Forward Observer. Nikoul has PH 11, Sapper, MSV L1 and two VITA in both profiles; its active profile has ARM 1, BTS 3 and Transmutation (1), while the inactive profile has ARM 0 and BTS 0. Both Nikoul options carry Viral Sniper Rifle at 1.5 SWC, costing 25 points or 27 with Minelayer and Shock Mine. Clipsos provides forward deployment, concealment and specialist flexibility; Nikoul emphasizes prepared long-range fire support and active-profile resilience.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/27",
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/15",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/44",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/78",
+            "/equips/12",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/153",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:06ccbabd416c361e7acf31edce5ae83de4935f09a1183f6c2aadcc928dde7867|search:9ce8fb9f7440689661676b69b1fcd72187a50d324abb9bf58ac3c3585366a780": {
+      "status": "accepted",
+      "fingerprint": "54ef48ac956c0a5e19f830104c4ebda98e4a5358982ac4bfe36b5d8e7053f00f",
+      "reason": "Reconciled Corregidor and Tohaa occurrences; inexpensive Impetuous close-combat assault troops with different Order types and support weapons.",
+      "description": "Diablos and Makaul share CC 23, BS 11 and PH 13 in their initial profiles, S2, Impetuous, No Cover, Dodge (+5), modified CC Attack and 0 SWC options. Diablos have Irregular and Impetuous Orders, ARM 2, BTS 0, WIP 12, two STR, MOV 15-5 cm, CC Attack (+1B), Berserk (+3), Natural Born Warrior, Religious Troop and Transmutation (1). The alternate profile retains two STR and ARM 2 but has BS 10, PH 12, MOV 10-10 cm and Dodge (+2.5), without Transmutation. Their 8–9-point options carry Light Shotgun or Submachine Gun, Grenades or Flammenspeer, Boarding Pistol, Trench-Hammer (PS=5) and CC Weapon (PS=5). Makaul have Regular and Impetuous Orders, ARM 1, BTS 3, WIP 13, one VITA, MOV 10-10 cm, Martial Arts L2, Courage and CC Attack (-3). Their 14–15-point options carry Eclipse Grenades and Viral or DA CC Weapon (PS=6), with Heavy Flamethrower/Contender, Vulkan Shotgun/Pulzar or Combi Rifle. Diablos emphasize inexpensive assault and STR resilience; Makaul provide Regular Orders and Eclipse screening alongside melee capability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/39",
+            "/skills/40",
+            "/skills/74",
+            "/skills/78",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/47",
+            "/weapons/64",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/75",
+            "/weapons/76",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/159",
+            "/weapons/168",
+            "/weapons/169",
+            "/weapons/172",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:04b8e5942d3f0a1166c08afa799c8e86bf23fb744616a82680a801cac33de099|search:0782dcd84b7f94013fde1208785a887e423a9a1d4bfc774a1f039380308ff103": {
       "status": "accepted",
       "fingerprint": "235db8b348be64c017b6a341d7da1e13cc95ad1c4ffc4f2c7ed77239bc24a9b6",
