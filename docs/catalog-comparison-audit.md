@@ -5635,6 +5635,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 215 — assault, engineering and NCO infantry
+
+Reconciled seventeen exact Army occurrences across eight Units. Accepted
+Zuleyka versus Zamira Nazarova, Military Order Curators versus Med-Tech Obsidon
+Medchanoid, Hwarang Corps versus Sulsa Warriors, and Stingers versus Fireflies.
+Preserved standard/reinforcement distinctions, sectorial AVA and Cyberplug SWC,
+and resolved Army-local Armed Turret identifiers 209 and 215 absent from shared
+metadata using exact source-local weapon filter pointers.
+
+Report: `local/research/catalog-comparisons/systematic-215-final.json`.
+697 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,354/1,699 items reviewed, including 433/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

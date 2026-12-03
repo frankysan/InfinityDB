@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-nazarova-twins",
+      "endpoints": [
+        "search:0686a089adf5c0db7b89cf8e65610dc0d07c7198fa6ffa310e56b203851a20d0",
+        "search:24d9d0c3bc5bdc7eb3621e149e2c57d8f274909239ceded83034f2e2582a8ec6"
+      ]
+    },
+    {
+      "facet": "unit-engineering-support-turrets",
+      "endpoints": [
+        "search:0014cf8c981717466aee04e7de47349149ba5fd34dadf95f6c1fbb3069aee762",
+        "search:0eec1fa99ab29b78ff9f74f8e21d1e107d05e6619a0181f6dc7b2518e16bd253"
+      ]
+    },
+    {
+      "facet": "unit-hwarang-sulsa-assault",
+      "endpoints": [
+        "search:07e3a092e6300c3f671d7ae6f01ea2b2a64956f90cfc101c41487181ac832ee1",
+        "search:7c488277370f6c3dd88792b909a344aa75af3dcf3ff2bd9b586ffc13565ab9fc"
+      ]
+    },
+    {
+      "facet": "unit-nco-specialist-infantry",
+      "endpoints": [
+        "search:0796134dd6017c5bb46e33711c0715acf3d27c4aa9056596f940ccd52a8a4ee4",
+        "search:0e252dcf5125ce362d3f4387f9ae26692b4de03e103cba29a673bd420310b29a"
+      ]
+    },
+    {
       "facet": "unit-panoceania-team-ops",
       "endpoints": [
         "search:276d0883c2bd952de447e0a0528aed90340a720a950fb1c0d36420168a3e7ecc",
@@ -6947,6 +6975,46 @@
     }
   },
   "itemReviews": {
+    "search:0014cf8c981717466aee04e7de47349149ba5fd34dadf95f6c1fbb3069aee762": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f4e15b065b15b2cd6b3b6d3900f39fb214e4045be4398ac04a6b780ace89d90c",
+      "reason": "Reconciled Military Orders occurrence; Engineer, Deactivator, GizmoKit, AP Mine, Deployable Cover and Armed Turret (Marksman Rifle) options. Accepted comparison with Med-Tech Obsidon Medchanoid."
+    },
+    "search:0686a089adf5c0db7b89cf8e65610dc0d07c7198fa6ffa310e56b203851a20d0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e18484ae49cbd06c475fb49af6daa13fdfaa762e71948edc37427ca66338d6df",
+      "reason": "Reconciled Haqqislam occurrence; Irregular Impetuous motorcycle, CC Attack (+1B), Light Flamethrower (+1B), Breaker Pistol (+2B), EXP CC Weapon (PS=7). Accepted comparison with Zamira."
+    },
+    "search:0796134dd6017c5bb46e33711c0715acf3d27c4aa9056596f940ccd52a8a4ee4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c04dd3f5ed4fc16e2a2d4c07da016850cf093b3a7c4a523fccab3a2e60bb2f31",
+      "reason": "Reconciled Next Wave occurrence; NCO, BS Attack (-3), Mimetism, Warhorse, Religious Troop, Killer Hacker, Forward Observer and MSV L2 options. Accepted comparison with Fireflies."
+    },
+    "search:07e3a092e6300c3f671d7ae6f01ea2b2a64956f90cfc101c41487181ac832ee1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b6b01fb4c55fbd444b55f6f714b8c67043fd3c3f6b64bf2aedc8cd78a62a5753",
+      "reason": "Reconciled three Army occurrences; Martial Arts L3, Immunity (Critical), Albedo, two VITA and EXP CC Weapon; retained standard-only Frenzy and reinforcement AVA. Accepted comparison with Sulsa Warriors."
+    },
+    "search:0e252dcf5125ce362d3f4387f9ae26692b4de03e103cba29a673bd420310b29a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "505453fe4a6d05eebb716af8ff321bf68aee3ab39992727a1aed6ecd15e083cb",
+      "reason": "Reconciled two Army occurrences; NCO, BS Attack (SR-1), Albedo, Chain of Command, Engineer, Minelayer, Paramedic and Hacker. Armed Turret identity verified in local weapon filters. Accepted comparison with Stingers."
+    },
+    "search:0eec1fa99ab29b78ff9f74f8e21d1e107d05e6619a0181f6dc7b2518e16bd253": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1540a10d7df85e7f86d0f02fe7f30c310d9c3f61a1fa523413fc41e1dffbebf3",
+      "reason": "Reconciled five Army occurrences; Doctor and Engineer, WIP 14, Zapper, Deployable Cover, two Armed Turret variants and source-specific Cyberplug SWC. Turret identities resolved through each local weapon filter. Accepted comparison with Curators."
+    },
+    "search:24d9d0c3bc5bdc7eb3621e149e2c57d8f274909239ceded83034f2e2582a8ec6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43c15121cac9d4ac068772a0c75bf02435b8869114c354da77c53a5bfed8bd6a",
+      "reason": "Reconciled Haqqislam occurrence; Irregular Impetuous motorcycle, Berserk (+3), Smoke Grenades (+1SD), Boarding Pistol and E/M CC Weapon (PS=6). Accepted comparison with Zuleyka."
+    },
+    "search:7c488277370f6c3dd88792b909a344aa75af3dcf3ff2bd9b586ffc13565ab9fc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7dcaaf6ccdcfe44a92a7d3ee4caa045931c59e41af663b825bcca3e9b4793bfd",
+      "reason": "Reconciled three Army occurrences; Martial Arts L3, Mimetism (-6), Berserk, standard-only Camouflage, Infiltration and Minelayer, different reinforcement PH, AVA and points. Accepted comparison with Hwarang Corps."
+    },
     "search:0ca387b4a5921c319c184dc7cd976385f359de18845201eb18f7be722868ee22": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7163ec7bae9da2b352015b1235dcfac953ca8a809071d765f3009c873653c11a",
@@ -13679,6 +13747,368 @@
     }
   },
   "pairReviews": {
+    "search:0686a089adf5c0db7b89cf8e65610dc0d07c7198fa6ffa310e56b203851a20d0|search:24d9d0c3bc5bdc7eb3621e149e2c57d8f274909239ceded83034f2e2582a8ec6": {
+      "status": "accepted",
+      "fingerprint": "380a817aaa6479b183f5253d6040f4d213af17856d7219b71f142e79e467d7f2",
+      "reason": "Reconciled both Haqqislam Nazarova twins; shared motorcycle assault role with distinct weapons and close-combat modifiers.",
+      "description": "Zuleyka and Zamira Nazarova are AVA 1, 0 SWC Irregular and Impetuous motorcycle troops sharing MOV 20-15 cm, CC 22, PH 13, ARM 1, BTS 0, one VITA, S4, Courage, Dogged, Dodge (+5), Immunity (Shock), Mimetism (-3) and No Cover. The 12-point Zuleyka has BS 11, WIP 14, CC Attack (+1B), Light Flamethrower (+1B), Breaker Pistol (+2B), EXP CC Weapon (PS=7), Smoke Grenades and Smoke Grenade Launcher. The 11-point Zamira has BS 12, WIP 13, Berserk (+3), Light Shotgun, Smoke Grenades (+1SD), Smoke Grenade Launcher, Boarding Pistol and E/M CC Weapon (PS=6). Zuleyka emphasizes multiple attacks and EXP damage; Zamira offers a different melee approach and E/M ammunition at a slightly lower cost.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/7",
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/74",
+            "/skills/88",
+            "/skills/94",
+            "/equips/8",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/34",
+            "/weapons/57",
+            "/weapons/65",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/151",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0014cf8c981717466aee04e7de47349149ba5fd34dadf95f6c1fbb3069aee762|search:0eec1fa99ab29b78ff9f74f8e21d1e107d05e6619a0181f6dc7b2518e16bd253": {
+      "status": "accepted",
+      "fingerprint": "862447d1e0d8bcdd347d529dc0429284802b748d4e18f1fef30d2330385e502c",
+      "reason": "Reconciled six Army occurrences; Engineer units sharing deployable defensive options, with Med-Tech also providing medical support.",
+      "description": "Military Order Curators and Med-Tech Obsidon Medchanoids are AVA 1 Regular Engineers with ARM 1, BTS 3, PH 10, one VITA, Deactivator, GizmoKit, Combi Rifle and D-Charges. Curators cost 17–20 points at 0 SWC, with BS 12, WIP 12, S2, MOV 10-10 cm, Immunity (Shock), Religious Troop and AP Mine; options add Deployable Cover or Armed Turret (Marksman Rifle). Med-Tech costs 21–25 points, with BS 11, WIP 14, S3, MOV 15-10 cm, Doctor and MediKit as well as Engineer, and Zapper on every option. Options add Deployable Cover, Armed Turret (Combi R.) or Armed Turret (Marksman R.); Cyberplug costs 24 points, 0 SWC in Combined Army and 0.5 SWC in Next Wave, and is absent from the Morat, Shasvastii and Onyx occurrences. Curators are the cheaper, compact engineering choice; Med-Tech combines faster movement and higher WIP engineering with medical support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/34",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/weapons/14",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/weapons/13",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/weapons/12",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/weapons/13",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/weapons/10",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/20",
+            "/skills/39",
+            "/skills/58",
+            "/skills/107",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/10",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/130",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:07e3a092e6300c3f671d7ae6f01ea2b2a64956f90cfc101c41487181ac832ee1|search:7c488277370f6c3dd88792b909a344aa75af3dcf3ff2bd9b586ffc13565ab9fc": {
+      "status": "accepted",
+      "fingerprint": "e471dd68953bc3cbf5309da7de82af33ada61baecc5c0be83504f2ab46f79d8c",
+      "reason": "Reconciled six Army occurrences; Korean close-combat infantry with different standard and reinforcement roles.",
+      "description": "Hwarang Corps and Sulsa Warriors share Martial Arts L3, Courage, Stealth, Dodge (+5), WIP 13, BTS 3 and Regular 0 SWC loadouts. Hwarang has CC 22, BS 12, PH 13, ARM 3, two VITA, MOV 15-5 cm, Albedo (-3), Immunity (Critical) and Combat Instinct, with Frenzy in the standard occurrences but not the reinforcement profile. Its 19–25-point options use EXP CC Weapon (PS=5), Light Shotgun/Panzerfaust, Thunderbolt, Combi Rifle (PS=6) with BS Attack (-3), or Disco Baller/Deactivator. Sulsa has CC 23, BS 11, ARM 1, one VITA, MOV 10-10 cm, Mimetism (-6), Dodge (+3) in addition to (+5), Berserk and Terrain (Total). Standard Sulsa has PH 12, Camouflage (1 Use), Infiltration, AVA 1 and 28–31-point options including Minelayer/Deployable Repeater; reinforcement Sulsa has PH 13, AVA 2, no Camouflage or Infiltration, and 21–24-point options without the Minelayer. Both Sulsa contexts list DA CC Weapon (PS=6), Boarding Shotgun/Shock Mine, Killer Hacker and Forward Observer options. Hwarang emphasizes direct assault and durability; Sulsa emphasizes close-combat concealment and specialist utility, with deployment advantages confined to the standard profile.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/2",
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/19",
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/17",
+            "/filters/extras/29",
+            "/filters/extras/49",
+            "/filters/extras/50",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/5",
+            "/units/44",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/15",
+            "/filters/extras/26",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/82",
+            "/skills/92",
+            "/skills/113",
+            "/equips/10",
+            "/equips/17",
+            "/equips/20",
+            "/equips/28",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/65",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0796134dd6017c5bb46e33711c0715acf3d27c4aa9056596f940ccd52a8a4ee4|search:0e252dcf5125ce362d3f4387f9ae26692b4de03e103cba29a673bd420310b29a": {
+      "status": "accepted",
+      "fingerprint": "3476b8cfd9bedbe99196e29cebe064513ffd9ad1a997d0d5ba08832c45bff3ab",
+      "reason": "Reconciled three Army occurrences; NCO infantry with contrasting ranged modifiers, defensive equipment and specialist options.",
+      "description": "Stingers and Fireflies are Regular NCO infantry with BS 13, WIP 13, MOV 10-10 cm, one VITA and S2, with Hacker and D-Charges options. Stingers have ARM 1, BTS 3, CC 15, PH 10, BS Attack (-3), Mimetism (-3), Warhorse and Religious Troop. Their 25–30-point options include MULTI Marksman Rifle, HMG, Killer Hacker, Forward Observer and MSV L2 marksman, with AVA 3 in Next Wave. Fireflies have ARM 2, BTS 6, CC 17, PH 11, BS Attack (SR-1), Albedo (-6), Immunity (Shock), Stealth and Terrain (Total). Their 19–25-point options include Heavy Rocket Launcher, Submachine Gun/Panzerfaust, Deployable Repeater, Chain of Command, Engineer, Minelayer with Armed Turret (Marksman R.), Paramedic and Hacker; AVA 2 in PanOceania and 5 in Kestrel. Stingers offer direct shooting pressure and an MSV L2 choice; Fireflies emphasize demolition, command resilience and diverse specialist support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/52",
+            "/filters/extras/53",
+            "/filters/extras/56",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/1",
+            "/filters/extras/57",
+            "/filters/extras/58",
+            "/filters/extras/61",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/18",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/66",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/13",
+            "/equips/17",
+            "/equips/20",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:276d0883c2bd952de447e0a0528aed90340a720a950fb1c0d36420168a3e7ecc|search:365f810ce496911887b91d776ff07b31c79a263ea06806cef4b24c5970f991e1": {
       "status": "accepted",
       "fingerprint": "73c5334ae8f89c69002bc02d2fe4b942797567523d99963b5d756d02ec72134f",
