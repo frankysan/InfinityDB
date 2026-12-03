@@ -5769,6 +5769,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 224 — high-fan-out Engineer field support
+
+Reconciled 59 exact Army occurrences across 48 members: six Machinists and
+53 Monstruckers (five standard, 46 mercenary and two reinforcement). Accepted
+Machinists versus Monstruckers. Preserved sectorial Machinist variants,
+Irregular versus Regular Orders and the restricted reinforcement loadouts.
+Resolved Armed Turret identities locally; retained mercenary turret ID 219
+despite its absence from PanOceania and Kestrel weapon filters.
+
+Report: `local/research/catalog-comparisons/systematic-224-final.json`.
+719 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,393/1,699 items reviewed, including 472/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
