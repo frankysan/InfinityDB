@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-infantry-character-utility",
+      "endpoints": [
+        "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335",
+        "search:5cb70b4262dcb61b4505d66cc0208751e45cb4971f4b956956d1d30969896b76"
+      ]
+    },
+    {
+      "facet": "unit-advanced-deployment-infantry",
+      "endpoints": [
+        "search:59307f7bd03d3c9cdadbf57a2387c6fa31f4abe6272e8f0d099c7961b4ecd7fc",
+        "search:59ec29469392759704027a3c92640f2688ad30f31f88d4c545a218d95123d7dc"
+      ]
+    },
+    {
+      "facet": "unit-forward-operating-characters",
+      "endpoints": [
+        "search:59307f7bd03d3c9cdadbf57a2387c6fa31f4abe6272e8f0d099c7961b4ecd7fc",
+        "search:5c30aaf56a72afd214118131d153e947134c0cd29ef072175bff1eab9940521c"
+      ]
+    },
+    {
       "facet": "unit-concealed-ranged-infantry",
       "endpoints": [
         "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c",
@@ -7626,6 +7647,31 @@
     }
   },
   "itemReviews": {
+    "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "38242b7ffe16a40596b8e47bbad97133300ab2e7a31bd3bb4f8d18cc9e55d343",
+      "reason": "Reconciled two exact standard Army occurrences, heavy infantry characteristics, NCO, Forward Observer, FT Master and single loadout. Accepted comparison with Jamie Arantes."
+    },
+    "search:59307f7bd03d3c9cdadbf57a2387c6fa31f4abe6272e8f0d099c7961b4ecd7fc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4abe655f9edfc1bafabdb2be96934d52054e855c11f020c9422d956a296f974b",
+      "reason": "Reconciled one exact standard Army occurrence, enhanced Infiltration, Camouflage, mobility, immunities, martial capabilities and both loadouts. Accepted comparisons with Greif Operators and Thrasymedes."
+    },
+    "search:59ec29469392759704027a3c92640f2688ad30f31f88d4c545a218d95123d7dc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bc6536822061533b47be28dc5c503ef8f21421e264d2af2e58ac01b12254510",
+      "reason": "Reconciled three exact standard Army occurrences, two Forward Deployment options and separate Impersonation option, visor and modifiers. Accepted comparison with Bran do Castro."
+    },
+    "search:5c30aaf56a72afd214118131d153e947134c0cd29ef072175bff1eab9940521c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f7a2ef803e292b794407b0f1042cfb43b1d8f95ca8c8b2df5298bb86fb5df590",
+      "reason": "Reconciled one exact standard Army occurrence, Forward Observer, defensive modifiers, separate infiltrating Decoy and X Visor FTO options. Accepted comparison with Bran do Castro."
+    },
+    "search:5cb70b4262dcb61b4505d66cc0208751e45cb4971f4b956956d1d30969896b76": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "81ba004df98060c927ecc90e9a6ba6db33f0acaf8239cc8382a917457261a3f8",
+      "reason": "Reconciled one exact standard Army occurrence, heavy infantry characteristics, four loadouts, advanced deployment, Tactical Awareness, Lieutenant Orders and Army-local Armed Turret identity. Accepted comparison with Patsy Garnett."
+    },
     "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f909d6488c89b7325428e6d5b89dd55a52f69ae88fa10e9d6de5d8973be8da3f",
@@ -15098,6 +15144,273 @@
     }
   },
   "pairReviews": {
+    "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335|search:5cb70b4262dcb61b4505d66cc0208751e45cb4971f4b956956d1d30969896b76": {
+      "status": "accepted",
+      "fingerprint": "cb8a54acb55dd08db0d898c18bdda3a6716e31af46e4df94db2089f57ad475d6",
+      "reason": "Both are named ARM 4, two-VITA heavy infantry with MOV 15-5 cm, Warhorse, Stealth, Terrain (Total) and Regular Orders, but differ in specialist and command utility.",
+      "description": "Patsy Garnett is S2 with BS 14, PH 14, WIP 13, BTS 3, Forward Observer, NCO and FT Master (Helots). Her 34-point, 0-SWC profile carries AP Submachine Gun, E/Mitter, Grenades, D-Charges, Flash Pulse, Pistol and Shock CC Weapon (PS=6). Jamie Arantes is S4 with BS 13, CC 24, WIP 14, BTS 9, Martial Arts L1, Guard, Mimetism (-3), Surprise Attack (-3), Forward Deployment (+20 cm), Dodge (+5), Decoy (1), Jump (7.5) and Tactical Awareness. Her 49–53-point, 0-SWC options carry Plasma Rifle, Akrylat-Kanone, Nanopulser, Silenced Pistol and AP CC Weapon (PS=5), with an Armed Turret (Combi R.) alternative and Lieutenant options including an extra Lieutenant Order. Patsy is the cheaper Forward Observer and fireteam specialist; Jamie brings additional Orders, advanced deployment and stronger close-combat and BTS characteristics.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/36",
+            "/filters/extras/51",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/28",
+            "/filters/extras/37",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/18",
+            "/filters/extras/38",
+            "/filters/extras/49",
+            "/filters/weapons/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/66",
+            "/skills/67",
+            "/skills/68",
+            "/skills/79",
+            "/skills/91",
+            "/skills/93",
+            "/skills/97",
+            "/weapons/1",
+            "/weapons/6",
+            "/weapons/15",
+            "/weapons/45",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/147",
+            "/weapons/150"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:59307f7bd03d3c9cdadbf57a2387c6fa31f4abe6272e8f0d099c7961b4ecd7fc|search:59ec29469392759704027a3c92640f2688ad30f31f88d4c545a218d95123d7dc": {
+      "status": "accepted",
+      "fingerprint": "781366f9cf894f0a918b800ba3fd45fa54c69b7594acf9718fbdcfa288ebf12d",
+      "reason": "Both are Regular S2 ARM 1, BS 11, WIP 13, one-VITA infantry offering advanced deployment and Stealth; they provide different concealment and assault options.",
+      "description": "Bran do Castro is a 27-point, 0-SWC character with MOV 15-5 cm, CC 22, PH 13, BTS 3, Camouflage, Mimetism (-3), Surprise Attack (-3), Infiltration (PH=16), Martial Arts L2, Berserk, Super-Jump, Specialist Operative, Terrain (Total), Courage and Immunity (Shock and BTS). His Boarding Shotgun or Submachine Gun/E/M Grenades loadouts both carry Boarding Pistol and DA CC Weapon (PS=6). Greif Operators have MOV 10-10 cm, CC 17, PH 11, BTS 0, Courage and Multispectral Visor L1. Their 23-point Combi Rifle/Viral Mine and 25-point Shock Marksman Rifle options have Forward Deployment (+20 cm), Mimetism (-6) and Breaker Pistol (+1B), both at 0 SWC. Their 21-point, 0.5-SWC Breaker Combi Rifle option instead has Impersonation (IMP-2), Surprise Attack (-3) and Silenced Pistol (+1B). Bran provides a mobile melee specialist; Greif offers a choice of forward-deployed ranged profiles or impersonation.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/26",
+            "/filters/extras/38",
+            "/filters/extras/43",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/31",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/28",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/31",
+            "/filters/equip/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/23",
+            "/skills/37",
+            "/skills/40",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/81",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/32",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/47",
+            "/weapons/59",
+            "/weapons/148",
+            "/weapons/150",
+            "/weapons/159",
+            "/weapons/175"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:59307f7bd03d3c9cdadbf57a2387c6fa31f4abe6272e8f0d099c7961b4ecd7fc|search:5c30aaf56a72afd214118131d153e947134c0cd29ef072175bff1eab9940521c": {
+      "status": "accepted",
+      "fingerprint": "76d3dca00236c18f49ad0cf3e0fde9964a99dfc55912487f89a3a27208d99094",
+      "reason": "Both are named Regular S2 one-VITA characters with Stealth, Courage, Mimetism, specialist utility and an infiltration option.",
+      "description": "Bran do Castro has BS 11, CC 22, ARM 1, BTS 3, PH 13, MOV 15-5 cm, Camouflage, Mimetism (-3), Surprise Attack (-3), Infiltration (PH=16), Martial Arts L2, Berserk, Super-Jump, Specialist Operative and Immunity (Shock and BTS). Both 27-point options cost 0 SWC, with Boarding Shotgun or Submachine Gun/E/M Grenades and DA CC Weapon (PS=6). Thrasymedes has BS 12, CC 19, ARM 3, BTS 0, PH 13, MOV 10-10 cm, Mimetism (-6), Dodge (+2.5 cm), Frenzy and Forward Observer. His 28-point, 0-SWC infiltrating Light Shotgun (+1B) option has Decoy (1), E/Mitter and Flash Pulse; the identically priced FTO option instead has X Visor, AP Submachine Gun, E/Mitter and Light Rocket Launcher. Both carry Boarding Pistol and Shock CC Weapon (PS=7). Bran emphasizes mobility and close combat, while Thrasymedes provides stronger Mimetism, ARM and Forward Observer utility with a separate non-infiltrating FTO loadout.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/26",
+            "/filters/extras/38",
+            "/filters/extras/43",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/equip/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/68",
+            "/skills/82",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/47",
+            "/weapons/59",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/97",
+            "/weapons/147",
+            "/weapons/159"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c|search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976": {
       "status": "accepted",
       "fingerprint": "529401cd58ecdcb8e0f1e5ea9228f06ff81805563eaac5c943bcabe62b4ad8a7",

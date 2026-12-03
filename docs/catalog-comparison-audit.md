@@ -6114,6 +6114,18 @@ Report: `local/research/catalog-comparisons/systematic-248-final.json`.
 1,494/1,699 items reviewed, including 573/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 249 — heavy infantry and forward-operating characters
+
+Reconciled eight exact Army occurrences across eight members and five Units.
+Accepted Patsy Garnett versus Jamie Arantes, Bran do Castro versus Greif
+Operators and Bran do Castro versus Thrasymedes. Preserved distinct deployment,
+specialist and command options, modifiers, loadouts and Army-local turret identity.
+
+Report: `local/research/catalog-comparisons/systematic-249-final.json`.
+793 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,499/1,699 items reviewed, including 578/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
