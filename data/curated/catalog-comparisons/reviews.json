@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-concealed-ranged-infantry",
+      "endpoints": [
+        "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c",
+        "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976"
+      ]
+    },
+    {
+      "facet": "unit-visor-concealed-snipers",
+      "endpoints": [
+        "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976",
+        "search:590a893b109732823313fdaab8ad4012a5a504f4d69009432f899a23f180a000"
+      ]
+    },
+    {
       "facet": "unit-mercenary-marksman-characters",
       "endpoints": [
         "search:3b6d26d7ab0f49f04d28d09947122416d1589977069970971dd30927e8765333",
@@ -7612,6 +7626,21 @@
     }
   },
   "itemReviews": {
+    "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f909d6488c89b7325428e6d5b89dd55a52f69ae88fa10e9d6de5d8973be8da3f",
+      "reason": "Reconciled three exact standard Army occurrences, AVA, Hidden Deployment, Dogged, X Visor and three weapon/deployment options. Accepted comparison with Intruders."
+    },
+    "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9a7fe7d3c8dd3652b88238ee6e4ef7251d0b928fb93eb84f577f57acbd4ac5f1",
+      "reason": "Reconciled two exact standard Army occurrences, AVA, Camouflage, Multispectral Visor L2, ranged and infiltrating Killer Hacker loadouts and modifiers. Accepted comparisons with Noctifers and Vidocq."
+    },
+    "search:590a893b109732823313fdaab8ad4012a5a504f4d69009432f899a23f180a000": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8a56fd98ee742dfe1db86e47844a270c20caeb2431c35df1598b16c5a86851d2",
+      "reason": "Reconciled four exact Army occurrences, three standard and one Reinforcement. Preserved AVA, NCO, medical and visor options, standard FTO and concealed sniper loadouts and distinct Reinforcement marksman loadout. Accepted comparison with Intruders."
+    },
     "search:3b6d26d7ab0f49f04d28d09947122416d1589977069970971dd30927e8765333": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "37561057b02ca829099ec1569a39820588971a3993de3abf133dd5ada8d3d25d",
@@ -15069,6 +15098,242 @@
     }
   },
   "pairReviews": {
+    "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c|search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976": {
+      "status": "accepted",
+      "fingerprint": "529401cd58ecdcb8e0f1e5ea9228f06ff81805563eaac5c943bcabe62b4ad8a7",
+      "reason": "Both are Regular S2 Camouflage infantry with Surprise Attack (-3), Mimetism, Stealth, one VITA and long-range weapon options; their deployment, visors and defensive characteristics differ.",
+      "description": "Noctifers have BS 12, ARM 1, BTS 3, WIP 13, Mimetism (-6), Hidden Deployment, Dogged, Shasvastii, Courage and X Visor. Their 29-point Spitfire, 30-point Missile Launcher and 31-point Spitfire with Forward Deployment (+10 cm) cost 1, 1.5 and 1.5 SWC respectively. Intruders have BS 13, ARM 3, BTS 3, WIP 14, Mimetism (-3), Terrain (Total) and Multispectral Visor L2. Their 38-point HMG or MULTI Sniper Rifle (+1SD) costs 1.5 SWC, while the 33-point Infiltration Hacker with Killer Hacking Device, AP Submachine Gun (+1B), Pulzar (+1B), Grenades and D-Charges costs 0 SWC. Noctifers emphasize concealed deployment and stronger Mimetism; Intruders offer higher BS and ARM, a different visor and specialist option. AVA varies by Army (1–3 and 1–5 respectively).",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/equip/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/equip/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/equip/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/53",
+            "/filters/equip/17",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/56",
+            "/filters/equip/18",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/23",
+            "/skills/40",
+            "/skills/41",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/72",
+            "/skills/73",
+            "/skills/113",
+            "/weapons/15",
+            "/weapons/27",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142",
+            "/weapons/154"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976|search:590a893b109732823313fdaab8ad4012a5a504f4d69009432f899a23f180a000": {
+      "status": "accepted",
+      "fingerprint": "4a601da347c16e9db097c555de41624dbfa3176f4485594ee1ab44cc25aa82e9",
+      "reason": "Both offer Regular S2 BS 13, BTS 3, one-VITA infantry with Mimetism (-3), Stealth, Terrain (Total), a Multispectral Visor and a standard concealed MULTI Sniper Rifle option.",
+      "description": "Intruders have ARM 3, WIP 14, Camouflage, Surprise Attack (-3) and Multispectral Visor L2 across their loadouts. Their 38-point HMG and MULTI Sniper Rifle (+1SD) options cost 1.5 SWC; the 33-point infiltrating Killer Hacker costs 0 SWC. Vidocq has ARM 1, WIP 13 and NCO across its options: standard 15-point Boarding Shotgun and 19-point Doctor with MediKit, plus 26-point FTO MULTI Sniper Rifle and 30-point Camouflage/Surprise Attack (-3) MULTI Sniper Rifle, both with Multispectral Visor L1 and 1.5 SWC. The Reinforcement entry replaces those sniper options with a 26-point, 0.5-SWC MULTI Marksman Rifle with Multispectral Visor L1, retaining the two cheaper options. Intruders combine concealment and stronger visor equipment throughout, while Vidocq offers lower-cost NCO and medical options, with concealment confined to the standard non-FTO sniper. AVA is 1–5 for Intruders and 1–2 for Vidocq.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/53",
+            "/filters/equip/17",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/52",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/56",
+            "/filters/equip/18",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/equip/7",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/53",
+            "/filters/equip/17",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/54",
+            "/filters/equip/17",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/49",
+            "/filters/equip/17",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/20",
+            "/skills/23",
+            "/skills/59",
+            "/skills/62",
+            "/skills/66",
+            "/skills/113",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:3b6d26d7ab0f49f04d28d09947122416d1589977069970971dd30927e8765333|search:5268d09d776e2eced1e1b975612f37f93af49cc0d6f84ad0cf2281c8c289b1c4": {
       "status": "accepted",
       "fingerprint": "daa3f4237b6c299b900b3b136793245b89a8f65e95f1544bc54fe51a7da42c57",

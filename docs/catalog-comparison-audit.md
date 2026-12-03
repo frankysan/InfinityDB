@@ -6102,6 +6102,18 @@ Report: `local/research/catalog-comparisons/systematic-247-final.json`.
 1,491/1,699 items reviewed, including 570/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 248 — concealed ranged infantry and visor specialists
+
+Reconciled nine exact Army occurrences across nine members and three Units.
+Accepted Noctifers versus Intruders and Intruders versus Vidocq. Preserved
+deployment and defensive modifiers, visor levels, specialist loadouts, AVA
+and the distinct Vidocq Reinforcement marksman option.
+
+Report: `local/research/catalog-comparisons/systematic-248-final.json`.
+790 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,494/1,699 items reviewed, including 573/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
