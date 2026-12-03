@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-forward-irregular-regular-specialists",
+      "endpoints": [
+        "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9",
+        "search:206a8bc461ab4d0ca3f231eae63a14fbaf0717ea2c9ad66e6b3b526b320aa5f9"
+      ]
+    },
+    {
+      "facet": "unit-infiltrating-combat-specialists",
+      "endpoints": [
+        "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124",
+        "search:230a5910c95d12cefe41fcc42d5d4cca35db1596073dfd27b73d532d2a5971a4"
+      ]
+    },
+    {
+      "facet": "unit-combat-engineer-specialization",
+      "endpoints": [
+        "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b",
+        "search:23327d631ea790ebbbe211ccd299c771b017327532047a1789bd4e718988a58e"
+      ]
+    },
+    {
+      "facet": "unit-transmuting-remote-presence-combat",
+      "endpoints": [
+        "search:161b1377f0d468e13a5d2b7ef34afad878ff7dc87cd9587e81d5f97b8342c788",
+        "search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78"
+      ]
+    },
+    {
       "facet": "unit-specialist-medium-infantry-support",
       "endpoints": [
         "search:1dfd2afd0763821c6fb82663c94ad177d6640bf9f63946c74b8659bc2f72029f",
@@ -7206,6 +7234,26 @@
     }
   },
   "itemReviews": {
+    "search:161b1377f0d468e13a5d2b7ef34afad878ff7dc87cd9587e81d5f97b8342c788": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dfe9f2d571d73dcbd77b4e2ae05749e640fa36c0f26d9aca76ec6a63ecdcb8f4",
+      "reason": "Reconciled Bakunin occurrence and both forms; Transmutation (1), Remote Presence, Repeater, enhanced immunity and weapon modifiers. Accepted comparison with RoadBots."
+    },
+    "search:206a8bc461ab4d0ca3f231eae63a14fbaf0717ea2c9ad66e6b3b526b320aa5f9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84d1a1d2d7234636ffcacd61367b521fafc93a86d54b05c159efa8fcbca6aeaf",
+      "reason": "Reconciled five Army occurrences; inexpensive Irregular forward specialist with USARF-specific Disco Baller option. Accepted comparison with Foxtrot Rangers."
+    },
+    "search:230a5910c95d12cefe41fcc42d5d4cca35db1596073dfd27b73d532d2a5971a4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0868084a3471ee27c60945de501a1748c62cef55ca1df9cac21aa5e132d7a546",
+      "reason": "Reconciled Imperial Service occurrence; Parachutist and Hidden Deployment/Infiltration alternatives, hacking upgrades and specialist loadouts. Accepted comparison with Zerat."
+    },
+    "search:23327d631ea790ebbbe211ccd299c771b017327532047a1789bd4e718988a58e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "38acbefdd4076d600aaeda3017f343210e5c1a609d6d30ba5f755bad334236ae",
+      "reason": "Reconciled four Army occurrences; combat Engineer, Minelayer, Dodge modifiers and reinforcement exclusions. Accepted comparison with Shénjī Yíng."
+    },
     "search:19bd5a004176cd4067d52ac0c03623045029c6ddfdb57286d3b0b78ba734e0c3": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "963312fa171919593d1c9b23f697a9ce854dc828d14c228eb4a19e32dd7e5396",
@@ -7223,8 +7271,8 @@
     },
     "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "daf97f3c8449e434a737a53c4e338115f4b9440da335c2beccd6228cce9cf815",
-      "reason": "Reconciled Imperial Service occurrence; Engineer (WIP=14), specialized weapons and deployable support. Accepted comparison with Machinists."
+      "fingerprint": "f9cb9a3fd1ded85398f33d0f58d96161e4efe58a86e2a2de0c0c673f9f55b7e5",
+      "reason": "Reconciled Imperial Service occurrence; Engineer (WIP=14), specialized weapons and deployable support. Accepted comparisons with Machinists and Yuriko Oda."
     },
     "search:17889c44edd2703bfc091f634a2d34e79294336047f5a5c54191bfe59a780b7c": {
       "status": "reviewed-with-comparisons",
@@ -7308,8 +7356,8 @@
     },
     "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "337400ff670e195240f6bf2ab88c9974ea8f1609ed55aeafdaba0f1f6d1bea05",
-      "reason": "Reconciled Morat occurrence; Infiltration, Mimetism (-6), Warhorse, ranged and specialist options. Accepted comparison with Nightshades."
+      "fingerprint": "e96749fdcc046d45209ed114b3e4d62d4662484a2cf9243b2b75902ae0e152d0",
+      "reason": "Reconciled Morat occurrence; Infiltration, Mimetism (-6), Warhorse, ranged and specialist options. Accepted comparisons with Nightshades and Qiánfēng."
     },
     "search:1047969898ba8a640b2809e797fc3ad37ee3dbfc556ed9558ffd937309d80820": {
       "status": "reviewed-with-comparisons",
@@ -8458,8 +8506,8 @@
     },
     "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2d8a0786095da3ee210dbe63bdee2599a9b515f8dce60f99bc1657a52ef4ec5c",
-      "reason": "Reconciled two Army occurrences and seven distinct or variant-specific packages, Camouflage, Infiltration, mines, Forward Observer, Minelayer and local Lieutenant SWC differences. Accepted comparison with Chasseurs."
+      "fingerprint": "9cddc93c897ffd4c8c50e75ec7dc22acc8cbb10a03259742bc53359afe1f47e1",
+      "reason": "Reconciled two Army occurrences and seven distinct or variant-specific packages, Camouflage, Infiltration, mines, Forward Observer, Minelayer and local Lieutenant SWC differences. Accepted comparisons with Chasseurs and Sāchā."
     },
     "search:06680e5719168922a952c0a4f0fa38743d3ed6613879613bb080d62d3fdb065c": {
       "status": "reviewed-with-comparisons",
@@ -9308,8 +9356,8 @@
     },
     "search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3d4126ed466ddcef4ff9bbf89fcd5a1d998bb0380f47f5b4e97af38ba1203391",
-      "reason": "Verified pinned Army source and both exact indexed variants and archive occurrences; differences are Army-local Sidebot IDs only. Reviewed N5.3 pp. 106 and 117. Preserve High Mobility and Combat Form attributes and skills, Transmutation (Auto), Paramedic loadouts and included Synchronized Sidebot on two specific options. Compare RacerBots."
+      "fingerprint": "d12badb2c19c30e911a5ddf41c77c6600965a49f59b48341548d60732e98ac99",
+      "reason": "Verified pinned Army source and both exact indexed variants and archive occurrences; differences are Army-local Sidebot IDs only. Reviewed N5.3 pp. 106 and 117. Preserve High Mobility and Combat Form attributes and skills, Transmutation (Auto), Paramedic loadouts and included Synchronized Sidebot on two specific options. Compare RacerBots and Robin Hook."
     },
     "search:5d9234878df668b5a514cf0f6a7c0a2fa5962821c3150f4ebe9c8fd4f02a5d91": {
       "status": "reviewed-with-comparisons",
@@ -14248,6 +14296,411 @@
     }
   },
   "pairReviews": {
+    "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9|search:206a8bc461ab4d0ca3f231eae63a14fbaf0717ea2c9ad66e6b3b526b320aa5f9": {
+      "status": "accepted",
+      "fingerprint": "abc1e98efcb80a9e43d4ccb5b4660aa6a74bb23a626ea7cd6c6461890f33f23f",
+      "reason": "Reconciled seven Army occurrences; forward-positioned light specialists with contrasting deployment, orders and equipment.",
+      "description": "Foxtrot Rangers and Sāchā share BS 11, WIP 13, MOV 10-10 cm, ARM 0, one VITA, S2 and Terrain (Total). Foxtrots have CC 14, PH 13, BTS 0, Regular Orders, Infiltration, Camouflage, Surprise Attack (-3), Mimetism (-3) and Stealth. Their 17–20-point Rifle, Boarding Shotgun or Sniper Rifle packages carry Shock Mines, with Forward Observer and Lieutenant options and a USARF Minelayer alternative. Sāchā have CC 17, PH 12, BTS 3, Irregular Orders, Forward Deployment (+10), Booty, Climbing Plus and Specialist Operative. Their 6-point package carries Flash Pulse, E/M Grenades (+1B), Stun Pistol (+1B) and CC Weapon; USARF additionally offers an 8-point Disco Baller option. Foxtrots offer concealed objective work and ranged combat, whereas Sāchā provide inexpensive forward specialist and disruptive support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/13",
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/38",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/59",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/153",
+            "/weapons/158"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124|search:230a5910c95d12cefe41fcc42d5d4cca35db1596073dfd27b73d532d2a5971a4": {
+      "status": "accepted",
+      "fingerprint": "fe27ec8f56b81b578b0137f5b1e4a982490b2ed120cba98445d9885b984f58ed",
+      "reason": "Reconciled two Army occurrences; infiltrating or airborne specialists with different concealment and hacking packages.",
+      "description": "Zerat and Qiánfēng share WIP 13, MOV 10-10 cm, one VITA, S2, Regular Orders, Mimetism, Stealth, Terrain (Total), Religious Troop and access to hacking or Forward Observer. Zerat have BS 11, CC 16, PH 12, ARM 1, BTS 3, Mimetism (-6), Infiltration and Warhorse. Their 22–29-point options include Combi Rifle (+1B) or MULTI Marksman Rifle with BS Attack (SR-1), Hacking Device or Killer Hacking Device, Minelayer with AP Submachine Gun and PARA Mine, and Boarding Shotgun (+1B) Forward Observer. Qiánfēng have BS 13, CC 18, PH 11, ARM 2, BTS 6, BS Attack (+1B), Dodge (+2.5), Mimetism (-3) and Specialist Operative. Their 24–28-point zero-SWC packages include Parachutist with Boarding Shotgun or Hacking Device/Killer Hacking Device upgraded with Firewall (-3), or Infiltration with Hidden Deployment and Surprise Attack (-3). They carry D-Charges, Silenced Pistol and PARA CC Weapon (-6). Zerat emphasize stronger Mimetism and flexible midfield fire support; Qiánfēng offer stronger shooting, specialist access and alternative deployment methods.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/54",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b|search:23327d631ea790ebbbe211ccd299c771b017327532047a1789bd4e718988a58e": {
+      "status": "accepted",
+      "fingerprint": "7378cc8b33a02edaf35eb09a20a69ba5fe224a4e0d444a24eb574fa935f465c8",
+      "reason": "Reconciled five Army occurrences; combat Engineers with different deployment and equipment, including reinforcement Yuriko limitations.",
+      "description": "Shénjī Yíng and Yuriko Oda share BS 12, WIP 13, PH 11, BTS 3, MOV 10-10 cm, one VITA, S2, Regular Orders, Engineer, GizmoKit and Deactivator. Shénjī have CC 16, ARM 2 and Engineer (WIP=14); their 18–21-point options feature Combi Rifle/Akrylat-Kanone or Thunderbolt (AP)/Light Shotgun, D-Charges (PS=5), PARA CC Weapon (-3), Deployable Cover and Armed Turret variants. Yuriko has CC 15, ARM 1, Courage, Dodge (+3, +2.5), Mimetism (-3) and standard Minelayer. Her 23–28-point options carry Combi Rifle, E/Mitter or Panzerfaust, D-Charges and Shock Mine; the non-FTO option adds Forward Deployment (+20). Her reinforcement version retains two zero-SWC options but omits Minelayer and the forward-deployed option. Shénjī offer economical improved repair checks and deployable support, while Yuriko emphasizes mines, concealment and evasive movement.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/19",
+            "/filters/extras/22",
+            "/filters/extras/30",
+            "/filters/extras/44",
+            "/filters/extras/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/18",
+            "/skills/22",
+            "/skills/40",
+            "/skills/57",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/1",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:161b1377f0d468e13a5d2b7ef34afad878ff7dc87cd9587e81d5f97b8342c788|search:e3d83256f76d41409a1c8e942743859233228eb9a01d008f0e8dd94f2e0f2f78": {
+      "status": "accepted",
+      "fingerprint": "a80063012b96ac42c50ffcb609398537bfd2ad3d0a437f7e3a565f5a9a51f2cf",
+      "reason": "Reconciled three Army occurrences, both alternate forms and RoadBot SideBot profile; distinguished automatic from damage-related Transmutation.",
+      "description": "Robin Hook and RoadBots are Regular Remote Presence combat troops with Courage, BTS 3, Climbing Plus on their initial profiles and Transmutation. Robin has MOV 15-5 cm, BS 11, WIP 13, two STR, S2, Stealth, Immunity (Enhanced), ECM: Hacker (-3), Repeater and Super-Jump (7.5); the initial form has CC 13, PH 11, ARM 1, Booty, Forward Deployment (+10) and Transmutation (1), while the alternate has CC 9, PH 10 and ARM 0. The 20-point loadout combines E/Mitter, Light Shotgun, Tactical Bow (+3 BS), Drop Bears, Heavy Pistol (+1B) and PARA CC Weapon (-9). RoadBots use Transmutation (Auto) between MOV 20-10 cm S3 and MOV 10-10 cm S5 forms, with one STR, ARM 2, Mimetism (-3) and No Wound Incapacitation; BS increases from 11 to 12 and CC from 10 to 18. Their 20–31-point options include Marksman Rifle, Red Fury or Paramedic packages with Submachine Gun, Panzerfaust and deployable or synchronized SideBot support. Robin emphasizes a compact forward-deployed disruptive repeater; RoadBots provide fast pursuit, automatic form changes and broader specialist packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/16",
+            "/filters/extras/20",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/28",
+            "/filters/extras/49",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/27",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/28",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/71",
+            "/skills/77",
+            "/skills/78",
+            "/equips/1",
+            "/equips/7",
+            "/equips/31",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/62",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/97",
+            "/weapons/99",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/159",
+            "/weapons/166"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:1dfd2afd0763821c6fb82663c94ad177d6640bf9f63946c74b8659bc2f72029f|search:1e89be33855117646fe510796be8e812cd3ef0a61c55cc8a473e7a38e1212c08": {
       "status": "accepted",
       "fingerprint": "bc95e41b5760157ce557a126b9a7f84609d4b35b014e52a39b7464a458612835",

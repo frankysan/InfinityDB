@@ -5847,6 +5847,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 229 — forward specialists and combat support
+
+Reconciled 17 exact Army occurrences across eight Units and 14 members.
+Accepted Foxtrot Rangers versus Sāchā, Zerat versus Qiánfēng, Shénjī Yíng
+versus Yuriko Oda and Robin Hook versus RoadBots. Preserved local equipment
+modifiers, deployment alternatives, reinforcement exclusions and distinct
+Transmutation forms. Updated four previously reviewed endpoints.
+
+Report: `local/research/catalog-comparisons/systematic-229-final.json`.
+734 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,412/1,699 items reviewed, including 491/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
