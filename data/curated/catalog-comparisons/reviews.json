@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-mimetism-specialist-infantry",
+      "endpoints": [
+        "search:6ee3ca21cc3edbe0ce32643f25dbddb84d88f0177908cb4a044a58c25bc79f3b",
+        "search:e1ea29bd54bf732e4c8cddf565189314a1a82f8f9b81bc2744121aaeb1fff5f7"
+      ]
+    },
+    {
       "facet": "unit-journalist-support",
       "endpoints": [
         "search:752d64dad17024414a571cd878ae848a445b5dcf636dadb6332cadf164cd2405",
@@ -7920,6 +7927,16 @@
     }
   },
   "itemReviews": {
+    "search:6ee3ca21cc3edbe0ce32643f25dbddb84d88f0177908cb4a044a58c25bc79f3b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9105fa8b00f86cf24204b305a6216772a1fd38ffdf45f3e4e80f8076f1f9ded7",
+      "reason": "Reconciled 48 exact Army occurrences across 46 members, including distinct standard and mercenary identities and AVA, ranged loadouts and Engineer, Doctor and Specialist Operative options. Accepted comparison with Kamau."
+    },
+    "search:e1ea29bd54bf732e4c8cddf565189314a1a82f8f9b81bc2744121aaeb1fff5f7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b13f63fe4b26ee29ab9fcc615c07323d3d83977cbc16cc602b9c22efc250a278",
+      "reason": "Reconciled exact Varuna occurrence, aquatic terrain, ranged alternatives, visor levels, Hacker, Paramedic, Forward Observer and Lieutenant profiles. Accepted comparison with Kaplan."
+    },
     "search:752d64dad17024414a571cd878ae848a445b5dcf636dadb6332cadf164cd2405": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0039361fb6bf8b0b5b7d7ccbe97ae676c19b50a1da20e5cd0a6048886fa1da54",
@@ -15707,6 +15724,1028 @@
     }
   },
   "pairReviews": {
+    "search:6ee3ca21cc3edbe0ce32643f25dbddb84d88f0177908cb4a044a58c25bc79f3b|search:e1ea29bd54bf732e4c8cddf565189314a1a82f8f9b81bc2744121aaeb1fff5f7": {
+      "status": "accepted",
+      "fingerprint": "eefe752b5cc57621b70c4019b2bcefec92b4c4d124fbad17edc2cc2b5b9dafdb",
+      "reason": "Both are Regular one-VITA infantry with BTS 6, Mimetism (-3), Immunity (Shock), multiple ranged weapon options and support profiles.",
+      "description": "Kaplan Tactical Services have MOV 10-10 cm, BS 12, WIP 14, ARM 2, Courage and Combat Instinct. Their 20–25-point options include Combi Rifle with Adhesive Launcher Rifle and D-Charges or Blitzen, MULTI Sniper Rifle, Heavy Rocket Launcher with Light Shotgun, Spitfire, and dedicated Engineer (25 points, Deactivator and GizmoKit), Doctor (24 points, MediKit) and Specialist Operative (21 points). Kamau have MOV 15-5 cm, BS 13, WIP 13, ARM 1, Stealth and Terrain (Aquatic). Their 20–29-point options include Combi Rifle/E/M Carbine, HMG, Hacker with FastPanda, Paramedic with Tactical Awareness, MSV L1 Heavy Rocket Launcher, MSV L2 MULTI Sniper Rifle, Forward Observer with Sensor and Triangulated Fire, and Lieutenant. Kaplan emphasize repair and medical specialists, while Kamau emphasize stronger ranged attack, sensor and hacking capabilities. Standard Kaplan entries in Qapu Khalqi and White Company have AVA 5, distinct from the 46 mercenary entries with AVA 3; Kamau have AVA 5 in Varuna.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/95",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/86",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/81",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/44",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/98",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/57",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/32",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/66"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/73",
+            "/filters/equip/4",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/81",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/50",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/31",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/79",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/46",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/72",
+            "/filters/equip/4",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/43",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/62",
+            "/units/9",
+            "/filters/equip/10",
+            "/filters/equip/12",
+            "/filters/equip/19",
+            "/filters/equip/20",
+            "/filters/extras/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/24",
+            "/filters/skills/25",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/skills/45",
+            "/filters/skills/51",
+            "/filters/skills/70"
+          ],
+          "section": "Kaplan and Kamau profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/equip/4",
+            "/filters/equip/9",
+            "/filters/equip/15",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/52",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/87",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/46",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/77",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/41",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/75",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/101",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/55",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/86",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/50",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/79",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/50",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/89",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/97",
+            "/filters/equip/5",
+            "/filters/equip/9",
+            "/filters/equip/15",
+            "/filters/extras/0",
+            "/filters/extras/50",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/32",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/66"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/66",
+            "/filters/equip/4",
+            "/filters/equip/8",
+            "/filters/equip/14",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/66",
+            "/filters/equip/4",
+            "/filters/equip/8",
+            "/filters/equip/14",
+            "/filters/extras/0",
+            "/filters/extras/46",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/66",
+            "/filters/equip/4",
+            "/filters/equip/8",
+            "/filters/equip/14",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/75",
+            "/filters/equip/4",
+            "/filters/equip/8",
+            "/filters/equip/14",
+            "/filters/extras/0",
+            "/filters/extras/43",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/65"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/equip/5",
+            "/filters/equip/9",
+            "/filters/equip/15",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/100",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/53",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/32",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/66"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/76",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/78",
+            "/units/11",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/51",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/79",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/98",
+            "/filters/equip/6",
+            "/filters/equip/13",
+            "/filters/equip/19",
+            "/filters/extras/0",
+            "/filters/extras/51",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/82",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/89",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/84",
+            "/filters/equip/6",
+            "/filters/equip/13",
+            "/filters/equip/19",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/96",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/49",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/66"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/equip/4",
+            "/filters/equip/9",
+            "/filters/equip/15",
+            "/filters/extras/0",
+            "/filters/extras/47",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/73",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/32",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/66"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/46",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/82",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/49",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/65"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/96",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/59",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/65"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/79",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/44",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/90",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/61",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/67"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/equip/6",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/29",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "901-non-aligned-armies.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/equip/3",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/extras/0",
+            "/filters/extras/34",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/29",
+            "/filters/skills/35",
+            "/filters/skills/37",
+            "/filters/skills/57"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/73",
+            "/filters/equip/4",
+            "/filters/equip/9",
+            "/filters/equip/15",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/77",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/38",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/62"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/72",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/37",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/extras/0",
+            "/filters/extras/40",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/61"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/79",
+            "/units/29",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/63"
+          ],
+          "section": "Kaplan profiles, loadouts, availability and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/0",
+            "/weapons/28",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/150",
+            "/weapons/154",
+            "/weapons/159"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
     "search:752d64dad17024414a571cd878ae848a445b5dcf636dadb6332cadf164cd2405|search:9f07a6c65a6dcbccc55e50c8255a0202ea45ac2c9f21846e7408ed1945b8dd84": {
       "status": "accepted",
       "fingerprint": "9024bd0f9a423885bce4559e9e75600384f720a03b87173ff30a04ef08664e68",

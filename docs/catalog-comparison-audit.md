@@ -6282,6 +6282,18 @@ Report: `local/research/catalog-comparisons/systematic-261-final.json`.
 1,557/1,699 items reviewed, including 636/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 262 — high-fanout specialist infantry comparison
+
+Reconciled 49 exact Army occurrences across 46 members: 46 mercenary Kaplan,
+two standard Kaplan and one Kamau. Accepted Kaplan versus Kamau, preserving
+distinct mercenary and standard identities and AVA, medical and engineering
+alternatives, tactical orders, hacking and visor options.
+
+Report: `local/research/catalog-comparisons/systematic-262-final.json`.
+833 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,559/1,699 items reviewed, including 638/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
