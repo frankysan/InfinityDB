@@ -5283,6 +5283,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining Ariadnan characters and specialist cohorts,
 including Brigadier Bruant; address high-fan-out records separately.
 
+### Systematic checkpoint 195 — command characters, assault characters and territorial infantry
+
+Reconciled twenty-two exact Army and Reinforcement occurrences across six
+Units. Accepted Brigadier Bruant versus Colonel Voronin, Denma Connolly
+versus Ioann Bann, and Barsuks versus Konduktors. All selected profile groups
+matched the pinned normalized index. Preserved additional Lieutenant Order
+versus Command Token, Reinforcement NCO, STR versus transmuting VITA,
+Impetuous Skill versus listed Orders, deployment options and AVA differences.
+All referenced shared identities and source-local modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-195-final.json`.
+617 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,194/1,699 items reviewed, including 273/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining Ariadnan specialist and assault cohorts; consider
+Apaches, Kibervolk Patrol and other suitable pending counterparts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

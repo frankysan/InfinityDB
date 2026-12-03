@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-command-characters",
+      "endpoints": [
+        "search:27777dbf283642a33f6c9759f570069def423da59e54414a2f0fad650a2fccf9",
+        "search:d5e5a61fd0420c9adb1b35a45b51760fb7497a67676f5bf2e482a870771cef51"
+      ]
+    },
+    {
+      "facet": "unit-ariadnan-assault-characters",
+      "endpoints": [
+        "search:0701ab096f18c7bbf84e38f0503735d006117c03470c054203d0b0e230cf2f82",
+        "search:233a0d2a1c5aeee424e8af3a00220e9649f853aeeb9eee952ebfbfab8d7a5161"
+      ]
+    },
+    {
+      "facet": "unit-tartary-low-cost-deployment-infantry",
+      "endpoints": [
+        "search:6301702c8341245a031a6494aa0472df01383a94fa0ce5175960eea687c17706",
+        "search:fa44a08238bc9fdfb2ba3a4ca2e7d491c74ac74bc5a6d437c1f002375ef106aa"
+      ]
+    },
+    {
       "facet": "unit-ariadna-rear-deployment-characters",
       "endpoints": [
         "search:9204f24b083b876c3c167485921bbc6f375994f4b7c15ae09cdb1bc315f06ee9",
@@ -6394,6 +6415,36 @@
     }
   },
   "itemReviews": {
+    "search:0701ab096f18c7bbf84e38f0503735d006117c03470c054203d0b0e230cf2f82": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2126664b9673cad5f1952ae6e85108838b069a9f9c36effcc183ba7e51bb5c4b",
+      "reason": "Reconciled eight Army occurrences, both transmuting VITA profiles, Irregular Order, Impetuous Skill, Immunity (ARM), Viral Tactical Bow and Army-dependent grenade packages. Accepted comparison with Denma Connolly."
+    },
+    "search:233a0d2a1c5aeee424e8af3a00220e9649f853aeeb9eee952ebfbfab8d7a5161": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "358117d8863e5204c975f6feff5caceb25de1eb412e06ce243733fb32d33f681",
+      "reason": "Reconciled five Army occurrences, one STR, Regular and Impetuous Orders, Martial Arts L1, Natural Born Warrior, MetaChemistry (ReRoll), smoke and inexpensive assault package. Accepted comparison with Ioann Bann."
+    },
+    "search:27777dbf283642a33f6c9759f570069def423da59e54414a2f0fad650a2fccf9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4416ec2d7d3321090c0e9398ab1164598a18474a4b15062eef074cf268924c78",
+      "reason": "Reconciled Ariadna and Tartary occurrences, Guard, Sensor, Counterintelligence, Strategos L1 and Lieutenant (+1 Command Token) options, including Tartary T2 Boarding Shotgun. Accepted comparison with Brigadier Bruant."
+    },
+    "search:6301702c8341245a031a6494aa0472df01383a94fa0ce5175960eea687c17706": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b0dd04c968ae83058d34bd358c0dcb8fe24124d96607376037eb71ced24ab7eb",
+      "reason": "Reconciled two Army occurrences, six Regular packages, Immunity (Shock), Forward Deployment, one-use Camouflage, Surprise Attack and Decoy, armour and AVA differences. Accepted comparison with Konduktors."
+    },
+    "search:d5e5a61fd0420c9adb1b35a45b51760fb7497a67676f5bf2e482a870771cef51": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1e64fc8d58e7c4c91cc0da937195ea72a97c2bf0921cedbdc84069b56153fda8",
+      "reason": "Reconciled three Army and Reinforcement occurrences, Specialist Operative, AP Spitfire, X Visor, standard FTO and Infiltration restriction, Merovingian Lieutenant (+1 Order) and Reinforcement NCO packages. Accepted comparison with Colonel Voronin."
+    },
+    "search:fa44a08238bc9fdfb2ba3a4ca2e7d491c74ac74bc5a6d437c1f002375ef106aa": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b46007b020fdedaa0cf8b5f857bfbb603a8ebe2b50dbab709645edb6cf40c11c",
+      "reason": "Reconciled two Army occurrences, four Regular packages, low-cost FTO, BS=12 Marksman Rifle, one-use Camouflage and Infiltration, Paramedic and MediKit, and AVA differences. Accepted comparison with Barsuks."
+    },
     "search:5c27341e1e0a441ba29bce1b2f9f9192e3804c1f335d9afc9e6d7c30c907d1a1": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "5b82ebf5ff247c315d3a1101fceb98518cb6e2e46a650a03aff9c3e4cb2e608c",
@@ -12336,6 +12387,400 @@
     }
   },
   "pairReviews": {
+    "search:27777dbf283642a33f6c9759f570069def423da59e54414a2f0fad650a2fccf9|search:d5e5a61fd0420c9adb1b35a45b51760fb7497a67676f5bf2e482a870771cef51": {
+      "status": "accepted",
+      "fingerprint": "8909d7d1f57d42d94f64f1be0482f6e1ea273d5a78c0673afb6e7e4bef938c1f",
+      "reason": "Reconciled five Army and Reinforcement occurrences. Both are Regular light infantry characters with Lieutenant choices; distinguish offensive specialist, extra Order and Reinforcement NCO from command support and extra Command Token.",
+      "description": "Brigadier Bruant and Colonel Voronin both offer Regular light infantry characters with Lieutenant options, but Bruant is an offensive Specialist Operative (BS 13, ARM 2, WIP 13, S2) with Mimetism (-3), X Visor, Stealth and Terrain (Total). His standard AP Spitfire, Chain-colt, D-Charges, Heavy Pistol and CC Weapon cost 28 points/1 SWC in FTO or Lieutenant packages, or 33/1 with Camouflage (1 Use), Surprise Attack (-3) and Infiltration; that infiltrating option cannot join a Fireteam. Merovingia adds a 32/1 Lieutenant (+1 Order) package. L'Equipe Argent Reinforcements instead have NCO and AP Spitfire (28/1) or T2 Rifle/Light Shotgun (23/0) packages, without Lieutenant or Infiltration. Voronin (BS 11, CC 22, ARM 0, WIP 14, S4) emphasizes command protection with Counterintelligence, Sixth Sense, Combat Instinct, Sensor, Guard and Martial Arts L2. His Light Shotgun (+1B), Flash Pulse, Pistol and AP CC Weapon (PS=5) cost 18/0, or 22/0 as Lieutenant (+1 Command Token) with Strategos L1. Tartary also offers T2 Boarding Shotgun alternatives at those prices. Bruant is AVA 1 in Ariadna, Merovingia and L'Equipe Argent; Voronin is AVA 1 in Ariadna and Tartary.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/55",
+            "/units/36",
+            "/filters/extras/5",
+            "/filters/extras/44",
+            "/filters/extras/3"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/5",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/5",
+            "/filters/extras/37",
+            "/filters/extras/3"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/23",
+            "/skills/29",
+            "/skills/31",
+            "/skills/32",
+            "/skills/46",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/65",
+            "/skills/66",
+            "/skills/79",
+            "/skills/92",
+            "/equips/15",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/161",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0701ab096f18c7bbf84e38f0503735d006117c03470c054203d0b0e230cf2f82|search:233a0d2a1c5aeee424e8af3a00220e9649f853aeeb9eee952ebfbfab8d7a5161": {
+      "status": "accepted",
+      "fingerprint": "c0e57ae2bab09634564e7a96a0b0a0a13b64ff0118d115ed13749699862bbcf9",
+      "reason": "Reconciled thirteen Army occurrences, contrasting cheap Regular STR warband and transmuting Irregular VITA assault character. Preserve both Ioann loadouts and the difference between Impetuous Skill and listed Orders.",
+      "description": "Denma Connolly and Ioann Bann are BS 11, BTS 3 close-assault warband characters with Berserk, Dodge (+5), No Cover and Impetuous. Denma is a 12-point/0 SWC Regular S2 trooper with MOV 15-5 cm, CC 23, PH 14, ARM 1, WIP 12 and one STR, Martial Arts L1, Natural Born Warrior, Courage and MetaChemistry (ReRoll). He carries Chain Rifle (+1B), Smoke Grenades, Heavy Pistol (+1B) and AP + DA CC Weapon (PS=6), generating a Regular and an Impetuous Order. Ioann costs 32 or 33/0, lists one Irregular Order, and has MOV 15-10 cm, WIP 13, three VITA, Martial Arts L3, BS Attack (-3), Immunity (ARM), Super-Jump and Religious Troop. His S2 profile has CC 22, PH 14, ARM 2 and Transmutation (1); the S6 profile has CC 23, PH 16 and ARM 4. Both packages have Chain Rifle (PS=6), Viral Tactical Bow (+1SD), AP Heavy Pistol (+1B) and AP + T2 CC Weapon (PS=4), with Smoke Grenades at 32 points in Tartary, Kosmoflot, O-12 and Starmada or Grenades (PS=6) at 33 in Next Wave, Tohaa, JSA and Shindenbutai. Both are AVA 1 in their listed Armies; Denma appears in Caledonia, Kosmoflot, Bakunin, Tunguska and Druze.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/6",
+            "/filters/extras/41",
+            "/filters/extras/13",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/5",
+            "/filters/extras/43",
+            "/filters/extras/13",
+            "/filters/extras/45",
+            "/units/5",
+            "/filters/extras/6",
+            "/filters/extras/41",
+            "/filters/extras/0",
+            "/filters/extras/23",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/6",
+            "/filters/extras/43",
+            "/filters/extras/14",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/5",
+            "/filters/extras/40",
+            "/filters/extras/12",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/4",
+            "/filters/extras/34",
+            "/filters/extras/11",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/44",
+            "/filters/extras/7",
+            "/filters/extras/6",
+            "/filters/extras/42",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/23",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/43",
+            "/filters/extras/8",
+            "/filters/extras/7",
+            "/filters/extras/41",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/24",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/41",
+            "/filters/extras/7",
+            "/filters/extras/6",
+            "/filters/extras/39",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/23",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/36",
+            "/filters/extras/7",
+            "/filters/extras/6",
+            "/filters/extras/34",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/38",
+            "/filters/extras/6",
+            "/filters/extras/5",
+            "/filters/extras/36",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/42",
+            "/filters/extras/8",
+            "/filters/extras/7",
+            "/filters/extras/40",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/27",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/43",
+            "/filters/extras/9",
+            "/filters/extras/8",
+            "/filters/extras/41",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/26",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/2",
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/21",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/63",
+            "/skills/78",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/2",
+            "/weapons/5",
+            "/weapons/8",
+            "/weapons/37",
+            "/weapons/75",
+            "/weapons/78",
+            "/weapons/152",
+            "/weapons/179"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:6301702c8341245a031a6494aa0472df01383a94fa0ce5175960eea687c17706|search:fa44a08238bc9fdfb2ba3a4ca2e7d491c74ac74bc5a6d437c1f002375ef106aa": {
+      "status": "accepted",
+      "fingerprint": "2095161180e350f4a20b1dbc09ba94cfd1d5ce96902b33ac75f4aaa0b2dfabfc",
+      "reason": "Reconciled four Army occurrences. Shared inexpensive Regular infantry and one-use camouflage options, contrasting armoured territorial defence, deployment variants and ranged firepower with cheap fireteam and medical support.",
+      "description": "Barsuks and Konduktors provide inexpensive Regular S2 infantry in Ariadna and Tartary, with CC 15, PH 11, WIP 12, BTS 0 and one VITA, plus FTO and Camouflage (1 Use) options. Barsuks are medium infantry (BS 11, ARM 3, MOV 10-5 cm) with Immunity (Shock). Their Heavy Flamethrower/Light Shotgun costs 10 points/0 SWC as FTO, 12/0 with Forward Deployment (+20), or 11/0 with Camouflage (1 Use), Surprise Attack (-3) and Decoy. Their AP Marksman Rifle (PS=6) costs 19/0 as FTO with BS Attack (Shock) or as a concealed option with those same camouflage skills; a concealed Thunderbolt costs 12/0. Konduktors are light infantry (BS 10, ARM 1, MOV 10-10 cm) with a 7/0 Chain Rifle/Light Shotgun/Shock Mine FTO, 16/0 Shock Marksman Rifle FTO with BS=12, 12/0 Camouflage (1 Use)/Infiltration Rifle/Chain-colt/Flammenspeer option, or 10/0 Rifle Paramedic FTO with MediKit. All have Pistol and CC Weapon. Barsuks are AVA 2 in Ariadna and 3 in Tartary; Konduktors are AVA 1 and 2 respectively.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/53",
+            "/filters/extras/50",
+            "/filters/extras/45",
+            "/filters/extras/9",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/units/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/43",
+            "/filters/extras/38",
+            "/filters/extras/9",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/units/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/16",
+            "/skills/28",
+            "/skills/57",
+            "/skills/58",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/108",
+            "/equips/7",
+            "/weapons/9",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/76",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/148",
+            "/weapons/149",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:9204f24b083b876c3c167485921bbc6f375994f4b7c15ae09cdb1bc315f06ee9|search:d26a42b3cfb51b627a0cc59e08f45e61cc8a91b972fcc7ef0036c0b970709aa6": {
       "status": "accepted",
       "fingerprint": "70bf8b65ff7aefa18bc39ca729a8b1049c97f38eea6c4b69f5fe9922712dc98b",
