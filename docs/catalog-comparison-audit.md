@@ -5905,6 +5905,19 @@ Report: `local/research/catalog-comparisons/systematic-232-final.json`.
 1,424/1,699 items reviewed, including 503/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 233 — mercenary sniper characters
+
+Reconciled 92 exact Army occurrences across 46 members and five normalized
+variants. Accepted Knauf versus Armand; preserved standard and mercenary
+availability, Knauf's FTO option, Armand's active and inactive Symbiont Armor
+profiles, sniper modifiers, deployment, and alternative Minelayer or visor
+loadouts. Completed two previously pending high-fan-out Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-233-final.json`.
+742 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,426/1,699 items reviewed, including 505/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
