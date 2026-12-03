@@ -5338,6 +5338,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining Ariadnan specialist and assault cohorts and
 functionally related Units from other factions; bound high-fan-out retrieval.
 
+### Systematic checkpoint 198 — basic infantry and low-cost warbands
+
+Reconciled twenty-four exact Army occurrences across eight Units. Accepted
+Gakis versus Pretas, Shaolin versus Morlocks, Alguaciles versus Moderators,
+and Fusiliers versus Zhanshi. Preserved Order economy, martial arts, smoke
+and direct-template loadouts, characteristic and specialist differences,
+sectorial AVA, Commlink availability and the Corregidor-specific Gatta options.
+Complete payloads matched the pinned source; all referenced shared identities,
+Army-local Commlink identities and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-198-final.json`.
+628 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,216/1,699 items reviewed, including 295/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-hungries-assault-warband",
+      "endpoints": [
+        "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7",
+        "search:281acc7c3dd7160f159abaaa68a89434103184e21da147995945422235a3b21f"
+      ]
+    },
+    {
+      "facet": "unit-irregular-smoke-martial-arts-warband",
+      "endpoints": [
+        "search:39c1ceb6b9d353b409cf16a79d70250b97867929fe93abfeecc893a984f5bba5",
+        "search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7"
+      ]
+    },
+    {
+      "facet": "unit-nomad-line-infantry",
+      "endpoints": [
+        "search:aa092edf6caa609b1fd01ea23b13fc265b2884be4058c57723b889dac93f84d6",
+        "search:b3177aa446cda0432d643a814ef5f31c59b29d159dd7f5b646acf8f412a08ea4"
+      ]
+    },
+    {
+      "facet": "unit-pano-yujing-line-infantry",
+      "endpoints": [
+        "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68",
+        "search:af4a435f3fc4fdbb3304b66577d3d03d711106eba339fbfe7090626b77e1b198"
+      ]
+    },
+    {
       "facet": "unit-tag-support-pilot-technical-specialists",
       "endpoints": [
         "search:1c5a625e5ef78ccf7fa07eb7f03f810503d770c3f2763e7f893f8890e566909c",
@@ -6464,6 +6492,46 @@
     }
   },
   "itemReviews": {
+    "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "03ee7d952477593dffee11603bd6f25a31240ce09154a99d12bcfefc0f5abd21",
+      "reason": "Reconciled two Army occurrences, shared Hungries mobility, Irregular and Impetuous Orders, Courage, Dogged and 7-point Chain Rifle loadout. Accepted comparison with Gakis."
+    },
+    "search:281acc7c3dd7160f159abaaa68a89434103184e21da147995945422235a3b21f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "538b7f16351d12d0891b9fe1c01e04efad64f6464528d4a758f8c45b1978284f",
+      "reason": "Reconciled two Army occurrences, shared Hungries mobility, Irregular and Impetuous Orders, Berserk, Explode and 4-point melee loadout. Accepted comparison with Pretas."
+    },
+    "search:39c1ceb6b9d353b409cf16a79d70250b97867929fe93abfeecc893a984f5bba5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30c855ab0e445d77e0a2fcec85a0d72f4acb71f6a40770309f22e59419d3a427",
+      "reason": "Reconciled two Army occurrences, five smoke packages, Martial Arts L2, Courage, MetaChemistry, pistol and CC weapon choices and AVA differences. Accepted comparison with Shaolin."
+    },
+    "search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "83e0d02673ad225c6cffef82cc200ab0e23bb3554ca9fa3178dbe0aa0922ff36",
+      "reason": "Reconciled two Army occurrences, four inexpensive smoke packages, Martial Arts L3, Stealth, Religious Troop and AVA differences. Accepted comparison with Morlocks."
+    },
+    "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9f5702f235b7118ab596b2986ccbc2a4d81e8425cee3758255afc750ff814869",
+      "reason": "Reconciled five Army occurrences, core Regular line infantry loadouts, characteristic priorities, Forward Observer Deployable Repeater, Commlink availability and AVA. Accepted comparison with Zhanshi."
+    },
+    "search:aa092edf6caa609b1fd01ea23b13fc265b2884be4058c57723b889dac93f84d6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1b9d550fb9ff04ca0423603a176abd2bc1e15b282f21a52fa208ee18e82f05cf",
+      "reason": "Reconciled six Army occurrences, shared line infantry packages, Commlink availability, Forward Observer equipment and Corregidor-specific Gatta variants. Accepted comparison with Moderators."
+    },
+    "search:af4a435f3fc4fdbb3304b66577d3d03d711106eba339fbfe7090626b77e1b198": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7659618f6beb81af956464a2e6f5d71952bb28523f7847901163b578c5acbd3b",
+      "reason": "Reconciled three Army occurrences, nine Regular line infantry packages, characteristic priorities, Forward Observer pricing and AVA. Accepted comparison with Fusiliers."
+    },
+    "search:b3177aa446cda0432d643a814ef5f31c59b29d159dd7f5b646acf8f412a08ea4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e21eb907e5fead06d4a90f2b7f4a881ac19b6340bb90c6d4b98625deabde6b0b",
+      "reason": "Reconciled two Army occurrences, eight line infantry packages, Immunity (Shock), BTS, PARA CC Weapon, Pitcher and E/M Carbine options. Accepted comparison with Alguaciles."
+    },
     "search:148a04f9d69aee792464850b72d0bd6fccdb522324db30148ffe9e564343d1e8": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "4026ff7a618509cf379b525ab637edebebaa0434b6590d1c90c4c9381e07180f",
@@ -12506,6 +12574,367 @@
     }
   },
   "pairReviews": {
+    "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7|search:281acc7c3dd7160f159abaaa68a89434103184e21da147995945422235a3b21f": {
+      "status": "accepted",
+      "fingerprint": "18a77507317b05177952989074b34941ad45203bee5c0aaf65fef5ba5c0ad816",
+      "reason": "Reconciled four Army occurrences. Identical base characteristics, movement, Order types and mobility; distinguish expendable Berserk/Explode melee assault from Dogged direct-template assault.",
+      "description": "Gakis and Pretas share MOV 15-15 cm, CC 20, BS 9, PH 14, WIP 12, ARM/BTS 0, one VITA, S2, Dodge (+2.5), Climbing Plus, Impetuous and No Cover, and both generate Irregular and Impetuous Orders. The 4-point/0 SWC Gaki carries only an AP CC Weapon and has Berserk and Explode. The 7/0 Preta adds a Chain Rifle to its AP CC Weapon and instead has Courage and Dogged. Both are AVA Total in Combined Army and AVA 4 in Morat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/9",
+            "/units/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/8",
+            "/units/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/12",
+            "/skills/14",
+            "/skills/38",
+            "/skills/40",
+            "/skills/41",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/6",
+            "/weapons/37"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:39c1ceb6b9d353b409cf16a79d70250b97867929fe93abfeecc893a984f5bba5|search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7": {
+      "status": "accepted",
+      "fingerprint": "dcd3b1fe595aa5a1d147c8f51d8ef7b58c50fb1200f88523b4683d142e847f12",
+      "reason": "Reconciled four Army occurrences. Shared cheap Irregular smoke and martial arts role; compare superior Shaolin Martial Arts, Stealth and Religious Troop with Morlock MetaChemistry, Courage and CC/pistol options.",
+      "description": "Shaolin Warrior Monks and Morlocks share MOV 10-10 cm, CC 23, PH 13, WIP 14, ARM 1, BTS 0, one VITA, S2, Dodge (+2.5), Impetuous and No Cover. Both generate Irregular and Impetuous Orders. Shaolin have BS 10, Martial Arts L3, Stealth and Religious Troop; Morlocks have BS 11, Martial Arts L2, Courage and MetaChemistry. Shaolin offer Chain Rifle/Smoke Grenades with Shock CC Weapon (5 points/0 SWC) or DA CC Weapon (6/0), Boarding Shotgun/Smoke Grenades (7/0), or Combi Rifle/Smoke Grenade Launcher (10/0.5); all have Pistol and CC Weapon PS=5. Morlocks offer Chain Rifle/Smoke Grenades with Assault Pistol/AP CC Weapon, Kobra Pistol/DA CC Weapon or Kobra Pistol/E/M CC Weapon (all 6/0), Boarding Shotgun/Smoke Grenades (9/0) or Combi Rifle/Smoke Grenade Launcher (12/0), the latter two with Kobra Pistol and DA CC Weapon. Morlock CC weapons have PS=6. Shaolin have AVA 4 in Yu Jing and 5 in White Banner; Morlocks have AVA 2 in Nomads and Total in Bakunin.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/46",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/43",
+            "/filters/extras/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/49",
+            "/filters/extras/9"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/41",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/14",
+            "/skills/21",
+            "/skills/39",
+            "/skills/40",
+            "/skills/59",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/6",
+            "/weapons/27",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/151",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:aa092edf6caa609b1fd01ea23b13fc265b2884be4058c57723b889dac93f84d6|search:b3177aa446cda0432d643a814ef5f31c59b29d159dd7f5b646acf8f412a08ea4": {
+      "status": "accepted",
+      "fingerprint": "d5aade9606e032e912fa2247735d7f9c84539cfeef0ceaf7f57092486117b8d0",
+      "reason": "Reconciled eight Army occurrences. Nomad basic Regular light infantry with similar costs and support options but distinct defensive characteristics, weapons and Gatta variants.",
+      "description": "Alguaciles and Moderators are Regular S2 light infantry with MOV 10-10 cm, WIP 13, PH 10 and one VITA. Alguaciles have BS 11, CC 14, ARM 1 and BTS 0; Moderators have BS 10, CC 18, ARM 0, BTS 3 and Immunity (Shock). Their Combi Rifle basic and Lieutenant loadouts cost 10/0 versus 9/0 points/SWC; Hacking Device Hacker costs 15/0.5 versus 14/0.5 and MediKit Paramedic 12/0 versus 11/0. Alguaciles offer Heavy Machine Gun (18/1), Missile Launcher (15/1.5) and Forward Observer with Deployable Repeater/Flash Pulse (12/0). Moderators instead offer Spitfire (15/0.5), Combi Rifle/Pitcher (10/0) and Boarding Shotgun/E/M Carbine (9/0). Moderators carry PARA CC Weapon (-6) rather than the standard Alguacil CC Weapon. Commlink (+1) Specialist Operative costs 12/0 for Alguaciles where available and 11/0 for Moderators. Corregidor additionally has three 10/0 Alguacil Gatta options with BTS=3 and Submachine Gun paired with Contender, E/Mitter or Adhesive Launcher Rifle/PARA Mine. Both have AVA 5 in Nomads; Alguaciles have Total in Corregidor and Starco, 2 in Bakunin and Tunguska, and 4 in Qapu Khalqi, while Moderators have Total in Bakunin. Starco and Qapu Khalqi Alguaciles lack the Commlink option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/53",
+            "/filters/extras/3",
+            "/filters/skills/61",
+            "/units/34",
+            "/filters/extras/1",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/3",
+            "/filters/skills/62",
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/3",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/110",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/0",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/56",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/154",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68|search:af4a435f3fc4fdbb3304b66577d3d03d711106eba339fbfe7090626b77e1b198": {
+      "status": "accepted",
+      "fingerprint": "edc6b9716ae84bda6e88501caee98093830941fe6bb4985e02ee1f4507f821a7",
+      "reason": "Reconciled eight Army occurrences. Matched core line infantry loadout prices and specialist roles, contrasting characteristic priorities, Forward Observer equipment and sectorial availability.",
+      "description": "Fusiliers and Zhanshi are Regular S2 light infantry with MOV 10-10 cm, PH 10, ARM 1, BTS 0 and one VITA. Fusiliers prioritize shooting (BS 12, CC 13, WIP 12) while Zhanshi have BS 11, CC 15, WIP 13. Both offer Combi Rifle basic and Lieutenant (10 points/0 SWC), HMG (18/1), Missile Launcher (15/1.5), MULTI Sniper Rifle (16/1), Hacking Device Hacker (15/0.5), MediKit Paramedic (12/0) and, where available, Commlink (+1) Specialist Operative (12/0). Fusilier Forward Observer (12/0) carries a Deployable Repeater in addition to Combi Rifle and Flash Pulse; Zhanshi Forward Observer (11/0) has the same weapons without a Repeater. All carry Pistol and CC Weapon. Fusiliers have AVA Total in PanOceania, Varuna, Svalarheima and White Company, and AVA 5 in Neoterra; White Company omits Commlink. Zhanshi have AVA Total in Yu Jing and AVA 5 in Invincible Army and White Banner.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/3"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/3",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/3",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/3",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/46",
+            "/skills/61",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:1c5a625e5ef78ccf7fa07eb7f03f810503d770c3f2763e7f893f8890e566909c|search:23e529a1d83e44ebb8634bec1b69ca4210f45e8e90eef1033bd86cc40e78b8b2": {
       "status": "accepted",
       "fingerprint": "56b6d47f31f1973b6cc7b08a147c0950dfa19f0135354361b31ff68ce44d287a",
