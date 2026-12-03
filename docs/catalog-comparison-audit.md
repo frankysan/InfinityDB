@@ -5709,6 +5709,20 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 220 — airborne assault and forward reconnaissance
+
+Reconciled eight exact Army occurrences across four Units. Accepted Banshees
+versus Kirpal Singh and Nøkken versus Croc Men. Preserved Jet Propulsion,
+sectorial AVA, command and hacking loadouts, and concealed versus forward
+deployment. Deferred Tarkshya for a more appropriate comparison cohort.
+
+Report: `local/research/catalog-comparisons/systematic-220-final.json`.
+711 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,382/1,699 items reviewed, including 461/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

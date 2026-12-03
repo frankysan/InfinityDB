@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-jet-propulsion-airborne-infantry",
+      "endpoints": [
+        "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f",
+        "search:23872d21a31553bd6ebccbb89d64ed3048125651950cf282d0e54605e9e4a3bb"
+      ]
+    },
+    {
+      "facet": "unit-panoceania-forward-reconnaissance",
+      "endpoints": [
+        "search:28865b576fe4a9870319e7bf6a2ff427a7fed6271cf195afaa5e4535cff740bd",
+        "search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89"
+      ]
+    },
+    {
       "facet": "unit-umbra-legates-samaritans",
       "endpoints": [
         "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86",
@@ -7059,6 +7073,26 @@
     }
   },
   "itemReviews": {
+    "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b77eaa08aa22f6a08a11121228bcc856d67ed5c5501cdf203be93ab9dd41a0bd",
+      "reason": "Reconciled two Army occurrences; Combat Jump, Parachutist, Super-Jump (Jet Propulsion), MSV L1, Pulzar (+1B), Hacker and Killer Hacker options. Accepted comparison with Kirpal Singh."
+    },
+    "search:23872d21a31553bd6ebccbb89d64ed3048125651950cf282d0e54605e9e4a3bb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5496ddbd8ca6794f207e1d22d0c99c5ad323f1eb30954d1e1a16230ff241434a",
+      "reason": "Reconciled Acontecimento occurrence; Combat Jump, Parachutist, Super-Jump (Jet Propulsion), NCO, Martial Arts L1 and Chain of Command or Specialist Operative options. Accepted comparison with Banshees."
+    },
+    "search:28865b576fe4a9870319e7bf6a2ff427a7fed6271cf195afaa5e4535cff740bd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65a17c6b61da808099540f87d678b0ca0f33ccf297626c58236eabe84c2e8128",
+      "reason": "Reconciled three Army occurrences; Forward Deployment (+20), Mimetism (-6), Bangbomb (+4), Spitfire, Hacker, Killer Hacker, Minelayer and Forward Observer. Accepted comparison with Croc Men."
+    },
+    "search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9556007130f340a5d52bfb7c7f3d579a741c8790c2199fa37619d7961e73cc02",
+      "reason": "Reconciled two Army occurrences; Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Mimetism (-6), X Visor, Shock Mine, D-Charges and repeater support. Accepted comparison with Nøkken."
+    },
     "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d532170370b17f65f8652296ca894e8bdd2cc6e2e59409ba03a69ca6d1778d9b",
@@ -13951,6 +13985,190 @@
     }
   },
   "pairReviews": {
+    "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f|search:23872d21a31553bd6ebccbb89d64ed3048125651950cf282d0e54605e9e4a3bb": {
+      "status": "accepted",
+      "fingerprint": "0f7bb8a6dd3e6f78c7aeddef28215ab3ae9db04a9748d6f4616f413bb801a98b",
+      "reason": "Reconciled three Army occurrences; airborne PanOceanian infantry with shared deployment and jet propulsion but different specialist and assault roles.",
+      "description": "Banshees and Kirpal Singh share Combat Jump, Parachutist, Super-Jump (Jet Propulsion), ARM 2, BTS 3, PH 12, WIP 13, MOV 10-10 cm, one VITA, S2, Regular Orders and D-Charges. Banshees have CC 15, BS 12 and MSV L1; their 19–25-point options carry Pulzar (+1B), with Light Shotgun or Submachine Gun, WildParrot, Hacker or Killer Hacker choices. They have AVA 2 in PanOceania and 3 in Kestrel. Kirpal Singh has CC 21, BS 13, Martial Arts L1, Stealth, Religious Troop, Immunity (Shock) and NCO. His 26-point Chain of Command option carries Boarding Shotgun (+1SD) and Boarding Pistol, while his 28-point Specialist Operative option carries Combi Rifle (AP) and Assault Pistol; both cost 0 SWC and carry E/M CC Weapon (PS=6). Singh has AVA 1 in the Shock Army of Acontecimento. Banshees provide cheaper airborne assault and hacking choices; Singh provides command continuity or specialist capability and stronger close-combat characteristics.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/7",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/6",
+            "/filters/extras/35"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/9",
+            "/filters/extras/22",
+            "/filters/extras/33",
+            "/filters/extras/42",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/7",
+            "/skills/10",
+            "/skills/11",
+            "/skills/37",
+            "/skills/39",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/66",
+            "/skills/113",
+            "/equips/3",
+            "/equips/12",
+            "/equips/17",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/57",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/159",
+            "/weapons/183"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:28865b576fe4a9870319e7bf6a2ff427a7fed6271cf195afaa5e4535cff740bd|search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89": {
+      "status": "accepted",
+      "fingerprint": "40a3cc113e609ec1b3535beb5f34023303043b38186683147ebb33574a1df44c",
+      "reason": "Reconciled five Army occurrences; PanOceanian Mimetism (-6) forward reconnaissance infantry with different deployment and specialist packages.",
+      "description": "Nøkken and Croc Men share BS 12, WIP 13, MOV 10-10 cm, one VITA, S2, Mimetism (-6), Terrain (Total), Regular Orders, Hacker, Minelayer and Forward Observer options. Nøkken have ARM 2, BTS 3, CC 13, PH 10, Forward Deployment (+20) and Bangbomb (+4); their 22–27-point options include Spitfire, Hacker or Killer Hacker with Combi Rifle and Light Shotgun, Minelayer with Shock Mine, or Boarding Shotgun (+1B) and Panzerfaust with Forward Observer or MSV L1. Croc Men have ARM 1, BTS 0, CC 14, PH 12, Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Stealth and X Visor. Their 25–33-point options all carry Shock Mine and Silenced Pistol, with Boarding Shotgun, MULTI Sniper Rifle, Hacker or Forward Observer with Deployable Repeater; all except the sniper also carry D-Charges. Croc Men emphasize concealed deployment and sabotage or repeater support; Nøkken offer lower-cost forward reconnaissance, better armour and BTS, and additional weapon or hacking choices. Both have AVA 2 in PanOceania; Nøkken have AVA 4 in Svalarheima and 2 in White Company, while Croc Men have AVA 4 in Varuna.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/30",
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/13",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/12",
+            "/equips/15",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86|search:a9ff9f715753fe5a5aa5a21047ddb1c9cf53ecf9323ec2bc086c13aef5f87170": {
       "status": "accepted",
       "fingerprint": "52b5d2c9cd9dd5877c472e6790ccd0141dd1f11a0fd8939cd0790e2fcd07496f",
