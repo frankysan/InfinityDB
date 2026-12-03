@@ -5301,6 +5301,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining Ariadnan specialist and assault cohorts; consider
 Apaches, Kibervolk Patrol and other suitable pending counterparts.
 
+### Systematic checkpoint 196 — assault groups and Intel variants
+
+Reconciled twenty-one exact Army and Reinforcement occurrences across six
+Units. Accepted Apaches versus Daturazi, Kibervolk Patrol versus Kuang Shi,
+and Intel Spec-Ops versus Ariadna Team-Ops. An initial Intel payload mismatch
+was caused by a fixed retrieval field projection omitting `spectables`;
+projecting the actual normalized payload keys reconciled the full profiles
+and upgrade tables without changing the index. Preserve composition, Order,
+deployment, Reinforcement and selectable versus disabled Specbot differences.
+Resolved shared identities, local modifiers and Army-local Armed Turret (Rifle).
+
+Report: `local/research/catalog-comparisons/systematic-196-final.json`.
+620 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,200/1,699 items reviewed, including 279/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining Ariadnan specialist and assault cohorts and
+functionally related Units from other factions; bound high-fan-out retrieval.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
