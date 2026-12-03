@@ -6242,6 +6242,20 @@ Report: `local/research/catalog-comparisons/systematic-258-final.json`.
 1,543/1,699 items reviewed, including 622/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 259 — maintenance, assault and specialist alternatives
+
+Reconciled twenty new Army occurrences and ten previously reviewed occurrences
+across five comparisons: Tinkers versus Tech-Bees, Sōhei versus Tankō, Victor
+Messer versus Mary Problems, Reex Escorts versus Minescorp Jackals, and
+Sophotects versus Claire Lazhari. Preserved distinct TAGCom modifiers,
+Impetuous Orders, hacking device upgrades, FTO Doctor modifiers and
+standard/Reinforcement differences.
+
+Report: `local/research/catalog-comparisons/systematic-259-final.json`.
+826 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,549/1,699 items reviewed, including 628/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
