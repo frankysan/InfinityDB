@@ -5817,6 +5817,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 227 — field support and heavy infantry
+
+Reconciled 16 exact Army occurrences across eight Units. Accepted Shénjī Yíng
+versus Machinists, Coadjutor Crosiers versus Order Sergeants, Hector versus
+Ajax and Hollow Men versus Karakuri. Preserved Engineer and deployable
+equipment modifiers, synchronized peripheral support, command-order
+differences and Remote Presence resilience. Updated four prior endpoints.
+
+Report: `local/research/catalog-comparisons/systematic-227-final.json`.
+728 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,405/1,699 items reviewed, including 484/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

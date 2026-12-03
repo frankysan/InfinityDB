@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-engineer-specialized-field-support",
+      "endpoints": [
+        "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b",
+        "search:c9f944334e6cc1a0729e24c354af00372d36ce260d092cc48a515e53cf0b938b"
+      ]
+    },
+    {
+      "facet": "unit-military-orders-infantry-support",
+      "endpoints": [
+        "search:17889c44edd2703bfc091f634a2d34e79294336047f5a5c54191bfe59a780b7c",
+        "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c"
+      ]
+    },
+    {
+      "facet": "unit-homerid-heavy-assault-leadership",
+      "endpoints": [
+        "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1",
+        "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557"
+      ]
+    },
+    {
+      "facet": "unit-remote-presence-heavy-infantry",
+      "endpoints": [
+        "search:1815611fba498b4cd316d8066bf9faf30de862368e3580fcaa52660d82d8b722",
+        "search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157"
+      ]
+    },
+    {
       "facet": "unit-o12-cybercombat-specialization",
       "endpoints": [
         "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060",
@@ -7164,6 +7192,26 @@
     }
   },
   "itemReviews": {
+    "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "daf97f3c8449e434a737a53c4e338115f4b9440da335c2beccd6228cce9cf815",
+      "reason": "Reconciled Imperial Service occurrence; Engineer (WIP=14), specialized weapons and deployable support. Accepted comparison with Machinists."
+    },
+    "search:17889c44edd2703bfc091f634a2d34e79294336047f5a5c54191bfe59a780b7c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "29b2431318069c4210a15c0e2346fe8bced6ec3bbfee439364728894e5488a66",
+      "reason": "Reconciled Military Orders occurrence; inexpensive Religious Troop infantry, fire support and specialist alternatives. Accepted comparison with Order Sergeants."
+    },
+    "search:1815611fba498b4cd316d8066bf9faf30de862368e3580fcaa52660d82d8b722": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4da75901aa88a563d502fa31776077778f6640185c4b2dd86ec354d68034d1dc",
+      "reason": "Reconciled Tunguska occurrence; mobile Remote Presence infantry with Super-Jump, Hacker and Specialist Operative alternatives. Accepted comparison with Karakuri."
+    },
+    "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cf817f63386332be32d3f8640ced7761b70b7fd1ba1ac3d17f1d629508cc9070",
+      "reason": "Reconciled two Army occurrences; Martial Arts L4, Strategos L1, additional Lieutenant Order and firewall-equipped assault packages. Accepted comparison with Ajax."
+    },
     "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d15daa17baefe06eb69440e678302e1adfad73450ba6b2b12b2a30030bb59cb3",
@@ -7211,8 +7259,8 @@
     },
     "search:c9f944334e6cc1a0729e24c354af00372d36ce260d092cc48a515e53cf0b938b": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "69c412c514c7b5b71924a6f62ca7381c1802366ed1e26e157448d0cfef27d9f8",
-      "reason": "Reconciled six Army occurrences; Regular Engineer support, sectorial terrain and defensive skills, Deployable Cover and locally resolved turret choices. Accepted comparison with Monstruckers."
+      "fingerprint": "8dc499395e9c8702c35aef64e07c19ab5ae51c51435e6b6686ed002487e9ffc9",
+      "reason": "Reconciled six Army occurrences; Regular Engineer support, sectorial terrain and defensive skills, Deployable Cover and locally resolved turret choices. Accepted comparisons with Monstruckers and Shénjī Yíng."
     },
     "search:0a51fe66a23d7183635b33b6828ffd91b3a01b44e098014e07d969a7e31c0587": {
       "status": "reviewed-with-comparisons",
@@ -8626,8 +8674,8 @@
     },
     "search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a9da8fd0816a4267f0a762a917f803ce2ae7012224d92927e26532b9a5c933e8",
-      "reason": "Reconciled three Army occurrences, four packages, Enhanced Immunity, three STR, Remote Presence, GizmoKit modifier, universal Forward Observer and weapon options. Accepted comparison with Bronzes."
+      "fingerprint": "51ed7c02d367e994602d987044106ebdc77a5e1b07bea75b20fc654e0cdf55bf",
+      "reason": "Reconciled three Army occurrences, four packages, Enhanced Immunity, three STR, Remote Presence, GizmoKit modifier, universal Forward Observer and weapon options. Accepted comparisons with Bronzes and Hollow Men."
     },
     "search:bfb08282a54fa81f754802eecf2ffc0ced9285ae059cce82358a9ea996e1c962": {
       "status": "reviewed-with-comparisons",
@@ -8756,8 +8804,8 @@
     },
     "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "814aa75c1a5711e39a6fe539dde7d5bfbd79f7f52d5cf6e044580d89a41798bb",
-      "reason": "Reconciled exact Steel Phalanx occurrence, both loadouts, Forward Deployment alternative, Impetuous Order and local combat modifiers. Accepted comparison with Kiel-Saan."
+      "fingerprint": "0bcc714b56fd03f4f4a1799998468deb124ac991cf05a21f6147b0a88a8a9757",
+      "reason": "Reconciled exact Steel Phalanx occurrence, both loadouts, Forward Deployment alternative, Impetuous Order and local combat modifiers. Accepted comparisons with Kiel-Saan and Hector."
     },
     "search:9528198064f5f55bfba33446b46f863bd6bc7d391d1a89d012349d9db1831d76": {
       "status": "reviewed-with-comparisons",
@@ -9116,8 +9164,8 @@
     },
     "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "95146b7f04d732ac9e777a1381e591add056dd1cb78f8d5f76ba61ca1a91ce46",
-      "reason": "Reviewed sole exact Military Orders variant, three FTO and three Escort Sergeant options, mandatory Auxbot on Escort packages and loadout-specific Neurocinetics and Pitcher differences. Accepted comparisons with Drummers and Konstantinos."
+      "fingerprint": "28495741b188c08fe5d332d2842637d304a055548ebe094867c58ecfaef4181a",
+      "reason": "Reviewed sole exact Military Orders variant, three FTO and three Escort Sergeant options, mandatory Auxbot on Escort packages and loadout-specific Neurocinetics and Pitcher differences. Accepted comparisons with Drummers, Konstantinos and Coadjutor Crosiers."
     },
     "search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
       "status": "reviewed-with-comparisons",
@@ -14171,6 +14219,359 @@
     }
   },
   "pairReviews": {
+    "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b|search:c9f944334e6cc1a0729e24c354af00372d36ce260d092cc48a515e53cf0b938b": {
+      "status": "accepted",
+      "fingerprint": "027fa60f7b73460baa526fa8ee9aa97acc9baa907c277070b29f5abca0544529",
+      "reason": "Reconciled seven Army occurrences; distinct Engineer modifiers and field-support equipment.",
+      "description": "Shénjī Yíng and Machinists share BS 12, MOV 10-10 cm, BTS 3, one VITA, S2, Regular Orders, Engineer, GizmoKit and Deactivator. Shénjī have CC 16, PH 11, WIP 13, ARM 2 and Engineer (WIP=14), compared with Machinists' CC 13, PH 10, WIP 12 and ARM 1. Shénjī's 18–21-point options carry Combi Rifle/Akrylat-Kanone or Thunderbolt (AP)/Light Shotgun, D-Charges (PS=5), Pistol and PARA CC Weapon (-3), with Deployable Cover or specialized Armed Turrets. Machinists' 15–20-point Combi Rifle/D-Charges options offer sectorial Mimetism, Terrain, Stealth, Warhorse and Immunity (Shock) variations, plus Deployable Cover or Armed Turrets. Both offer zero-SWC repair and deployable support, with Shénjī emphasizing improved Engineer checks and broader disruptive equipment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/19",
+            "/filters/extras/22",
+            "/filters/extras/30",
+            "/filters/extras/44",
+            "/filters/extras/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/51",
+            "/filters/weapons/12",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/19",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/51",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/18",
+            "/skills/23",
+            "/skills/58",
+            "/skills/59",
+            "/skills/97",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/1",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:17889c44edd2703bfc091f634a2d34e79294336047f5a5c54191bfe59a780b7c|search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
+      "status": "accepted",
+      "fingerprint": "780e16b5c6c16bc59fc6768249cea75ea1c7efa2c1c61c7347da605c9684197b",
+      "reason": "Reconciled two Military Orders occurrences, including Escort Sergeant and synchronized Auxbot profile.",
+      "description": "Coadjutor Crosiers and Order Sergeants are Regular Military Orders infantry with BS 12, MOV 10-10 cm, PH 10, ARM 1, one VITA, S2 and Religious Troop. Crosiers have CC 15, WIP 12 and BTS 0; their 11–24-point options include Combi Rifle, Blitzen, MULTI Sniper Rifle with Minelayer and E/M Mine, Spitfire with X Visor, HMG with MSV2, Paramedic and Commlink (+1)/Specialist Operative. Order Sergeants have CC 18, WIP 13 and BTS 3; their 13–22-point FTO and Escort options offer Combi Rifle/Nanopulser, Heavy Rocket Launcher and Hacker, with Pitcher on the FTO Hacker and Neurocinetics on the Escort launcher option. Their synchronized Auxbot provides Heavy Flamethrower and PARA CC Weapon (-3). Crosiers emphasize inexpensive line infantry and diverse fire support, while Order Sergeants offer stronger individual characteristics, hacking and peripheral support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/12",
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/52",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/22",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/45",
+            "/skills/61",
+            "/skills/77",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/13",
+            "/equips/15",
+            "/weapons/28",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/60",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/154",
+            "/weapons/27"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1|search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
+      "status": "accepted",
+      "fingerprint": "e6b44daa897502574e037aedfded6bb05e8515cec8bca69bdccf8e6e8ce1e188",
+      "reason": "Reconciled three Army occurrences; elite Homerid assault characters with distinct command and offensive packages.",
+      "description": "Hector and Ajax share BS 13, CC 24, ARM 5, BTS 6, two VITA, MOV 10-10 cm, Courage, Dodge (+5), Stealth and No Wound Incapacitation. Hector has PH 14, WIP 15, S2, Martial Arts L4, Strategos L1 and X Visor; his 60–65-point Plasma Rifle or Spitfire loadouts include Nanopulser, E/M Grenades, Heavy Pistol, EXP CC Weapon (PS=4) and TinBot Firewall (-3). Lieutenant variants generate two Lieutenant Orders. Ajax has PH 16, WIP 12, S5, Martial Arts L3, Natural Born Warrior, Mimetism (-3), Berserk, Limited Cover, Impetuous and BS Attack (SR-1, +1B). His 39–45-point MULTI Rifle loadouts include Nanopulser, Smoke Grenades, AP Heavy Pistol and EXP CC Weapon (PS=4), with Forward Deployment (+20) on the non-FTO option. Hector emphasizes leadership and command resources, while Ajax emphasizes cheaper aggressive assault and additional Impetuous activation.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/12",
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/37",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/5",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/32",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/63",
+            "/skills/88",
+            "/skills/98",
+            "/equips/15",
+            "/equips/18",
+            "/weapons/8",
+            "/weapons/59",
+            "/weapons/65",
+            "/weapons/78",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/152",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:1815611fba498b4cd316d8066bf9faf30de862368e3580fcaa52660d82d8b722|search:93cf56a79e459974e5c232a81ff7233ca2b94042f3aa6973b84f83962765f157": {
+      "status": "accepted",
+      "fingerprint": "6bcab3b2bbf106ba08f5ab99c2ba817af5032a0d13094b103362ba2454bdef0f",
+      "reason": "Reconciled four Army occurrences; S2 Remote Presence heavy infantry with different mobility and resilience.",
+      "description": "Hollow Men and Karakuri are Regular S2 Remote Presence troops with BS 13, WIP 13, PH 10 and BTS 6. Hollow Men have MOV 15-5 cm, CC 11, ARM 4, two STR, Super-Jump and Religious Troop. Their 21–29-point options include Combi Rifle, MULTI Rifle/Pitcher, Missile Launcher, Spitfire or Boarding Shotgun, Chain-colt, Breaker Pistol and CC Weapon, with Specialist Operative, Hacker and TinBot Firewall (-3) choices. Karakuri have MOV 10-10 cm, CC 10, ARM 3, three STR, Courage, Immunity (Enhanced), GizmoKit (PH=12) and Forward Observer. Their 31–38-point zero-SWC options offer Heavy Shotgun, MULTI Rifle, Mk12 or E/Mitter alongside Chain Rifle, Panzerfaust and Flash Pulse. Hollow Men emphasize mobile fire support and hacking, while Karakuri offer additional structure, enhanced immunity and integrated objective support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/27",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/26",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/21",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/71",
+            "/skills/86",
+            "/skills/113",
+            "/equips/3",
+            "/equips/18",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/82",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060|search:d32c6e1400d0790948550cd65b3eb2f7fa75a0a802c7000b8fcc45ede9373f9a": {
       "status": "accepted",
       "fingerprint": "b869ebc739f772536a67f25963d4e2d137891bf1157a194fc92f6e7b5ddc176a",
