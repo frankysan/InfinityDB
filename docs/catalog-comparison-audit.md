@@ -6228,6 +6228,20 @@ Report: `local/research/catalog-comparisons/systematic-257-final.json`.
 1,537/1,699 items reviewed, including 616/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 258 — command officers and mobile support
+
+Reconciled eleven new exact Army occurrences and reused four pinned occurrences
+for two previously reviewed endpoints. Accepted Saladin versus Myrmidon Officer,
+Cheerkillers versus WCD Base Operators, Pheasant Imperial Agent versus Neoterra
+Bolts, and Mentor versus Victor Messer. Preserved the Army-local Exrah identity,
+hacking upgrades and standard/Reinforcement differences, including the Bolts'
+missing Paramedic Drop Bears and Lieutenant option in Code Capital.
+
+Report: `local/research/catalog-comparisons/systematic-258-final.json`.
+821 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,543/1,699 items reviewed, including 622/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

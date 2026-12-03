@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-command-officer-alternatives",
+      "endpoints": [
+        "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac",
+        "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662"
+      ]
+    },
+    {
+      "facet": "unit-mobile-support-infantry",
+      "endpoints": [
+        "search:79a7a2177a9a21c87ff92804099c54a96af52a5dacbe142453e1453ee8395abe",
+        "search:88cf6d7bfe77f4b9bc949e7aec7e3bda0bf01c430dc2bc769fa05c04c88dafa4"
+      ]
+    },
+    {
+      "facet": "unit-chain-of-command-specialists",
+      "endpoints": [
+        "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1",
+        "search:88415ceb464c9c0ec82add8439bc2b811b410c86a7c0715bad9afcc68c996a08"
+      ]
+    },
+    {
+      "facet": "unit-shasvastii-hackers",
+      "endpoints": [
+        "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e",
+        "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33"
+      ]
+    },
+    {
       "facet": "unit-command-support-and-hacking",
       "endpoints": [
         "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1",
@@ -7815,15 +7843,45 @@
     }
   },
   "itemReviews": {
+    "search:79a7a2177a9a21c87ff92804099c54a96af52a5dacbe142453e1453ee8395abe": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "17e39f17c19466668f6d5f54d9cd2aa01023eb9848e5fe19498279cec5f15398",
+      "reason": "Reconciled one exact Army occurrence, Martial Arts, Super-Jump, Dodge modifier, ranged loadouts, Specialist Operative and MSV L2. Accepted comparison with WCD Base Operators."
+    },
+    "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "35b72d1a8f6ef74eb8f75c0c6d201494b7e3f16d0676e6b0a07b31fbe40b78d7",
+      "reason": "Reconciled two exact Army occurrences, Technorganic, Nanoscreen, recovery modifiers, Hacking Device Plus upgrades, deployables and weapon alternatives. Accepted comparison with Mentor."
+    },
+    "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "79e0104bdc46eb3c5373b8b81fd3480a8a49a21d4ff43152ee6e19dc14a73417",
+      "reason": "Reconciled one exact Army occurrence, command support, Albedo, Chain of Command and Lieutenant with Strategos L2. Accepted comparison with Myrmidon Officer."
+    },
+    "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5891a214ab6b3b450d7f17c823e0c5b2d2b3f6160d6a19bc9d3cdcf0d3ff61b4",
+      "reason": "Reconciled one exact Army occurrence, close assault, Eclipse Grenades, Chain of Command and Lieutenant costs. Accepted comparison with Saladin."
+    },
+    "search:88415ceb464c9c0ec82add8439bc2b811b410c86a7c0715bad9afcc68c996a08": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c997e48ac73886ddb83044d272dd487cdac140187db46433b4aa62f01619f32c",
+      "reason": "Reconciled three exact Army occurrences, ranged and specialist options, AVA, Reinforcement identity and missing Paramedic Drop Bears and Lieutenant option. Accepted comparison with Pheasant Imperial Agent."
+    },
+    "search:88cf6d7bfe77f4b9bc949e7aec7e3bda0bf01c430dc2bc769fa05c04c88dafa4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ada4fd3e58f72e31de4cadc3c03e65b5a42b4aab69e7b0d62fdc1310517781c9",
+      "reason": "Reconciled three exact Army occurrences, Army-local Exrah identity, Jet Propulsion, Hacker and Engineer loadouts, Reinforcement identity and AVA. Accepted comparison with Cheerkillers."
+    },
     "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "aa8e6958c76f1020b0356370d219d2b6e2424d1d5da1629eb6dc3af417e57c38",
-      "reason": "Reconciled two exact Army occurrences, Chain of Command, Strategic Deployment, specialist and Tactical Awareness options, AVA and weapon ordering. Accepted comparison with Mentor."
+      "fingerprint": "14221799b7d6eac715f8c5867d2ee1f6b95e1e6b1d36f730529b64c0ae83a3b4",
+      "reason": "Reconciled two exact Army occurrences, Chain of Command, Strategic Deployment, specialist and Tactical Awareness options, AVA and weapon ordering. Accepted comparisons with Mentor and Neoterra Bolts."
     },
     "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c51a4152d8745450551d5e6d90d3fd2cffe5ba8e81b392c03f94cd634415fa25",
-      "reason": "Reconciled two exact Army occurrences, concealment, Counterintelligence, Decoy, Hacker and sectorial-only Lieutenant options. Accepted comparison with Pheasant Imperial Agent."
+      "fingerprint": "b72b1ae7066d8056ad389600075aef9b9f1f4de0ddc9f70bf3294382073ba844",
+      "reason": "Reconciled two exact Army occurrences, concealment, Counterintelligence, Decoy, Hacker and sectorial-only Lieutenant options. Accepted comparisons with Pheasant Imperial Agent and Victor Messer."
     },
     "search:801dc12c337b154deba02b3296abf8fd6e8986dae21e8dd0f6216bcc203c2404": {
       "status": "reviewed-with-comparisons",
@@ -15502,6 +15560,434 @@
     }
   },
   "pairReviews": {
+    "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac|search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662": {
+      "status": "accepted",
+      "fingerprint": "ca61cc1abc78b32aa174f10110a586feba4a23a85babf05436432d97b6ad9816",
+      "reason": "Both are Regular command officers with Chain of Command or Lieutenant alternatives, Courage, Immunity (Shock) and No Wound Incapacitation.",
+      "description": "Saladin has WIP 16, BS 13, ARM 3, Counterintelligence, Inspiring Leadership, Triangulated Fire, Repeater and Albedo (-6). His E/Mitter, Light Shotgun, Nanopulser, Pistol and Shock CC Weapon loadout costs 38 points with Chain of Command or 39 points with Lieutenant (+1 Command Token) and Strategos L2, both at zero SWC. Myrmidon Officers instead have CC 23, Martial Arts L3, Frenzy, Mimetism (-6), Stealth and Dodge (+2.5 cm). Their Boarding Shotgun or AP Submachine Gun options include Eclipse Grenades, Nanopulser, Pistol and DA CC Weapon (PS=5); Chain of Command costs 30–31 points and 0.5 SWC, while Lieutenant costs 25–26 points and zero SWC. Saladin emphasizes army-wide command support, whereas Myrmidon Officers combine command succession with close assault and Eclipse screening.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/equip/1",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/53",
+            "/filters/skills/7",
+            "/filters/skills/17",
+            "/filters/skills/28",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/skills/36",
+            "/filters/skills/41",
+            "/filters/skills/46",
+            "/filters/skills/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/38",
+            "/filters/extras/44",
+            "/filters/skills/2",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/62",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/125",
+            "/weapons/31",
+            "/weapons/64",
+            "/weapons/47",
+            "/weapons/15"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:79a7a2177a9a21c87ff92804099c54a96af52a5dacbe142453e1453ee8395abe|search:88cf6d7bfe77f4b9bc949e7aec7e3bda0bf01c430dc2bc769fa05c04c88dafa4": {
+      "status": "accepted",
+      "fingerprint": "fda9b20e44fd007482c2b81d687aa7cf2e02a03f8c6609668628a69d9aaf9eb6",
+      "reason": "Both are comparatively inexpensive Regular infantry with Super-Jump, enhanced Dodge and close-range weapon or specialist alternatives.",
+      "description": "Cheerkillers have BS 12, CC 19, ARM 1, Martial Arts L1 and Dodge (+3). Their 12–24-point zero-SWC options include Light Shotgun/Pulzar, Submachine Gun/Nanopulser, AP Rifle with MULTI Pistol (+1B), Specialist Operative and MSV L2 with Shock Marksman Rifle; AVA is 5 in Tunguska. WCD Base Operators have MOV 15-5 cm, BS 11, ARM 2, Courage, Dodge (+2.5 cm), Exrah and Super-Jump (Jet Propulsion). Their 17–20-point options include Combi Rifle/Light Shotgun, MULTI Rifle (+1B), Mk12, a Heavy Shotgun Hacker (0.5 SWC) and a Heavy Shotgun Engineer with GizmoKit and D-Charges. The standard entries have AVA 2 and the Exrah Commissariat Reinforcement entry has AVA 5 with identical option costs and loadouts. Cheerkillers offer melee and visor-oriented assault choices, whereas Base Operators emphasize mobility, hacking and repair support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/equip/22",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/skills/0",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/equip/3",
+            "/filters/equip/4",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/skills/4",
+            "/filters/skills/5",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/23",
+            "/filters/skills/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/32",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/29",
+            "/filters/skills/32",
+            "/filters/skills/63",
+            "/filters/skills/76"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/61",
+            "/filters/skills/71"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/97",
+            "/weapons/142",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/159",
+            "/weapons/125",
+            "/weapons/12",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/148",
+            "/weapons/41",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/104",
+            "/weapons/82",
+            "/weapons/45",
+            "/weapons/46"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1|search:88415ceb464c9c0ec82add8439bc2b811b410c86a7c0715bad9afcc68c996a08": {
+      "status": "accepted",
+      "fingerprint": "cc099143b44e41fc1d2d32df64429dbe6b73d532ca9e8928d51c140eb3147556",
+      "reason": "Both provide Regular ARM 2 infantry with Immunity (Shock), Chain of Command, medical and Hacker/Killer Hacker alternatives.",
+      "description": "Pheasant Imperial Agents have BS 12, WIP 14, BTS 3, inherent Chain of Command and Strategic Deployment, Dodge (+2.5 cm) and Stealth. Their 23–28-point options include Doctor, Minelayer and Red Fury Tactical Awareness as well as both Hacker types. Neoterra Bolts have BS 13, WIP 12, BTS 6, Marksmanship, Warhorse and Terrain (Total). Their 19–26-point options include Combi Rifle/Light Shotgun with Drop Bears, Boarding Shotgun (+1B), Missile Launcher, Spitfire, MSV L1 MULTI Sniper Rifle, Paramedic and hacking profiles with E/M Mine. Chain of Command is a separate 26-point choice, and a 21-point Lieutenant is available in the standard armies. The Code Capital Reinforcement entry has AVA 4 and omits the Lieutenant and the Paramedic's Drop Bears; PanOceania has AVA 3 and NCA unlimited AVA. Pheasants emphasize command succession and higher WIP specialist support, whereas Bolts provide stronger ranged characteristics and a broader weapon selection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/equip/5",
+            "/filters/equip/6",
+            "/filters/equip/7",
+            "/filters/equip/8",
+            "/filters/extras/4",
+            "/filters/extras/17",
+            "/filters/extras/20",
+            "/filters/skills/2",
+            "/filters/skills/6",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/15",
+            "/filters/skills/30",
+            "/filters/skills/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/equip/19",
+            "/filters/extras/5",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/skills/7",
+            "/filters/skills/21",
+            "/filters/skills/25",
+            "/filters/skills/35",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/68",
+            "/filters/skills/77"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/equip/18",
+            "/filters/equip/20",
+            "/filters/extras/7",
+            "/filters/extras/57",
+            "/filters/extras/61",
+            "/filters/skills/7",
+            "/filters/skills/21",
+            "/filters/skills/25",
+            "/filters/skills/36",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/71",
+            "/filters/skills/80"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/83",
+            "/skills/14",
+            "/skills/58",
+            "/skills/59",
+            "/skills/113",
+            "/skills/20",
+            "/skills/22",
+            "/skills/67",
+            "/weapons/34",
+            "/weapons/128",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/31",
+            "/weapons/98",
+            "/weapons/143",
+            "/weapons/97",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/60",
+            "/weapons/130",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/154",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e|search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33": {
+      "status": "accepted",
+      "fingerprint": "abe008c762698b6541927466db991672ce9ec005733177e99ca1b1975add9170",
+      "reason": "Both are Regular Shasvastii WIP 14, BS 12 infantry with Stealth and hacking options in Combined Army and Shasvastii.",
+      "description": "Mentors have ARM 1, BTS 6, one VITA, Camouflage, Mimetism (-3), Surprise Attack (-3), Decoy (1) and Counterintelligence. Their 25-point, 0.5-SWC Hacking Device option carries Vulkan Shotgun, Breaker Pistol and CC Weapon; non-hacking and Shasvastii-only Lieutenant alternatives also exist. Victor Messer has ARM 0, BTS 3, two VITA, Nanoscreen, No Cover, Technorganic, GizmoKit (PH=13) and MediKit (PH=13). Both his 30–31-point, 0.5-SWC profiles carry Hacking Device Plus with Trinity (PS=5) and Zero Pain upgrades, Deployable Repeater, Cybermine and D-Charges. The MULTI Rifle option adds Nanopulser (+1B) and TinBot: ECM Guided (-9); the Vulkan Shotgun/E/Mitter option adds Minelayer (2). Mentor emphasizes concealment and command support, whereas Messer specializes in hacking network expansion and deployable defenses.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/44",
+            "/units/10",
+            "/filters/equip/12",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/22",
+            "/filters/equip/24",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/37",
+            "/filters/extras/44",
+            "/filters/extras/66",
+            "/filters/extras/68",
+            "/filters/skills/19",
+            "/filters/skills/41",
+            "/filters/skills/50",
+            "/filters/skills/60",
+            "/filters/skills/67",
+            "/filters/skills/71",
+            "/filters/skills/72",
+            "/filters/skills/76"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/20",
+            "/units/5",
+            "/filters/equip/12",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/21",
+            "/filters/equip/23",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/15",
+            "/filters/extras/31",
+            "/filters/extras/37",
+            "/filters/extras/51",
+            "/filters/extras/52",
+            "/filters/skills/19",
+            "/filters/skills/42",
+            "/filters/skills/51",
+            "/filters/skills/60",
+            "/filters/skills/67",
+            "/filters/skills/71",
+            "/filters/skills/72",
+            "/filters/skills/75"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/72",
+            "/skills/62",
+            "/skills/9",
+            "/skills/8",
+            "/skills/68",
+            "/skills/65",
+            "/skills/46",
+            "/skills/59",
+            "/skills/113",
+            "/weapons/182",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/148",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/150"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1|search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
       "status": "accepted",
       "fingerprint": "2813089d245c966241fc798f60c8f91fff0d7d0d3c17bc161f222ea959bc63ff",
