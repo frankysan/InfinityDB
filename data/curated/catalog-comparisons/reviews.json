@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-light-infantry-command-alternatives",
+      "endpoints": [
+        "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325",
+        "search:706e23df77c4ab7b458312d3f4e31010c859b96c03ffa2a5a88afcae581b328c"
+      ]
+    },
+    {
+      "facet": "unit-inexpensive-support-specialists",
+      "endpoints": [
+        "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef",
+        "search:74e3ef95c2781e3709318e7d5d14e943cf55d535e092c6d2bf32cb6f386984e4"
+      ]
+    },
+    {
+      "facet": "unit-security-infantry-visor-platforms",
+      "endpoints": [
+        "search:6d679a8ef37e4d8882d6ec8cc897b263c62d673c07f2cfe11b457ed6904d42ed",
+        "search:753293692a3626213410de27ccf0b0eb1036c9d0b8158b02be88f0830b2104c5"
+      ]
+    },
+    {
+      "facet": "unit-hidden-deployment-ranged-infantry",
+      "endpoints": [
+        "search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f",
+        "search:767ccc9cdbb44b9462b7caeac37ec700b74b8f7d85c8d406217a278e721780f3"
+      ]
+    },
+    {
       "facet": "unit-character-hackers-with-pitcher",
       "endpoints": [
         "search:56aeff9f2f1fee38990a5243ee06b7123d40abcc427ac505937d5b2aa782ad62",
@@ -7745,6 +7773,36 @@
     }
   },
   "itemReviews": {
+    "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ef4249015f68ba43e6570681bf6840b38a9a9a99a4a07706f9fc520cb596aa67",
+      "reason": "Reconciled one exact Army occurrence, Shasvastii, Shock immunity, line-infantry loadouts, Lieutenant and specialist options including Army-local Commlink identity. Accepted comparison with Metsuke."
+    },
+    "search:6d679a8ef37e4d8882d6ec8cc897b263c62d673c07f2cfe11b457ed6904d42ed": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b6d06cf87a1182b8501252a65a393f2eba17a31c3ba6e278e9be8ac8cbca65c8",
+      "reason": "Reconciled one exact Army occurrence, three visor identities, Discover modifier, Guard, weapon options and Minelayer alternatives. Accepted comparison with Rounders."
+    },
+    "search:706e23df77c4ab7b458312d3f4e31010c859b96c03ffa2a5a88afcae581b328c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "346333864c9c1d3177837e024554cd76e161efdfa8796ce30ee76c97997d8a0f",
+      "reason": "Reconciled one exact Army occurrence, Holoprojector, close-combat and BS modifiers, Strategos and additional Lieutenant Order alternatives. Accepted comparison with Nox Troops."
+    },
+    "search:74e3ef95c2781e3709318e7d5d14e943cf55d535e092c6d2bf32cb6f386984e4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ba813b75be2d15fef8203f1cd39b84dce1884f37224cd2bea090d77a53c76074",
+      "reason": "Reconciled three exact Army occurrences, Specialist Operative, support equipment and single zero-SWC loadout including Flash Pulse modifier. Accepted comparison with K2 Auxiliars."
+    },
+    "search:753293692a3626213410de27ccf0b0eb1036c9d0b8158b02be88f0830b2104c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "93d8393fe443c5f8ccb19f45b15e57018f6c0f255614882412a8addc299700a6",
+      "reason": "Reconciled four exact Army occurrences, visor identities, Marksmanship, NCO, Zero-G, Trinity upgrade and ranged alternatives. Preserved REINF.-named Vipera profile and index availability kind. Accepted comparison with Bayara."
+    },
+    "search:767ccc9cdbb44b9462b7caeac37ec700b74b8f7d85c8d406217a278e721780f3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "281ec27643457af0c3025df9a703229b97cb830a14449cc8c5adc2192cb3ea6c",
+      "reason": "Reconciled two exact Army occurrences, visor, mobility, Shock modifiers, separate Hidden Deployment and FTO alternatives. Accepted comparison with Hùndùn."
+    },
     "search:56aeff9f2f1fee38990a5243ee06b7123d40abcc427ac505937d5b2aa782ad62": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "29911cdad703bac8d980b489d8271878439abcba372e3e55a59fc648520165a9",
@@ -7752,8 +7810,8 @@
     },
     "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5d6febf6416fc6e244695145afda2a7ecc796569b3c221dc290c9b425a82d0f1",
-      "reason": "Reconciled two exact Army occurrences, structural support characteristics, FTO options, Mine Dispenser modifiers, airborne Specialist Operative, GizmoKit and Army-dependent AVA. Accepted comparison with Strannik."
+      "fingerprint": "4ac158907edf95d9a684231aa9756945e5cd15945c474b9eed42d59bab373e4a",
+      "reason": "Reconciled two exact Army occurrences, structural support characteristics, FTO options, Mine Dispenser modifiers, airborne Specialist Operative, GizmoKit and Army-dependent AVA. Accepted comparisons with Strannik and Tinkers."
     },
     "search:71a9ac35a668ab7777e39a132e5c7305e8b18b3cda3ffba220d4a70f6967bb04": {
       "status": "reviewed-with-comparisons",
@@ -7787,8 +7845,8 @@
     },
     "search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d5e464e5750a3858eb8efc51644dc7ef406a963005b3169e69e99148d9a68534",
-      "reason": "Reconciled two exact Army occurrences, Hidden Deployment, Camouflage, visor options, three ranged weapon loadouts and Army-dependent AVA. Accepted comparison with Noctifers."
+      "fingerprint": "5828274b9e1317760b97533c259d5b1ddefbb02b66410493824ca64314f470ee",
+      "reason": "Reconciled two exact Army occurrences, Hidden Deployment, Camouflage, visor options, three ranged weapon loadouts and Army-dependent AVA. Accepted comparisons with Noctifers and Nimrods."
     },
     "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c": {
       "status": "reviewed-with-comparisons",
@@ -15342,6 +15400,391 @@
     }
   },
   "pairReviews": {
+    "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325|search:706e23df77c4ab7b458312d3f4e31010c859b96c03ffa2a5a88afcae581b328c": {
+      "status": "accepted",
+      "fingerprint": "e1b47b75d0330c8924b1ceed1329e2e225716daa88865be300197b731a7c23ef",
+      "reason": "Both are Regular S2 light infantry with WIP 13, ARM 1, Stealth, Immunity (Shock) and zero-SWC Lieutenant options.",
+      "description": "Nox Troops provide inexpensive line infantry with a 14-point Combi Rifle/Zapper Lieutenant and numerous alternative weapon and specialist profiles, including Hacker, Forward Observer, Paramedic and a Specialist Operative with Commlink (+1). Metsuke Officers are more specialized command troops: their 22-point Lieutenant has Strategos L1 and their 23-point alternative generates two Lieutenant Orders. Both Metsuke profiles carry Holoprojector, Martial Arts L2, BS Attack (+1B), Surprise Attack (-3), Courage and Counterintelligence, with higher BS, CC, PH and BTS than Nox. Nox offer cheaper and more varied line-infantry roles; Metsuke provide enhanced command capabilities and close-combat potential.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/3",
+            "/filters/extras/26",
+            "/filters/extras/42",
+            "/filters/equip/12",
+            "/filters/equip/17",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/37",
+            "/filters/extras/41",
+            "/filters/equip/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/24",
+            "/skills/28",
+            "/skills/32",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/65",
+            "/skills/72",
+            "/skills/113",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef|search:74e3ef95c2781e3709318e7d5d14e943cf55d535e092c6d2bf32cb6f386984e4": {
+      "status": "accepted",
+      "fingerprint": "24a79b276b02bb3a4db7e3a65b7dfc1e1e9c432e895d95d411044b7e019ec9b7",
+      "reason": "Both are inexpensive Regular S2 support troops with BS 11, WIP 13, BTS 3, Flash Pulse, zero-SWC loadouts and a Specialist Operative profile.",
+      "description": "Tinkers are 11-point light infantry Specialist Operatives with ARM 0, one VITA, Deactivator, GizmoKit and Repeater. Their single loadout combines Adhesive Launcher Rifle, Flash Pulse (PS=6), Stun Pistol and PARA CC Weapon (-3). K2 Auxiliars have ARM 2, one STR, Remote Presence, No Wound Incapacitation and Courage. Their 11- and 12-point FTO profiles offer E/Marat or Mine Dispenser alternatives with Flash Pulse (+1B), while their 18-point Specialist Operative adds Parachutist, Super-Jump (Jet Propulsion) and GizmoKit. Tinkers combine cheap objective and support equipment in one profile, whereas K2 offer structural resilience, fireteam alternatives and airborne specialist deployment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/31",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/23",
+            "/filters/extras/28",
+            "/filters/extras/30",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/43",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/10",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/61",
+            "/skills/71",
+            "/weapons/0",
+            "/weapons/34",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/101",
+            "/weapons/128",
+            "/weapons/158"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:6d679a8ef37e4d8882d6ec8cc897b263c62d673c07f2cfe11b457ed6904d42ed|search:753293692a3626213410de27ccf0b0eb1036c9d0b8158b02be88f0830b2104c5": {
+      "status": "accepted",
+      "fingerprint": "1040f5aba1f025c595630e606e1546d9c655069abfd713ed985896368b0bcd7f",
+      "reason": "Both are Regular security light infantry with BS 12, ARM 1, BTS 3, PH 10, one VITA, AVA 2, Biometric Visor and Multispectral Visor L1.",
+      "description": "Bayara Palace Guard are S4 with CC 22, WIP 14, 360º Visor, Discover (ReRoll), Guard and Religious Troop. Their 18- to 20-point zero-SWC profiles combine close-range weapons, Kobra Pistol (PS=6) and PARA CC Weapon (-9), with Disco Baller or Shock Mine Minelayer alternatives. Casino Security Rounders are S2 with CC 17, WIP 13, Marksmanship, NCO and Terrain (Zero-G). Their 17- to 26-point profiles provide Boarding Shotgun, MULTI Marksman Rifle, Red Fury or a Hacking Device upgraded with Trinity. Bayara emphasize detection and close-range security; Rounders offer a wider ranged and hacking role with NCO. Rounders retain the same gameplay profiles in their three standard-name Army entries and the REINF.-named Vipera entry, which the normalized index classifies as standard availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/2",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/equip/0",
+            "/filters/equip/4",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/equip/2",
+            "/filters/equip/8",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/63",
+            "/filters/extras/70",
+            "/filters/equip/5",
+            "/filters/equip/14",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/58",
+            "/filters/extras/61",
+            "/filters/equip/4",
+            "/filters/equip/13",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/55",
+            "/filters/extras/61",
+            "/filters/equip/5",
+            "/filters/equip/14",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/23",
+            "/skills/39",
+            "/skills/53",
+            "/skills/56",
+            "/skills/66",
+            "/skills/79",
+            "/skills/113",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/61",
+            "/weapons/76",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/128",
+            "/weapons/143",
+            "/weapons/149",
+            "/weapons/159"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f|search:767ccc9cdbb44b9462b7caeac37ec700b74b8f7d85c8d406217a278e721780f3": {
+      "status": "accepted",
+      "fingerprint": "21e091096dd3f14130d780b6f33dad2e0b7981800287a9d45b52789d6d9da2d9",
+      "reason": "Both are Regular S2 medium infantry with BS 13, WIP 13, PH 11, one VITA, Mimetism (-3), Stealth and a Hidden Deployment option with Surprise Attack (-3).",
+      "description": "Hùndùn have ARM 3, BTS 3, MOV 10-10 cm and Camouflage, with Hidden Deployment on all three ranged profiles: MULTI Marksman Rifle with Multispectral Visor L1, MULTI Sniper Rifle or Heavy Rocket Launcher with X Visor. Nimrods have ARM 2, BTS 6, MOV 15-5 cm, Multispectral Visor L2, Super-Jump, Terrain (Total), Immunity (Shock) and BS Attack (Shock). Their 27-point zero-SWC Hidden Deployment profile adds Forward Deployment (+20 cm), AP Submachine Gun, Flash Pulse and Shock Mine; the 28- and 29-point FTO profiles instead offer Thunderbolt (+1B)/Light Shotgun or AP Marksman Rifle/E/M Carbine at 0.5 SWC, without Hidden Deployment. Hùndùn emphasize concealed long-range firepower and Camouflage; Nimrods offer mobile visor-equipped profiles with a separate forward-deployed ambush option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/equip/18",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/equip/19",
+            "/filters/equip/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/47",
+            "/filters/extras/53",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/44",
+            "/filters/extras/49",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/23",
+            "/skills/37",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/weapons/9",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/167"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:56aeff9f2f1fee38990a5243ee06b7123d40abcc427ac505937d5b2aa782ad62|search:6500dfa58b984a270c2315a5b988ac2b0564d5517f7058a62401188e7e77007b": {
       "status": "accepted",
       "fingerprint": "4f737206bec53e2221772bcbdb3802d5c0d08b5761fb4573cbed90b653b10b6d",

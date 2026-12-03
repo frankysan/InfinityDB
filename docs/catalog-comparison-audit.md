@@ -6188,6 +6188,20 @@ Report: `local/research/catalog-comparisons/systematic-254-final.json`.
 1,519/1,699 items reviewed, including 598/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 255 — security, command and support infantry
+
+Reconciled sixteen exact Army occurrences across fourteen members and eight Units.
+Accepted Nox versus Metsuke, K2 Auxiliars versus Tinkers, Bayara versus
+Rounders, and Hùndùn versus Nimrods. Preserved profile-specific deployment,
+command and specialist alternatives, support equipment, Army-local modifiers,
+and the REINF.-named Vipera entry's indexed availability kind.
+Refreshed two existing endpoint reviews without removing previous comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-255-final.json`.
+811 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,525/1,699 items reviewed, including 604/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
