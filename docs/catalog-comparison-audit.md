@@ -6164,6 +6164,18 @@ Report: `local/research/catalog-comparisons/systematic-252-final.json`.
 1,514/1,699 items reviewed, including 593/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 253 — support specialists and characters
+
+Reconciled eight exact Army occurrences across six members and four Units.
+Accepted K2 Auxiliars versus Strannik and Acmon versus Kyra Sharma. Preserved
+structural support, repair and medical alternatives, weapon modifiers,
+Tactical Orders and Army-specific airborne options and AVA.
+
+Report: `local/research/catalog-comparisons/systematic-253-final.json`.
+806 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,518/1,699 items reviewed, including 597/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

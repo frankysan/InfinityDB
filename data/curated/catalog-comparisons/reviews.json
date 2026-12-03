@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-inexpensive-support-specialists",
+      "endpoints": [
+        "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef",
+        "search:71a9ac35a668ab7777e39a132e5c7305e8b18b3cda3ffba220d4a70f6967bb04"
+      ]
+    },
+    {
+      "facet": "unit-tactical-awareness-support-characters",
+      "endpoints": [
+        "search:74246d0a1c6e0da82caac165060b9bdc452c20979c11427083a0eace6d3c4a95",
+        "search:745fcd291cf61de16f5a2700112160d539e196fe6c9f7348aee94325925c70d2"
+      ]
+    },
+    {
       "facet": "unit-impetuous-melee-warband",
       "endpoints": [
         "search:67a0aa73c122e0cde6964cc7682e13516952369254449bba402785127062f342",
@@ -7724,6 +7738,26 @@
     }
   },
   "itemReviews": {
+    "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d6febf6416fc6e244695145afda2a7ecc796569b3c221dc290c9b425a82d0f1",
+      "reason": "Reconciled two exact Army occurrences, structural support characteristics, FTO options, Mine Dispenser modifiers, airborne Specialist Operative, GizmoKit and Army-dependent AVA. Accepted comparison with Strannik."
+    },
+    "search:71a9ac35a668ab7777e39a132e5c7305e8b18b3cda3ffba220d4a70f6967bb04": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ef16150078ab2f7452ba2a1733cfc753418b2a9bb061a6ee1cc8d90d7b88511",
+      "reason": "Reconciled one exact Army occurrence, Terrain (Zero-G), Specialist Operative and Doctor alternatives, loadouts and weapon modifiers. Accepted comparison with K2 Auxiliars."
+    },
+    "search:74246d0a1c6e0da82caac165060b9bdc452c20979c11427083a0eace6d3c4a95": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4f0c607a35ce6cd9b47eecc87c2d4f733334e0612e37175b8250ca3251c32ba5",
+      "reason": "Reconciled one exact Army occurrence, Engineer, Tactical Awareness, repair equipment, Combi Rifle modifier and single loadout. Accepted comparison with Kyra Sharma."
+    },
+    "search:745fcd291cf61de16f5a2700112160d539e196fe6c9f7348aee94325925c70d2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa68ecc128f76101b572b74f7ead9b2af68a94639e51dcda1741fb0c81ecf0eb",
+      "reason": "Reconciled four exact Army occurrences, Paramedic, Tactical Awareness, mobility and defensive modifiers, FTO and airborne alternatives. Preserved absence of the airborne option in Torchlight Brigade. Accepted comparison with Acmon."
+    },
     "search:67a0aa73c122e0cde6964cc7682e13516952369254449bba402785127062f342": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "203070608fd05f3573dc1ad8d391f0cb527bfec755ff0fad3f90527b3bb85e8f",
@@ -15296,6 +15330,218 @@
     }
   },
   "pairReviews": {
+    "search:692743f1f54956fd56da1c35e920912b66d3eadfc9b758cd570171672fe77fef|search:71a9ac35a668ab7777e39a132e5c7305e8b18b3cda3ffba220d4a70f6967bb04": {
+      "status": "accepted",
+      "fingerprint": "1989794f9746c0d94e716407244845ca328e944831aeb49f9387306bfd444098",
+      "reason": "Both are inexpensive Regular S2 support troops with WIP 13, BTS 3, MOV 10-10 cm, Flash Pulse and Specialist Operative options at 0 SWC.",
+      "description": "K2 Auxiliars have BS 11, CC 18, ARM 2, one STR, Remote Presence, No Wound Incapacitation and Courage. Their 11-point E/Marat FTO and 12-point Mine Dispenser FTO options share Flash Pulse (+1B), Breaker Pistol (+1B) and PARA CC Weapon (-6); the Mine Dispenser variants use Cybermines or PARA. The 18-point Specialist Operative adds Parachutist, Super-Jump (Jet Propulsion) and GizmoKit to the E/Marat loadout. Strannik have BS 12, CC 18, ARM 3, one VITA and Terrain (Zero-G). Their 18-point T2 Boarding Shotgun (PS=5) and 16-point Submachine Gun/Adhesive Launcher Rifle Specialist Operative options carry Flash Pulse and D-Charges; the 18-point Doctor has MediKit, Submachine Gun, Flash Pulse and Light Riotstopper. All Strannik options have Boarding Pistol and PARA CC Weapon (-3). K2 provide cheaper FTO support and an airborne structural specialist, while Strannik provide higher ARM, objective specialists or a Doctor. K2 AVA varies between 1 and 2; Strannik AVA is 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/31",
+            "/filters/extras/39",
+            "/filters/extras/41",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/23",
+            "/filters/extras/28",
+            "/filters/extras/30",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/extras/58",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/10",
+            "/skills/20",
+            "/skills/23",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/61",
+            "/skills/71",
+            "/weapons/0",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/34",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/94",
+            "/weapons/101",
+            "/weapons/128",
+            "/weapons/159",
+            "/weapons/161"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:74246d0a1c6e0da82caac165060b9bdc452c20979c11427083a0eace6d3c4a95|search:745fcd291cf61de16f5a2700112160d539e196fe6c9f7348aee94325925c70d2": {
+      "status": "accepted",
+      "fingerprint": "115e42d496e97cb5662ac508d1cc1cc4b00eff12b2353703d032318a276fd482",
+      "reason": "Both are named Regular S2 two-VITA support characters with WIP 14, BTS 3, Courage, Tactical Awareness and zero-SWC loadouts, combining specialist utility with an extra Tactical Order.",
+      "description": "Acmon has BS 13, CC 20, ARM 2, MOV 10-10 cm and Engineer with Deactivator and GizmoKit. His 31-point loadout has Combi Rifle (AP), Panzerfaust, D-Charges, Breaker Pistol (+1B) and CC Weapon. Kyra Sharma has BS 14, CC 18, ARM 3, MOV 15-10 cm, BS Attack (SR-1), Dodge (+5 cm), Immunity (ARM and Critical), Regeneration, Super-Jump (+7.5 cm) and Super-Jump (Jet Propulsion). Both of her options are Paramedics with MediKit (+1B), Light Riotstopper (+1B), WildParrot, Breaker Pistol (+1SD) and PARA CC Weapon (-6). The 45-point FTO uses a MULTI Marksman Rifle; the 52-point airborne option uses a MULTI Rifle and Akrylat-Kanone with Parachutist and Combat Jump, and is absent from the Torchlight Brigade entry. Both characters have AVA 1. Acmon provides lower-cost engineering support, while Kyra combines medical support with greater mobility, defensive skills and an Army-dependent airborne alternative.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/5",
+            "/filters/extras/18",
+            "/filters/equip/5",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/23",
+            "/filters/extras/30",
+            "/filters/extras/39",
+            "/filters/extras/60",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/23",
+            "/filters/extras/30",
+            "/filters/extras/40",
+            "/filters/extras/62",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/16",
+            "/filters/extras/27",
+            "/filters/extras/30",
+            "/filters/extras/34",
+            "/filters/extras/48",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/24",
+            "/filters/extras/27",
+            "/filters/extras/31",
+            "/filters/extras/45",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/18",
+            "/skills/27",
+            "/skills/28",
+            "/skills/37",
+            "/skills/40",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/weapons/1",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/94",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/183"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c|search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f": {
       "status": "accepted",
       "fingerprint": "2a598ff0bee1464dd47ab5a844fc9b049c956d5f335dbed08943845efb16842a",
