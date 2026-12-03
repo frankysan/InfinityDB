@@ -5944,6 +5944,20 @@ Report: `local/research/catalog-comparisons/systematic-235-final.json`.
 1,433/1,699 items reviewed, including 512/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 236 — aerial platforms and specialist infantry
+
+Reconciled 57 distinct exact Army occurrences across 46 members and seven Units.
+Accepted Oktavia versus Agema, Daemonist versus Taskmasters, Tarkshya versus
+Firebat and Firebat versus Skyhounds. Preserved Oktavia's mercenary differences,
+command options, aerial recovery modifiers and included Operator profiles.
+Resolved Skyhounds' shared weapon ID 111 through the Next Wave local filter.
+Completed five previously pending Unit reviews and refreshed two existing reviews.
+
+Report: `local/research/catalog-comparisons/systematic-236-final.json`.
+750 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,438/1,699 items reviewed, including 517/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

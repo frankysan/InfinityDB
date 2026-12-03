@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-infantry-missile-support",
+      "endpoints": [
+        "search:29b74198a6c4422b0d82ba01cc3df335ec5d3aefeddf0cb9e55744ba701892c0",
+        "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3"
+      ]
+    },
+    {
+      "facet": "unit-bakunin-heavy-infantry-command",
+      "endpoints": [
+        "search:624b19727f5a306030fa2c89048ff1932a6c3548fba0cae477e718badb0b1f90",
+        "search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d"
+      ]
+    },
+    {
+      "facet": "unit-aerial-interception-and-attack",
+      "endpoints": [
+        "search:07253bc2fb487ad3c752501c585b0e603f70e1473acae7626a80b01daccdfdc1",
+        "search:a633d2ea3a41d99d00873170129b4e35fa7740ee86edde03add105a38bde56f1"
+      ]
+    },
+    {
+      "facet": "unit-aerial-attack-and-recon",
+      "endpoints": [
+        "search:a633d2ea3a41d99d00873170129b4e35fa7740ee86edde03add105a38bde56f1",
+        "search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2"
+      ]
+    },
+    {
       "facet": "unit-mercenary-martial-arts-characters",
       "endpoints": [
         "search:28b06f1776696e21576307abb085bebbb231c5893abbddd689c261b97f7d215e",
@@ -7318,6 +7346,31 @@
     }
   },
   "itemReviews": {
+    "search:07253bc2fb487ad3c752501c585b0e603f70e1473acae7626a80b01daccdfdc1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b88bee6289aa6da2f292a83f649d09823d2f610580f2cd42a77432c90ddcc985",
+      "reason": "Reconciled both exact Army variants and occurrences, Aerial profile, three included Operator loadouts and the duplicate CC Weapon row in ALEPH. Accepted comparison with Firebat."
+    },
+    "search:29b74198a6c4422b0d82ba01cc3df335ec5d3aefeddf0cb9e55744ba701892c0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "91ef4cda3ca4bd798560433c643cb4dac1b38a6e860b5df605be7bf3da8a3d0a",
+      "reason": "Reconciled 46 exact Army occurrences: three standard and 43 mercenary. Preserved distinct attack modifiers, Combat Instinct, Sixth Sense, Albedo, weapon options and costs. Accepted comparison with Agema."
+    },
+    "search:624b19727f5a306030fa2c89048ff1932a6c3548fba0cae477e718badb0b1f90": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c330e1de2bd81b05d87ac3834494d9f935a32908b3f10117f176d41b5a654196",
+      "reason": "Reconciled exact Bakunin occurrence, both loadouts, Counterintelligence, Guard, Decoy, equipment and Lieutenant (+1 Order). Accepted comparison with Taskmasters."
+    },
+    "search:a633d2ea3a41d99d00873170129b4e35fa7740ee86edde03add105a38bde56f1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2c3511b68fb0b93d92fb286c1dcfde6f4d111b6e7ec8adb728e36aab22440e10",
+      "reason": "Reconciled three exact Army occurrences, all three loadouts, Aerial, NCO, attack and recovery modifiers. Accepted comparisons with Tarkshya and Skyhounds."
+    },
+    "search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "424cdcdcfe72dfc77e1ea5e0da444ce28b3ee4a88b01b4b95560978a700510f8",
+      "reason": "Reconciled exact Next Wave occurrence, both loadouts, Aerial, Remote Presence, Discover and Gizmokit modifiers. Resolved Plasma Carbine identity through the local weapon filter. Accepted comparison with Firebat."
+    },
     "search:28b06f1776696e21576307abb085bebbb231c5893abbddd689c261b97f7d215e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b73162b3d1f766c6c3c25a2b24bccaca6cdd71605d0ed5a692442cf610e8e076",
@@ -8080,8 +8133,8 @@
     },
     "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9f19c6d693185f339f9e93025c3776363ea4f6bf0d10d88db50eda7a52d5ce7f",
-      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparisons with Nisses and Atalanta."
+      "fingerprint": "b427b2e80e15c1f578b03b080387a4c69132093adc8ab742d09c1d4595d43f06",
+      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparisons with Nisses, Atalanta and Oktavia."
     },
     "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59": {
       "status": "reviewed-with-comparisons",
@@ -9085,8 +9138,8 @@
     },
     "search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "05f46205b4e6802b3a3d69acf2f02a3ce5f5f6d956045c24638bfe76f9110167",
-      "reason": "Reconciled both exact variants and occurrences, all five loadouts, Lieutenant and Strategic Deployment alternatives, FT Master, deployables, modifiers and Orders. Accepted comparison with Holy Sepulchre."
+      "fingerprint": "4f208aeeadfcd8fd00957627f2c1c282edce3a94cea40dec901eb5ad557915ab",
+      "reason": "Reconciled both exact variants and occurrences, all five loadouts, Lieutenant and Strategic Deployment alternatives, FT Master, deployables, modifiers and Orders. Accepted comparisons with Holy Sepulchre and Daemonist Observant."
     },
     "search:a3dd6b4dfd0e2cdff526e30cb1cadd7ca9f06b1c57a7fd3acde6865a35f777b2": {
       "status": "reviewed-with-comparisons",
@@ -14485,6 +14538,846 @@
     }
   },
   "pairReviews": {
+    "search:29b74198a6c4422b0d82ba01cc3df335ec5d3aefeddf0cb9e55744ba701892c0|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
+      "status": "accepted",
+      "fingerprint": "959f0b77d3a56abcda83b91c63913d360659e2d9e356e5c67767cc0896332029",
+      "reason": "Reconciled 46 Oktavia and two Agema occurrences. Both offer Regular missile-launcher fire support, with contrasting visibility, attack modifiers and resilience.",
+      "description": "Oktavia and Agema Marksmen share ARM 2, WIP 13, MOV 10-10 cm, one VITA, S2, Courage and Regular Orders, with Missile Launcher options at 1.5 SWC. Oktavia has BS 12, BTS 0 and Dogged. Her standard 30-point Missile Launcher profile has BS Attack (+1SD), Combat Instinct and Albedo (-3); a 23-point Heavy Rocket Launcher option adds Sixth Sense. Her optional mercenary variant costs 28 points, has BS Attack (+1B) and Sixth Sense instead, lacks Albedo and Combat Instinct, and offers only Missile Launcher. Agema have BS 13, BTS 3, MSV2 and two 27-point options: MULTI Sniper Rifle with Hidden Deployment and Surprise Attack (-3), or Missile Launcher (+1SD) with Pulzar, Camouflage (1 Use) and Decoy (1). Agema have AVA 1 in ALEPH and 2 in Steel Phalanx; Oktavia has AVA 1. Both provide long-range fire support, but their defensive and targeting packages differ.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/69",
+            "/filters/extras/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/81",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/56",
+            "/filters/extras/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/55",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/67",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/72",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/62",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/84",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/70",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/62",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/0",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/58",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/59",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/81",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/66",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/73",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/69",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/63",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/65",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/42",
+            "/units/80",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/29",
+            "/units/62",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/74",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/67",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "901-non-aligned-armies.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/59",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/61",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/57",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/64",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/31",
+            "/skills/40",
+            "/skills/41",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/73",
+            "/skills/92",
+            "/equips/13",
+            "/equips/20",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/42",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:624b19727f5a306030fa2c89048ff1932a6c3548fba0cae477e718badb0b1f90|search:b5381f604cf7784bbe0b527acc27f7d286768ed72d0807b843c34b876434204d": {
+      "status": "accepted",
+      "fingerprint": "730edcd1e9ddba707c624b5d9cde868efc174aaea84a80a23ce33be1d5665aa4",
+      "reason": "Reconciled one Daemonist and two Taskmaster occurrences. Both are Bakunin heavy infantry with Martial Arts L1 and Lieutenant options, but different command and combat roles.",
+      "description": "Daemonist Observant and Taskmasters share CC 22, PH 13, MOV 10-10 cm, two VITA, Martial Arts L1, Regular Orders and DA CC Weapon (PS=6). Daemonist has BS 11, WIP 14, ARM/BTS 3, S4, ECM: Hacker (-3), Biometric Visor, Counterintelligence, Guard, Decoy (1) and Religious Troop. Its Vulkan Shotgun and Boarding Pistol (+1B) cost 32 points, or 36 with Lieutenant (+1 Order), both 0 SWC. Taskmasters have BS 13, WIP 13, ARM 5, BTS 6, S5, Courage, Dodge (+2.5 cm), Minelayer, Stealth and FT Master (Morlocks, Zellenkriegers, Connolly). Their 34–44-point options provide HMG, Red Fury or Heavy Rocket Launcher packages, deployables, TinBot: Firewall (-3), Strategic Deployment or a single-Lieutenant-Order option. Taskmasters have AVA 1 in Nomads and 3 in Bakunin; Daemonist has AVA 1 in Bakunin. Daemonist emphasizes command protection and close-range utility, while Taskmasters offer heavier ranged firepower and Fireteam support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/36",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/28",
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/34",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/22",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/65",
+            "/skills/68",
+            "/skills/79",
+            "/skills/83",
+            "/skills/91",
+            "/equips/18",
+            "/equips/21",
+            "/equips/31",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/43",
+            "/weapons/47",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/149",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:07253bc2fb487ad3c752501c585b0e603f70e1473acae7626a80b01daccdfdc1|search:a633d2ea3a41d99d00873170129b4e35fa7740ee86edde03add105a38bde56f1": {
+      "status": "accepted",
+      "fingerprint": "97d75de44ea9a43ee7c78dcf4f47292f4cf77a70bc3298e0cfedb8ec6a97b726",
+      "reason": "Reconciled two Tarkshya and three Firebat occurrences. Both are Aerial S7 attack platforms, with distinct structure, recovery equipment, attack modifiers and operator composition.",
+      "description": "Tarkshya and Firebat share MOV 20-5 cm, BS 13, PH 12, WIP 13, ARM 4, BTS 6, S7, AVA 1, Aerial, Courage, Dodge (-3), Mimetism (-6), No Cover, Super-Jump (Jet Propulsion), Tech-recovery, Terrain (Total) and Gizmokit (PH=13). Tarkshya has three STR, Remote Presence, ECM: Hacker (-3), MSV1, BS Attack (SR-1) and Transmutation (Escape System -2). Its 38–45-point options use MULTI Marksman Rifle or MULTI Red Fury with Chain-colt or AP Submachine Gun, and each includes a corresponding non-selectable Operator profile. The S2 Operator retains three STR, ECM, MSV1, Remote Presence and adds Forward Observer. Firebat has two STR, BS Attack (+1SD), NCO and 38–42-point, 0 SWC AP Submachine Gun/Light Rocket Launcher/Akrylat-Kanone, MULTI Rifle/Heavy Riotstopper/E/Mitter, or AP Submachine Gun/AP Thunderbolt (Continuous Damage) options. Tarkshya offers stronger structure, targeting equipment and an included operator; Firebat offers different attack and command options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/42",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/28",
+            "/filters/extras/33",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/26",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/45",
+            "/filters/extras/60",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/46",
+            "/filters/extras/62",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/63",
+            "/skills/66",
+            "/skills/71",
+            "/skills/78",
+            "/skills/86",
+            "/skills/94",
+            "/skills/95",
+            "/skills/105",
+            "/equips/12",
+            "/equips/31",
+            "/weapons/1",
+            "/weapons/15",
+            "/weapons/16",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/79",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/99",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/116",
+            "/weapons/117",
+            "/weapons/118",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/143"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:a633d2ea3a41d99d00873170129b4e35fa7740ee86edde03add105a38bde56f1|search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2": {
+      "status": "accepted",
+      "fingerprint": "66deec038e4f02e24558ae419e86e1dab404ae528af4bd50bea1712738af3726",
+      "reason": "Reconciled three Firebat and one Skyhounds occurrences. Both are two-STR Aerial platforms with different attack, recon and equipment packages. Next Wave local weapon filter resolves ID 111 as Plasma Carbine.",
+      "description": "Firebat and Skyhounds share MOV 20-5 cm, WIP 13, ARM 4, BTS 6, two STR, S7, AVA 1, Aerial, Courage, Dodge (-3), Mimetism (-6), No Cover, Super-Jump (Jet Propulsion), Tech-recovery and Terrain (Total). Firebat has BS 13, PH 12, Gizmokit (PH=13), BS Attack (+1SD) and NCO, with 38–42-point options carrying AP Submachine Gun and Light Rocket Launcher, MULTI Rifle or AP Thunderbolt (Continuous Damage) packages. Skyhounds have BS 14, PH 13, Remote Presence, Discover (+6) and Gizmokit (PH=14). Their 36-point Plasma Carbine, AP Thunderbolt (+1B) and Mine Dispenser (Shock) option or 35-point MULTI Rifle (+1B), Flammenspeer, Mine Dispenser (Shock) and X Visor option both cost 0 SWC. Firebat emphasizes attack modifiers and command utility; Skyhounds offer stronger BS, recon and different ranged and deployable packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/42",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/28",
+            "/filters/extras/33",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/26",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/32",
+            "/filters/extras/38",
+            "/filters/extras/49",
+            "/filters/extras/54",
+            "/filters/weapons/75"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/37",
+            "/skills/40",
+            "/skills/53",
+            "/skills/63",
+            "/skills/66",
+            "/skills/71",
+            "/skills/86",
+            "/skills/94",
+            "/skills/95",
+            "/skills/105",
+            "/equips/15",
+            "/weapons/1",
+            "/weapons/15",
+            "/weapons/16",
+            "/weapons/50",
+            "/weapons/62",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/79",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/101",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/132",
+            "/weapons/133"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:28b06f1776696e21576307abb085bebbb231c5893abbddd689c261b97f7d215e|search:2bdccc854a164ae748a12bc92a36a57eedea492a8f5d220bab489ce7a61e1137": {
       "status": "accepted",
       "fingerprint": "92ddc5a5e4467e575ac1fceed3a4bf7711bd8872a206f19c861ec008a6806af4",
