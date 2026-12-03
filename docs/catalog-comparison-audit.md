@@ -6270,6 +6270,18 @@ Report: `local/research/catalog-comparisons/systematic-260-verified.json`.
 1,555/1,699 items reviewed, including 634/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 261 — high-fanout journalist comparison
+
+Reconciled 90 exact Army occurrences across 46 members: 39 standard Warcors,
+46 mercenary Warcors and five Glyph Warcors. Accepted Warcors versus Glyph
+Warcors, preserving the distinct standard and mercenary source identities,
+AVA, point cost and Glyph Warcors' Dodge modifier.
+
+Report: `local/research/catalog-comparisons/systematic-261-final.json`.
+832 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,557/1,699 items reviewed, including 636/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
