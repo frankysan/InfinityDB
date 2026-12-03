@@ -5918,6 +5918,19 @@ Report: `local/research/catalog-comparisons/systematic-233-final.json`.
 1,426/1,699 items reviewed, including 505/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 234 — mercenary forward infantry and hacking options
+
+Reconciled 151 exact Army occurrences across 46 members and four Units.
+Accepted Libertos versus Hunzakuts and Valerya Gromoz versus Druze Hacker
+options. Preserved Dahshat-specific Libertos profiles, Hunzakut availability,
+Valerya's distinct mercenary BTS and cost, and Druze AVA, hacking devices and
+sectorial loadouts. Completed three previously pending high-fan-out Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-234-final.json`.
+744 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,429/1,699 items reviewed, including 508/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
