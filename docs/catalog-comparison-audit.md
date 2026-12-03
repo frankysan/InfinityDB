@@ -5245,6 +5245,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan support
 and specialist cohorts, then other coherent infantry groups.
 
+### Systematic checkpoint 193 — engineers, doctors and concealed command infantry
+
+Reconciled twenty-eight exact Army occurrences and twenty-five distinct
+selectable packages across eight Units. Accepted Dozers versus Najjarun,
+Mekhaniks versus Irmandinhos, Tankhunters versus Vassily and Kazak Doktor
+versus Zhanshi Yisheng. All retrieved profile groups matched the pinned
+normalized index. Armed Turret (Rifle), absent from shared metadata, resolved
+consistently through Army-local weapon filters. All other referenced identities
+and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-193-final.json`.
+611 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,182/1,699 items reviewed, including 261/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining Ariadnan specialist and character cohorts;
+handle widely replicated mercenary records in bounded evidence batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

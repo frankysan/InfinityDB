@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-regular-rifle-engineers",
+      "endpoints": [
+        "search:531d14483615780472ac753b83f62099e3a71a78fd062e547c0582623fc8fdab",
+        "search:65b43917964bf923c595117f501ecb2ef571dce263f6ad4757df87a34d6060ed"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-specialist-engineers",
+      "endpoints": [
+        "search:17f7f97be93f31bc305825f7e4f88884e77138118c4f14e82f6dcb8e49ba0703",
+        "search:479c3406d91ca817354c33b6dc890fbe2ae8f120076649e0057f8d2e8d09cb48"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-concealed-medium-infantry-command",
+      "endpoints": [
+        "search:21d50532017d24ed727f0b12f5306ab36d07e21016c68a1fb4fbef7e9f8115c5",
+        "search:c2d0a57e42fdecb5eb653480638bb782b95ba18cc6c80036b4c1acc0b1633625"
+      ]
+    },
+    {
+      "facet": "unit-basic-rifle-doctors",
+      "endpoints": [
+        "search:3aa78bd2f06924c32bf87740881d67bade26b1721830a5145f1bbc6520c9471f",
+        "search:44a84dc29510f31e773a66ca205fad6f9c8e46ad07d0915f8080a80f9e068617"
+      ]
+    },
+    {
       "facet": "unit-ariadna-line-kazak-grunt-infantry",
       "endpoints": [
         "search:1aa6141d169b5ddec1e5c83d9a5d88e407de61c194d10b7a0786679b6df6c087",
@@ -6345,6 +6373,46 @@
     }
   },
   "itemReviews": {
+    "search:17f7f97be93f31bc305825f7e4f88884e77138118c4f14e82f6dcb8e49ba0703": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8adc4c2e64e802b531e855323d0c80cb3174955050fd73e291194177a9a08834",
+      "reason": "Reconciled Kosmoflot occurrence and three packages, Engineer, Terrain (Zero-G), GizmoKit, Deactivator, turret and mine choices and BS Attack (T2). Accepted comparison with Irmandinhos."
+    },
+    "search:21d50532017d24ed727f0b12f5306ab36d07e21016c68a1fb4fbef7e9f8115c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "61e23c556d8a400d61e9d935ef729ff1b6040dd633a667f4244deb034638e844",
+      "reason": "Reconciled two Army occurrences and four packages, Camouflage, Dogged, Decoy (2), BS Attack (AP), T2 weapons and Chain of Command or Lieutenant/Forward Observer options. Accepted comparison with Tankhunters."
+    },
+    "search:3aa78bd2f06924c32bf87740881d67bade26b1721830a5145f1bbc6520c9471f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a7c60d29312df6376ae19bd773f2ce4dffdc399890bd29b0e93645b9ad1a4b2",
+      "reason": "Reconciled four Army occurrences and single package, Doctor, MediKit, Combi Rifle, attributes and availability. Accepted comparison with Kazak Doktor."
+    },
+    "search:44a84dc29510f31e773a66ca205fad6f9c8e46ad07d0915f8080a80f9e068617": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e06b108ac1d7ec904fcb080b20b8fc73e187baf939441d1f5f2cab28586833d4",
+      "reason": "Reconciled three Army occurrences and single package, Doctor, MediKit, Rifle, attributes, cost and sectorial availability. Accepted comparison with Zhanshi Yisheng."
+    },
+    "search:479c3406d91ca817354c33b6dc890fbe2ae8f120076649e0057f8d2e8d09cb48": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ee4832f80e18e9b757c7553d5c82d9ba50ba5e596954773af74a4b091a06fee4",
+      "reason": "Reconciled four Army occurrences and two packages, Engineer, Deactivator, Booty, Impetuous, No Cover, smoke and Irregular Orders. Accepted comparison with Mekhaniks."
+    },
+    "search:531d14483615780472ac753b83f62099e3a71a78fd062e547c0582623fc8fdab": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "95efc81552cc686d41a7d05d7866ebbd9c1273d53952f73773d9fd978753d02a",
+      "reason": "Reconciled five Army occurrences and three packages, higher WIP, Light Shotgun, Engineer, Deactivator, GizmoKit, deployable support and locally resolved Armed Turret (Rifle). Accepted comparison with Dozers."
+    },
+    "search:65b43917964bf923c595117f501ecb2ef571dce263f6ad4757df87a34d6060ed": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1b8b86ec7d8a8c07343c4ae2a2c23dcb31f673d3ab800c5a0ccaa6009a2b317b",
+      "reason": "Reconciled seven Army occurrences and four packages, Engineer, Courage, Deactivator, GizmoKit, Blitzen, Deployable Cover and locally resolved Armed Turret (Rifle). Accepted comparison with Najjarun."
+    },
+    "search:c2d0a57e42fdecb5eb653480638bb782b95ba18cc6c80036b4c1acc0b1633625": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1488152cf6af875ca6ab75c1c874ae7981206b292ef10b5015aed85ad02c8e53",
+      "reason": "Reconciled two Army occurrences and seven packages, Camouflage, Surprise Attack, anti-armour weapons, mines, deployment and command options. Accepted comparison with Vassily."
+    },
     "search:047046b414ed28dca9540f446c3becc7be83dcc08e59a75cdfa07cd2bc358fb6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e3a2ad8aa150c517db8220517c453fc2cfaaeeda89b3670d95f8583e7853468b",
@@ -12217,6 +12285,435 @@
     }
   },
   "pairReviews": {
+    "search:17f7f97be93f31bc305825f7e4f88884e77138118c4f14e82f6dcb8e49ba0703|search:479c3406d91ca817354c33b6dc890fbe2ae8f120076649e0057f8d2e8d09cb48": {
+      "status": "accepted",
+      "fingerprint": "1d449e04190ca65132a4c1bbab7154600c47d87eaad68ae565df310a119dcb81",
+      "reason": "Reconciled five Army occurrences and five packages. Shared Engineer and Deactivator with D-Charges, contrasting Regular technical support with Irregular Impetuous smoke assault.",
+      "description": "Mekhaniks and Irmandinhos are S2 Engineers with WIP 13, BTS 0, one VITA, MOV 10-10 cm and Deactivator. Mekhaniks are light infantry with CC 15, BS 11, PH 11, ARM 2, Terrain (Zero-G) and GizmoKit. They offer Rifle/D-Charges/Panzerfaust/Armed Turret (Ad. Launcher Rifle)/AP Heavy Pistol (20 points/0 SWC), Boarding Shotgun/D-Charges/Heavy Pistol/PARA Mine with BS Attack (T2) (19/0), or Submachine Gun/D-Charges/E/M Mine/AP Heavy Pistol with Minelayer (17/0); all carry CC Weapon and generate one Regular Order. Irmandinhos are warbands with CC 21, BS 10, PH 14, ARM 1, Booty, Impetuous and No Cover. They offer Chain Rifle (8/0) or Boarding Shotgun (14/0), both with D-Charges, Smoke Grenades, Pistol and AP CC Weapon (PS=6). They generate one Irregular and one Impetuous Order. Mekhaniks emphasize technical utility, stronger armour, mine or turret options and regular order generation; Irmandinhos emphasize inexpensive engineering, smoke, Booty and close-combat mobility. Mekhaniks are AVA 2 in Kosmoflot; Irmandinhos are AVA 4 in Tartary and Kosmoflot, 2 in Ariadna and 1 in StarCo.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/18",
+            "/filters/extras/52",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/18",
+            "/skills/22",
+            "/skills/23",
+            "/skills/63",
+            "/skills/88",
+            "/skills/94",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/78",
+            "/weapons/127",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/152",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:21d50532017d24ed727f0b12f5306ab36d07e21016c68a1fb4fbef7e9f8115c5|search:c2d0a57e42fdecb5eb653480638bb782b95ba18cc6c80036b4c1acc0b1633625": {
+      "status": "accepted",
+      "fingerprint": "ae80b4873ee4db5705c5fd42a40589ea8fc400461ac1d4a6afc29c0d5a1294e9",
+      "reason": "Reconciled four Army occurrences and eleven packages. Shared concealed BS 13 ARM 3 medium infantry and command alternatives, contrasted by weapon roles, Decoy, Dogged and deployment.",
+      "description": "Tankhunters and Vassily Plushenko are S2 medium infantry with BS 13, PH 12, ARM 3, BTS 0, one VITA, MOV 10-10 cm, Surprise Attack (-3), Camouflage, Mimetism (-3), Stealth and Courage. Tankhunters have CC 14 and WIP 13. Their packages are AP HMG (33 points/1.5 SWC), Portable Autocannon (+1SD) (36/1.5), Missile Launcher (28/1.5), AP Submachine Gun/Panzerfaust with Chain of Command and Minelayer (25/0) or Forward Deployment (+20 cm) and Minelayer (24/0.5), and AP Rifle/Adhesive Launcher Rifle with Minelayer (25/0), also available as Lieutenant at the same cost. All carry D-Charges, AP Mine, Pistol and CC Weapon. Vassily has CC 17, WIP 14, Dogged, BS Attack (AP) and Decoy (2). He offers T2 Marksman Rifle/Akrylat-Kanone (39/0) or T2 Sniper Rifle (39/1) with Chain of Command; corresponding Lieutenant/Forward Observer packages cost 35/0 and 35/1. All carry D-Charges, Heavy Pistol and CC Weapon. Both generate one Regular Order; Lieutenant packages add one Lieutenant Order. Tankhunters emphasize broad anti-armour fire support, mines and lower-cost command options; Vassily emphasizes T2 weapons, AP modifier, deception, Dogged and combined command/objective roles. Tankhunters are AVA 2 in Ariadna and 4 in Tartary; Vassily is AVA 1 in both.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/9",
+            "/skills/22",
+            "/skills/24",
+            "/skills/40",
+            "/skills/41",
+            "/skills/46",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/weapons/0",
+            "/weapons/1",
+            "/weapons/7",
+            "/weapons/10",
+            "/weapons/12",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/78",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/138",
+            "/weapons/163",
+            "/weapons/165"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3aa78bd2f06924c32bf87740881d67bade26b1721830a5145f1bbc6520c9471f|search:44a84dc29510f31e773a66ca205fad6f9c8e46ad07d0915f8080a80f9e068617": {
+      "status": "accepted",
+      "fingerprint": "486000a13e488f6ca9dbeb7df4381c53c31db5fd221cc4d7dea6320e1a474677",
+      "reason": "Reconciled seven Army occurrences and two packages. Shared basic Regular Doctor and MediKit light infantry, contrasting small attribute, rifle, cost and availability differences.",
+      "description": "Kazak Doktor and Zhanshi Yisheng are S2 light infantry with BS 11, WIP 13, ARM 1, BTS 0, one VITA, MOV 10-10 cm, Doctor and MediKit. Kazak Doktor has CC 14, PH 11 and Rifle, Pistol and CC Weapon for 12 points/0 SWC. Zhanshi Yisheng has CC 15, PH 10 and Combi Rifle, Pistol and CC Weapon for 14/0. Both generate one Regular Order and offer the same listed medical capabilities. Kazak Doktor emphasizes lower cost, higher PH and higher availability in some sectorials; Zhanshi Yisheng offers a Combi Rifle and slightly higher CC. Kazak Doktor is AVA 1 in Ariadna, 2 in Kosmoflot and 3 in Tartary; Zhanshi Yisheng is AVA 1 in Yu Jing, Invincible Army, White Banner and White Company.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/35"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/1"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/20",
+            "/equips/7",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/130",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:531d14483615780472ac753b83f62099e3a71a78fd062e547c0582623fc8fdab|search:65b43917964bf923c595117f501ecb2ef571dce263f6ad4757df87a34d6060ed": {
+      "status": "accepted",
+      "fingerprint": "e1d984ae52d0ad729e482c6b7a60b99f4671e1f1e5d09e389019846e83ad0ec3",
+      "reason": "Reconciled twelve Army occurrences and seven selectable packages. Shared economical Regular rifle Engineers with Courage, Deactivator, GizmoKit and deployable support choices, contrasted by WIP, PH, weapon options and cost.",
+      "description": "Dozers and Najjarun are S2 light infantry with CC 14, BS 11, ARM 1, BTS 0, one VITA, MOV 10-10 cm, Courage, Engineer, Deactivator and GizmoKit. Dozers have PH 11 and WIP 13; Najjarun have PH 10 and WIP 14. Dozers offer Rifle/D-Charges (13 points/0 SWC), Rifle/Blitzen/D-Charges (14/0), Rifle/D-Charges with Deployable Cover (14/0), or Rifle/D-Charges/Armed Turret (Rifle) (15/0). Najjarun offer Rifle/Light Shotgun/D-Charges (15/0), the same with Deployable Cover (16/0), or with Armed Turret (Rifle) (17/0). All carry Pistol and CC Weapon and generate one Regular Order. Dozers emphasize lower cost, better PH and an optional Blitzen; Najjarun emphasize higher WIP and universal Light Shotgun access. Dozers are AVA 1 in Ariadna, USARiadna, Kosmoflot and Dahshat, and 2 in Caledonia, Merovingia and Tartary. Najjarun are AVA 2 in Haqqislam and 1 in Hassassin Bahram, Qapu Khalqi, Ramah and Dahshat. Armed Turret (Rifle) is resolved from Army-local weapon filters rather than shared metadata.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/weapons/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/40",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/28",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:047046b414ed28dca9540f446c3becc7be83dcc08e59a75cdfa07cd2bc358fb6|search:4ac9d3f2cfa826ecb0dcb5c200ed2c5677769b5b049b6dde96cb36d97cc9195a": {
       "status": "accepted",
       "fingerprint": "011e5007e9a075fa90e80f5cf35e7aa36ff48fd3acfa588131cf9ddadbcfced7",
