@@ -5227,6 +5227,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue six-to-ten-Unit checkpoints with Ariadnan line infantry,
 support and remaining functional cohorts.
 
+### Systematic checkpoint 192 — Ariadnan line infantry, doctors and motorcycles
+
+Reconciled twenty-five exact Army and Reinforcement occurrences and forty-three
+distinct selectable packages across eight Units. Accepted Line Kazaks versus
+Grunts, Volunteers versus Metros, foot versus motorized 112, and Desperadoes
+versus Dynamos. All retrieved profile groups matched the pinned normalized
+index. Commlink was absent from shared metadata and resolved consistently
+from five Army-local skill filters; all other referenced identities and
+modifiers resolved. Preserved Reinforcement pistol and Order differences.
+
+Report: `local/research/catalog-comparisons/systematic-192-final.json`.
+607 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,174/1,699 items reviewed, including 253/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue six-to-ten-Unit checkpoints with remaining Ariadnan support
+and specialist cohorts, then other coherent infantry groups.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

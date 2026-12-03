@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ariadna-line-kazak-grunt-infantry",
+      "endpoints": [
+        "search:1aa6141d169b5ddec1e5c83d9a5d88e407de61c194d10b7a0786679b6df6c087",
+        "search:31da9c7d2681bdc98cb674e66a40c27e372a3721f8b8de8c194d55b37a054fca"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-volunteer-metro-infantry",
+      "endpoints": [
+        "search:128fc6927fe1346246516a2fc7b79b28fb308ca4511f39892afd49783146390f",
+        "search:b98f5df657d37756470a379c8f8b217dd480cc4803dd3f2e9be44509be9c78e9"
+      ]
+    },
+    {
+      "facet": "unit-112-foot-motorized-doctors",
+      "endpoints": [
+        "search:1bc740e4f3723c8c68aa5d7fa83cb6de0b80923db0eec2df3851493eb33f65f9",
+        "search:674a17712d29371e0a7cbd88c434e21ad666ce3fd4e0a38b943ca189cbc12b6f"
+      ]
+    },
+    {
+      "facet": "unit-ariadna-impetuous-motorcycle-infantry",
+      "endpoints": [
+        "search:047046b414ed28dca9540f446c3becc7be83dcc08e59a75cdfa07cd2bc358fb6",
+        "search:4ac9d3f2cfa826ecb0dcb5c200ed2c5677769b5b049b6dde96cb36d97cc9195a"
+      ]
+    },
+    {
       "facet": "unit-ariadna-parachutist-infantry",
       "endpoints": [
         "search:640977a630320984736d1e237b1db69085d105c121e5036346ab431d922dce5d",
@@ -6317,6 +6345,46 @@
     }
   },
   "itemReviews": {
+    "search:047046b414ed28dca9540f446c3becc7be83dcc08e59a75cdfa07cd2bc358fb6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e3a2ad8aa150c517db8220517c453fc2cfaaeeda89b3670d95f8583e7853468b",
+      "reason": "Reconciled two Army occurrences and three packages, Motorcycle, Impetuous, Dogged, Limited Cover, Mimetism, profile Mine Dispenser, smoke, Regular Orders and Paramedic option. Accepted comparison with Desperadoes."
+    },
+    "search:128fc6927fe1346246516a2fc7b79b28fb308ca4511f39892afd49783146390f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b352bf08db6501421e7315a81b6b823ae3d65c81cff6d5698d2015ccec636159",
+      "reason": "Reconciled Merovingian occurrence and nine packages, unrestricted AVA, Terrain (Total), limited-use Camouflage, Infiltration, Panzerfaust, specialist and command packages and locally resolved Commlink. Accepted comparison with Volunteers."
+    },
+    "search:1aa6141d169b5ddec1e5c83d9a5d88e407de61c194d10b7a0786679b6df6c087": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "59102e3cd4aae9f7578003f66cc6ef4f9256fb1ff11659458438d5cc4c4c195c",
+      "reason": "Reconciled USARiadna occurrence and nine packages, ARM 3, Shock Immunity, forward deployment, sniper, specialist and Lieutenant alternatives, and locally resolved Commlink. Accepted comparison with Line Kazaks."
+    },
+    "search:1bc740e4f3723c8c68aa5d7fa83cb6de0b80923db0eec2df3851493eb33f65f9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "883289d415dd066b048607a9645a0710823eee63c0c275c7455c99bd205cad05",
+      "reason": "Reconciled seven Army occurrences and one package, Doctor, Motorcycle, Mimetism, Limited Cover, movement, smoke and local availability. Accepted comparison with foot 112."
+    },
+    "search:31da9c7d2681bdc98cb674e66a40c27e372a3721f8b8de8c194d55b37a054fca": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "138f5bcd177a4335baca36f5b6b8385d2c123c99f1e2b9b34248680c131cffe3",
+      "reason": "Reconciled two Army occurrences and seven packages, unrestricted AVA, WIP, fire support, Forward Observer, Paramedic, Lieutenant and locally resolved Commlink. Accepted comparison with USARiadna Grunts."
+    },
+    "search:4ac9d3f2cfa826ecb0dcb5c200ed2c5677769b5b049b6dde96cb36d97cc9195a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "73e6fdb59119139197aa4a9939d2360572ed1a67aac93612bbff6eb6ac824e58",
+      "reason": "Reconciled three Army occurrences and three packages, Motorcycle, Impetuous, Mimetism, Sixth Sense, No Cover, smoke, close-range weapons and Irregular Orders. Accepted comparison with Dynamos."
+    },
+    "search:674a17712d29371e0a7cbd88c434e21ad666ce3fd4e0a38b943ca189cbc12b6f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c65213390ae976db4677f5089f56e002c1e7e158336c573efbabb702641ff518",
+      "reason": "Reconciled eight Army and Reinforcement occurrences and two distinct packages, Doctor, Courage, MediKit, availability and Reinforcement pistol distinction. Accepted comparison with motorized 112."
+    },
+    "search:b98f5df657d37756470a379c8f8b217dd480cc4803dd3f2e9be44509be9c78e9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8263a17b9f0bc9cafa1a12884224d89e2427b3d1a1656807a76c219024dc7493",
+      "reason": "Reconciled Caledonian occurrence and nine packages, unrestricted AVA, Terrain, limited-use Camouflage, Infiltration, economical weapon and specialist packages and locally resolved Commlink. Accepted comparison with Metros."
+    },
     "search:2460e60d1601bd82f0575fb93808a5463cc34c4b795b1283a5c2999676085f55": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b2d71264123a8c632b5ce4f40e7d6e05996713fcc58ce0140abe892d6e886eef",
@@ -12149,6 +12217,415 @@
     }
   },
   "pairReviews": {
+    "search:047046b414ed28dca9540f446c3becc7be83dcc08e59a75cdfa07cd2bc358fb6|search:4ac9d3f2cfa826ecb0dcb5c200ed2c5677769b5b049b6dde96cb36d97cc9195a": {
+      "status": "accepted",
+      "fingerprint": "011e5007e9a075fa90e80f5cf35e7aa36ff48fd3acfa588131cf9ddadbcfced7",
+      "reason": "Reconciled five Army occurrences and six selectable packages. Shared Impetuous motorcycle and smoke-launcher roles, contrasting low-cost Irregular close assault with Regular Dogged mine and specialist support.",
+      "description": "Desperadoes and Dynamos are S4 motorcycle infantry with WIP 13, ARM 1, BTS 0, one VITA, MOV 20-10 cm, Courage, Dodge (+2.5 cm), Impetuous and Mimetism (-3). Desperadoes are warbands with CC 21, BS 11, PH 13, Sixth Sense and No Cover. They offer Chain Rifle/Heavy Pistol (+1B)/AP CC Weapon (PS=7) (7 points/0 SWC), Chain Rifle/Assault Pistol (+1B)/Shock CC Weapon (PS=7) (7/0), or Boarding Shotgun/Heavy Pistol (+1B)/AP CC Weapon (PS=7) (9/0). All carry Smoke Grenade Launcher and Smoke Grenades. Dynamos are light infantry with CC 15, BS 12, PH 12, Dogged, Limited Cover and profile-level Mine Dispenser (Shock). They offer Submachine Gun/Panzerfaust (14/0), AP Spitfire (25/1), or Boarding Shotgun Paramedic with MediKit (16/0.5); all carry Smoke Grenade Launcher, Boarding Pistol and CC Weapon. Desperadoes emphasize inexpensive smoke and close assault with stronger melee attributes; Dynamos emphasize Regular Orders, Dogged, mine deployment, ranged support and medical utility. Both generate one Impetuous Order; Desperadoes generate one Irregular Order and Dynamos one Regular Order. Desperadoes are AVA 2 in Ariadna and Ikari and 6 in USARiadna; Dynamos are AVA 2 in Ariadna and 5 in Tartary.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/28",
+            "/skills/31",
+            "/skills/40",
+            "/skills/41",
+            "/skills/88",
+            "/skills/94",
+            "/skills/98",
+            "/equips/7",
+            "/equips/8",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/78",
+            "/weapons/101",
+            "/weapons/127",
+            "/weapons/147",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:128fc6927fe1346246516a2fc7b79b28fb308ca4511f39892afd49783146390f|search:b98f5df657d37756470a379c8f8b217dd480cc4803dd3f2e9be44509be9c78e9": {
+      "status": "accepted",
+      "fingerprint": "f395aafb34a1267965360c2efc50a26e5d5d20e92139aa878c68d48a09857e65",
+      "reason": "Reconciled two Army occurrences and eighteen selectable packages. Identical base attributes, economical Regular line infantry and limited-use Camouflage/Infiltration options, distinguished by Terrain and weapon packages.",
+      "description": "Caledonian Volunteers and Metros are S2 light infantry with identical CC 13, BS 11, PH 11, WIP 12, ARM 1, BTS 0, one VITA and MOV 10-10 cm. Volunteers have Terrain (Jungle and Mountain); Metros have Terrain (Total). Both offer Rifle/Chain-colt (8 points/0 SWC), HMG (18/1), Rifle/Chain-colt Paramedic with MediKit (10/0), Rifle/Chain-colt Lieutenant (8/0), Rifle/Chain-colt Specialist Operative with Commlink (+1) (10/0), and Rifle/Chain Rifle/D-Charges with Surprise Attack (-3), Camouflage (1 Use) and Infiltration (12/0). Volunteers additionally offer Chain Rifle/Light Shotgun (6/0), Light Shotgun/Grenade Launcher (8/0.5), or Light Shotgun/Chain-colt/Grenade Launcher with the same concealment and deployment skills (12/0.5). Metros instead offer Rifle/Chain-colt/Grenade Launcher (10/0.5), or Rifle/Chain-colt/Panzerfaust (13/0) or Rifle/Chain-colt/Grenade Launcher (14/0.5) with those concealment and deployment skills. All carry Pistol and CC Weapon and generate one Regular Order; Lieutenant packages add one Lieutenant Order. Volunteers emphasize cheaper close-range and grenade launcher packages; Metros emphasize broader Terrain and rifle-based infiltration including Panzerfaust. Both have unrestricted AVA (source 255) in their respective Caledonian and Merovingian armies. Commlink is resolved from Army-local skill filters.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/16",
+            "/filters/extras/30",
+            "/filters/extras/31",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/17",
+            "/filters/extras/51",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/16",
+            "/skills/23",
+            "/skills/28",
+            "/skills/46",
+            "/skills/61",
+            "/skills/62",
+            "/equips/7",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/38",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/74",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:1aa6141d169b5ddec1e5c83d9a5d88e407de61c194d10b7a0786679b6df6c087|search:31da9c7d2681bdc98cb674e66a40c27e372a3721f8b8de8c194d55b37a054fca": {
+      "status": "accepted",
+      "fingerprint": "dec5291f003fe0870de8734505060f58747ed76296e8ce1e7830a363dfe3e881",
+      "reason": "Reconciled three Army occurrences and sixteen selectable packages. Shared economical unlimited-AVA line infantry with Regular Orders and medical, objective, command and Commlink options, contrasting WIP, protection and fire support.",
+      "description": "Line Kazaks and USARiadna Grunts are S2 infantry with CC 14, BS 11, PH 11, BTS 0, one VITA and MOV 10-10 cm. Line Kazaks are light infantry with WIP 13 and ARM 1, without profile skills. They offer Rifle (9 points/0 SWC), HMG (20/1), Missile Launcher (17/1.5), Rifle/Flash Pulse Forward Observer (10/0), Rifle Paramedic with MediKit (11/0), Rifle Lieutenant (9/0), or Rifle Specialist Operative with Commlink (+2) (11/0). Grunts are medium infantry with WIP 12, ARM 3 and Immunity (Shock). They offer Rifle or Heavy Flamethrower/Light Shotgun (both 10/0), HMG (21/1), AP Sniper Rifle with BS Attack (Shock) (18/0), Heavy Flamethrower/Light Shotgun with Forward Deployment (+20 cm) (12/0.5), Rifle/Flash Pulse Forward Observer (11/0), Rifle Paramedic with MediKit (12/0), Rifle Lieutenant (10/0), or Rifle Specialist Operative with Commlink (+2) (12/0). All carry Pistol and CC Weapon and generate one Regular Order; Lieutenants add one Lieutenant Order. Line Kazaks emphasize lower cost, higher WIP and missile support; Grunts emphasize armour, Shock Immunity, forward-deployed close-range and AP sniper options. Both have unrestricted AVA (source 255): Line Kazaks in Ariadna and Tartary, Grunts in USARiadna. Commlink identity is resolved from the Army-local skill filters because it is absent from shared metadata.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/7",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/7",
+            "/filters/skills/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/42",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/46",
+            "/skills/57",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/equips/7",
+            "/weapons/13",
+            "/weapons/36",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/130",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:1bc740e4f3723c8c68aa5d7fa83cb6de0b80923db0eec2df3851493eb33f65f9|search:674a17712d29371e0a7cbd88c434e21ad666ce3fd4e0a38b943ca189cbc12b6f": {
+      "status": "accepted",
+      "fingerprint": "8c1d071edc4a4edfc439bd88d256a5531b67296b7003579bc698ccea1c90f074",
+      "reason": "Reconciled fifteen Army and Reinforcement occurrences and three distinct selectable packages. Same core Doctor profile, contrasted by motorcycle mobility, cover, Mimetism, smoke, availability and cost.",
+      "description": "Foot and motorized 112 Emergency Service are light infantry with identical CC 16, BS 11, PH 12, WIP 13, ARM 0, BTS 0, one VITA, Doctor, Courage and MediKit. The foot version is S2 with MOV 10-10 cm and costs 11 points/0 SWC, carrying Light Shotgun, Boarding Pistol and CC Weapon; L'Equipe Argent instead lists Pistol. The motorized version is S4 with MOV 20-10 cm, Motorcycle, Mimetism (-3) and Limited Cover, and costs 19/0 with Light Shotgun, Smoke Grenade Launcher, Smoke Grenades, Boarding Pistol and CC Weapon. Both generate one Regular Order. The foot version emphasizes economical medical support and smaller silhouette; the motorized version emphasizes rapid access and smoke-supported movement, with an eight-point premium and Limited Cover. Both are AVA 3 in Merovingia and AVA 2 in Caledonia, USARiadna and Tartary. The foot version is AVA 2 in Ariadna, Kosmoflot, Dahshat and L'Equipe Argent; the motorized version is AVA 1 in Ariadna, Kosmoflot and Dahshat and absent from the Reinforcement list.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/2"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/1"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "399-l-equipe-argent.json",
+          "jsonPointers": [
+            "/units/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/20",
+            "/skills/40",
+            "/skills/98",
+            "/equips/7",
+            "/equips/8",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/151",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:2460e60d1601bd82f0575fb93808a5463cc34c4b795b1283a5c2999676085f55|search:934d2eb7ea180fb3b8685c202f468f41a180e3ced9289dbdc30b70b9d36ef0e9": {
       "status": "accepted",
       "fingerprint": "cfe2fc7093eb6951f70e4bfe525e14ee52dfaa44980b5bf2539cbfa157e5a49d",
