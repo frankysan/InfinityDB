@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-chaksa-infantry-support",
+      "endpoints": [
+        "search:25acdf036ab111a81697dfaf9199b9ee184fe2bd463fb8446b2c8dd57fde3ccd",
+        "search:ed6d01e432a813be42992ddf9caef3be37c2bc1e75deeb9b09e8592f0038f9a2"
+      ]
+    },
+    {
+      "facet": "unit-heavy-infantry-fire-support",
+      "endpoints": [
+        "search:238874e563801c7b9b145d88e5fadb74f84c72fd2553bdee5f2792b928308c11",
+        "search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56"
+      ]
+    },
+    {
+      "facet": "unit-yujing-specialist-fireteam-support",
+      "endpoints": [
+        "search:260175b8d055e69fe16d100885bf52e7b490981e0496704ec7856ad6b50acb68",
+        "search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93"
+      ]
+    },
+    {
+      "facet": "unit-concealed-forward-deployment",
+      "endpoints": [
+        "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32",
+        "search:f3f2588150aca9c8ca579e49472edb289b044750035562e2c72ffba684921734"
+      ]
+    },
+    {
       "facet": "unit-forward-irregular-regular-specialists",
       "endpoints": [
         "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9",
@@ -7234,6 +7262,36 @@
     }
   },
   "itemReviews": {
+    "search:238874e563801c7b9b145d88e5fadb74f84c72fd2553bdee5f2792b928308c11": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13358d7de700126802730a061d55c8fdd3196fc8c466ede14fd1c80c9bd7409e",
+      "reason": "Reconciled Shasvastii occurrence; high BTS, Nanoscreen, Albedo and heavy fire support. Accepted comparison with Azra'il."
+    },
+    "search:25acdf036ab111a81697dfaf9199b9ee184fe2bd463fb8446b2c8dd57fde3ccd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3fab94221df15366a536d4109e1474f295a97a176e8865b37056f91780509240",
+      "reason": "Reconciled two Army occurrences; Sensor, Baggage, guided fire support and reinforcement differences. Accepted comparison with Chaksa Longarms."
+    },
+    "search:260175b8d055e69fe16d100885bf52e7b490981e0496704ec7856ad6b50acb68": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9e6f4172158137ffb24b6290efbe0786c996dcaf77041cc0b19d73efad02f3ce",
+      "reason": "Reconciled two Army occurrences; Holomask, Holoprojector, Jammer and specialist options. Accepted comparison with Zhànying."
+    },
+    "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "be9ba5915f821c252659824217cd1de66dd046b3672e12e15165a98e7557615d",
+      "reason": "Reconciled two Army occurrences and both forms; Hatching, forward deployment, concealment and specialist options. Accepted comparison with Razor."
+    },
+    "search:ed6d01e432a813be42992ddf9caef3be37c2bc1e75deeb9b09e8592f0038f9a2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ddb7a12c9dede28b91b5081dc85463f40007f4b0e1b25ca27766344ab97f5257",
+      "reason": "Reconciled three Army occurrences; fire support, Immunity (BTS), Vulnerability (Viral) and reinforcement differences. Accepted comparison with Chaksa Auxiliars."
+    },
+    "search:f3f2588150aca9c8ca579e49472edb289b044750035562e2c72ffba684921734": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a6bf556b098591a78dadb8449404e26d4bd3309ed2deab56893cb7dd857269e6",
+      "reason": "Reconciled O-12 occurrence; Hidden Deployment, Infiltration, mines and specialist options. Accepted comparison with Seed-Soldiers."
+    },
     "search:161b1377f0d468e13a5d2b7ef34afad878ff7dc87cd9587e81d5f97b8342c788": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "dfe9f2d571d73dcbd77b4e2ae05749e640fa36c0f26d9aca76ec6a63ecdcb8f4",
@@ -7761,8 +7819,8 @@
     },
     "search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "35463be5b25e8df6707943d9515585c62504c50d02a52a099031ca6f28bb7b29",
-      "reason": "Reconciled two Army occurrences; Sixth Sense, Immunity (BTS), heavy fire support, Zero Pain Hacker, Sensor and Minelayer packages. Accepted comparison with Celestial Guard."
+      "fingerprint": "8d92718f12e3a67aa2844a88c0843d8ec99ca384eff12a540bb63c0ba9a40d4c",
+      "reason": "Reconciled two Army occurrences; Sixth Sense, Immunity (BTS), heavy fire support, Zero Pain Hacker, Sensor and Minelayer packages. Accepted comparisons with Celestial Guard and Tian Gǒu."
     },
     "search:8bef6822f318b03f747349e66ba15e867f709e697c45af55f5a6d68538448622": {
       "status": "reviewed-with-comparisons",
@@ -8971,8 +9029,8 @@
     },
     "search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "422dc6d0a6884341ed72b52d61ebc7cfed69745755e4567145400a00c5af1910",
-      "reason": "Reconciled all three exact variants and occurrences, standard AP HMG and Feuerbach packages, distinct Reinforcement AP Spitfire and Heavy Shotgun selections, damage and Burst modifiers, Orders and AVA. Accepted comparison with Yān Huǒ."
+      "fingerprint": "3d5545e5ec6fae998b66da116daef93efed1e1afdc7fe714ea9fbf3abf788cf5",
+      "reason": "Reconciled all three exact variants and occurrences, standard AP HMG and Feuerbach packages, distinct Reinforcement AP Spitfire and Heavy Shotgun selections, damage and Burst modifiers, Orders and AVA. Accepted comparisons with Yān Huǒ and Gwailos."
     },
     "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b": {
       "status": "reviewed-with-comparisons",
@@ -14296,6 +14354,375 @@
     }
   },
   "pairReviews": {
+    "search:25acdf036ab111a81697dfaf9199b9ee184fe2bd463fb8446b2c8dd57fde3ccd|search:ed6d01e432a813be42992ddf9caef3be37c2bc1e75deeb9b09e8592f0038f9a2": {
+      "status": "accepted",
+      "fingerprint": "591532bcd06767f3b1a94cdb3013491ed7f265b22e99985ad8e930ec1dc6bfff",
+      "reason": "Reconciled five Army occurrences; related Chaksa support infantry with distinct defensive and offensive packages.",
+      "description": "Chaksa Auxiliars and Longarms share MOV 10-10 cm, PH 12, one VITA and S2. Auxiliars have BS 11, CC 19, WIP 13, ARM/BTS 0 and Courage. Their 10–24-point Tohaa packages offer Sensor and Baggage with Heavy Flamethrower (PS=5), Guided Heavy Rocket Launcher and Light Shotgun, or Neurocinetics HMG with 360-degree Visor. Reinforcement Auxiliars omit the HMG and gain CC Attack (+1 Dam). Longarms have BS 12, CC 17, WIP 12, ARM 3, BTS 3, BS Attack (SR-1), Immunity (BTS), Sixth Sense, Religious Troop, Terrain (Total) and Vulnerability (Viral). Their 21–29-point packages carry Pulzar alongside Combi Rifle, Portable Autocannon, Missile Launcher or Mk12/AP Mine. Reinforcements have BTS 0, omit Vulnerability (Viral), cost one point less, and add BS Attack (AP) to the Mk12 package. Auxiliars emphasize economical sensor, baggage and defensive support; Longarms provide more resilient and flexible direct fire support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/24",
+            "/units/26",
+            "/filters/extras/7",
+            "/filters/extras/25",
+            "/filters/extras/30",
+            "/filters/extras/42",
+            "/filters/extras/44",
+            "/filters/extras/49",
+            "/filters/extras/52",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/5",
+            "/units/1",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/5",
+            "/filters/extras/22",
+            "/filters/extras/40",
+            "/filters/extras/44",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/29",
+            "/skills/31",
+            "/skills/39",
+            "/skills/40",
+            "/skills/45",
+            "/skills/58",
+            "/skills/63",
+            "/skills/70",
+            "/skills/74",
+            "/equips/2",
+            "/equips/11",
+            "/weapons/10",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/59",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/130",
+            "/weapons/138",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:238874e563801c7b9b145d88e5fadb74f84c72fd2553bdee5f2792b928308c11|search:b95abb71e7b548458ad78a4493405d9b56abd21f9c9e7f1d08810f23b4a1bb56": {
+      "status": "accepted",
+      "fingerprint": "2c504ac1bec10b28db73e4a0ef329174c67599cd5255eeff7fe47ef1790b12b1",
+      "reason": "Reconciled four Army occurrences; heavy infantry fire support with different defensive characteristics and attack modifiers.",
+      "description": "Gwailos and Azra'il share BS 13, MOV 10-10 cm and two VITA. Gwailos have CC 14, WIP 13, PH 12, ARM 3, BTS 9, S2, Shasvastii, Stealth, Combat Instinct, No Cover, Nanoscreen and Albedo (-6). Their 39–44-point HMG or MSV2 Heavy Rocket Launcher options include E/M Carbine (+1B), Breaker Pistol and Lieutenant alternatives. Azra'il have CC 15, WIP 14, PH 11, ARM 5, BTS 3, S5 and BS Attack (SR-1, Continuous Damage). Their 37–41-point standard AP HMG or Feuerbach options carry Chain Rifle and AP Heavy Pistol, with BS Attack (+1B) on the Feuerbach. Reinforcements substitute AP Spitfire or Heavy Shotgun, the latter with BS Attack (+1B). Gwailos emphasize high BTS, visor interaction and command options; Azra'il emphasize armour and attack modifiers.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/1",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/6",
+            "/filters/extras/27",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/46",
+            "/skills/59",
+            "/skills/63",
+            "/skills/72",
+            "/skills/92",
+            "/skills/94",
+            "/equips/9",
+            "/equips/13",
+            "/equips/20",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/14",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/56",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/82"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:260175b8d055e69fe16d100885bf52e7b490981e0496704ec7856ad6b50acb68|search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93": {
+      "status": "accepted",
+      "fingerprint": "d6c999b7f3d94470fa7a9666b81efdb1ac68707a07f1c4bd75adffed34d78363",
+      "reason": "Reconciled four Army occurrences; support infantry with distinct deception, hacking and specialist options.",
+      "description": "Tian Gǒu and Zhànying share BS 12, PH 10, MOV 10-10 cm, one VITA and S2. Tian Gǒu have CC 16, WIP 14, ARM 2, BTS 3, Warhorse, Terrain (Zero-G) and 360-degree Visor. Their 20–27-point zero-SWC options offer Holomask, Jammer, Combi Rifle or Boarding Shotgun, Thunderbolt/E/M Carbine with BS Attack (+1B), or Killer Hacking Device; non-FTO options add Holoprojector and Surprise Attack (-3), including a Minelayer with Madtraps. Zhànying have CC 18, WIP 13, ARM 1, BTS 6, Dodge (+2.5), Immunity (BTS) and Sixth Sense. Their 20–26-point options include HMG, Missile Launcher, Breaker Combi Rifle, Hacking Device (UPGRADE: Zero Pain) with Pitcher, Forward Observer, or Sensor/Triangulated Fire/Minelayer with Madtraps and a Lieutenant alternative. Tian Gǒu emphasize deception and close-range disruption; Zhànying offer stronger BTS and wider fire support and detection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/27",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/26",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/29",
+            "/skills/31",
+            "/skills/46",
+            "/skills/58",
+            "/skills/62",
+            "/skills/63",
+            "/skills/76",
+            "/skills/97",
+            "/skills/113",
+            "/equips/0",
+            "/equips/3",
+            "/equips/6",
+            "/equips/11",
+            "/equips/17",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/32",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/86",
+            "/weapons/98",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/131",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32|search:f3f2588150aca9c8ca579e49472edb289b044750035562e2c72ffba684921734": {
+      "status": "accepted",
+      "fingerprint": "e9f59e4402d8781fc265a6a522fdae93bdc72504e515ff474235097b0f278231",
+      "reason": "Reconciled three Army occurrences; forward-positioned concealed infantry with distinct initial and active profiles.",
+      "description": "Seed-Soldiers and Razor are forward-positioned infantry with Surprise Attack (-3), WIP 13 on their active profiles, BTS 3 and one VITA. Seed-Soldiers begin in an S0 profile with ARM 2, Camouflage (1 Use), Forward Deployment (+20), Mimetism (-3) and Transmutation (Hatching). Their S2 profile has BS 11, CC 16, PH 11, ARM 0 and MOV 10-10 cm; both forms have Shasvastii. Their 15–18-point zero-SWC packages include Boarding Shotgun or Combi Rifle, Panzerfaust, Chest Mine, and Forward Observer or Paramedic options. Razor has BS 12, CC 14, PH 12, ARM 1, S2, MOV 10-10 cm, Camouflage, Hidden Deployment, Mimetism (-6), Infiltration, Stealth and Terrain (Total). Its 29–34-point options include Boarding Shotgun (+1B), Shock Mine, a Hacker with Hacking Device (UPGRADE: Trinity), Minelayer with Monofilament Mine or Forward Observer. Seed-Soldiers emphasize inexpensive hatching-based deployment; Razor offers more extensive concealment and specialist flexibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/53",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/72",
+            "/skills/73",
+            "/skills/78",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/39",
+            "/weapons/40",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/106",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/150"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:012dbff8f5060cb6c8ba1e92f6c010fdb1550a1237c8e345a794a33422f6d5a9|search:206a8bc461ab4d0ca3f231eae63a14fbaf0717ea2c9ad66e6b3b526b320aa5f9": {
       "status": "accepted",
       "fingerprint": "abc1e98efcb80a9e43d4ccb5b4660aa6a74bb23a626ea7cd6c6461890f33f23f",

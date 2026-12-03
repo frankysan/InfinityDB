@@ -5862,6 +5862,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 230 — infantry support and concealed deployment
+
+Reconciled 16 exact Army occurrences across eight Units and 13 members.
+Accepted Chaksa Auxiliars versus Longarms, Gwailos versus Azra'il, Tian Gǒu
+versus Zhànying and Seed-Soldiers versus Razor. Preserved reinforcement
+differences, defensive modifiers, deception and distinct deployment
+mechanisms. Updated two previously reviewed endpoints.
+
+Report: `local/research/catalog-comparisons/systematic-230-final.json`.
+738 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,418/1,699 items reviewed, including 497/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
