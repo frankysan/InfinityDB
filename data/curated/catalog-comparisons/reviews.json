@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-airborne-assault-specialists",
+      "endpoints": [
+        "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358",
+        "search:f1d56da6235cd465c3acbdf9c9b2da5a0501890a6ba1c0c95a8df8dd7268bb92"
+      ]
+    },
+    {
+      "facet": "unit-impersonating-assassins",
+      "endpoints": [
+        "search:6826b9006e36ae1a3be00a82d9c971e908c459c82affcca1b51d99686cfc956a",
+        "search:bbdf999e5a04c152dbcd86815e56c33d388237bf6ebb2f2d5003968f40abcc24"
+      ]
+    },
+    {
+      "facet": "unit-assault-versus-support-engineers",
+      "endpoints": [
+        "search:2766c422812204635d4161718feab1fde4331a1d20f8d910931d9b73d71863c5",
+        "search:a18319361fcef60732cc07407cc6eb0d7df018a21c9244ffbe16eb5313ab6217"
+      ]
+    },
+    {
+      "facet": "unit-close-assault-order-economy",
+      "endpoints": [
+        "search:3a099352049bc4ad1f35043da109905e4376b8e0df53583f0c12637d788d9242",
+        "search:459040452b57ffe95d26922f28cb19cfc5e7f3b9b4a74fb04d35c650b14cb0a1"
+      ]
+    },
+    {
       "facet": "unit-concealed-infiltrating-skirmishers",
       "endpoints": [
         "search:87443d27f92c05c481e3a7b738b8cfd214bcce4773836f924f243a9235092606",
@@ -6632,6 +6660,46 @@
     }
   },
   "itemReviews": {
+    "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6a1bad72ec396aeeeca75fa4957958e6a398851232339f5621047d886133ffa6",
+      "reason": "Reconciled O-12 occurrence; Combat Jump, Parachutist, Super-Jump (Jet Propulsion), airborne specialists and attached Yudbot-B with disabled standalone selection and no listed Orders. Accepted comparison with Nahab."
+    },
+    "search:2766c422812204635d4161718feab1fde4331a1d20f8d910931d9b73d71863c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d3bf65cbb6bbed5f3f228bddacd2a60137591e9fade6367ed796ebab2d8920c2",
+      "reason": "Reconciled three Army occurrences; inexpensive Engineer with Deactivator, GizmoKit, cover and turret alternatives, separate Doctor. Accepted comparison with Kosuil."
+    },
+    "search:3a099352049bc4ad1f35043da109905e4376b8e0df53583f0c12637d788d9242": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e599711dccc2f8259fb14248f9c99d7a1f9a77bdd4c5bb3f5eafc3e8ef96fd66",
+      "reason": "Reconciled two Army occurrences; Irregular and Impetuous Orders, smoke, Berserk, Immunity (BTS), No Cover and close assault packages. Accepted comparison with Korsan."
+    },
+    "search:459040452b57ffe95d26922f28cb19cfc5e7f3b9b4a74fb04d35c650b14cb0a1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b2119f48a07896695918e98b945567e042f0191755e39c8d9ac811716915b704",
+      "reason": "Reconciled three Army and Reinforcement occurrences; Regular Orders, Climbing Plus, assault and deployment packages, source-specific weapons and duplicate Shock CC Weapon entries. Accepted comparison with Extreme Zellenkrieger."
+    },
+    "search:6826b9006e36ae1a3be00a82d9c971e908c459c82affcca1b51d99686cfc956a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "759759ad3e27e1f0cc5bbac798c5cd5f2a38eeb4dc783a3d39bf4108b63c37f0",
+      "reason": "Reconciled two Army occurrences; Impersonation, Monofilament CC Weapon, Regeneration and Shasvastii-only Minelayer option. Accepted comparison with Hassassin Fiday."
+    },
+    "search:a18319361fcef60732cc07407cc6eb0d7df018a21c9244ffbe16eb5313ab6217": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2abf0cbdf0d668e36fb54833201d2f27e94ec140f21292e1d3b4dbe710566b97",
+      "reason": "Reconciled two Army and Reinforcement occurrences; active and inactive Symbiont Armor profiles, Engineer alternatives and standard-only Minelayer on the non-Engineer option. Accepted comparison with LAMBDA."
+    },
+    "search:bbdf999e5a04c152dbcd86815e56c33d388237bf6ebb2f2d5003968f40abcc24": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e53bf9d6c670f5032fa4a0b421b9925113e69fb47908d841166f80a9a053a4c5",
+      "reason": "Reconciled two Army occurrences; Impersonation, Martial Arts L3, Smoke Grenades, DA CC Weapon (PS=6) and zero-SWC loadouts. Accepted comparison with Speculo Killers."
+    },
+    "search:f1d56da6235cd465c3acbdf9c9b2da5a0501890a6ba1c0c95a8df8dd7268bb92": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1f36f40a3fc0cf568fd22402145216f77c7c9c44d12290ffa60a27b7a1d54d20",
+      "reason": "Reconciled Ramah occurrence; separate Infiltration and Parachutist loadouts, NWI, Decoy, assault and specialist capabilities. Accepted comparison with Delta."
+    },
     "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e9032807fa1563230f9a54ea63386ff23e3d27745e38497db1ea35c8303cb8a8",
@@ -12914,6 +12982,406 @@
     }
   },
   "pairReviews": {
+    "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358|search:f1d56da6235cd465c3acbdf9c9b2da5a0501890a6ba1c0c95a8df8dd7268bb92": {
+      "status": "accepted",
+      "fingerprint": "ba9aa764ea02590124ad2daf26a1b33733795fdaa7919291f40f82b57210edc7",
+      "reason": "Reconciled two Army occurrences; airborne specialists with contrasting entry, support and close assault capabilities.",
+      "description": "Delta and Nahab share BS 12, one VITA on their primary profiles, S2, Terrain (Total), Regular Orders and Parachutist access. Delta (19–27 points) has ARM 3, WIP 13, Combat Jump, Parachutist and Super-Jump (Jet Propulsion) across its primary profile, with Spitfire, Boarding Shotgun/Panzerfaust, Hacker, Killer Hacker, Forward Observer and Doctor choices. Its 27-point Doctor includes a Yudbot-B Servant whose separate option is disabled for standalone selection and lists no Orders. Nahab (31–39 points) instead has ARM 1, BTS 3, WIP 14, MOV 15-5 cm, CC 23, Martial Arts L3, Berserk, Dodge (+5), No Wound Incapacitation, Immunity (ARM and Critical), Decoy (2), Bangbomb (+4), BS Attack (-3), Frenzy and Surprise Attack (-3). Its Red Fury, Specialist Operative and Killer Hacker loadouts each have separate Infiltration and Parachutist choices, with Viral CC Weapon (PS=6) and Zapper throughout. Delta offers more economical airborne technical and medical support; Nahab emphasizes advanced-deployment assault and close combat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/34",
+            "/filters/extras/45",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/17",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/26",
+            "/filters/extras/42",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/16",
+            "/skills/20",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/77",
+            "/skills/82",
+            "/skills/93",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/94",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/172",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:6826b9006e36ae1a3be00a82d9c971e908c459c82affcca1b51d99686cfc956a|search:bbdf999e5a04c152dbcd86815e56c33d388237bf6ebb2f2d5003968f40abcc24": {
+      "status": "accepted",
+      "fingerprint": "4c3691a1a9aed757a0a080646dc4c31dc4d66b6b61fbacd675fea6b09e82afc2",
+      "reason": "Reconciled four Army occurrences; shared Impersonation-based assassin role with distinct close-combat weapons and resilience.",
+      "description": "Speculo Killers and Hassassin Fidays share Impersonation, Martial Arts L3, Surprise Attack (-3), Dodge (+2.5), Stealth, Terrain (Total), Smoke Grenades, PH 12, ARM 1, BTS 0, one VITA, S2, MOV 10-10 cm and Regular Orders. Fidays have CC 23, BS 11, WIP 15 and Religious Troop; their 23–26-point, zero-SWC loadouts use DA CC Weapon (PS=6), Pistol, Boarding Shotgun or Rifle/Light Shotgun, with a Shock Mine option. Speculo Killers have CC 22, BS 12, WIP 14, Shasvastii, Courage and Regeneration, and carry Monofilament CC Weapon, Silenced Pistol and Nanopulser alongside Combi Rifle or Boarding Shotgun (26–29 points/1 SWC). Shasvastii also lists a 31-point/1.5 SWC Minelayer with Shock Mine, absent from the Combined Army list. Fidays are less expensive with higher WIP and CC, while Speculo Killers offer different assassination and recovery capabilities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/40",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/48",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/27",
+            "/skills/39",
+            "/skills/40",
+            "/skills/59",
+            "/skills/62",
+            "/skills/72",
+            "/skills/81",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/97",
+            "/weapons/105",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:2766c422812204635d4161718feab1fde4331a1d20f8d910931d9b73d71863c5|search:a18319361fcef60732cc07407cc6eb0d7df018a21c9244ffbe16eb5313ab6217": {
+      "status": "accepted",
+      "fingerprint": "6cc583fb8246d8bbd84b19fb9d1e19dd1754e1ff2f762b565b3dbcbb916aec34",
+      "reason": "Reconciled five Army and Reinforcement occurrences; Engineer support versus an armoured assault pioneer.",
+      "description": "LAMBDA and Kosuil Assault Pioneers offer WIP 14, Regular Engineer loadouts with Deactivator, GizmoKit and D-Charges, CC 14, MOV 10-10 cm and S2. LAMBDA has BS 11, ARM 1, BTS 3 and one VITA; its 16–19-point Combi Rifle Engineers offer basic, Deployable Cover and Armed Turret (+1B, Ad. Launcher Rifle) choices, plus a separate 16-point Doctor with MediKit. Kosuil has BS 12, ARM 2, BTS 3, two listed VITA, Terrain (Total), Combat Instinct, Transmutation (1) and a profile-wide Deactivator. Its inactive Symbiont Armor profile retains two listed VITA and Deactivator but has ARM 0, BTS 0, PH 10 instead of 11 and no Transmutation entry. Kosuil Engineers use K1 Combi Rifle/AP Mine (25 points) or Boarding Shotgun/Panzerfaust (20); the 22-point K1 Combi Rifle/Shock Mine option is not an Engineer, and only standard Tohaa lists Minelayer on it, not Deras Kaar Reinforcements. Kosuil combines assault weaponry and engineering, while LAMBDA provides lower-cost technical support with separate medical and utility alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/15",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/6",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/7",
+            "/filters/extras/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/8",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/6",
+            "/filters/extras/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/20",
+            "/skills/22",
+            "/skills/23",
+            "/skills/78",
+            "/skills/92",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/10",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/87",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/149"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3a099352049bc4ad1f35043da109905e4376b8e0df53583f0c12637d788d9242|search:459040452b57ffe95d26922f28cb19cfc5e7f3b9b4a74fb04d35c650b14cb0a1": {
+      "status": "accepted",
+      "fingerprint": "f10184c2e7d40228155995a2457e959e8eb945587784c3a34604f720e43edb54",
+      "reason": "Reconciled five Army and Reinforcement occurrences; inexpensive close-assault troops with contrasting Order economy, movement and weapons.",
+      "description": "Extreme Zellenkrieger and Korsan share ARM 1, BTS 3, CC Attack (-3), Courage, Dodge (+5), Natural Born Warrior and Heavy Pistol/close-combat weapon packages. Extreme Zellenkrieger costs 11 points, has CC 23, PH 15, BS 10, S5, one STR, MOV 10-10 cm, Berserk, Immunity (BTS), No Cover, MetaChemistry (ReRoll) and Impetuous, with listed Irregular and Impetuous Orders. Its Light Shotgun or Pulzar choices both have Smoke Grenades and DA CC Weapon (PS=5); the Pulzar option has Heavy Pistol (+1B). Korsan has CC 21, PH 13, BS 11, S2, one VITA, MOV 15-5 cm, Climbing Plus, Terrain (Zero-G), BS Attack (-3) and Regular Orders. Standard 14–21-point options include FTO Chain Rifle, Submachine Gun, Grenades, Drop Bears and Contender packages, plus Forward Deployment (20) or Parachutist (Dep. Zone) options. Melek Reinforcements instead list three Regular choices at 14–18 points, including Chain Rifle (+2B), Boarding Shotgun and Submachine Gun/Drop Bears, with Shock CC Weapon (PS=7). Standard FTO option 4 lists two Shock CC Weapon entries with distinct PS modifiers; preserve this source listing without inferring an extra attack. Korsan offers Regular, mobile assault flexibility, whereas Extreme Zellenkrieger is cheaper, smoke-equipped and more specialized in aggressive melee.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/26",
+            "/filters/extras/42",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/11",
+            "/filters/extras/21",
+            "/filters/extras/33",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/30",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/29",
+            "/filters/extras/46",
+            "/filters/extras/47",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/10",
+            "/skills/13",
+            "/skills/14",
+            "/skills/21",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/57",
+            "/skills/58",
+            "/skills/63",
+            "/skills/74",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/42",
+            "/weapons/47",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/75",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/142",
+            "/weapons/147",
+            "/weapons/152",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:87443d27f92c05c481e3a7b738b8cfd214bcce4773836f924f243a9235092606|search:f290865943e1b7c8c5ef35a0623e402a44bec2a4ecf676b866b4b5ff229df9bd": {
       "status": "accepted",
       "fingerprint": "60a568ba05a1738a803a3fd8a245d672038bca0223ee901fb639fb08171bc4ac",

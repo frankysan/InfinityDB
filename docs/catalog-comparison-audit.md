@@ -5447,6 +5447,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 204 — airborne specialists, impersonators, engineers and assault
+
+Reconciled sixteen exact Army and Reinforcement occurrences across eight
+Units. Accepted Delta versus Nahab, Speculo Killers versus Hassassin Fiday,
+LAMBDA versus Kosuil, and Extreme Zellenkrieger versus Korsan. Preserved
+the attached Yudbot-B, distinct Impersonation weapon and recovery packages,
+active/inactive Symbiont Armor and Reinforcement Minelayer distinctions,
+and source-specific Order and close-assault choices. All referenced shared
+identities and source-local modifiers resolved against the pinned source.
+
+Report: `local/research/catalog-comparisons/systematic-204-final.json`.
+652 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,264/1,699 items reviewed, including 343/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
