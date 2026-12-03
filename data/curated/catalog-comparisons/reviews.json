@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-terrain-specialized-line-infantry",
+      "endpoints": [
+        "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c",
+        "search:d5b2d603f71774cb866b33f55531b1e30a68a21ee5db3fe0e3c5da6eeb094c41"
+      ]
+    },
+    {
+      "facet": "unit-airborne-medium-infantry",
+      "endpoints": [
+        "search:a632227c754db42bf36cd08b591535c02846b1ca2e03f1ed1ee372273c1cb92d",
+        "search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f"
+      ]
+    },
+    {
+      "facet": "unit-dogged-smoke-and-control",
+      "endpoints": [
+        "search:60167ba73325abd24ebb266828cf0e25da95068b36121add26ba25fa50fb88c5",
+        "search:c718448a74c39baed2457e8e512e2c377b212b3e8a4dfe89e2a07923166c5cd5"
+      ]
+    },
+    {
+      "facet": "unit-irregular-infiltrating-skirmishers",
+      "endpoints": [
+        "search:227739a5bb5f0e2c4c858a0e17dbbb9ccf777384d9f8da3745924ff9146bad70",
+        "search:3a4b3a3230a69e588c3b29dba2c64cd56fd5ce5930cc8e71ae9403634cbc8ab4"
+      ]
+    },
+    {
       "facet": "unit-hungries-assault-warband",
       "endpoints": [
         "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7",
@@ -6492,6 +6520,46 @@
     }
   },
   "itemReviews": {
+    "search:227739a5bb5f0e2c4c858a0e17dbbb9ccf777384d9f8da3745924ff9146bad70": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c380b46a7c5ccd2034516c68b3a9dcfc31d530865744ee5c86a84e7768353419",
+      "reason": "Reconciled four Army occurrences; Irregular Camouflage/Infiltration, WIP 14, cheaper observer, repeater and mine packages, and AVA differences. Accepted comparison with Bandits."
+    },
+    "search:3a4b3a3230a69e588c3b29dba2c64cd56fd5ce5930cc8e71ae9403634cbc8ab4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a2112bdb1a6f4afb3ab0fd548a302f3ad7cf9f46d2d394d6ede117a1cc231302",
+      "reason": "Reconciled two Army occurrences; Irregular Camouflage/Infiltration, Infiltration ReRoll, Martial Arts, Bangbomb and hacking, observer and Minelayer options. Accepted comparison with Hunzakuts."
+    },
+    "search:60167ba73325abd24ebb266828cf0e25da95068b36121add26ba25fa50fb88c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "38e2ec15dc709f3b5829f9495e2470bdcb1002e6282025cef32b359feca44ced",
+      "reason": "Reconciled two Army occurrences; Regular Orders, Frenzy, Martial Arts L1, Courage, Dogged and smoke/control loadouts. Accepted comparison with Ghazi Muttawi'ah."
+    },
+    "search:a632227c754db42bf36cd08b591535c02846b1ca2e03f1ed1ee372273c1cb92d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "95b591bdc2a4a5e5cd70db8921cabf66476ebea518eafde1b5eb17c733d661fe",
+      "reason": "Reconciled two Army occurrences; Parachutist, Combat Jump, jet propulsion, WIP 15, Dogged, Shock immunity and Carbonite upgrade. Accepted comparison with Hellcats."
+    },
+    "search:c718448a74c39baed2457e8e512e2c377b212b3e8a4dfe89e2a07923166c5cd5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a99930f5989001e7d2dd0eed6136843a8fdaa2badb99fbbc616bd555f3541a3a",
+      "reason": "Reconciled two Army occurrences; Irregular and Impetuous Orders, Courage, Dogged, smoke, E/Marat and Jammer package distinctions. Accepted comparison with Jaguars."
+    },
+    "search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "28015c79f4a37d43e50a36b4cae83371e0425a068c48f4d710c43c4aec3c9158",
+      "reason": "Reconciled three Army occurrences; Combat Jump (+3), jet propulsion, Zero-G Terrain, specialist options and duplicate sidearm entries in the Starco source. Accepted comparison with Ragiks."
+    },
+    "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b2236e2632e82f3da0a7d3d0c1ef38d9deedf0f713dc29d44d9d22b532908f2",
+      "reason": "Reconciled one Army occurrence; Jungle Terrain, shared line infantry packages, Sapper, Sensor, Minelayer, FastPanda and Cybermine options. Accepted comparison with Fennec Fusiliers."
+    },
+    "search:d5b2d603f71774cb866b33f55531b1e30a68a21ee5db3fe0e3c5da6eeb094c41": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f660ad6c8a6f26e3b1ede791a179fe745ff6ac3fbfd0e47a911b6fc6cceecc8e",
+      "reason": "Reconciled two Army occurrences; Desert Terrain, BTS, shared line infantry packages, distinct heavy weapons, FastPanda, Minelayer and Sensor/Disco Baller Forward Observer. Accepted comparison with Acontecimento Regulars."
+    },
     "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "03ee7d952477593dffee11603bd6f25a31240ce09154a99d12bcfefc0f5abd21",
@@ -12574,6 +12642,392 @@
     }
   },
   "pairReviews": {
+    "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c|search:d5b2d603f71774cb866b33f55531b1e30a68a21ee5db3fe0e3c5da6eeb094c41": {
+      "status": "accepted",
+      "fingerprint": "9808e1fef949f9959e2a7e4cd90d5e326c2bd816601291ac9af5d5dee664f8c1",
+      "reason": "Reconciled three Army occurrences. Shared PanOceanian terrain-specialized Regular line infantry, distinct terrain and defensive characteristics, heavy weapons and specialist support packages.",
+      "description": "Acontecimento Regulars and Fennec Fusiliers share BS 12, CC 13, PH 10, ARM 0, one VITA, S2, MOV 10-10 cm and Regular Orders. Regulars have WIP 13, BTS 0 and Terrain (Jungle); Fennecs have WIP 12, BTS 3 and Terrain (Desert). Both offer Combi Rifle basic and Lieutenant (10 points/0 SWC), MediKit Paramedic and Commlink (+1) Specialist Operative (12/0 each). Regulars offer Spitfire (16/1) and MULTI Sniper Rifle with Sapper (20/1); Fennecs instead offer HMG (18/1), Missile Launcher (15/1.5) and Submachine Gun/Light Rocket Launcher (12/0). Both have Hacker/FastPanda and Minelayer/Triangulated Fire/Shock Mine options: Regular Hacker (17/0.5) carries Combi Rifle/Cybermine, Fennec Hacker (16/0.5) has Submachine Gun/E/Mitter. The Regular Minelayer (13/0) has Sensor and Combi Rifle; Fennec Minelayer (14/0) has Thunderbolt (+1B). Regular Forward Observer (12/0) carries a Deployable Repeater; Fennec Forward Observer (13/0) has Sensor and Disco Baller instead. Regulars have AVA Total in Acontecimento; Fennecs have AVA 5 in PanOceania and Kestrel.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/3",
+            "/filters/extras/34",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/7",
+            "/filters/extras/3",
+            "/filters/extras/29",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/6",
+            "/filters/extras/3",
+            "/filters/extras/26",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/29",
+            "/skills/44",
+            "/skills/46",
+            "/skills/61",
+            "/skills/76",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/30",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:a632227c754db42bf36cd08b591535c02846b1ca2e03f1ed1ee372273c1cb92d|search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f": {
+      "status": "accepted",
+      "fingerprint": "3fbc15e5c922b80f87c789c23ed9afcc2daff9928940c50826ecf51be5c9e251",
+      "reason": "Reconciled five Army occurrences. Shared airborne Regular medium infantry with Parachutist, Combat Jump and jet propulsion; compare resilience and hacking upgrade with jump modifier and lower-cost specialist choices.",
+      "description": "Ragiks and Hellcats share BS 12, PH 12, ARM 2, one VITA, S2, MOV 10-10 cm, Regular Orders, Parachutist, Combat Jump and Super-Jump (Jet Propulsion). Ragiks have CC 15, WIP 15, BTS 0, Immunity (Shock), Stealth, Dogged and Religious Troop. Hellcats have CC 14, WIP 13, BTS 3, Courage, Combat Jump (+3) and Terrain (Zero-G). Ragiks offer Boarding Shotgun (+1B) (23 points/0 SWC), Spitfire (29/1.5), or Boarding Shotgun/D-Charges Hacker with Hacking Device and Carbonite (PS=6) upgrade (25/0.5); all have Boarding Pistol and CC Weapon. Hellcats offer Boarding Shotgun/Adhesive Launcher Rifle/D-Charges (19/0), Spitfire (26/1.5), Boarding Shotgun/D-Charges Hacker (22/0.5), or Combi Rifle Paramedic with MediKit and Deployable Repeater (23/0); all have Pistol and CC Weapon. The Starco basic Hellcat source repeats the Pistol and CC Weapon entries; this is a source-record duplication, not an asserted additional capability. Ragiks have AVA 2 in Haqqislam and 4 in Hassassin Bahram; Hellcats have AVA 2 in Nomads and Starco and 5 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/5",
+            "/filters/extras/50",
+            "/filters/extras/45",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/6",
+            "/filters/extras/58",
+            "/filters/extras/53",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/11",
+            "/filters/extras/63",
+            "/filters/extras/35"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/10",
+            "/filters/extras/70",
+            "/filters/extras/35"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/9",
+            "/filters/extras/48",
+            "/filters/extras/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/10",
+            "/skills/11",
+            "/skills/23",
+            "/skills/28",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/59",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/0",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/130",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:60167ba73325abd24ebb266828cf0e25da95068b36121add26ba25fa50fb88c5|search:c718448a74c39baed2457e8e512e2c377b212b3e8a4dfe89e2a07923166c5cd5": {
+      "status": "accepted",
+      "fingerprint": "f24cc2e19998d7a40cf27a9311275bb12c7896d38aeaef16bf98209ed41cde90",
+      "reason": "Reconciled four Army occurrences. Shared affordable smoke/control role and Courage/Dogged, contrasting Regular Frenzy melee warbands with cheaper Irregular Impetuous control infantry.",
+      "description": "Jaguars and Ghazi Muttawi'ah share BS 11, BTS 0, one VITA, S2, MOV 10-10 cm, Courage and Dogged. Jaguars are Regular warbands with CC 22, PH 13, WIP 12, ARM 1, Frenzy and Martial Arts L1; their three 0 SWC packages are Chain Rifle/Smoke Grenades/DA CC Weapon (10 points), Light Shotgun/Smoke Grenades/E/M CC Weapon (11), and Adhesive Launcher Rifle/Panzerfaust/Smoke Grenades/DA CC Weapon (11), all with Kobra Pistol and CC weapon PS=7. Ghazi are light infantry with CC 14, PH 12, WIP 15, ARM 0, Impetuous and No Cover, generating Irregular and Impetuous Orders. Their 5/0 Chain Rifle/Smoke Grenades package has Breaker Pistol; other Chain Rifle packages have E/Marat (5/0) or Jammer (6/0) and no listed smoke, while Boarding Shotgun/Smoke Grenades packages carry E/Marat (7/0) or Jammer (8/0). The latter four have Pistol; all have CC Weapon. Jaguars have AVA 5 in Corregidor and 4 in Starco; Ghazi have AVA 3 in Haqqislam and 4 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/40",
+            "/skills/41",
+            "/skills/82",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/0",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/61",
+            "/weapons/86",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/152"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:227739a5bb5f0e2c4c858a0e17dbbb9ccf777384d9f8da3745924ff9146bad70|search:3a4b3a3230a69e588c3b29dba2c64cd56fd5ce5930cc8e71ae9403634cbc8ab4": {
+      "status": "accepted",
+      "fingerprint": "2ed9b6e161543592751db838fe4ad2cbdea7870670688fdf19924a4797557317",
+      "reason": "Reconciled six Army occurrences. Shared Irregular Camouflage/Infiltration skirmisher role, contrasting Bandit melee and hacking/ambush capabilities with cheaper high-WIP Hunzakut observer and repeater options.",
+      "description": "Bandits and Hunzakuts share MOV 10-10 cm, one VITA, S2, Irregular Orders, Camouflage, Surprise Attack (-3), Mimetism (-3), Stealth, Infiltration and Terrain (Total). Bandits have BS 12, CC 22, PH 13, WIP 12, ARM 1, BTS 3, Martial Arts L2, Courage, Infiltration (ReRoll), BS Attack (+1SD) and Bangbomb (+4). Their Light Shotgun/Adhesive Launcher Rifle basic (23 points/0 SWC), Hacker with D-Charges (28/0.5), Killer Hacker with D-Charges (26/0) and Forward Observer with Flash Pulse (24/0) are joined by a Submachine Gun/Shock Mine Minelayer with Deployable Repeater (25/0.5); all carry Boarding Pistol and DA CC Weapon (PS=6). Hunzakuts have BS 11, CC 14, PH 12, WIP 14, ARM/BTS 0 and no listed extra Infiltration modifier. Their Rifle/Grenade Launcher/Shock Mine with Deployable Repeater (18/0.5), Sniper Rifle/Shock Mine (18/0.5), Rifle/Light Shotgun/Shock Mine Forward Observer with Deployable Repeater (19/0), and Boarding Shotgun/D-Charges Forward Observer (15/0) all carry Boarding Pistol and CC Weapon. Bandits have AVA 2 in Corregidor and Starco; Hunzakuts have AVA 1 in Haqqislam and Ramah and 2 in Druze and Dahshat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/43",
+            "/filters/extras/12",
+            "/filters/extras/0",
+            "/filters/extras/53",
+            "/filters/extras/7",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/32",
+            "/filters/extras/10",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/extras/5",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/0",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/97",
+            "/weapons/144",
+            "/weapons/149",
+            "/weapons/153",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:20dd8e42ffbe136e7e147a7b401d23f67e9a637204afb6a1457985e7fc5e19e7|search:281acc7c3dd7160f159abaaa68a89434103184e21da147995945422235a3b21f": {
       "status": "accepted",
       "fingerprint": "18a77507317b05177952989074b34941ad45203bee5c0aaf65fef5ba5c0ad816",

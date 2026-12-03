@@ -5356,6 +5356,25 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 199 — terrain infantry, airborne troops and skirmishers
+
+Reconciled eighteen exact Army occurrences across eight Units. Accepted
+Acontecimento Regulars versus Fennec Fusiliers, Ragiks versus Hellcats,
+Jaguars versus Ghazi Muttawi'ah, and Bandits versus Hunzakuts. Preserved
+terrain, airborne modifiers, specialist packages, Order economy, smoke
+and control weapons, and Infiltration differences. The Starco Hellcat
+basic loadout repeats Pistol and CC Weapon entries in the source;
+no additional capability was inferred. All referenced identities,
+Army-local Commlink identities and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-199-final.json`.
+632 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,224/1,699 items reviewed, including 303/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
