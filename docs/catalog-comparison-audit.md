@@ -5738,6 +5738,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 222 — sniper specialization and forward skirmishers
+
+Reconciled eight exact Army occurrences across four Units. Accepted Atalanta
+versus Agêma Marksmen and Zerat versus Nightshades. Preserved distinct concealed
+and reactive sniper options, infiltration versus forward deployment, melee
+and specialist packages, and reinforcement-specific Nightshade restrictions.
+Updated the previously reviewed Agêma item fingerprint to include both pairs.
+
+Report: `local/research/catalog-comparisons/systematic-222-final.json`.
+715 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,388/1,699 items reviewed, including 467/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

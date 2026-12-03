@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-agema-sniper-specialization",
+      "endpoints": [
+        "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4",
+        "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3"
+      ]
+    },
+    {
+      "facet": "unit-mimetism-forward-assault-specialists",
+      "endpoints": [
+        "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124",
+        "search:1047969898ba8a640b2809e797fc3ad37ee3dbfc556ed9558ffd937309d80820"
+      ]
+    },
+    {
       "facet": "unit-ramah-elite-fire-support",
       "endpoints": [
         "search:874f45ce669b8d482fe8669d0e3e61f1966b7c8bc742af82f199226705bfe5db",
@@ -7087,6 +7101,21 @@
     }
   },
   "itemReviews": {
+    "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "337400ff670e195240f6bf2ab88c9974ea8f1609ed55aeafdaba0f1f6d1bea05",
+      "reason": "Reconciled Morat occurrence; Infiltration, Mimetism (-6), Warhorse, ranged and specialist options. Accepted comparison with Nightshades."
+    },
+    "search:1047969898ba8a640b2809e797fc3ad37ee3dbfc556ed9558ffd937309d80820": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f9019d5a7f2869f70e12021ae0d0ac76ab2e9b124d8ca4279d7d58b7ecbe88ea",
+      "reason": "Reconciled three standard and one reinforcement Army occurrence; concealed forward deployment, mobile melee and specialist options with reinforcement restrictions. Accepted comparison with Zerat."
+    },
+    "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f231e26ffe7780c8d2bb8c4eb608cbadbc7c9a52b636f118928cebc24ea0e69e",
+      "reason": "Reconciled Steel Phalanx occurrence; MSV L2, improved shooting, concealed and Total Reaction sniper alternatives. Accepted comparison with Agêma Marksmen."
+    },
     "search:28258bfc9dd1c1659d1b4ee5078899798bb6bbdeb10023001e1908055a87828e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "02ee6cc9c2e3937621956afe02770ec30564f034b3dd58594bd446ec195a52c7",
@@ -7609,8 +7638,8 @@
     },
     "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1aa910ac5529d1b46a1fe538f7c8f70a947a1e7cf42e5b28de17cf83c143210b",
-      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparison with Nisses."
+      "fingerprint": "9f19c6d693185f339f9e93025c3776363ea4f6bf0d10d88db50eda7a52d5ce7f",
+      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparisons with Nisses and Atalanta."
     },
     "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59": {
       "status": "reviewed-with-comparisons",
@@ -14014,6 +14043,211 @@
     }
   },
   "pairReviews": {
+    "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
+      "status": "accepted",
+      "fingerprint": "e94dcd25a993eb9dadf587cb29f03a6b7f6431ba5cc048d48137748a35f2a666",
+      "reason": "Reconciled three Army occurrences; shared MSV L2 sniper role with different reactive and concealed fire-support choices.",
+      "description": "Atalanta and Agêma Marksmen share MSV L2, Courage, MOV 10-10 cm, ARM 2, BTS 3, one VITA and S2, with a MULTI Sniper Rifle option combining Surprise Attack (-3) and Hidden Deployment. Atalanta has BS 15 and WIP 14 rather than BS 13 and WIP 13, plus Marksmanship, BS Attack (Shock), Immunity (Shock) and TinBot: Discover (ReRoll); her alternative sniper option has Total Reaction instead of Hidden Deployment and Surprise Attack. Agêma Marksmen instead offer a Missile Launcher (+1SD), Pulzar, Camouflage (1 Use) and Decoy (1) option, and have AVA 1 in ALEPH and 2 in Steel Phalanx. Atalanta is a unique Steel Phalanx sniper with stronger shooting and an alternative reactive role, while Agêma offer a distinct concealed missile option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/18",
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/41",
+            "/filters/extras/44",
+            "/filters/equip/20",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/26",
+            "/skills/40",
+            "/skills/56",
+            "/skills/58",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/73",
+            "/equips/13",
+            "/equips/34",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124|search:1047969898ba8a640b2809e797fc3ad37ee3dbfc556ed9558ffd937309d80820": {
+      "status": "accepted",
+      "fingerprint": "79589fe252f3e24de68db194c6b3544d754360bc1e2791f7a089e738c2a5073b",
+      "reason": "Reconciled five Army occurrences; forward skirmishers with Mimetism (-6), Stealth, specialist and mine options, but different deployment and melee packages.",
+      "description": "Zerat and standard Nightshades share Mimetism (-6), Stealth, Terrain (Total), MOV 10-10 cm, PH 12, WIP 13, one VITA and S2, with Hacker and Minelayer options. Zerat have Infiltration, Religious Troop, Warhorse, BS 11, CC 16, ARM 1 and BTS 3, with Hacking Device or Killer Hacking Device, Forward Observer, and BS Attack (SR-1) gun options. Nightshades have Camouflage, Hidden Deployment, Forward Deployment (+20), Surprise Attack (-3), Courage, Super-Jump, Martial Arts L3, CC 24, BS 12, ARM 2 and BTS 0, plus Bangbomb (+4), Silenced Pistol (PS=6) and DA CC Weapon (PS=6); their Hacker option uses a Killer Hacking Device. Reinforcement Nightshades retain the movement and melee package but omit Camouflage, Hidden Deployment, Forward Deployment, Surprise Attack and the Minelayer option. Zerat emphasize infiltrating ranged and mission-specialist roles; Nightshades emphasize concealed close assault and mobility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/48",
+            "/filters/extras/52",
+            "/filters/equip/10",
+            "/filters/equip/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/13",
+            "/filters/extras/42",
+            "/filters/extras/53",
+            "/filters/equip/3",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/43",
+            "/filters/extras/54",
+            "/filters/equip/3",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/39",
+            "/filters/extras/49",
+            "/filters/equip/3",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/16",
+            "/filters/equip/1",
+            "/filters/equip/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:874f45ce669b8d482fe8669d0e3e61f1966b7c8bc742af82f199226705bfe5db|search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
       "status": "accepted",
       "fingerprint": "b24e592dd57dc4c2b7177786e60eba4cd44eb39bfc674b80451d8f4610f71dc1",
