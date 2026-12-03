@@ -6011,6 +6011,19 @@ Report: `local/research/catalog-comparisons/systematic-240-final.json`.
 1,466/1,699 items reviewed, including 545/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 241 — forward, airborne and Morat infantry
+
+Reconciled ten distinct exact Army occurrences across five members and eight Units.
+Accepted Koga Ninjas versus Kǎnrèn, Dropsuit Taryot versus Rasyat, Makhai versus
+Ironsides, and Zabuk versus Vanguard (low-cost infantry support). Preserved
+deployment modifiers, Tactical Awareness, specialist and command alternatives.
+Completed six pending Unit reviews and refreshed two existing reviews.
+
+Report: `local/research/catalog-comparisons/systematic-241-final.json`.
+773 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,472/1,699 items reviewed, including 551/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

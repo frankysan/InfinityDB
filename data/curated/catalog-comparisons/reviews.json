@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-imperial-service-forward-specialists",
+      "endpoints": [
+        "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b",
+        "search:408923f16891b58bcdb3825cb7d57977b7e2b242dad3dd67ff44f348b5c7c752"
+      ]
+    },
+    {
+      "facet": "unit-morat-airborne-infantry",
+      "endpoints": [
+        "search:438d96ef5d5d408fe165291adcba0926a8b726390f7b9b528f055f09e8dca32d",
+        "search:45cc97742eeb986bf3ad1d7c7293319bd28dd1f8af774125f431034eff1d1a40"
+      ]
+    },
+    {
+      "facet": "unit-tactical-order-fire-support",
+      "endpoints": [
+        "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379",
+        "search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2"
+      ]
+    },
+    {
+      "facet": "unit-morat-low-cost-infantry",
+      "endpoints": [
+        "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a",
+        "search:47bccdd27df5b1e4bc7d6dfc30eb0f4c0e00f4375d8c2558f222f5084f686234"
+      ]
+    },
+    {
       "facet": "unit-tekdraken-variants",
       "endpoints": [
         "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa",
@@ -7479,6 +7507,36 @@
     }
   },
   "itemReviews": {
+    "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "70a9dcc6ce11c14d444c0805fe4c62d7c2f099b72f3b06ff6a812d09277bc9f2",
+      "reason": "Reconciled exact Imperial Service occurrence, all five loadouts, Bangbomb, Camouflage and Parachutist alternatives, Decoy and upgraded Killer Hacking Device. Accepted comparison with Kǎnrèn."
+    },
+    "search:408923f16891b58bcdb3825cb7d57977b7e2b242dad3dd67ff44f348b5c7c752": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efd90986685f2580a3ea0ff3e89d84fcc22b4e99f073f0cd30f77aeb9e1b7205",
+      "reason": "Reconciled exact Imperial Service occurrence, all five loadouts, Forward Deployment, Mimetism, Decoy, upgraded Hacking Device and specialist options. Accepted comparison with Koga Ninjas."
+    },
+    "search:438d96ef5d5d408fe165291adcba0926a8b726390f7b9b528f055f09e8dca32d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "efe3cfd7fef1d9dc37334baade43c396ad7c281d342fc9d0239ce68e07c9239f",
+      "reason": "Reconciled exact Morat occurrence, all three loadouts, Remote Presence, Combat Jump (Explosion), Jet Propulsion, Dogged and Paramedic. Accepted comparison with Rasyat."
+    },
+    "search:45cc97742eeb986bf3ad1d7c7293319bd28dd1f8af774125f431034eff1d1a40": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ff19828ef87b8ad9e19529d75396b0eace70af0d547f5d4f3e26543ea7ffaed1",
+      "reason": "Reconciled both exact Army variants and all three loadouts, melee capabilities, Parachutist (Dep. Zone), Eclipse Grenades, Jet Propulsion and AVA differences. Accepted comparison with Taryot."
+    },
+    "search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f3ef527ba02210ecd6795967eb6c0c74e901829660a4d741b4345428e01d09b7",
+      "reason": "Reconciled exact Steel Phalanx occurrence, four Tactical Awareness packages, MSV1, Mimetism and Forward Observer. Accepted comparison with Ironsides."
+    },
+    "search:47bccdd27df5b1e4bc7d6dfc30eb0f4c0e00f4375d8c2558f222f5084f686234": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "47c6fc9f80360b895d859e9c9fe360a69b4fdb35b2943328630742d65d51116f",
+      "reason": "Reconciled exact Morat occurrence, both disruption loadouts, Dodge modifiers, PARA Mine and PARA CC Weapon (-9). Accepted role-scoped comparison with Morat Vanguard."
+    },
     "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "94978babc76e47c2121ec7b44fe0c7a6c78bbff2ac918f05ca1054a882ac6807",
@@ -7586,8 +7644,8 @@
     },
     "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "cd10439ad176d0005c64a1c08ff48cb0aa00da486a37b7d12d1bbe30155d9e61",
-      "reason": "Reconciled exact Next Wave occurrence, all five loadouts, Albedo, Technorganic, Tactical Awareness and Lieutenant options. Accepted comparison with Sonya."
+      "fingerprint": "854e691be42f5f1d61b9bb1c9fead80a2cb3b5747de1ec5d4cfec5c68682cd6c",
+      "reason": "Reconciled exact Next Wave occurrence, all five loadouts, Albedo, Technorganic, Tactical Awareness and Lieutenant options. Accepted comparisons with Sonya and Makhai."
     },
     "search:2a09d45e32da892c1a5a5da9c6b910f68a0d9cc129dd315fb2e1e5923620e79c": {
       "status": "reviewed-with-comparisons",
@@ -8016,8 +8074,8 @@
     },
     "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "59b0925ed9fca4ef1029a9bdd40ce29462402f5b5a1870d12f6e4435bf7c8efb",
-      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, HMG BS Attack (-3), K1 Sniper Rifle and specialist options; preserved context-specific Lieutenant SWC and Commlink modifier. Accepted comparisons with Securitate and Raktorak."
+      "fingerprint": "8ce5da6039436fed21b8526be2adf202921fa498503b913280087bbf2b9eb179",
+      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, HMG BS Attack (-3), K1 Sniper Rifle and specialist options; preserved context-specific Lieutenant SWC and Commlink modifier. Accepted comparisons with Securitate, Raktorak and Zabuk."
     },
     "search:5c5fd249fa9ab66448ca28f3bd739c7142f89db3924abce1cac190884477f2f5": {
       "status": "reviewed-with-comparisons",
@@ -14811,6 +14869,303 @@
     }
   },
   "pairReviews": {
+    "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b|search:408923f16891b58bcdb3825cb7d57977b7e2b242dad3dd67ff44f348b5c7c752": {
+      "status": "accepted",
+      "fingerprint": "05c604faf90522db2aa56f5e1a3811c3ee994b458c30fd5ca20040e340e45f75",
+      "reason": "Both are Regular Imperial Service forward specialists with Surprise Attack (-3), Dodge (+2.5 cm), Stealth, Decoy and hacking options.",
+      "description": "Koga Ninjas have CC 23, BS 12, MOV 15-5 cm, Martial Arts L3, Courage, Climbing Plus, Bangbomb (+4), Mimetism (-3), Decoy (1) and Specialist Operative. Their 25–30-point options offer Camouflage with Forward Deployment (+20 cm) or Parachutist, E/M Carbine (+1B), and a Killer Hacker with Carbonite upgrade and Deployable Repeater. Kǎnrèn have CC 18, BS 13, MOV 10-10 cm, Mimetism (-6), Decoy (2), Terrain (Total) and Forward Deployment (+20 cm) on every profile. Their 22–27-point options offer Killer Hacker, Hacking Device with Cybermask upgrade, Minelayer or Forward Observer. Koga emphasize mobile melee and specialist insertion, while Kǎnrèn offer stronger concealment modifiers and varied forward support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/45",
+            "/filters/extras/55",
+            "/units/1",
+            "/filters/extras/1",
+            "/filters/extras/18",
+            "/filters/extras/54",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/10",
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/38",
+            "/skills/40",
+            "/skills/57",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/68",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/57",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/98",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/166"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:438d96ef5d5d408fe165291adcba0926a8b726390f7b9b528f055f09e8dca32d|search:45cc97742eeb986bf3ad1d7c7293319bd28dd1f8af774125f431034eff1d1a40": {
+      "status": "accepted",
+      "fingerprint": "cb4c7cf675562a88fdba4907bb02f130fb081de2fb3dd69e947f5df8ecc2e849",
+      "reason": "Both are Regular airborne Morat infantry with Combat Jump, Parachutist, Jet Propulsion, Religious Troop and Warhorse.",
+      "description": "Dropsuit Taryot have BS 11, CC 15, PH 12, MOV 15-5 cm, ARM 1, BTS 6, Remote Presence, Dogged and Combat Jump (Explosion). Their 16–18-point zero-SWC options offer Heavy Shotgun, Adhesive Launcher Rifle with BS Attack (+1B) and E/Marat, or an AP Submachine Gun Paramedic. Rasyat have BS 12, CC 21, PH 13, MOV 10-10 cm, ARM 2, BTS 0, Martial Arts L2, Natural Born Warrior, Stealth, Dodge (+2.5 cm) and Parachutist (Dep. Zone). Their 25–34-point options include Boarding Shotgun, Spitfire or Combi Rifle/E/M Carbine with Eclipse Grenades, D-Charges and DA CC Weapon (PS=5). Taryot provide cheaper airborne support and distinct recovery and entry skills; Rasyat offer melee and ranged assault alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/7",
+            "/filters/extras/29",
+            "/filters/extras/32",
+            "/units/13",
+            "/filters/extras/9",
+            "/filters/extras/25",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/8",
+            "/filters/extras/25",
+            "/filters/extras/32",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/10",
+            "/skills/11",
+            "/skills/13",
+            "/skills/14",
+            "/skills/28",
+            "/skills/37",
+            "/skills/39",
+            "/skills/41",
+            "/skills/59",
+            "/skills/63",
+            "/skills/71",
+            "/skills/97",
+            "/equips/7",
+            "/weapons/0",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/56",
+            "/weapons/61",
+            "/weapons/64",
+            "/weapons/78",
+            "/weapons/82",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379|search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2": {
+      "status": "accepted",
+      "fingerprint": "bfc1ad7c0c269ed764fff011df21f24e2d66946023e2a70c4e1a0d6634045244",
+      "reason": "Both are Regular BS 13, WIP 13, ARM 3, BTS 6 infantry with Tactical Awareness on every loadout and distinct ranged and specialist packages.",
+      "description": "Makhai have one VITA, MOV 10-10 cm, MSV1, Mimetism (-3), Courage and Stealth. Their 29–31-point options offer MULTI Marksman Rifle, Missile Launcher, Red Fury or K1 Combi Rifle Forward Observer, all with Zapper and Breaker Pistol (+1B). Ironsides have two VITA, MOV 15-5 cm, Albedo (-3), BS Attack (-3), Combat Instinct, Technorganic and Religious Troop. Their 34–44-point options include MULTI Rifle, AP HMG, Heavy Rocket Launcher and Killer Hacker, plus Lieutenant. Makhai emphasize visor-equipped Tactical Order fire support and a Forward Observer alternative; Ironsides trade higher cost for durability and distinct attack, hacking and command packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/24",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/63",
+            "/skills/67",
+            "/skills/92",
+            "/skills/106",
+            "/skills/113",
+            "/equips/12",
+            "/equips/17",
+            "/equips/20",
+            "/weapons/7",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/56",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/87",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/93",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/143",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a|search:47bccdd27df5b1e4bc7d6dfc30eb0f4c0e00f4375d8c2558f222f5084f686234": {
+      "status": "accepted",
+      "fingerprint": "3aef63afe49463e24c2db3acd480128112265f5df9bc62200bdbd3f50effaee5",
+      "reason": "Both offer 14-point Regular Morat infantry with BS 11, PH 12, WIP 13, ARM 1, one VITA, Religious Troop and Warhorse; comparison is scoped to inexpensive infantry support.",
+      "description": "Zabuk have CC 19, BTS 0, Dodge (-3 and +2.5 cm) and two 14-point zero-SWC packages with Submachine Gun, Flash Pulse, PARA Mine and PARA CC Weapon (-9), plus Adhesive Launcher Rifle/Heavy Pistol or Heavy Riotstopper/MULTI Pistol. Vanguard have CC 15, BTS 3 and a broader 14–23-point roster with Combi Rifle, HMG, K1 Sniper Rifle, Missile Launcher, Forward Observer, Paramedic and Commlink Specialist Operative. Vanguard Lieutenant costs 14 points at 1 SWC in Combined Army or 0 SWC in Morat, where Commlink also gains (+1). Zabuk provide focused close-range disruption, while Vanguard offer conventional line infantry fire support, specialists and command options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/9",
+            "/units/24",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/61",
+            "/skills/63",
+            "/skills/97",
+            "/equips/7",
+            "/weapons/0",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/89",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa|search:3f0a66095eef0539c0e39de934729100b4c02b50d143dcc0a8c2c6281d731ab8": {
       "status": "accepted",
       "fingerprint": "29bf0533690678b4dc4b3fbc1d301656fbe6279e2b2e905727b9d617e6f106cb",
