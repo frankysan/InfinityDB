@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-religious-assault-characters",
+      "endpoints": [
+        "search:5c6c5ee78feb1c085c680e707071c2f70596856bb164f8052c9a2c26135c5d0a",
+        "search:6b72e82c203f2008b45f8f2f48c748f4c7fee2901df77df8909c17f4793d7f5e"
+      ]
+    },
+    {
+      "facet": "unit-military-orders-command-alternatives",
+      "endpoints": [
+        "search:6a49ed3585ca5c9b1e0e349f62fba287dfa01762deaf58eac73af7d625cb834b",
+        "search:c0273182ee9e9aa842254d64b1a4d899bce13248f75a7088c956f9ab96706460"
+      ]
+    },
+    {
+      "facet": "unit-armoured-motorcycle-assault",
+      "endpoints": [
+        "search:a11de695043f0d5fb06acacf8850c3e6f111ad8a38fbdd41fd7a48b2ec792e88",
+        "search:a98755839fee752e0828bc57d475a6c3609256b4ec72cdce11f4d575472e4df9"
+      ]
+    },
+    {
+      "facet": "unit-msv2-medium-infantry-fire-support",
+      "endpoints": [
+        "search:3a592724fcc20cc671cf88d186b31409f903fae50d9a8f497ffc68e06cd1f0d7",
+        "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3"
+      ]
+    },
+    {
       "facet": "unit-infiltrating-specialist-assault",
       "endpoints": [
         "search:0fa3b4de31ba5fc9b46472286d969052c9058f72d0fd92885344c928727d9c90",
@@ -6716,6 +6744,46 @@
     }
   },
   "itemReviews": {
+    "search:3a592724fcc20cc671cf88d186b31409f903fae50d9a8f497ffc68e06cd1f0d7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6ea2732f8a971b19b5fa3672dd7b93022763504f8fa9056df13967043304b8e4",
+      "reason": "Reconciled three Army occurrences; MSV L2, Mimetism (-3), Climb (7.5), ranged support and Hacker/Paramedic alternatives. Accepted comparison with Agema Marksmen."
+    },
+    "search:5c6c5ee78feb1c085c680e707071c2f70596856bb164f8052c9a2c26135c5d0a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3485c76c7b5db16b8ac6add2e87cc2616ba0d86a7386cebea5580d99b68866e4",
+      "reason": "Reconciled Bakunin occurrence; BS 14, Mimetism (-6), NWI, Specialist Operative, modified MULTI Rifle and Lieutenant alternatives. Accepted comparison with Mendoza."
+    },
+    "search:6a49ed3585ca5c9b1e0e349f62fba287dfa01762deaf58eac73af7d625cb834b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e4c7f3d852c2967a562acb14af9fcbbb7764ce964498a1427231f6fc620be83",
+      "reason": "Reconciled Military Orders occurrence; combat Hacker with upgraded Trinity, two VITA, Martial Arts L3 and Lieutenant choices. Accepted comparison with Knight Commander."
+    },
+    "search:6b72e82c203f2008b45f8f2f48c748f4c7fee2901df77df8909c17f4793d7f5e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "572329c9af6e26ea106ba9254f1b6ddaf43819d6b7a8f2415d75435c70c479e8",
+      "reason": "Reconciled Military Orders occurrence; BS 14, Mimetism (-6), Continuous Damage, forward-deployed and distinct FTO loadouts. Accepted comparison with Cassandra Kusanagi."
+    },
+    "search:a11de695043f0d5fb06acacf8850c3e6f111ad8a38fbdd41fd7a48b2ec792e88": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "55ea03e06367ca5b4a589c6f130a01911a5595c955b0790b09f51d02f38499dd",
+      "reason": "Reconciled two Army occurrences; Motorcycle, Specialist Operative, smoke, Monofilament CC Weapon, and Regular/Impetuous Orders. Accepted comparison with Motorized Knights of Montesa."
+    },
+    "search:a98755839fee752e0828bc57d475a6c3609256b4ec72cdce11f4d575472e4df9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3271690a794e29a096cd9a71664c08e152c96931d62bdb07277ace1a38e68e61",
+      "reason": "Reconciled three Army occurrences; Motorcycle, armour and melee, distinct ranged and Paramedic choices, Regular/Impetuous Orders. Accepted comparison with Penthesilea."
+    },
+    "search:c0273182ee9e9aa842254d64b1a4d899bce13248f75a7088c956f9ab96706460": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "10251147eebf382695143234df3cb33f1a2dbc3f9754a0d5d126cee39d4aa406",
+      "reason": "Reconciled Military Orders occurrence; Holomask, Chain of Command, one- and two-Order Lieutenant alternatives. Accepted comparison with De Fersen."
+    },
+    "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1aa910ac5529d1b46a1fe538f7c8f70a947a1e7cf42e5b28de17cf83c143210b",
+      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparison with Nisses."
+    },
     "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c4016289d112e467cbcaf028246c10e8030244d12ff5c0464c79e742b0430852",
@@ -13118,6 +13186,352 @@
     }
   },
   "pairReviews": {
+    "search:5c6c5ee78feb1c085c680e707071c2f70596856bb164f8052c9a2c26135c5d0a|search:6b72e82c203f2008b45f8f2f48c748f4c7fee2901df77df8909c17f4793d7f5e": {
+      "status": "accepted",
+      "fingerprint": "7e0685c6ff843c71f276d8099e51b3c78c2aecd23631e664bc9bcebd0698d6c2",
+      "reason": "Reconciled two Army occurrences; high-BS Religious assault characters with Mimetism (-6) and distinct objective and combat capabilities.",
+      "description": "Cassandra Kusanagi and Padre-Inquisidor Mendoza share BS 14, S2, Regular Orders, Religious Troop, Mimetism (-6) and access to MULTI Rifles. Kusanagi (34–35 points) has ARM 3, BTS 3, CC 20, WIP 14, one listed VITA, No Wound Incapacitation, Immunity (Shock), Specialist Operative and Stealth. Her MULTI Rifle (+1B)/E/M Grenade Launcher or AP Spitfire loadouts both include Zapper, Pistol and Shock CC Weapon (PS=7); both have Lieutenant alternatives, with the MULTI Rifle Lieutenant listing +1 SWC. Mendoza (40–45 points/0 SWC) has ARM 4, BTS 6, CC 22, WIP 13, two VITA, MOV 15-5 cm, Martial Arts L2, BS Attack and CC Attack (Continuous Damage), Berserk (+3), Dodge (+3 and +5) and Frenzy. His Heavy Shotgun or MULTI Rifle (PS=6) forward-deployed options list Forward Deployment (+20) and Decoy (1); the 40-point MULTI Rifle FTO instead lists Number 2 and TinBot: Firewall (-3). All carry Grenades, Boarding Pistol and DA CC Weapon (PS=6). Kusanagi emphasizes lower-cost specialist and Lieutenant fire support, while Mendoza offers heavier protection, forward deployment or fireteam utility and modified close assault.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/44",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/25",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/39",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/68",
+            "/skills/74",
+            "/skills/82",
+            "/equips/18",
+            "/weapons/14",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/47",
+            "/weapons/58",
+            "/weapons/75",
+            "/weapons/82",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:6a49ed3585ca5c9b1e0e349f62fba287dfa01762deaf58eac73af7d625cb834b|search:c0273182ee9e9aa842254d64b1a4d899bce13248f75a7088c956f9ab96706460": {
+      "status": "accepted",
+      "fingerprint": "95bc61dde403634c50618cf65c2b1ddb4f1c535a9f194c9d7a256a29d0ff7e3b",
+      "reason": "Reconciled two Military Orders occurrences; contrasting combat Hacker and economical command choices.",
+      "description": "Father-Officer Gabriele De Fersen and the Knight Commander share BTS 6, S2, Regular Orders, Religious Troop, Dodge (+2.5), Martial Arts and Lieutenant options. De Fersen has BS 14, CC 22, PH 14, WIP 14, ARM 4, two VITA, MOV 15-5 cm, Martial Arts L3, Stealth, Hacker and Hacking Device (UPGRADE: Trinity (+1SD)). His 42-point/0.5 SWC MULTI Rifle/Light Flamethrower and 46-point/1.5 SWC Spitfire options both include Pistol, AP + Shock CC Weapon (PS=5) and Flash Pulse; each has a Lieutenant alternative listing one Lieutenant Order. Knight Commander has BS 13, CC 20, PH 12, WIP 13, ARM 2, one VITA, MOV 10-10 cm, Martial Arts L2, Immunity (Shock), Holomask and BS Attack (+1B). Its 23-point Chain of Command option carries Light Shotgun, Pulzar, Pistol and Shock CC Weapon (PS=7); its 20- and 24-point Lieutenant options use Boarding Shotgun instead and list one and two Lieutenant Orders respectively, all at zero SWC. De Fersen combines hacking and substantial combat capability with command, whereas Knight Commander provides lower-cost concealed command support and Order alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/19",
+            "/units/33",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/7",
+            "/skills/14",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/113",
+            "/equips/0",
+            "/equips/3",
+            "/weapons/4",
+            "/weapons/31",
+            "/weapons/71",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/147",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:a11de695043f0d5fb06acacf8850c3e6f111ad8a38fbdd41fd7a48b2ec792e88|search:a98755839fee752e0828bc57d475a6c3609256b4ec72cdce11f4d575472e4df9": {
+      "status": "accepted",
+      "fingerprint": "71097f0f06426bdfffd0dfb72c52f41b768602103966671619ca12ce50b97ccd",
+      "reason": "Reconciled five Army occurrences; matching motorcycle mobility, combat statistics and Order packages with different protection and specialist roles.",
+      "description": "Penthesilea and Motorized Knights of Montesa share Motorcycle, MOV 20-15 cm, BS 13, CC 23, WIP 13, two VITA, S4, Mimetism (-3), Limited Cover and Impetuous, with listed Regular and Impetuous Orders. Penthesilea has ARM 2, BTS 3, PH 11, Courage, CC Attack (-6), Dodge (+5), Specialist Operative and Immunity (ARM). Her single 28-point/0 SWC option carries AP Submachine Gun, Zapper (+1B), Smoke Grenade Launcher, Pistol and Monofilament CC Weapon. Motorized Montesa has ARM 4, BTS 6, PH 13, Martial Arts L2, Religious Troop, Dodge (+2.5) and Immunity (Shock); its 21–29-point options carry Boarding Shotgun, MULTI Rifle or Red Fury, with Boarding Pistol and DA CC Weapon (PS=6) throughout. The 23-point Boarding Shotgun Paramedic adds MediKit. Penthesilea offers smoke, melee modifiers and profile-wide specialist access; Montesa provides stronger listed armour and BTS, cheaper entry options and selectable ranged or medical roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/42",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/45",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/37",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/14",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/74",
+            "/skills/88",
+            "/skills/98",
+            "/equips/7",
+            "/equips/8",
+            "/weapons/15",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/47",
+            "/weapons/105",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/151",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3a592724fcc20cc671cf88d186b31409f903fae50d9a8f497ffc68e06cd1f0d7|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
+      "status": "accepted",
+      "fingerprint": "8bbf634c55f6144159fb0ac08b186165c59c7bf5eff58e1d29cffa6fca2b4ef8",
+      "reason": "Reconciled five Army occurrences; BS 13 MSV L2 medium infantry fire support with different concealment and specialist packages.",
+      "description": "Nisses and Agema Marksmen share BS 13, WIP 13, one VITA, S2, Regular Orders, profile-wide MSV L2 and a MULTI Sniper Rifle option costing 1.5 SWC. Nisses have ARM 3, BTS 0, PH 12, MOV 15-5 cm, Mimetism (-3), Terrain (Total) and Climb (7.5); their 28–31-point options include HMG, MULTI Sniper Rifle, and Combi Rifle/Light Shotgun Hacker or Paramedic, all with Boarding Pistol and CC Weapon. Agema have ARM 2, BTS 3, PH 11, MOV 10-10 cm and Courage. Their two 27-point/1.5 SWC options separate MULTI Sniper Rifle with Hidden Deployment and Surprise Attack (-3) from Missile Launcher (+1SD) with Camouflage (1 Use), Decoy (1) and Pulzar; both carry Breaker Pistol and CC Weapon. Nisses provide greater mobility, persistent Mimetism and selectable technical or medical support, while Agema provide cheaper concealed long-range fire support with weapon-specific deployment packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/23",
+            "/skills/28",
+            "/skills/40",
+            "/skills/62",
+            "/skills/68",
+            "/skills/73",
+            "/skills/101",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/13",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:0fa3b4de31ba5fc9b46472286d969052c9058f72d0fd92885344c928727d9c90|search:de3f444dbb65a1fc56d9ed8d9317ddb1756095bb31a9c9b48317654ea49d0693": {
       "status": "accepted",
       "fingerprint": "6aab0882d6bcaeadfe30d8f116f46dd59c20f15db8a64190b6300240cf317ebd",

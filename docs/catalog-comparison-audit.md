@@ -5501,6 +5501,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 207 — assault characters, command, motorcycles and MSV L2 infantry
+
+Reconciled fourteen exact Army occurrences across eight Units. Accepted
+Cassandra Kusanagi versus Mendoza, De Fersen versus Knight Commander,
+Penthesilea versus Motorized Knights of Montesa, and Nisses versus Agema
+Marksmen. Preserved distinct Lieutenant Orders and SWC, modified Trinity,
+Mendoza's forward-deployed and FTO alternatives, motorcycle Order packages,
+and option-specific Agema concealment. All referenced skill, equipment,
+weapon identities and source-local modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-207-final.json`.
+664 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,288/1,699 items reviewed, including 367/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
