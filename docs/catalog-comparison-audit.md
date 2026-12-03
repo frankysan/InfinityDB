@@ -6063,6 +6063,19 @@ Report: `local/research/catalog-comparisons/systematic-244-final.json`.
 1,483/1,699 items reviewed, including 562/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 245 — McMurrough and Dog-Warriors
+
+Reconciled 48 distinct exact Army occurrences across 46 members and two Units.
+Accepted McMurrough versus Dog-Warriors, preserving the fixed character profile,
+Transmutation-linked forms, VITA, armor, melee skills, weapon modifiers and
+standard versus optional mercenary availability. Completed one pending Unit
+review and refreshed one existing review.
+
+Report: `local/research/catalog-comparisons/systematic-245-final.json`.
+783 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,484/1,699 items reviewed, including 563/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
