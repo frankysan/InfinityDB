@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-thorakitai-command-specialization",
+      "endpoints": [
+        "search:0a51fe66a23d7183635b33b6828ffd91b3a01b44e098014e07d969a7e31c0587",
+        "search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df"
+      ]
+    },
+    {
+      "facet": "unit-military-orders-specialist-infantry",
+      "endpoints": [
+        "search:cf5a975ed7c429892f00cef104f23efa83ea04744cfa831db80bd2d49eba0554",
+        "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c"
+      ]
+    },
+    {
+      "facet": "unit-msv-character-snipers",
+      "endpoints": [
+        "search:1246ca9130cbdb9e19322f0c43ea7d6fbbf854daa5e955c43fffe8135101c930",
+        "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4"
+      ]
+    },
+    {
       "facet": "unit-agema-sniper-specialization",
       "endpoints": [
         "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4",
@@ -7101,6 +7122,21 @@
     }
   },
   "itemReviews": {
+    "search:0a51fe66a23d7183635b33b6828ffd91b3a01b44e098014e07d969a7e31c0587": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "85ffc765598c83af6e21843aad1852e6171059ae2cba02cb1652cfb878882d65",
+      "reason": "Reconciled Steel Phalanx occurrence; command and specialist character with NCO and Lieutenant options. Accepted comparison with Thorakitai."
+    },
+    "search:1246ca9130cbdb9e19322f0c43ea7d6fbbf854daa5e955c43fffe8135101c930": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e266aedfa00d69b0ada51a5d36435a88076efb5f52f2c4a30f87df4a6f3f7149",
+      "reason": "Reconciled Next Wave occurrence; MSV L2, Mimetism, NWI, Plasma Sniper Rifle and Neurocinetics alternative. Accepted comparison with Atalanta."
+    },
+    "search:cf5a975ed7c429892f00cef104f23efa83ea04744cfa831db80bd2d49eba0554": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42d236713c05a414c38e76b56f86bc4bf7ee1d61e171a1abd8f269eb343b3e54",
+      "reason": "Reconciled Military Orders occurrence; specialist detection role and separate FTO and concealed infiltration options. Accepted comparison with Order Sergeants."
+    },
     "search:0b6823f6d7db774ce88f414f2430307cf8df3993f409b7ca5bba948426f94124": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "337400ff670e195240f6bf2ab88c9974ea8f1609ed55aeafdaba0f1f6d1bea05",
@@ -7113,8 +7149,8 @@
     },
     "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f231e26ffe7780c8d2bb8c4eb608cbadbc7c9a52b636f118928cebc24ea0e69e",
-      "reason": "Reconciled Steel Phalanx occurrence; MSV L2, improved shooting, concealed and Total Reaction sniper alternatives. Accepted comparison with Agêma Marksmen."
+      "fingerprint": "ca97b05d8038d0b41d18063b0a9780c32f6df2ac3b9a20b71caed2f54649a3f0",
+      "reason": "Reconciled Steel Phalanx occurrence; MSV L2, improved shooting, concealed and Total Reaction sniper alternatives. Accepted comparisons with Agêma Marksmen and Teucer."
     },
     "search:28258bfc9dd1c1659d1b4ee5078899798bb6bbdeb10023001e1908055a87828e": {
       "status": "reviewed-with-comparisons",
@@ -7543,8 +7579,8 @@
     },
     "search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1bbc324e456ea7517daa5b384dc91c5be3f056afdbe5b573d493a05539d65ced",
-      "reason": "Reconciled three Army occurrences; economical ARM 3 Regular infantry with distinct Steel Phalanx heavy weapons, Hacker and locally resolved Commlink specialist. Accepted comparison with Hoplites."
+      "fingerprint": "191505fc087ad71218c411453cf66eb73d620ed4ae16df02f21e43fe971152c2",
+      "reason": "Reconciled three Army occurrences; economical ARM 3 Regular infantry with distinct Steel Phalanx heavy weapons, Hacker and locally resolved Commlink specialist. Accepted comparisons with Hoplites and Alkê."
     },
     "search:c1cfd3ca6e5ef11c74b7f09b988d629c66e4b391ef1d40ad89f456160ddaf528": {
       "status": "reviewed-with-comparisons",
@@ -8988,8 +9024,8 @@
     },
     "search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3a7a85dcc49d96bf62b986e796d91079d5a75ace0292e74337de263fc6d80758",
-      "reason": "Reviewed sole exact Military Orders variant, three FTO and three Escort Sergeant options, mandatory Auxbot on Escort packages and loadout-specific Neurocinetics and Pitcher differences. Accepted comparison with Drummers."
+      "fingerprint": "95146b7f04d732ac9e777a1381e591add056dd1cb78f8d5f76ba61ca1a91ce46",
+      "reason": "Reviewed sole exact Military Orders variant, three FTO and three Escort Sergeant options, mandatory Auxbot on Escort packages and loadout-specific Neurocinetics and Pitcher differences. Accepted comparisons with Drummers and Konstantinos."
     },
     "search:f14adfb10b007cf6e4357d6dd3c330dd30119902efaab8bde241764beb2229e3": {
       "status": "reviewed-with-comparisons",
@@ -14043,6 +14079,215 @@
     }
   },
   "pairReviews": {
+    "search:0a51fe66a23d7183635b33b6828ffd91b3a01b44e098014e07d969a7e31c0587|search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df": {
+      "status": "accepted",
+      "fingerprint": "e50888ba78d1589d4c96772c1f8f92b995f88762addd9cd2dd5a69713f8c0e92",
+      "reason": "Reconciled four Army occurrences; named Thorakitai command specialist versus economical line infantry.",
+      "description": "Alkê and Thorakitai share ARM 3, MOV 10-10 cm, PH 11, one VITA, S2 and Regular Orders. Alkê has BS 13, CC 17, WIP 14 and BTS 3 rather than BS 12, CC 16, WIP 13 and BTS 0, with Dodge (+2.5), Combat Instinct, Immunity (Shock), Specialist Operative, Religious Troop, Deactivator and X Visor. Her 27–31-point Steel Phalanx options carry Disco Baller and Pulzar alongside a MULTI Rifle (+1B) or AP Spitfire, with NCO or Lieutenant alternatives. Thorakitai provide 12–23-point general infantry, Forward Observer and Paramedic choices, with additional Hacker, Commlink and heavier weapons in Steel Phalanx. Alkê emphasizes individual command and specialist firepower rather than the cheaper infantry's broader support options and greater availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/1",
+            "/units/16",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/44",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/66",
+            "/skills/92",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/15",
+            "/equips/28",
+            "/weapons/14",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:cf5a975ed7c429892f00cef104f23efa83ea04744cfa831db80bd2d49eba0554|search:f41e30d51b68e70a7f88a98d2dc36191986df1f7f61cc53b3313d8565646df8c": {
+      "status": "accepted",
+      "fingerprint": "b86dc83076e0cf11bbbcc5435cc9fe7b202e13b54867bacb9c28a99647170fc4",
+      "reason": "Reconciled both Military Orders occurrences; specialist character versus standard and synchronized escort infantry.",
+      "description": "Konstantinos and Order Sergeants share BS 12, CC 18, WIP 13, MOV 10-10 cm, one VITA, S2, Religious Troop and Regular Orders. Konstantinos has ARM 2, BTS 0 and PH 12 rather than ARM 1, BTS 3 and PH 10, plus MSV L1, Mimetism (-3), Sensor, Specialist Operative and CC Attack (-3). His 23-point FTO option has MULTI Rifle, D-Charges, Disco Baller and Deactivator; the 26-point option has Infiltration, Hidden Deployment and Surprise Attack (-3), AP Submachine Gun and Flammenspeer. Both carry Boarding Pistol and CC Weapon (PS=6). Order Sergeants offer 13–22-point FTO and Escort Sergeant options, including Hacker, Heavy Rocket Launcher and synchronized Auxbot packages. Konstantinos provides a self-contained detection and specialist role with a concealed deployment alternative, whereas Sergeants offer cheaper infantry, hacking and peripheral support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/27",
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/16",
+            "/skills/29",
+            "/skills/39",
+            "/skills/40",
+            "/skills/45",
+            "/skills/61",
+            "/skills/62",
+            "/skills/73",
+            "/skills/74",
+            "/skills/77",
+            "/skills/113",
+            "/equips/3",
+            "/equips/12",
+            "/equips/28",
+            "/weapons/15",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/76",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/131"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:1246ca9130cbdb9e19322f0c43ea7d6fbbf854daa5e955c43fffe8135101c930|search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4": {
+      "status": "accepted",
+      "fingerprint": "069bf9220f3ccdda98e7ee23d78c0f16a0dcbe9d904b16f76bbf76becb86fc29",
+      "reason": "Reconciled two Army occurrences; character MSV L2 fire support with different weapons, survival and reactive options.",
+      "description": "Teucer and Atalanta share MSV L2, Courage, Immunity (Shock), MOV 10-10 cm, PH 11, ARM 2, BTS 3, one VITA, S2 and Regular Orders. Next Wave Teucer has BS 14, CC 17 and WIP 13, Mimetism (-3) and No Wound Incapacitation; his 34–37-point options carry Plasma Sniper Rifle or FTO Feuerbach, Zapper and Heavy Pistol, with a Neurocinetics sniper alternative. Steel Phalanx Atalanta has BS 15, CC 15, WIP 14, Marksmanship, BS Attack (Shock) and TinBot: Discover (ReRoll); her 38–41-point MULTI Sniper Rifle options provide either Hidden Deployment and Surprise Attack (-3) or Total Reaction. All options cost 1.5 SWC. Teucer offers resilience and alternative weapon effects, while Atalanta specializes in modified shooting and either concealed or sustained reactive fire.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/41",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/26",
+            "/skills/40",
+            "/skills/42",
+            "/skills/45",
+            "/skills/56",
+            "/skills/58",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/equips/13",
+            "/equips/34",
+            "/weapons/36",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/78",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/136",
+            "/weapons/137",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:3f8dc131639c88443dd3c47a842860da276049169d46f99c6ae7ca3c4b9b1cc4|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
       "status": "accepted",
       "fingerprint": "e94dcd25a993eb9dadf587cb29f03a6b7f6431ba5cc048d48137748a35f2a666",

@@ -5753,6 +5753,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 223 — character infantry and sniper specialization
+
+Reconciled eight exact Army occurrences across six Units. Accepted Alkê versus
+Thorakitai, Konstantinos versus Order Sergeants and Teucer versus Atalanta.
+Preserved command, specialist, concealed deployment, Auxbot and reactive
+fire-support distinctions; resolved the Steel Phalanx Commlink locally.
+Updated three previously reviewed endpoint fingerprints. Monstruckers have
+53 source occurrences and remain pending for dedicated reconciliation.
+
+Report: `local/research/catalog-comparisons/systematic-223-final.json`.
+718 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,391/1,699 items reviewed, including 470/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
