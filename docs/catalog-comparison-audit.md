@@ -5429,6 +5429,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 203 — concealed skirmishers, Reverends and desert infantry
+
+Reconciled fourteen exact Army and Reinforcement occurrences across eight
+Units. Accepted Spektrs versus Nagas, Reverend Custodiers versus Healers,
+Reverend Cenobites versus Moiras, and Daylami versus Naffatun. Preserved
+standard versus Reinforcement concealment, hacker versus medical roles,
+durable assault versus ranged and command support, and source-specific
+Regular/Irregular Orders. All shared identities and source-local modifiers
+resolved against the pinned source.
+
+Report: `local/research/catalog-comparisons/systematic-203-final.json`.
+648 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,256/1,699 items reviewed, including 335/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

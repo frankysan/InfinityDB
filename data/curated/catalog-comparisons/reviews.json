@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-concealed-infiltrating-skirmishers",
+      "endpoints": [
+        "search:87443d27f92c05c481e3a7b738b8cfd214bcce4773836f924f243a9235092606",
+        "search:f290865943e1b7c8c5ef35a0623e402a44bec2a4ecf676b866b4b5ff229df9bd"
+      ]
+    },
+    {
+      "facet": "unit-reverend-specialist-support",
+      "endpoints": [
+        "search:74447b3b0c23fd69c3605f1f241cbbe02ccc442194f5b2b18633d9663c71eb9d",
+        "search:8c05bd6ae2d14a0e2af9413b83d67f2d987f07f19966d2099780bc0c47ca2799"
+      ]
+    },
+    {
+      "facet": "unit-reverend-assault-fire-support",
+      "endpoints": [
+        "search:8b7d761c1dbc4bbe1d2490cd3e9ba0b4b92afeb2cbb8855914192d0eb7693caf",
+        "search:c6dcbf9225005a47ace8ff0bbcd0eb425107c11d047bf932ec2140c71f6643e4"
+      ]
+    },
+    {
+      "facet": "unit-haqqislam-low-cost-infantry",
+      "endpoints": [
+        "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9",
+        "search:f46db78a9a454e1b105b66dec59feac88836d45e9e76ac2adca64c6ffa1b27cb"
+      ]
+    },
+    {
       "facet": "unit-nomad-medium-infantry-fire-support",
       "endpoints": [
         "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a",
@@ -6604,6 +6632,46 @@
     }
   },
   "itemReviews": {
+    "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e9032807fa1563230f9a54ea63386ff23e3d27745e38497db1ea35c8303cb8a8",
+      "reason": "Reconciled two Army occurrences; distinct Regular and Irregular loadouts, one-use Camouflage/Infiltration and inexpensive Panzerfaust fire support. Accepted comparison with Naffatun."
+    },
+    "search:74447b3b0c23fd69c3605f1f241cbbe02ccc442194f5b2b18633d9663c71eb9d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b196f8f3644dfd8e087e009a6a08e9249760913b43e6e24c77fe753e703ed15a",
+      "reason": "Reconciled Bakunin occurrence; Mimetism (-6), hacking device variants, Pitcher and Lieutenant option. Accepted comparison with Reverend Healers."
+    },
+    "search:87443d27f92c05c481e3a7b738b8cfd214bcce4773836f924f243a9235092606": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4e1d14549c8487ac1cac9f98e256614da3d22351eca44f92a77f3af0a00ae593",
+      "reason": "Reconciled three Army and Reinforcement occurrences; standard Hidden Deployment, Infiltration and Mimetism (-6), distinct Reinforcement profile and hacker/observer loadouts. Accepted comparison with Nagas."
+    },
+    "search:8b7d761c1dbc4bbe1d2490cd3e9ba0b4b92afeb2cbb8855914192d0eb7693caf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b8a8d7d391504e9e0cfc50f3ae54bba6ce6886f35180a6e3b747c20410587094",
+      "reason": "Reconciled Bakunin occurrence; two VITA, Martial Arts L3, Frenzy and close assault versus rocket launcher choices. Accepted comparison with Reverend Moiras."
+    },
+    "search:8c05bd6ae2d14a0e2af9413b83d67f2d987f07f19966d2099780bc0c47ca2799": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b1d10718d2757573cd79604e10e74e95b43db06f8ff217723b7efe4653efd04e",
+      "reason": "Reconciled Bakunin occurrence; Doctor, MediKit (+1B), Mimetism (-6), Shock immunity and close combat. Accepted comparison with Reverend Custodiers."
+    },
+    "search:c6dcbf9225005a47ace8ff0bbcd0eb425107c11d047bf932ec2140c71f6643e4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fd4af441eee7f9fa59baf987a21497f2e5aaa37b27759d59d95a896e60ccab39",
+      "reason": "Reconciled Bakunin occurrence; Mimetism (-6), Sixth Sense, NCO, ranged fire support, Specialist Operative and Lieutenant choices. Accepted comparison with Reverend Cenobites."
+    },
+    "search:f290865943e1b7c8c5ef35a0623e402a44bec2a4ecf676b866b4b5ff229df9bd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fd28ffc7ea871ca2499029de97e3cebce48f976a5a0e5a14fabb3aa653ce4e05",
+      "reason": "Reconciled three Army occurrences; Camouflage, Infiltration, Dogged, AP Submachine Gun, mines and hacking options. Accepted comparison with Spektrs."
+    },
+    "search:f46db78a9a454e1b105b66dec59feac88836d45e9e76ac2adca64c6ffa1b27cb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa92f2672f0e42b0308db2c35f88d8b3bc74a3f71f96b22396b312aa8d9e6106",
+      "reason": "Reconciled two Army occurrences; Regular Orders, inexpensive flame-template weapons, Desert Terrain and Lieutenant choice. Accepted comparison with Daylami."
+    },
     "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "73b6bdf7959ab9b33d408faddff81545ec913719ad16a89d880bfb957a14cd30",
@@ -12846,6 +12914,313 @@
     }
   },
   "pairReviews": {
+    "search:87443d27f92c05c481e3a7b738b8cfd214bcce4773836f924f243a9235092606|search:f290865943e1b7c8c5ef35a0623e402a44bec2a4ecf676b866b4b5ff229df9bd": {
+      "status": "accepted",
+      "fingerprint": "60a568ba05a1738a803a3fd8a245d672038bca0223ee901fb639fb08171bc4ac",
+      "reason": "Reconciled six Army and Reinforcement occurrences; infiltrating skirmishers with contrasting concealment, resilience and loadout choices.",
+      "description": "Standard Spektrs and Nagas share BS 12, WIP 14, PH 12, ARM 1, one VITA, S2, MOV 10-10 cm, Regular Orders, Camouflage, Infiltration, Surprise Attack (-3), Stealth and Terrain (Total). Spektrs add Hidden Deployment, Mimetism (-6) and BTS 3, while Nagas have Mimetism (-3), BTS 0, Courage and Dogged. Both offer hacker, Forward Observer and mine-related choices, but Spektrs have Silenced Pistols, Shock/E/M Mines and a MULTI Sniper Rifle option; Nagas have Nanopulsers, AP Submachine Guns, a Monofilament Mine Minelayer and a MULTI Sniper Rifle with BS Attack (+1SD). Standard Spektrs cost 28–35 points, versus 25–29 for Nagas. Reinforcement Spektrs (21–27 points) instead list BS Attack (SR-1), Mimetism (-6), Stealth and Terrain (Total), without the standard concealment and infiltration skills; their marksman rifle, hacker and Forward Observer choices must be distinguished from standard Spektrs.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/65",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/51",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/63",
+            "/filters/extras/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/1",
+            "/filters/extras/17",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/41",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/106",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:74447b3b0c23fd69c3605f1f241cbbe02ccc442194f5b2b18633d9663c71eb9d|search:8c05bd6ae2d14a0e2af9413b83d67f2d987f07f19966d2099780bc0c47ca2799": {
+      "status": "accepted",
+      "fingerprint": "7e24b0a5394ca2cab31a263a71f310393a9fb080291275db5fd3af42db5e3403",
+      "reason": "Reconciled two Bakunin occurrences; similar defensive specialist chassis with hacking versus medical support.",
+      "description": "Reverend Custodiers and Healers share BS 12, WIP 14, ARM 3, BTS 3, one VITA, MOV 10-10 cm, Mimetism (-6), Stealth, Religious Troop, Immunity (Shock) and Regular Orders. Custodiers (24–28 points) are all Hackers with Hacking Device (Carbonite upgrade +1B), Hacking Device Plus or Killer Hacking Device options; most carry a Combi Rifle and Pitcher, and one Hacking Device Plus option is Lieutenant. Healers (29–31 points) have Doctor and MediKit (+1B) across their profile, CC 22 and PH 12 versus CC 14 and PH 11, and carry a Shock CC Weapon with either MULTI Rifle/Nanopulser or Boarding Shotgun/E/Mitter. The shared protection supports distinct roles: hacking and repeater placement versus medical recovery and close combat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/26",
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/20",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/113",
+            "/equips/3",
+            "/equips/4",
+            "/equips/7",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/147"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:8b7d761c1dbc4bbe1d2490cd3e9ba0b4b92afeb2cbb8855914192d0eb7693caf|search:c6dcbf9225005a47ace8ff0bbcd0eb425107c11d047bf932ec2140c71f6643e4": {
+      "status": "accepted",
+      "fingerprint": "ffadc46a193391abd53cbc68a11085c2946652f4c7b34a5dfd55140b7bf04ce5",
+      "reason": "Reconciled two Bakunin occurrences; protected Reverend assault and fire-support alternatives.",
+      "description": "Reverend Cenobites and Moiras share BS 12, PH 12, WIP 13, ARM 3, S2, Mimetism (-6), Religious Troop and Regular Orders. Cenobites (20–26 points) have two VITA, BTS 3, MOV 15-5 cm, CC 22, Martial Arts L3 and Frenzy; they carry Heavy Pistols and DA CC Weapons (PS=6), with Chain Rifle (+1B)/Flash Pulse, Light Shotgun or Heavy Rocket Launcher/Light Shotgun options. Moiras (26–33 points) have one VITA, BTS 0, MOV 10-10 cm, CC 19, Number 2, NCO, Sixth Sense, Stealth and Immunity (Shock). Their HMG, MULTI Sniper Rifle and MULTI Rifle options all carry Zappers and Shock CC Weapons; Specialist Operative and Lieutenant choices add objective and command utility. Cenobites emphasize durable close assault, while Moiras offer more extensive ranged fire support and specialist/command options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/29",
+            "/units/13",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/43",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/31",
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/66",
+            "/skills/82",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/58",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9|search:f46db78a9a454e1b105b66dec59feac88836d45e9e76ac2adca64c6ffa1b27cb": {
+      "status": "accepted",
+      "fingerprint": "0da8c1d723eec376a25f6413bedf534c80a0743df7be80e7e352005dd3f3eb14",
+      "reason": "Reconciled four Army occurrences; inexpensive desert infantry with differing Order and defensive weapon choices.",
+      "description": "Daylami and Naffatun share BS 11, PH 10, ARM 1, one VITA, S2, MOV 10-10 cm and Terrain (Desert). Naffatun have WIP 14 and BTS 3, versus WIP 13 and BTS 0; their 11-point Regular options carry a Rifle plus either Heavy Flamethrower or Light Flamethrower (PS=6) and Grenades, including a Lieutenant choice. Daylami offer Rifle/Grenade Launcher, Marksman Rifle and Light Shotgun/Panzerfaust choices, including Infiltration with Camouflage (1 Use) on some loadouts. Hassassin Bahram lists Irregular options at 5–10 points as well as Regular options at 11–13; Haqqislam lists only the latter Regular choices. Naffatun specialize in inexpensive flame-template defense and command access, while Daylami offer disposable fire support and ambush options with source-specific Order availability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/15",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/40",
+            "/units/31",
+            "/filters/extras/17",
+            "/filters/extras/31",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/27",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/16",
+            "/skills/23",
+            "/skills/46",
+            "/skills/90",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/74",
+            "/weapons/75",
+            "/weapons/76",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/99",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a|search:fdc80cde1b29b7a96c0ef4fd888b9b540af535a2e80f7e6e51fed95c34e07312": {
       "status": "accepted",
       "fingerprint": "1fb716004ad3380916cd06f797dfa263cddb2bf845d5f654ad9729af421c71e6",
