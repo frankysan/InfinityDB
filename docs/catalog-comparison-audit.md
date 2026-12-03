@@ -5801,6 +5801,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 226 — cybercombat, infiltration and infantry roles
+
+Reconciled 13 exact Army occurrences across eight Units. Accepted Waveriders
+versus Cyberghosts, Jaan Staar versus Kiiutan Imposters, Raktorak versus Morat
+Vanguard Infantry and Yamabushi versus Shaolin Warrior Monks. Preserved device
+upgrades, transmutation profiles, Morat source-local Commlink and Lieutenant
+differences, and Regular versus Irregular/Impetuous assault packages.
+Updated two previously reviewed endpoints.
+
+Report: `local/research/catalog-comparisons/systematic-226-final.json`.
+724 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,401/1,699 items reviewed, including 480/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

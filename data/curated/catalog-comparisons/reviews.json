@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-o12-cybercombat-specialization",
+      "endpoints": [
+        "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060",
+        "search:d32c6e1400d0790948550cd65b3eb2f7fa75a0a802c7000b8fcc45ede9373f9a"
+      ]
+    },
+    {
+      "facet": "unit-kiiutan-character-specialization",
+      "endpoints": [
+        "search:12c3373e18f9310bfd23f10f08856537eb3872cb876b1ac706e753af465e2b3c",
+        "search:222cbfc4b5dcf478f435b75e9e3970b56e14cfecc74493d388d38b5eb7e87e06"
+      ]
+    },
+    {
+      "facet": "unit-morat-infantry-leadership",
+      "endpoints": [
+        "search:172f70833ce12ce059c97cbb351774f089449539c168b570f6a8d13f8a5ea52b",
+        "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a"
+      ]
+    },
+    {
+      "facet": "unit-martial-arts-assault-infantry",
+      "endpoints": [
+        "search:15c86d696d6be3c771b53596c6b967f04801a554d233a99c4bc44428fbb8e6af",
+        "search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7"
+      ]
+    },
+    {
       "facet": "unit-mercenary-forward-deception",
       "endpoints": [
         "search:41147f03441a750c07abb7a4c1aa121ecfd1589f5be6380919da344f70a0ad45",
@@ -7136,6 +7164,36 @@
     }
   },
   "itemReviews": {
+    "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d15daa17baefe06eb69440e678302e1adfad73450ba6b2b12b2a30030bb59cb3",
+      "reason": "Reconciled Torchlight occurrence; BTS 6 mobile hackers with Pitchers, specialized Oblivion and Trinity upgrades. Accepted comparison with Cyberghosts."
+    },
+    "search:d32c6e1400d0790948550cd65b3eb2f7fa75a0a802c7000b8fcc45ede9373f9a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "149212fccae3f1a830e38f1d80472b141623e671cdd7c8825080c13bd8a2ae6e",
+      "reason": "Reconciled two Army occurrences; WIP 14 BTS 6 hackers with Pitchers and Hacking Device Plus or Killer Hacking Device. Accepted comparison with Waveriders."
+    },
+    "search:12c3373e18f9310bfd23f10f08856537eb3872cb876b1ac706e753af465e2b3c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ac43fedcf1f3552d5b9165fe5367fe4fbe21d615d95791c01448e9a21e142dab",
+      "reason": "Reconciled Tohaa occurrence and both transmutation profiles; character Impersonation, close-combat and Viral Pistol specialization. Accepted comparison with Kiiutan Imposters."
+    },
+    "search:222cbfc4b5dcf478f435b75e9e3970b56e14cfecc74493d388d38b5eb7e87e06": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "73da0e2cc2b578f1a6c4c598ada8b61e331b23d9318fe147f8f5af2a1ae03b18",
+      "reason": "Reconciled two Army occurrences and both transmutation profiles; Impersonation and ranged/disruptive loadouts. Accepted comparison with Jaan Staar."
+    },
+    "search:15c86d696d6be3c771b53596c6b967f04801a554d233a99c4bc44428fbb8e6af": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "acd49786274ed8c9cc5cefaedd9d3cfb5d08aef88c6d89ae53bf6ecd532d2f0a",
+      "reason": "Reconciled two Army occurrences; Regular Martial Arts L3 assault, forward deployment, concealment and Paramedic choices. Accepted comparison with Shaolin Warrior Monks."
+    },
+    "search:172f70833ce12ce059c97cbb351774f089449539c168b570f6a8d13f8a5ea52b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "be63699fd2aefebac019bffe5e106a3e698d6be589e25f5d065303345ed7dc42",
+      "reason": "Reconciled Morat occurrence; leadership, NCO, Specialist Operative and optional Chain of Command. Accepted comparison with Morat Vanguard Infantry."
+    },
     "search:41147f03441a750c07abb7a4c1aa121ecfd1589f5be6380919da344f70a0ad45": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "08c1ad84eb32880e4cf4e22e97517f2437cad8fcb79126dd4220dc72b8ea8f18",
@@ -7318,8 +7376,8 @@
     },
     "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a8723fd0210b1bd135483d5474fe01cb872d35426af379abaa0f94bce520e3a9",
-      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, HMG BS Attack (-3), K1 Sniper Rifle and specialist options; preserved context-specific Lieutenant SWC and Commlink modifier. Accepted comparison with Securitate."
+      "fingerprint": "59b0925ed9fca4ef1029a9bdd40ce29462402f5b5a1870d12f6e4435bf7c8efb",
+      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, HMG BS Attack (-3), K1 Sniper Rifle and specialist options; preserved context-specific Lieutenant SWC and Commlink modifier. Accepted comparisons with Securitate and Raktorak."
     },
     "search:5c5fd249fa9ab66448ca28f3bd739c7142f89db3924abce1cac190884477f2f5": {
       "status": "reviewed-with-comparisons",
@@ -8048,8 +8106,8 @@
     },
     "search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "83e0d02673ad225c6cffef82cc200ab0e23bb3554ca9fa3178dbe0aa0922ff36",
-      "reason": "Reconciled two Army occurrences, four inexpensive smoke packages, Martial Arts L3, Stealth, Religious Troop and AVA differences. Accepted comparison with Morlocks."
+      "fingerprint": "f5ad0a425f2f58a91de5766426435e86339660d9ffeeb56ad83d58be5f7e7e06",
+      "reason": "Reconciled two Army occurrences, four inexpensive smoke packages, Martial Arts L3, Stealth, Religious Troop and AVA differences. Accepted comparisons with Morlocks and Yamabushi."
     },
     "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68": {
       "status": "reviewed-with-comparisons",
@@ -14113,6 +14171,294 @@
     }
   },
   "pairReviews": {
+    "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060|search:d32c6e1400d0790948550cd65b3eb2f7fa75a0a802c7000b8fcc45ede9373f9a": {
+      "status": "accepted",
+      "fingerprint": "b869ebc739f772536a67f25963d4e2d137891bf1157a194fc92f6e7b5ddc176a",
+      "reason": "Reconciled three Army occurrences; dedicated O-12 hackers with Pitchers and distinct device options.",
+      "description": "Waveriders and Cyberghosts are Regular BTS 6 hackers with Stealth, Pitchers, one VITA and S2. Waveriders have MOV 15-5 cm, BS 12, CC 18, PH 11, WIP 13, ARM 3, Mimetism (-3) and Terrain (Total). Their 20–23-point Torchlight options carry Boarding Shotgun or Submachine Gun, D-Charges and either Hacking Device with UPGRADE: Oblivion (+1B) or Killer Hacking Device with UPGRADE: Trinity (SR-1). Cyberghosts have MOV 10-10 cm, BS 11, CC 14, PH 10, WIP 14 and ARM 1; their 18–21-point O-12 and Starmada options carry Combi Rifle, Breaker Pistol and PARA CC Weapon (-3), with Hacking Device Plus or Killer Hacking Device. Cyberghosts emphasize higher WIP and broader device access, while Waveriders offer tougher mobile hackers and specialized program modifiers.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/49",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/59",
+            "/skills/113",
+            "/equips/3",
+            "/equips/4",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:12c3373e18f9310bfd23f10f08856537eb3872cb876b1ac706e753af465e2b3c|search:222cbfc4b5dcf478f435b75e9e3970b56e14cfecc74493d388d38b5eb7e87e06": {
+      "status": "accepted",
+      "fingerprint": "85a4427502b4e00a0cf784972f0f9beb61b2130bf8825442cde9d24d236e606e",
+      "reason": "Reconciled three Army occurrences, including active and transmuted profile distinctions for both Impersonation characters.",
+      "description": "Jaan Staar and Kiiutan Imposters share BS 12, WIP 13, MOV 10-10 cm, S2, Regular Orders, two-VITA profiles, Courage, Stealth, Impersonation (IMP-2) and Surprise Attack (-3). Both start with ARM 2, BTS 6, PH 11, Dodge (+3) and Transmutation (1); their alternate profiles have ARM 0 and BTS 0. Jaan retains PH 11 while the ordinary Kiiutan drops to PH 10. Jaan has CC 22 instead of 17 and CC Attack (-3, +1B) in both profiles; his 30-point, 1-SWC loadout carries Light Shotgun, Shock Mine, Viral Pistol (+1B) and Viral CC Weapon (PS=7). Kiiutan offer 27–29-point, 0.5-SWC loadouts with Combi Rifle/Zapper or Submachine Gun/E/Mitter, Viral Pistol and CC Weapon. Jaan specializes in close-combat and pistol pressure, while the ordinary Imposters offer alternative ranged and disruptive weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/12",
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/15",
+            "/filters/extras/31",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/40",
+            "/skills/59",
+            "/skills/62",
+            "/skills/74",
+            "/skills/78",
+            "/skills/81",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/97",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/172",
+            "/weapons/176",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:172f70833ce12ce059c97cbb351774f089449539c168b570f6a8d13f8a5ea52b|search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a": {
+      "status": "accepted",
+      "fingerprint": "3bbbd763648008ca21d7c598e00ec278fb29a777922d15921f3215d382b1e07f",
+      "reason": "Reconciled three Army occurrences; Morat character leadership and specialist versus standard infantry support, preserving source-specific Commlink and Lieutenant modifiers.",
+      "description": "Raktorak and Morat Vanguard Infantry share MOV 10-10 cm, PH 12, WIP 13, one VITA, S2, Religious Troop, Warhorse and Regular Orders. Raktorak improves BS from 11 to 12, CC from 15 to 17, ARM from 1 to 2 and BTS from 3 to 6, with Number 2, Specialist Operative, Terrain (Total), Combat Instinct and NCO. His 23–27-point Morat loadouts include Combi Rifle/Heavy Flamethrower, Vulkan Shotgun (with optional Chain of Command) or Red Fury. Vanguard offer 14–23-point infantry with Combi Rifle, HMG, K1 Sniper Rifle or Missile Launcher, Forward Observer, Paramedic, Lieutenant and Commlink/Specialist Operative options. The Morat sectorial Commlink adds (+1) and its Lieutenant costs zero SWC rather than the Combined Army's 1 SWC. Raktorak emphasizes leadership, individual resilience and short-range combat; Vanguard provide economical line infantry and wider support choices.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/24",
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/52",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/92",
+            "/skills/97",
+            "/equips/7",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/89",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/143",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:15c86d696d6be3c771b53596c6b967f04801a554d233a99c4bc44428fbb8e6af|search:68317d0f2ed2225bfef0d85a2152cdcbc028fc62726b2bc86ad9c3f7ac1893b7": {
+      "status": "accepted",
+      "fingerprint": "3134258b57782e24cd1e8855b83993eef783dc29edd8567c3a401e9004588452",
+      "reason": "Reconciled four Army occurrences; Martial Arts L3 assault troops with different Orders, concealment, Dodge and utility.",
+      "description": "Yamabushi and Shaolin Warrior Monks share CC 23, PH 13, ARM 1, one VITA, S2, Martial Arts L3, Stealth and Religious Troop. Yamabushi have MOV 15-5 cm, BS 11, WIP 13 and BTS 3, Forward Deployment (+10), Dodge (+5), Frenzy, Mimetism (-3), Dogged and CC Attack (Shock). Their 15–17-point Regular options carry Chain Rifle, Heavy Pistol and DA CC Weapon (PS=4), with Panzerfaust, Tactical Bow, Shock Mine, Paramedic and Camouflage (1 Use) choices. Shaolin have MOV 10-10 cm, BS 10, WIP 14, BTS 0, Dodge (+2.5), Impetuous and No Cover, generating Irregular and Impetuous Orders. Their 5–10-point loadouts use smoke alongside Chain Rifle, Boarding Shotgun or Combi Rifle and Shock or DA CC Weapon (PS=5). Yamabushi emphasize forward position, Regular Orders and versatile concealed assault; Shaolin emphasize inexpensive smoke-supported melee and extra Impetuous activations.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/extras/44",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/34",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/9",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/7",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/28",
+            "/skills/39",
+            "/skills/41",
+            "/skills/57",
+            "/skills/59",
+            "/skills/74",
+            "/skills/82",
+            "/skills/88",
+            "/skills/94",
+            "/equips/7",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/78",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/149",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/166"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:41147f03441a750c07abb7a4c1aa121ecfd1589f5be6380919da344f70a0ad45|search:cd1d3a3b3d6b986eb5b1349de366834345fe9903e6d2a69484882fe50e258cc2": {
       "status": "accepted",
       "fingerprint": "b274dfbdeba21dbd087398fd9c675500014046a7f8e92224cc49c090bba40afb",
