@@ -5519,6 +5519,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 208 — JSA concealed troops, command support and close assault
+
+Reconciled twenty-two exact Army and Reinforcement occurrences across
+eight Units. Accepted Ninjas versus Oniwaban, Ryuken Unit-9 versus Raiden
+Seibutai, Keisotsu versus Kempeitai, and Kyojin Killers versus Myrmidons.
+Preserved the Hayabusa Reinforcement Ninja's separate deployment and
+loadouts, source-specific sniper availability, Commlink (+1) identity and
+Ikari exception, option-level deployment packages and distinct Order types.
+
+Report: `local/research/catalog-comparisons/systematic-208-final.json`.
+668 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,296/1,699 items reviewed, including 375/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

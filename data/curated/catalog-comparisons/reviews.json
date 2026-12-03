@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-concealed-ninja-assault",
+      "endpoints": [
+        "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a",
+        "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad"
+      ]
+    },
+    {
+      "facet": "unit-jsa-minelayer-fire-support",
+      "endpoints": [
+        "search:625138b8394e90030c11e3c20157f1d55b1c7ef2712e093c47de9358baa0d56c",
+        "search:ad81a492b86ce13fd83addfeea9a88ef232cbf10c45959cd4ac2c7d8080c6640"
+      ]
+    },
+    {
+      "facet": "unit-jsa-line-infantry-command-support",
+      "endpoints": [
+        "search:84e283ead193151041189b983b7660e2cb621a0f8c25d114bd2fa4ef1016a0e8",
+        "search:9fbc9a7280fc6c9e13683b742cfb858c0ed8877bfd4d027af6f8e022d1926e71"
+      ]
+    },
+    {
+      "facet": "unit-low-cost-close-assault",
+      "endpoints": [
+        "search:653d03942f30bdff8e17b9445e5812c863a06eac9e5024ac98ad2a0120896670",
+        "search:b7c11f508074545752f73c47d01e1713e823c663b237594aa84f62647469796c"
+      ]
+    },
+    {
       "facet": "unit-religious-assault-characters",
       "endpoints": [
         "search:5c6c5ee78feb1c085c680e707071c2f70596856bb164f8052c9a2c26135c5d0a",
@@ -6744,6 +6772,46 @@
     }
   },
   "itemReviews": {
+    "search:625138b8394e90030c11e3c20157f1d55b1c7ef2712e093c47de9358baa0d56c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7cb081386ba420df6d0469e7532f5cddb8260f5fba47b62b5abde7713f09dcfa",
+      "reason": "Reconciled two Army occurrences; Minelayer, X Visor, Mimetism (-6), and distinct Camouflage (1 Use) and Forward Deployment packages. Accepted comparison with Raiden Seibutai."
+    },
+    "search:653d03942f30bdff8e17b9445e5812c863a06eac9e5024ac98ad2a0120896670": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1f8b7a07777e6a3619697f4e2b27b4beedc3a36ce81739034f5988df016a1f14",
+      "reason": "Reconciled two Army occurrences; inexpensive Irregular close assault with Forward Deployment, Super-Jump, Camouflage (1 Use) and CC Attack (+1B). Accepted comparison with Myrmidons."
+    },
+    "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "43ab5013bf29f91891fe81bdd1acaf8cbc8bac31f32ac1f55e203a16d3c33afe",
+      "reason": "Reconciled seven Army and Reinforcement occurrences; standard concealed infiltration and specialist options, source-specific sniper availability, and separate Hayabusa Reinforcement profiles. Accepted comparison with Oniwaban."
+    },
+    "search:84e283ead193151041189b983b7660e2cb621a0f8c25d114bd2fa4ef1016a0e8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3ebfaf9e79087e64bfa1bd964d04db47baf0c6cfa0afe9982ece038323b55ad0",
+      "reason": "Reconciled three Army occurrences; inexpensive Regular line infantry, specialist and Lieutenant options, with locally resolved Commlink (+1) option absent from Ikari. Accepted comparison with Kempeitai."
+    },
+    "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce912cdc44387fda6464ff98659da47d436cbdbb68fc2b9865a01c64fe0f654f",
+      "reason": "Reconciled two Army occurrences; Infiltration (PH=18), Martial Arts L4, Monofilament and E/M CC weapons, and Lieutenant option. Accepted comparison with Ninjas."
+    },
+    "search:9fbc9a7280fc6c9e13683b742cfb858c0ed8877bfd4d027af6f8e022d1926e71": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0c29347ab53d8e68f4a1f5e8d23bf841932c1ca56ed5eb7df1b1bf3f36408012",
+      "reason": "Reconciled two Army occurrences; Sixth Sense, Number 2, Chain of Command, Spitfire and MSV L2 marksman options. Accepted comparison with Keisotsu."
+    },
+    "search:ad81a492b86ce13fd83addfeea9a88ef232cbf10c45959cd4ac2c7d8080c6640": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dce5dea97fec072dd96062e2400c96e4e09b4fd16689ffeb6efb652150362620",
+      "reason": "Reconciled two Army occurrences; Hidden Deployment, Minelayer, X Visor, Immunity (Shock) and heavy fire support. Accepted comparison with Ryuken Unit-9."
+    },
+    "search:b7c11f508074545752f73c47d01e1713e823c663b237594aa84f62647469796c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6bc6d495f69424847159eb18da71d70ac05a651f752e3c799e9ad5b981f6b8cb",
+      "reason": "Reconciled two Army occurrences; Regular close-assault troops with Mimetism (-6), Martial Arts L3, smoke and broader ranged or Hacker options. Accepted comparison with Kyojin Killers."
+    },
     "search:3a592724fcc20cc671cf88d186b31409f903fae50d9a8f497ffc68e06cd1f0d7": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6ea2732f8a971b19b5fa3672dd7b93022763504f8fa9056df13967043304b8e4",
@@ -13186,6 +13254,440 @@
     }
   },
   "pairReviews": {
+    "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a|search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
+      "status": "accepted",
+      "fingerprint": "2e33e94990ca66ec79dee3354d18001d259eff34253a941d96eb73fe8ab1135d",
+      "reason": "Reconciled nine Army occurrences, including the distinct Hayabusa Reinforcement Ninja; comparable concealed melee troops with different infiltration modifiers and specialist packages.",
+      "description": "Standard Ninjas and Oniwaban share BS 11, ARM 1, BTS 0, PH 12, MOV 10-10 cm, one VITA, S2, Regular Orders, Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Mimetism (-6), Courage, Stealth and Terrain (Total). Ninjas have CC 23, WIP 13, Martial Arts L3, CC Attack (Shock), Dodge (+2.5) and Climbing Plus. Their 24–33-point options include Tactical Bow (+1SD)/Shock Mine, Submachine Gun, Hacking Device, Killer Hacking Device or Boarding Shotgun Forward Observer; a 31-point MULTI Sniper Rifle option is listed in JSA, Shindenbutai and Oban only. All standard options carry DA CC Weapon (PS=6). Oniwaban have CC 24, WIP 14, Martial Arts L4, Dodge (+5), Infiltration (PH=18) and 29–30-point Boarding Shotgun or Submachine Gun loadouts with Nanopulser, Monofilament CC Weapon and E/M CC Weapon (PS=5), plus a 30-point/1 SWC Lieutenant option. Hayabusa's 22–24-point Reinforcement Ninjas instead have Hacker, Killer Hacker or Forward Observer options and lack Camouflage, Hidden Deployment, Infiltration, Surprise Attack and Climbing Plus. Standard Ninjas offer broader specialist and ranged roles; Oniwaban emphasize more reliable advanced infiltration and close-combat lethality.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/43",
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/4",
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/50",
+            "/filters/extras/55",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/45",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/23",
+            "/skills/24",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/74",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/weapons/6",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/105",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/166"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:625138b8394e90030c11e3c20157f1d55b1c7ef2712e093c47de9358baa0d56c|search:ad81a492b86ce13fd83addfeea9a88ef232cbf10c45959cd4ac2c7d8080c6640": {
+      "status": "accepted",
+      "fingerprint": "b19fa2fa2e137cc4adc5d1a2b37f89cba325639f722a45ecf20279bc4eb0adcd",
+      "reason": "Reconciled four Army occurrences; JSA medium infantry Minelayers with X Visor, Shock Mines and Heavy Rocket Launcher options but distinct deployment packages.",
+      "description": "Ryuken Unit-9 and Raiden Seibutai share BTS 3, PH 11, MOV 10-10 cm, one VITA, S2, Regular Orders, Courage, Minelayer, X Visor, Surprise Attack (-3), Shock Mines and Heavy Rocket Launcher options costing 1.5 SWC. Ryuken has BS 12, CC 17, WIP 14, ARM 2, Mimetism (-6) and Decoy (1). Its 23-point Heavy Rocket Launcher option has Camouflage (1 Use) and Heavy Pistol, while the 22-point Submachine Gun and 25-point Killer Hacker options instead have Forward Deployment (+20), D-Charges and Breaker Pistol (+1B). Raiden has BS 13, CC 16, WIP 13, ARM 3, Mimetism (-3), Hidden Deployment and Immunity (Shock). Its 25-point Heavy Rocket Launcher and 33-point/2 SWC Missile Launcher options both carry Breaker Pistol. Ryuken provides stronger Mimetism and flexible forward-deployed objective utility; Raiden provides more durable hidden heavy fire support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/10",
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/22",
+            "/skills/40",
+            "/skills/57",
+            "/skills/58",
+            "/skills/62",
+            "/skills/68",
+            "/skills/73",
+            "/skills/113",
+            "/equips/15",
+            "/equips/17",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/149",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:84e283ead193151041189b983b7660e2cb621a0f8c25d114bd2fa4ef1016a0e8|search:9fbc9a7280fc6c9e13683b742cfb858c0ed8877bfd4d027af6f8e022d1926e71": {
+      "status": "accepted",
+      "fingerprint": "77285dcce8bf17e41a9945aad640c1d5af07637b1a0c4b9bed8b4043637f28d1",
+      "reason": "Reconciled five Army occurrences; comparable JSA light infantry with complementary line-troop and command-support roles, preserving the local Commlink identity and Ikari exception.",
+      "description": "Keisotsu and Kempeitai share CC 17, PH 10, ARM 1, BTS 0, MOV 10-10 cm, one VITA, S2, Regular Orders, Courage, Pistol and CC Weapon. Keisotsu have BS 11 and WIP 12, with 9–18-point AP Rifle, Combi Rifle, HMG, Missile Launcher and Thunderbolt options (the last with BS Attack (-3)); Hacker with ECM: Hacker (-6) and Crazykoala, Forward Observer with Flash Pulse (PS=6), Paramedic and AP Rifle or Combi Rifle Lieutenant alternatives provide inexpensive specialist and command roles. The 12-point Commlink (+1)/Specialist Operative is present in JSA and Oban but absent from Ikari. Kempeitai have BS 12, WIP 14, Number 2 and Sixth Sense. Their 17–22-point options include Boarding Shotgun or Combi Rifle Chain of Command, Spitfire, or Shock Marksman Rifle with MSV L2; all also carry PARA CC Weapon (-3). Keisotsu provide economical Orders, specialists and Lieutenant options, while Kempeitai offer enhanced command continuity and more capable support firepower.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/6",
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/41",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/16",
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/40",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/24",
+            "/skills/28",
+            "/skills/31",
+            "/skills/40",
+            "/skills/46",
+            "/skills/49",
+            "/skills/61",
+            "/skills/63",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/13",
+            "/equips/31",
+            "/weapons/12",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/43",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/148",
+            "/weapons/154",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:653d03942f30bdff8e17b9445e5812c863a06eac9e5024ac98ad2a0120896670|search:b7c11f508074545752f73c47d01e1713e823c663b237594aa84f62647469796c": {
+      "status": "accepted",
+      "fingerprint": "582e7a876827523b7ff4ddba5dbb227d321fbe161765a968369ec5c889b08a13",
+      "reason": "Reconciled four Army occurrences; inexpensive close-assault troops sharing CC 21 and PH 13 but contrasting Order types, movement and support.",
+      "description": "Kyojin Killers and Myrmidons share CC 21, PH 13, BTS 0, MOV 10-10 cm, one VITA, S2, Stealth, Mimetism and access to DA CC Weapon. Kyojin Killers have BS 11, WIP 12, ARM 0, Mimetism (-3), CC Attack (+1B), Surprise Attack (-3), Camouflage (1 Use), Forward Deployment (+20), Super-Jump, Terrain (Total) and Religious Troop. Their 15–18-point/0 SWC Irregular options carry Heavy Flamethrower/Flammenspeer or Light Flamethrower/Contender, plus Pistol and DA CC Weapon (PS=6). Myrmidons have BS 12, WIP 13, ARM 2, Mimetism (-6), Martial Arts L3, Courage, Dodge (+5) and Frenzy. Their 16–30-point Regular options all carry Smoke Grenades and Pistol, with Chain Rifle, Boarding Shotgun, Combi Rifle, Spitfire or Combi Rifle Hacker and AP or DA CC Weapon (PS=5). Kyojin Killers offer inexpensive advanced deployment and direct-template close assault; Myrmidons offer stronger protection, Regular Orders, smoke and broader ranged or specialist support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/16",
+            "/filters/extras/41",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/16",
+            "/filters/extras/36",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/23",
+            "/skills/37",
+            "/skills/39",
+            "/skills/40",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/74",
+            "/skills/82",
+            "/skills/113",
+            "/equips/3",
+            "/weapons/6",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/47",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/76",
+            "/weapons/93",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/152",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:5c6c5ee78feb1c085c680e707071c2f70596856bb164f8052c9a2c26135c5d0a|search:6b72e82c203f2008b45f8f2f48c748f4c7fee2901df77df8909c17f4793d7f5e": {
       "status": "accepted",
       "fingerprint": "7e0685c6ff843c71f276d8099e51b3c78c2aecd23631e664bc9bcebd0698d6c2",
