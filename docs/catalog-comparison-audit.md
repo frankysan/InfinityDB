@@ -5785,6 +5785,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 225 — high-fan-out mercenary forward deception
+
+Reconciled 94 exact Army occurrences across 48 members: 46 Aïda Swanson
+(five standard, 41 mercenary) and 48 Father Lucien Sforza (five standard,
+41 mercenary, two reinforcement). Accepted Aïda versus Sforza. Preserved
+standard versus mercenary Aïda CC, Minelayer, concealment and CC Weapon
+differences, Sforza's Holoprojector and Albedo alternatives, and the restricted
+reinforcement loadout and source ordering. Resolved modifiers locally.
+
+Report: `local/research/catalog-comparisons/systematic-225-final.json`.
+720 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,395/1,699 items reviewed, including 474/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
