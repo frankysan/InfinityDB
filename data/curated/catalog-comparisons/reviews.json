@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-tekdraken-variants",
+      "endpoints": [
+        "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa",
+        "search:3f0a66095eef0539c0e39de934729100b4c02b50d143dcc0a8c2c6281d731ab8"
+      ]
+    },
+    {
+      "facet": "unit-line-infantry",
+      "endpoints": [
+        "search:3e1a04ef0ab67730adb163fc2ddfa60ebbd557b5783ba7d1872cc3acf01fafbf",
+        "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68"
+      ]
+    },
+    {
+      "facet": "unit-airborne-specialists",
+      "endpoints": [
+        "search:3e648f76fc4fc801dce1aede8c1c946bb575567ca515d481932c250851c2c32d",
+        "search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af"
+      ]
+    },
+    {
+      "facet": "unit-combat-doctors",
+      "endpoints": [
+        "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4",
+        "search:3eaf782ebcd8202a2cc40cf5b17868e2d08e44833d6ff11aaa4a572cb4f8a04a"
+      ]
+    },
+    {
+      "facet": "unit-visor-forward-observers",
+      "endpoints": [
+        "search:4021cc633bd20b4ae0d254316232a1f34b87d529c86087d7cf81f561d72ba069",
+        "search:52d7639137ef5ea612f1553874256bbec0ec2793baffb89f94b4b77bd2a491ba"
+      ]
+    },
+    {
       "facet": "unit-oniwaban-assassins",
       "endpoints": [
         "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14",
@@ -7444,6 +7479,41 @@
     }
   },
   "itemReviews": {
+    "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "94978babc76e47c2121ec7b44fe0c7a6c78bbff2ac918f05ca1054a882ac6807",
+      "reason": "Reconciled exact Next Wave occurrence, all four ranged loadouts, Irregular Orders, shared Tekdraken characteristics and local Plasma Carbine identity. Accepted comparison with Steeljaws."
+    },
+    "search:3f0a66095eef0539c0e39de934729100b4c02b50d143dcc0a8c2c6281d731ab8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b39ea8269ee548f83831fba7d10c1885112d4b8186c91857f73ffaf5b627a426",
+      "reason": "Reconciled exact Next Wave occurrence, both melee and utility loadouts, Irregular Orders, modifiers and local Armed Turret identity. Accepted comparison with Blackhearts."
+    },
+    "search:3e1a04ef0ab67730adb163fc2ddfa60ebbd557b5783ba7d1872cc3acf01fafbf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b4f51f34d8890edfaa11346ef9079f24bcb74299d2fefcde6746d73dc33825e6",
+      "reason": "Reconciled exact Tohaa occurrence and all eight loadouts, including locally resolved Commlink (+1), specialist and Lieutenant alternatives. Accepted comparison with Fusiliers."
+    },
+    "search:3e648f76fc4fc801dce1aede8c1c946bb575567ca515d481932c250851c2c32d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "25f65a92cf14b60ba96ebab25f217012f04ebe9143232e90f7e9622d93749cf4",
+      "reason": "Reconciled exact Next Wave occurrence, airborne modifiers, three attack or specialist packages and Jet Propulsion. Accepted comparison with Tiger Soldiers."
+    },
+    "search:3eaf782ebcd8202a2cc40cf5b17868e2d08e44833d6ff11aaa4a572cb4f8a04a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84cc426bc9aab0fdd0118d413475110469c06b36dd701d34f638346c306eb62e",
+      "reason": "Reconciled both exact Army variants, Doctor and MediKit, martial and movement skills, both loadouts and AVA differences. Accepted comparison with Bipandra."
+    },
+    "search:4021cc633bd20b4ae0d254316232a1f34b87d529c86087d7cf81f561d72ba069": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f56aff6177f8e5b50e1d24ac7320e571c78584aef469afe433d3b29efb582847",
+      "reason": "Reconciled five exact Army and Reinforcement occurrences, MSV1, standard specialist loadouts, Neoterra Chain of Command and distinct Reinforcement profile. Accepted comparison with Bagh-Mari."
+    },
+    "search:52d7639137ef5ea612f1553874256bbec0ec2793baffb89f94b4b77bd2a491ba": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4ba756cb073b330c2cd971b9de1e235c452b2fed212aeffb9387a433e43c3d96",
+      "reason": "Reconciled exact Acontecimento occurrence, all eight loadouts, MSV1, Mimetism, NCO, Forward Observer and command alternatives. Accepted comparison with Quinn."
+    },
     "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b9fd2c135720a24529719df7b215ac52ac47d6f7175d4bdaca183db6b10c9916",
@@ -7491,8 +7561,8 @@
     },
     "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "872170f03c3aa28e6b4a858b69316eb85dd8135cce8dde032dc9b86a10406336",
-      "reason": "Reconciled three exact Army occurrences, Doctor and MediKit modifiers and separate Tactical Awareness option. Accepted comparison with Tokusetsu."
+      "fingerprint": "8b3fb16c4f722ee2bb9c0974b9258f6966b848f499056b2bdc14b98d69158fef",
+      "reason": "Reconciled three exact Army occurrences, Doctor and MediKit modifiers and separate Tactical Awareness option. Accepted comparisons with Tokusetsu and Infirmarers."
     },
     "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f": {
       "status": "reviewed-with-comparisons",
@@ -8191,8 +8261,8 @@
     },
     "search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d4888c0cbf7d6319e72f4e80367747d32af394db4cd03be13a7c58c462293e23",
-      "reason": "Reconciled three Army occurrences; airborne BS 13 fire support, Mimetism, Jet Propulsion and Hacker/Paramedic alternatives. Accepted comparison with Liu Xing."
+      "fingerprint": "59e1c44f63dca35ec015a75057c908cfa6545826260f5daf505974ce07ba825b",
+      "reason": "Reconciled three Army occurrences; airborne BS 13 fire support, Mimetism, Jet Propulsion and Hacker/Paramedic alternatives. Accepted comparisons with Liu Xing and Cliff-Jumpers."
     },
     "search:3f42561f12e39a55e5f5c01565017a2c125442dc8f411147c80785cef6145e2c": {
       "status": "reviewed-with-comparisons",
@@ -8681,8 +8751,8 @@
     },
     "search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9f5702f235b7118ab596b2986ccbc2a4d81e8425cee3758255afc750ff814869",
-      "reason": "Reconciled five Army occurrences, core Regular line infantry loadouts, characteristic priorities, Forward Observer Deployable Repeater, Commlink availability and AVA. Accepted comparison with Zhanshi."
+      "fingerprint": "05422755deaae3b7bad2546550955bd5af1e1ac1c48e12aa006a981ca6c68e2f",
+      "reason": "Reconciled five Army occurrences, core Regular line infantry loadouts, characteristic priorities, Forward Observer Deployable Repeater, Commlink availability and AVA. Accepted comparisons with Zhanshi and Kamael."
     },
     "search:aa092edf6caa609b1fd01ea23b13fc265b2884be4058c57723b889dac93f84d6": {
       "status": "reviewed-with-comparisons",
@@ -14741,6 +14811,487 @@
     }
   },
   "pairReviews": {
+    "search:3589fd2f0c3d763af2974eb4c81afbed1a42c9107e1e1629c091f48946d28ffa|search:3f0a66095eef0539c0e39de934729100b4c02b50d143dcc0a8c2c6281d731ab8": {
+      "status": "accepted",
+      "fingerprint": "29bf0533690678b4dc4b3fbc1d301656fbe6279e2b2e905727b9d617e6f106cb",
+      "reason": "Both are Irregular S5 Tekdrakens with two VITA, MOV 15-10 cm, ARM 2, BTS 3, WIP 13, Technorganic, Critical Immunity, Mimetism (-3), Terrain (Total), Religious Troop and AVA 4.",
+      "description": "Blackhearts have BS 13, CC 17, PH 12, BS Attack (+1B), Discover (+3) and Dodge (+5 cm). Their 25–29-point packages provide Contender, MULTI Marksman Rifle, Plasma Carbine or Thunderbolt (AP), with Panzerfaust, E/Marat and AP Heavy Pistol, and selected Mine Dispenser (Viral) or E/M Carbine options. Steeljaws have BS 10, CC 23, PH 13, Martial Arts L2, CC Attack (AP), Dodge (-3 and +5 cm) and Climbing Plus. Their 18-point Sensor or 19-point Armed Turret (Combi R.) package includes Flash Pulse, Grenades, Boarding Pistol and Viral CC Weapon (PS=4), with Viral Mine on the Sensor option. Blackhearts emphasize ranged combat; Steeljaws offer cheaper melee and utility alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/25",
+            "/filters/extras/42",
+            "/filters/extras/54",
+            "/filters/extras/63",
+            "/filters/weapons/75",
+            "/units/12",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/29",
+            "/skills/38",
+            "/skills/39",
+            "/skills/53",
+            "/skills/58",
+            "/skills/63",
+            "/skills/74",
+            "/skills/106",
+            "/weapons/8",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/42",
+            "/weapons/56",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/101",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/127",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/167",
+            "/weapons/172",
+            "/weapons/175"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:3e1a04ef0ab67730adb163fc2ddfa60ebbd557b5783ba7d1872cc3acf01fafbf|search:a71648a98264a0cb1509d4109b09bd33a0646e134aa51fedc013639564ff0a68": {
+      "status": "accepted",
+      "fingerprint": "6b74f4a754859be73e822d79de97fcf66c3f0edfa4acd39dd736998d02893dc1",
+      "reason": "Both are inexpensive Regular S2 line infantry with Combi Rifle, Hacker, Forward Observer, Paramedic and Lieutenant options.",
+      "description": "Kamael have BS 11, PH 11 and WIP 13, compared with Fusiliers' BS 12, PH 10 and WIP 12; both have ARM 1, BTS 0 and MOV 10-10 cm. Kamael cost 12–18 points and offer Spitfire or Sniper Rifle support, whereas Fusiliers cost 10–18 points and offer HMG, Missile Launcher or MULTI Sniper Rifle. Both have Forward Observer with Deployable Repeater, Paramedic with MediKit and Hacker with Hacking Device. Kamael have a 14-point Commlink (+1) Specialist Operative option, compared with the 12-point Fusilier equivalent absent from White Company. Kamael have Total AVA, while Fusiliers have Total AVA except Neoterra (5).",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/3",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/3",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/3",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/3"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/46",
+            "/skills/61",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/153",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:3e648f76fc4fc801dce1aede8c1c946bb575567ca515d481932c250851c2c32d|search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af": {
+      "status": "accepted",
+      "fingerprint": "f50602ebe82e47964810a6d56c8bdd4384ed330eb6e42655fb9d7ae5efa54857",
+      "reason": "Both are Regular airborne S2 infantry with Mimetism (-3), Parachutist, Combat Jump and Super-Jump (Jet Propulsion), with different offensive and specialist packages.",
+      "description": "Cliff-Jumpers have BS 12, PH 10, WIP 13, ARM 1, BTS 3, BS Attack (+1B), Dodge (+3) and Combat Jump (PH=13). Their 21–23-point zero-SWC options offer Light Shotgun/Heavy Flamethrower/PARA Mine, Killer Hacker with Submachine Gun and Zapper, or Forward Observer with Boarding Shotgun, Flash Pulse and PARA Mine. Tiger Soldiers have BS 13, PH 12, WIP 14, ARM 2, BTS 0 and Terrain (Total), with 20–29-point Boarding Shotgun, Spitfire, Hacker or Paramedic options. Cliff-Jumpers offer inexpensive offensive and specialist packages; Tiger Soldiers offer stronger base characteristics and conventional hacking or medical support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/32",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/36",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/32",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/27",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/37",
+            "/skills/63",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4|search:3eaf782ebcd8202a2cc40cf5b17868e2d08e44833d6ff11aaa4a572cb4f8a04a": {
+      "status": "accepted",
+      "fingerprint": "3a69d9c13a011c77126f36d36615c19ff5f8b6a51e0cf13bb1481d3ca55e3146",
+      "reason": "Both are Regular WIP 13, ARM 2, BTS 3 Doctors with MediKit, one VITA and different combat or recovery options.",
+      "description": "Infirmarers have CC 21, BS 13, MOV 15-5 cm, Martial Arts L1, Dodge (+2.5 cm), Religious Troop, Stealth and Terrain (Total). Their 17-point Boarding Shotgun or 20-point Combi Rifle packages include Boarding Pistol and Shock CC Weapon (PS=7). Bipandra has CC 17, BS 12, MOV 10-10 cm, Dodge (+2.5 cm), Immunity (Shock) and Doctor (ReRoll -3), with MediKit (+1B). Her 23-point Combi Rifle option has Nanopulser (+1B), while the 25-point alternative adds Tactical Awareness instead. Infirmarers offer less expensive mobile combat doctors; Bipandra adds distinct medical modifiers and a Tactical Order option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/9",
+            "/filters/extras/46",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/8",
+            "/filters/extras/43",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/54",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/40",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/39",
+            "/skills/58",
+            "/skills/59",
+            "/skills/67",
+            "/equips/7",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/147"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:4021cc633bd20b4ae0d254316232a1f34b87d529c86087d7cf81f561d72ba069|search:52d7639137ef5ea612f1553874256bbec0ec2793baffb89f94b4b77bd2a491ba": {
+      "status": "accepted",
+      "fingerprint": "74fa85cba561c30ff3b6d5e22330b1350a7a61a140ab8b9a51110287532b1e90",
+      "reason": "Both have BS 13, WIP 13, ARM 2, BTS 3, MSV1 and Warhorse in standard Army profiles, including Forward Observer options.",
+      "description": "Quinn's standard 26-point Forward Observer alternatives provide MULTI Marksman Rifle or MULTI Rifle with Disco Baller, Flash Pulse, D-Charges and Boarding Pistol (+1B). He has Immunity (ARM), with a Neoterra-only 24-point Chain of Command alternative and a distinct 24-point Code Capital Reinforcement profile using Shock Marksman Rifle, Flash Pulse and Breaker Pistol (+1B), without Warhorse or Immunity (ARM). Bagh-Mari have Mimetism (-3), Number 2, NCO and Terrain (Total); their 22-point Forward Observer has Boarding Shotgun (+1B), Flash Pulse and D-Charges. Other 21–30-point Bagh-Mari options include Combi Rifle, HMG, Hacker, Paramedic, Minelayer with MULTI Sniper Rifle, and Lieutenant. Quinn provides a focused visor specialist character; Bagh-Mari provide a broader infantry roster and NCO support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/5",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/5",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/6",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/6",
+            "/filters/extras/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/66",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/148",
+            "/weapons/149",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14|search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
       "status": "accepted",
       "fingerprint": "c7078005a2a52c1065f5e3574ba04d70b9cfa351fba18e769a6e027b48b0b696",

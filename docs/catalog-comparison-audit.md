@@ -5998,6 +5998,19 @@ Report: `local/research/catalog-comparisons/systematic-239-final.json`.
 1,459/1,699 items reviewed, including 538/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 240 — Tekdrakens, line and specialist infantry
+
+Reconciled 23 distinct exact Army occurrences across 13 members and ten Units.
+Accepted Blackhearts versus Steeljaws, Kamael versus Fusiliers, Cliff-Jumpers
+versus Tiger Soldiers, Infirmarers versus Bipandra, and Quinn versus Bagh-Mari.
+Resolved local Commlink, Plasma Carbine and Armed Turret identities.
+Completed seven pending Unit reviews and refreshed three existing reviews.
+
+Report: `local/research/catalog-comparisons/systematic-240-final.json`.
+769 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,466/1,699 items reviewed, including 545/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
