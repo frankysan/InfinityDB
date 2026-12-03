@@ -5483,6 +5483,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 206 — infiltrating assault, engineers, airborne troops and Hassassin characters
+
+Reconciled twelve exact Army occurrences across eight Units. Accepted
+Andromeda versus Malignos, Trisha N33 versus Carlota Kowalsky, Crusader
+Brethren versus Akalis, and Hassassin Husam Yasbir versus Hussein Al-Djabel.
+Preserved Infiltration modifiers, Malignos Dazer equipment, Moriarty's
+attached Servant and disabled standalone option, Jet Propulsion and
+Yasbir's separate Holomask and Parachutist/Decoy loadouts. All referenced
+skill, equipment, weapon identities and source-local modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-206-final.json`.
+660 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,280/1,699 items reviewed, including 359/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-infiltrating-specialist-assault",
+      "endpoints": [
+        "search:0fa3b4de31ba5fc9b46472286d969052c9058f72d0fd92885344c928727d9c90",
+        "search:de3f444dbb65a1fc56d9ed8d9317ddb1756095bb31a9c9b48317654ea49d0693"
+      ]
+    },
+    {
+      "facet": "unit-character-engineer-utility",
+      "endpoints": [
+        "search:49f87122678ef873eea243b06c3f8ec2c7b1ec1fb8f498ebbf5141eb6b74173d",
+        "search:d463e64fa181577899fd48468ac23e9b4b10be394a0f96b831a0a32ce69c023a"
+      ]
+    },
+    {
+      "facet": "unit-panoceania-jet-propulsion-assault",
+      "endpoints": [
+        "search:341813f4a2ea44d03e6cfcbd274c4ad3e9fab07270bf79b05c4a7345f3ad5035",
+        "search:edde5ed5315752a9fa5a0cf1ab1cf52217a93bef31c9efd969fe9f2b2f2a866a"
+      ]
+    },
+    {
+      "facet": "unit-hassassin-deceptive-assault-characters",
+      "endpoints": [
+        "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59",
+        "search:25a79025c406052913cd64d5e6cdc36786d873cb7196d643d06c8f272d8fdf45"
+      ]
+    },
+    {
       "facet": "unit-combat-doctor-characters",
       "endpoints": [
         "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766",
@@ -6688,6 +6716,46 @@
     }
   },
   "itemReviews": {
+    "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c4016289d112e467cbcaf028246c10e8030244d12ff5c0464c79e742b0430852",
+      "reason": "Reconciled Hassassin Bahram occurrence; Specialist Operative, separate Holomask and Parachutist/Decoy options, Viral Rifle and close-assault weapons. Accepted comparison with Hussein Al-Djabel."
+    },
+    "search:0fa3b4de31ba5fc9b46472286d969052c9058f72d0fd92885344c928727d9c90": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1efc44f4bced8e407a89a2d2dcaebcbf53eb9a75843382152223561768f58ccf",
+      "reason": "Reconciled three Army occurrences; Infiltration (PH=15), Specialist Operative, Guard and close-assault capability. Accepted comparison with Malignos."
+    },
+    "search:25a79025c406052913cd64d5e6cdc36786d873cb7196d643d06c8f272d8fdf45": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fadcab140e64190cf496d64f156f81c23e39782734dde85fb7ea733e487a914a",
+      "reason": "Reconciled Hassassin Bahram occurrence; Impersonation, Martial Arts L4, Continuous Damage, Climbing Plus and Viral CC Weapon. Accepted comparison with Yasbir."
+    },
+    "search:341813f4a2ea44d03e6cfcbd274c4ad3e9fab07270bf79b05c4a7345f3ad5035": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3b33be6b90a324b4e404f1881ff9456299d4e2187b8aea9db6cb85a176b38efa",
+      "reason": "Reconciled Military Orders occurrence; Combat Jump, Parachutist, Super-Jump (Jet Propulsion), Martial Arts L2, Berserk and Forward Observer option. Accepted comparison with Akalis."
+    },
+    "search:49f87122678ef873eea243b06c3f8ec2c7b1ec1fb8f498ebbf5141eb6b74173d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "41f7571a80637d9aeca7a5db7d8a5fe204e44e6fb96bf0fce9fa2a56a28e5381",
+      "reason": "Reconciled ALEPH occurrence; Engineer, Deactivator and GizmoKit (+1B), Dogged, Pulzar and Jammer. Accepted comparison with Carlota Kowalsky."
+    },
+    "search:d463e64fa181577899fd48468ac23e9b4b10be394a0f96b831a0a32ce69c023a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c553607cd9d8a03ee56a9963787555570d6476af09a49b1a030682a97ba11a1b",
+      "reason": "Reconciled Corregidor occurrence; airborne Engineer, Climbing Plus and optional Moriarty Servant with disabled standalone selection. Accepted comparison with Trisha N33."
+    },
+    "search:de3f444dbb65a1fc56d9ed8d9317ddb1756095bb31a9c9b48317654ea49d0693": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c06dd1988c3d12f670a508630341c621715bfcbdb7aa1957f7c41c515dd95082",
+      "reason": "Reconciled three Army occurrences; Infiltration, Camouflage, Hidden Deployment, mines, Hacker, Forward Observer and Killer Hacker with Dazer. Accepted comparison with Andromeda."
+    },
+    "search:edde5ed5315752a9fa5a0cf1ab1cf52217a93bef31c9efd969fe9f2b2f2a866a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c4cb8bb17ea7785c02f1b49bd693ef9547e125f92a441dbd674b776188e1067f",
+      "reason": "Reconciled Shock Army occurrence; Combat Jump, Parachutist, Super-Jump (Jet Propulsion), Specialist Operative with Deployable Repeater and Hacker. Accepted comparison with Crusader Brethren."
+    },
     "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b08fffec20f9bea9459307eab0fc8f11307f90f75a21ba03cde54ac5979d2fca",
@@ -13050,6 +13118,337 @@
     }
   },
   "pairReviews": {
+    "search:0fa3b4de31ba5fc9b46472286d969052c9058f72d0fd92885344c928727d9c90|search:de3f444dbb65a1fc56d9ed8d9317ddb1756095bb31a9c9b48317654ea49d0693": {
+      "status": "accepted",
+      "fingerprint": "6aab0882d6bcaeadfe30d8f116f46dd59c20f15db8a64190b6300240cf317ebd",
+      "reason": "Reconciled six Army occurrences; similarly priced infiltrating assault and objective troops with contrasting close combat, concealment and specialist packages.",
+      "description": "Andromeda and Malignos share BS 12, BTS 3, PH 12, one listed VITA, MOV 15-5 cm, Regular Orders, Infiltration, Stealth and Mimetism. Andromeda (30–33 points/0 SWC) has ARM 2, CC 21, S4, WIP 13, Martial Arts L3, Guard, Dodge (+5), Courage, Mimetism (-3), Immunity (Shock), No Wound Incapacitation, Specialist Operative and Infiltration (PH=15). Both her Submachine Gun and Boarding Shotgun (+1B) options include Zapper, Flash Pulse, D-Charges, Breaker Pistol and DA CC Weapon (PS=6). Malignos (30–34 points) has ARM 1, CC 15, S2, WIP 14, Camouflage, Hidden Deployment, Mimetism (-6), Surprise Attack (-3), Regeneration, Shasvastii and Terrain (Total). Its loadouts include Minelayer with Monofilament Mine, Boarding Shotgun/Pulzar (+1B)/Viral Mine, MULTI Sniper Rifle, Hacker, Forward Observer and Killer Hacker with Dazer; the latter three carry D-Charges and Shock Mine. Andromeda provides close-assault and universal objective capability, whereas Malignos emphasizes concealed deployment, mines and selectable specialist roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/34",
+            "/filters/extras/39",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/47",
+            "/filters/extras/55",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/27",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/72",
+            "/skills/73",
+            "/skills/79",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/equips/33",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/106",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159",
+            "/weapons/175",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:49f87122678ef873eea243b06c3f8ec2c7b1ec1fb8f498ebbf5141eb6b74173d|search:d463e64fa181577899fd48468ac23e9b4b10be394a0f96b831a0a32ce69c023a": {
+      "status": "accepted",
+      "fingerprint": "c83a57b192700d8b2c1d59ba902a9602b1a82ffded88cf1e431d6297b60877e3",
+      "reason": "Reconciled two Army occurrences; Engineer characters with the same core repair and demolition equipment but contrasting mobility and utility.",
+      "description": "Trisha N33 and Carlota Kowalsky share Engineer, WIP 14, ARM 2, one VITA, S2, Regular Orders, Breaker Combi Rifle, D-Charges, Deactivator and GizmoKit. Trisha costs 24 points/0 SWC and has MOV 15-5 cm, BS 12, BTS 3, CC 17, Courage, Immunity (Shock), Dogged, Deactivator (+1B), GizmoKit (+1B), Pulzar and Jammer. Carlota has MOV 10-10 cm, BS 13, BTS 0, CC 15, Parachutist (Dep. Zone), Terrain (Zero-G), Climbing Plus, Light Flamethrower and Adhesive Launcher Rifle. Her 28-point option is independent; the 32-point option includes Moriarty the Zondcat, with MOV 15-10 cm, BTS 6, S1, one STR, Mimetism (-3), Courage, Parachutist (Dep. Zone), Terrain (Zero-G), Peripheral (Servant), Explode and PARA CC Weapon (-3). Moriarty's separate 4-point option is disabled for standalone selection and lists no Orders. Trisha offers modified engineering equipment and resilience at lower cost; Carlota provides alternate entry, climbing and an attached Servant option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/0",
+            "/filters/extras/27",
+            "/filters/extras/46",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/extras/5",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/12",
+            "/skills/18",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/77",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/0",
+            "/weapons/32",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/86",
+            "/weapons/93",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:341813f4a2ea44d03e6cfcbd274c4ad3e9fab07270bf79b05c4a7345f3ad5035|search:edde5ed5315752a9fa5a0cf1ab1cf52217a93bef31c9efd969fe9f2b2f2a866a": {
+      "status": "accepted",
+      "fingerprint": "c5c12aac16367ffdb5468695641e11d7e6e1eee71d913dfdf68e1c3ccf96822e",
+      "reason": "Reconciled two Army occurrences; PanOceanian airborne assault troops with shared Jet Propulsion and differing specialist and melee roles.",
+      "description": "Crusader Brethren and Akalis share BS 13, PH 11, WIP 13, one VITA, S2, MOV 10-10 cm, Regular Orders, Religious Troop, Parachutist, Combat Jump, Super-Jump (Jet Propulsion), Pistol and E/M CC Weapon. Akalis have ARM 2, BTS 0 and CC 16; their 21–26-point options include Combi Rifle/E/M Carbine, Boarding Shotgun (+1B) Specialist Operative with Deployable Repeater and D-Charges, Spitfire, and Combi Rifle Hacker with Hacking Device. Crusaders have ARM 3, BTS 3, CC 21, Martial Arts L2, Berserk, Terrain (Zero-G) and E/M CC Weapon (PS=7); their 23–31-point options include Boarding Shotgun/D-Charges/Disco Baller, MULTI Rifle with Light Flamethrower (+1B), Spitfire and Boarding Shotgun Forward Observer with Flash Pulse and D-Charges. Akalis provide cheaper airborne hacking and specialist options; Crusaders trade those for stronger melee, protection and distinct assault weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/8",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/7",
+            "/filters/extras/32",
+            "/filters/extras/46",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/10",
+            "/skills/11",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/39",
+            "/skills/61",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/56",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/93",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59|search:25a79025c406052913cd64d5e6cdc36786d873cb7196d643d06c8f272d8fdf45": {
+      "status": "accepted",
+      "fingerprint": "8aeee92406b19a0ea78ac8db77d4900d7287858c1f436dd9da787d5bb6186ea6",
+      "reason": "Reconciled two Hassassin Bahram occurrences; deceptive close-assault characters with contrasting deployment and specialist roles.",
+      "description": "Hassassin Husam Yasbir and Hussein Al-Djabel share BS 12, ARM 1, one VITA, S2, MOV 10-10 cm, Regular Orders, Stealth, Religious Troop, Light Shotgun and Viral CC Weapon, and both offer Surprise Attack (-3). Yasbir has CC 22, PH 12, WIP 14, BTS 3, Martial Arts L2, Immunity (Shock), Specialist Operative, Bangbomb (+4), BS Attack (SR-1), Viral Rifle, Light Shotgun (+1B), Drop Bears, Pistol and Viral CC Weapon (PS=6). His 25-point FTO option has Holomask, whereas the 29-point option instead lists Parachutist, Decoy (2), Surprise Attack (-3) and Smoke Grenades. Al-Djabel costs 33 points/0 SWC and has CC 23, PH 13, WIP 15, BTS 0, Martial Arts L4, Impersonation, profile-wide Surprise Attack (-3), BS Attack (Continuous Damage), Terrain (Total), Climbing Plus and Dodge (+5), with Rifle, Light Shotgun, Nanopulser, Smoke Grenades, Silenced Pistol and Viral CC Weapon (PS=5). Yasbir offers less expensive specialist and deployment choices; Al-Djabel specializes in Impersonation-based assassination.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/2",
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/24",
+            "/filters/extras/39",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/3",
+            "/skills/10",
+            "/skills/14",
+            "/skills/23",
+            "/skills/38",
+            "/skills/39",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/81",
+            "/equips/0",
+            "/equips/36",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/97",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/150",
+            "/weapons/152",
+            "/weapons/172",
+            "/weapons/177"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766|search:5d48efc2272c82594caf6d941d2958b361164852de348477f79c68762b618cfe": {
       "status": "accepted",
       "fingerprint": "4916e821dc3b2ad21230338697aa28ee7e553c9391821c3be481041fbf687970",
