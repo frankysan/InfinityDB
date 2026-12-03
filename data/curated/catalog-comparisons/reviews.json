@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-deployment-phase-order-beacons",
+      "endpoints": [
+        "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f",
+        "search:d1e8a8e98de805409652e0d1aa2480f361dca41bffbdb6b0e4365bf8b4fdbb93"
+      ]
+    },
+    {
+      "facet": "unit-jsa-motorcycle-assault",
+      "endpoints": [
+        "search:5cd920b14f59f069d51e8944981da660b50eb19b22b74934e74cd1ab0e944fab",
+        "search:e6898682786f5d072456342ab32c651fa33170b50c1f7398a4be02c8c4085268"
+      ]
+    },
+    {
+      "facet": "unit-mobile-melee-specialist",
+      "endpoints": [
+        "search:05af6ff54f2ec4cf91f2b1445841d851e9e885310b425c979fb85c412dc64870",
+        "search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55"
+      ]
+    },
+    {
       "facet": "unit-imperial-service-line-agent-support",
       "endpoints": [
         "search:3218d4c3c6ab56c4d2e400cc47969ecd7ce37025429de7fae46c2b9878e15ed6",
@@ -6828,6 +6849,36 @@
     }
   },
   "itemReviews": {
+    "search:05af6ff54f2ec4cf91f2b1445841d851e9e885310b425c979fb85c412dc64870": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "118e207ccac183f77e6783b2e585b4dba8cc5b342d52e1eea4e4093e84f1d7b4",
+      "reason": "Reconciled two Army occurrences; mobile two-VITA melee specialist, NCO and Lieutenant (+1 Order) alternatives, source-local Plasma Carbine identity and AVA differences. Accepted comparison with Jing Qo."
+    },
+    "search:5cd920b14f59f069d51e8944981da660b50eb19b22b74934e74cd1ab0e944fab": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9834fe7f93cfa9bde5789cf2a04d1dac14d66b651225c55b7184e6696ea4fce1",
+      "reason": "Reconciled two Army occurrences; mobile Impetuous gunfighters and Hacker options, distinct Army availability. Accepted comparison with Kuroshi Rider."
+    },
+    "search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa1288a79242b2440e84cb587aebe666c0514eacfc786da67fbfd847ad95e0f8",
+      "reason": "Reconciled White Banner occurrence; mobile melee specialist, Climbing Plus, FT Master (Shaolin), Bangbomb (+4), fixed MULTI Rifle and AP + DA CC Weapon. Accepted comparison with Hatamoto."
+    },
+    "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "60dc190e71cf42401db5877b44f42bf906d86b4acec09f5af5086e061bca68c6",
+      "reason": "Reconciled two Army occurrences; six-point stationary Regular Order support, mandatory deployment-phase Combat Jump (PH=12), AVA 2. Accepted comparison with Netrods."
+    },
+    "search:d1e8a8e98de805409652e0d1aa2480f361dca41bffbdb6b0e4365bf8b4fdbb93": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a7eb8f6c0c3d03ce4299c166fc9e23ebc62f7e827142cb740679c1ac9461a675",
+      "reason": "Reconciled three Army occurrences; six-point stationary Regular Order support, mandatory deployment-phase Combat Jump (PH=12), AVA 3 in ALEPH and 2 in sectorials. Accepted comparison with Ímetron."
+    },
+    "search:e6898682786f5d072456342ab32c651fa33170b50c1f7398a4be02c8c4085268": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "391206abd61f0d0d8195f1f8a92ce32fba95b508cd579174206da096ce2af919",
+      "reason": "Reconciled Oban occurrence; mobile smoke support, Forward Observer, Martial Arts L1, Dogged and optional Lieutenant. Accepted comparison with Aragoto."
+    },
     "search:242d18c1f87c449415f60a3b64ef9b9624e19485429a9c991cbfd584be45cd7c": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8fa03b882176b0c475cb28fffba33d99b2657aca3f624a549872b6fa6e588118",
@@ -13390,6 +13441,236 @@
     }
   },
   "pairReviews": {
+    "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f|search:d1e8a8e98de805409652e0d1aa2480f361dca41bffbdb6b0e4365bf8b4fdbb93": {
+      "status": "accepted",
+      "fingerprint": "7518aa0b4d207656e16e179c01579fc19656dff08823319676eff4cdac98952e",
+      "reason": "Reconciled five Army occurrences; equivalent inexpensive stationary Order generators with different availability.",
+      "description": "Ímetron and Netrods share a 6-point, 0-SWC Regular Order option, ARM 0, BTS 3, one STR, S2, Warhorse, Religious Troop and Combat Jump (PH=12). Neither has weapons, equipment or ordinary MOV, CC, BS, PH or WIP values. Their source notes require Combat Jump during the Deployment Phase. Ímetron has AVA 2 in Combined Army and Onyx; Netrods have AVA 3 in ALEPH and AVA 2 in Steel Phalanx and Operations. They fulfill the same low-cost Order-support role in different armies, with availability the substantive profile distinction in these sources.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/11",
+            "/skills/39",
+            "/skills/97"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5cd920b14f59f069d51e8944981da660b50eb19b22b74934e74cd1ab0e944fab|search:e6898682786f5d072456342ab32c651fa33170b50c1f7398a4be02c8c4085268": {
+      "status": "accepted",
+      "fingerprint": "3be13c73c8c006c9e144635e6352e4dde0288b78f1b13fdb042998920005af21",
+      "reason": "Reconciled three Army occurrences; motorcycle assault alternatives with different specialist, close-combat and command packages.",
+      "description": "Aragoto and Kuroshi Rider share Motorcycle, MOV 20-15 cm, BS 12, ARM 2, one VITA, S4, Limited Cover, Courage, Mimetism (-3), and Regular and Impetuous Orders. Aragoto have CC 16, PH 11, WIP 13, BTS 0 and Dodge (+5), with 13–21-point Boarding Shotgun, Spitfire, Hacking Device and Killer Hacking Device options; AVA is 2 in JSA and 4 in Oban. Kuroshi Rider has CC 23, PH 13, WIP 14, BTS 3, Dodge (+7.5), Martial Arts L1, Immunity (Shock), Dogged and Forward Observer. Both of her 26-point, 0-SWC options carry Combi Rifle, Light Shotgun, Smoke Grenade Launcher, D-Charges, Breaker Pistol and AP + Shock CC Weapon (PS=6); one adds Lieutenant and its Order. Aragoto offer cheaper mobile gunfighters and hackers; Kuroshi adds smoke, close assault, objective utility and optional command.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/extras/0",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/8",
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/40",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/8",
+            "/skills/14",
+            "/skills/24",
+            "/skills/40",
+            "/skills/41",
+            "/skills/88",
+            "/skills/98",
+            "/skills/113",
+            "/equips/3",
+            "/equips/8",
+            "/equips/17",
+            "/weapons/4",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/97",
+            "/weapons/151",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:05af6ff54f2ec4cf91f2b1445841d851e9e885310b425c979fb85c412dc64870|search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55": {
+      "status": "accepted",
+      "fingerprint": "3b24ffa76debe818b749a61ab276f98edc8385a388ba84d9340ec0685fc311e4",
+      "reason": "Reconciled three Army occurrences; mobile melee specialists combining ranged firepower and objective capability.",
+      "description": "Hatamoto and Jing Qo share MOV 15-5 cm, CC 23, BS 13, S2, Regular Orders, Dodge (+5), Mimetism (-3), Specialist Operative and Stealth. Jing Qo has ARM 3, BTS 3, PH 12, WIP 14, one VITA, Martial Arts L3, Berserk, FT Master (Shaolin), Immunity (Shock), No Wound Incapacitation, Climbing Plus, Religious Troop and Bangbomb (+4); her 32-point, 0-SWC option carries MULTI Rifle (PS=6), Boarding Pistol and AP + DA CC Weapon (PS=6). Hatamoto has ARM 2, BTS 6, PH 13, WIP 13, two VITA, Martial Arts L4, Natural Born Warrior, Courage, Frenzy, Combat Instinct, No Cover, Nanoscreen and X Visor. Its 34–41-point options offer Plasma Carbine, Red Fury or Spitfire with Heavy Pistol, Monofilament CC Weapon and E/M CC Weapon (PS=4), with NCO or Lieutenant (+1 Order) alternatives; AVA is 1 in JSA and 2 in Shindenbutai. Jing Qo offers fixed climbing and Shaolin support; Hatamoto offers more ranged and command choices and stronger close-combat skills.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/39",
+            "/filters/weapons/73"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/34",
+            "/filters/weapons/69"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/5",
+            "/skills/8",
+            "/skills/13",
+            "/skills/14",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/66",
+            "/skills/82",
+            "/skills/91",
+            "/skills/92",
+            "/skills/94",
+            "/equips/9",
+            "/equips/15",
+            "/equips/36",
+            "/weapons/2",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/50",
+            "/weapons/57",
+            "/weapons/78",
+            "/weapons/105",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:3218d4c3c6ab56c4d2e400cc47969ecd7ce37025429de7fae46c2b9878e15ed6|search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93": {
       "status": "accepted",
       "fingerprint": "3d108418e2a0378293ee74a830a642141e33c65983a8813688d7a6f93aae564a",

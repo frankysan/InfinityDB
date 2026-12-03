@@ -5570,6 +5570,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 211 — order beacons, motorcycles and mobile melee specialists
+
+Reconciled eleven exact Army occurrences across six Units. Accepted Ímetron
+versus Netrods, Aragoto versus Kuroshi Rider, and Hatamoto versus Jing Qo.
+Preserved Army-specific AVA, mandatory deployment-phase Combat Jump, separate
+Dodge modifiers, NCO and Lieutenant alternatives, and the Army-local Plasma
+Carbine identity (shared metadata ID 111 also names Deployable Repeater).
+
+Report: `local/research/catalog-comparisons/systematic-211-final.json`.
+679 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,318/1,699 items reviewed, including 397/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending Units; bound high-fan-out mercenary cohorts
+separately.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
