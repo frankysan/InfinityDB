@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-heavy-infantry-missile-launchers",
+      "endpoints": [
+        "search:04b8e5942d3f0a1166c08afa799c8e86bf23fb744616a82680a801cac33de099",
+        "search:0782dcd84b7f94013fde1208785a887e423a9a1d4bfc774a1f039380308ff103"
+      ]
+    },
+    {
+      "facet": "unit-security-restraint-infantry",
+      "endpoints": [
+        "search:08bf5036305e28842666ca22e101fc971f99a55e8fc4e2f71939e10e4dc3d134",
+        "search:b5a9e1d609e697c2d24e8afc54efe715b796db2557ba12dd9301788f6e2994f5"
+      ]
+    },
+    {
+      "facet": "unit-climbing-plus-assault-fire-support",
+      "endpoints": [
+        "search:102654a152c7117e745061135ce6b1a5742b61057345d82f3c915277faf990a8",
+        "search:92a93376b036af993a6829043eb6e09ec41146c4b388f67d80db5a7a78f31537"
+      ]
+    },
+    {
+      "facet": "unit-command-token-officers",
+      "endpoints": [
+        "search:0136112c623063cf9a52ad69fb70be7a50958ec3597b9bfcaf456d30cc7094d5",
+        "search:a22b7d7a4c4f3fd391e1c8e1e64a88302a0fc22ef382a3f23ee3a2b95fcdbd7b"
+      ]
+    },
+    {
       "facet": "unit-msv2-judicial-strike-infantry",
       "endpoints": [
         "search:770bf58229503bd9277c40dfdaac789c186e3679e8953c232dd4f110a06a7c37",
@@ -6996,6 +7024,46 @@
     }
   },
   "itemReviews": {
+    "search:0136112c623063cf9a52ad69fb70be7a50958ec3597b9bfcaf456d30cc7094d5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7f80af18c2e2816bb7b05a492555832801aec48c2eac0be2eeb677f8a29ab2fe",
+      "reason": "Reconciled Tohaa occurrence; WIP 14, active and inactive Transmutation profiles, Regeneration, Chain of Command and distinct Lieutenant (+1 Order) and (+1 Command Token) options. Accepted comparison with Alpha Unit."
+    },
+    "search:04b8e5942d3f0a1166c08afa799c8e86bf23fb744616a82680a801cac33de099": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aad45460163257c1477b57c6f58e0051d77a7b2730008198052041e1a5336b42",
+      "reason": "Reconciled two Army occurrences; two VITA, BTS 6, Specialist Operative, Jump, Tactical Awareness and Lieutenant options. Accepted comparison with Hetkari Shooters."
+    },
+    "search:0782dcd84b7f94013fde1208785a887e423a9a1d4bfc774a1f039380308ff103": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6bc451caafcdb98bcafd67612e5e4fd61cddb63c2252c74b4f34a068c0ef15f4",
+      "reason": "Reconciled two Army occurrences; two VITA, ARM 5, BS Attack (-3), Marksmanship, Combat Instinct, Missile Launcher and MULTI Red Fury Lieutenant options. Accepted comparison with Silverstar Rovers."
+    },
+    "search:08bf5036305e28842666ca22e101fc971f99a55e8fc4e2f71939e10e4dc3d134": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b5c8a77fc75ae1d2e2d7f565d3c4304f0befbc23746db7bf9c730139c36ba4fc",
+      "reason": "Reconciled four Army occurrences; Biometric Visor, Sensor, X Visor, Adhesive Launcher Rifle, standard and reinforcement specialist and hacking distinctions. Accepted comparison with Bluecoats."
+    },
+    "search:102654a152c7117e745061135ce6b1a5742b61057345d82f3c915277faf990a8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4b1294c653f45699c2c20c4ff39fa792c0f5dcfd5f3edcd1d0edd676d87c374",
+      "reason": "Reconciled Starmada occurrence; Climbing Plus, Immunity (Shock), BS Attack (SR-1), Parachutist and Forward Observer choices. Accepted comparison with Epsilon Unit."
+    },
+    "search:92a93376b036af993a6829043eb6e09ec41146c4b388f67d80db5a7a78f31537": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f0882732f86ac9b52437510c9b27e79ee854d48d7b53ad1f6a2c3261a8000265",
+      "reason": "Reconciled two Army occurrences; Climbing Plus, Immunity (Shock), Mimetism, MSV L2 and ranged support options. Accepted comparison with Nyoka Assault Troops."
+    },
+    "search:a22b7d7a4c4f3fd391e1c8e1e64a88302a0fc22ef382a3f23ee3a2b95fcdbd7b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9734f9b66c538d94dbdf4f7c71076b1f1ff1f47a69d60cc68223fdc000e99139",
+      "reason": "Reconciled O-12 occurrence; WIP 14, Chain of Command, Lieutenant (+1 Command Token), Strategos L1, Counterintelligence, Guard and Martial Arts L2. Accepted comparison with Taqeul Officers."
+    },
+    "search:b5a9e1d609e697c2d24e8afc54efe715b796db2557ba12dd9301788f6e2994f5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b65524d4d23d3a94da04847c676c7f9dd50eff67f66359262356535a1c4c9efc",
+      "reason": "Reconciled two Army occurrences; Biometric Visor, Natural Born Warrior, Sixth Sense, Discover (+6), restraint weapons and Lieutenant option. Accepted comparison with Blockers."
+    },
     "search:0787ec99d297e2e842c76dabef42f0baf76d5803f538a0a29736c41525c58924": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c21ce4efbdb4e9c21cc7f26837d4324aa7beecd19c5dda7540036ae396a6be16",
@@ -13798,6 +13866,351 @@
     }
   },
   "pairReviews": {
+    "search:04b8e5942d3f0a1166c08afa799c8e86bf23fb744616a82680a801cac33de099|search:0782dcd84b7f94013fde1208785a887e423a9a1d4bfc774a1f039380308ff103": {
+      "status": "accepted",
+      "fingerprint": "235db8b348be64c017b6a341d7da1e13cc95ad1c4ffc4f2c7ed77239bc24a9b6",
+      "reason": "Reconciled four Army occurrences; two-VITA missile-launcher infantry with different fire support, command and specialist roles.",
+      "description": "Silverstar Rovers and Hetkari Shooters share BTS 6, two VITA, S2, MOV 15-5 cm, Regular Orders, Missile Launcher and Lieutenant options. Hetkari has BS 14, PH 14, ARM 5, WIP 12, BS Attack (-3), Marksmanship and Combat Instinct, with 47-point Missile Launcher/AP Submachine Gun or 48-point MULTI Red Fury/E/Marat loadouts, each also available as Lieutenant at 1.5 SWC. Silverstar has BS 13, PH 12, ARM 3, WIP 13, Courage, Dodge (+2.5), Specialist Operative and Jump (7.5); its 27–37-point options include Light Riotstopper, Firewall (-3) TinBot, Forward Observer, Paramedic, and Tactical Awareness with HMG, Missile Launcher or Combi Rifle. Silverstar's 28-point Lieutenant costs 0 SWC. Hetkari emphasizes direct shooting and armour; Silverstar emphasizes specialist utility, mobility and additional Tactical Orders at lower cost. Hetkari AVA is 1 in PanOceania and 2 in Kestrel; Silverstar AVA is 2 in O-12 and 5 in Torchlight Brigade.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/0",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/46",
+            "/skills/56",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/92",
+            "/skills/93",
+            "/equips/7",
+            "/equips/18",
+            "/weapons/15",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/94",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/116",
+            "/weapons/117",
+            "/weapons/118",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:08bf5036305e28842666ca22e101fc971f99a55e8fc4e2f71939e10e4dc3d134|search:b5a9e1d609e697c2d24e8afc54efe715b796db2557ba12dd9301788f6e2994f5": {
+      "status": "accepted",
+      "fingerprint": "cf013792b46236835667a154ac44d473e7e8c1c474c2b697f345d5c3b3c1466c",
+      "reason": "Reconciled six Army occurrences; security infantry with common detection and restraint equipment but differing support options.",
+      "description": "Blockers and Bluecoats share BS 12, PH 10, WIP 13, ARM 1, BTS 3, one VITA, MOV 10-10 cm, Biometric Visor, Regular Orders, Adhesive Launcher Rifle and PARA CC Weapon (-6). Blockers have CC 17, Sensor, X Visor and BS Attack (+1B), with Discover (ReRoll) in standard occurrences. Their 15-point Specialist Operative has Pitcher, Pulzar and MULTI Pistol; their 19-point Hacker has Hacking Device (UPGRADE: Firewall (-3)). Reinforcement Blockers omit Discover (ReRoll), use Nanopulser instead of Pulzar, and list a 14-point non-specialist without Pitcher or a 19-point Hacker without that upgrade. Bluecoats have CC 20, Courage, Natural Born Warrior, Sixth Sense and Discover (+6), with Heavy Riotstopper (+1B) and Kobra Pistol throughout. Their 13–25-point loadouts include Adhesive Launcher Rifle, Disco Baller, Submachine Gun, Boarding Shotgun, Red Fury and Lieutenant. Blockers emphasize Sensor, hacking and specialist support; Bluecoats emphasize close-range restraint and melee resilience. AVA varies by Army context.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/53",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/36",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/43",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/13",
+            "/skills/29",
+            "/skills/31",
+            "/skills/40",
+            "/skills/46",
+            "/skills/53",
+            "/skills/61",
+            "/skills/63",
+            "/skills/113",
+            "/equips/3",
+            "/equips/15",
+            "/equips/21",
+            "/weapons/0",
+            "/weapons/31",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/71",
+            "/weapons/79",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/131",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:102654a152c7117e745061135ce6b1a5742b61057345d82f3c915277faf990a8|search:92a93376b036af993a6829043eb6e09ec41146c4b388f67d80db5a7a78f31537": {
+      "status": "accepted",
+      "fingerprint": "7a57bc67a3cfeae93c776e506c1d3405dc9d1afcb5e95fd3cff41ada5a085f36",
+      "reason": "Reconciled three Army occurrences; Starmada climbing infantry with different assault and ranged support roles.",
+      "description": "Nyoka Assault Troops and Epsilon Unit share Climbing Plus, Immunity (Shock), PH 11, WIP 13, BTS 3, MOV 10-10 cm, one VITA and Regular Orders. Nyoka has BS 12, ARM 1, CC 19, Courage, Terrain (Zero-G) and BS Attack (SR-1), with 18–29-point options: Heavy Rocket Launcher, MULTI Rifle Forward Observer, or Parachutist Forward Observer and Red Fury options. All carry Chain-colt and Shock CC Weapon. Epsilon has BS 13, ARM 3, CC 16, Mimetism (-3) and MSV L2, with 29–34-point Shock Marksman Rifle, MULTI Sniper Rifle or HMG options, each carrying Nanopulser and Pistol (PS=7). Nyoka provides lower-cost assault, alternate entry and specialist choices; Epsilon provides better protected ranged fire support and visual-modifier counterplay. Nyoka has AVA 5 in Starmada; Epsilon has AVA 2 in O-12 and Starmada.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/43",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/28",
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/44",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/23",
+            "/skills/24",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/63",
+            "/equips/13",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/147",
+            "/weapons/148"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0136112c623063cf9a52ad69fb70be7a50958ec3597b9bfcaf456d30cc7094d5|search:a22b7d7a4c4f3fd391e1c8e1e64a88302a0fc22ef382a3f23ee3a2b95fcdbd7b": {
+      "status": "accepted",
+      "fingerprint": "e8e9d26f504f4f4d61dd7f0dc4074e7a2703bd5f895be923b29b6102313117b8",
+      "reason": "Reconciled two Army occurrences; WIP 14 officers with Chain of Command or additional command resources.",
+      "description": "Taqeul Officers and Alpha Unit share WIP 14, Courage, MOV 10-10 cm, AVA 2, Regular Orders, 0 SWC Chain of Command and Lieutenant options with +1 Command Token. Taqeul has active ARM 3/BTS 6, BS 13, two VITA, Transmutation (1) and Regeneration, with an inactive ARM 0/BTS 0 profile retaining two VITA and Regeneration. Its 36-point Chain of Command or 35-point Lieutenant carries Viral Combi Rifle, Nanopulser, PT: Endgame and PT: Mirrorball; a separate 35-point Lieutenant (+1 Order) lists two Lieutenant Orders. Alpha has ARM 1, BTS 0, BS 11, CC 21, one VITA, S4, Martial Arts L2, Guard, Counterintelligence, Biometric Visor, Discover (+3) and BS Attack (+1B). Both its 24-point Chain of Command and Lieutenant carry Light Shotgun, Nanopulser and DA CC Weapon; the Lieutenant also has Strategos L1. Taqeul offers more durable active-profile command and Pheroware options; Alpha offers cheaper command support and close-combat defence.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/7",
+            "/skills/27",
+            "/skills/32",
+            "/skills/40",
+            "/skills/46",
+            "/skills/53",
+            "/skills/63",
+            "/skills/65",
+            "/skills/78",
+            "/skills/79",
+            "/equips/21",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/97",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/139",
+            "/weapons/141",
+            "/weapons/173"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:770bf58229503bd9277c40dfdaac789c186e3679e8953c232dd4f110a06a7c37|search:8251934ffaa163adf3401b225a251645ccb67c0be8388956a0d543971dcf954a": {
       "status": "accepted",
       "fingerprint": "67dba6f87c2387264d794607e3938e5cbcb6eb3b0baa9766fe1152d47a9e6bcd",

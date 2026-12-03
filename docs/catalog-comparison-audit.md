@@ -5666,6 +5666,20 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 217 — heavy, security, climbing and command infantry
+
+Reconciled fifteen exact Army occurrences across eight Units. Accepted Silverstar
+versus Hetkari, Blockers versus Bluecoats, Nyoka versus Epsilon, and Taqeul
+versus Alpha. Preserved standard/reinforcement security loadouts, sectorial AVA,
+Tactical Awareness and separate Lieutenant command-resource options.
+
+Report: `local/research/catalog-comparisons/systematic-217-final.json`.
+704 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,368/1,699 items reviewed, including 447/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
