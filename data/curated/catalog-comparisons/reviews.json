@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-character-heavy-infantry-attack",
+      "endpoints": [
+        "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456",
+        "search:79dfe3de244f6fd24f77be6ba0c7ae715d71856de0320db69b1658fe9cd59839"
+      ]
+    },
+    {
+      "facet": "unit-killer-hacker-light-infantry",
+      "endpoints": [
+        "search:79a69674045c9528bcd9cb901e16d6c3a7ecc7d7cbb228677df8e89c34ed2908",
+        "search:7aa4fb534452255e379a860f3b9cb2e5e2358bc069917a55cedc6666bfcebe15"
+      ]
+    },
+    {
+      "facet": "unit-nco-engineers",
+      "endpoints": [
+        "search:7b692ca8c51e59cf56560ec78b93a733087f56770a8766ce05e995f48a1490f3",
+        "search:7b6f747aed72e88715ff6a31727862bd10b16a8941f759040f8e6969c1e97d20"
+      ]
+    },
+    {
       "facet": "unit-light-infantry-command-alternatives",
       "endpoints": [
         "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325",
@@ -7773,6 +7794,36 @@
     }
   },
   "itemReviews": {
+    "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dc1247582052c4bcab96a6b72d674956f4ec26c2802715411e8a6cddd4c499e1",
+      "reason": "Reconciled two exact Army occurrences, heavy infantry characteristics, Martial Arts, Frenzy, specialist role and both attack loadouts. Accepted comparison with Qiang Gao."
+    },
+    "search:79a69674045c9528bcd9cb901e16d6c3a7ecc7d7cbb228677df8e89c34ed2908": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bbe7c357f1ef03b69936d5697ec6786239d9e9c8bc042cd9234ebbb169dbc3d7",
+      "reason": "Reconciled two exact Army occurrences, Forward Deployment, one-use Camouflage, close-combat modifiers, Hacking Device and Killer Hacking Device alternatives. Accepted comparison with Leila Sharif."
+    },
+    "search:79dfe3de244f6fd24f77be6ba0c7ae715d71856de0320db69b1658fe9cd59839": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9c966098bad66fd4b94bacaaf65ba35e4d453796ee840645c1d84998a72427fa",
+      "reason": "Reconciled two exact Army occurrences, armor, ranged attack modifiers, ECM: Hacker, Warhorse, IMM-B immunity and Lieutenant alternative. Accepted comparison with Hawkins."
+    },
+    "search:7aa4fb534452255e379a860f3b9cb2e5e2358bc069917a55cedc6666bfcebe15": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6f2cfdac6594619638ec230ecf0d164898463ee89f73cd8d1d101fdeb77716c9",
+      "reason": "Reconciled five exact Army occurrences, Killer Hacking Device, ranged loadout and separate standard and Reinforcement costs, upgrades and skills. Accepted comparison with Thyreos."
+    },
+    "search:7b692ca8c51e59cf56560ec78b93a733087f56770a8766ce05e995f48a1490f3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad532f8b98b83fd082669a185030994038696fb54dd14e6c7c3ec945930699bf",
+      "reason": "Reconciled three exact Army occurrences, NCO, repair and medical alternatives, Deactivator modifier and Reinforcement weapon-array duplication. Accepted comparison with Krit Kokram."
+    },
+    "search:7b6f747aed72e88715ff6a31727862bd10b16a8941f759040f8e6969c1e97d20": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6dd0c13622830705fdfcf0fe2f9f11426e09d901107945809c765e5834c1ce5c",
+      "reason": "Reconciled two exact Army occurrences, heavy infantry Engineer, NCO, repair equipment, FTO-2 deployment and deployable support alternatives, weapon modifiers. Accepted comparison with Artalis."
+    },
     "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ef4249015f68ba43e6570681bf6840b38a9a9a99a4a07706f9fc520cb596aa67",
@@ -15400,6 +15451,352 @@
     }
   },
   "pairReviews": {
+    "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456|search:79dfe3de244f6fd24f77be6ba0c7ae715d71856de0320db69b1658fe9cd59839": {
+      "status": "accepted",
+      "fingerprint": "084d6f25a273d2a0748cca730ffb70a5dab0b1d35b5b917eb1c380bfaafc751f",
+      "reason": "Both are named Regular S2 heavy infantry with two VITA, BTS 6, MOV 15-5 cm, BS Attack (-3) and Dodge (+2.5 cm).",
+      "description": "Hawkins combines BS 14, CC 23, ARM 3, Martial Arts L3, Frenzy, Combat Instinct, Specialist Operative, Stealth and Religious Troop. His 32-point MULTI Marksman Rifle/Pulzar and 26-point Boarding Shotgun profiles cost no SWC, both carrying Flash Pulse and DA CC Weapon (PS=5); the latter adds BS Attack (+1B). Qiang Gao has BS 13, CC 17, ARM 5, WIP 14, Warhorse, Immunity (IMM-B) and ECM: Hacker (-3). Both his 48-point profiles carry Heavy Machine Gun, Nanopulser and Breaker Pistol (+1B); the regular option costs 1.5 SWC, while the Lieutenant costs 1 SWC. Hawkins emphasizes close combat and inexpensive specialist attack profiles, whereas Qiang Gao emphasizes armor, ranged firepower and a command alternative.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/33",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/31",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/14",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/82",
+            "/skills/92",
+            "/skills/97",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/125",
+            "/weapons/142"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:79a69674045c9528bcd9cb901e16d6c3a7ecc7d7cbb228677df8e89c34ed2908|search:7aa4fb534452255e379a860f3b9cb2e5e2358bc069917a55cedc6666bfcebe15": {
+      "status": "accepted",
+      "fingerprint": "515712b108e9066c3ba3729067036c752e94a5ec913cdeb03246489c344365f0",
+      "reason": "Both are Regular S2 light infantry with Religious Troop, BTS 3, one VITA and Killer Hacking Device options carrying E/M Mine and D-Charges at zero SWC.",
+      "description": "Thyreos are forward-deployed infantry with MOV 15-5 cm, ARM 2, CC 21, WIP 13, CC Attack (-6), Forward Deployment (+20 cm), Dodge (+5 cm), Natural Born Warrior, Mimetism (-3), Stealth, Surprise Attack (-3) and Camouflage (1 Use). Their 25-point Killer Hacker carries Boarding Shotgun, E/M Mine, D-Charges, Pistol and Monofilament CC Weapon; a 26-point Hacking Device option and separate Minelayer and Forward Observer profiles are available. Leila Sharif has MOV 10-10 cm, ARM 1, WIP 14 and Shock Marksman Rifle, E/M Mine, D-Charges, Breaker Pistol and CC Weapon. Her 22-point standard profile adds Combat Instinct and Killer Hacking Device upgrades Carbonite and Firewall (-3); her 20-point Reinforcement profile retains Religious Troop and the weapons but lacks Combat Instinct and those upgrades. Thyreos emphasize forward positioning and close combat, while Leila provides a cheaper named ranged Hacker with enhanced standard hacking equipment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/15",
+            "/filters/equip/12",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/equip/12",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/65",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/56",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/60",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/57",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/equip/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/13",
+            "/skills/14",
+            "/skills/22",
+            "/skills/24",
+            "/skills/39",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/74",
+            "/skills/92",
+            "/skills/113",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/105",
+            "/weapons/130",
+            "/weapons/148",
+            "/weapons/149",
+            "/weapons/159"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:7b692ca8c51e59cf56560ec78b93a733087f56770a8766ce05e995f48a1490f3|search:7b6f747aed72e88715ff6a31727862bd10b16a8941f759040f8e6969c1e97d20": {
+      "status": "accepted",
+      "fingerprint": "1ac58e373597fd05be26542e6cd253a8100df75c95c4fe1832263f119d531431",
+      "reason": "Both offer Regular S2 WIP 14 Engineers with NCO, Deactivator, GizmoKit and zero-SWC repair profiles.",
+      "description": "Artalis are ARM 1, BTS 3, one-VITA light infantry with BS 12, BS Attack (SR-1), Dodge (+2.5 cm) and Immunity (Shock). Their 23- to 27-point Engineer profiles carry K1 Combi Rifle, MULTI Rifle or Combi Rifle with Light Rocket Launcher, plus D-Charges and AP Heavy Pistol. A 23-point Doctor alternative carries MediKit instead of GizmoKit. Standard Artalis have Deactivator (ReRoll); the AnK Reinforcement entry has an unmodified Deactivator and lists the Doctor's K1 Combi Rifle twice in the source weapon array, without changing its cost. Krit Kokram is two-VITA ARM 3 heavy infantry with BS 13, MOV 15-5 cm, Courage, Dodge (+5 cm) and NCO. His 35-point MULTI Rifle (PS=6) and 40-point Feuerbach FTO options include Chain-colt and D-Charges; the 37-point FTO-2 adds Forward Deployment (+20 cm), Minelayer and Deployable Repeater with Heavy Shotgun, E/Mitter, Chain-colt and E/M Mine. All Krit profiles carry Heavy Pistol (+1B); Feuerbach costs 1.5 SWC and the others zero. Artalis offer inexpensive repair and medical alternatives; Krit offers a more durable mobile Engineer with additional deployable support and heavy weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/7",
+            "/filters/extras/57",
+            "/filters/extras/61",
+            "/filters/extras/62",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/7",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/extras/60",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/4",
+            "/filters/extras/24",
+            "/filters/extras/25",
+            "/filters/equip/1",
+            "/filters/equip/6",
+            "/filters/equip/9"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/44",
+            "/filters/equip/4",
+            "/filters/equip/6",
+            "/filters/equip/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/14",
+            "/filters/extras/50",
+            "/filters/equip/5",
+            "/filters/equip/7",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/18",
+            "/skills/20",
+            "/skills/22",
+            "/skills/40",
+            "/skills/57",
+            "/skills/58",
+            "/skills/63",
+            "/skills/66",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/62",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/78",
+            "/weapons/82",
+            "/weapons/87",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:627782556549fe4da180ad6fc3a2024da16e8f26f5718f90f0c0eab30b3e4325|search:706e23df77c4ab7b458312d3f4e31010c859b96c03ffa2a5a88afcae581b328c": {
       "status": "accepted",
       "fingerprint": "e1b47b75d0330c8924b1ceed1329e2e225716daa88865be300197b731a7c23ef",
