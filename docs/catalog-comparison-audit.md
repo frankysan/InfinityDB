@@ -5553,6 +5553,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 210 — Yu Jing infantry, reconnaissance, airborne and command support
+
+Reconciled eighteen exact Army occurrences across eight Units. Accepted
+Celestial Guard versus Zhanying Imperial Agents, Zhencha versus Guilang,
+Liu Xing versus Tiger Soldiers, and Sun Tze versus Shukra Consultants.
+Preserved local Commlink, separate Combat Jump modifiers, distinct
+Lieutenant Order and Command Token options, Operations-specific Strategos
+L1 Lieutenant, and the duplicate Pistol entry in the Guilang source.
+
+Report: `local/research/catalog-comparisons/systematic-210-final.json`.
+676 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,312/1,699 items reviewed, including 391/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

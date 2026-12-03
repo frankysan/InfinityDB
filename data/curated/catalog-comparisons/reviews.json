@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-imperial-service-line-agent-support",
+      "endpoints": [
+        "search:3218d4c3c6ab56c4d2e400cc47969ecd7ce37025429de7fae46c2b9878e15ed6",
+        "search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93"
+      ]
+    },
+    {
+      "facet": "unit-yujing-infiltrating-reconnaissance",
+      "endpoints": [
+        "search:3f42561f12e39a55e5f5c01565017a2c125442dc8f411147c80785cef6145e2c",
+        "search:562aec97f97171a0627ed81bd0a903d5dbf32e62e1a0cb9789b1285e9b2f08fc"
+      ]
+    },
+    {
+      "facet": "unit-yujing-airborne-assault",
+      "endpoints": [
+        "search:242d18c1f87c449415f60a3b64ef9b9624e19485429a9c991cbfd584be45cd7c",
+        "search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af"
+      ]
+    },
+    {
+      "facet": "unit-counterintelligence-command",
+      "endpoints": [
+        "search:8bef6822f318b03f747349e66ba15e867f709e697c45af55f5a6d68538448622",
+        "search:8fc3b738ae057f5d22c6eebd1c60152d59ab69165e8624473e49132633a3a8b1"
+      ]
+    },
+    {
       "facet": "unit-aleph-armoured-infantry-support",
       "endpoints": [
         "search:40c674773fb71f2cee5d380b141cbe156df80e2ef65887f221e3b9059bff1830",
@@ -6800,6 +6828,46 @@
     }
   },
   "itemReviews": {
+    "search:242d18c1f87c449415f60a3b64ef9b9624e19485429a9c991cbfd584be45cd7c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8fa03b882176b0c475cb28fffba33d99b2657aca3f624a549872b6fa6e588118",
+      "reason": "Reconciled two Army occurrences; armoured airborne assault, separate Combat Jump (Explosion) and (PH=14), Jet Propulsion and Firewall -6 Hacker. Accepted comparison with Tiger Soldiers."
+    },
+    "search:3218d4c3c6ab56c4d2e400cc47969ecd7ce37025429de7fae46c2b9878e15ed6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d989a9784c6d26e6708045b3e30971dde48eeb8c6906821766e9f2d04c8f637",
+      "reason": "Reconciled Imperial Service occurrence; economical light infantry, Riotstopper, smoke, specialist and Lieutenant options, locally resolved Commlink (+1). Accepted comparison with Zhanying Imperial Agents."
+    },
+    "search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d4888c0cbf7d6319e72f4e80367747d32af394db4cd03be13a7c58c462293e23",
+      "reason": "Reconciled three Army occurrences; airborne BS 13 fire support, Mimetism, Jet Propulsion and Hacker/Paramedic alternatives. Accepted comparison with Liu Xing."
+    },
+    "search:3f42561f12e39a55e5f5c01565017a2c125442dc8f411147c80785cef6145e2c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e512aaf3eab744eacf1573b34550bbf746367707a1decd990d4cbfaeb105a92",
+      "reason": "Reconciled three Army occurrences; armoured infiltrating reconnaissance, NWI, Climbing Plus, Forward Observer, Trinity Hacker and Minelayer (2). Accepted comparison with Guilang."
+    },
+    "search:562aec97f97171a0627ed81bd0a903d5dbf32e62e1a0cb9789b1285e9b2f08fc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "73c3fb502e6ba7aa2223096fea436f27832598ec2f19f4eb1a1ece4e9b8129aa",
+      "reason": "Reconciled three Army occurrences; MSV L1, infiltrating reconnaissance, mines, diverse specialist and ranged options; duplicate Pistol source entry noted. Accepted comparison with Zhencha."
+    },
+    "search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "35463be5b25e8df6707943d9515585c62504c50d02a52a099031ca6f28bb7b29",
+      "reason": "Reconciled two Army occurrences; Sixth Sense, Immunity (BTS), heavy fire support, Zero Pain Hacker, Sensor and Minelayer packages. Accepted comparison with Celestial Guard."
+    },
+    "search:8bef6822f318b03f747349e66ba15e867f709e697c45af55f5a6d68538448622": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d3d04d896d4018bd27aec9cb91094ae8ad114fd8f2070b1b8681e53070f6a7f5",
+      "reason": "Reconciled two Army occurrences; dedicated Counterintelligence/Strategos L2 commander, resilient profile and distinct Lieutenant Command Token/Order options. Accepted comparison with Shukra Consultants."
+    },
+    "search:8fc3b738ae057f5d22c6eebd1c60152d59ab69165e8624473e49132633a3a8b1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a932ba0270765cb2defd8304ad2268414000cb7287ce8961119e1b58a587155f",
+      "reason": "Reconciled two Army occurrences; Counterintelligence, Chain of Command, Biometric Visor, Operations-specific Strategos L1 Lieutenant. Accepted comparison with Sun Tze."
+    },
     "search:026fb69a034d5d57367e9b1bcb2bc450525494b1d72332cd17c8c24ef9536199": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "4919aa36729f7a8808c9ee98513f2f8e05790154856900651e5af8c37951071b",
@@ -13322,6 +13390,393 @@
     }
   },
   "pairReviews": {
+    "search:3218d4c3c6ab56c4d2e400cc47969ecd7ce37025429de7fae46c2b9878e15ed6|search:850b8f91355ac0525119f07de6634d2e6ee9e584ce34315a4e185a85862b4a93": {
+      "status": "accepted",
+      "fingerprint": "3d108418e2a0378293ee74a830a642141e33c65983a8813688d7a6f93aae564a",
+      "reason": "Reconciled three Army occurrences; Imperial Service line infantry and agents with overlapping specialist and Lieutenant roles but different support capabilities.",
+      "description": "Celestial Guard and Zhanying Imperial Agents share ARM 1, PH 10, MOV 10-10 cm, one VITA, S2, Regular Orders, Dodge (+2.5), and Hacker, Forward Observer and Lieutenant options. Celestial Guard have BS 11, CC 15, BTS 3 and WIP 14. Their 13–17-point options include Combi Rifle or Submachine Gun with Light Riotstopper, a Combi Rifle/Smoke Grenade Launcher option and MULTI Marksman Rifle; a 15-point Commlink (+1)/Specialist Operative is also listed. Zhanying have BS 12, CC 18, BTS 6, WIP 13, Immunity (BTS) and Sixth Sense. Their 20–26-point options include HMG, Missile Launcher, Breaker Combi Rifle Hacker with Hacking Device (UPGRADE: Zero Pain), Pitcher and D-Charges, Forward Observer, and Sensor/Minelayer/Triangulated Fire with Madtraps (also available as Lieutenant). All Zhanying carry Boarding Pistol and PARA CC Weapon (-6). Celestial Guard supply cheaper Orders, smoke and specialists; Zhanying offer more substantial fire support, detection and network utility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/38",
+            "/units/41",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/extras/26",
+            "/filters/extras/61",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/27",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/22",
+            "/skills/24",
+            "/skills/29",
+            "/skills/31",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/76",
+            "/skills/113",
+            "/equips/3",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/32",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/94",
+            "/weapons/98",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/151",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:3f42561f12e39a55e5f5c01565017a2c125442dc8f411147c80785cef6145e2c|search:562aec97f97171a0627ed81bd0a903d5dbf32e62e1a0cb9789b1285e9b2f08fc": {
+      "status": "accepted",
+      "fingerprint": "3bcf3b00018133a4efdab5e7b0103c74f4a857333036e45ebe2ff68800d1309b",
+      "reason": "Reconciled six Army occurrences; infiltrating reconnaissance alternatives sharing concealment, mines and specialist access.",
+      "description": "Zhencha and Guilang share MOV 10-10 cm, one VITA, S2, Regular Orders, Camouflage, Infiltration, Surprise Attack (-3), Mimetism (-3), Stealth and Terrain (Total). Guilang have BS 11, CC 15, PH 12, WIP 14, ARM 1, BTS 0, Dodge (+2.5) and MSV L1. Their 23–31-point options all carry Shock Mines and D-Charges, with Boarding Shotgun, MULTI Sniper Rifle, Combi Rifle Hacker or Forward Observer, Minelayer with Deployable Repeater, and Boarding Shotgun Lieutenant. The basic Boarding Shotgun option contains a duplicate Pistol entry in all three source occurrences. Zhencha have BS 12, CC 16, PH 13, WIP 13, ARM 3, BTS 6, Courage, Immunity (Shock), Climbing Plus and No Wound Incapacitation. Their 30–34-point options include Boarding Shotgun Forward Observer with D-Charges, Submachine Gun/Panzerfaust Forward Observer with Shock Mine or Deployable Repeater, Boarding Shotgun Hacker with Hacking Device (UPGRADE: Trinity), and Minelayer (2) with Submachine Gun, Panzerfaust and Shock Mine. All Zhencha carry Silenced Pistol. Guilang offer lower-cost visor-equipped reconnaissance and broader ranged options; Zhencha trade cost for resilience, climbing and anti-armour or enhanced hacking support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/27",
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/18",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/50",
+            "/filters/extras/54",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/38",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/62",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/12",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:242d18c1f87c449415f60a3b64ef9b9624e19485429a9c991cbfd584be45cd7c|search:3ed17d5ad688a54da6a8c1aa84335a2ed419d5d143b850cada1aaaf10181e9af": {
+      "status": "accepted",
+      "fingerprint": "9db5c4e0c630a7ee98a00b38ebd8b55f21471391aadffe1a19b2165e8ba0be16",
+      "reason": "Reconciled five Army occurrences; Yu Jing airborne BS 13 troops with Jet Propulsion and differing survivability, Combat Jump and specialist packages.",
+      "description": "Liú Xīng Jump Infantry and Tiger Soldiers share BS 13, one listed VITA, S2, Regular Orders, Parachutist, Combat Jump, Super-Jump (Jet Propulsion), and Boarding Shotgun, Spitfire and Hacker options. Tiger Soldiers have MOV 10-10 cm, CC 17, PH 12, WIP 14, ARM 2, BTS 0, Mimetism (-3) and Terrain (Total). Their 20–29-point options comprise Boarding Shotgun/D-Charges, Spitfire, and Combi Rifle/Light Flamethrower Hacker or Paramedic. Liú Xīng have MOV 15-5 cm, CC 19, PH 13, WIP 13, ARM 3, BTS 3, Courage, Dodge (+5), Immunity (Shock), No Wound Incapacitation and separate Combat Jump (Explosion) and Combat Jump (PH=14) modifiers. Their 24–33-point options comprise Boarding Shotgun, Spitfire, MULTI Rifle/D-Charges Specialist Operative, and Boarding Shotgun Hacker with Hacking Device (Firewall -6); all carry Boarding Pistol. Tiger Soldiers offer cheaper airborne fire support, Mimetism and medical utility; Liú Xīng provide greater protection and enhanced jump and hacking capabilities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/52",
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/33",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/44",
+            "/filters/extras/55",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/13",
+            "/filters/extras/30",
+            "/filters/extras/31",
+            "/filters/extras/34",
+            "/filters/extras/38",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/32",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/27",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/23",
+            "/skills/28",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/61",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/93",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:8bef6822f318b03f747349e66ba15e867f709e697c45af55f5a6d68538448622|search:8fc3b738ae057f5d22c6eebd1c60152d59ab69165e8624473e49132633a3a8b1": {
+      "status": "accepted",
+      "fingerprint": "5d908026356a3c412a7aba080b3ae5a447ba66462014602cd1ddd0ff5e1d828d",
+      "reason": "Reconciled four Army occurrences; Counterintelligence command support contrasting dedicated Lieutenant capabilities with economical command continuity.",
+      "description": "Sun Tze and Shukra Consultants share BS 12, CC 16, S2, Regular Orders, Counterintelligence and access to Lieutenant options. Shukra have MOV 10-10 cm, ARM 1, BTS 3, one VITA, PH 11, WIP 14, Courage, Discover (+3) and Biometric Visor. Their 21-point Boarding Shotgun and 26-point MULTI Rifle/Nanopulser options have Chain of Command; Operations additionally lists a 24-point MULTI Rifle/Nanopulser Lieutenant with Strategos L1 and one listed Lieutenant Order. Sun Tze has MOV 15-5 cm, ARM 4, BTS 6, two VITA, PH 12, WIP 17, BS Attack (+1B), Immunity (Enhanced), Mimetism (-3), Decoy (2), No Wound Incapacitation, Strategos L2, Surprise Attack (-3) and ECM: Hacker (-3). All three 53-point/0 SWC loadouts are Lieutenant options: Vulkan Shotgun/Flash Pulse or Thunderbolt/Light Shotgun with +1 Command Token and one listed Lieutenant Order, or Vulkan Shotgun/Flash Pulse with +1 Order and two listed Lieutenant Orders; all carry Pulzar and Breaker Pistol. Shukra offer inexpensive command continuity and optional command leadership; Sun Tze is a substantially more durable dedicated commander with enhanced command resources.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/32",
+            "/skills/33",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/53",
+            "/skills/58",
+            "/skills/62",
+            "/skills/63",
+            "/skills/65",
+            "/skills/68",
+            "/equips/21",
+            "/equips/31",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/167",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:40c674773fb71f2cee5d380b141cbe156df80e2ef65887f221e3b9059bff1830|search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df": {
       "status": "accepted",
       "fingerprint": "601798712973a1ccd6e8d7f3d0001418e604bebd98f14f7ac68a559358ea5930",
