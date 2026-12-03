@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-umbra-legates-samaritans",
+      "endpoints": [
+        "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86",
+        "search:a9ff9f715753fe5a5aa5a21047ddb1c9cf53ecf9323ec2bc086c13aef5f87170"
+      ]
+    },
+    {
+      "facet": "unit-protheion-specialists",
+      "endpoints": [
+        "search:6efda6726ed568d9c11e1330a2cb0691c756e905b5a1ae0efb496b9cbbc72eff",
+        "search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb"
+      ]
+    },
+    {
       "facet": "unit-tohaa-support-agents",
       "endpoints": [
         "search:295138a2aff93828e1e904d2ffcf9224217dfd93fb3010f65485428ca88e6e8d",
@@ -7045,6 +7059,26 @@
     }
   },
   "itemReviews": {
+    "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d532170370b17f65f8652296ca894e8bdd2cc6e2e59409ba03a69ca6d1778d9b",
+      "reason": "Reconciled Onyx occurrence; Martial Arts L4, Protheion, Super-Jump, NCO, No Wound Incapacitation, Plasma Rifle and dual hacking devices. Accepted comparison with Umbra Legates."
+    },
+    "search:6efda6726ed568d9c11e1330a2cb0691c756e905b5a1ae0efb496b9cbbc72eff": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "33ecc371b1b61a31f50ec9a5e1ebe20f0fd780698bff7dfd0344132841356b2d",
+      "reason": "Reconciled two Army occurrences; Protheion, Camouflage, Forward Deployment, Surprise Attack and varied specialist options, including Shasvastii-only Chain of Command and Engineer. Accepted comparison with Nourkias."
+    },
+    "search:a9ff9f715753fe5a5aa5a21047ddb1c9cf53ecf9323ec2bc086c13aef5f87170": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "98859edbab3a4a60e6798a8342d3af645a1b88fa5f5e82732bf6c27591efdf2e",
+      "reason": "Reconciled three Army occurrences; standard Martial Arts L3, Tactical Awareness, Forward Deployment and specialist loadouts versus reinforcement Martial Arts L4 and NCO. Preserved distinct Lieutenant availability, weapons, Order entries and SWC. Accepted comparison with Umbra Samaritans."
+    },
+    "search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "59a5ed82a1cfd988bbef794f8154057dac4d927cc376d6c8864a6bca3b5b01e7",
+      "reason": "Reconciled two Army occurrences; Protheion, Martial Arts L4, Super-Jump, WIP 15, No Wound Incapacitation, Immunity (ARM), NCO and upgraded Hacking Device, with distinct Lieutenant cost. Accepted comparison with Caliban."
+    },
     "search:06ccbabd416c361e7acf31edce5ae83de4935f09a1183f6c2aadcc928dde7867": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2fc2525aaec9044a8dc516ca6c8a5fd583dfdac049ed6188f3b5adf6dcb6c6c2",
@@ -13917,6 +13951,213 @@
     }
   },
   "pairReviews": {
+    "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86|search:a9ff9f715753fe5a5aa5a21047ddb1c9cf53ecf9323ec2bc086c13aef5f87170": {
+      "status": "accepted",
+      "fingerprint": "52b5d2c9cd9dd5877c472e6790ccd0141dd1f11a0fd8939cd0790e2fcd07496f",
+      "reason": "Reconciled four Army occurrences; related Umbra assault infantry with distinct Order generation, mobility and specialist packages.",
+      "description": "Umbra Samaritans and standard Umbra Legates share WIP 14, BTS 3, PH 12, MOV 15-5 cm, one VITA, Courage, Stealth, No Wound Incapacitation and Immunity (Shock). Samaritans have CC 24, BS 12, ARM 2, Martial Arts L4, Protheion, Super-Jump, Dodge (+3) and (+5), and NCO. Their 35–43-point Regular options carry Plasma Rifle, Pulzar, Vorpal CC Weapon and DA CC Weapon (PS=6), including Lieutenant and a Hacker with both Hacking Device and Killer Hacking Device. Standard Legates have CC 22, BS 13, ARM 1, Martial Arts L3, Mimetism (-3), Dodge (+2.5) and Tactical Awareness; their 33–42-point options include K1 Combi Rifle, Spitfire, Forward Deployment (+20) with Vulkan Shotgun (+1B), Chain of Command and Hacking Device Plus, with Tactical Orders throughout and context-dependent Lieutenant choices. Reinforcement Legates instead have BS 12, PH 13, Martial Arts L4 and NCO, without Tactical Awareness or the standard Forward Deployment options; their 35–42-point Regular loadouts include Chain of Command and Hacking Device Plus. Samaritans emphasize melee, Super-Jump and Protheion; standard Legates emphasize additional Tactical Orders, concealment modifiers and ranged or specialist flexibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/43",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/10",
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/7",
+            "/skills/8",
+            "/skills/14",
+            "/skills/35",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/66",
+            "/skills/67",
+            "/skills/113",
+            "/equips/3",
+            "/equips/4",
+            "/equips/10",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/87",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/134",
+            "/weapons/135",
+            "/weapons/142",
+            "/weapons/154",
+            "/weapons/180",
+            "/weapons/181",
+            "/weapons/182",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:6efda6726ed568d9c11e1330a2cb0691c756e905b5a1ae0efb496b9cbbc72eff|search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb": {
+      "status": "accepted",
+      "fingerprint": "bc917736eb60b47b5b9719201152f0fb41c543cca663e2f712662a202eb8b48f",
+      "reason": "Reconciled four Army occurrences; Protheion melee-capable specialists with distinct deployment and hacking roles.",
+      "description": "Caliban and Nourkias share BS 12, one VITA, S2, Protheion, Courage, Stealth, Martial Arts and Dodge (+5), with Regular Orders. Caliban has CC 23, PH 13, WIP 13, ARM 1, BTS 0, MOV 10-10 cm, Martial Arts L3, Camouflage, Forward Deployment (+20), Surprise Attack (-3), Mimetism (-3), Shasvastii and Immunity (Shock). Its 24–36-point options all carry D-Charges and CC Weapon (PS=5), with Boarding Shotgun, Forward Observer, Specialist Operative or Spitfire/MSV L1; Shasvastii additionally offers Chain of Command and Engineer. Nourkias has CC 25, PH 12, WIP 15, ARM 2, BTS 3, MOV 15-5 cm, Martial Arts L4, Super-Jump, No Wound Incapacitation, NCO, Immunity (ARM), and Dodge (+3) as well as (+5). Both 48-point Hacker and 46-point Lieutenant Hacker options cost 1 SWC, with Hacking Device upgraded with Total Control (PS=3) and Trinity (PS=5), K1 Combi Rifle, Vorpal CC Weapon, E/M CC Weapon (PS=6) and Flash Pulse (PS=5). Caliban offers lower-cost concealed deployment and varied specialist roles; Nourkias offers higher WIP hacking, melee and mobile command capability.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/36",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/31",
+            "/units/46",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/49",
+            "/filters/extras/62",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/57",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/3",
+            "/skills/7",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/18",
+            "/skills/24",
+            "/skills/35",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/66",
+            "/skills/72",
+            "/skills/113",
+            "/equips/3",
+            "/equips/12",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/87",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/180",
+            "/weapons/181",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:295138a2aff93828e1e904d2ffcf9224217dfd93fb3010f65485428ca88e6e8d|search:a637fce6ac7fc77759baf20a60480b141e7065f74e72d55eb85bc03ea41736be": {
       "status": "accepted",
       "fingerprint": "7e401f4291bb98c9b1094771a22b0ac62ee381a6155e6ebadfc1e1cbe7cdd0a7",

@@ -5695,6 +5695,20 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 219 — Umbra and Protheion specialists
+
+Reconciled eight exact Army occurrences across four Units. Accepted Umbra
+Samaritans versus Legates, and Caliban versus Nourkias. Preserved standard
+and reinforcement Legate profiles, Order generation, sectorial specialist and
+Lieutenant options, and Nourkias's two hacking upgrades and weapon ordering.
+
+Report: `local/research/catalog-comparisons/systematic-219-final.json`.
+709 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,378/1,699 items reviewed, including 457/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
