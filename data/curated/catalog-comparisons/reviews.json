@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-visor-specialist-infantry",
+      "endpoints": [
+        "search:919797628375bca8ac870cfbf52aeac87a2da7e98a14e22107219bc387b2d556",
+        "search:9320f1eabd692aae139807d0d5cc3627f64de271b72cc10001d56882b0c65afd"
+      ]
+    },
+    {
+      "facet": "unit-panoceanian-msv2-infantry",
+      "endpoints": [
+        "search:9320f1eabd692aae139807d0d5cc3627f64de271b72cc10001d56882b0c65afd",
+        "search:970870683373b01785328bc899a2508d27654cfcff19579d591538f69a4bdcfe"
+      ]
+    },
+    {
+      "facet": "unit-saladin-command-variants",
+      "endpoints": [
+        "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac",
+        "search:9272d8b68d9663713c1d554d5c890a44b14d60c924489b42bd33395e4863f800"
+      ]
+    },
+    {
+      "facet": "unit-attack-remotes",
+      "endpoints": [
+        "search:4f773d10f900bbb184bee059e264f9b5b59ed8856ddd5a8ad6b4539211a1bb8e",
+        "search:96df7a4a21ac31123890c152079bd86c7e0e9ee26553719f359ea40e777ade8d"
+      ]
+    },
+    {
+      "facet": "unit-tunguska-heavy-firepower",
+      "endpoints": [
+        "search:98351bfe05244bf3fa1467b4eed03d602bb0bc0d5f8d70e8500683e2b870a482",
+        "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b"
+      ]
+    },
+    {
       "facet": "unit-maintenance-support-specialists",
       "endpoints": [
         "search:74e3ef95c2781e3709318e7d5d14e943cf55d535e092c6d2bf32cb6f386984e4",
@@ -7878,6 +7913,36 @@
     }
   },
   "itemReviews": {
+    "search:919797628375bca8ac870cfbf52aeac87a2da7e98a14e22107219bc387b2d556": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "01aed93ed5481bc904a3f555894ebb302e3257e457adc005fc94af55b5adba45",
+      "reason": "Reconciled three exact Army occurrences, Specialist Operative, Combat Instinct, visor alternatives, hacking devices and Armed Turret. Accepted comparison with Black Friars."
+    },
+    "search:9272d8b68d9663713c1d554d5c890a44b14d60c924489b42bd33395e4863f800": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f12291fad8cc9f583de9f150f948823252f890ca7bf6f69e9ace9c0e0d996726",
+      "reason": "Reconciled the exact Starmada occurrence, separate Saladin identity, command alternatives, Minelayer, Decoy and Deployable Repeater. Accepted comparison with O-12 Liaison Officer."
+    },
+    "search:9320f1eabd692aae139807d0d5cc3627f64de271b72cc10001d56882b0c65afd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3a073e0f5a6b6a1164a9181eeab45b630c93595be496b74fc9882a20197fb635",
+      "reason": "Reconciled two exact Army occurrences, MSV L2, Albedo, Discover and Biometric Visor option, ranged profiles and AVA. Accepted comparisons with PSI-Cops and Black A.I.R."
+    },
+    "search:96df7a4a21ac31123890c152079bd86c7e0e9ee26553719f359ea40e777ade8d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "06675392ded0db6ffac0a8dda6d1f5b50ca49bcb5b4a0f65792a1e4076e0a794",
+      "reason": "Reconciled two exact Army occurrences, Camouflage, Forward Deployment, Remote Presence, weapon modifiers and Minelayer. Accepted comparison with Bulleteer."
+    },
+    "search:970870683373b01785328bc899a2508d27654cfcff19579d591538f69a4bdcfe": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df682cf5816d0789fef2bf0979e11133803f12b84a47c96d9f32589049b55aad",
+      "reason": "Reconciled two exact Army occurrences, MSV L2, Combat Instinct, FTO specialist options, Neurocinetics and Parachutist Killer Hacker. Accepted comparison with Black Friars."
+    },
+    "search:98351bfe05244bf3fa1467b4eed03d602bb0bc0d5f8d70e8500683e2b870a482": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9ea6d7c0dd68f2e67932111b95f88eed71820c03293db31006def2db85ffd3d3",
+      "reason": "Reconciled two exact Army occurrences, Regeneration, attack modifiers, 360º Visor, Neurocinetics and forward deployment alternative. Accepted comparison with Kriza Boracs."
+    },
     "search:89358d6edf5c9de29fbe94d2f5f8f8b5a5dd38991abb86a9763f5760b8f45487": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "990910746165f76433b22e07a6fb30a7dcafdb16f168a1aef6285dbc40c96dfc",
@@ -7920,8 +7985,8 @@
     },
     "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "79e0104bdc46eb3c5373b8b81fd3480a8a49a21d4ff43152ee6e19dc14a73417",
-      "reason": "Reconciled one exact Army occurrence, command support, Albedo, Chain of Command and Lieutenant with Strategos L2. Accepted comparison with Myrmidon Officer."
+      "fingerprint": "bf826c8ff09cac3e87b5b5aa186150d0e2b2886b950181a445963784488f1bb3",
+      "reason": "Reconciled one exact Army occurrence, command support, Albedo, Chain of Command and Lieutenant with Strategos L2. Accepted comparisons with Myrmidon Officer and the distinct Naval Liaison Officer."
     },
     "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662": {
       "status": "reviewed-with-comparisons",
@@ -10305,8 +10370,8 @@
     },
     "search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c1f24812596466bd36fb58211076e4d81eba37524d68a7c63e8ec91eb7df5bd9",
-      "reason": "Reconciled both exact variants and occurrences, HMG and Lieutenant configurations, zero-SWC Mk12/360º Visor option, local BS Attack and Terrain modifiers, Orders and availability. Accepted comparison with Gamma."
+      "fingerprint": "98dc90c7d8ccd548212d6c3d37fc2f9310ac352c97b2aafd577ffb553adfe2ef",
+      "reason": "Reconciled both exact variants and occurrences, HMG and Lieutenant configurations, zero-SWC Mk12/360º Visor option, local BS Attack and Terrain modifiers, Orders and availability. Accepted comparisons with Gamma and Triggermen."
     },
     "search:cbe91e34bd557d7cad9da7c957a7bb1786cca4aa3cc194e02f65b340bfde55d1": {
       "status": "reviewed-with-comparisons",
@@ -10775,8 +10840,8 @@
     },
     "search:4f773d10f900bbb184bee059e264f9b5b59ed8856ddd5a8ad6b4539211a1bb8e": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "876a6b8dabcc8638ac418b00a7c31f89a1fcac57690091f569462942edb8f3bb",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Bulleteer: three variants, ten occurrences. Mimetism (-6), Repeater, ordinary Heavy Shotgun (+1B) and Spitfire; Code Capital reinforcement has different costs and no Heavy Shotgun +1B. Compare Peacemaker and Rui Shi."
+      "fingerprint": "a504ebcdb13cf3cb351aed039e0b84049373de24638cf5c8642efe0bdb8bbe5e",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Bulleteer: three variants, ten occurrences. Mimetism (-6), Repeater, ordinary Heavy Shotgun (+1B) and Spitfire; Code Capital reinforcement has different costs and no Heavy Shotgun +1B. Compare Peacemaker, Rui Shi and Lóng Yá."
     },
     "search:77681e2109652ca6bc00aef8408c0c5e7bfb43312740a274a9693b52427740c0": {
       "status": "reviewed-with-comparisons",
@@ -15625,6 +15690,671 @@
     }
   },
   "pairReviews": {
+    "search:919797628375bca8ac870cfbf52aeac87a2da7e98a14e22107219bc387b2d556|search:9320f1eabd692aae139807d0d5cc3627f64de271b72cc10001d56882b0c65afd": {
+      "status": "accepted",
+      "fingerprint": "1135fc70985414e6f522cb48e69d8b3b694bc1ab085a1ba11d87798c5d1b91af",
+      "reason": "Both are Regular S2 BS 13, WIP 13 infantry with Combat Instinct, visor equipment and a Discover (+3)/Biometric Visor option.",
+      "description": "PSI-Cops have ARM 1, BTS 6, Mimetism (-3), Immunity (Shock), Specialist Operative and X Visor. Their 23–30-point options include Hacker, Killer Hacker, MULTI Marksman Rifle with Biometric Visor or MSV L1, and an Armed Turret (Thunderbolt) alternative. Black Friars have ARM 2, BTS 3, CC 19, Religious Troop, Albedo (-6) and MSV L2. Their 22–27-point options include Thunderbolt (+1B), MULTI Rifle with Drop Bears and Biometric Visor, or Heavy Rocket Launcher with MULTI Pistol (+1B) at 1.5 SWC. PSI-Cops emphasize flexible specialist and hacking roles, while Black Friars emphasize MSV L2 and anti-concealment firepower.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/19",
+            "/filters/equip/23",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/47",
+            "/filters/extras/51",
+            "/filters/skills/8",
+            "/filters/skills/36",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64",
+            "/filters/skills/74"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/19",
+            "/filters/equip/23",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/48",
+            "/filters/extras/52",
+            "/filters/skills/8",
+            "/filters/skills/36",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/64",
+            "/filters/skills/73"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/19",
+            "/filters/equip/23",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/44",
+            "/filters/extras/48",
+            "/filters/skills/8",
+            "/filters/skills/35",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/63",
+            "/filters/skills/73"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/equip/1",
+            "/filters/equip/4",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/equip/1",
+            "/filters/equip/4",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/skills/31",
+            "/filters/skills/37",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/78",
+            "/weapons/36",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/125",
+            "/weapons/41",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/167",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/130"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:9320f1eabd692aae139807d0d5cc3627f64de271b72cc10001d56882b0c65afd|search:970870683373b01785328bc899a2508d27654cfcff19579d591538f69a4bdcfe": {
+      "status": "accepted",
+      "fingerprint": "6d75473feb643777d89ccc95fc19e9a42096496793e43dad7f8ab100ff72cc34",
+      "reason": "Both are PanOceanian Regular BS 13, WIP 13, ARM 2, BTS 3, one-VITA infantry with Combat Instinct, MSV L2 and ranged attack alternatives.",
+      "description": "Black Friars have CC 19, Religious Troop and Albedo (-6); their 22–27-point options include Thunderbolt (+1B), Heavy Rocket Launcher, and a MULTI Rifle/Drop Bears option with Discover (+3) and Biometric Visor. Black A.I.R. have CC 17, Mimetism (-3), Number 2 and Terrain (Total). Their FTO profiles are a 26-point Hacker with SMG and D-Charges, 29-point Forward Observer with K1 Marksman Rifle and Flash Pulse, and 33-point Neurocinetics MULTI Sniper Rifle. The 31-point non-FTO Killer Hacker has Parachutist (Deployment Zone), SMG, D-Charges and Flash Pulse (+1B). Black Friars emphasize cheaper detection and ranged combat, while Black A.I.R. add specialist roles and a distinct airborne hacking option. AVA differs by Army for both.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/equip/1",
+            "/filters/equip/4",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/equip/1",
+            "/filters/equip/4",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/skills/31",
+            "/filters/skills/37",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/equip/21",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/28",
+            "/filters/extras/61",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/21",
+            "/filters/skills/22",
+            "/filters/skills/35",
+            "/filters/skills/37",
+            "/filters/skills/66",
+            "/filters/skills/80"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/equip/21",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/25",
+            "/filters/extras/56",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/34",
+            "/filters/skills/36",
+            "/filters/skills/63",
+            "/filters/skills/75"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/167",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/36",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/159",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/88",
+            "/weapons/71",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac|search:9272d8b68d9663713c1d554d5c890a44b14d60c924489b42bd33395e4863f800": {
+      "status": "accepted",
+      "fingerprint": "7dbe9e39de85cb6c1f8ea55bbd43c93de77bf592e38186f31056cc0db8720ee1",
+      "reason": "Both are distinct Saladin Units with WIP 16, BS 13, ARM 3, BTS 3, Courage, Counterintelligence, Immunity (Shock), No Wound Incapacitation and command alternatives.",
+      "description": "The Haqqislam O-12 Liaison Officer has CC 18, Repeater, Albedo (-6), Triangulated Fire and Inspiring Leadership. His E/Mitter/Light Shotgun loadout costs 38 points with Chain of Command or 39 points with Lieutenant (+1 Command Token) and Strategos L2. The Starmada Naval Liaison Officer has CC 17, Surprise Attack (-3), Minelayer (2), Decoy (2) and Deployable Repeater. His Thunderbolt/E/M Carbine loadout costs 32 points with Chain of Command or 33 points with Lieutenant (+1 Command Token) and Strategos L1. All four options cost zero SWC. The former emphasizes higher-level command support and an onboard Repeater, whereas the latter offers cheaper command options and deployment deception. These are separate Army identities, not interchangeable profiles of one Unit.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/equip/1",
+            "/filters/equip/20",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/53",
+            "/filters/skills/7",
+            "/filters/skills/17",
+            "/filters/skills/28",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/skills/36",
+            "/filters/skills/41",
+            "/filters/skills/46",
+            "/filters/skills/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/equip/7",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/19",
+            "/filters/extras/48",
+            "/filters/skills/7",
+            "/filters/skills/19",
+            "/filters/skills/27",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/62",
+            "/weapons/97",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/167",
+            "/weapons/56",
+            "/weapons/36"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:4f773d10f900bbb184bee059e264f9b5b59ed8856ddd5a8ad6b4539211a1bb8e|search:96df7a4a21ac31123890c152079bd86c7e0e9ee26553719f359ea40e777ade8d": {
+      "status": "accepted",
+      "fingerprint": "0318483144c530b247908e3f80cf1b7f38354dd713bb375a83a6029fa202d498",
+      "reason": "Both are Regular fast one-STR attack REMs with MOV 15-10 cm, ARM 1, BTS 3, Remote Presence, Courage and Heavy Shotgun alternatives.",
+      "description": "Bulleteers have BS 12, WIP 13, S4, Mimetism (-6) and Repeater. Standard options cost 19 points for Heavy Shotgun (+1B) or 22 points/1 SWC for Spitfire; Code Capital Reinforcement options cost 21 or 26 points respectively and the Heavy Shotgun loses its +1B modifier. Lóng Yá have BS 11, WIP 12, S3, Camouflage, Surprise Attack (-3) and Forward Deployment (+10 cm). Their 16–19-point options carry Panzerfaust (+1B), Flammenspeer (+1B), AP Mine and SMG or Heavy Shotgun; the 17-point SMG Minelayer option costs 0.5 SWC. Both carry PARA CC Weapon (-3). Bulleteers emphasize direct firepower and repeater coverage, while Lóng Yá emphasize concealed forward deployment, expendable weapons and area denial.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/equip/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/skills/3",
+            "/filters/skills/12",
+            "/filters/skills/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/equip/24",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/skills/8",
+            "/filters/skills/32",
+            "/filters/skills/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/equip/20",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/skills/8",
+            "/filters/skills/30",
+            "/filters/skills/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/equip/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/skills/8",
+            "/filters/skills/31",
+            "/filters/skills/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/equip/22",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/skills/8",
+            "/filters/skills/32",
+            "/filters/skills/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/equip/19",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/skills/8",
+            "/filters/skills/30",
+            "/filters/skills/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/equip/23",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/skills/8",
+            "/filters/skills/31",
+            "/filters/skills/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/equip/19",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/skills/8",
+            "/filters/skills/30",
+            "/filters/skills/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/equip/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/skills/8",
+            "/filters/skills/30",
+            "/filters/skills/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/equip/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/skills/8",
+            "/filters/skills/31",
+            "/filters/skills/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/31",
+            "/filters/skills/38",
+            "/filters/skills/42",
+            "/filters/skills/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/30",
+            "/filters/skills/36",
+            "/filters/skills/40",
+            "/filters/skills/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/82",
+            "/weapons/154",
+            "/weapons/127",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/10",
+            "/weapons/159",
+            "/weapons/128"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:98351bfe05244bf3fa1467b4eed03d602bb0bc0d5f8d70e8500683e2b870a482|search:a4b441383ecdf3c286d444d19e189f3b8ee363a0b6fc247e8be79648d5398f9b": {
+      "status": "accepted",
+      "fingerprint": "1bd781acaf5a322d1d9dbc812532a812bf07e5c4014fda77d2bec64828b44b14",
+      "reason": "Both are Nomad heavy infantry with BS 13, WIP 13, BTS 6, two VITA, offensive modifiers and approximately 45-point ranged attack options.",
+      "description": "Triggermen have MOV 15-5 cm, S4, ARM 4, Mimetism (-3), Stealth, 360º Visor, Regeneration (PH=14), BS Attack (+1SD) and CC Attack (+1B). Their 44-point MULTI Sniper Rifle and 47-point Neurocinetics sniper options cost 1.5 SWC; the 43-point zero-SWC K1 Combi Rifle (PS=6) option adds Forward Deployment (+10 cm), Surprise Attack (-3), Decoy (1) and Drop Bears. All carry E/Marat (+1B), Pulzar (+1B) and MULTI Pistol. Kriza Boracs have MOV 10-10 cm, S5, ARM 5, Courage, Terrain (Total), BS Attack (+1B) and BS Attack (-3). Their 45-point Heavy Machine Gun has a Lieutenant alternative at the same 1.5 SWC, while the 48-point zero-SWC Mk12/SMG option adds 360º Visor. Triggermen emphasize defensive coverage, regeneration and a forward-deployed attack alternative, while Kriza emphasize sustained ranged firepower, armor and command flexibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/34",
+            "/units/25",
+            "/filters/equip/0",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/49",
+            "/filters/skills/8",
+            "/filters/skills/20",
+            "/filters/skills/23",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/47",
+            "/filters/skills/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/30",
+            "/units/27",
+            "/filters/equip/0",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/56",
+            "/filters/skills/8",
+            "/filters/skills/20",
+            "/filters/skills/23",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/47",
+            "/filters/skills/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/61",
+            "/weapons/142",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/87",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/150",
+            "/weapons/77",
+            "/weapons/104",
+            "/weapons/159",
+            "/weapons/78",
+            "/weapons/36"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
     "search:74e3ef95c2781e3709318e7d5d14e943cf55d535e092c6d2bf32cb6f386984e4|search:8b853a029bb6bedb0db10b0b7d524d594127ec00ae6be96a54da3bc3e4615c64": {
       "status": "accepted",
       "fingerprint": "edefeb7497f7ad08f7e766ee3c14d04eeb6ce4e814ece41c5adfa342a7534f8f",

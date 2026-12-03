@@ -6256,6 +6256,20 @@ Report: `local/research/catalog-comparisons/systematic-259-final.json`.
 1,549/1,699 items reviewed, including 628/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 260 — visor infantry, command variants and attack platforms
+
+Reconciled twelve new Army occurrences and thirteen previously reviewed
+occurrences across five comparisons: PSI-Cops versus Black Friars, Black Friars
+versus Black A.I.R., the distinct Saladin liaison officers, Bulleteer versus
+Lóng Yá, and Triggermen versus Kriza Boracs. Preserved distinct Saladin
+identities, visor and specialist alternatives, Reinforcement weapon modifiers,
+deployment and attack modifiers, and Army-specific AVA.
+
+Report: `local/research/catalog-comparisons/systematic-260-verified.json`.
+831 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,555/1,699 items reviewed, including 634/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
