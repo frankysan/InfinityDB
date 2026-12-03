@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-resilient-engineering-infantry",
+      "endpoints": [
+        "search:497a02eb12f990c41c6ddce87eeadbab1535bb6e083bc3353b571f407e67cfd0",
+        "search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526"
+      ]
+    },
+    {
+      "facet": "unit-mobile-mimetism-infantry",
+      "endpoints": [
+        "search:4c3fcb7894cc4003fe707abeb2366d1446b99fd030efcfb72bb753327d4c95ba",
+        "search:4d17e93dc68f7983b80a2e65505b2d27262233d7afc81ea1569c8a6f11cfb79d"
+      ]
+    },
+    {
+      "facet": "unit-zuyong-command-character",
+      "endpoints": [
+        "search:4d17c3b13e1ff007ed1b0f6f077dfe4bf83a8e4242a25744bd5ddaf28f08030b",
+        "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9"
+      ]
+    },
+    {
+      "facet": "unit-visor-order-support-infantry",
+      "endpoints": [
+        "search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2",
+        "search:4fb905198b2aaf6b07a22f2515385ffc9b6144e17cad0f41a5dadda7fce6a5b0"
+      ]
+    },
+    {
       "facet": "unit-imperial-service-forward-specialists",
       "endpoints": [
         "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b",
@@ -7507,6 +7535,31 @@
     }
   },
   "itemReviews": {
+    "search:497a02eb12f990c41c6ddce87eeadbab1535bb6e083bc3353b571f407e67cfd0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "812249f7deb6db31913b9c06add91a44eaac9df5199b9b9abc6cee88ce98a74c",
+      "reason": "Reconciled four exact Army and Reinforcement occurrences, all four loadouts, engineering and defensive skills, equipment, local modifiers and distinct Reinforcement costs and packages. Accepted comparison with Evaders."
+    },
+    "search:4c3fcb7894cc4003fe707abeb2366d1446b99fd030efcfb72bb753327d4c95ba": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "37a1e7b29933b80879f61c9ac8524c6b99aaf1fd4a391ec8a17ba71e702b06ec",
+      "reason": "Reconciled three exact Army occurrences, six loadouts, Super-Jump, defensive and order-related skills, Strategic Deployment and upgraded Hacking Device. Accepted comparison with Betatroopers."
+    },
+    "search:4d17c3b13e1ff007ed1b0f6f077dfe4bf83a8e4242a25744bd5ddaf28f08030b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f60bfbf2e3839ff78cb7a6297e897ca1dd17fb02e325ae07b1ec085b81c39d2d",
+      "reason": "Reconciled exact Invincible Army occurrence, all four loadouts, Forward Observer, NCO, Warhorse, Sixth Sense, Firewall and Chain of Command. Accepted comparison with Zúyǒng."
+    },
+    "search:4d17e93dc68f7983b80a2e65505b2d27262233d7afc81ea1569c8a6f11cfb79d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eeb6c05bfd995cd7b0ff513b48fb65f9556d2c0a565d0ea3dbacc0195a2a11b4",
+      "reason": "Reconciled exact Starmada occurrence, six loadouts, Remote Presence, Climbing Plus, defensive modifiers and hacking, medical and specialist alternatives. Accepted comparison with Rodok."
+    },
+    "search:4fb905198b2aaf6b07a22f2515385ffc9b6144e17cad0f41a5dadda7fce6a5b0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "76a8053ed31d7368c9cd7b1b3585b5fc903a673d76f9d7a9314465b32e0e49a7",
+      "reason": "Reconciled three exact Army and Reinforcement occurrences, all four loadouts, MSV1, NCO, Forward Observer and Paramedic alternatives. Accepted comparison with Makhai."
+    },
     "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "70a9dcc6ce11c14d444c0805fe4c62d7c2f099b72f3b06ff6a812d09277bc9f2",
@@ -7529,8 +7582,8 @@
     },
     "search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f3ef527ba02210ecd6795967eb6c0c74e901829660a4d741b4345428e01d09b7",
-      "reason": "Reconciled exact Steel Phalanx occurrence, four Tactical Awareness packages, MSV1, Mimetism and Forward Observer. Accepted comparison with Ironsides."
+      "fingerprint": "226c6c5f5db5a0e56c295710bf1f9b0ba47b528e94e0c5c31b469c01037aa3b5",
+      "reason": "Reconciled exact Steel Phalanx occurrence, four Tactical Awareness packages, MSV1, Mimetism and Forward Observer. Accepted comparisons with Ironsides and Sulyong."
     },
     "search:47bccdd27df5b1e4bc7d6dfc30eb0f4c0e00f4375d8c2558f222f5084f686234": {
       "status": "reviewed-with-comparisons",
@@ -9369,8 +9422,8 @@
     },
     "search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e2c8035fe5dd9f4a5ca5afb431537e4d08bdbacf532368721ff21566cdd02323",
-      "reason": "Reconciled two Army occurrences, six selectable packages, NWI, Shock Immunity, Climbing Plus, Albedo, Deactivator, Engineer and Specialist Operative options, local modifiers and availability. Accepted comparison with Hǎidào."
+      "fingerprint": "d776cf1e2feed2a572ab56ac41783286e0ce588974fc2842c1b4b6b2be60ce60",
+      "reason": "Reconciled two Army occurrences, six selectable packages, NWI, Shock Immunity, Climbing Plus, Albedo, Deactivator, Engineer and Specialist Operative options, local modifiers and availability. Accepted comparisons with Hǎidào and Burkut."
     },
     "search:863cb98d7493cbdd4f9eda4db35a541430eccb02b683224e7faf558e54cb36c6": {
       "status": "reviewed-with-comparisons",
@@ -9439,8 +9492,8 @@
     },
     "search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "16a7dfb84388fff85e4c179f4cfc75b3faea725eaea384404d50fa4b7edc2f28",
-      "reason": "Reconciled both exact variants and all three occurrences, all eight selectable packages, Number 2, Paramedic, Tactical Awareness, modifiers, Orders and availability. Accepted comparisons with Jujak and Wú Míng."
+      "fingerprint": "ccd5e4c83a3c65c615603d59c73ce9b59c45a366af251daca8dd641fa297363b",
+      "reason": "Reconciled both exact variants and all three occurrences, all eight selectable packages, Number 2, Paramedic, Tactical Awareness, modifiers, Orders and availability. Accepted comparisons with Jujak, Wú Míng and Tai Sheng."
     },
     "search:ac174a643c1faef7c5f0104ed552eb96a83cd850fd830afd7c106b8a660655be": {
       "status": "reviewed-with-comparisons",
@@ -14869,6 +14922,424 @@
     }
   },
   "pairReviews": {
+    "search:497a02eb12f990c41c6ddce87eeadbab1535bb6e083bc3353b571f407e67cfd0|search:9ea65d7009c731f9316e4d21efec0bf1d6ec1ffe94b8c1b3bbdb27163ef7c526": {
+      "status": "accepted",
+      "fingerprint": "667d16ce94498e7ee73ed351139208b33a61aaba82170ed7dab1445a710d7c6c",
+      "reason": "Both offer Regular S2 engineering infantry with ARM 3, PH 12, MOV 10-10 cm, one VITA, No Wound Incapacitation, Shock Immunity, Terrain (Zero-G) and D-Charges.",
+      "description": "Burkut have BS 12, WIP 14, BTS 6, Mimetism (-3), Immunity (Continuous Damage), Religious Troop, Engineer, Deactivator and GizmoKit on every profile. Standard options cost 26–30 points at 0 SWC, including Boarding Shotgun (+1B)/Panzerfaust, Submachine Gun with Light Rocket Launcher (PS=6), E/Marat (+1B) or Heavy Flamethrower (+1B) packages. Melek Reaction Group Reinforcements have altered loadouts and costs (27–31 points, including a 0.5 SWC rocket option). Evaders have BS 13, WIP 13, BTS 3, Courage, Climbing Plus, Albedo (-3) and Deactivator (ReRoll); their 24–35-point Engineer alternatives add GizmoKit, while separate 23–32-point Specialist Operative options use TinBot: Firewall (-3). Burkut emphasize engineering resilience and high WIP/BTS; Evaders offer more varied specialist and ranged support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/48",
+            "/filters/extras/53",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/25",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/27",
+            "/filters/extras/46",
+            "/filters/extras/51",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/48",
+            "/filters/extras/51",
+            "/filters/extras/70"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/45",
+            "/filters/extras/48",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/18",
+            "/skills/23",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/61",
+            "/equips/18",
+            "/equips/20",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:4c3fcb7894cc4003fe707abeb2366d1446b99fd030efcfb72bb753327d4c95ba|search:4d17e93dc68f7983b80a2e65505b2d27262233d7afc81ea1569c8a6f11cfb79d": {
+      "status": "accepted",
+      "fingerprint": "7e0f556f1d8020b138365ce4208d6bc3b16280eb475021208c8949a890554b72",
+      "reason": "Both are Regular ARM 3 S2 infantry with Mimetism (-3), vertical mobility and varied ranged or specialist options.",
+      "description": "Rodok have BS 12, BTS 6, one VITA, MOV 10-10 cm, Super-Jump (7.5 cm), Terrain (Jungle), Religious Troop, Warhorse and Combat Instinct. Their 21–29-point options include Missile Launcher, Thunderbolt (+1B), Strategic Deployment, Hacker with Trinity upgrade, Paramedic and X Visor Spitfire. Betatroopers have BS 13, BTS 3, two VITA, MOV 15-5 cm, Remote Presence, Courage, Dodge (+3) and Climbing Plus. Their 25–36-point packages include MULTI Rifle or Spitfire, Firewall alternatives, Killer Hacker, Doctor and Specialist Operative. Rodok offer lower-cost mobile fire support and hacking or medical alternatives; Betatroopers provide two-VITA resilience and different vertical movement and specialist choices.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/17",
+            "/filters/extras/33",
+            "/filters/extras/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/33",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/17",
+            "/filters/extras/30",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/28",
+            "/skills/37",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/71",
+            "/skills/83",
+            "/skills/92",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/15",
+            "/equips/17",
+            "/equips/18",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:4d17c3b13e1ff007ed1b0f6f077dfe4bf83a8e4242a25744bd5ddaf28f08030b|search:a4c3ed71e94b21aea0600677a837bdfb0dc32d16e467c970ef87b5ba1fcdf4c9": {
+      "status": "accepted",
+      "fingerprint": "13a58efc81f8c3f3812312095689cea2f1f7d07c1379e1763ebba1f6719b0239",
+      "reason": "Tai Sheng is a named Zúyǒng character with the same two-VITA, ARM 3, PH 12 and MOV 15-5 cm baseline but distinct command skills and loadouts.",
+      "description": "Tai Sheng has BS 14, WIP 14, BTS 6, CC 18, Courage, Dodge (+5 cm), Forward Observer, NCO, Warhorse and Sixth Sense. Her 33–40-point options pair Thunderbolt (+1B) or Breaker Combi Rifle (+1B) with Chain-colt, Flash Pulse and Heavy Pistol, including Firewall (-6) and Chain of Command alternatives. Zúyǒng have BS 13, WIP 13, BTS 3, CC 17, Dodge (+2.5 cm) and Number 2. Their 22–33-point roster offers Boarding Shotgun, MULTI Rifle, HMG, Missile Launcher, Paramedic, Firewall (-6), and Combi Rifle or HMG Tactical Awareness profiles. Tai Sheng offers enhanced command and specialist characteristics; standard Zúyǒng offer cheaper and more varied heavy infantry packages, including Tactical Orders.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/units/20",
+            "/filters/extras/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/56",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/14",
+            "/skills/24",
+            "/skills/28",
+            "/skills/31",
+            "/skills/40",
+            "/skills/49",
+            "/skills/66",
+            "/skills/67",
+            "/skills/97",
+            "/equips/7",
+            "/equips/18",
+            "/weapons/31",
+            "/weapons/32",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:463be5b3b06f96a93689144df490d9d4494d23bf2cf385c44ea62e3601b9e0a2|search:4fb905198b2aaf6b07a22f2515385ffc9b6144e17cad0f41a5dadda7fce6a5b0": {
+      "status": "accepted",
+      "fingerprint": "5b64c92bb5e0dd950cd58dac29a76444bdc0e4866de783a6f6df166cf1ea9ee1",
+      "reason": "Both are Regular S2 MSV1 infantry with one VITA, ARM 3, WIP 13, MOV 10-10 cm and order-related skills; both offer MULTI Marksman Rifle, Red Fury and Forward Observer packages.",
+      "description": "Sulyong have BS 12, BTS 3, NCO and Terrain (Total). Their 21–25-point options offer MULTI Marksman Rifle, Red Fury, Thunderbolt/Light Shotgun (+1B) Forward Observer, or Submachine Gun/E/Mitter Paramedic. Daebak Force Reinforcements retain the same characteristics and costs. Makhai have BS 13, BTS 6, Mimetism (-3), Courage, Stealth and Tactical Awareness on every loadout. Their 29–31-point options include MULTI Marksman Rifle, Missile Launcher, Red Fury or K1 Combi Rifle Forward Observer, all with Zapper and Breaker Pistol (+1B). Sulyong offer cheaper NCO and medical support; Makhai offer Tactical Orders, stronger targeting and defensive characteristics, and different ranged packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/7",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/5",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/2",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/59",
+            "/skills/66",
+            "/skills/67",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/87",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/159",
+            "/weapons/167",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:4062c75c75149be7c95d227ae26337bb32d478d4b1b1758ee5f84ce978df5e5b|search:408923f16891b58bcdb3825cb7d57977b7e2b242dad3dd67ff44f348b5c7c752": {
       "status": "accepted",
       "fingerprint": "05c604faf90522db2aa56f5e1a3811c3ee994b458c30fd5ca20040e340e45f75",

@@ -6024,6 +6024,19 @@ Report: `local/research/catalog-comparisons/systematic-241-final.json`.
 1,472/1,699 items reviewed, including 551/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 242 — resilient infantry and command specialists
+
+Reconciled 18 distinct exact Army occurrences across 16 members and eight Units.
+Accepted Burkut versus Evaders, Rodok versus Betatroopers, Tai Sheng versus
+Zúyǒng, and Sulyong versus Makhai. Preserved engineering packages, vertical
+mobility, command and order skills, and distinct Reinforcement variants.
+Completed five pending Unit reviews and refreshed three existing reviews.
+
+Report: `local/research/catalog-comparisons/systematic-242-final.json`.
+777 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,477/1,699 items reviewed, including 556/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
