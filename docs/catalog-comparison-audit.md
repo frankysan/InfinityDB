@@ -5320,6 +5320,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue remaining Ariadnan specialist and assault cohorts and
 functionally related Units from other factions; bound high-fan-out retrieval.
 
+### Systematic checkpoint 197 — TAG support pilots and motorcycles
+
+Reconciled twenty-one exact Army occurrences across eight Units. Accepted
+Mekhamobilya versus SayiQ, Qishi versus Taguraida, Faredak versus TAG-Treiber,
+and Mavericks versus Kum. Preserved TAGCom modifier differences, chassis-specific
+availability, technical equipment, specialist and hacking choices, and
+Regular versus Irregular motorcycle Order economy. Complete normalized payload
+projections matched all selected source occurrences; all referenced shared
+identities and source-local modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-197-final.json`.
+624 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,208/1,699 items reviewed, including 287/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining Ariadnan specialist and assault cohorts and
+functionally related Units from other factions; bound high-fan-out retrieval.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

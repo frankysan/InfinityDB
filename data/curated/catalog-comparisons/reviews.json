@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-tag-support-pilot-technical-specialists",
+      "endpoints": [
+        "search:1c5a625e5ef78ccf7fa07eb7f03f810503d770c3f2763e7f893f8890e566909c",
+        "search:23e529a1d83e44ebb8634bec1b69ca4210f45e8e90eef1033bd86cc40e78b8b2"
+      ]
+    },
+    {
+      "facet": "unit-tag-support-pilot-close-combat",
+      "endpoints": [
+        "search:148a04f9d69aee792464850b72d0bd6fccdb522324db30148ffe9e564343d1e8",
+        "search:d1fdcb2716b635f46f21ac1082919a0c89b4820e7f1319ceeefdceb32b6f2167"
+      ]
+    },
+    {
+      "facet": "unit-tag-support-pilot-chassis-loadouts",
+      "endpoints": [
+        "search:15d6a20e606e03e3514ab62c0fcb290d82c95bd1cc353e76fb7152f5c226f421",
+        "search:bd761986ec54e65b1190d40deda84ee8acf0c3ccebb4c87441ae17eed83e8328"
+      ]
+    },
+    {
+      "facet": "unit-impetuous-motorcycle-troops",
+      "endpoints": [
+        "search:2537c2caa4791f3571b863420b5965d33a75d8b43fcd003706c732df9c7d1e80",
+        "search:dd7a78c5740cae2d466d701207476094b233b59bb735b37f27c5666d00587531"
+      ]
+    },
+    {
       "facet": "unit-regular-close-assault-warband",
       "endpoints": [
         "search:75798270580827f354323f2dfa8c3ca1a103a657cb100ee953c320aa9443fe99",
@@ -6436,6 +6464,46 @@
     }
   },
   "itemReviews": {
+    "search:148a04f9d69aee792464850b72d0bd6fccdb522324db30148ffe9e564343d1e8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4026ff7a618509cf379b525ab637edebebaa0434b6590d1c90c4c9381e07180f",
+      "reason": "Reconciled four Army occurrences, Guijia, Blue Wolf and Longwang packages, TAGCom, Specialist Operative, chassis-specific combat skills and GizmoKit. Accepted comparison with Taguraida."
+    },
+    "search:15d6a20e606e03e3514ab62c0fcb290d82c95bd1cc353e76fb7152f5c226f421": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "452dd4025cc60744a566cf3dd83092ac7d1ff35c1aab411af199790ab1f416e3",
+      "reason": "Reconciled four Army occurrences, Gecko, Lizard, Szalamandra and Gator loadouts, chassis-specific technical, hacking and assault choices, and TAGCom. Accepted comparison with Faredak."
+    },
+    "search:1c5a625e5ef78ccf7fa07eb7f03f810503d770c3f2763e7f893f8890e566909c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "54b244ebba3a52d08f83acdaedc426878cb9b0ad141f48c231742df15966ca3f",
+      "reason": "Reconciled four Army occurrences, Shakush and Maghariba options, TAGCom Dodge PH+3 and GizmoKit PH+1, Desert Terrain, Religious Troop and Paramedic. Accepted comparison with Mekhamobilya."
+    },
+    "search:23e529a1d83e44ebb8634bec1b69ca4210f45e8e90eef1033bd86cc40e78b8b2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ad85cb0e4ab6a3ca3ab2e76b16af16f28688538cd9be1b3a1c59a11d1e828301",
+      "reason": "Reconciled two Army occurrences, Chernobog technical support loadout, TAGCom Dodge PH+1 and GizmoKit PH+1, and Specialist Operative. Accepted comparison with SayiQ."
+    },
+    "search:2537c2caa4791f3571b863420b5965d33a75d8b43fcd003706c732df9c7d1e80": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e55bfa8c6c0241d598ec8636ef13e14cab6296aa83ffa8696973d689a644600b",
+      "reason": "Reconciled one Army occurrence, Regular and Impetuous Orders, MSV L1, Limited Cover, four motorcycle loadouts and smoke launcher. Accepted comparison with Kum."
+    },
+    "search:bd761986ec54e65b1190d40deda84ee8acf0c3ccebb4c87441ae17eed83e8328": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6239c9984c2d1e1a4f2f33520dff828ab08ddc63fbc841dffff5850ff98b159a",
+      "reason": "Reconciled one Army occurrence, Raicho and Bultrak technical support options, TAGCom, Warhorse and Religious Troop. Accepted comparison with TAG-Treiber."
+    },
+    "search:d1fdcb2716b635f46f21ac1082919a0c89b4820e7f1319ceeefdceb32b6f2167": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ed9b521f62b63f93c2c74cd112e540ce3553bdaee62e54fdc3cf1d3331807d64",
+      "reason": "Reconciled three Army occurrences, Mechazoid Specialist Operative/GizmoKit versus O-Yoroi Forward Observer, Martial Arts L1 and TAGCom. Accepted comparison with Qishi."
+    },
+    "search:dd7a78c5740cae2d466d701207476094b233b59bb735b37f27c5666d00587531": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "87cb1da4ac0f97bed74a8caa3544730bdc3475dc08fa5374f3a7f62cc9259e15",
+      "reason": "Reconciled two Army occurrences, Irregular and Impetuous Orders, Dogged, No Cover, four inexpensive smoke-equipped motorcycle loadouts and AVA differences. Accepted comparison with Mavericks."
+    },
     "search:00824a19608895f2512272d2746e81e652c49d9449a1574849ae8a4b0763e289": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "062b5d3b8b7ee6ce05b68ca647e44eb5a3b65544be070ebd356c3e163f6faa07",
@@ -12438,6 +12506,396 @@
     }
   },
   "pairReviews": {
+    "search:1c5a625e5ef78ccf7fa07eb7f03f810503d770c3f2763e7f893f8890e566909c|search:23e529a1d83e44ebb8634bec1b69ca4210f45e8e90eef1033bd86cc40e78b8b2": {
+      "status": "accepted",
+      "fingerprint": "56b6d47f31f1973b6cc7b08a147c0950dfa19f0135354361b31ff68ce44d287a",
+      "reason": "Reconciled six Army occurrences. Shared TAG support Specialist Operative role and identical 9-point technical loadout; distinguish TAGCom modifiers, WIP and Maghariba medical support.",
+      "description": "Mekhamobilya and SayiQ are Regular S2 light infantry TAG support pilots with BS 11, ARM 1, BTS 0, one VITA, MOV 10-10 cm, Courage, Specialist Operative and AVA 1. The 9-point/0 SWC Chernobog and Shakush pilots share Submachine Gun, D-Charges, Pistol, CC Weapon and GizmoKit. Mekhamobilya has WIP 13, CC 14, PH 11 and TAGCom (Dodge PH+1, GizmoKit PH+1); SayiQ has WIP 14, CC 16, PH 10, Religious Troop, Terrain (Desert) and TAGCom (Dodge PH+3, GizmoKit PH+1). SayiQ also offers a 10/0 Maghariba pilot with Paramedic, MediKit, GizmoKit, Light Shotgun, Pistol and CC Weapon. Chernobog pilots occur in Ariadna and Kosmoflot; Shakush pilots in Haqqislam, Ramah, Hassassin Bahram and Qapu Khalqi, with Maghariba pilots only in Haqqislam and Ramah among those lists.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/extras/31",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/27",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/26",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/30",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/61",
+            "/skills/100",
+            "/equips/7",
+            "/equips/27",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:148a04f9d69aee792464850b72d0bd6fccdb522324db30148ffe9e564343d1e8|search:d1fdcb2716b635f46f21ac1082919a0c89b4820e7f1319ceeefdceb32b6f2167": {
+      "status": "accepted",
+      "fingerprint": "eff3d43b50d42d7d8e94c74aae88fece49ba1aa9d8e69d874d6235813c753cfd",
+      "reason": "Reconciled seven Army occurrences. Shared CC 21 and TAGCom support role, contrasting profile-wide Martial Arts versus option-specific combat skills, chassis-dependent specialists, equipment and AVA.",
+      "description": "Qishi and Taguraida are Regular S2 light infantry TAG support pilots with CC 21, WIP 13, ARM 0, one VITA, Courage, Stealth, TAGCom (Dodge PH+3, GizmoKit PH+1) and AVA 1. Qishi has BS 11, PH 11, BTS 3 and profile-wide Specialist Operative. Its GizmoKit-equipped Guijia pilot (11 points/0 SWC) has Martial Arts L1, Submachine Gun, Pistol and Shock CC Weapon (PS=7); Blue Wolf pilot (10/0) has Terrain (Total), Light Shotgun, Pistol and Shock CC Weapon (PS=7); Longwang pilot (10/0) has CC Attack (+3), Adhesive Launcher Rifle, Assault Pistol and PARA CC Weapon (-6). All three appear in Yu Jing, with Guijia also in Invincible Army, Blue Wolf in White Banner and Longwang in Imperial Service. Taguraida has BS 12, PH 12, BTS 0 and profile-wide Martial Arts L1. Its Mechazoid pilot (12/0) has Specialist Operative, GizmoKit, Light Shotgun, Pistol and DA CC Weapon (PS=7); O-Yoroi pilot (11/0) instead has Forward Observer, Light Shotgun, Flash Pulse, D-Charges, Pistol and Shock CC Weapon (PS=7), without GizmoKit. Both occur in JSA, with Mechazoid also in Shindenbutai and O-Yoroi in Oban.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/51",
+            "/filters/extras/59",
+            "/filters/extras/12",
+            "/filters/extras/1",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/52",
+            "/filters/extras/43",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/12",
+            "/filters/extras/1",
+            "/filters/extras/29"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/45",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/37",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/41",
+            "/filters/extras/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/42",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/59",
+            "/skills/61",
+            "/skills/74",
+            "/skills/100",
+            "/equips/27",
+            "/weapons/0",
+            "/weapons/27",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/147",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:15d6a20e606e03e3514ab62c0fcb290d82c95bd1cc353e76fb7152f5c226f421|search:bd761986ec54e65b1190d40deda84ee8acf0c3ccebb4c87441ae17eed83e8328": {
+      "status": "accepted",
+      "fingerprint": "08a0a5dbedd2c19a26bbad80e13179fcba48296fc282f9a733bf3b7492aef064",
+      "reason": "Reconciled five Army occurrences. Shared TAGCom and Specialist Operative support role, distinguishing Morat combat resilience and uniform technical equipment from Nomad chassis-specific technical, hacking and assault loadouts.",
+      "description": "Faredak and TAG-Treiber are Regular S2 light infantry TAG support pilots with MOV 10-10 cm, BTS 0, one VITA, Specialist Operative, TAGCom (Dodge PH+3, GizmoKit PH+1) and AVA 1. Faredak has BS 12, CC 17, WIP 12, PH 12, ARM 0, Warhorse and Religious Troop. Both Morat options cost 14 points/0 SWC and have GizmoKit: Raicho pilot carries Combi Rifle, D-Charges, Assault Pistol (+1B) and CC Weapon; Bultrak pilot has Vulkan Shotgun, Heavy Pistol and CC Weapon. TAG-Treiber has BS 11, CC 13, WIP 13, PH 10, ARM 1 and four distinct 0 SWC packages. Gecko (12 points) has Terrain (Zero-G), GizmoKit, Combi Rifle, Assault Pistol (+1B) and CC Weapon; Lizard (10) has GizmoKit, Submachine Gun, E/Mitter, Pistol and PARA CC Weapon (-3); Szalamandra (10) instead has Hacker, Killer Hacking Device, Light Shotgun, Cybermine, Pistol and CC Weapon; Gator (11) has CC Attack (+9), Boarding Shotgun, D-Charges, Kobra Pistol and PARA CC Weapon (-6). Gecko, Gator and Szalamandra occur in Nomads; Gecko and Gator also in Corregidor, Szalamandra in Tunguska, and Lizard in Bakunin. Neither the Szalamandra nor Gator package lists GizmoKit.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/7",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/0",
+            "/filters/extras/29"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/70",
+            "/filters/extras/5",
+            "/filters/extras/14",
+            "/filters/extras/1",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/63",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/1",
+            "/filters/extras/29"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/39",
+            "/skills/61",
+            "/skills/74",
+            "/skills/97",
+            "/skills/100",
+            "/skills/113",
+            "/equips/17",
+            "/equips/27",
+            "/weapons/27",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/78",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/159",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:2537c2caa4791f3571b863420b5965d33a75d8b43fcd003706c732df9c7d1e80|search:dd7a78c5740cae2d466d701207476094b233b59bb735b37f27c5666d00587531": {
+      "status": "accepted",
+      "fingerprint": "b306b2ea4c17308ff32a20ff298e88c362c800976799dcee30666ac16cdbc22c",
+      "reason": "Reconciled three Army occurrences. Shared Impetuous motorcycle, Mimetism and smoke access; contrast Regular armoured MSV recon packages with inexpensive Irregular Dogged warband packages.",
+      "description": "Mavericks and Kum are Impetuous S4 Motorcycle troops with one VITA, BTS 0 and Mimetism (-3), but serve different roles. USAriadna Mavericks are Regular medium infantry (MOV 20-10 cm, BS 12, CC 18, WIP 13, PH 12, ARM 3) with Dodge (+2.5), Limited Cover and MSV L1. Their Boarding Shotgun (16 points/0 SWC), Rifle Forward Observer/Flash Pulse (17/0), Submachine Gun/Light Rocket Launcher (20/0.5) and AP Spitfire (26/1) packages all include Smoke Grenade Launcher, Pistol and AP CC Weapon, and generate Regular and Impetuous Orders. Kum are Irregular warbands (MOV 20-15 cm, BS 11, CC 22, WIP 14, PH 13, ARM 1) with Courage, Dodge (+5), Dogged and No Cover. Their Chain Rifle/Shock CC Weapon (6/0), Light Shotgun/DA CC Weapon (7/0), Boarding Shotgun/E/M CC Weapon (9/0) and Rifle/Light Shotgun/E/M CC Weapon (11/0) options all include Smoke Grenades and Pistol, CC Weapon PS=7 and Irregular and Impetuous Orders. Mavericks have AVA 5 in USAriadna; Kum have AVA 2 in Haqqislam and 4 in Dahshat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/36",
+            "/filters/extras/12",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/49",
+            "/filters/extras/14",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/8",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/24",
+            "/skills/40",
+            "/skills/41",
+            "/skills/88",
+            "/skills/94",
+            "/skills/98",
+            "/equips/8",
+            "/equips/12",
+            "/weapons/6",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/97",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/147",
+            "/weapons/151",
+            "/weapons/152",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:75798270580827f354323f2dfa8c3ca1a103a657cb100ee953c320aa9443fe99|search:fefcae327872c6e7ebdb2cee8e84f2e644ae48306e6f6eb1309abc29b89a66d4": {
       "status": "accepted",
       "fingerprint": "7fc508e3cd9256ab883791ce8508335ac5a4e795f6832347e99b88f67e13c390",
