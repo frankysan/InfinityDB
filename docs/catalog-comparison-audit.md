@@ -6089,6 +6089,19 @@ Report: `local/research/catalog-comparisons/systematic-246-final.json`.
 1,487/1,699 items reviewed, including 566/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 247 — mercenary marksmen and security infantry
+
+Reconciled 201 distinct exact Army occurrences across 48 members and four Units.
+Accepted Wild Bill versus Miranda, Miranda versus Authorized Bounty Hunters,
+and CSU versus Authorized Bounty Hunters. Preserved standard and optional
+mercenary profiles, AVA, Dahshat options and distinct Contracted Back-up
+Reinforcement loadouts, costs and Order types. Completed four pending reviews.
+
+Report: `local/research/catalog-comparisons/systematic-247-final.json`.
+788 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,491/1,699 items reviewed, including 570/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
