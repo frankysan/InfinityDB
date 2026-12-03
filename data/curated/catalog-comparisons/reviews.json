@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-aleph-spec-team-ops",
+      "endpoints": [
+        "search:71998113cca85f735a257e2133b9e57ba00513b17196c083a6c816306dcb8485",
+        "search:8105f5228fed28d1b67babea32361c0a84e0debabc180db8d8f49060ee4670a2"
+      ]
+    },
+    {
+      "facet": "unit-panoceania-spec-ops",
+      "endpoints": [
+        "search:d04c3f6686f2949aea8083dad4dc89d8ecb8c93701bd0a310e14a241d8ca99f5",
+        "search:fcef236f18960c2bf6159d2d45692b6db664288c4572afe688330957bd898a98"
+      ]
+    },
+    {
+      "facet": "unit-combined-army-spec-ops-resilience",
+      "endpoints": [
+        "search:96b45c33dcba797cd7f8b574af63fe559bb08bdd3e1d90d800e0b337cfca2283",
+        "search:ddc7887d862c76fe1241f50f8399ca32e3fb6371241c7151da1c8e959e9b52fc"
+      ]
+    },
+    {
+      "facet": "unit-nomads-spec-team-ops",
+      "endpoints": [
+        "search:022b5d7dc01817b39650c84929b02a163013c54e1e93c00490f197dea04a7d7c",
+        "search:e4fe0b7215e58ef0eee8ef4008d3dd2c70492a52e1cc4ba54888b171dd708430"
+      ]
+    },
+    {
       "facet": "unit-viral-weapon-spec-ops",
       "endpoints": [
         "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f",
@@ -6877,6 +6905,46 @@
     }
   },
   "itemReviews": {
+    "search:022b5d7dc01817b39650c84929b02a163013c54e1e93c00490f197dea04a7d7c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bec814f319155564123dfd68a3b71177a538907f44f0b9d32b047ab1be2788e0",
+      "reason": "Reconciled four Army occurrences; distinct Vortex-1 and Vortex HEAVY Team-Ops profiles, White Noise Hacker and Regular Order Marvin options. Accepted comparison with Vortex Spec-Ops."
+    },
+    "search:71998113cca85f735a257e2133b9e57ba00513b17196c083a6c816306dcb8485": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f9b488f500e592381a47e6ec80841d61bc9c07dfb835e3ee589727c7223ddacf",
+      "reason": "Reconciled three Army occurrences; distinct Chandra-1 and Chandra HEAVY Team-Ops groups and Regular Order Chakora options. Accepted comparison with Chandra Spec-Ops."
+    },
+    "search:8105f5228fed28d1b67babea32361c0a84e0debabc180db8d8f49060ee4670a2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "abcf9e6e5dd9fdf6ad203cb2a6e654a5a9b926272334dbd182c0d54ac6bc7831",
+      "reason": "Reconciled three Army occurrences; WIP 15, Immunity (Isolated), enhanced ECM and source-listed CC 11, synchronized Chakora. Accepted comparison with ALEPH Team-Ops."
+    },
+    "search:96b45c33dcba797cd7f8b574af63fe559bb08bdd3e1d90d800e0b337cfca2283": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "36511545dbb63fae4894d84a372819a14cfa2ea9c19f6a6bbfbc30b8072b1f3a",
+      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, enhanced Immunity (AP), AP and T2 weapon options, biological Asklad companions lacking a listed Peripheral skill. Accepted comparison with Nexus-7."
+    },
+    "search:d04c3f6686f2949aea8083dad4dc89d8ecb8c93701bd0a310e14a241d8ca99f5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "358030fc3a54631d3057f882fb36c9b9b5e2ce150a8c7a811098180deecb8aed",
+      "reason": "Reconciled six Army occurrences; enhanced BS 14 and X Visor, PanOceania-specific Irregular Hacker versus Regular sectorial options, source-listed S0 Blueberry. Accepted comparison with Confessor."
+    },
+    "search:ddc7887d862c76fe1241f50f8399ca32e3fb6371241c7151da1c8e959e9b52fc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "41fef623019fe88194251c3acaa1b8b1eb6e9715a1c1b0331b503e0fcaed545d",
+      "reason": "Reconciled three Army occurrences; BTS 6 to 9, Mimetism, Courage, heavy rocket launcher and Vulkan Shotgun modifiers, Voldron 401 support. Accepted comparison with Treitak."
+    },
+    "search:e4fe0b7215e58ef0eee8ef4008d3dd2c70492a52e1cc4ba54888b171dd708430": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb40b45c7a62dc3d97568ccdcf198c516f8e8d8207476fa5395f87b576a2ae07",
+      "reason": "Reconciled four Army occurrences; enhanced ECM and Deployable Repeater, White Noise Hacker, synchronized Marvin. Accepted comparison with Nomads Team-Ops."
+    },
+    "search:fcef236f18960c2bf6159d2d45692b6db664288c4572afe688330957bd898a98": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "433f229f8f040f5e7b579f232c5738d1b1c0c5246b96ba6937d42e71ab01dacc",
+      "reason": "Reconciled Military Orders occurrence; Religious Troop, separately listed enhanced Dodge modifiers, AP CC Weapon and S1 Blueberry options. Accepted comparison with Indigo."
+    },
     "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9291796fba5b2b68a0f321a5fd598b0fdd79a46495ccceb8ea9122fbe5aef262",
@@ -13509,6 +13577,510 @@
     }
   },
   "pairReviews": {
+    "search:71998113cca85f735a257e2133b9e57ba00513b17196c083a6c816306dcb8485|search:8105f5228fed28d1b67babea32361c0a84e0debabc180db8d8f49060ee4670a2": {
+      "status": "accepted",
+      "fingerprint": "ae4379d6517a9c1c9c676365e9f76b2800b0a7aa1b3b77de47ab2033d7ccf16d",
+      "reason": "Reconciled six Army occurrences; Chandra Spec-Ops and separately selectable ALEPH Team-Ops profiles with different support bot arrangements.",
+      "description": "Chandra Spec-Ops and ALEPH Team-Ops share WIP 15, Courage, Immunity (Isolated), Terrain (Total), and corresponding HMG, specialist and Chakora support packages. Chandra starts at BS 12, ARM 2, CC 15, PH 11, BTS 3, MOV 10-10 cm and one VITA with Immunity (Shock) and Infinity Spec-Ops; its enhanced profile has BS 13, ARM 4, CC 11, PH 14, MOV 15-5 cm, two VITA and ECM: Hacker (-3). Its six loadouts cost 22–33 points. Team-Ops lists Chandra-1 (19–29 points, initial-like profile with Albedo (-6)) and Chandra HEAVY (35–47 points, BS 13, ARM 4, CC 17, PH 13, two VITA, ECM: Hacker (-3) and MSV L1) as distinct profile groups with Infinity Team-Ops. Heavy has HMG, Feuerbach (PS=4), GizmoKit/Specialist Operative or Forward Observer options. Both have Nanopulser, D-Charges and Breaker Pistol across the main loadouts. The Spec-Ops Chakora is a seven-point synchronized Peripheral without a separate Order entry; the Team-Ops Chakora has AVA 1, Remote Presence, BS 11, WIP 13, MOV 15-5 cm, Albedo (-3), and Regular Order entries on its eight-point Deployable Repeater or sixteen-point Forward Observer/Combi Rifle options. The choice is between a single evolving Spec-Ops profile with support and separate Team-Ops troop options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/11",
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/38",
+            "/filters/extras/51",
+            "/filters/extras/53",
+            "/filters/extras/59",
+            "/filters/extras/61",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/23",
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/27",
+            "/filters/extras/37",
+            "/filters/extras/39",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/36",
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/39",
+            "/filters/extras/53",
+            "/filters/extras/55",
+            "/filters/extras/61",
+            "/filters/extras/63",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/71",
+            "/skills/77",
+            "/skills/111",
+            "/skills/112",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/11",
+            "/equips/12",
+            "/equips/20",
+            "/equips/27",
+            "/equips/31",
+            "/weapons/15",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/62",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/128"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:d04c3f6686f2949aea8083dad4dc89d8ecb8c93701bd0a310e14a241d8ca99f5|search:fcef236f18960c2bf6159d2d45692b6db664288c4572afe688330957bd898a98": {
+      "status": "accepted",
+      "fingerprint": "be7ed50a988ea02b9fccc41058731d15cf90f58b48abde079c2b4ea9314d8584",
+      "reason": "Reconciled seven Army occurrences; PanOceanian Spec-Ops with matching costs and different enhanced profiles and source-specific Order and support bot entries.",
+      "description": "Indigo and Confessor Spec-Ops share Initial BS 13, ARM 2, BTS 3, PH 11, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total). Their enhanced profiles share ARM 4, PH 14, MOV 15-5 cm and two VITA. Indigo has WIP 12, CC 13 initially and enhanced BS 14, CC 15 and X Visor; Confessor has WIP 13, CC 16 initially, Religious Troop in both profiles, and enhanced BS 13, CC 18 and separate Dodge (+2.5) and Dodge (+3) entries. Their corresponding six loadouts cost the same 19–25 points with HMG, MULTI Sniper Rifle, MULTI Rifle/GizmoKit Specialist Operative, Hacker, Forward Observer or Paramedic choices. Indigo's Hacker carries Deployable Repeater and is listed with an Irregular Order in PanOceania but Regular in the five sectorial occurrences. Confessor's Hacker instead carries Cybermine; all Confessor options have AP CC Weapon (PS=6). Both list six-point synchronized Blueberry SpecBots with 360º Visor, Courage, Mimetism (-3), Heavy Flamethrower and Deployable Repeater or Forward Observer/Flash Pulse. Indigo's bot lists S0 and PARA CC Weapon (-3) in both options; Confessor's lists S1 and the PARA weapon only in the Forward Observer option. Preserve the source-listed silhouette, SWC and Order differences. Indigo emphasizes ranged accuracy while Confessor emphasizes WIP, religious resilience and melee.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/45",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/12",
+            "/filters/extras/57",
+            "/filters/extras/59",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/46",
+            "/filters/extras/48",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/43",
+            "/filters/extras/45",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/52",
+            "/filters/extras/54",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/77",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/11",
+            "/equips/15",
+            "/equips/27",
+            "/weapons/6",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/128",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:96b45c33dcba797cd7f8b574af63fe559bb08bdd3e1d90d800e0b337cfca2283|search:ddc7887d862c76fe1241f50f8399ca32e3fb6371241c7151da1c8e959e9b52fc": {
+      "status": "accepted",
+      "fingerprint": "08ed921202ae5a09943c088ff1a7c22e24f069221244f3b20ef6587e7c49d479",
+      "reason": "Reconciled five Army occurrences; Combined Army Spec-Ops with contrasting protection, heavy weapons and companion options.",
+      "description": "Treitak and Nexus-7 share Initial BS 12, ARM 2, CC 17, WIP 13, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total), with enhanced BS 13, ARM 4, PH 13, MOV 15-5 cm and two VITA. Treitak has BTS 3 initially and 6 enhanced, Warhorse and Religious Troop in both profiles, and enhanced Immunity (AP). Nexus-7 has BTS 6 initially and 9 enhanced, Courage, Dodge (+3) and Mimetism (-3) in both profiles. Treitak's 23–30-point loadouts include AP HMG, Mk12 (AP), MULTI Rifle, and Combi Rifle (T2) Hacker or Forward Observer, all with Chain-colt, D-Charges, Heavy Pistol and AP CC Weapon (PS=5). Nexus-7's 25–33-point loadouts include HMG, Heavy Rocket Launcher (+1B), MULTI Rifle and Vulkan Shotgun (+1B) Hacker, all with Zapper, D-Charges, Breaker Pistol and CC Weapon. Both have GizmoKit/Specialist Operative, Hacker, Forward Observer and Paramedic options. Treitak lists seven-point biological Asklad Creatures with Dogged, Immunity (Shock), Heavy Flamethrower and AP Mine or Forward Observer/Flash Pulse; their source profiles lack a Peripheral skill entry. Nexus-7 lists six-point synchronized STR Voldron 401 with 360º Visor, Pulzar and Zapper (+1B) or Forward Observer/Flash Pulse. Treitak emphasizes Morat resilience and AP/T2 firepower; Nexus-7 offers higher BTS, Mimetism and distinct support weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/28",
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/20",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/49",
+            "/filters/extras/52",
+            "/filters/extras/53",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/46",
+            "/filters/extras/49",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/49",
+            "/filters/extras/52",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/21",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/51",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/61",
+            "/skills/77",
+            "/skills/97",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/11",
+            "/equips/27",
+            "/weapons/6",
+            "/weapons/7",
+            "/weapons/10",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/weapons/142",
+            "/weapons/182",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:022b5d7dc01817b39650c84929b02a163013c54e1e93c00490f197dea04a7d7c|search:e4fe0b7215e58ef0eee8ef4008d3dd2c70492a52e1cc4ba54888b171dd708430": {
+      "status": "accepted",
+      "fingerprint": "d8c211390e79972adeed62c5d1053b6181f980b55c2f961ce1d8af240c639b0f",
+      "reason": "Reconciled eight Army occurrences; Vortex Spec-Ops and Nomads Team-Ops with distinct profiles, White Noise options and Marvin support.",
+      "description": "Vortex Spec-Ops and Nomads Team-Ops share WIP 13, BTS 3, Terrain (Total), corresponding HMG, MULTI Rifle and AP Submachine Gun/Panzerfaust specialist loadouts, and Hacker options with Hacking Device (UPGRADE: White Noise). Vortex's Initial profile has BS 12, ARM 2, CC 14, PH 11, MOV 10-10 cm, one VITA, Infinity Spec-Ops and Immunity (Shock); its enhanced profile has BS 13, ARM 4, CC 18, PH 13, MOV 15-5 cm, two VITA, ECM: Hacker (-3) and Deployable Repeater. Its six loadouts cost 17–26 points. Team-Ops instead lists Vortex-1 (16–23 points, initial-like profile with Mimetism (-3)) and Vortex HEAVY (34–43 points, enhanced-like profile with MSV L1) as distinct Infinity Team-Ops groups; Heavy includes HMG, MULTI Sniper Rifle (+1B), Specialist Operative/GizmoKit or White Noise Hacker. Spec-Ops Marvin is a seven- or eight-point synchronized Peripheral with no separate Order entry. Team-Ops Marvin has AVA 1, Remote Presence, MOV 15-5 cm, BS 11, WIP 13, and Regular Order entries for its six-point Repeater or thirteen-point Forward Observer/Combi Rifle options. Both Marvin profiles have ECM: Hacker (-3), 360º Visor, Courage, Mimetism (-3), Heavy Flamethrower and PARA CC Weapon (-3). Team-Ops provides separate troop options rather than the single evolving Spec-Ops profile.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/42",
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/51",
+            "/filters/extras/54",
+            "/filters/extras/56",
+            "/filters/extras/67"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/24",
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/48",
+            "/filters/extras/51",
+            "/filters/extras/53",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/16",
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/48",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/45",
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/71",
+            "/skills/77",
+            "/skills/111",
+            "/skills/112",
+            "/skills/113",
+            "/equips/1",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/11",
+            "/equips/12",
+            "/equips/27",
+            "/equips/31",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f|search:075a5eac3cd6fdb08952a58ba4651fbaac344f8bcd08e730f585a091e0d18c58": {
       "status": "accepted",
       "fingerprint": "46b22df422246e7ef769a6161d6746b5da21b91b09fcf246b716771c516fbbea",

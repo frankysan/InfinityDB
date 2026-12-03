@@ -5603,6 +5603,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: review additional comparable pending Units, including remaining Spec-Ops
 and Team-Ops cohorts where useful.
 
+### Systematic checkpoint 213 — remaining Spec-Ops and associated Team-Ops
+
+Reconciled twenty-six exact Army occurrences across eight Units. Accepted
+Chandra versus ALEPH Team-Ops, Indigo versus Confessor, Treitak versus Nexus-7,
+and Vortex versus Nomads Team-Ops. Preserved distinct Team-Ops profile groups
+and Regular Order companion options, Indigo's PanOceania-specific Irregular
+Hacker and source-listed S0 Blueberry, Chandra's enhanced CC 11, Confessor's
+separate Dodge modifiers and the absence of a Peripheral skill entry for Asklad.
+
+Report: `local/research/catalog-comparisons/systematic-213-final.json`.
+687 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,334/1,699 items reviewed, including 413/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending Team-Ops cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
