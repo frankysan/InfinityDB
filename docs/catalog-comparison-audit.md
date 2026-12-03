@@ -6307,6 +6307,19 @@ Report: `local/research/catalog-comparisons/systematic-263-final.json`.
 1,560/1,699 items reviewed, including 639/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 264 — high-fanout irregular airborne comparison
+
+Reconciled 102 exact Army occurrences across 46 members: 51 Bashi Bazouks
+and 51 Yuan Yuan, each with five standard and 46 mercenary entries.
+Accepted their airborne infantry comparison, preserving distinct source
+identities and AVA, deception, specialist options, weapon modifiers,
+smoke support and Impetuous Orders.
+
+Report: `local/research/catalog-comparisons/systematic-264-final.json`.
+835 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,562/1,699 items reviewed, including 641/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
