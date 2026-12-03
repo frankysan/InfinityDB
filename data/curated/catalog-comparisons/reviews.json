@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-viral-weapon-spec-ops",
+      "endpoints": [
+        "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f",
+        "search:075a5eac3cd6fdb08952a58ba4651fbaac344f8bcd08e730f585a091e0d18c58"
+      ]
+    },
+    {
+      "facet": "unit-combined-army-spec-ops-profiles",
+      "endpoints": [
+        "search:054287f794355ec3ea32386314fbecf390d25c45b57072db0f23c91baba5313f",
+        "search:38745167212a16e1f89793b12c52631aed03116dbd26a3043c6590ed3b46479c"
+      ]
+    },
+    {
+      "facet": "unit-eastern-spec-ops-melee",
+      "endpoints": [
+        "search:20acd40d4a7e120a61fb6a5ec62ca7763f96d51bf4bcbb1994fc4eb0e680709e",
+        "search:388a61e79132264ef96c386109489d1bbca02be096f77854f15fb072d38779e1"
+      ]
+    },
+    {
+      "facet": "unit-human-spec-ops-armoured-support",
+      "endpoints": [
+        "search:425e6302bb7ce3ef6c09775163b438a1788f91bc88509d2bd2ff7936fef09a49",
+        "search:58c7f448d6e9c71d91311c573e8ebc30e016c27891422d53110acfc79f887b92"
+      ]
+    },
+    {
       "facet": "unit-deployment-phase-order-beacons",
       "endpoints": [
         "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f",
@@ -6849,6 +6877,46 @@
     }
   },
   "itemReviews": {
+    "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9291796fba5b2b68a0f321a5fd598b0fdd79a46495ccceb8ea9122fbe5aef262",
+      "reason": "Reconciled Tohaa occurrence; Initial and separate upgraded Symbiont Armour profiles, Viral CC Weapon, Minelayer Hacker and synchronized Chaksa helpers. Preserved listed VITA 3 in both upgraded profiles. Accepted comparison with Husam."
+    },
+    "search:054287f794355ec3ea32386314fbecf390d25c45b57072db0f23c91baba5313f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aec16db77ce653a333e21adf1c31f81ddcad326f0bd6008db6c656ed778d5c5c",
+      "reason": "Reconciled Next Wave occurrence; Combat Instinct, Technorganic enhanced profile, Zapper loadouts, Mk12 (T2) and Voldron 404 helpers. Accepted comparison with Shasvastii Corax."
+    },
+    "search:075a5eac3cd6fdb08952a58ba4651fbaac344f8bcd08e730f585a091e0d18c58": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "637b9946f8d6bb35cb057eeb923197844f6e551ab7b191d5fab7771b13e52bf4",
+      "reason": "Reconciled four Army occurrences; Religious Troop, WIP 14, enhanced Regeneration (PH=15), medical options with MediKit (+1B), Viral weapons and synchronized Alfank helpers. Accepted comparison with Hatail."
+    },
+    "search:20acd40d4a7e120a61fb6a5ec62ca7763f96d51bf4bcbb1994fc4eb0e680709e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8a62603e4791d66df9a58600085dfd7fa687e20249aeb6511fe3b5485071c880",
+      "reason": "Reconciled three Army occurrences; enhanced melee profile with CC Attack (Shock), Berserk (+3), Mk12 (AP), E/M CC Weapon and synchronized Atomu helpers. Accepted comparison with Guǐ Fēng."
+    },
+    "search:38745167212a16e1f89793b12c52631aed03116dbd26a3043c6590ed3b46479c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dc2438277f30851ee6f9c8b9f37eedb47feb25eb9b0dd65c71130ba2fc76852c",
+      "reason": "Reconciled Shasvastii occurrence; Stealth, enhanced Nanoscreen and No Cover, Zapper loadouts and Voldron 403 helpers with Monofilament Mine or Forward Observer. Accepted comparison with Blur."
+    },
+    "search:388a61e79132264ef96c386109489d1bbca02be096f77854f15fb072d38779e1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c0fb14e90f4e1e640a8c57e5eb972fac66b6e891c089d80fc23732ca6eaec40e",
+      "reason": "Reconciled four Army occurrences; enhanced Martial Arts L3, Stealth, ARM 4 and BTS 6, Boarding Shotgun (+1B) options and synchronized Mén Tóng helpers. Accepted comparison with Kaizoku."
+    },
+    "search:425e6302bb7ce3ef6c09775163b438a1788f91bc88509d2bd2ff7936fef09a49": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4af10f87282bc0c70ddc2f73ba44e01aadb146bab6cd9bcd7267c854c2235202",
+      "reason": "Reconciled three Army occurrences; Initial BS 13, enhanced mobility, 360º Visor, Courage, Light Riotstopper loadouts and synchronized Kolego helpers. Accepted comparison with Rumbler."
+    },
+    "search:58c7f448d6e9c71d91311c573e8ebc30e016c27891422d53110acfc79f887b92": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "670e693e2f408efd6aa4069b9a34f5c6ebd07060f4cab9a6a8a02f9d28e04f6a",
+      "reason": "Reconciled six Army occurrences; Sixth Sense in both profiles, enhanced ARM 5, AP weapon options and synchronized Gort helpers. Preserved absent D-Charges in GizmoKit loadout. Accepted comparison with Ŝtormo."
+    },
     "search:05af6ff54f2ec4cf91f2b1445841d851e9e885310b425c979fb85c412dc64870": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "118e207ccac183f77e6783b2e585b4dba8cc5b342d52e1eea4e4093e84f1d7b4",
@@ -13441,6 +13509,603 @@
     }
   },
   "pairReviews": {
+    "search:004a066fa1d34f77df60a97f29bf2c91f190a7f5433d99d19d094087ea0c245f|search:075a5eac3cd6fdb08952a58ba4651fbaac344f8bcd08e730f585a091e0d18c58": {
+      "status": "accepted",
+      "fingerprint": "46b22df422246e7ef769a6161d6746b5da21b91b09fcf246b716771c516fbbea",
+      "reason": "Reconciled five Army occurrences; viral-weapon Spec-Ops with distinct enhanced profiles, medical loadouts and synchronized helpers.",
+      "description": "Hatail and Husam share Initial BS 12, ARM 2, BTS 3, CC 14, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total). Both offer HMG, Viral Sniper Rifle, Hacker, Forward Observer and Paramedic options. Hatail has WIP 13 and PH 12 initially, and lists separate upgraded active and inactive Symbiont Armour profiles (both list VITA 3): active ARM 4, BTS 6, BS 13, MOV 15-5 cm, Dodge (+2.5), MediKit (PH=16) and Transmutation (2); inactive ARM 0, BTS 0, BS 12 and MOV 10-10 cm with MediKit (PH=16). Its 22–27-point options include a GizmoKit/Specialist Operative and a Minelayer Hacker with Viral Mine; all carry Viral CC Weapon (PS=6). Husam has WIP 14, PH 11 and Religious Troop initially; its enhanced profile has ARM 4, BTS 6, CC 18, PH 13, two VITA, Regeneration (PH=15) and Religious Troop. Its 22–27-point options include Doctor and Paramedic with MediKit (+1B), the latter with GizmoKit. Both list synchronized seven-point helpers: Hatail's biological Chaksa with Pulzar, Viral CC Weapon and Continuous Damage or Forward Observer alternatives; Husam's STR Alfank with 360º Visor, Mimetism (-3), E/Marat and Viral Mine or Flash Pulse/Forward Observer. Hatail supplies Symbiont Armour and Tohaa-specific support; Husam emphasizes WIP and medical recovery.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/17",
+            "/filters/extras/26",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/48",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/53",
+            "/filters/extras/55",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/40",
+            "/filters/extras/46",
+            "/filters/extras/51",
+            "/filters/extras/53",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/36",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/20",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/27",
+            "/skills/28",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/77",
+            "/skills/78",
+            "/skills/103",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/11",
+            "/equips/27",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/172",
+            "/weapons/173",
+            "/weapons/175",
+            "/weapons/177",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:054287f794355ec3ea32386314fbecf390d25c45b57072db0f23c91baba5313f|search:38745167212a16e1f89793b12c52631aed03116dbd26a3043c6590ed3b46479c": {
+      "status": "accepted",
+      "fingerprint": "14dfe7bfd4dcac86b119fc00a9ab6ab2b1486a19db29dd46536923fe1ead030f",
+      "reason": "Reconciled two Army occurrences; related Combined Army Spec-Ops with different enhanced protection and supporting Voldron packages.",
+      "description": "Blur and Shasvastii Corax share Initial BS 12, ARM 2, PH 11, WIP 13, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total). Both list six Regular Order loadouts with Zapper, D-Charges, HMG and specialist alternatives, and enhanced BS 13, BTS 6, two VITA profiles. Blur starts at BTS 6 with Courage, Dodge (+3) and Combat Instinct; its enhanced profile adds ARM 3, MOV 15-5 cm and Technorganic, retaining those three skills. Its 20–27-point loadouts include Mk12 (T2), MULTI Rifle, and AP Submachine Gun/Blitzen Hacker or Paramedic; all have Breaker Pistol (+1B). Corax starts at BTS 3 with Shasvastii and Stealth; its enhanced profile retains MOV 10-10 cm, ARM 2 and those skills, adding Nanoscreen and No Cover. Its 22–27-point loadouts include MULTI Sniper Rifle and Viral Combi Rifle Hacker or Paramedic. Both list synchronized S1 STR Voldron helpers with 360º Visor and no independent Order entry. Voldron 404 has Albedo (-3), Heavy Flamethrower and E/M Mine or Forward Observer/Flash Pulse; Voldron 403 has Mimetism (-3), Stealth, E/Marat and Nanopulser with Monofilament Mine or Forward Observer/Flash Pulse. Blur emphasizes mobility and combat resilience; Corax provides Shasvastii-specific capabilities and different supporting weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/49",
+            "/filters/extras/52",
+            "/filters/extras/53",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/42",
+            "/filters/extras/45",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/72",
+            "/skills/77",
+            "/skills/92",
+            "/skills/94",
+            "/skills/106",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/9",
+            "/equips/11",
+            "/equips/20",
+            "/equips/27",
+            "/weapons/15",
+            "/weapons/28",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/104",
+            "/weapons/106",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/173",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:20acd40d4a7e120a61fb6a5ec62ca7763f96d51bf4bcbb1994fc4eb0e680709e|search:388a61e79132264ef96c386109489d1bbca02be096f77854f15fb072d38779e1": {
+      "status": "accepted",
+      "fingerprint": "910ab2fc04ddc9439e1927f671cd7b33b1a0bcfc4cee403b1f9c1b9395a6ca70",
+      "reason": "Reconciled seven Army occurrences; Spec-Ops with enhanced close-combat roles, differing weapon and SpecBot choices.",
+      "description": "Kaizoku and Guǐ Fēng share Initial BS 12, ARM 2, BTS 3, PH 11, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total), with enhanced BS 13, MOV 15-5 cm, two VITA and Dodge (+5). Kaizoku starts at CC 19, WIP 12 and Courage; its enhanced profile has CC 21, ARM 3, BTS 3, PH 14, WIP 13, CC Attack (Shock), Berserk (+3) and Courage. Guǐ Fēng starts at CC 18, WIP 13 and Dodge (+2.5); its enhanced profile has CC 20, ARM 4, BTS 6, PH 12, Martial Arts L3 and Stealth. Both offer HMG, MULTI Rifle Specialist Operative/GizmoKit and Forward Observer, Hacker and Paramedic choices. Kaizoku's 17–26-point options include Mk12 (AP) and AP Submachine Gun/Panzerfaust, with E/M CC Weapon (PS=6) throughout; Guǐ Fēng's 20–25-point options include MULTI Sniper Rifle and Boarding Shotgun (+1B)/Flash Pulse, with DA CC Weapon (PS=6) throughout. Their synchronized S1 STR helpers share 360º Visor, Courage, Mimetism (-3), Heavy Flamethrower and PARA CC Weapon (-6). The seven-point Atomu offers Mine Dispenser (Shock) or Forward Observer/Flash Pulse (PS=6); the six-point Mén Tóng offers PARA Mine or Forward Observer/Flash Pulse. Kaizoku emphasizes mobility into melee and anti-armour options; Guǐ Fēng offers greater enhanced protection and Martial Arts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/50",
+            "/filters/extras/55",
+            "/filters/extras/57",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/45",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/44",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/48",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/20",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/74",
+            "/skills/77",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/11",
+            "/equips/27",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/77",
+            "/weapons/101",
+            "/weapons/104",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:425e6302bb7ce3ef6c09775163b438a1788f91bc88509d2bd2ff7936fef09a49|search:58c7f448d6e9c71d91311c573e8ebc30e016c27891422d53110acfc79f887b92": {
+      "status": "accepted",
+      "fingerprint": "56ee564a16acc1459548308ed8c4f2d25de0cc385d08cd2c8ee1ae61cfe02833",
+      "reason": "Reconciled nine Army occurrences; enhanced-armour Spec-Ops with contrasting mobility, defensive skills and support weapons.",
+      "description": "Ŝtormo and Rumbler share Initial ARM 2, BTS 3, PH 11, WIP 13, MOV 10-10 cm, one VITA, Infinity Spec-Ops, Immunity (Shock) and Terrain (Total), and enhanced BS 13, two VITA. Ŝtormo starts at BS 13 and CC 14; its enhanced profile has ARM 3, BTS 6, MOV 15-5 cm, CC 16, Courage and 360º Visor. Rumbler starts at BS 12 and CC 17; it retains Sixth Sense in both profiles and its enhanced profile has ARM 5, BTS 3, MOV 10-10 cm and PH 13. Both list six Regular Order options including HMG, MULTI Rifle Specialist Operative/GizmoKit and Forward Observer, Hacker and Paramedic. Ŝtormo's 18–27-point options also include MULTI Sniper Rifle and AP Submachine Gun with Akrylat-Kanone (Hacker) or Flash Pulse (Paramedic), all with Light Riotstopper, D-Charges, Pistol and PARA CC Weapon (-6). Rumbler's 23–28-point options include AP Spitfire and Combi Rifle (AP) Hacker/Paramedic; its GizmoKit option lacks D-Charges. Both list synchronized S1 STR helpers with 360º Visor, Mimetism (-3) and no independent Order entry. Seven-point Kolego has Courage, Heavy Riotstopper (+1B) or Forward Observer/Flash Pulse/PARA Mine and PARA CC Weapon (-6); six-point Gort has Chain Rifle (PS=5), Shock Mine or Forward Observer/Flash Pulse and PARA CC Weapon (-3). Ŝtormo offers mobility and restraint weapons; Rumbler offers stronger enhanced ARM and Sixth Sense.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "901-non-aligned-armies.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/29",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/33",
+            "/filters/extras/39",
+            "/filters/extras/42",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/17",
+            "/filters/extras/32",
+            "/filters/extras/38",
+            "/filters/extras/41",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/18",
+            "/filters/extras/31",
+            "/filters/extras/37",
+            "/filters/extras/40",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/19",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/extras/0",
+            "/filters/extras/19",
+            "/filters/extras/33",
+            "/filters/extras/39",
+            "/filters/extras/42",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/47",
+            "/filters/extras/49",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/48",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/44",
+            "/filters/extras/46",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/31",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/77",
+            "/skills/111",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/11",
+            "/equips/27",
+            "/weapons/1",
+            "/weapons/14",
+            "/weapons/15",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/79",
+            "/weapons/94",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/128",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/149"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f|search:d1e8a8e98de805409652e0d1aa2480f361dca41bffbdb6b0e4365bf8b4fdbb93": {
       "status": "accepted",
       "fingerprint": "7518aa0b4d207656e16e179c01579fc19656dff08823319676eff4cdac98952e",

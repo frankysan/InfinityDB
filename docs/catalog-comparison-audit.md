@@ -5586,6 +5586,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending Units; bound high-fan-out mercenary cohorts
 separately.
 
+### Systematic checkpoint 212 — faction-specific Infinity Spec-Ops
+
+Reconciled twenty-three exact Army occurrences across eight Units. Accepted
+Hatail versus Husam, Blur versus Shasvastii Corax, Kaizoku versus Guǐ Fēng,
+and Ŝtormo versus Rumbler. Preserved Initial and enhanced profile distinctions,
+Hatail's two upgraded Symbiont Armour profiles (both list VITA 3), option-specific
+medical, melee and ranged modifiers, and distinct synchronized companion profiles
+and loadouts. Rumbler's GizmoKit option lacks D-Charges in the source.
+
+Report: `local/research/catalog-comparisons/systematic-212-final.json`.
+683 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,326/1,699 items reviewed, including 405/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: review additional comparable pending Units, including remaining Spec-Ops
+and Team-Ops cohorts where useful.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
