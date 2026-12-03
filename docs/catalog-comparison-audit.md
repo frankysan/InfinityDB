@@ -5832,6 +5832,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 228 — specialist infantry and transformation
+
+Reconciled nine exact Army occurrences across four Units. Accepted Tanuki
+Team versus Jackboots and Dog-Warriors versus Switchers Gruppa. Preserved
+standard and reinforcement specialist packages, local weapon modifiers,
+Transmutation (1) versus Transmutation (WIP), and differing Order types.
+Updated the previously reviewed Dog-Warriors endpoint.
+
+Report: `local/research/catalog-comparisons/systematic-228-final.json`.
+730 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,408/1,699 items reviewed, including 487/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

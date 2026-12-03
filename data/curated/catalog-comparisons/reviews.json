@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-specialist-medium-infantry-support",
+      "endpoints": [
+        "search:1dfd2afd0763821c6fb82663c94ad177d6640bf9f63946c74b8659bc2f72029f",
+        "search:1e89be33855117646fe510796be8e812cd3ef0a61c55cc8a473e7a38e1212c08"
+      ]
+    },
+    {
+      "facet": "unit-transmutation-assault-forms",
+      "endpoints": [
+        "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279",
+        "search:19bd5a004176cd4067d52ac0c03623045029c6ddfdb57286d3b0b78ba734e0c3"
+      ]
+    },
+    {
       "facet": "unit-engineer-specialized-field-support",
       "endpoints": [
         "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b",
@@ -7192,6 +7206,21 @@
     }
   },
   "itemReviews": {
+    "search:19bd5a004176cd4067d52ac0c03623045029c6ddfdb57286d3b0b78ba734e0c3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "963312fa171919593d1c9b23f697a9ce854dc828d14c228eb4a19e32dd7e5396",
+      "reason": "Reconciled two Army occurrences and both forms; Transmutation (WIP), Tactical Awareness, Dogged and alternative support packages. Accepted comparison with Dog-Warriors."
+    },
+    "search:1dfd2afd0763821c6fb82663c94ad177d6640bf9f63946c74b8659bc2f72029f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d8151a5cf90b6a31856bf08cca6db557967a6cb3a70dfd74db039999510a6755",
+      "reason": "Reconciled Shindenbutai occurrence; Warhorse, command continuity, specialist and MSV2 loadouts. Accepted comparison with Jackboots."
+    },
+    "search:1e89be33855117646fe510796be8e812cd3ef0a61c55cc8a473e7a38e1212c08": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "225f4a851cb50e63f904483d18f9025f3427c05d5ed4ed6a0bf91684dafea7de",
+      "reason": "Reconciled four Army occurrences including reinforcement; enhanced immunity, BS Attack modifiers, specialist and Engineer options. Accepted comparison with Tanuki Team."
+    },
     "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "daf97f3c8449e434a737a53c4e338115f4b9440da335c2beccd6228cce9cf815",
@@ -8509,8 +8538,8 @@
     },
     "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9159b21c64933b5eae97f76062bda2ff5db4201048d5b7f06e334a98d2d937c2",
-      "reason": "Reconciled two Army occurrences and single package, initial and alternate Transmutation profiles, Immunity (ARM), Berserk, jump mobility, smoke and Orders. Accepted comparison with Cameronians."
+      "fingerprint": "7d44fc918abae7fc8c9d7f39f6e25f80ac6db362f457b64e5d58b4d525b4f1d1",
+      "reason": "Reconciled two Army occurrences and single package, initial and alternate Transmutation profiles, Immunity (ARM), Berserk, jump mobility, smoke and Orders. Accepted comparisons with Cameronians and Switchers Gruppa."
     },
     "search:27090fe045517cdb351dfc8c7409179e5beae4aa16c7e5a427d3e3a2229b7d0a": {
       "status": "reviewed-with-comparisons",
@@ -14219,6 +14248,249 @@
     }
   },
   "pairReviews": {
+    "search:1dfd2afd0763821c6fb82663c94ad177d6640bf9f63946c74b8659bc2f72029f|search:1e89be33855117646fe510796be8e812cd3ef0a61c55cc8a473e7a38e1212c08": {
+      "status": "accepted",
+      "fingerprint": "bc95e41b5760157ce557a126b9a7f84609d4b35b014e52a39b7464a458612835",
+      "reason": "Reconciled five exact Army occurrences; comparable Regular medium infantry with differing specialist, command and defensive packages, preserving reinforcement alternatives.",
+      "description": "S.T.R.S. Tanuki Team and Jackboots share BS 13, WIP 13, PH 11, BTS 3, MOV 10-10 cm, one VITA, S2, Regular Orders and Warhorse. Tanuki have CC 17, ARM 2, Dodge (+3), Immunity (Shock), Number 2 and Terrain (Total). Their 18–29-point options include Chain of Command, Specialist Operative with GizmoKit and Deactivator, Hacker with Pitcher and Disco Baller, Paramedic, and MSV2-equipped HMG or MULTI Sniper Rifle including an HMG Lieutenant. Jackboots have CC 15, ARM 3, BS Attack (SR-1), Immunity (Enhanced), Combat Instinct and Religious Troop. Their 21–29-point standard options include Forward Observer with BS Attack (+1B), Paramedic and NCO; O-12 and Starmada additionally offer Heavy Rocket Launcher and Engineer packages, including Armed Turret (Thunderbolt AP). Torchlight retains three options. Reinforcements add Combi Rifle and MULTI Rifle Forward Observer alternatives and a 30-point NCO, but omit the turret Engineer. Tanuki emphasize command continuity and hacking or visor-equipped fire support, while Jackboots emphasize resilience, shooting and field repair.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/extras/11",
+            "/filters/extras/41",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/7",
+            "/filters/extras/31",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/8",
+            "/filters/extras/30",
+            "/filters/extras/49",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/14",
+            "/skills/18",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/92",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/13",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/15",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/38",
+            "/weapons/41",
+            "/weapons/42",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/56",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/94",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:095efcf96997211c8c687bbf3ee26768e697f9ad4163511af998ee50d82c7279|search:19bd5a004176cd4067d52ac0c03623045029c6ddfdb57286d3b0b78ba734e0c3": {
+      "status": "accepted",
+      "fingerprint": "e167e52496b36bc65bec58543e92b0c776e50488c5c51f7f4fdc345261f1b634",
+      "reason": "Reconciled four exact Army occurrences and both profile forms for each Unit; distinguished Transmutation (1) from Transmutation (WIP).",
+      "description": "Dog-Warriors and Switchers Gruppa both have two profile forms, Courage and Berserk on their more close-combat-oriented forms. Dog-Warriors have Transmutation (1), BS 10, WIP 12, MOV 15-10 cm and three VITA; their profiles change from CC 21, PH 14, ARM 1, BTS 0 and S2 to CC 23, PH 16, ARM 3, BTS 3 and S6. They retain Super-Jump, Immunity (ARM), No Cover, Impetuous and Dodge (+2.5), with a 21-point Irregular/Impetuous Chain Rifle (+1B), Grenades (PS=6), Smoke Grenades and AP CC Weapon (PS=4) package. Switchers instead have Transmutation (WIP), WIP 13, one STR, S2, Courage, Dogged and Tactical Awareness; their profiles change from BS 12, CC 15, PH 10, ARM 1, BTS 0 and MOV 10-10 cm to BS 13, CC 23, PH 14, ARM 3, BTS 3 and MOV 15-10 cm, adding Martial Arts L2, Berserk (+3), Dodge (+5), Immunity (BTS) and X Visor. Their 20–27-point Regular/Tactical options include disruptive E/M and Zapper weapons, Forward Observer or Madtraps, and Viral CC Weapon (PS=5). Dog-Warriors emphasize durable smoke-assisted assault; Switchers combine a contrasting transformation mechanism with Regular and Tactical Orders and varied support loadouts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/21",
+            "/filters/extras/36",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/22",
+            "/filters/extras/43",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/26",
+            "/filters/extras/45",
+            "/filters/extras/69"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/24",
+            "/filters/extras/39",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/5",
+            "/skills/14",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/41",
+            "/skills/58",
+            "/skills/63",
+            "/skills/67",
+            "/skills/78",
+            "/skills/88",
+            "/skills/94",
+            "/equips/15",
+            "/weapons/6",
+            "/weapons/15",
+            "/weapons/37",
+            "/weapons/41",
+            "/weapons/56",
+            "/weapons/59",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/98",
+            "/weapons/130",
+            "/weapons/152",
+            "/weapons/167",
+            "/weapons/172",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:132deb4e50c25ba595f79f6b81d0b0b240787f1eccb0ec65040d4e4b08f2fa6b|search:c9f944334e6cc1a0729e24c354af00372d36ce260d092cc48a515e53cf0b938b": {
       "status": "accepted",
       "fingerprint": "027fa60f7b73460baa526fa8ee9aa97acc9baa907c277070b29f5abca0544529",
