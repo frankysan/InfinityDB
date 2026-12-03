@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-svalarheima-mobile-fire-support",
+      "endpoints": [
+        "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07",
+        "search:2ad1b72a5b176fce709052b405f4c3fe334c8ac516b9df406426855aae0e0c4c"
+      ]
+    },
+    {
+      "facet": "unit-forward-deployment-specialist-infantry",
+      "endpoints": [
+        "search:29301e4c397a8c215509a01b43d977573db3e5fe6e452bdfb138e0db93b324e2",
+        "search:6b5df1d4d3c5a02dd88c160e26f1144a2c639488b28e16acc964daaccbb55f04"
+      ]
+    },
+    {
       "facet": "unit-chaksa-infantry-support",
       "endpoints": [
         "search:25acdf036ab111a81697dfaf9199b9ee184fe2bd463fb8446b2c8dd57fde3ccd",
@@ -7262,6 +7276,26 @@
     }
   },
   "itemReviews": {
+    "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8cf6b917ffd5cc31dedff14c8a0574b46da0cb54571cc13666d282c4471e8f9c",
+      "reason": "Reconciled three Army occurrences; Climbing Plus, MSV1, NCO, fire support and Engineer/Paramedic alternatives. Accepted comparison with Vargar."
+    },
+    "search:2ad1b72a5b176fce709052b405f4c3fe334c8ac516b9df406426855aae0e0c4c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30c2b1942b2217b9fc077019c37a0a73e89bb0633b4aac82269ffddd847918be",
+      "reason": "Reconciled Svalarheima occurrence; Super-Jump, Albedo, Sensor, Minelayer and Forward Observer packages. Accepted comparison with Karhu."
+    },
+    "search:29301e4c397a8c215509a01b43d977573db3e5fe6e452bdfb138e0db93b324e2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "314c24fba00775542a0e8f45049345f26469ed5f505e8db7fe2936bd09c71de4",
+      "reason": "Reconciled Torchlight occurrence; forward deployment, Camouflage, NCO, resilience and specialist alternatives. Accepted comparison with Locust."
+    },
+    "search:6b5df1d4d3c5a02dd88c160e26f1144a2c639488b28e16acc964daaccbb55f04": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20187684fcc78111d8a81b6d42dc2061debc7011d5a92c0351097e17bb55fc36",
+      "reason": "Reconciled three Army occurrences; Hidden Deployment, Climb and Bangbomb modifiers, Firewall upgrades and specialist options. Accepted comparison with Striders."
+    },
     "search:238874e563801c7b9b145d88e5fadb74f84c72fd2553bdee5f2792b928308c11": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "13358d7de700126802730a061d55c8fdd3196fc8c466ede14fd1c80c9bd7409e",
@@ -14354,6 +14388,224 @@
     }
   },
   "pairReviews": {
+    "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07|search:2ad1b72a5b176fce709052b405f4c3fe334c8ac516b9df406426855aae0e0c4c": {
+      "status": "accepted",
+      "fingerprint": "eb8ef0e13c3fc82d06e84a0aac552b1a46e46caaa8a52a12ceb0cbfc5cddcfde",
+      "reason": "Reconciled four exact Army occurrences; mobile Svalarheima infantry with distinct visor, mobility and specialist packages.",
+      "description": "Karhu and Vargar share BS 13, PH 11, MOV 15-5 cm, BTS 3, one VITA, S2, Regular Orders and Terrain (Total). Karhu have CC 14, WIP 12, ARM 2, Courage, Mimetism (-3), Climbing Plus, NCO and MSV1. Their 22–34-point options include MULTI Rifle with Blitzen or E/Marat and AP Mine, Feuerbach (+1B), Engineer with GizmoKit and Deactivator, and Paramedic. Vargar have CC 15, WIP 13, ARM 3, Immunity (Shock), Super-Jump and Albedo (-6). Their 22–27-point options include Spitfire, Combi Rifle/Heavy Flamethrower with Sensor, Triangulated Fire and WildParrot, K1 Marksman Rifle/E/M Mine with Minelayer, and Forward Observer packages with Disco Baller and Deactivator or Heavy Rocket Launcher and Light Shotgun. Karhu emphasize NCO, visor-equipped firepower and field repair; Vargar emphasize jump mobility, Albedo and detection or area-control support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/34",
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/18",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/28",
+            "/skills/29",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/66",
+            "/skills/76",
+            "/equips/7",
+            "/equips/12",
+            "/equips/20",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/28",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/60",
+            "/weapons/61",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/71",
+            "/weapons/76",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/88",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/183"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:29301e4c397a8c215509a01b43d977573db3e5fe6e452bdfb138e0db93b324e2|search:6b5df1d4d3c5a02dd88c160e26f1144a2c639488b28e16acc964daaccbb55f04": {
+      "status": "accepted",
+      "fingerprint": "b2864ce419e5b76c47d859c2289a7ae69116b16769b5b95f62bac2d7295ae09c",
+      "reason": "Reconciled four exact Army occurrences; forward-deployed specialists with distinct concealment, durability and support equipment.",
+      "description": "Striders and Locust share BS 12, CC 16, WIP 13, MOV 10-10 cm, one VITA, S2, Regular Orders, Forward Deployment (+20), Surprise Attack (-3), Stealth and Terrain (Total). Striders have PH 11, ARM 3, BTS 6, Camouflage, Mimetism (-3), Immunity (Shock), No Wound Incapacitation and NCO. Their 27–34-point options include Red Fury, Light Shotgun (+1B) Forward Observer, or Submachine Gun/D-Charges Specialist Operative with Minelayer and Shock Mine or Deployable Repeater alternatives. Locust have PH 12, ARM 1, BTS 3, Hidden Deployment, Mimetism (-6), Climb (7.5) and Bangbomb (+4). Their 21–31-point packages offer Boarding Shotgun Specialist Operative with Grenades and Drop Bears, MULTI Marksman Rifle, Submachine Gun/D-Charges/WildParrot, or Breaker Combi Rifle Hacker with Hacking Device or Killer Hacking Device upgraded with Firewall (-3), including a Camouflage (1 Use) option. Striders emphasize resilience and NCO with inexpensive objective support; Locust emphasize concealment, hacking and varied disruptive loadouts.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/44",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/13",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/61",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/16",
+            "/filters/extras/18",
+            "/filters/extras/51",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/14",
+            "/filters/extras/16",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/42",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/66",
+            "/skills/73",
+            "/skills/101",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/32",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/97",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/143",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/183"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:25acdf036ab111a81697dfaf9199b9ee184fe2bd463fb8446b2c8dd57fde3ccd|search:ed6d01e432a813be42992ddf9caef3be37c2bc1e75deeb9b09e8592f0038f9a2": {
       "status": "accepted",
       "fingerprint": "591532bcd06767f3b1a94cdb3013491ed7f265b22e99985ad8e930ec1dc6bfff",

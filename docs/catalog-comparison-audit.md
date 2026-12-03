@@ -5877,6 +5877,20 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 231 — mobile and forward-deployed specialists
+
+Reconciled eight exact Army occurrences across four Units and five members.
+Accepted Karhu versus Vargar and Striders versus Locust. Preserved distinct
+mobility, visor, concealment, defensive and hacking modifiers, and specialist
+loadouts. Completed four previously pending Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-231-final.json`.
+740 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,422/1,699 items reviewed, including 501/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
