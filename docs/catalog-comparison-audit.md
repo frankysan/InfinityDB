@@ -5536,6 +5536,23 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 209 — ALEPH infantry, technical and deployment specialists
+
+Reconciled twenty exact Army and Reinforcement occurrences across eight
+Units. Accepted Hoplites versus Thorakitai, Sophotects versus Dactyls,
+Apsaras versus Danavas Hackers, and Ekdromoi versus Dasyus. Preserved
+standard and ANK Program variants, Steel Phalanx-specific loadouts,
+Apsara SWC differences, local Commlink and two Armed Turret identities,
+and the duplicate AP Submachine Gun entry in the Reinforcement Dasyu source.
+
+Report: `local/research/catalog-comparisons/systematic-209-final.json`.
+672 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,304/1,699 items reviewed, including 383/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

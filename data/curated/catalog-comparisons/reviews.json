@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-aleph-armoured-infantry-support",
+      "endpoints": [
+        "search:40c674773fb71f2cee5d380b141cbe156df80e2ef65887f221e3b9059bff1830",
+        "search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df"
+      ]
+    },
+    {
+      "facet": "unit-aleph-engineer-doctor-support",
+      "endpoints": [
+        "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499",
+        "search:cc281731466e4d9fdf6eea5af8fa1353da524de64636a4c6590fb3d061aa5ae5"
+      ]
+    },
+    {
+      "facet": "unit-aleph-network-support-hackers",
+      "endpoints": [
+        "search:8f1de4689385eb6b22a91ee8b82a538a9ab77f2f2f58d9b332354d2dcbb50a26",
+        "search:f304efd214c4634f3b68e0dfca3c42e3ca5c6b623a4d8fc206612e11b34c03e3"
+      ]
+    },
+    {
+      "facet": "unit-aleph-advanced-deployment-specialists",
+      "endpoints": [
+        "search:026fb69a034d5d57367e9b1bcb2bc450525494b1d72332cd17c8c24ef9536199",
+        "search:c1cfd3ca6e5ef11c74b7f09b988d629c66e4b391ef1d40ad89f456160ddaf528"
+      ]
+    },
+    {
       "facet": "unit-concealed-ninja-assault",
       "endpoints": [
         "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a",
@@ -6772,6 +6800,46 @@
     }
   },
   "itemReviews": {
+    "search:026fb69a034d5d57367e9b1bcb2bc450525494b1d72332cd17c8c24ef9536199": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4919aa36729f7a8808c9ee98513f2f8e05790154856900651e5af8c37951071b",
+      "reason": "Reconciled two Army occurrences; airborne combat and hacking with Steel Phalanx-specific non-specialist options. Accepted comparison with Dasyus."
+    },
+    "search:40c674773fb71f2cee5d380b141cbe156df80e2ef65887f221e3b9059bff1830": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a62649df17b10f684b14adbdffdaabbb1270e14b4cfe4fd465d955430c04f377",
+      "reason": "Reconciled two Army occurrences; armoured assault, Engineer and Lieutenant options, locally resolved Armed Turret (Combi R.). Accepted comparison with Thorakitai."
+    },
+    "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f288e1c4cb6c4b2318c0d09dc6a9b57a382031d702cf01f4c2e23e8b19e338fe",
+      "reason": "Reconciled three Army and Reinforcement occurrences; combined Doctor/Engineer support, WIP 15, resilience and mobility, distinct Reinforcement medical option. Accepted comparison with Dactyls."
+    },
+    "search:8f1de4689385eb6b22a91ee8b82a538a9ab77f2f2f58d9b332354d2dcbb50a26": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ef25b602bc0a9b1ddc5815da58a3867ee938915907408fdc3ada5c68db59948c",
+      "reason": "Reconciled three Army and Reinforcement occurrences; upgraded hacking devices, RemDriver, TAGCom, Lieutenant and distinct Reinforcement package; faction-specific SWC preserved. Accepted comparison with Danavas Hackers."
+    },
+    "search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1bbc324e456ea7517daa5b384dc91c5be3f056afdbe5b573d493a05539d65ced",
+      "reason": "Reconciled three Army occurrences; economical ARM 3 Regular infantry with distinct Steel Phalanx heavy weapons, Hacker and locally resolved Commlink specialist. Accepted comparison with Hoplites."
+    },
+    "search:c1cfd3ca6e5ef11c74b7f09b988d629c66e4b391ef1d40ad89f456160ddaf528": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb9193fd568312c4014703b327321c88822ee7d66cf24757443f1c4cb2b9d6b2",
+      "reason": "Reconciled three Army and Reinforcement occurrences; concealed infiltration, specialist and Minelayer options, distinct Reinforcement loadouts and duplicate AP Submachine Gun source entry. Accepted comparison with Ekdromoi."
+    },
+    "search:cc281731466e4d9fdf6eea5af8fa1353da524de64636a4c6590fb3d061aa5ae5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "03035e05ee7d517adb52d9b4a603a669ee7115eaf6dadea9a2b706d3089d02bd",
+      "reason": "Reconciled Steel Phalanx occurrence; dedicated medical and engineering specialists, Dogged, defensive equipment and locally resolved Armed Turret (Marksman R.). Accepted comparison with Sophotects."
+    },
+    "search:f304efd214c4634f3b68e0dfca3c42e3ca5c6b623a4d8fc206612e11b34c03e3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4d86ef45287f548cd454401447639d877aa30649d94638a1a79b1ed09b601740",
+      "reason": "Reconciled three Army occurrences; WIP 15, Hacking Device Plus with Oblivion (+1B), Pitcher and Regular Order. Accepted comparison with Apsaras."
+    },
     "search:625138b8394e90030c11e3c20157f1d55b1c7ef2712e093c47de9358baa0d56c": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "7cb081386ba420df6d0469e7532f5cddb8260f5fba47b62b5abde7713f09dcfa",
@@ -13254,6 +13322,421 @@
     }
   },
   "pairReviews": {
+    "search:40c674773fb71f2cee5d380b141cbe156df80e2ef65887f221e3b9059bff1830|search:b5f5b3f596852b8a372a18987b2ea1295a29eccaeb0201487ef199ea157283df": {
+      "status": "accepted",
+      "fingerprint": "601798712973a1ccd6e8d7f3d0001418e604bebd98f14f7ac68a559358ea5930",
+      "reason": "Reconciled five Army occurrences; ARM 3 ALEPH infantry with overlapping ranged support and specialist roles, contrasting heavier combat capability with economical line support.",
+      "description": "Hoplites and Thorakitai share ARM 3, WIP 13, S2, Regular Orders and access to Pulzar and HMG loadouts, although the Thorakitai HMG is Steel Phalanx-specific. Hoplites have BS 13, CC 20, PH 13, BTS 6, two VITA, MOV 15-5 cm, Natural Born Warrior, CC Attack (-3), Dodge (+2.5), Immunity (Enhanced), Combat Instinct and Religious Troop. Their 36–42-point options include HMG, Red Fury, MULTI Rifle Specialist Operative, Engineer with GizmoKit (including a 42-point Armed Turret (Combi R.) variant), and HMG Lieutenant; every option carries Pulzar, AP Heavy Pistol and E/M CC Weapon (PS=5). Thorakitai have BS 12, CC 16, PH 11, BTS 0, one VITA and MOV 10-10 cm. Their 12–23-point choices include Submachine Gun/E/Mitter/Pulzar, Combi Rifle/Nanopulser, Forward Observer, Paramedic and Feuerbach. Steel Phalanx adds Light Rocket Launcher, HMG, Hacker and Commlink/Specialist Operative options. Hoplites provide heavily protected assault and engineering capability; Thorakitai supply more economical Regular Orders, ranged support and specialists.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/9",
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/33",
+            "/filters/extras/52",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/21",
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/24",
+            "/filters/extras/38",
+            "/filters/skills/61",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/13",
+            "/skills/14",
+            "/skills/18",
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/74",
+            "/skills/92",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/27",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/57",
+            "/weapons/62",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499|search:cc281731466e4d9fdf6eea5af8fa1353da524de64636a4c6590fb3d061aa5ae5": {
+      "status": "accepted",
+      "fingerprint": "49efea44a3570905c60924b3a9853599e36236e1d2028d29ae2457acafc293ba",
+      "reason": "Reconciled four Army and Reinforcement occurrences; ALEPH medical and engineering specialists with distinct skill placement and combat support.",
+      "description": "Standard Sophotects and Dactyls share ARM 2, BTS 3, PH 11, one VITA, S2, Regular Orders, Courage and access to Engineer, Doctor, GizmoKit, MediKit, Deployable Cover and D-Charges across their options. Sophotects have BS 11, CC 13, WIP 15, MOV 15-10 cm, Engineer (ReRoll -3), Doctor, No Wound Incapacitation, Immunity (Shock), Dodge (+2.5), Jump (7.5), Deployable Cover and GizmoKit (+1B). Their 25–32-point options combine Pulzar and D-Charges with Submachine Gun/Flash Pulse or Combi Rifle/Submachine Gun and Armed Turret (Combi R./Mk12). Dactyls have BS 12, CC 19, WIP 13, MOV 10-10 cm and Dogged. Their 19–23-point Engineer options include Deactivator, GizmoKit, D-Charges and Adhesive Launcher Rifle or Flammenspeer, with optional Deployable Cover or Armed Turret (Marksman R.); the separate 20-point Doctor has MediKit and Adhesive Launcher Rifle. All Dactyl options carry Combi Rifle and Breaker Pistol (+1B). ANK Program Reinforcement Sophotects have BTS 0 and retain Engineer and Deployable Cover, but Doctor and MediKit (+1B) are confined to the 25-point option; the 23-point Boarding Shotgun option has Flash Pulse (+1B). Sophotects offer mobile high-WIP combined support in standard play, while Dactyls offer cheaper dedicated specialists and distinct defensive weapons.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/5",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/8",
+            "/filters/extras/22",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/40",
+            "/filters/extras/56",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/41",
+            "/filters/extras/58",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/18",
+            "/skills/20",
+            "/skills/40",
+            "/skills/41",
+            "/skills/42",
+            "/skills/58",
+            "/skills/93",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/0",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/71",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:8f1de4689385eb6b22a91ee8b82a538a9ab77f2f2f58d9b332354d2dcbb50a26|search:f304efd214c4634f3b68e0dfca3c42e3ca5c6b623a4d8fc206612e11b34c03e3": {
+      "status": "accepted",
+      "fingerprint": "659b53298d86d0fcc5b8500bff5fb754daf4500c410d322a3568e6dcd17732ab",
+      "reason": "Reconciled six Army and Reinforcement occurrences; ALEPH hacking network support contrasting device, repeater deployment and remote support capabilities.",
+      "description": "Apsaras and Danavas Hackers share ARM 1, BTS 3, CC 15, MOV 10-10 cm, one VITA, S2, Regular Orders and Hacker on every listed option. Standard Apsaras have BS 13, PH 10, WIP 14, Killer Hacking Device (UPGRADE: Firewall (-3)), Deployable Repeater, Submachine Gun, Zapper and Pistol. Their 17–20-point options include RemDriver (CC=15, BS=13, WIP=14), TAGCom (Dodge (PH+3), GizmoKit (PH+1)) and a RemDriver Lieutenant; the non-Lieutenant RemDriver costs 1 SWC in ALEPH but 0 in Operations. ANK Program Reinforcement Apsaras instead have Hacking Device (UPGRADE: Firewall (-3)), AP Submachine Gun or Boarding Shotgun, and optional RemDriver without TAGCom or Lieutenant. Danavas have BS 11, PH 11, WIP 15, Courage and a 22-point/0.5 SWC Hacker with Hacking Device Plus (UPGRADE: Oblivion (+1B)), Combi Rifle, Pitcher and Breaker Pistol. Apsaras provide cheaper repeater and remote/TAG support with variant-specific devices; Danavas provide higher-WIP broader hacking and ranged network extension.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/28",
+            "/filters/extras/29"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/34",
+            "/units/36",
+            "/filters/extras/25",
+            "/filters/extras/27",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/67",
+            "/filters/extras/68",
+            "/filters/extras/73"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/8",
+            "/units/9",
+            "/filters/extras/25",
+            "/filters/extras/27",
+            "/filters/extras/31",
+            "/filters/extras/36",
+            "/filters/extras/69",
+            "/filters/extras/70",
+            "/filters/extras/76"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/40",
+            "/skills/46",
+            "/skills/87",
+            "/skills/100",
+            "/skills/113",
+            "/equips/3",
+            "/equips/4",
+            "/equips/10",
+            "/equips/17",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:026fb69a034d5d57367e9b1bcb2bc450525494b1d72332cd17c8c24ef9536199|search:c1cfd3ca6e5ef11c74b7f09b988d629c66e4b391ef1d40ad89f456160ddaf528": {
+      "status": "accepted",
+      "fingerprint": "8ec420d760e5ce85762c1bbf1010d71e9d78866f3773b8ae8b0f47c02da752d6",
+      "reason": "Reconciled five Army and Reinforcement occurrences; alternative advanced-deployment specialists with airborne versus concealed infiltration and different combat roles.",
+      "description": "Ekdromoi and Dasyus share WIP 14, one VITA, S2, Regular Orders, Courage, Stealth and Killer Hacker options with D-Charges. Ekdromoi have BS 12, CC 22, PH 13, ARM 2, BTS 0, MOV 10-10 cm, Martial Arts L3, Parachutist, Combat Jump, Dodge (+2.5) and Super-Jump (Jet Propulsion). Their 23-point Hacker has Chain Rifle (+1B), while the 25-point Killer Hacker has Submachine Gun, Flash Pulse and D-Charges; Steel Phalanx additionally lists an 18-point Chain Rifle (+1B) and 32-point Spitfire/Nanopulser option. Every Ekdromos carries AP Heavy Pistol and DA CC Weapon (PS=5). Standard Dasyus have BS 13, CC 16, PH 12, ARM 1, BTS 3, MOV 15-5 cm, BS Attack (+1SD), Surprise Attack (-3), Camouflage, Hidden Deployment, Mimetism (-6), Infiltration (ReRoll), Immunity (Shock) and Terrain (Total). Their 29–34-point options include Specialist Operative, MULTI Sniper Rifle, Killer Hacker, Forward Observer with Deployable Repeater, and Minelayer or Minelayer (2) with Viral Mines; all carry Pulzar and Silenced Pistol (PS=7). ANK Program Reinforcement Dasyus retain these profile skills but have 23–28-point Boarding Shotgun, Hacker, Killer Hacker and Forward Observer loadouts; the 26-point Killer Hacker lists AP Submachine Gun twice in the source. Ekdromoi emphasize airborne entry and melee, while Dasyus provide concealed positioning and more varied specialist and mine support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/56",
+            "/filters/extras/57",
+            "/filters/extras/61",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/24",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/35",
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/39",
+            "/filters/extras/52",
+            "/filters/extras/54",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/28",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/113",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/weapons/8",
+            "/weapons/15",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/142",
+            "/weapons/150",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/175"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a|search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
       "status": "accepted",
       "fingerprint": "2e33e94990ca66ec79dee3354d18001d259eff34253a941d96eb73fe8ab1135d",
