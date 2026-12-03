@@ -5958,6 +5958,19 @@ Report: `local/research/catalog-comparisons/systematic-236-final.json`.
 1,438/1,699 items reviewed, including 517/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 237 — tactical infantry and specialist characters
+
+Reconciled 13 distinct exact Army occurrences across 13 members and seven Units.
+Accepted Ironsides versus Sonya, Sonya versus Arslan, Maakrep versus Satrah,
+and Shurayuki versus Dukash. Preserved Tactical Awareness and Lieutenant
+alternatives, visor and defensive equipment, distinct specialist loadouts,
+and Satrah's Reinforcement variant. Completed seven pending Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-237-final.json`.
+754 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,445/1,699 items reviewed, including 524/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

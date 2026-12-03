@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-tactical-order-infantry",
+      "endpoints": [
+        "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379",
+        "search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc"
+      ]
+    },
+    {
+      "facet": "unit-armed-command-characters",
+      "endpoints": [
+        "search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc",
+        "search:3205e7d5994671602595c802d1cfe8c43b8eb268fd209725b584cc54a009e47e"
+      ]
+    },
+    {
+      "facet": "unit-msv2-specialist-infantry",
+      "endpoints": [
+        "search:2a09d45e32da892c1a5a5da9c6b910f68a0d9cc129dd315fb2e1e5923620e79c",
+        "search:33b47594184b9bdc29bdd04ca6947eba7f82a70b3c4f617f0d66e34471bde295"
+      ]
+    },
+    {
+      "facet": "unit-close-combat-specialist-characters",
+      "endpoints": [
+        "search:306844ef03704bb2bbe3471d6e49e543420baf2921908c045f2772a72e46b5a8",
+        "search:336140a236efc78838df61b759f495d575a465ad24d4e14683cbb2e81cfd52e1"
+      ]
+    },
+    {
       "facet": "unit-infantry-missile-support",
       "endpoints": [
         "search:29b74198a6c4422b0d82ba01cc3df335ec5d3aefeddf0cb9e55744ba701892c0",
@@ -7346,6 +7374,41 @@
     }
   },
   "itemReviews": {
+    "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "cd10439ad176d0005c64a1c08ff48cb0aa00da486a37b7d12d1bbe30155d9e61",
+      "reason": "Reconciled exact Next Wave occurrence, all five loadouts, Albedo, Technorganic, Tactical Awareness and Lieutenant options. Accepted comparison with Sonya."
+    },
+    "search:2a09d45e32da892c1a5a5da9c6b910f68a0d9cc129dd315fb2e1e5923620e79c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9b73cdd4b8fc035cdbcef7fde214ef3829643c34e0ca0714be8529d96074d3a8",
+      "reason": "Reconciled exact Onyx occurrence, all three loadouts, MSV2, Sixth Sense, Combat Instinct and Regeneration (PH=14). Accepted comparison with Satrah."
+    },
+    "search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d92a7499d0e3cc7c8383e8c11883d7c2dbf397b3049a6734aeca2b6db5abb05",
+      "reason": "Reconciled two exact Army occurrences and all three loadouts, Albedo, specialist and close-combat capabilities, Tactical Awareness and Lieutenant options. Accepted comparisons with Ironsides and Arslan."
+    },
+    "search:306844ef03704bb2bbe3471d6e49e543420baf2921908c045f2772a72e46b5a8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1ebbb1f2d95140a3153dd85272d7d62a67402a174613620ab2ce9d0eb8c41416",
+      "reason": "Reconciled two exact Army occurrences, Holomask, X Visor, Martial Arts L4, modifiers, No Wound Incapacitation and Viral CC Weapon. Accepted comparison with Dukash."
+    },
+    "search:3205e7d5994671602595c802d1cfe8c43b8eb268fd209725b584cc54a009e47e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b536c20cde5119d0ee72d181c95e9a8cf0c1d813c84e21464e7fe5175a20856b",
+      "reason": "Reconciled three exact Army occurrences, both loadouts, MSV1, X Visor, BS Attack (SR-1), Warhorse, No Wound Incapacitation and Lieutenant. Accepted comparison with Sonya."
+    },
+    "search:336140a236efc78838df61b759f495d575a465ad24d4e14683cbb2e81cfd52e1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c04c389c3f1764087fec9cac149f07a8c879c6bcf5e7822182098c8d83bd562e",
+      "reason": "Reconciled exact Shasvastii occurrence, two loadouts, specialist and defensive capabilities, FTO and Parachutist alternatives. Accepted comparison with Shurayuki."
+    },
+    "search:33b47594184b9bdc29bdd04ca6947eba7f82a70b3c4f617f0d66e34471bde295": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8364d506d7ba951e0823be528d2c888803faa9caedd95b49cbd323923a7977d1",
+      "reason": "Reconciled three exact Army and Reinforcement occurrences, MSV2, Albedo, standard movement skills and upgraded Killer Hacking Device, differing Reinforcement loadouts and AVA. Accepted comparison with Maakrep."
+    },
     "search:07253bc2fb487ad3c752501c585b0e603f70e1473acae7626a80b01daccdfdc1": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b88bee6289aa6da2f292a83f649d09823d2f610580f2cd42a77432c90ddcc985",
@@ -14538,6 +14601,367 @@
     }
   },
   "pairReviews": {
+    "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379|search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc": {
+      "status": "accepted",
+      "fingerprint": "17895c72d9a72b5450bb544b76112503bd0450c45f2d7c0f4b0dacbe52e3ce21",
+      "reason": "Both offer BS 13, BTS 6, MOV 15-5 cm, Albedo, Combat Instinct, Tactical Awareness and Lieutenant options; their roles and durability differ.",
+      "description": "Ironsides have two VITA, ARM 3, BS Attack (-3), Albedo (-3), Technorganic, Religious Troop and Tactical Awareness on every loadout. Their 34–44-point options include AP HMG, Heavy Rocket Launcher and Killer Hacker, plus a 36-point Lieutenant. Sonya has one VITA, ARM 2, Albedo (-6), X Visor, CC 23, Martial Arts L2, Courage, Immunity (Shock), Stealth, Terrain (Total) and Specialist Operative. Her three 28-point MULTI Rifle options use E/Mitter or E/Marat, Kobra Pistol (+1B), and optional Tactical Awareness or Lieutenant (+1 SWC). Ironsides emphasize resilient fire support and Tactical Orders, while Sonya offers specialist and close-combat utility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/47",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/44",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/23",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/92",
+            "/skills/106",
+            "/skills/113",
+            "/equips/15",
+            "/equips/17",
+            "/equips/20",
+            "/weapons/7",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/56",
+            "/weapons/61",
+            "/weapons/62",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/93",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc|search:3205e7d5994671602595c802d1cfe8c43b8eb268fd209725b584cc54a009e47e": {
+      "status": "accepted",
+      "fingerprint": "7a7af274737b03763e35751eaff52384865506b100fab2c2d54a3872fe0c5c93",
+      "reason": "Both are BS 13, WIP 13, Regular MULTI Rifle characters with X Visor, Courage and Lieutenant alternatives.",
+      "description": "Sonya costs 28 points, has MOV 15-5 cm, BTS 6, ARM 2, CC 23, Martial Arts L2, Albedo (-6), Combat Instinct, Immunity (Shock), Stealth and Specialist Operative. She can take Tactical Awareness or Lieutenant (+1 SWC). Arslan costs 35 points, has MOV 10-10 cm, ARM/BTS 3, CC 17, No Wound Incapacitation, MSV1, BS Attack (SR-1), Dodge (+3) and Warhorse. His MULTI Rifle, Light Shotgun, Disco Baller and Viral Pistol package is identical on his regular and Lieutenant options. Sonya offers mobility, specialist utility and command flexibility, while Arslan emphasizes resilience and ranged targeting.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/47",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/44",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/12",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/9",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/9",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/14",
+            "/skills/23",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/67",
+            "/skills/92",
+            "/skills/97",
+            "/equips/12",
+            "/equips/15",
+            "/equips/20",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/61",
+            "/weapons/62",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/176"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:2a09d45e32da892c1a5a5da9c6b910f68a0d9cc129dd315fb2e1e5923620e79c|search:33b47594184b9bdc29bdd04ca6947eba7f82a70b3c4f617f0d66e34471bde295": {
+      "status": "accepted",
+      "fingerprint": "f8f35bf311a0161d8363dfba6ad0263a1b845f2966e55774afc7ac7336d24f3f",
+      "reason": "Both are S2 MSV2 infantry with ARM 2, BTS 3, one VITA and MOV 10-10 cm; attack, hacking and reinforcement options differ.",
+      "description": "Maakrep Trackers have BS 12, WIP 13, Courage, Sixth Sense, Combat Instinct and Regeneration (PH=14), with 19-point Boarding Shotgun, 29-point HMG or 27-point MULTI Sniper Rifle options. Satrah has BS 13, WIP 14 and Albedo (-6). Standard Satrah have Stealth and Climbing Plus, 24-point Thunderbolt (+1B) or MULTI Marksman Rifle options and a 20-point Killer Hacker with Firewall (-3) upgrade. The ANK Program Reinforcement variant has PH 10 instead of 11, lacks Stealth and Climbing Plus, and offers 23–27-point alternatives including MULTI Rifle and a Killer Hacker without the upgrade. Maakrep emphasize long-range fire support and resilience; Satrah offer mobile visor-equipped specialists and hacking.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/2"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/69"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/67"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/27",
+            "/skills/31",
+            "/skills/38",
+            "/skills/40",
+            "/skills/59",
+            "/skills/92",
+            "/skills/113",
+            "/equips/13",
+            "/equips/17",
+            "/equips/20",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/44",
+            "/weapons/75",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:306844ef03704bb2bbe3471d6e49e543420baf2921908c045f2772a72e46b5a8|search:336140a236efc78838df61b759f495d575a465ad24d4e14683cbb2e81cfd52e1": {
+      "status": "accepted",
+      "fingerprint": "d2b888b2f55741f6e5c089d5ba7c48dea2854efb06f0f0186b6cd717279b0a5f",
+      "reason": "Both are S2 close-combat capable characters with ARM 2, BTS 3, Stealth, martial arts and Viral CC Weapons, but their specialist and defensive packages differ.",
+      "description": "Shurayuki costs 30 points and has CC 23, BS 12, WIP 13, one VITA, Martial Arts L4, Holomask, X Visor, BS Attack (Shock), Immunity (Shock), Dodge (+5 cm), No Wound Incapacitation and Religious Troop. Her MULTI Rifle, Nanopulser and Viral CC Weapon (PS=5) loadout contrasts with Dukash's CC 21, BS 13, WIP 14, two VITA, Martial Arts L1, Courage, Dodge (+3 and +2.5 cm), Mimetism (-3), Specialist Operative, Shasvastii and Immunity (ARM). Dukash offers a 39-point MULTI Marksman Rifle FTO or a 40-point MULTI Rifle with Parachutist (Dep. Zone), both with D-Charges, Nanopulser, Viral Pistol and Viral CC Weapon (PS=7). Shurayuki emphasizes disguise and close combat; Dukash provides resilient specialist and deployment options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/13",
+            "/filters/extras/35",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/20",
+            "/filters/extras/23",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/3",
+            "/skills/8",
+            "/skills/10",
+            "/skills/14",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/72",
+            "/equips/0",
+            "/equips/15",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/172",
+            "/weapons/176"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:29b74198a6c4422b0d82ba01cc3df335ec5d3aefeddf0cb9e55744ba701892c0|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
       "status": "accepted",
       "fingerprint": "959f0b77d3a56abcda83b91c63913d360659e2d9e356e5c67767cc0896332029",
