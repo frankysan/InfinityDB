@@ -6037,6 +6037,19 @@ Report: `local/research/catalog-comparisons/systematic-242-final.json`.
 1,477/1,699 items reviewed, including 556/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 243 — security infantry and cyber specialists
+
+Reconciled 67 distinct exact Army occurrences across 51 members and five Units.
+Accepted Kyoshō versus Wardrivers and Kǎnrèn, and Jelena Kovač versus Securitate.
+Preserved eight Wardriver variants, Zero Pain and Commlink alternatives,
+distinct Reinforcement profiles and the option without a listed Order.
+Completed three pending Unit reviews and refreshed two existing reviews.
+
+Report: `local/research/catalog-comparisons/systematic-243-final.json`.
+780 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,480/1,699 items reviewed, including 559/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
