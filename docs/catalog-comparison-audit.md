@@ -5985,6 +5985,19 @@ Report: `local/research/catalog-comparisons/systematic-238-final.json`.
 1,453/1,699 items reviewed, including 532/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 239 — assault and specialist engineering infantry
+
+Reconciled 21 distinct exact Army occurrences across 14 members and nine Units.
+Accepted Shinobu versus Oniwaban, Shizoku versus Teutonic Knights, Ko Dali
+versus Casanova, Casanova versus Vigilantes, and Gearheads versus Tokusetsu.
+Preserved distinct Reinforcement and sectorial options, local modifiers and
+weapon identities. Completed six pending Unit reviews and refreshed three.
+
+Report: `local/research/catalog-comparisons/systematic-239-final.json`.
+764 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,459/1,699 items reviewed, including 538/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

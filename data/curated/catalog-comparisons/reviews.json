@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-oniwaban-assassins",
+      "endpoints": [
+        "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14",
+        "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad"
+      ]
+    },
+    {
+      "facet": "unit-martial-heavy-infantry",
+      "endpoints": [
+        "search:3b364383ae1ef0664508647b39085dee12ff97426264810e83d69679041aa569",
+        "search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5"
+      ]
+    },
+    {
+      "facet": "unit-forward-assault-specialists",
+      "endpoints": [
+        "search:3b5272d25f1b3ffb9aa913129e237297728490190edc38de9f3700b1b6449cf6",
+        "search:3c0b8d461c2ba3cea1443a150561f81c5167b57e32194d4cfdb9c9998fdbbddb"
+      ]
+    },
+    {
+      "facet": "unit-concealed-forward-specialists",
+      "endpoints": [
+        "search:3c0b8d461c2ba3cea1443a150561f81c5167b57e32194d4cfdb9c9998fdbbddb",
+        "search:3deb5ba9c978cbdce0fba404b8b9567ee8d0cd8ae038dc61b8cf2d5ee58b1ed4"
+      ]
+    },
+    {
+      "facet": "unit-engineering-support",
+      "endpoints": [
+        "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f",
+        "search:3d839a22a39a0c230112ef042276eeb3616d32353650998ffb17154dc5f6cc4c"
+      ]
+    },
+    {
       "facet": "unit-specialist-command-support",
       "endpoints": [
         "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2",
@@ -7409,6 +7444,36 @@
     }
   },
   "itemReviews": {
+    "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9fd2c135720a24529719df7b215ac52ac47d6f7175d4bdaca183db6b10c9916",
+      "reason": "Reconciled two exact Army occurrences, Martial Arts L5, Infiltration (PH=19), Climbing Plus, Smoke Grenades and Lieutenant option. Accepted comparison with Oniwaban."
+    },
+    "search:3b364383ae1ef0664508647b39085dee12ff97426264810e83d69679041aa569": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d927b7849ae27d7029f56399ffa8ee4c3192b29253cf10746bad2e8004defb01",
+      "reason": "Reconciled two exact Army variants, heavy infantry assault packages, FTO options, Frenzy and Shindenbutai Strategic Deployment alternative. Accepted comparison with Teutonic Knights."
+    },
+    "search:3b5272d25f1b3ffb9aa913129e237297728490190edc38de9f3700b1b6449cf6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ee107d8f94d4e6b186ed6940eb2f4dd25485afcc66b6f6420a23b71366486bd7",
+      "reason": "Reconciled four exact Army and Reinforcement occurrences, MSV2, Protheion, deployment alternatives and Next Wave FTO options. Preserved distinct Reinforcement profile including repeated Martial Arts entry. Accepted comparison with Casanova."
+    },
+    "search:3c0b8d461c2ba3cea1443a150561f81c5167b57e32194d4cfdb9c9998fdbbddb": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c8bfa56b818737b2a8217d4e67447135051b5d3dfe901a57cacbe63cf9ad818f",
+      "reason": "Reconciled standard Starmada and Teams Gladius Reinforcement occurrences, concealment, mine and deployment alternatives, and distinct Reinforcement NCO profile. Accepted comparisons with Ko Dali and Vigilantes."
+    },
+    "search:3d839a22a39a0c230112ef042276eeb3616d32353650998ffb17154dc5f6cc4c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7960f9143eafe7f67c1d6961a11528142227d0754545effb18e773ef4d07f916",
+      "reason": "Reconciled exact Next Wave occurrence, all five loadouts, Cyberplug, Engineer, TAGCom and upgraded Hacking Device alternatives. Accepted comparison with Tokusetsu."
+    },
+    "search:3deb5ba9c978cbdce0fba404b8b9567ee8d0cd8ae038dc61b8cf2d5ee58b1ed4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bc840911ffccdca24a4becf1d4dfa76adcb182b577f22502ef3df4b6e1b7d616",
+      "reason": "Reconciled two exact Army occurrences, Camouflage, Counterintelligence, Forward Deployment and five hacking or specialist packages. Accepted comparison with Casanova."
+    },
     "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f12296853b847a8a8687a4257d7380ba54f3ca2e3d0c64a659ac41f79d20bec8",
@@ -7431,8 +7496,8 @@
     },
     "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6102787176c8734b5322593847af5245e502a8abc31416f233123638361ac6b8",
-      "reason": "Reconciled four exact Army occurrences, Doctor and Engineer alternatives, deployable equipment and locally resolved Armed Turret (Combi R.) identity. Accepted comparison with Bipandra."
+      "fingerprint": "f6c1c0b44146da9c9c3384ee2ece69bf4b69721bcf6094750e2bbfd2eedfa027",
+      "reason": "Reconciled four exact Army occurrences, Doctor and Engineer alternatives, deployable equipment and locally resolved Armed Turret (Combi R.) identity. Accepted comparisons with Bipandra and Gearheads."
     },
     "search:36f7dfe64e8cc5afc5e587e56e662e3bb68cc8db527928f95f7c6194e509e713": {
       "status": "reviewed-with-comparisons",
@@ -8216,8 +8281,8 @@
     },
     "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ce912cdc44387fda6464ff98659da47d436cbdbb68fc2b9865a01c64fe0f654f",
-      "reason": "Reconciled two Army occurrences; Infiltration (PH=18), Martial Arts L4, Monofilament and E/M CC weapons, and Lieutenant option. Accepted comparison with Ninjas."
+      "fingerprint": "e71d1a47bb5c1c7fdb01ae54d71c0399cf93a63141c9d8ac937728ebe4c55cc4",
+      "reason": "Reconciled two Army occurrences; Infiltration (PH=18), Martial Arts L4, Monofilament and E/M CC weapons, and Lieutenant option. Accepted comparisons with Ninjas and Shinobu."
     },
     "search:9fbc9a7280fc6c9e13683b742cfb858c0ed8877bfd4d027af6f8e022d1926e71": {
       "status": "reviewed-with-comparisons",
@@ -9151,8 +9216,8 @@
     },
     "search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "61bafc7cd99702ab2faae086ddf9d4a9a242fe7462f61e530945e9db535dc64b",
-      "reason": "Reconciled two Army variants and six packages, lower-cost Martial Arts L2 assault role, Impetuous, Limited Cover, Dodge, specialist, NCO and Lieutenant options. Accepted comparison with Hospitaller Knights."
+      "fingerprint": "a24974922517520fe1673e9bf78e2dc99fda27796c568bd361fc4eca6bd4c7ff",
+      "reason": "Reconciled two Army variants and six packages, lower-cost Martial Arts L2 assault role, Impetuous, Limited Cover, Dodge, specialist, NCO and Lieutenant options. Accepted comparisons with Hospitaller Knights and Shizoku."
     },
     "search:bb871dd42272094e5870eabbbcd4daa6d54675c48023122d9469a673d0250118": {
       "status": "reviewed-with-comparisons",
@@ -14676,6 +14741,547 @@
     }
   },
   "pairReviews": {
+    "search:39d7bce8f94dd73b67d81daab99161f52547d0acb004c256ec87582bd8980c14|search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad": {
+      "status": "accepted",
+      "fingerprint": "c7078005a2a52c1065f5e3574ba04d70b9cfa351fba18e769a6e027b48b0b696",
+      "reason": "Both are concealed Oniwaban assassins with Hidden Deployment, Infiltration, Monofilament CC Weapons and Lieutenant alternatives.",
+      "description": "Shinobu has CC 25, BS 12, PH 13, BTS 3, Martial Arts L5, Infiltration (PH=19), Climbing Plus and Smoke Grenades. Her fixed Combi Rifle loadout costs 44 points and 0.5 SWC, including the Lieutenant alternative. Oniwaban have CC 24, BS 11, PH 12, BTS 0, Martial Arts L4 and Infiltration (PH=18), with Boarding Shotgun or Submachine Gun, Nanopulser, Monofilament and E/M CC Weapon (PS=5). They cost 29–30 points, with the Lieutenant at 1 SWC. Both share WIP 14, ARM 1, Camouflage, Mimetism (-6), Surprise Attack (-3), Dodge (+5 cm), Courage, Stealth and Terrain (Total). Shinobu offers enhanced infiltration, mobility and melee capabilities at a higher cost; Oniwaban provide less expensive assassination alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/36",
+            "/filters/extras/50",
+            "/units/14",
+            "/filters/extras/35",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/35",
+            "/filters/extras/49",
+            "/units/22",
+            "/filters/extras/34",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/3",
+            "/skills/4",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/23",
+            "/skills/38",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/57",
+            "/weapons/105",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/152",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:3b364383ae1ef0664508647b39085dee12ff97426264810e83d69679041aa569|search:6845be4641cf6f57cd78d4281aed7a69c09ed9cacf67b4f9ad4c70cd4f8abec5": {
+      "status": "accepted",
+      "fingerprint": "b54137eb84fea8a1a65c32451b3e71f42dcdbc5273e375a282822b6d0dcbe7fa",
+      "reason": "Both are two-VITA martial heavy infantry with CC 22, BS 13, PH 14, WIP 13 and MOV 15-5 cm; their orders, defenses and loadouts differ.",
+      "description": "Shizoku have ARM 5, BTS 6, Martial Arts L3, Berserk, Courage, Dodge (+5 cm), Frenzy, Mimetism (-3) and Stealth. Their 33–43-point FTO options carry AP HMG/Chain Rifle or Heavy Rocket Launcher (+1B)/Assault Pistol and AP + DA CC Weapon (PS=4); Shindenbutai adds a 38-point Strategic Deployment option. Teutonic Knights have ARM/BTS 3, Martial Arts L2, Limited Cover, Dodge (+3 and +2.5 cm), Terrain (Jungle), Religious Troop and Impetuous Orders. Their 18–29-point options include Light Shotgun/Panzerfaust, TinBot: Firewall (-3), Missile Launcher with BS Attack (-3), Specialist Operative, NCO Spitfire with X Visor, and Lieutenant. Shizoku emphasize heavier protection and assault firepower, while Teutonic Knights offer cheaper Impetuous infantry and broader specialist and command alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/39",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/33",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/39",
+            "/skills/40",
+            "/skills/46",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/82",
+            "/skills/83",
+            "/skills/88",
+            "/skills/98",
+            "/equips/15",
+            "/equips/18",
+            "/weapons/2",
+            "/weapons/7",
+            "/weapons/27",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:3b5272d25f1b3ffb9aa913129e237297728490190edc38de9f3700b1b6449cf6|search:3c0b8d461c2ba3cea1443a150561f81c5167b57e32194d4cfdb9c9998fdbbddb": {
+      "status": "accepted",
+      "fingerprint": "065a9f271661cddb05b317ab10460f579871eaf016f26b6ed106a86e8a53060e",
+      "reason": "Both offer Regular, martial, forward-deployed specialist character options; their targeting, deployment and concealment packages differ.",
+      "description": "Ko Dali has BS 14, MSV2, Martial Arts L3, Protheion, Immunity (ARM), ARM 2 and MOV 15-5 cm in standard profiles. Her 34-point Mimetism (-3)/Forward Deployment (+20 cm) option and 37-point Combat Jump/Parachutist/Super-Jump (Jet Propulsion) alternative share MULTI Rifle, Pulzar, D-Charges and Assault Pistol (+1B). Next Wave also offers Strategic Deployment and Number 2 FTO alternatives. Casanova has BS 13, CC 23, BTS 6, Martial Arts L2, Mimetism (-6), Decoy (2), Surprise Attack (-3), Immunity (Shock), No Wound Incapacitation and Specialist Operative. His 30-point Forward Deployment (+20 cm)/Minelayer or 32-point Infiltration (PH=16) options carry Submachine Gun, Nanopulser (+1B), D-Charges, mines and Monofilament CC Weapon (-3). Reinforcement Ko Dali has MOV 10-10 cm, no Specialist Operative and a 32-point Mimetism loadout; Reinforcement Casanova has CC 22, NCO and 27-point mine options without forward-deployment skills. Ko Dali offers visor-equipped assault and flexible entry, while Casanova emphasizes concealment and mines.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/29"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/23",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/6",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/8",
+            "/skills/10",
+            "/skills/11",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/35",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/49",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/66",
+            "/skills/68",
+            "/skills/83",
+            "/equips/13",
+            "/weapons/6",
+            "/weapons/27",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/105",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/142",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:3c0b8d461c2ba3cea1443a150561f81c5167b57e32194d4cfdb9c9998fdbbddb|search:3deb5ba9c978cbdce0fba404b8b9567ee8d0cd8ae038dc61b8cf2d5ee58b1ed4": {
+      "status": "accepted",
+      "fingerprint": "35208ca196339c65f7947e10a3369048a62e722218c66619aab8b75ad0789543",
+      "reason": "Both offer forward-deployed Regular specialists with BTS 6, Surprise Attack (-3), Immunity (Shock), Mimetism and Stealth; their defensive and specialist roles differ.",
+      "description": "Standard Casanova has CC 23, BS 13, ARM 1, Martial Arts L2, Decoy (2), Mimetism (-6), No Wound Incapacitation and Specialist Operative. His 30-point Forward Deployment (+20 cm)/Minelayer alternatives and 32-point Infiltration (PH=16) option use Submachine Gun, Nanopulser (+1B), D-Charges, mines and Monofilament CC Weapon (-3). Vigilantes have CC 16, BS 12, ARM 3, Camouflage, Counterintelligence, Forward Deployment (+20 cm), Mimetism (-3) and Terrain (Total). Their 25–29-point options include Sensor/Hacker, Killer Hacker, Minelayer/Specialist Operative, Armed Turret (Combi R.) and Forward Observer. Reinforcement Casanova instead has CC 22, NCO and 27-point mine alternatives without his standard forward-deployment skills. Casanova emphasizes close assault and concealment; Vigilantes offer more varied hacking and forward support roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/19",
+            "/filters/extras/38",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/6",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/27",
+            "/filters/extras/51",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/25",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/29",
+            "/skills/40",
+            "/skills/42",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/65",
+            "/skills/66",
+            "/skills/68",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/weapons/10",
+            "/weapons/15",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/93",
+            "/weapons/105",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f|search:3d839a22a39a0c230112ef042276eeb3616d32353650998ffb17154dc5f6cc4c": {
+      "status": "accepted",
+      "fingerprint": "896f1545d1439ee9bec2fd6c3f1c460bfa97de913deb1514fb586254eefd6830",
+      "reason": "Both are inexpensive Regular WIP 13 engineering infantry, with materially different technical support and specialist alternatives.",
+      "description": "Gearheads have BS 11, ARM 1, BTS 3, Dodge (+3) and Technorganic. Their 17-point Cyberplug Engineer carries Vulkan Shotgun, Zapper and GizmoKit; an 18-point FTO Engineer has Combi Rifle, Zapper, D-Charges, Deactivator and GizmoKit. Other options offer Cyberplug, Hacker with Firewall (-6) upgrade, or TAGCom (Dodge PH+3, GizmoKit PH+1) and Minelayer. Tokusetsu have BS 11, ARM 1, BTS 0 and Courage. Their 14-point Kohei Engineer provides Combi Rifle, D-Charges, Deactivator and GizmoKit, with 15-point Deployable Cover and 17-point Armed Turret (Combi R.) options; the 14-point Eisei instead provides Doctor and MediKit. Gearheads offer additional technical and hacking packages; Tokusetsu offer cheaper engineering and a medical alternative.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/11",
+            "/filters/extras/27",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/weapons/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/18",
+            "/skills/20",
+            "/skills/22",
+            "/skills/40",
+            "/skills/100",
+            "/skills/106",
+            "/skills/107",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/182",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2|search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62": {
       "status": "accepted",
       "fingerprint": "8a2e608588a7198a6dd3b4716017a7b599d21b588db933f45e3a565f8cf74bed",
