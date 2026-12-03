@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-msv2-judicial-strike-infantry",
+      "endpoints": [
+        "search:770bf58229503bd9277c40dfdaac789c186e3679e8953c232dd4f110a06a7c37",
+        "search:8251934ffaa163adf3401b225a251645ccb67c0be8388956a0d543971dcf954a"
+      ]
+    },
+    {
+      "facet": "unit-senku-kappa-line-infantry",
+      "endpoints": [
+        "search:0787ec99d297e2e842c76dabef42f0baf76d5803f538a0a29736c41525c58924",
+        "search:fb536083fa301f394c5edcba28a77e467467a91ff69b10e9cc2bf84f6f4eaca1"
+      ]
+    },
+    {
+      "facet": "unit-warhorse-line-infantry",
+      "endpoints": [
+        "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a",
+        "search:5c5fd249fa9ab66448ca28f3bd739c7142f89db3924abce1cac190884477f2f5"
+      ]
+    },
+    {
       "facet": "unit-nazarova-twins",
       "endpoints": [
         "search:0686a089adf5c0db7b89cf8e65610dc0d07c7198fa6ffa310e56b203851a20d0",
@@ -6975,6 +6996,36 @@
     }
   },
   "itemReviews": {
+    "search:0787ec99d297e2e842c76dabef42f0baf76d5803f538a0a29736c41525c58924": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c21ce4efbdb4e9c21cc7f26837d4324aa7beecd19c5dda7540036ae396a6be16",
+      "reason": "Reconciled two Army occurrences; low-cost Regular line infantry, Courage, BTS 3, Shock Marksman Rifle, Commlink (+1) Specialist Operative and Lieutenant. Accepted comparison with Kappa Unit."
+    },
+    "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a8723fd0210b1bd135483d5474fe01cb872d35426af379abaa0f94bce520e3a9",
+      "reason": "Reconciled two Army occurrences; Warhorse, Religious Troop, HMG BS Attack (-3), K1 Sniper Rifle and specialist options; preserved context-specific Lieutenant SWC and Commlink modifier. Accepted comparison with Securitate."
+    },
+    "search:5c5fd249fa9ab66448ca28f3bd739c7142f89db3924abce1cac190884477f2f5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0a144eba2d4cb9a6fb3bd6dc4036a0e94f614d19e7eb262971a51fc2fbd0e417",
+      "reason": "Reconciled two Army occurrences; Warhorse, WIP 14, Feuerbach, Repeater, Hacker and 0 SWC Lieutenant. Accepted comparison with Morat Vanguard Infantry."
+    },
+    "search:770bf58229503bd9277c40dfdaac789c186e3679e8953c232dd4f110a06a7c37": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5d5c91f0cfc492ed9015e5f0d0aa4d5a09f7220cf9905fa17a1faee6787011da",
+      "reason": "Reconciled two Army occurrences; MSV L2, Number 2, Religious Troop, Warhorse, MULTI Sniper Rifle (+1B), Hacker and Morat-only Lieutenant. Accepted comparison with Bào Troops."
+    },
+    "search:8251934ffaa163adf3401b225a251645ccb67c0be8388956a0d543971dcf954a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bb0afe280376fef8261366ae1a02f39f95f8a83e7636a2107295489b3ed8b39a",
+      "reason": "Reconciled Imperial Service occurrence; MSV L2, Biometric Visor, Albedo, Discover (+3), Heavy Riotstopper and Thunderbolt with BS Attack (+1B). Accepted comparison with Yaogat."
+    },
+    "search:fb536083fa301f394c5edcba28a77e467467a91ff69b10e9cc2bf84f6f4eaca1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e92edfae8a8731eb23972dc106be152030dc38742ecaf3c20a425ebb639a62b0",
+      "reason": "Reconciled three Army occurrences; Immunity (Shock), Hacker, Deployable Repeater Forward Observer, heavy weapon and Lieutenant options outside Torchlight Brigade. Accepted comparison with Senku."
+    },
     "search:0014cf8c981717466aee04e7de47349149ba5fd34dadf95f6c1fbb3069aee762": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f4e15b065b15b2cd6b3b6d3900f39fb214e4045be4398ac04a6b780ace89d90c",
@@ -13747,6 +13798,260 @@
     }
   },
   "pairReviews": {
+    "search:770bf58229503bd9277c40dfdaac789c186e3679e8953c232dd4f110a06a7c37|search:8251934ffaa163adf3401b225a251645ccb67c0be8388956a0d543971dcf954a": {
+      "status": "accepted",
+      "fingerprint": "67dba6f87c2387264d794607e3938e5cbcb6eb3b0baa9766fe1152d47a9e6bcd",
+      "reason": "Reconciled three Army occurrences; MSV L2 infantry with distinct detection and direct-fire roles.",
+      "description": "Yaogat Strike Infantry and Bào Troops share MSV L2, Religious Troop, BS 12, CC 16, MOV 10-10 cm, one VITA and Regular Orders. Yaogat has ARM 3, BTS 3, PH 12, WIP 13, Number 2 and Warhorse; its 21–32-point options include Combi Rifle or Boarding Shotgun with Panzerfaust, MULTI Sniper Rifle (+1B), Spitfire and Hacker, with a Lieutenant option only in Morat. Bào has ARM 1, BTS 6, PH 10, WIP 14, Albedo (-3), Biometric Visor and Discover (+3); its 16–27-point options include MULTI Sniper Rifle, Light Shotgun or Submachine Gun with Heavy Riotstopper, and Thunderbolt with BS Attack (+1B). All Bào options carry Flash Pulse. Yaogat emphasizes stronger physical protection and conventional firepower; Bào offers cheaper restraint and detection capabilities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/6"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/39",
+            "/skills/46",
+            "/skills/49",
+            "/skills/53",
+            "/skills/63",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/13",
+            "/equips/20",
+            "/equips/21",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/79",
+            "/weapons/97",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0787ec99d297e2e842c76dabef42f0baf76d5803f538a0a29736c41525c58924|search:fb536083fa301f394c5edcba28a77e467467a91ff69b10e9cc2bf84f6f4eaca1": {
+      "status": "accepted",
+      "fingerprint": "60c8a362fc71dc8821fb5b8101081f57b2d0d2829745ee19df3110f107718a9b",
+      "reason": "Reconciled five Army occurrences; inexpensive Regular line infantry with differing protection and specialist options.",
+      "description": "Senku and Kappa are Regular line infantry with PH 10, MOV 10-10 cm, one VITA, S2, Combi Rifle base options and Forward Observer, Paramedic and Commlink (+1) Specialist Operative choices. Senku has BS 11, WIP 12, CC 15, ARM 0, BTS 3 and Courage; its 9–17-point options include HMG, Shock Marksman Rifle and a 9-point Lieutenant (0.5 SWC), with AVA 5 in JSA and Shindenbutai. Kappa has BS 12, WIP 13, CC 14, ARM 1, BTS 0 and Immunity (Shock); its 12–20-point options include HMG, MULTI Sniper Rifle, Missile Launcher, Submachine Gun Hacker and Forward Observer with Deployable Repeater, plus a 12-point Lieutenant (1 SWC). Torchlight Brigade limits Kappa to AVA 1 and omits the heavy weapons and Lieutenant, compared with AVA 5 in Starmada and total AVA in O-12. Senku offers lower-cost Orders and specialists; Kappa offers higher shooting and WIP, hacking and broader heavy-weapon choices where available.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/4",
+            "/filters/extras/47",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/4",
+            "/filters/extras/48",
+            "/filters/skills/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/3",
+            "/filters/extras/44",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/3",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/3",
+            "/filters/skills/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/40",
+            "/skills/46",
+            "/skills/58",
+            "/skills/61",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/148",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:267077ea67eaa523e74b5b21d2c9389277c2b4f9339ad8768ebff32c3ca2098a|search:5c5fd249fa9ab66448ca28f3bd739c7142f89db3924abce1cac190884477f2f5": {
+      "status": "accepted",
+      "fingerprint": "e0e58863b1c91a9919dc9ef6c607daa543efa049ac8672b6ea575eebf20a6dcd",
+      "reason": "Reconciled four Army occurrences; Warhorse line infantry with distinct morale, weapon and specialist packages.",
+      "description": "Morat Vanguard Infantry and Securitate share Warhorse, ARM 1, MOV 10-10 cm, one VITA, S2 and Regular Orders, with Combi Rifle, HMG, Paramedic, Lieutenant and Commlink Specialist Operative options. Vanguard has CC 15, BS 11, PH 12, WIP 13, BTS 3 and Religious Troop; its 14–23-point options include Heavy Pistol throughout, HMG with BS Attack (-3), K1 Sniper Rifle, Missile Launcher and Forward Observer. Securitate has CC 13, BS 12, PH 10, WIP 14 and BTS 0; its 13–22-point options include Feuerbach, Boarding Shotgun/Repeater and Hacker. Securitate's Lieutenant costs 13 points and 0 SWC in both occurrences; Vanguard's costs 14 points, with 1 SWC in Combined Army and 0 SWC in Morat. Vanguard's Commlink option has no listed modifier in Combined Army but +1 in Morat; Securitate has +1 in both contexts. Both have total AVA in their respective home sectorials, versus AVA 4 for Vanguard in Combined Army and AVA 5 for Securitate in Nomads. Vanguard offers stronger physical characteristics and religious resilience; Securitate provides higher WIP, BS and hacking support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/skills/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/3",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/24",
+            "/skills/28",
+            "/skills/39",
+            "/skills/46",
+            "/skills/61",
+            "/skills/63",
+            "/skills/97",
+            "/skills/113",
+            "/equips/1",
+            "/equips/3",
+            "/equips/7",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/67",
+            "/weapons/68",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/78",
+            "/weapons/89",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:0686a089adf5c0db7b89cf8e65610dc0d07c7198fa6ffa310e56b203851a20d0|search:24d9d0c3bc5bdc7eb3621e149e2c57d8f274909239ceded83034f2e2582a8ec6": {
       "status": "accepted",
       "fingerprint": "380a817aaa6479b183f5253d6040f4d213af17856d7219b71f142e79e467d7f2",

@@ -5651,6 +5651,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 216 — visor-equipped and line infantry
+
+Reconciled twelve exact Army occurrences across six Units. Accepted Yaogat
+versus Bào, Senku versus Kappa, and Morat Vanguard versus Securitate.
+Preserved sectorial AVA, Lieutenant SWC, available loadout differences and
+option-specific Commlink modifiers. Resolved Commlink identity 260 through
+nine exact Army-local skill filters because shared metadata omits it.
+
+Report: `local/research/catalog-comparisons/systematic-216-final.json`.
+700 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,360/1,699 items reviewed, including 439/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
