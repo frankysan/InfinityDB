@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-protheion-assault-characters",
+      "endpoints": [
+        "search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb",
+        "search:e8ff8163e142fb507e607ea99f8e1268cbbec1b0a6087627b9291f346666435b"
+      ]
+    },
+    {
       "facet": "unit-svalarheima-mobile-fire-support",
       "endpoints": [
         "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07",
@@ -7276,6 +7283,16 @@
     }
   },
   "itemReviews": {
+    "search:e8ff8163e142fb507e607ea99f8e1268cbbec1b0a6087627b9291f346666435b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "533afab26144cd5fa3fe40c22386301b822a331d58e34be97888764f862db6c7",
+      "reason": "Reconciled both Combined Army and Shasvastii occurrences; Martial Arts L4, Protheion, Nanoscreen, Shasvastii, No Cover, BS Attack (SR-2), two VITA and distinct MULTI Rifle and Red Fury Lieutenant options. Accepted comparison with Nourkias."
+    },
+    "search:e74ac2b47cba927e9b8b2fc792765b11db7190cb72114437fc76c3ec64d1e606": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "16759d6c0e962e2b510fca6d4a68d422aead54e48c8076965218cd8358e7a64d",
+      "reason": "Reconciled army-20261125-162328 members 701-aleph.json /units/29 and 703-operations.json /units/12; identical four Proxy groups (Mk.1, Mk.2, Mk.4 and Mk.5), G: Jumper and explicit two-to-three Proxy composition and single Combat Group trooper count. Individual Proxy loadouts span different specialist, concealed, heavy fire-support and forward-deployed roles; no useful whole-Unit alternative identified without conflating this multi-Proxy identity with individual troops."
+    },
     "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8cf6b917ffd5cc31dedff14c8a0574b46da0cb54571cc13666d282c4471e8f9c",
@@ -7513,8 +7530,8 @@
     },
     "search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "59a5ed82a1cfd988bbef794f8154057dac4d927cc376d6c8864a6bca3b5b01e7",
-      "reason": "Reconciled two Army occurrences; Protheion, Martial Arts L4, Super-Jump, WIP 15, No Wound Incapacitation, Immunity (ARM), NCO and upgraded Hacking Device, with distinct Lieutenant cost. Accepted comparison with Caliban."
+      "fingerprint": "a6e8347bdee1f196819b164bbd86cbfbb234abcfe26d19c50357ed030e2b2089",
+      "reason": "Reconciled two Army occurrences; Protheion, Martial Arts L4, Super-Jump, WIP 15, No Wound Incapacitation, Immunity (ARM), NCO and upgraded Hacking Device, with distinct Lieutenant cost. Accepted comparisons with Caliban and Sheskiin."
     },
     "search:06ccbabd416c361e7acf31edce5ae83de4935f09a1183f6c2aadcc928dde7867": {
       "status": "reviewed-with-comparisons",
@@ -14388,6 +14405,100 @@
     }
   },
   "pairReviews": {
+    "search:aed10e8f80a473b1f37b4dc298bb43f999c6246f266dba9ff878b382a75d8bfb|search:e8ff8163e142fb507e607ea99f8e1268cbbec1b0a6087627b9291f346666435b": {
+      "status": "accepted",
+      "fingerprint": "b972e745ade8627b6f256eb9ec30b7b01664bff9609713af0e06f526ae1f961c",
+      "reason": "Reconciled four exact standard Army occurrences; both assault characters combine Martial Arts L4 and Protheion but have distinct ranged, hacking, command and defensive packages.",
+      "description": "Sheskiin and Nourkias share Martial Arts L4, Protheion, Courage, Stealth, Dodge (+5 cm), BTS 3, S2 and Regular or Lieutenant options. Sheskiin has BS 15, CC 24, PH 15, MOV 15-10 cm, two VITA, Nanoscreen, Shasvastii, No Cover and BS Attack (SR-2); her 48–50-point MULTI Rifle or Red Fury packages include Pulzar, D-Charges, AP Heavy Pistol and DA CC Weapon (PS=4), with Lieutenant Red Fury SWC reduced to 0.5. Nourkias has BS 12, CC 25, WIP 15, ARM 2, MOV 15-5 cm, one VITA, No Wound Incapacitation, Immunity (ARM), Dodge (+3), Super-Jump and NCO. His 48-point Hacker or 46-point Lieutenant Hacker has a Hacking Device with Total Control (PS=3) and Trinity (PS=5) upgrades, K1 Combi Rifle, Flash Pulse (PS=5), Pistol, Vorpal CC Weapon and E/M CC Weapon (PS=6), both at 1 SWC. Sheskiin emphasizes ranged assault while Nourkias adds hacking and a different melee and mobility package.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/53",
+            "/units/46",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/51",
+            "/filters/extras/62",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/12",
+            "/filters/extras/35",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/22",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/57",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/3",
+            "/skills/14",
+            "/skills/35",
+            "/skills/37",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/66",
+            "/skills/72",
+            "/skills/94",
+            "/skills/113",
+            "/equips/3",
+            "/equips/9",
+            "/weapons/8",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/87",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/143",
+            "/weapons/180",
+            "/weapons/181"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:273fc7b399b52d60497d8b1147509300c58221677d83195752be2a9a4f2eaf07|search:2ad1b72a5b176fce709052b405f4c3fe334c8ac516b9df406426855aae0e0c4c": {
       "status": "accepted",
       "fingerprint": "eb8ef0e13c3fc82d06e84a0aac552b1a46e46caaa8a52a12ceb0cbfc5cddcfde",

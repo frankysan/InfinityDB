@@ -5891,6 +5891,20 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts, including high-fan-out entries.
 
+### Systematic checkpoint 232 — Protheion characters and Posthumans
+
+Reconciled six exact Army occurrences across three Units and five members.
+Accepted Sheskiin versus Nourkias, retaining the existing Caliban comparison.
+Preserved ranged and hacking packages, VITA, movement, command and defensive
+differences. Reviewed Posthumans without comparison: the four Proxy groups and
+explicit multi-Proxy composition distinguish the whole Unit from single troops.
+Completed two previously pending Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-232-final.json`.
+741 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,424/1,699 items reviewed, including 503/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
