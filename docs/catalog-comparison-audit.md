@@ -6050,6 +6050,19 @@ Report: `local/research/catalog-comparisons/systematic-243-final.json`.
 1,480/1,699 items reviewed, including 559/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 244 — visor snipers and Joan of Arc variants
+
+Reconciled 52 distinct exact Army occurrences across 46 members and four Units.
+Accepted Major Lunah versus Agêma Marksmen and Joan of Arc versus Mobility
+Armor. Preserved standard and mercenary Lunah variants, targeting and
+concealment modifiers, and Joan's distinct command options, armor and SWC.
+Completed three pending Unit reviews and refreshed one existing review.
+
+Report: `local/research/catalog-comparisons/systematic-244-final.json`.
+782 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,483/1,699 items reviewed, including 562/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

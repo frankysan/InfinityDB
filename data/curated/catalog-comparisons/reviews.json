@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-visor-concealed-snipers",
+      "endpoints": [
+        "search:3b4d246cf1d2b0e5f578a4a5b6f8df4d47fbcd099cca66ecbe2cb17e7e314757",
+        "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3"
+      ]
+    },
+    {
+      "facet": "unit-joan-of-arc-variants",
+      "endpoints": [
+        "search:54a6ae956773bb7b9c0fcde26d41b021e84de69ecee82cdd2d2e0489be78f021",
+        "search:e390df860cf763492deec314066cd7a189fd296af469f1e001e2b1a35fa3c86f"
+      ]
+    },
+    {
       "facet": "unit-dedicated-hacking-infantry",
       "endpoints": [
         "search:4ff47a78a7a1334832f6b03e067729d3b654a1573dbe912c07259e8b90120413",
@@ -7556,6 +7570,21 @@
     }
   },
   "itemReviews": {
+    "search:3b4d246cf1d2b0e5f578a4a5b6f8df4d47fbcd099cca66ecbe2cb17e7e314757": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b377792ac739637ae24c4d9a486fbbcac1f6cea9df3ce3b83e4aa674877ad87a",
+      "reason": "Reconciled 46 exact Army occurrences, standard and mercenary variants, fixed Viral Sniper Rifle loadout, visor, concealment, attack modifiers and defensive skills. Accepted comparison with Agêma Marksmen."
+    },
+    "search:54a6ae956773bb7b9c0fcde26d41b021e84de69ecee82cdd2d2e0489be78f021": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e25ae1d8ad4542f7020c0359e16c3b03ddc6079b05636230e08482ad376baa61",
+      "reason": "Reconciled two exact Army occurrences and five loadouts, movement, armor, AP Spitfire, Tactical Awareness and distinct command and SWC alternatives. Accepted comparison with standard Joan of Arc."
+    },
+    "search:e390df860cf763492deec314066cd7a189fd296af469f1e001e2b1a35fa3c86f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3bd9ea2a0cd0fa5bcb157822f500589105df1461826de74dcfed4d20e96736a4",
+      "reason": "Reconciled two exact Army occurrences and five loadouts, armor, MULTI Rifle, BS Attack (SR-1), Tactical Awareness and distinct command and SWC alternatives. Accepted comparison with Joan of Arc Mobility Armor."
+    },
     "search:4ff47a78a7a1334832f6b03e067729d3b654a1573dbe912c07259e8b90120413": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6f9acf13068cd1e5d719b0d969ea57c14a8adc2b8b011d608d25d6a8b8a05759",
@@ -8553,8 +8582,8 @@
     },
     "search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b427b2e80e15c1f578b03b080387a4c69132093adc8ab742d09c1d4595d43f06",
-      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparisons with Nisses, Atalanta and Oktavia."
+      "fingerprint": "3f81f42ff5fb1ebd6697231b370bda98f3eab3435bfb6e71309f02b53f67cae6",
+      "reason": "Reconciled two Army occurrences; MSV L2 and separate Hidden Deployment sniper and Camouflage (1 Use)/Decoy missile options. Accepted comparisons with Nisses, Atalanta, Oktavia and Major Lunah."
     },
     "search:06f127ca1be2782c7dd1657044d456e3c8930dd92fe6079e92d404e81aaa9e59": {
       "status": "reviewed-with-comparisons",
@@ -14958,6 +14987,813 @@
     }
   },
   "pairReviews": {
+    "search:3b4d246cf1d2b0e5f578a4a5b6f8df4d47fbcd099cca66ecbe2cb17e7e314757|search:f3c6f40c2e5c106e6c6e2dae278d313523039f4b732303776bab80840e485fc3": {
+      "status": "accepted",
+      "fingerprint": "4f683845fd32fedb245078fde7e83c6a2e86c00708bd1e8dea94af38eb5b7c54",
+      "reason": "Both are Regular BS 13 S2 long-range fire support with multispectral visors and concealment options; all 48 exact source occurrences reconciled.",
+      "description": "Major Lunah has WIP 14, ARM 1, BTS 0, MSV1, Mimetism (-3), Camouflage (1 Use), Surprise Attack (-3), Shock Immunity, Triangulated Fire, BS Attack (SR-1), Stealth, Terrain (Total) and Religious Troop. Her fixed Viral Sniper Rifle (+1SD) costs 29 points and 1.5 SWC, identically in the standard and mercenary variants. Agêma have WIP 13, ARM 2, BTS 3, MSV2 and Courage, with either a MULTI Sniper Rifle and Hidden Deployment/Surprise Attack (-3), or Missile Launcher (+1SD), Pulzar, Camouflage (1 Use) and Decoy (1), both 27 points and 1.5 SWC. Lunah offers a specialized Viral sniper with attack and concealment modifiers; Agêma offer a higher visor level and separate concealed sniper or missile alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/100",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/18",
+            "/filters/extras/47",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/91",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/18",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/86",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/44",
+            "/filters/extras/45",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/103",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/57",
+            "/filters/extras/58",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/18",
+            "/filters/extras/47",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/86",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/50",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/84",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/46",
+            "/filters/extras/47",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/77",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/43",
+            "/filters/extras/44",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/47",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/87",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/52",
+            "/filters/extras/53",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/92",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/46",
+            "/filters/extras/47",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/82",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/80",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/17",
+            "/filters/extras/55",
+            "/filters/extras/56",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/17",
+            "/filters/extras/50",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/84",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/50",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/94",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/101",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/50",
+            "/filters/extras/52",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "302-caledonian-highlander-army.json",
+          "jsonPointers": [
+            "/units/71",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "303-force-de-reponse-rapide-merovingienne.json",
+          "jsonPointers": [
+            "/units/69",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/17",
+            "/filters/extras/46",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "304-usariadna.json",
+          "jsonPointers": [
+            "/units/71",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/42",
+            "/filters/extras/44",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "305-tartary.json",
+          "jsonPointers": [
+            "/units/79",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/43",
+            "/filters/extras/45",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/85",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/48",
+            "/filters/extras/50",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/104",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/17",
+            "/filters/extras/53",
+            "/filters/extras/54",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/81",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/17",
+            "/filters/extras/51",
+            "/filters/extras/52",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/47",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/103",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/51",
+            "/filters/extras/52",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/87",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/94",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/17",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/89",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/45",
+            "/filters/extras/46",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/101",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/49",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/85",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/47",
+            "/filters/extras/48",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/85",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/46",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/87",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/16",
+            "/filters/extras/49",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/100",
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/59",
+            "/filters/extras/60",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/84",
+            "/units/29",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/44",
+            "/filters/extras/45",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/95",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/61",
+            "/filters/extras/62",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/88",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/48",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "901-non-aligned-armies.json",
+          "jsonPointers": [
+            "/units/49",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/34",
+            "/filters/extras/35",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/78",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/14",
+            "/filters/extras/39",
+            "/filters/extras/40",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/82",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/38",
+            "/filters/extras/39",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/76",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/37",
+            "/filters/extras/38",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/83",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/39",
+            "/filters/extras/40",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/23",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/68",
+            "/skills/73",
+            "/skills/76",
+            "/equips/12",
+            "/equips/13",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/142",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:54a6ae956773bb7b9c0fcde26d41b021e84de69ecee82cdd2d2e0489be78f021|search:e390df860cf763492deec314066cd7a189fd296af469f1e001e2b1a35fa3c86f": {
+      "status": "accepted",
+      "fingerprint": "ad3bf140f53f904e145e34895bf77fc37ddd24a31bdaf017ee0b957bf87ccd30",
+      "reason": "Both exact Joan of Arc variants in PanOceania and Military Orders share command alternatives and most core skills; their armor, movement, attack modifiers and weapons differ.",
+      "description": "Both Joan of Arc variants have CC 23, BS 15, WIP 15, BTS 6, two VITA, Martial Arts L3, Inspiring Leadership, Frenzy, Stealth, No Wound Incapacitation, Religious Troop, Tactical Awareness, Number 2 and X Visor. Standard Joan has ARM 5, PH 15, MOV 10-10 cm and BS Attack (SR-1), with MULTI Rifle. Mobility Armor has ARM 3, PH 14, MOV 15-5 cm, Dodge (+5 cm) and Terrain (Total), with AP Spitfire. Both carry Pulzar (+1B), Pistol and EXP CC Weapon (PS=4), and offer Chain of Command (Non Specialist), Strategic Deployment, Lieutenant and Lieutenant (+1 Command Token) alternatives. Standard Joan costs 47–53 points, with 0 SWC Chain of Command or +1 SWC Lieutenant; Mobility Armor costs 45–51 points, with 1.5 SWC Chain of Command or 1 SWC Lieutenant. The choice trades protection and SWC characteristics for mobility and a different primary weapon.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/50",
+            "/units/6",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/40",
+            "/filters/extras/49",
+            "/filters/extras/58",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/1",
+            "/units/18",
+            "/filters/extras/4",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/51",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/7",
+            "/skills/14",
+            "/skills/19",
+            "/skills/23",
+            "/skills/39",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/59",
+            "/skills/63",
+            "/skills/67",
+            "/skills/82",
+            "/skills/83",
+            "/equips/15",
+            "/weapons/14",
+            "/weapons/65",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/142"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:4ff47a78a7a1334832f6b03e067729d3b654a1573dbe912c07259e8b90120413|search:d5ce06122021f0becd5f1374f31b421fe7d41c8f3f7865d38db68be122f3f822": {
       "status": "accepted",
       "fingerprint": "3749cd68c7326c4d8cac9eae3095b8859af91a8680313df4441aebd91fcee019",
