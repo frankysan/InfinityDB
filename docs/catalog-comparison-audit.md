@@ -5931,6 +5931,19 @@ Report: `local/research/catalog-comparisons/systematic-234-final.json`.
 1,429/1,699 items reviewed, including 508/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 235 — mercenary martial artists and Yojimbo variants
+
+Reconciled 184 exact Army occurrences across 46 members and four Units.
+Accepted Liang Kai versus Miyamoto Mushashi and Motorized versus foot Yojimbo.
+Preserved martial arts, order, mobility, equipment and cost differences,
+Mushashi's Oban-specific Regular FTO option and the explicit one-Yojimbo-per-list
+restriction. Completed four previously pending high-fan-out Unit reviews.
+
+Report: `local/research/catalog-comparisons/systematic-235-final.json`.
+746 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,433/1,699 items reviewed, including 512/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
