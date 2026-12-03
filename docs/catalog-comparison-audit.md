@@ -5411,6 +5411,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 202 — fire support, engineers and infiltration
+
+Reconciled fourteen exact Army and Reinforcement occurrences across eight
+Units. Accepted Grenzers versus Sin-Eaters, Prowlers versus Shujae,
+Kurgats versus Kumotail, and Zeros versus Morans. Preserved Neurocinetics
+and detection distinctions, advanced deployment and Reinforcement
+Tactical Awareness, assault versus dual-role medical engineering,
+and the Moran Camouflage/Repeater alternatives. All shared identities
+and source-local modifiers resolved against the pinned source.
+
+Report: `local/research/catalog-comparisons/systematic-202-final.json`.
+644 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,248/1,699 items reviewed, including 327/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-nomad-medium-infantry-fire-support",
+      "endpoints": [
+        "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a",
+        "search:fdc80cde1b29b7a96c0ef4fd888b9b540af535a2e80f7e6e51fed95c34e07312"
+      ]
+    },
+    {
+      "facet": "unit-advanced-deployment-specialist-operative",
+      "endpoints": [
+        "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6",
+        "search:8924cc5f2428c71e99b901e79d8826dc0291215443983b24ee39af394bb4cf3b"
+      ]
+    },
+    {
+      "facet": "unit-engineer-assault-versus-medical",
+      "endpoints": [
+        "search:5d496694d4a8a6b20618482ee035d3d7b8424db09422174b33e1c9e27035e8f0",
+        "search:84b86e0fa91d6a54738c9f2c73146182a3d47077bfb41db01289a7283f3d3b13"
+      ]
+    },
+    {
+      "facet": "unit-nomad-infiltrating-area-control",
+      "endpoints": [
+        "search:4f6d352b8472e381bc2d99f7ec10ad3b3acdd3cc89fde575bc82f12a74b38c09",
+        "search:dfeabe843a64aeab977fc5fd476769d758fea5d3a5f08bc6752110dfe5dc8c66"
+      ]
+    },
+    {
       "facet": "unit-technical-support-engineers",
       "endpoints": [
         "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d",
@@ -6576,6 +6604,46 @@
     }
   },
   "itemReviews": {
+    "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "73b6bdf7959ab9b33d408faddff81545ec913719ad16a89d880bfb957a14cd30",
+      "reason": "Reconciled two Army occurrences; BS 13, MSV L1, high BTS, Sensor/NCO, Biometric Visor, Marksmanship and fire-support options. Accepted comparison with Sin-Eaters."
+    },
+    "search:4f6d352b8472e381bc2d99f7ec10ad3b3acdd3cc89fde575bc82f12a74b38c09": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dc107d57b0f60e97f135970cafc027afa10607a33766a4775300f243f20f93eb",
+      "reason": "Reconciled two Army occurrences; profile-wide Minelayer and Forward Observer, Crazykoalas, Infiltration and distinct one-use Camouflage versus Repeater packages. Accepted comparison with Zeros."
+    },
+    "search:5d496694d4a8a6b20618482ee035d3d7b8424db09422174b33e1c9e27035e8f0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1c27b958c11fe98a110733dddae11bb2ee41b7b7bc38f6754420bfa8358b1d3d",
+      "reason": "Reconciled two Army occurrences; armoured assault Engineer, Warhorse, GizmoKit, Deactivator, Portable Autocannon, mines and turret packages. Accepted comparison with Kumotail."
+    },
+    "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "68117f2716041faa1ff3b83d4108085fffe76e33bebfb7ca41c10bc00bd1ade5",
+      "reason": "Reconciled two Army and Reinforcement occurrences; standard Hidden Deployment, Infiltration, Camouflage, Specialist Operative, ARM immunity and Reinforcement Tactical Awareness. Accepted comparison with Shujae."
+    },
+    "search:84b86e0fa91d6a54738c9f2c73146182a3d47077bfb41db01289a7283f3d3b13": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ddf5a97694c1fa2298adb409103087bdf837e979b1532ec2f1eb9749780d89e6",
+      "reason": "Reconciled one Army occurrence; combined Doctor and Engineer, MediKit, GizmoKit, Deactivator and economical single support package. Accepted comparison with Kurgats."
+    },
+    "search:8924cc5f2428c71e99b901e79d8826dc0291215443983b24ee39af394bb4cf3b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c15c663c7f34ce1447df81718c8257fb778fb86dd8b27dfec88f7ef6d3ab042e",
+      "reason": "Reconciled one Army occurrence; Hidden Deployment, Forward Deployment (+20), Mimetism (-6), Specialist Operative, Bangbomb and Minelayer (2). Accepted comparison with Prowlers."
+    },
+    "search:dfeabe843a64aeab977fc5fd476769d758fea5d3a5f08bc6752110dfe5dc8c66": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "79b6507990037c105eec96cc3257214a713be381dbaa198f34d34e0f457e322b",
+      "reason": "Reconciled two Army occurrences; profile-wide Camouflage, Infiltration, mine packages, hacking and observer options. Accepted comparison with Morans."
+    },
+    "search:fdc80cde1b29b7a96c0ef4fd888b9b540af535a2e80f7e6e51fed95c34e07312": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4bd5db65bb82eebb5e9ee77f59926d808a45201a805655e489080ccb1e481eee",
+      "reason": "Reconciled two Army occurrences; Neurocinetics, Mimetism, Shock immunity, reactive fire support and Bakunin-specific Marksmanship package. Accepted comparison with Grenzers."
+    },
     "search:5021f6176a766942e4f6802eee7d07c6a43d7bfd1ea3d14b611ef043b505762d": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8e713bfe566c5b0825a045dd95570160c81d6bdd82d228044ce0e4786a1fc86d",
@@ -12778,6 +12846,346 @@
     }
   },
   "pairReviews": {
+    "search:36dc484a4ac8316cbc94e6acda30db6add4782bc245f2329b9d0364037e09b6a|search:fdc80cde1b29b7a96c0ef4fd888b9b540af535a2e80f7e6e51fed95c34e07312": {
+      "status": "accepted",
+      "fingerprint": "1fb716004ad3380916cd06f797dfa263cddb2bf845d5f654ad9729af421c71e6",
+      "reason": "Reconciled four Army occurrences. Shared BS 13 ARM 3 medium infantry fire support, contrasting MSV and broader active-turn support choices with Neurocinetics and Mimetism.",
+      "description": "Grenzers and Sin-Eaters share BS 13, PH 11, WIP 13, ARM 3, one VITA, S2, MOV 10-10 cm, Immunity (Shock) and Regular Orders. Grenzers have CC 16, BTS 6, Courage, Warhorse and MSV L1; Sin-Eaters have CC 14, BTS 0, Mimetism (-3), Neurocinetics and Religious Troop. Grenzers offer Missile Launcher (28 points/1.5 SWC), Red Fury (28/1), Combi Rifle/Light Flamethrower (+1B) Forward Observer with Sensor and NCO (29/0), Discover (+3) with Biometric Visor (28/0, also Lieutenant), and MULTI Sniper Rifle with Marksmanship (32/1.5). All have Pistol, Breaker Pistol and CC Weapon. Sin-Eaters offer HMG (28/1.5), MULTI Sniper Rifle (26/1.5), Mk12 (25/0), and in Bakunin a MULTI Sniper Rifle with Marksmanship (28/1), all with Pistol and CC Weapon. Grenzers have AVA 1 in Nomads and 5 in Tunguska; Sin-Eaters have AVA 1 in Nomads and 3 in Bakunin. Sin-Eaters specialize in reactive shooting through Neurocinetics, whereas Grenzers combine fire support with detection and command options.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/51",
+            "/units/3",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/24",
+            "/skills/29",
+            "/skills/39",
+            "/skills/40",
+            "/skills/45",
+            "/skills/46",
+            "/skills/53",
+            "/skills/56",
+            "/skills/58",
+            "/skills/66",
+            "/skills/97",
+            "/equips/12",
+            "/equips/21",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/93",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/143"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6|search:8924cc5f2428c71e99b901e79d8826dc0291215443983b24ee39af394bb4cf3b": {
+      "status": "accepted",
+      "fingerprint": "1808f6b8252d7286617050e78f69a16277c4320bdf5b1850ec2666bbb3f8b315",
+      "reason": "Reconciled three Army and Reinforcement occurrences. Shared advanced-deployment Specialist Operative role; distinguish Hidden Deployment and Infiltration, Forward Deployment (+20), stronger Mimetism, and Prowler Reinforcement Tactical Awareness.",
+      "description": "Standard Prowlers and Shujae share WIP 14, one VITA, S2, MOV 10-10 cm, Regular Orders, Specialist Operative, Stealth, Terrain (Total) and Surprise Attack (-3). Prowlers are medium infantry with BS 12, CC 16, PH 11, ARM 2, BTS 6, Immunity (ARM), Camouflage, Hidden Deployment, Infiltration and Mimetism (-3). Shujae are skirmishers with BS 13, CC 17, PH 10, ARM 1, BTS 3, Forward Deployment (+20), Mimetism (-6), Religious Troop, Hidden Deployment and Bangbomb (+4). Bakunin Prowlers offer MULTI Rifle/Adhesive Launcher Rifle/Disco Baller (34 points/0 SWC), Spitfire/Nanopulser/D-Charges (36/1.5), or Boarding Shotgun/Nanopulser/D-Charges Killer Hacker (30/0), all with Silenced Pistol and CC Weapon. Shujae offer AP Rifle/Light Shotgun/D-Charges (29/0), Boarding Shotgun/Shock Mine or Submachine Gun/Flammenspeer/E/M Mine with Minelayer (2) (both 27/0), or Viral Rifle/Light Shotgun/D-Charges (30/0), all with Breaker Pistol and CC Weapon. Vipera Reinforcement Prowlers omit Camouflage, Hidden Deployment, Infiltration and Surprise Attack, gain Tactical Awareness and offer Combi Rifle/Light Flamethrower/Adhesive Launcher Rifle (25/0), Boarding Shotgun/D-Charges (19/0), Spitfire/Nanopulser/D-Charges (28/1.5) and Killer Hacker with Boarding Shotgun/D-Charges/Nanopulser (22/0). Prowlers have AVA 3 in Bakunin and 2 in Vipera; Shujae have AVA 2 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/16",
+            "/filters/extras/12",
+            "/filters/extras/9",
+            "/filters/extras/1",
+            "/filters/extras/49",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/8",
+            "/filters/extras/0",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/0",
+            "/filters/extras/52",
+            "/filters/extras/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/39",
+            "/skills/57",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/67",
+            "/skills/73",
+            "/skills/113",
+            "/equips/17",
+            "/equips/36",
+            "/weapons/0",
+            "/weapons/12",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/60",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/177"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5d496694d4a8a6b20618482ee035d3d7b8424db09422174b33e1c9e27035e8f0|search:84b86e0fa91d6a54738c9f2c73146182a3d47077bfb41db01289a7283f3d3b13": {
+      "status": "accepted",
+      "fingerprint": "44ff98786e71a67027358b0619698e688c2086c87a93b2ee32c398c040fb7b52",
+      "reason": "Reconciled three Army occurrences. Shared Engineer, GizmoKit, Deactivator and D-Charges, contrasting armoured assault engineer with combined medical and engineering support.",
+      "description": "Kurgats and Kumotail are Regular S2 Engineers with one VITA, MOV 10-10 cm, Deactivator, GizmoKit and D-Charges in every package. Kurgats are medium infantry with BS 12, CC 18, WIP 13, PH 12, ARM 2, BTS 6, Warhorse and Religious Troop. Their assault packages include Portable Autocannon (30 points/1 SWC), Boarding Shotgun/Drop Bears (19/0), Boarding Shotgun/AP Mine/Armed Turret (Marksman Rifle) (22/0), Boarding Shotgun/Panzerfaust (PS=5) (19/0), and Combi Rifle (AP)/E/Mitter/AP Mine with BS Attack (SR-1) (25/0). All have Heavy Pistol and CC Weapon. Kumotail are light infantry with BS 11, CC 14, WIP 14, PH 11, ARM 1, BTS 0, Doctor and MediKit in addition to engineering equipment. Their single Combi Rifle/D-Charges/Pistol/CC Weapon package costs 21/0. Kurgats have AVA 3 in Morat and 2 in Onyx; Kumotail have AVA 2 in Tohaa.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/34",
+            "/filters/extras/41",
+            "/filters/extras/48",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/extras/31",
+            "/filters/extras/40",
+            "/filters/extras/47",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/20",
+            "/skills/39",
+            "/skills/63",
+            "/skills/97",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/10",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/62",
+            "/weapons/78",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/138"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:4f6d352b8472e381bc2d99f7ec10ad3b3acdd3cc89fde575bc82f12a74b38c09|search:dfeabe843a64aeab977fc5fd476769d758fea5d3a5f08bc6752110dfe5dc8c66": {
+      "status": "accepted",
+      "fingerprint": "652049e050714a105b1701a84d89f15e8ba4eb2ee8f23a1784496ff7554696d6",
+      "reason": "Reconciled four Army occurrences. Shared inexpensive Regular infiltrating skirmishers, contrasting profile-wide Camouflage and flexible specialist packages with profile-wide Minelayer and Forward Observer, Crazykoalas and Repeater alternatives.",
+      "description": "Zeros and Morans share CC 15, WIP 13, ARM 0, BTS 0, one VITA, S2, MOV 10-10 cm, Regular Orders, Infiltration, Mimetism (-3), Stealth and Terrain (Total). Zeros have BS 11, PH 12, Camouflage and Surprise Attack (-3) throughout; Morans have BS 12, PH 11, Courage, Minelayer and Forward Observer, with Camouflage (1 Use) and Surprise Attack (-3) only on two options. Zeros offer Combi Rifle/Shock Mine (19 points/0 SWC), MULTI Sniper Rifle/Shock Mine (21/1.5), Boarding Shotgun/Shock Mine/PARA Mine (17/0, or 18/0.5 with Minelayer), Combi Rifle/E/M Mine/Deployable Repeater (20/0), Combi Rifle/Shock Mine Hacker (24/0.5) or Killer Hacker (22/0), and Forward Observer with Flash Pulse (20/0). Morans all carry Crazykoalas and Flash Pulse; their Combi Rifle/D-Charges or Boarding Shotgun/Flash Pulse (+1B) Camouflage packages cost 18/0.5 or 16/0.5, and corresponding Repeater packages cost 17/0.5 or 15/0.5 without Camouflage or Surprise Attack. Both carry Pistol and CC Weapon. Zeros have AVA 2 in Nomads and 3 in Bakunin; Morans have AVA 1 in Nomads and 2 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/5",
+            "/filters/extras/56",
+            "/units/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/6",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/extras/0",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/40",
+            "/skills/59",
+            "/skills/62",
+            "/skills/113",
+            "/equips/1",
+            "/equips/3",
+            "/equips/10",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/43",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/149"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d|search:d4a51e53c8aaa9414d90a58839051eec081432822162b747b61899b5dfe71877": {
       "status": "accepted",
       "fingerprint": "518824ddd9194202f693f4bd01e457de3e331b80d21eda962fa8ef06469ad717",
