@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-haqqislam-line-command-infantry",
+      "endpoints": [
+        "search:6c6f3171a743b45dfc79188d5412c4386276b34a8959f3f23bf4dc0ae15667e3",
+        "search:d6f84e80a08308f1c4fa938ef0d5e2add9c9a732984fbc8ae4fce42cbe8f6cf2"
+      ]
+    },
+    {
+      "facet": "unit-specialist-hacking-light-infantry",
+      "endpoints": [
+        "search:0914b9df50463523b270eee34b4532bf9d1f71d25f37f76789c2e859ef08b283",
+        "search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf"
+      ]
+    },
+    {
+      "facet": "unit-haqqislam-infiltrating-specialists",
+      "endpoints": [
+        "search:8bf87a9abca4bdc8236f059b0f63365423b9a95a0669b3e5239c24aeec06a15d",
+        "search:a8bc7c558d3de52b00857369536bdb9c3c3a5cdf5830cde93fd24ac682d4262e"
+      ]
+    },
+    {
+      "facet": "unit-forward-deployment-ambush-specialists",
+      "endpoints": [
+        "search:5686e08e40c3fde5dd21a897cf99a7ffcbe5a7605a8db028dcf0735c71b07788",
+        "search:78b2d90301a88730cc7dadfbb90c0ac966ccb3bc056d0626934efdb771f94ce5"
+      ]
+    },
+    {
       "facet": "unit-terrain-specialized-line-infantry",
       "endpoints": [
         "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c",
@@ -6520,6 +6548,46 @@
     }
   },
   "itemReviews": {
+    "search:0914b9df50463523b270eee34b4532bf9d1f71d25f37f76789c2e859ef08b283": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "90d0b42fca9510567b0e03e7b854f568de890f28033b9ae60956ce360a77415b",
+      "reason": "Reconciled two Army occurrences; WIP 15, BTS 9, Hacking Device Plus, optional FastPanda, upgraded Killer Hacker and Lieutenant options. Accepted comparison with Barids."
+    },
+    "search:5686e08e40c3fde5dd21a897cf99a7ffcbe5a7605a8db028dcf0735c71b07788": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "17bf678389c7de2b62ad2fb1c1a4db3c15a5ec6feb1b59294358aeea6634e68c",
+      "reason": "Reconciled two Army occurrences; Forward Deployment (+10), Hidden Deployment, Mimetism (-6), profile-wide Forward Observer, ambush weapon and Minelayer options. Accepted comparison with Hecklers."
+    },
+    "search:6c6f3171a743b45dfc79188d5412c4386276b34a8959f3f23bf4dc0ae15667e3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "009eed4f926848a5845ea23ea9d4b5b71b080941b4a5506fdaa47973387475f3",
+      "reason": "Reconciled five Army occurrences; affordable Regular line infantry, Desert Terrain, Doctor (+3), NCO, Lieutenant command token, Number 2 and Commlink options. Accepted comparison with Hafza."
+    },
+    "search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "452ea020789985e387ea88c14a99e05ccbf2c2d3f8cd0355e595197c744058d2",
+      "reason": "Reconciled two Army occurrences; Pitcher, WIP 14, Hacking Device and upgraded Killer Hacking Device, Forward Observer and Lieutenant choices. Accepted comparison with Interventors."
+    },
+    "search:78b2d90301a88730cc7dadfbb90c0ac966ccb3bc056d0626934efdb771f94ce5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bdb10f41bd23e6616eca3dd6b3d1d235e79b15835feaba9420b90b303ad40032",
+      "reason": "Reconciled two Army occurrences; Forward Deployment (+10), Camouflage (1 Use), Mimetism (-3), Killer Hacker and Tunguska-specific Jammer/FastPanda option. Accepted comparison with Nadhir."
+    },
+    "search:8bf87a9abca4bdc8236f059b0f63365423b9a95a0669b3e5239c24aeec06a15d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c11beeb8b076a6a834a943a8b5a45eb7a0d811d79b8b60047830328c8e87f62c",
+      "reason": "Reconciled four Army and Reinforcement occurrences; Camouflage/Infiltration, hacking and Minelayer options, Forward Observer and reduced Reinforcement skills and costs. Accepted comparison with Farzans."
+    },
+    "search:a8bc7c558d3de52b00857369536bdb9c3c3a5cdf5830cde93fd24ac682d4262e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c8ce62d96f6a16a81fb442b6ee3f8643f8855bdd25caa2c939cc360636d9c69c",
+      "reason": "Reconciled two Army occurrences; Camouflage/Infiltration, BS Attack (Shock), Religious Troop, Chain of Command, Viral Mine Minelayer and Forward Observer. Accepted comparison with Al Hawwa."
+    },
+    "search:d6f84e80a08308f1c4fa938ef0d5e2add9c9a732984fbc8ae4fce42cbe8f6cf2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "76ea92a7a4d32b95d4e08609be18b251505c9870ebdf91b5a2bbb65b102aecfa",
+      "reason": "Reconciled three Army and Reinforcement occurrences; Holomask, improved BS/ARM, Chain of Command, Lieutenant (+1 Order), Forward Observer and Reinforcement restrictions. Accepted comparison with Ghulam."
+    },
     "search:227739a5bb5f0e2c4c858a0e17dbbb9ccf777384d9f8da3745924ff9146bad70": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c380b46a7c5ccd2034516c68b3a9dcfc31d530865744ee5c86a84e7768353419",
@@ -12642,6 +12710,413 @@
     }
   },
   "pairReviews": {
+    "search:6c6f3171a743b45dfc79188d5412c4386276b34a8959f3f23bf4dc0ae15667e3|search:d6f84e80a08308f1c4fa938ef0d5e2add9c9a732984fbc8ae4fce42cbe8f6cf2": {
+      "status": "accepted",
+      "fingerprint": "a43a3ff60c261e123af787667857348aa869d03f9c37eab3646e65563235e794",
+      "reason": "Reconciled eight Army and Reinforcement occurrences. Shared Regular line infantry and WIP 14 command role, contrasting economical broad Ghulam support options with Hafza Holomask, Chain of Command and extra Lieutenant Order.",
+      "description": "Ghulam and Hafza share CC 14, WIP 14, PH 10, BTS 0, one VITA, S2, MOV 10-10 cm and Regular Orders. Ghulam have BS 11, ARM 1 and Terrain (Desert); Hafza have BS 12, ARM 2 and Holomask. Rifle/Light Shotgun basic and Lieutenant packages cost 11 points/0 SWC for Ghulam and 15/0 for Hafza. Ghulam offer Doctor (+3) with MediKit (15/0), Hacker (16/0.5), Forward Observer (12/0), Deployable Repeater/E/M Mine (13/0), NCO with Grenade and Smoke Grenade Launchers (15/1), Number 2/Panzerfaust (12/0), HMG (20/1), Missile Launcher (17/1.5), Lieutenant (+1 Command Token) (15/0) and Commlink (+2) Specialist Operative (13/0, absent in Dahshat). Hafza instead offer Heavy Rocket Launcher/Assault Pistol (16/1.5), Spitfire (22/1), Chain of Command (20/0), Forward Observer with Deployable Repeater (17/0) and Lieutenant (+1 Order) (19/0). Melek Reinforcements retain four Hafza packages: basic, Heavy Rocket Launcher (17/1.5), Spitfire and Forward Observer; no command options. Ghulam have AVA Total in Haqqislam, Qapu Khalqi and Ramah, 4 in Hassassin Bahram and 6 in Dahshat; Hafza have AVA 2 in Haqqislam and Melek and 4 in Qapu Khalqi.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/12",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/31",
+            "/filters/skills/64",
+            "/units/0",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/12",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/30",
+            "/filters/skills/60",
+            "/units/18",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/12",
+            "/filters/extras/3",
+            "/filters/extras/8",
+            "/filters/extras/27",
+            "/filters/skills/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/11",
+            "/filters/extras/3",
+            "/filters/extras/7",
+            "/filters/extras/26",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/extras/10",
+            "/filters/extras/3",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/20",
+            "/skills/23",
+            "/skills/24",
+            "/skills/46",
+            "/skills/49",
+            "/skills/61",
+            "/skills/66",
+            "/skills/113",
+            "/equips/0",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/60",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/151",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:0914b9df50463523b270eee34b4532bf9d1f71d25f37f76789c2e859ef08b283|search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf": {
+      "status": "accepted",
+      "fingerprint": "df1cd73fb0f1f3113785d7d64d5ac4790b3cc3bc5514dd3746fbaffe4bae6bb1",
+      "reason": "Reconciled four Army occurrences. Shared Regular light infantry with hacking and Lieutenant choices and Trinity upgrade; contrast economical Pitcher-equipped mixed specialists with high-WIP/BTS Hacking Device Plus specialists.",
+      "description": "Barids and Interventors share PH 10, ARM 1, one VITA, S2, MOV 10-10 cm and Regular Orders. Barids have BS 12, CC 14, WIP 14, BTS 3, Terrain (Desert) and Religious Troop; Interventors have BS 11, CC 13, WIP 15 and BTS 9. Every Barid carries Rifle, Pitcher, Breaker Pistol and CC Weapon. Barid options are Hacking Device Hacker (16 points/0.5 SWC), Killer Hacking Device with Trinity (-3) upgrade (14/0), Forward Observer with Flash Pulse (12/0), Lieutenant Hacker (16/1), and Lieutenant Forward Observer (12/0). Interventors have Hacking Device Plus with Combi Rifle (21/0.5) or Boarding Shotgun (18/0.5), each with an optional FastPanda for two additional points; Lieutenant Combi Rifle variants cost the same as corresponding non-Lieutenants. Their Boarding Shotgun Killer Hacker (18/0) has FastPanda and the same Trinity (-3) upgrade. All Interventors carry Pistol and CC Weapon; none lists Pitcher or a Forward Observer choice. Barids have AVA 1 in Haqqislam and 2 in Hassassin Bahram; Interventors have AVA 2 in Nomads and 4 in Tunguska.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/54",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/extras/63",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/64"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/46",
+            "/skills/113",
+            "/equips/3",
+            "/equips/4",
+            "/equips/17",
+            "/equips/30",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/71",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/144"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:8bf87a9abca4bdc8236f059b0f63365423b9a95a0669b3e5239c24aeec06a15d|search:a8bc7c558d3de52b00857369536bdb9c3c3a5cdf5830cde93fd24ac682d4262e": {
+      "status": "accepted",
+      "fingerprint": "6d74f5fd59b24eaf59d8f54db7aee936a01de2ef6a09c39346757e5f37ac48ac",
+      "reason": "Reconciled six Army and Reinforcement occurrences. Shared Regular infiltrating Camouflage specialists with WIP 14, differentiated hacking and Minelayer options, Chain of Command, and reinforcement skill changes.",
+      "description": "Al Hawwa and Farzans share PH 11, WIP 14, BTS 0, one VITA, S2, MOV 10-10 cm, Regular Orders, Camouflage, Surprise Attack (-3), Infiltration, Mimetism (-3), Stealth and Terrain (Total) in standard Army lists. Hawwa have BS 11, CC 14 and ARM 1; Farzans have BS 12, CC 16, ARM 0, BS Attack (Shock) and Religious Troop. Hawwa offer Boarding Shotgun/D-Charges/Cybermine Hacker (24 points/0.5 SWC) or Killer Hacker (22/0), Boarding Shotgun/D-Charges/Flash Pulse Forward Observer (19/0), and Shock Mine Minelayer with Shock Marksman Rifle (22/0.5) or Submachine Gun/Grenade Launcher (21/0.5). Farzans instead offer Boarding Shotgun/Shock Mine Chain of Command (24/0), Boarding Shotgun/Viral Mine Minelayer (21/0.5), and Rifle/Light Shotgun/Flash Pulse/Shock Mine/D-Charges Forward Observer (22/0). All carry Silenced Pistol and CC Weapon. Melek Hawwa Reinforcements omit Camouflage, Surprise Attack and Infiltration, retaining Mimetism, Stealth and Terrain; their Hacker, Killer Hacker, Submachine Gun/Grenade Launcher/Shock Mine and Forward Observer cost 18/0.5, 16/0, 16/0 and 14/0, with no Minelayer on the mine package. Hawwa have AVA 2 in Haqqislam and Melek, 3 in Qapu Khalqi and 1 in Starco; Farzans have AVA 1 in Haqqislam and 3 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/0",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/57",
+            "/units/11",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/45",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/9",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/113",
+            "/equips/3",
+            "/equips/17",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/97",
+            "/weapons/144",
+            "/weapons/148",
+            "/weapons/149",
+            "/weapons/150",
+            "/weapons/159",
+            "/weapons/175"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5686e08e40c3fde5dd21a897cf99a7ffcbe5a7605a8db028dcf0735c71b07788|search:78b2d90301a88730cc7dadfbb90c0ac966ccb3bc056d0626934efdb771f94ce5": {
+      "status": "accepted",
+      "fingerprint": "76bed59dc69fb4170e0db266d7c1f3c5829990d2e1cccfb3f86f88e0d48016ce",
+      "reason": "Reconciled four Army occurrences. Shared BS 12 Forward Deployment (+10) ambush specialists, contrasting one-use Camouflage control and hacking versus Hidden Deployment, stronger Mimetism and profile-wide Forward Observer.",
+      "description": "Hecklers and Nadhir share BS 12, ARM 1, BTS 3, one VITA, S2, MOV 10-10 cm, Regular Orders, Forward Deployment (+10) and Surprise Attack (-3). Hecklers have CC 15, PH 11, WIP 13, Camouflage (1 Use), Mimetism (-3), Stealth and Terrain (Zero-G); Nadhir have CC 14, PH 10, WIP 14, Hidden Deployment, Mimetism (-6), BS Attack (Shock), Religious Troop, Terrain (Desert) and Forward Observer. Hecklers offer Boarding Shotgun (+1B)/E/Marat (20 points/0 SWC), Red Fury (24/1), Combi Rifle/Cybermine Killer Hacker with Assault Pistol (23/0), and in Tunguska only Combi Rifle/Jammer/FastPanda (23/0). Nadhir offer AP Marksman Rifle (26/0.5), Rifle/Light Shotgun/Panzerfaust (23/0), Submachine Gun/Flammenspeer (20/0), Submachine Gun/Thunderbolt (26/0), or AP Marksman Rifle/Viral Mine Minelayer (29/0.5), all carrying Pistol and CC Weapon. Hecklers have AVA 1 in Nomads and 3 in Tunguska; Nadhir have AVA 1 in Haqqislam and 2 in Hassassin Bahram.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/45",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/1",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/extras/53",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/1",
+            "/filters/extras/31"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/5",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/4",
+            "/filters/extras/70"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/5",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/4",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/63",
+            "/skills/73",
+            "/skills/113",
+            "/equips/17",
+            "/equips/30",
+            "/weapons/9",
+            "/weapons/27",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/61",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/86",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/143",
+            "/weapons/144",
+            "/weapons/159",
+            "/weapons/167",
+            "/weapons/175"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c|search:d5b2d603f71774cb866b33f55531b1e30a68a21ee5db3fe0e3c5da6eeb094c41": {
       "status": "accepted",
       "fingerprint": "9808e1fef949f9959e2a7e4cd90d5e326c2bd816601291ac9af5d5dee664f8c1",

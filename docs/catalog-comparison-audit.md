@@ -5375,6 +5375,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 200 — command, hacking and ambush specialists
+
+Reconciled twenty-two exact Army and Reinforcement occurrences across eight
+Units. Accepted Ghulam versus Hafza, Barids versus Interventors, Al Hawwa
+versus Farzans, and Hecklers versus Nadhir. Preserved command modifiers,
+hacking devices and upgrades, infiltration and reinforcement distinctions,
+one-use Camouflage versus Hidden Deployment, and specialist loadouts.
+All referenced shared identities, local Commlink identities and modifiers
+resolved against the pinned source.
+
+Report: `local/research/catalog-comparisons/systematic-200-final.json`.
+636 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,232/1,699 items reviewed, including 311/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
