@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-command-support-and-hacking",
+      "endpoints": [
+        "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1",
+        "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e"
+      ]
+    },
+    {
+      "facet": "unit-character-lieutenant-alternatives",
+      "endpoints": [
+        "search:801dc12c337b154deba02b3296abf8fd6e8986dae21e8dd0f6216bcc203c2404",
+        "search:80657052cf06d07d24cbcd62a03cf18585f2679602c32f3bb1f9d78eac05dc0c"
+      ]
+    },
+    {
+      "facet": "unit-jsa-martial-arts-assault",
+      "endpoints": [
+        "search:81854209b57773b6253d2d981d824ec772d5d06da62aa608ed2a9f4507558b6b",
+        "search:81bde8590abf344bce9c57c41a65091bf2110d28659386701fecfdb272a28a44"
+      ]
+    },
+    {
       "facet": "unit-character-heavy-infantry-attack",
       "endpoints": [
         "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456",
@@ -7794,6 +7815,36 @@
     }
   },
   "itemReviews": {
+    "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa8e6958c76f1020b0356370d219d2b6e2424d1d5da1629eb6dc3af417e57c38",
+      "reason": "Reconciled two exact Army occurrences, Chain of Command, Strategic Deployment, specialist and Tactical Awareness options, AVA and weapon ordering. Accepted comparison with Mentor."
+    },
+    "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c51a4152d8745450551d5e6d90d3fd2cffe5ba8e81b392c03f94cd634415fa25",
+      "reason": "Reconciled two exact Army occurrences, concealment, Counterintelligence, Decoy, Hacker and sectorial-only Lieutenant options. Accepted comparison with Pheasant Imperial Agent."
+    },
+    "search:801dc12c337b154deba02b3296abf8fd6e8986dae21e8dd0f6216bcc203c2404": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f7080de4fba4f9c4a1726de5b3f70c6a16240a0a8dce9d98581f9e30b7214fe0",
+      "reason": "Reconciled one exact Army occurrence, visor, specialist capabilities, NCO and distinct Lieutenant resource modifiers. Accepted comparison with Phoenix."
+    },
+    "search:80657052cf06d07d24cbcd62a03cf18585f2679602c32f3bb1f9d78eac05dc0c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "75791bc8e8d80c0cdbb8411d68baaf0dc07fb1eb680400a8785ff556afc866b3",
+      "reason": "Reconciled one exact Army occurrence, Martial Arts, Mimetism, No Wound Incapacitation, ranged loadout and Lieutenant option. Accepted comparison with Stephen Rao."
+    },
+    "search:81854209b57773b6253d2d981d824ec772d5d06da62aa608ed2a9f4507558b6b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5baf239dc500a34b6d1159635d84a9aeb8bf4f11b79dab0ddd3c5c7fe29b38df",
+      "reason": "Reconciled two exact Army occurrences, close-assault weapons, Martial Arts, Frenzy and separate Hayabusa Reinforcement identity, costs and AVA. Accepted comparison with Nokizaru."
+    },
+    "search:81bde8590abf344bce9c57c41a65091bf2110d28659386701fecfdb272a28a44": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9baa8181ff8d9873a2ff5cd7ce98c2cd4a58644843fa1537427b91cf4db003e8",
+      "reason": "Reconciled two exact Army occurrences, Martial Arts, Forward Deployment, visor, Climbing Plus, specialist options and Army-dependent AVA. Accepted comparison with Sōhei."
+    },
     "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "dc1247582052c4bcab96a6b72d674956f4ec26c2802715411e8a6cddd4c499e1",
@@ -15451,6 +15502,263 @@
     }
   },
   "pairReviews": {
+    "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1|search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
+      "status": "accepted",
+      "fingerprint": "2813089d245c966241fc798f60c8f91fff0d7d0d3c17bc161f222ea959bc63ff",
+      "reason": "Both are Regular S2 BS 12, WIP 14, one-VITA infantry with command-support skills and a Hacking Device alternative.",
+      "description": "Pheasant Imperial Agents combine Chain of Command and Strategic Deployment with ARM 2, BTS 3, Dodge (+2.5 cm), Immunity (Shock) and Stealth. Their 23–28-point options include Hacker, Killer Hacker, Doctor, Minelayer and a Red Fury Tactical Awareness profile; AVA is 1 in Yu Jing and 3 in Imperial Service. Mentors have ARM 1, BTS 6, Camouflage, Surprise Attack (-3), Mimetism (-3), Decoy (1), Counterintelligence, Shasvastii and Stealth. Their 20–25-point Vulkan Shotgun and Shock Marksman Rifle options include a 25-point Hacker; the two Lieutenant alternatives are listed only in Shasvastii (AVA 3), not Combined Army (AVA 1). The Pheasant supports succession and deployment with broader specialist choices, whereas the Mentor combines concealed command and counterintelligence with optional hacking.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/equip/12",
+            "/filters/extras/0",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/equip/12",
+            "/filters/extras/0",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/83",
+            "/skills/14",
+            "/skills/58",
+            "/skills/59",
+            "/skills/113",
+            "/skills/20",
+            "/skills/22",
+            "/skills/67",
+            "/skills/72",
+            "/skills/62",
+            "/skills/9",
+            "/skills/8",
+            "/skills/68",
+            "/skills/65",
+            "/skills/46",
+            "/weapons/34",
+            "/weapons/128",
+            "/weapons/41",
+            "/weapons/62",
+            "/weapons/31",
+            "/weapons/98",
+            "/weapons/143",
+            "/weapons/182",
+            "/weapons/36",
+            "/weapons/148"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:801dc12c337b154deba02b3296abf8fd6e8986dae21e8dd0f6216bcc203c2404|search:80657052cf06d07d24cbcd62a03cf18585f2679602c32f3bb1f9d78eac05dc0c": {
+      "status": "accepted",
+      "fingerprint": "72aa369b876749c70e2d43f2a9fc702109de4a41aab3e0dbecf1f74abdca0c8a",
+      "reason": "Both are Regular S2 named characters with BS 13, WIP 14, ARM 2, BTS 3, Warhorse and Lieutenant alternatives.",
+      "description": "Stephen Rao combines MSV L1, Mimetism (-3), Number 2, Specialist Operative, Terrain (Total) and Immunity (Shock) with Combi Rifle, D-Charges, Assault Pistol and CC Weapon. His 25-point NCO and 27-point Lieutenant (+1 Command Token) or Lieutenant (+1 Order) choices all cost zero SWC. Phoenix instead has CC 23, Martial Arts L3, Courage, Dodge (+2.5 cm), Mimetism (-6), Immunity (Shock), Stealth and No Wound Incapacitation. His Heavy Rocket Launcher, Nanopulser, Heavy Pistol and DA CC Weapon (PS=5) loadout costs 32 points and 1.5 SWC in both regular and Lieutenant options. Rao offers specialist and command-resource flexibility, whereas Phoenix emphasizes ranged attack, close combat and resilience.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/equip/19",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/38",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/97",
+            "/skills/8",
+            "/skills/49",
+            "/skills/61",
+            "/skills/23",
+            "/skills/58",
+            "/skills/66",
+            "/skills/46",
+            "/skills/2",
+            "/skills/40",
+            "/skills/14",
+            "/skills/59",
+            "/skills/42",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/125",
+            "/weapons/78",
+            "/weapons/47"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:81854209b57773b6253d2d981d824ec772d5d06da62aa608ed2a9f4507558b6b|search:81bde8590abf344bce9c57c41a65091bf2110d28659386701fecfdb272a28a44": {
+      "status": "accepted",
+      "fingerprint": "35056ec63543c64b3d553dc0ee1087cdf5b546b25c9e0e50e6d404a5c3b4340f",
+      "reason": "Both are Regular S2 JSA melee-capable infantry with CC 23, Martial Arts L3, Stealth, enhanced Dodge movement and zero-SWC options.",
+      "description": "Sōhei have ARM 3, BTS 3, PH 13, Frenzy, Dodge (+5 cm), Immunity (Shock) and Religious Troop. Their two 16-point standard options combine SMG or Pulzar (+1B) with Grenades, a Pistol or Assault Pistol and AP + Shock CC Weapon (PS=5); the Hayabusa Reinforcement entry costs 17 points with AVA 5 instead of 1. Nokizaru have ARM 0, BTS 6, BS 12, MSV L1, Courage, Forward Deployment (+20 cm), Dodge (+2.5 cm), Mimetism (-3), Terrain (Total) and Climbing Plus. Their 25–30-point options offer MULTI Marksman Rifle or SMG with Shock Mine and D-Charges, including Killer Hacker and Forward Observer choices; all carry Silenced Pistol and Shock CC Weapon (PS=6). Nokizaru AVA is 1 in JSA and 2 in Shindenbutai. Sōhei emphasize inexpensive armored close assault, while Nokizaru trade armor and cost for advanced deployment, mobility, detection and specialist flexibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/0",
+            "/units/22",
+            "/filters/equip/15",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/13",
+            "/filters/extras/40",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/equip/15",
+            "/filters/equip/18",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/36",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/82",
+            "/skills/2",
+            "/skills/14",
+            "/skills/58",
+            "/skills/59",
+            "/skills/39",
+            "/skills/40",
+            "/skills/57",
+            "/skills/8",
+            "/skills/23",
+            "/skills/38",
+            "/skills/113",
+            "/skills/24",
+            "/weapons/159",
+            "/weapons/75",
+            "/weapons/4",
+            "/weapons/142",
+            "/weapons/27",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/150",
+            "/weapons/147",
+            "/weapons/149",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/71",
+            "/weapons/130"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:779cd1c03fd3a2160f57b26832ef5d34d7fc50839799b133b5c5647e218ac456|search:79dfe3de244f6fd24f77be6ba0c7ae715d71856de0320db69b1658fe9cd59839": {
       "status": "accepted",
       "fingerprint": "084d6f25a273d2a0748cca730ffb70a5dab0b1d35b5b917eb1c380bfaafc751f",

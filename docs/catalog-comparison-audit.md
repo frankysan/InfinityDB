@@ -6215,6 +6215,19 @@ Report: `local/research/catalog-comparisons/systematic-256-final.json`.
 1,531/1,699 items reviewed, including 610/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 257 — command support and assault infantry
+
+Reconciled ten exact Army occurrences across nine members and six Units.
+Accepted Pheasant Imperial Agent versus Mentor, Stephen Rao versus Phoenix,
+and Sōhei versus Nokizaru. Preserved Army-dependent AVA, Mentor's sectorial-only
+Lieutenant options, distinct command resources and the Hayabusa Reinforcement
+identity and point cost for Sōhei.
+
+Report: `local/research/catalog-comparisons/systematic-257-final.json`.
+817 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,537/1,699 items reviewed, including 616/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
