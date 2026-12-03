@@ -5465,6 +5465,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 205 — combat doctors, command, mobile specialists and Counterintelligence
+
+Reconciled twelve exact Army and Reinforcement occurrences across eight
+Units. Accepted Machaon versus Mother Healer Agatha Wabara, Kosmosoldat
+versus Kornak, EXOs versus Kotail, and Yara Haddad versus Taagma.
+Preserved Doctor modifiers, distinct Lieutenant Order packages,
+Army-local Exrah identity, active/inactive Symbiont Armor, source-specific
+Chain of Command and Strategic Deployment options. All referenced shared
+identities and source-local modifiers resolved against the pinned source.
+
+Report: `local/research/catalog-comparisons/systematic-205-final.json`.
+656 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,272/1,699 items reviewed, including 351/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-combat-doctor-characters",
+      "endpoints": [
+        "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766",
+        "search:5d48efc2272c82594caf6d941d2958b361164852de348477f79c68762b618cfe"
+      ]
+    },
+    {
+      "facet": "unit-resilient-command-assault",
+      "endpoints": [
+        "search:26c3ba85556ca43825641f2d5f2bcd9244900dece1a4530260f8036470e83600",
+        "search:5c6eb68ad977b0e71bc6b637e7a46917a0951a91fe9204380a8a5ea642b50438"
+      ]
+    },
+    {
+      "facet": "unit-super-jump-mobile-specialists",
+      "endpoints": [
+        "search:b1b5b6563aa30a960d3d72c35a9f0ef1e4d49fa7a0d9a5ad2b07b56f62f16e54",
+        "search:fa27a423d4e2879299efc9aee9f23f0e840d10f308f19c8051e887a6277f8362"
+      ]
+    },
+    {
+      "facet": "unit-counterintelligence-visor-support",
+      "endpoints": [
+        "search:470197d61e4fc825b6ae329369c3dd36bf94b3ca1bbdee08bfcefd95c1e99d5c",
+        "search:ccee0f6292a1ed24db789d06b331a0001b350e7b62cff184143700ecf1e14873"
+      ]
+    },
+    {
       "facet": "unit-airborne-assault-specialists",
       "endpoints": [
         "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358",
@@ -6660,6 +6688,46 @@
     }
   },
   "itemReviews": {
+    "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b08fffec20f9bea9459307eab0fc8f11307f90f75a21ba03cde54ac5979d2fca",
+      "reason": "Reconciled Steel Phalanx occurrence; combat Doctor with Mimetism (-6), No Wound Incapacitation, smoke and Lieutenant alternative. Accepted comparison with Mother Healer Agatha Wabara."
+    },
+    "search:26c3ba85556ca43825641f2d5f2bcd9244900dece1a4530260f8036470e83600": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e4bba597b888854f31f2175e090ca1541858d7ef550cdc24d5af26e17d5e0524",
+      "reason": "Reconciled Kosmoflot occurrence; ARM 6, MSV L1, Warhorse, NWI, heavy fire support and one- or two-Order Lieutenant choices. Accepted comparison with Kornak."
+    },
+    "search:470197d61e4fc825b6ae329369c3dd36bf94b3ca1bbdee08bfcefd95c1e99d5c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7700c93285d45a27e6410da401262cfbdc179f5af80f16eb63b15a1ffb12459c",
+      "reason": "Reconciled three Army occurrences; Counterintelligence, MSV L2, AP Marksman Rifle and Lieutenant alternatives, with Strategic Deployment specific to Hassassin Bahram. Accepted comparison with Taagma."
+    },
+    "search:5c6eb68ad977b0e71bc6b637e7a46917a0951a91fe9204380a8a5ea642b50438": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d2622781e7645b6e38547b207ac1711152c263ffd5fef895da8feaeff387555c",
+      "reason": "Reconciled Morat occurrence; BTS 9, Warhorse, NWI, assault skills and Strategos L1 Lieutenant packages. Accepted comparison with Kosmosoldat."
+    },
+    "search:5d48efc2272c82594caf6d941d2958b361164852de348477f79c68762b618cfe": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f6978648a1c6e01d5eaa51d0f8bb327438cd339aac1195cd2265641759e17281",
+      "reason": "Reconciled Bakunin occurrence; Doctor (2W), MediKit (+1B), strong armour, Mimetism (-6) and melee support. Accepted comparison with Machaon."
+    },
+    "search:b1b5b6563aa30a960d3d72c35a9f0ef1e4d49fa7a0d9a5ad2b07b56f62f16e54": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7a16ed979e1ad629d8302c032b28501d89ed99ff66c136231f710189c481d62d",
+      "reason": "Reconciled three Army and Reinforcement occurrences; Exrah resolved locally, Super-Jump (Jet Propulsion), Specialist Operative and source-specific Chain of Command. Accepted comparison with Kotail."
+    },
+    "search:ccee0f6292a1ed24db789d06b331a0001b350e7b62cff184143700ecf1e14873": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8b8e2e8db0248fe87c40ffa9272a67579ede15e89e44324432658ffc6448cf2b",
+      "reason": "Reconciled Tohaa occurrence; Counterintelligence, Holomask, inexpensive basic option and MSV L2 Viral Sniper Rifle option. Accepted comparison with Yara Haddad."
+    },
+    "search:fa27a423d4e2879299efc9aee9f23f0e840d10f308f19c8051e887a6277f8362": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9964db02aee16c94ee85a1481b87d7004cd3466418e98042bfc7004d856b7a2",
+      "reason": "Reconciled Tohaa occurrence; Super-Jump, Holomask, Holoprojector, active/inactive Symbiont Armor and Forward Observer with Deployable Repeater. Accepted comparison with EXOs."
+    },
     "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "6a1bad72ec396aeeeca75fa4957958e6a398851232339f5621047d886133ffa6",
@@ -12982,6 +13050,319 @@
     }
   },
   "pairReviews": {
+    "search:0c5ad111374804e657e4f50e1e0027604285063c4ebe3f685325c66328c9e766|search:5d48efc2272c82594caf6d941d2958b361164852de348477f79c68762b618cfe": {
+      "status": "accepted",
+      "fingerprint": "4916e821dc3b2ad21230338697aa28ee7e553c9391821c3be481041fbf687970",
+      "reason": "Reconciled two Army occurrences; combat-capable Doctor characters with contrasting resilience, recovery and command choices.",
+      "description": "Machaon and Mother Healer Agatha Wabara share Doctor, MediKit, Mimetism (-6), Stealth, Frenzy, Immunity (Shock), one listed VITA, S2 and Regular Orders. Machaon has WIP 15, PH 13, CC 22, BS 12, ARM 2, BTS 3, Martial Arts L3, Courage, Dodge (+2.5) and No Wound Incapacitation; his 37-point/0.5 SWC loadouts carry Combi Rifle, Nanopulser, Smoke Grenades, Pistol and DA CC Weapon (PS=5), with a Lieutenant alternative. Agatha has WIP 14, PH 12, CC 23, BS 13, ARM 3, BTS 6, MOV 15-5 cm, Martial Arts L2, Religious Troop, Berserk, Dodge (+5), Doctor (2W) and MediKit (+1B). Her two 31-point/0 SWC options carry Breaker Combi Rifle or Vulkan Shotgun with Pulzar (+1B), Pistol and EXP CC Weapon (PS=5). Agatha offers stronger armour and modified healing equipment at lower cost; Machaon offers higher WIP, NWI, smoke and a command option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/38",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/42",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/20",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/82",
+            "/equips/7",
+            "/weapons/32",
+            "/weapons/41",
+            "/weapons/47",
+            "/weapons/65",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/152",
+            "/weapons/182"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:26c3ba85556ca43825641f2d5f2bcd9244900dece1a4530260f8036470e83600|search:5c6eb68ad977b0e71bc6b637e7a46917a0951a91fe9204380a8a5ea642b50438": {
+      "status": "accepted",
+      "fingerprint": "59b778f4203831928ed186b509fbb8068e2906afcd527f815f20c316527c6f73",
+      "reason": "Reconciled two Army occurrences; resilient assault and fire-support Lieutenant choices with optional additional Lieutenant Order.",
+      "description": "Kosmosoldat and Kornak Gazarot share Immunity (Shock), No Wound Incapacitation, Warhorse, one listed VITA, S2, MOV 10-10 cm, Regular Orders and Lieutenant options listing one or two Lieutenant Orders. Kosmosoldat has ARM 6, BTS 3, BS 13, CC 16, WIP 13, Courage, MSV L1, Terrain (Zero-G) and BS Attack (-3). Its 36-point Paramedic carries T2 Rifle (+1B), Heavy Flamethrower and Panzerfaust; 44-point options carry AP HMG (PS=4) or Portable Autocannon with Chain Rifle, while the Autocannon Lieutenant costs 44 or 48 points depending on Order package. Kornak has ARM 3, BTS 9, BS 14, CC 22, WIP 14, Natural Born Warrior, Berserk, Dodge (+2.5), CC Attack (-3), Religious Troop and Frenzy. His 35–42-point, zero-SWC loadouts all carry Mk12, Light Flamethrower, Heavy Pistol and DA CC Weapon (PS=5); Lieutenant options also list Strategos L1. Kosmosoldat offers heavier armour and ranged weapon choices, while Kornak combines command specialization with stronger close combat and BTS.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/41",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/5",
+            "/filters/extras/41",
+            "/filters/extras/48",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/23",
+            "/skills/28",
+            "/skills/32",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/58",
+            "/skills/63",
+            "/skills/74",
+            "/skills/82",
+            "/skills/97",
+            "/equips/7",
+            "/equips/12",
+            "/weapons/7",
+            "/weapons/8",
+            "/weapons/36",
+            "/weapons/37",
+            "/weapons/47",
+            "/weapons/76",
+            "/weapons/78",
+            "/weapons/93",
+            "/weapons/104",
+            "/weapons/127",
+            "/weapons/138",
+            "/weapons/164"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:b1b5b6563aa30a960d3d72c35a9f0ef1e4d49fa7a0d9a5ad2b07b56f62f16e54|search:fa27a423d4e2879299efc9aee9f23f0e840d10f308f19c8051e887a6277f8362": {
+      "status": "accepted",
+      "fingerprint": "c414a9fa70a9f441c411c3c063b65ab3526300d736cc0e997c648d616539b435",
+      "reason": "Reconciled four Army and Reinforcement occurrences; mobile Super-Jump troops with distinct specialist, command and deception packages.",
+      "description": "EXOs and Kotail share BS 12, Courage, S2, Regular Orders and Super-Jump on their primary profiles. EXOs have MOV 15-5 cm, ARM 3, BTS 3, one VITA, WIP 14, Dodge (+2.5), Exrah and Super-Jump (Jet Propulsion). Their 19–22-point Plasma Carbine or MULTI Rifle/Nanopulser options offer Specialist Operative with X Visor and Assault Pistol; Onyx and the Exrah Reinforcement list also offer Chain of Command alternatives, absent from Combined Army. Kotail has MOV 15-10 cm, ARM 2, BTS 3, two listed VITA, WIP 13, Holomask, Holoprojector, Surprise Attack (-3), Super-Jump and Transmutation (1). Its 30–35-point options include Combi Rifle/E/M Grenades, Combi Rifle (+1B), Spitfire and a Forward Observer with Deployable Repeater. The inactive Symbiont Armor profile retains two listed VITA and Courage but has MOV 10-10 cm, ARM 0, BTS 0 and no Holomask, Holoprojector or Super-Jump entries. EXOs offer economical mobile objective or command support; Kotail emphasizes deception, movement and varied attack packages.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/skills/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/32",
+            "/filters/skills/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/14",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/61",
+            "/skills/62",
+            "/skills/78",
+            "/equips/0",
+            "/equips/6",
+            "/equips/10",
+            "/equips/15",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/50",
+            "/weapons/59",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/154"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:470197d61e4fc825b6ae329369c3dd36bf94b3ca1bbdee08bfcefd95c1e99d5c|search:ccee0f6292a1ed24db789d06b331a0001b350e7b62cff184143700ecf1e14873": {
+      "status": "accepted",
+      "fingerprint": "8a336e0c67b1167afe3d7989bb1df50ce8afcf2f19bff491335bc5f064d75f0c",
+      "reason": "Reconciled four Army occurrences; Counterintelligence support with differing MSV L2 fire-support and command options.",
+      "description": "Yara Haddad and Taagma Schemers share Counterintelligence, Regular Orders, one VITA, S2, MOV 10-10 cm and access to MSV L2. Taagma has BS 12, WIP 13, ARM 1, BTS 0, Holomask, Stealth and Immunity (Shock); its 15-point Breaker Combi Rifle/Nanopulser option lacks MSV L2, while the 22-point/1.5 SWC Viral Sniper Rifle option includes it. Yara has BS 13, WIP 14, ARM 2, BTS 3, profile-wide MSV L2, BS Attack (Continuous Damage), Immunity (ARM) and Religious Troop. All her options carry AP Marksman Rifle, Nanopulser, Heavy Pistol (+1B) and CC Weapon at zero SWC. Haqqislam and Ramah list 26-point basic and Lieutenant options; Hassassin Bahram additionally lists Strategic Deployment options at 29 points or 27 points with Lieutenant. Taagma provides inexpensive concealed Counterintelligence and optional sniper support, whereas Yara provides a more robust active-turn marksman and command package.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/5",
+            "/filters/extras/22",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/6",
+            "/filters/extras/26",
+            "/filters/extras/28"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/extras/6",
+            "/filters/extras/24",
+            "/filters/extras/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/65",
+            "/skills/83",
+            "/equips/0",
+            "/equips/13",
+            "/weapons/9",
+            "/weapons/32",
+            "/weapons/36",
+            "/weapons/78",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:0a4c2210d556164af83d4aa66acdefc6b82f73241fad1df44c4c72af4f2ad358|search:f1d56da6235cd465c3acbdf9c9b2da5a0501890a6ba1c0c95a8df8dd7268bb92": {
       "status": "accepted",
       "fingerprint": "ba9aa764ea02590124ad2daf26a1b33733795fdaa7919291f40f82b57210edc7",
