@@ -5971,6 +5971,20 @@ Report: `local/research/catalog-comparisons/systematic-237-final.json`.
 1,445/1,699 items reviewed, including 524/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 238 — specialist and support infantry
+
+Reconciled 25 distinct exact Army occurrences across 22 members and nine Units.
+Accepted Agnes versus Shifta, Bipandra versus Tokusetsu, Shifta versus
+Odalisques, Helot Militia versus Diplomatic Delegates (low-cost Irregular
+support), and Bixie versus Jing Qo. Preserved distinct Reinforcement variants
+and resolved the Tokusetsu Armed Turret identity in local weapon filters.
+Completed eight pending Unit reviews and refreshed Jing Qo.
+
+Report: `local/research/catalog-comparisons/systematic-238-final.json`.
+759 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,453/1,699 items reviewed, including 532/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

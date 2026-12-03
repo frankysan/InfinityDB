@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-specialist-command-support",
+      "endpoints": [
+        "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2",
+        "search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62"
+      ]
+    },
+    {
+      "facet": "unit-infantry-medical-support",
+      "endpoints": [
+        "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4",
+        "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f"
+      ]
+    },
+    {
+      "facet": "unit-paramedic-support-options",
+      "endpoints": [
+        "search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62",
+        "search:3780db03d452f2a48f364ae375059f44301599a74e6e9266f19473315d5c0820"
+      ]
+    },
+    {
+      "facet": "unit-low-cost-irregular-support",
+      "endpoints": [
+        "search:2ec6a69f17da8033fa7137c4d1e3c1e8e020b0389b68429dc15ac55f8cb2d5da",
+        "search:39bf808eabd9c98ca195c36c1b4a614a04a452cd3c258f01f86c1566c6e6abcc"
+      ]
+    },
+    {
+      "facet": "unit-mobile-martial-specialists",
+      "endpoints": [
+        "search:36f7dfe64e8cc5afc5e587e56e662e3bb68cc8db527928f95f7c6194e509e713",
+        "search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55"
+      ]
+    },
+    {
       "facet": "unit-tactical-order-infantry",
       "endpoints": [
         "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379",
@@ -7374,6 +7409,46 @@
     }
   },
   "itemReviews": {
+    "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f12296853b847a8a8687a4257d7380ba54f3ca2e3d0c64a659ac41f79d20bec8",
+      "reason": "Reconciled three exact Army and Reinforcement occurrences, RemDriver, Chain of Command and specialist loadouts. Accepted comparison with Shifta."
+    },
+    "search:2ec6a69f17da8033fa7137c4d1e3c1e8e020b0389b68429dc15ac55f8cb2d5da": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f95ce70c9ff1360271a0058b9ddfc4e12cb389b8a33bf4a2376ff6dc08f42d86",
+      "reason": "Reconciled two exact Army occurrences and seven loadouts, Irregular Orders, Neurocinetics, FTO Sensor and separate concealed options. Accepted role-scoped comparison with Tohaa Diplomatic Delegates."
+    },
+    "search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f171b117f5936d8b741813f0b6ce22bfda6a2ca391e1bf525d5ab1d324ba5d1c",
+      "reason": "Reconciled two exact Army occurrences, four specialist loadouts, Strategic Deployment, Chain of Command, Minelayer and Paramedic. Accepted comparisons with Agnes and Odalisques."
+    },
+    "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "872170f03c3aa28e6b4a858b69316eb85dd8135cce8dde032dc9b86a10406336",
+      "reason": "Reconciled three exact Army occurrences, Doctor and MediKit modifiers and separate Tactical Awareness option. Accepted comparison with Tokusetsu."
+    },
+    "search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6102787176c8734b5322593847af5245e502a8abc31416f233123638361ac6b8",
+      "reason": "Reconciled four exact Army occurrences, Doctor and Engineer alternatives, deployable equipment and locally resolved Armed Turret (Combi R.) identity. Accepted comparison with Bipandra."
+    },
+    "search:36f7dfe64e8cc5afc5e587e56e662e3bb68cc8db527928f95f7c6194e509e713": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5638b427294bdaadcdf9a0d6cdba9442584f8b004bd44e036c9105ff740ad8a0",
+      "reason": "Reconciled five exact Army and Reinforcement occurrences, MSV1, movement skills, Dodge modifiers, NCO, Forward Observer and fixed loadout. Accepted comparison with Jing Qo."
+    },
+    "search:3780db03d452f2a48f364ae375059f44301599a74e6e9266f19473315d5c0820": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3e23f9254324c0f7a6bd55ace54769a5f6ad5c046b0a8cbc00026e6498aa9537",
+      "reason": "Reconciled four exact Army and Reinforcement occurrences, standard Paramedic and other loadouts, defensive skills, modifiers and distinct Reinforcement profile. Accepted comparison with Shifta."
+    },
+    "search:39bf808eabd9c98ca195c36c1b4a614a04a452cd3c258f01f86c1566c6e6abcc": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7cf3833718246780d0ce1636fa11803eec64d9285a8ded4069437be233fcfc2a",
+      "reason": "Reconciled exact Tohaa occurrence, both Irregular five-point loadouts, Specialist Operative and Journalist alternatives. Accepted role-scoped comparison with Helot Militia."
+    },
     "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "cd10439ad176d0005c64a1c08ff48cb0aa00da486a37b7d12d1bbe30155d9e61",
@@ -8021,8 +8096,8 @@
     },
     "search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "aa1288a79242b2440e84cb587aebe666c0514eacfc786da67fbfd847ad95e0f8",
-      "reason": "Reconciled White Banner occurrence; mobile melee specialist, Climbing Plus, FT Master (Shaolin), Bangbomb (+4), fixed MULTI Rifle and AP + DA CC Weapon. Accepted comparison with Hatamoto."
+      "fingerprint": "80ab5aa4a20d857fb87f83b91ba3b00385de244da74a8dba35803aef598aaa9c",
+      "reason": "Reconciled White Banner occurrence; mobile melee specialist, Climbing Plus, FT Master (Shaolin), Bangbomb (+4), fixed MULTI Rifle and AP + DA CC Weapon. Accepted comparisons with Hatamoto and Bixie."
     },
     "search:c301718549d68649d0e561ffed3e3e3bc9249a1698038a3fefc156c3d6bc2f1f": {
       "status": "reviewed-with-comparisons",
@@ -14601,6 +14676,542 @@
     }
   },
   "pairReviews": {
+    "search:2b81e26ecab8f108b1cf52dc88800d94b8ad97296e94b7a3ac3fac2920f81bc2|search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62": {
+      "status": "accepted",
+      "fingerprint": "8a2e608588a7198a6dd3b4716017a7b599d21b588db933f45e3a565f8cf74bed",
+      "reason": "Both are Regular S2 specialist infantry with Chain of Command alternatives, but distinct command and deployment support packages.",
+      "description": "Agnes Ferreira has BS 11, WIP 13, ARM 1, BTS 6, Courage, Sixth Sense, Specialist Operative and Terrain (Zero-G). Her 13-point baseline, 16-point RemDriver (+1 BS, +5 CC) and 18-point Chain of Command options carry a Submachine Gun and Nanopulser, with +1B on the Chain of Command Nanopulser. Shifta have BS 12, BTS 3, Dodge (+3), Strategic Deployment, Triangulated Fire, Sensor, Specialist Operative, Stealth and Terrain (Total). Their 17–22-point options include Minelayer, Paramedic and a 21-point Chain of Command with Light Shotgun (+1B), E/Marat, Flash Pulse and Disco Baller. Agnes provides inexpensive command and remote support; Shifta add deployment and battlefield utility. Agnes retains her three alternatives in Code Capital Reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "102-shock-army-of-acontecimento.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/4",
+            "/filters/extras/8",
+            "/filters/extras/16",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "199-code-capital.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/8",
+            "/filters/extras/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/28",
+            "/skills/29",
+            "/skills/31",
+            "/skills/40",
+            "/skills/59",
+            "/skills/61",
+            "/skills/76",
+            "/skills/83",
+            "/skills/87",
+            "/equips/7",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/60",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/159",
+            "/weapons/167"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:35d1ad4df7a7235d994040ec96b4c1ec699949305782fd765992ab1925876df4|search:36c7897a92585cb66c77f0976f5cd75a3ed4764f3472ec09100f3380ce49c84f": {
+      "status": "accepted",
+      "fingerprint": "98d9c5ac22e74f9e459637fc6508292e1d552463de973fb23538dcb06be4917a",
+      "reason": "Both offer Regular S2 Combi Rifle medical specialists with WIP 13 and MediKit; Tokusetsu additionally have Engineer alternatives.",
+      "description": "Bipandra has BS 12, ARM 2, BTS 3, Dodge (+2.5 cm), Immunity (Shock) and Doctor (ReRoll -3). Her 23-point profile has MediKit (+1B) and Nanopulser (+1B); the 25-point Tactical Awareness alternative retains the MediKit modifier but has an unmodified Nanopulser. Tokusetsu Eisei costs 14 points, has BS 11, ARM 1, BTS 0, Courage, Doctor and MediKit. Tokusetsu Kohei offers Engineer, Deactivator, GizmoKit and D-Charges for 14 points, with 15-point Deployable Cover and 17-point Armed Turret (Combi R.) alternatives. Bipandra offers enhanced medical equipment, resilience and a Tactical Order option; Tokusetsu provide cheaper medical or engineering support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/54",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/40",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/49",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/weapons/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/14",
+            "/skills/18",
+            "/skills/20",
+            "/skills/40",
+            "/skills/58",
+            "/skills/67",
+            "/equips/7",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/125",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:34f29daf863b95d37453ce2ad6c9b97527980e1584e97282f3736195d05acd62|search:3780db03d452f2a48f364ae375059f44301599a74e6e9266f19473315d5c0820": {
+      "status": "accepted",
+      "fingerprint": "8c5d57ab1ad48b3ec92caff7b1a30f007da94211c02e2c3d5667e1d9c28a5dbc",
+      "reason": "Both have Regular 21-point Paramedic options in their standard Army profiles, with distinct support and defensive capabilities.",
+      "description": "Shifta have BS 12, WIP 13, ARM 1, BTS 3, MOV 10-10 cm, Strategic Deployment, Triangulated Fire, Sensor, Specialist Operative, Dodge (+3), Stealth and Terrain (Total). Their 21-point Paramedic carries Thunderbolt (+1B) and MediKit; other options provide Chain of Command or Minelayer. Standard Odalisques have BS 12, WIP 14, ARM 2, BTS 3, MOV 15-5 cm, Sixth Sense, Courage, Immunity (Shock), No Wound Incapacitation, Combat Instinct, Discover (+6), Natural Born Warrior, MediKit (PH=15) and Stealth. Their 21-point Paramedic has Submachine Gun, Pulzar (+1B), Flash Pulse (+1B) and MediKit; other standard options include ranged attack and Marksmanship packages. The Melek Reaction Group Reinforcement profiles differ in movement, CC, skills and weapons and lack the Paramedic option. Shifta emphasize deployment and utility; Odalisques emphasize resilience and mobile close-range support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/42",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/40",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/30",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/13",
+            "/skills/14",
+            "/skills/22",
+            "/skills/23",
+            "/skills/28",
+            "/skills/29",
+            "/skills/31",
+            "/skills/40",
+            "/skills/42",
+            "/skills/53",
+            "/skills/56",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/63",
+            "/skills/76",
+            "/skills/83",
+            "/skills/92",
+            "/skills/103",
+            "/equips/7",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/42",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/60",
+            "/weapons/61",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/144",
+            "/weapons/154",
+            "/weapons/159",
+            "/weapons/167",
+            "/weapons/174"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:2ec6a69f17da8033fa7137c4d1e3c1e8e020b0389b68429dc15ac55f8cb2d5da|search:39bf808eabd9c98ca195c36c1b4a614a04a452cd3c258f01f86c1566c6e6abcc": {
+      "status": "accepted",
+      "fingerprint": "0163458e8beb017473148dc951bc3589f3233dd21b4376446bdc817268c976a9",
+      "reason": "Both provide inexpensive Irregular S2 support troops with ARM/BTS 0 and one VITA; their roles are distinct rather than equivalent.",
+      "description": "Tohaa Diplomatic Delegates cost 5 points, with BS 10, WIP 13, CC Attack (-3), Nanopulser, Flash Pulse and PT: Eraser; their options provide Specialist Operative or Journalist (+3). Helot Militia have BS 11, WIP 12, Immunity (Shock), Neurocinetics, Terrain (Aquatic) and Stealth. Their 10–13-point FTO options add Sensor, while 12–17-point non-FTO options add Camouflage (1 Use) and Surprise Attack (-3). Helots provide Shock Marksman Rifle, Red Fury, Submachine Gun/Light Rocket Launcher or MULTI Sniper Rifle packages. Delegates provide inexpensive specialist or disruption support; Helots are more expensive ranged defensive troops. Their shared low-cost Irregular role does not imply interchangeable weapons or deployment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/extras/0",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/16",
+            "/filters/extras/22",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/0",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/9",
+            "/skills/23",
+            "/skills/29",
+            "/skills/45",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/62",
+            "/skills/74",
+            "/skills/102",
+            "/weapons/36",
+            "/weapons/71",
+            "/weapons/95",
+            "/weapons/96",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/125",
+            "/weapons/130",
+            "/weapons/140",
+            "/weapons/143",
+            "/weapons/148",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
+    "search:36f7dfe64e8cc5afc5e587e56e662e3bb68cc8db527928f95f7c6194e509e713|search:7f8ffaad11782d7a7dae2edb78cbc19b6f5fa329f0ef8b1c02d13b89ccb24e55": {
+      "status": "accepted",
+      "fingerprint": "ddfac45338f26f9f7f657bc6865ab4c43d4db34c853ae5a3d9a76fac7923678a",
+      "reason": "Both are mobile BS 13 martial characters with MOV 15-5 cm, ARM 3, Martial Arts L3, Stealth, Climbing Plus and MULTI Rifles.",
+      "description": "Bixie costs 41 points and has two VITA, BTS 6, CC 22, WIP 13, MSV1, Courage, Dodge (+6 and +5 cm), Forward Observer, Super-Jump and NCO. Her fixed loadout includes MULTI Rifle, Zapper, Flash Pulse and E/M CC Weapon (PS=6); the Daebak Reinforcement entry preserves the same package. Jing Qo costs 32 points, has one VITA, BTS 3, CC 23, WIP 14, Bangbomb (+4), Berserk, Dodge (+5 cm), FT Master (Shaolin), Immunity (Shock), Mimetism (-3), Specialist Operative, No Wound Incapacitation and Religious Troop. Her fixed loadout has MULTI Rifle (PS=6), Boarding Pistol and AP + DA CC Weapon (PS=6). Bixie offers visor-equipped movement, NCO and greater VITA; Jing Qo offers a cheaper melee and specialist package.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/15",
+            "/filters/extras/16",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/42",
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/2",
+            "/skills/5",
+            "/skills/8",
+            "/skills/14",
+            "/skills/24",
+            "/skills/37",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/42",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/66",
+            "/skills/91",
+            "/equips/12",
+            "/equips/36",
+            "/weapons/2",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/57",
+            "/weapons/71",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/184"
+          ],
+          "section": "Shared skill, equipment and weapon identities and modes"
+        }
+      ]
+    },
     "search:2a021468a621129d19e89c00fa7e448abbfadc454cfeea36614732cd169b6379|search:2a89253bc43a91765b7c751be35925a8be3da525354516458894a7b4ac003fdc": {
       "status": "accepted",
       "fingerprint": "17895c72d9a72b5450bb544b76112503bd0450c45f2d7c0f4b0dacbe52e3ce21",
