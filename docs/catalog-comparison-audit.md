@@ -5619,6 +5619,22 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue comparable pending Team-Ops cohorts.
 
+### Systematic checkpoint 214 — remaining Team-Ops
+
+Reconciled thirty-two exact Army occurrences across twelve Units. Accepted
+Indigo versus Confessor, Combined Army versus Morat, Shasvastii versus Next Wave,
+JSA versus Yu Jing, Tohaa versus Haqqislam, and NA2 versus O-12 Team-Ops.
+Preserved separate light, heavy and support profiles, Hatail's active/inactive
+Symbiont Armour profiles, Confessor's missing heavy Hacker melee PS modifier,
+and empty Order lists for Morat Asklad Forward Observer and O-12 light Hacker.
+
+Report: `local/research/catalog-comparisons/systematic-214-final.json`.
+693 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,346/1,699 items reviewed, including 425/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
