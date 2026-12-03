@@ -6320,6 +6320,20 @@ Report: `local/research/catalog-comparisons/systematic-264-final.json`.
 1,562/1,699 items reviewed, including 641/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 265 — character specialists and combat platforms
+
+Reconciled 18 exact Army and Reinforcement occurrences for Aelis Keesan
+versus Xi Zhuang, Adil (Crane Rank Armor) versus Crane Agents, Zeybek
+versus Skyhounds, and Johnny Kao versus Pilot-X. Preserved distinct
+specialist roles, aerial and operator groups, Pilot-X Army-dependent
+WIP, points and SWC, and source-local Plasma Carbine identities.
+Refreshed the Crane Agents and Skyhounds reviews.
+
+Report: `local/research/catalog-comparisons/systematic-265-final.json`.
+839 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,568/1,699 items reviewed, including 647/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

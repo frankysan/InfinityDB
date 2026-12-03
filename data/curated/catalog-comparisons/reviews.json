@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-character-support-specialists",
+      "endpoints": [
+        "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765",
+        "search:a33278ed09f0f57c15b184a98442eb2897685d60dbb256c266cf1eda2c504d7d"
+      ]
+    },
+    {
+      "facet": "unit-crane-rank-character",
+      "endpoints": [
+        "search:a251506ffaf2c64a32d9d7fe1584f7f4fc3ffe3e116c9c37ce8736676dca31a7",
+        "search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334"
+      ]
+    },
+    {
+      "facet": "unit-aerial-combat-platform",
+      "endpoints": [
+        "search:a439ee0b759a69f7a0dec7c96c7b9ccb3e890679da88e5703438c789ab71113f",
+        "search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2"
+      ]
+    },
+    {
+      "facet": "unit-optimate-technical-specialists",
+      "endpoints": [
+        "search:a1deebc7d8364b30cd93c641e2d66118981f2e3610db9db6d50fc24616889688",
+        "search:a52c4370cd1f3785c075802a0b028d09130cf624704c021d84d50a25e5fb14be"
+      ]
+    },
+    {
       "facet": "unit-irregular-airborne-infantry",
       "endpoints": [
         "search:8fe4a70d0d285f5ac4e99331ce203ddbe60e1119d3b55ccfcce78f534890bc7e",
@@ -7941,6 +7969,36 @@
     }
   },
   "itemReviews": {
+    "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2d78857946d4213ef98869251fd08f0f0b6fd41e140c2fc7a30bec34b58746e1",
+      "reason": "Reconciled Tohaa and Deras Kaar occurrences, both loadouts, Killer Hacking Device, Sensor and Regeneration. Accepted comparison with Xi Zhuang."
+    },
+    "search:a33278ed09f0f57c15b184a98442eb2897685d60dbb256c266cf1eda2c504d7d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "80ca9d2413719f740cb91bf2400c8f4c3d81888656465cdb3e41dcc0d0961db1",
+      "reason": "Reconciled Imperial Service occurrence, both packages, Forward Observer, Number 2 and deployable equipment and weapon modifiers. Accepted comparison with Aelis Keesan."
+    },
+    "search:a251506ffaf2c64a32d9d7fe1584f7f4fc3ffe3e116c9c37ce8736676dca31a7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a1680763cb03929042d58d5c83938acbba68c914d119826ecc61dbd768521ace",
+      "reason": "Reconciled two Army occurrences and two packages, Crane Rank armor, named specialist and command abilities and Lieutenant option. Accepted comparison with generic Crane Agents."
+    },
+    "search:a439ee0b759a69f7a0dec7c96c7b9ccb3e890679da88e5703438c789ab71113f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ca3449faaff9f6c9d7552e37351b0359ebd7d423b9ef1f3a6bd345d3563f3dab",
+      "reason": "Reconciled two Army occurrences, both aerial and operator packages, Escape System, Albedo, Tech-recovery, weapon and SWC differences. Accepted comparison with Skyhounds."
+    },
+    "search:a1deebc7d8364b30cd93c641e2d66118981f2e3610db9db6d50fc24616889688": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "45166a6c4b6feb57400665bdb3a7fbfc7a2271446a9a366832c87735df7aa6bd",
+      "reason": "Reconciled five Army occurrences and three weapon packages, Engineer and Deactivator rerolls, GizmoKit and deployable modifiers; resolved Plasma Carbine via local weapon filters. Accepted comparison with Pilot-X."
+    },
+    "search:a52c4370cd1f3785c075802a0b028d09130cf624704c021d84d50a25e5fb14be": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9e6bdd31a15cddcfd15bf9803d6babad22eca180039b1feebbdc5ef9ebf3591c",
+      "reason": "Reconciled four Army occurrences, two Pilot-X WIP/cost/SWC variants and Racerbot group, RemDriver, hacking upgrade and remote equipment. Accepted comparison with Johnny Kao."
+    },
     "search:8fe4a70d0d285f5ac4e99331ce203ddbe60e1119d3b55ccfcce78f534890bc7e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d51406a8da9cf22553fc8da6458cc82af155bb2fe0723c2a4a8d8cf886455fb6",
@@ -8583,8 +8641,8 @@
     },
     "search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "424cdcdcfe72dfc77e1ea5e0da444ce28b3ee4a88b01b4b95560978a700510f8",
-      "reason": "Reconciled exact Next Wave occurrence, both loadouts, Aerial, Remote Presence, Discover and Gizmokit modifiers. Resolved Plasma Carbine identity through the local weapon filter. Accepted comparison with Firebat."
+      "fingerprint": "b36e44a5d641db0bfcd936d50603aaa6fc80b62f41bd241a10980a9738baadbe",
+      "reason": "Reconciled exact Next Wave occurrence, both loadouts, Aerial, Remote Presence, Discover and Gizmokit modifiers. Resolved Plasma Carbine identity through the local weapon filter. Accepted comparisons with Firebat and Zeybek."
     },
     "search:28b06f1776696e21576307abb085bebbb231c5893abbddd689c261b97f7d215e": {
       "status": "reviewed-with-comparisons",
@@ -10188,8 +10246,8 @@
     },
     "search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b0d259450fdc69006ce6ca3679e0a30a038843cb86d3f5358e50badff13dc2d6",
-      "reason": "Reconciled Imperial Service occurrence and seven packages, Martial Arts L3, Dodge, Combat Instinct, Sensor, X Visor, hacking, command and local SWC distinctions. Accepted comparison with Asawira."
+      "fingerprint": "7d93a358069c3d3d23d0c8225e7d5ea3b0570330293043ccd1a370d75d3161ad",
+      "reason": "Reconciled Imperial Service occurrence and seven packages, Martial Arts L3, Dodge, Combat Instinct, Sensor, X Visor, hacking, command and local SWC distinctions. Accepted comparisons with Asawira and Adil (Crane Rank Armor)."
     },
     "search:9f16af8b1c74244fbf3d70264cd7646db315244073d9ff7c33230546cf9202e0": {
       "status": "reviewed-with-comparisons",
@@ -15753,6 +15811,547 @@
     }
   },
   "pairReviews": {
+    "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765|search:a33278ed09f0f57c15b184a98442eb2897685d60dbb256c266cf1eda2c504d7d": {
+      "status": "accepted",
+      "fingerprint": "e512efbb79c030b0fe53c0a429c27e369efd3fd485cb92e026a0ecd735ade6cc",
+      "reason": "Both are named Regular infantry specialists with BS 12, WIP 14, ARM 2, BTS 3, Immunity (Shock), Flash Pulse and utility-oriented loadouts.",
+      "description": "Aelis Keesan costs 25 points at zero SWC, with PH 12, Regeneration, Sensor, Triangulated Fire and Killer Hacking Device. Her AP Rifle/E/M Carbine or K1 Combi Rifle options share Nanopulser, Flash Pulse and D-Charges; the Tohaa and Deras Kaar Reinforcement entries retain these capabilities. Xi Zhuang costs 21 points at zero SWC, with PH 10, Dodge (+2.5), Number 2, Forward Observer and Discover (ReRoll). He has an SMG with BS Attack (+1B) or Combi Rifle with Light Flamethrower (+1B) and Minelayer, both with Madtraps, Disco Baller, Flash Pulse and PARA CC Weapon (-6). Aelis specializes in hacking and Sensor-based support; Xi emphasizes objective interaction, deployable control and Fireteam continuity.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/35",
+            "/filters/skills/36",
+            "/filters/skills/39",
+            "/filters/skills/43",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/47",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/equip/15",
+            "/filters/skills/22",
+            "/filters/skills/24",
+            "/filters/skills/39",
+            "/filters/skills/52",
+            "/filters/skills/72",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/equip/5",
+            "/filters/skills/7",
+            "/filters/skills/9",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/26",
+            "/filters/extras/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/12",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/78",
+            "/weapons/87",
+            "/weapons/93",
+            "/weapons/98",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:a251506ffaf2c64a32d9d7fe1584f7f4fc3ffe3e116c9c37ce8736676dca31a7|search:ce983a1f2672c7fa284a1a5d55007f278de5cf3c542155d97d792b92894b4334": {
+      "status": "accepted",
+      "fingerprint": "ae2a5dbc4c4af74f669b367ddabaae5882e50f31453add6ce0f6d93c0bbe1758",
+      "reason": "Both are Crane Rank heavy infantry with MOV 15-5 cm, BS 13, PH 13, ARM 4, BTS 6, two VITA, Martial Arts L3, Courage, Stealth, X Visor and Lieutenant options.",
+      "description": "Adil's Crane Rank armor profile costs 49 points and 1.5 SWC, with CC 23, WIP 13, Dodge (+5), Warhorse, Number 2, Specialist Operative, Sensor, Deactivator and BS Attack (Continuous Damage). His AP Spitfire, Nanopulser, Disco Baller, Heavy Pistol, Monofilament CC Weapon and PARA CC Weapon (-6) are shared by both ordinary and Lieutenant options. Generic Crane Agents have CC 24, WIP 14, Dodge (+7.5), Combat Instinct, and 41–49-point AP HMG, AP Spitfire or MULTI Rifle choices with Pulzar (+1B), MULTI Pistol and DA CC Weapon (PS=5). Their MULTI Rifle options include Sensor/Triangulated Fire or Hacker, and the Sensor Lieutenant lists +1.5 SWC. Adil offers built-in specialist and command-continuity abilities; generic Cranes provide broader weapon and Lieutenant choices. Adil has AVA 1 in Imperial Service and White Banner, versus generic Crane AVA 3 in Imperial Service.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/20",
+            "/units/6",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/23",
+            "/filters/skills/2",
+            "/filters/skills/14",
+            "/filters/skills/25",
+            "/filters/skills/31",
+            "/filters/skills/34",
+            "/filters/skills/35",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/52",
+            "/filters/skills/64",
+            "/filters/skills/68",
+            "/filters/skills/75",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/27",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/equip/4",
+            "/filters/equip/22",
+            "/filters/skills/2",
+            "/filters/skills/14",
+            "/filters/skills/25",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/66",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/7",
+            "/weapons/14",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/78",
+            "/weapons/105",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/128",
+            "/weapons/142"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:a439ee0b759a69f7a0dec7c96c7b9ccb3e890679da88e5703438c789ab71113f|search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2": {
+      "status": "accepted",
+      "fingerprint": "7aead82b019cf768c6c500c72bc01064108b2cec3483634ce1def4942f44586c",
+      "reason": "Both are S7 Regular Aerial platforms with MOV 20-5 cm, BTS 6, Courage, Dodge (-3), No Cover, Super-Jump (Jet Propulsion), Terrain (Total) and Tech-recovery.",
+      "description": "Zeybek has BS 13, ARM 5, three STR, Albedo (-6), BS Attack (-3) and Transmutation (Escape System -2). Its 34-point Spitfire or 35-point Spitfire/Smoke Grenade Launcher options cost 1.5 or 2 SWC; the corresponding Operator groups retain the listed point values and dash SWC, with S2, ARM 3, BTS 3, Albedo (-3), Specialist Operative, Stealth, D-Charges and Boarding Pistol. Skyhounds have BS 14, ARM 4, two STR, Remote Presence, Discover (+6), Gizmokit (PH=14) and Mimetism (-6). Their zero-SWC options are a 36-point Plasma Carbine/AP Thunderbolt (+1B) or a 35-point MULTI Rifle (+1B)/Flammenspeer with X Visor, both with Mine Dispenser (Shock). Zeybek emphasizes heavier armor and an escape-system operator; Skyhounds emphasize remote resilience, concealment and zero-SWC ranged alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/equip/1",
+            "/filters/skills/14",
+            "/filters/skills/21",
+            "/filters/skills/29",
+            "/filters/skills/32",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/45",
+            "/filters/skills/56",
+            "/filters/skills/67",
+            "/filters/skills/68",
+            "/filters/skills/75",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/34",
+            "/filters/extras/36",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/equip/1",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/53",
+            "/filters/skills/64",
+            "/filters/skills/65",
+            "/filters/skills/71",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/33",
+            "/filters/extras/36",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/weapons/75",
+            "/filters/equip/24",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/37",
+            "/filters/skills/49",
+            "/filters/skills/59",
+            "/filters/skills/67",
+            "/filters/skills/68",
+            "/filters/skills/74",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/14",
+            "/filters/extras/32",
+            "/filters/extras/38",
+            "/filters/extras/49",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/16",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/101",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/151",
+            "/weapons/154"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
+    "search:a1deebc7d8364b30cd93c641e2d66118981f2e3610db9db6d50fc24616889688|search:a52c4370cd1f3785c075802a0b028d09130cf624704c021d84d50a25e5fb14be": {
+      "status": "accepted",
+      "fingerprint": "463bf54f99fa5d95a848cf96ea52145e748fef79bf96b90a553ac12522911ea6",
+      "reason": "Both are Optimate technical specialists with BTS 6, Regular Orders and WIP 14 in their ALEPH/Operations appearances, but address different technical support roles.",
+      "description": "Johnny Kao is a two-VITA ARM 3 Engineer (ReRoll) with MOV 15-5 cm, BS 13, Mimetism (-3), Deactivator (ReRoll), GizmoKit (+1B) and X Visor. His 36–42-point zero-SWC options combine Plasma Carbine or MULTI Rifle, Zapper, D-Charges, MULTI Pistol and Monofilament Mine, Drop Bears (ARM=0) or Armed Turret (Plasma Carabine as spelled in the source). Pilot-X is a one-VITA ARM 1 Hacker with Immunity (Shock), Hacking Device (UPGRADE: Zero Pain) and RemDriver modifiers BS=13, PH=13, BTS=6. Pilot-X costs 21 points/1 SWC at WIP 13 in PanOceania and Winter Force, or 23 points/0.5 SWC at WIP 14 in ALEPH and Operations. The separate 8-point Regular Racerbot options have MOV 20-10 cm, Remote Presence, No Cover, 360º Visor, Bangbomb (+4), ECM: Hacker (-3), Deployable Repeater, Light Riotstopper, Mine Dispenser (PARA), Stun Pistol and PARA CC Weapon (-6). Johnny provides repair and deployable weapon support; Pilot-X provides hacking and remote enhancement, with a separate mobile remote group.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/equip/0",
+            "/filters/equip/3",
+            "/filters/equip/7",
+            "/filters/equip/9",
+            "/filters/equip/13",
+            "/filters/skills/14",
+            "/filters/skills/32",
+            "/filters/skills/41",
+            "/filters/skills/50",
+            "/filters/skills/60",
+            "/filters/skills/68",
+            "/filters/skills/80",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/13",
+            "/filters/extras/14",
+            "/filters/extras/24",
+            "/filters/extras/25",
+            "/filters/extras/41",
+            "/filters/extras/44",
+            "/filters/extras/57",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/equip/0",
+            "/filters/equip/3",
+            "/filters/equip/5",
+            "/filters/equip/7",
+            "/filters/equip/10",
+            "/filters/skills/14",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/46",
+            "/filters/skills/56",
+            "/filters/skills/63",
+            "/filters/skills/71",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/12",
+            "/filters/extras/13",
+            "/filters/extras/24",
+            "/filters/extras/25",
+            "/filters/extras/34",
+            "/filters/extras/37",
+            "/filters/extras/47",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/weapons/75",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/23",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/25",
+            "/filters/extras/46",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/weapons/74",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/22",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/25",
+            "/filters/extras/40",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/weapons/75",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/22",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/24",
+            "/filters/extras/38",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/weapons/79",
+            "/units/53",
+            "/filters/equip/0",
+            "/filters/equip/3",
+            "/filters/equip/5",
+            "/filters/equip/7",
+            "/filters/equip/9",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/25",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/48",
+            "/filters/skills/59",
+            "/filters/skills/67",
+            "/filters/skills/77",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/24",
+            "/filters/extras/25",
+            "/filters/extras/26",
+            "/filters/extras/41",
+            "/filters/extras/45",
+            "/filters/extras/48",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/extras/72"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/weapons/78",
+            "/units/34",
+            "/filters/equip/0",
+            "/filters/equip/3",
+            "/filters/equip/5",
+            "/filters/equip/7",
+            "/filters/equip/9",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/25",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/49",
+            "/filters/skills/61",
+            "/filters/skills/69",
+            "/filters/skills/80",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/11",
+            "/filters/extras/12",
+            "/filters/extras/24",
+            "/filters/extras/25",
+            "/filters/extras/26",
+            "/filters/extras/42",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/extras/57",
+            "/filters/extras/61",
+            "/filters/extras/75"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/54",
+            "/weapons/55",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/94",
+            "/weapons/101",
+            "/weapons/106",
+            "/weapons/113",
+            "/weapons/114",
+            "/weapons/115",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/128",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/158",
+            "/weapons/184"
+          ],
+          "section": "Shared weapon identities"
+        }
+      ]
+    },
     "search:8fe4a70d0d285f5ac4e99331ce203ddbe60e1119d3b55ccfcce78f534890bc7e|search:f7f3812f2647a1647eab870b746d7c925ece03ea689c83d600a8b68ce1a38366": {
       "status": "accepted",
       "fingerprint": "83bf3f90398b8dd1030430fec6fe412cc95a94cfc2ef690e6e9b340054ca9e1d",
