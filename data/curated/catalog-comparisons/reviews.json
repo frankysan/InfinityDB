@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-technical-support-engineers",
+      "endpoints": [
+        "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d",
+        "search:d4a51e53c8aaa9414d90a58839051eec081432822162b747b61899b5dfe71877"
+      ]
+    },
+    {
+      "facet": "unit-airborne-medical-rescue-support",
+      "endpoints": [
+        "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8",
+        "search:b73d0a73addcc374749101cf5c51d81e2fccadc4fda1c533101696549398c96c"
+      ]
+    },
+    {
+      "facet": "unit-hassassin-precision-fire-support",
+      "endpoints": [
+        "search:5021f6176a766942e4f6802eee7d07c6a43d7bfd1ea3d14b611ef043b505762d",
+        "search:535bfd21291991c2e95f84fc5404441388ea66223b9ae75d2f8fd010ccc36724"
+      ]
+    },
+    {
+      "facet": "unit-multirole-medium-infantry-support",
+      "endpoints": [
+        "search:f0ad14b9e4a808a0d6db59f6b235ab8f5f0b6091186cc0c36ae86c5011056af1",
+        "search:f381a9ffbd38d2b74fdd3ddf4b76af5fa48ebfc8effc5d3cb085261cc4dde389"
+      ]
+    },
+    {
       "facet": "unit-haqqislam-line-command-infantry",
       "endpoints": [
         "search:6c6f3171a743b45dfc79188d5412c4386276b34a8959f3f23bf4dc0ae15667e3",
@@ -6548,6 +6576,46 @@
     }
   },
   "itemReviews": {
+    "search:5021f6176a766942e4f6802eee7d07c6a43d7bfd1ea3d14b611ef043b505762d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8e713bfe566c5b0825a045dd95570160c81d6bdd82d228044ce0e4786a1fc86d",
+      "reason": "Reconciled one Army occurrence; BS 13, MSV L1, Warhorse, Combat Instinct, precision fire and Engineer/Hacker options. Accepted comparison with Lasiqs."
+    },
+    "search:535bfd21291991c2e95f84fc5404441388ea66223b9ae75d2f8fd010ccc36724": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8ac8013cdb15eece78ff08ea566df568a837a4081ad8c04e791c9c0dc1602df1",
+      "reason": "Reconciled two Army occurrences; Marksmanship, Mimetism, Shock immunity, Climbing Plus, X Visor and Viral weapon options. Accepted comparison with Govads."
+    },
+    "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "658c750a0eda02fdc1d28a5aa10e1ec2aa7aa1139abbec8009cfa71783675e3d",
+      "reason": "Reconciled two Army and Reinforcement occurrences; Doctor (+3), MediKit (+1B), Regeneration, standard Parachutist and Shock immunity, Reinforcement differences and included Nasmat A2 Servant. Accepted comparison with Tomcats."
+    },
+    "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f6ff7b6819ed33ea2c3897a0bd93b087234ebc394f97f90e33fe3d44b795e9ce",
+      "reason": "Reconciled five Army occurrences; WIP 15, GizmoKit (+1B), Deactivator, Deployable Cover and Armed Turret with D-Charges. Accepted comparison with Mech-Engineers."
+    },
+    "search:b73d0a73addcc374749101cf5c51d81e2fccadc4fda1c533101696549398c96c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "560f43ffcded8fcb3acae4d32acfbf15f769737a19ab19f62d64803db13b4c72",
+      "reason": "Reconciled one Army occurrence; airborne Doctor, Engineer and Paramedic choices, Climbing Plus, Deactivator and included Zondcat Servant. Accepted comparison with Hakims."
+    },
+    "search:d4a51e53c8aaa9414d90a58839051eec081432822162b747b61899b5dfe71877": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d4fad6a6161eae86bb4d009afa58fd96e02cfd7aef00bffaba4f5b72b0e2b2eb",
+      "reason": "Reconciled four Army occurrences; WIP 13, standard GizmoKit, comparable lower-cost cover and turret packages, and turret option without D-Charges. Accepted comparison with Clockmakers."
+    },
+    "search:f0ad14b9e4a808a0d6db59f6b235ab8f5f0b6091186cc0c36ae86c5011056af1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1ad47a37faa5adf81ed242f7fbc9ad7dbb912b1434cf1dd4fea7c53d040b6866",
+      "reason": "Reconciled one Army occurrence; Number 2, BTS 6, MSV L1, Shock immunity, upgraded hacking, engineering and extra Lieutenant Order. Accepted comparison with Muyibs."
+    },
+    "search:f381a9ffbd38d2b74fdd3ddf4b76af5fa48ebfc8effc5d3cb085261cc4dde389": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aa1e058e916d5650a3e8707d01897be690c1cda66d0c6ddd9ac9f0a191b00906",
+      "reason": "Reconciled two Army occurrences; Number 2, Dogged, BTS immunity, Tactical Awareness, smoke, medical and observer packages. Accepted comparison with Wildcats."
+    },
     "search:0914b9df50463523b270eee34b4532bf9d1f71d25f37f76789c2e859ef08b283": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "90d0b42fca9510567b0e03e7b854f568de890f28033b9ae60956ce360a77415b",
@@ -12710,6 +12778,388 @@
     }
   },
   "pairReviews": {
+    "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d|search:d4a51e53c8aaa9414d90a58839051eec081432822162b747b61899b5dfe71877": {
+      "status": "accepted",
+      "fingerprint": "518824ddd9194202f693f4bd01e457de3e331b80d21eda962fa8ef06469ad717",
+      "reason": "Reconciled nine Army occurrences. Shared technical support equipment and three comparable packages; contrast WIP, BTS, GizmoKit modifier and turret package D-Charges.",
+      "description": "Clockmakers and Mech-Engineers are Regular light infantry Engineers with BS 11, PH 10, ARM 1, one VITA, S2, MOV 10-10 cm, Deactivator and GizmoKit. Clockmakers have WIP 15, BTS 3, CC 14 and GizmoKit (+1B); Mech-Engineers have WIP 13, BTS 0 and CC 15. Both offer Combi Rifle/D-Charges (18 versus 14 points), a Deployable Cover option for one additional point, and an Armed Turret (Combi Rifle) option (21 versus 17 points), all at 0 SWC with Pistol and CC Weapon. The Clockmaker turret package retains D-Charges; the Mech-Engineer turret package does not. Clockmakers have AVA 2 in Bakunin and Tunguska and 1 in Nomads, Corregidor and Starco; Mech-Engineers have AVA 2 in Invincible Army and White Banner and 1 in Yu Jing and White Company.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/6",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/5",
+            "/filters/weapons/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/extras/5",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/6",
+            "/filters/weapons/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/4",
+            "/filters/weapons/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/weapons/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/weapons/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/equips/27",
+            "/equips/28",
+            "/equips/35",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/130"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8|search:b73d0a73addcc374749101cf5c51d81e2fccadc4fda1c533101696549398c96c": {
+      "status": "accepted",
+      "fingerprint": "ddddb0ecb30b86f7a32066071511cfc32e3062d8756e8f906770f89470fb2ee1",
+      "reason": "Reconciled three Army and Reinforcement occurrences. Shared Parachutist medical rescue capability in standard profiles, explicit attached Servant groups; distinguish dedicated medical resilience versus flexible technical support and Reinforcement omissions.",
+      "description": "Standard Hakims and Tomcats share BS 12, CC 14, PH 11, one VITA, S2, MOV 10-10 cm, Regular Orders and Parachutist. Hakims are medium infantry with WIP 15, ARM 2, BTS 3, Doctor (+3), MediKit (+1B), Regeneration, Immunity (Shock) and Terrain (Total). Ramah Hakims offer Boarding Shotgun (+1B) (25 points/0 SWC), Submachine Gun/E/Mitter (24/0), or packages including a Nasmat A2 Servant with Boarding Shotgun (+1B) (29/0) or Submachine Gun (25/0); all have Boarding Pistol and CC Weapon. Melek Reinforcement Hakims omit Parachutist and Shock immunity; FTO packages cost 20/0 with Boarding Shotgun (+1B) or 19/0 with Submachine Gun/E/M Carbine, and Servant packages cost 24/0 or 20/0. Tomcats are light infantry with WIP 13, ARM 1, BTS 0, Climbing Plus, Terrain (Zero-G) and Deactivator. Their Combi Rifle/Light Flamethrower Deployable Repeater package costs 19/0.5; Engineer packages with GizmoKit and D-Charges cost 22/0 (Combi Rifle/Light Flamethrower), 25/0 (MULTI Rifle/Light Shotgun), or 26/0 (Combi Rifle/Light Flamethrower with Zondcat); Doctor with MediKit costs 22/0 or 26/0 with Zondcat, and Submachine Gun/Panzerfaust/D-Charges Paramedic costs 17/0. Both attached Servant profiles are S1 STR 1 with Mimetism (-3), Courage and PARA CC Weapon (-3), no listed Orders and disabled standalone options. Standard Nasmats A2 and Zondcats have Parachutist; Zondcats have Climbing Plus, while Nasmats have Terrain (Total). Melek Nasmats omit Parachutist. Hakims have AVA 2 in Ramah and Melek; Tomcats AVA 4 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/0",
+            "/filters/extras/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/51",
+            "/filters/extras/47",
+            "/filters/extras/0",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/63",
+            "/filters/extras/0",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/10",
+            "/skills/18",
+            "/skills/20",
+            "/skills/23",
+            "/skills/27",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/77",
+            "/equips/7",
+            "/equips/10",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/56",
+            "/weapons/62",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/128",
+            "/weapons/130",
+            "/weapons/159"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:5021f6176a766942e4f6802eee7d07c6a43d7bfd1ea3d14b611ef043b505762d|search:535bfd21291991c2e95f84fc5404441388ea66223b9ae75d2f8fd010ccc36724": {
+      "status": "accepted",
+      "fingerprint": "c0f611b1aea7e48e1ca074c7f1cad12ac7b2a2dd5a46a9fc79a700584406baab",
+      "reason": "Reconciled three Army occurrences. Shared WIP 14 ARM 2 Regular Hassassin fire support, contrasting Marksmanship/X Visor and Viral armaments with MSV L1 and broader specialist packages.",
+      "description": "Lasiqs and Govads share CC 15, WIP 14, ARM 2, one VITA, S2, MOV 10-10 cm, Religious Troop and Regular Orders. Lasiqs are light infantry with BS 12, PH 10, BTS 0, Marksmanship, Mimetism (-3), Immunity (Shock), Climbing Plus and X Visor. They offer Viral Sniper Rifle (25 points/1 SWC), Viral Marksman Rifle with BS Attack (AP) (25/0.5), or Viral Rifle/Light Shotgun Forward Observer with Flash Pulse (22/0), all with Pistol and CC Weapon. Govads are medium infantry with BS 13, PH 11, BTS 3, Warhorse, Combat Instinct and MSV L1. They offer HMG (28/1.5), AP Sniper Rifle with BS Attack (Shock) (26/0.5), Missile Launcher with Breaker Pistol (+1B) (26/1.5), Boarding Shotgun/E/Mitter Hacker (25/0.5) or Killer Hacker (23/0), or AP Rifle/Light Shotgun/AP Mine/D-Charges Engineer with GizmoKit (25/0). All have Breaker Pistol and CC Weapon. Lasiqs have AVA 1 in Haqqislam and 3 in Hassassin Bahram; Govads have AVA 5 in Hassassin Bahram only.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/extras/45",
+            "/filters/extras/5",
+            "/units/24",
+            "/filters/extras/20",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/53",
+            "/filters/extras/24",
+            "/filters/extras/53",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/18",
+            "/skills/24",
+            "/skills/38",
+            "/skills/39",
+            "/skills/56",
+            "/skills/58",
+            "/skills/63",
+            "/skills/92",
+            "/skills/97",
+            "/skills/113",
+            "/equips/3",
+            "/equips/12",
+            "/equips/15",
+            "/equips/17",
+            "/equips/27",
+            "/weapons/10",
+            "/weapons/12",
+            "/weapons/13",
+            "/weapons/31",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/77",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/130",
+            "/weapons/174",
+            "/weapons/177",
+            "/weapons/178"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:f0ad14b9e4a808a0d6db59f6b235ab8f5f0b6091186cc0c36ae86c5011056af1|search:f381a9ffbd38d2b74fdd3ddf4b76af5fa48ebfc8effc5d3cb085261cc4dde389": {
+      "status": "accepted",
+      "fingerprint": "d628b03d3a5eeeec43733567ba278a055b01c17d2ca8b43055b7f27baabe0bc1",
+      "reason": "Reconciled three Army occurrences. Shared BS 13 Regular medium infantry with Number 2 and multirole support; contrast Dogged and Tactical Awareness with MSV L1, high BTS and engineering/hacking.",
+      "description": "Muyibs and Wildcats share BS 13, PH 11, one VITA, S2, MOV 10-10 cm, Number 2 and Regular Orders. Muyibs have CC 18, WIP 14, ARM 3, BTS 3, Immunity (BTS), Religious Troop and Dogged; Wildcats have CC 16, WIP 13, ARM 2, BTS 6, Courage, Terrain (Total), Immunity (Shock), Combat Instinct and MSV L1. Muyibs offer Rifle/Grenade Launcher/Smoke Grenade Launcher basic or Lieutenant (21 points/1 SWC), Rifle/Light Shotgun/Panzerfaust/Viral Mine Minelayer (25/0), Spitfire (32/1.5) or Heavy Rocket Launcher (22/1.5) with Tactical Awareness, X Visor and D-Charges, Doctor (+3) with MediKit (26/0), or Forward Observer (23/0), the latter two with Rifle/Light Shotgun/Panzerfaust. All have Kobra Pistol and CC Weapon. Wildcats offer Combi Rifle/Light Flamethrower/D-Charges (21/0), Heavy Rocket Launcher/Light Shotgun (21/1.5), upgraded Hacking Device Hacker with Zero Pain and Deployable Repeater (27/0.5), Killer Hacker with Jammer (26/0), Engineer with GizmoKit/Deactivator (25/0 or 22/0 with Boarding Shotgun/Flammenspeer), NCO Spitfire (28/1.5), or Lieutenant (+1 Order) (25/0); all have Pistol and CC Weapon. Muyibs have AVA 2 in Haqqislam and 6 in Hassassin Bahram; Wildcats have AVA 5 in Corregidor.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/12",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/extras/11",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/extras/62",
+            "/filters/extras/4",
+            "/filters/extras/53",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/18",
+            "/skills/20",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/39",
+            "/skills/40",
+            "/skills/41",
+            "/skills/46",
+            "/skills/49",
+            "/skills/58",
+            "/skills/66",
+            "/skills/67",
+            "/skills/92",
+            "/skills/113",
+            "/equips/3",
+            "/equips/7",
+            "/equips/10",
+            "/equips/12",
+            "/equips/15",
+            "/equips/17",
+            "/equips/27",
+            "/equips/28",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/69",
+            "/weapons/70",
+            "/weapons/71",
+            "/weapons/74",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/86",
+            "/weapons/91",
+            "/weapons/92",
+            "/weapons/93",
+            "/weapons/97",
+            "/weapons/127",
+            "/weapons/130",
+            "/weapons/144",
+            "/weapons/151",
+            "/weapons/154",
+            "/weapons/175"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:6c6f3171a743b45dfc79188d5412c4386276b34a8959f3f23bf4dc0ae15667e3|search:d6f84e80a08308f1c4fa938ef0d5e2add9c9a732984fbc8ae4fce42cbe8f6cf2": {
       "status": "accepted",
       "fingerprint": "a43a3ff60c261e123af787667857348aa869d03f9c37eab3646e65563235e794",

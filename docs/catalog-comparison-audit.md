@@ -5393,6 +5393,24 @@ No pending pair decisions, stale, missing or orphan decisions.
 Next: continue comparable pending infantry and specialist cohorts; handle
 high-fan-out mercenaries in separately bounded batches.
 
+### Systematic checkpoint 201 — technical, medical and fire-support specialists
+
+Reconciled eighteen exact Army and Reinforcement occurrences across eight
+Units. Accepted Clockmakers versus Mech-Engineers, Hakims versus Tomcats,
+Lasiqs versus Govads, and Muyibs versus Wildcats. Preserved GizmoKit
+modifiers, Army-local Armed Turret identities, included Servant groups,
+Reinforcement deployment differences, precision weapons, and additional
+Order and specialist options. Attached Servants were resolved through
+the explicit included profile-group options, not top-level Unit IDs.
+
+Report: `local/research/catalog-comparisons/systematic-201-final.json`.
+640 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,240/1,699 items reviewed, including 319/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue comparable pending infantry and specialist cohorts; handle
+high-fan-out mercenaries in separately bounded batches.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
