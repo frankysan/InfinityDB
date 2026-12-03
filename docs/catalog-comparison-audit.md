@@ -5723,6 +5723,21 @@ No pending pair decisions, stale, missing or orphan decisions.
 
 Next: continue remaining comparable Unit cohorts.
 
+### Systematic checkpoint 221 — Ramah elite infantry
+
+Reconciled five exact Army occurrences across three Units. Accepted Khawarijs
+versus Zhayedan and Khawarijs versus Namurr, preserving distinct mobility,
+resilience, ranged modifiers, medical, command and Tactical Awareness options.
+Retained the source-specific Khawarij skill ordering. Deferred Father Lucien
+Sforza for dedicated high-fan-out reconciliation (48 occurrences).
+
+Report: `local/research/catalog-comparisons/systematic-221-final.json`.
+713 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,385/1,699 items reviewed, including 464/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
+Next: continue remaining comparable Unit cohorts.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

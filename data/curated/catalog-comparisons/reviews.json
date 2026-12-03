@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ramah-elite-fire-support",
+      "endpoints": [
+        "search:874f45ce669b8d482fe8669d0e3e61f1966b7c8bc742af82f199226705bfe5db",
+        "search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c"
+      ]
+    },
+    {
+      "facet": "unit-ramah-mobile-assault",
+      "endpoints": [
+        "search:28258bfc9dd1c1659d1b4ee5078899798bb6bbdeb10023001e1908055a87828e",
+        "search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c"
+      ]
+    },
+    {
       "facet": "unit-jet-propulsion-airborne-infantry",
       "endpoints": [
         "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f",
@@ -7073,6 +7087,21 @@
     }
   },
   "itemReviews": {
+    "search:28258bfc9dd1c1659d1b4ee5078899798bb6bbdeb10023001e1908055a87828e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "02ee6cc9c2e3937621956afe02770ec30564f034b3dd58594bd446ec195a52c7",
+      "reason": "Reconciled Ramah Taskforce occurrence; two VITA, Immunity (Enhanced), Specialist Operative, Climbing Plus, Tactical Awareness and modified BS and CC Attack. Accepted comparison with Khawarijs."
+    },
+    "search:874f45ce669b8d482fe8669d0e3e61f1966b7c8bc742af82f199226705bfe5db": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "51b13f253f3e8f329eff2b936b0d5f5a5a476c59f24a35bfcee6069737bd727e",
+      "reason": "Reconciled two Army occurrences; Marksmanship, Warhorse, Regeneration (PH=12), BS Attack (Shock), Doctor (+3), ranged support and Lieutenant options. Accepted comparison with Khawarijs."
+    },
+    "search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccf6bdacd89fee0454ca14127c416c82308ea9f4b3866eccda2167c688143c77",
+      "reason": "Reconciled two Army occurrences; Super-Jump (7.5), CC Attack (-6), BS Attack (SR-1), Immunity (ARM), Natural Born Warrior, Doctor (+3), Chain of Command and NCO/MSV L2. Preserved source skill ordering. Accepted comparisons with Zhayedan and Namurr."
+    },
     "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b77eaa08aa22f6a08a11121228bcc856d67ed5c5501cdf203be93ab9dd41a0bd",
@@ -13985,6 +14014,194 @@
     }
   },
   "pairReviews": {
+    "search:874f45ce669b8d482fe8669d0e3e61f1966b7c8bc742af82f199226705bfe5db|search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
+      "status": "accepted",
+      "fingerprint": "b24e592dd57dc4c2b7177786e60eba4cd44eb39bfc674b80451d8f4610f71dc1",
+      "reason": "Reconciled four Army occurrences; elite Haqqislam infantry with contrasting ranged modifiers, mobility and command options.",
+      "description": "Zhayedan and Khawarijs share ARM 2, BTS 3, WIP 14, one VITA, S2, Combat Instinct, Regular Orders, and Doctor (+3) options with MediKit. Zhayedan have BS 12, CC 16, PH 11, MOV 10-10 cm, Marksmanship, BS Attack (Shock), Warhorse and Regeneration (PH=12). Their 22–31-point options include Breaker Rifle, HMG, AP Sniper Rifle, Missile Launcher and Lieutenant with Breaker Rifle or HMG. Khawarijs have BS 13, CC 23, PH 13, MOV 15-5 cm, Super-Jump (7.5), Natural Born Warrior, CC Attack (-6), Dodge (+2.5), Religious Troop, BS Attack (SR-1), Immunity (ARM) and Terrain (Desert). Their 29–38-point options include Heavy Rocket Launcher, AP Spitfire, Chain of Command with Rifle and Disco Baller, Doctor with Boarding Shotgun, or NCO with Mk12 and MSV L2; all carry Viral CC Weapon (PS=6). Zhayedan offer less expensive conventional ranged support and Lieutenant options; Khawarijs offer greater mobility, melee capability and different command support. Both have AVA 3 in Haqqislam and 5 in Ramah Taskforce.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/12",
+            "/units/27",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/26",
+            "/filters/extras/31",
+            "/filters/extras/40",
+            "/filters/extras/48",
+            "/filters/extras/53",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/11",
+            "/units/3",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/27",
+            "/filters/extras/35",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/13",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/27",
+            "/skills/37",
+            "/skills/39",
+            "/skills/46",
+            "/skills/56",
+            "/skills/58",
+            "/skills/63",
+            "/skills/66",
+            "/skills/74",
+            "/skills/92",
+            "/skills/97",
+            "/equips/7",
+            "/equips/13",
+            "/weapons/13",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/35",
+            "/weapons/36",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/77",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/104",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/144",
+            "/weapons/172"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
+    "search:28258bfc9dd1c1659d1b4ee5078899798bb6bbdeb10023001e1908055a87828e|search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
+      "status": "accepted",
+      "fingerprint": "5f95cdab6618c2fe71a8c5ebf4d7adcc4d0c25e47f025553f80f326dc395cf75",
+      "reason": "Reconciled three Army occurrences; mobile Ramah assault infantry with different resilience, specialist and Order-generation packages.",
+      "description": "Namurr and Khawarijs share BS 13, WIP 14, ARM 2, S2, MOV 15-5 cm, Dodge (+2.5), modified BS Attack and CC Attack, and Regular Orders. Namurr have CC 21, PH 12, BTS 6, two VITA, CC Attack (+1B), BS Attack (+1B), Immunity (Enhanced), Courage, Dodge (+3) in addition to (+2.5), Specialist Operative, Terrain (Total), Climbing Plus and X Visor. The 44-point Spitfire option costs 1 SWC; the 41-point Breaker Rifle/Light Shotgun option costs 0 SWC and has Tactical Awareness and an additional Tactical Order. Both carry Heavy Pistol, E/Marat, D-Charges and E/M CC Weapon (PS=7). Khawarijs have CC 23, PH 13, BTS 3, one VITA, CC Attack (-6), BS Attack (SR-1), Immunity (ARM), Natural Born Warrior, Religious Troop, Combat Instinct, Terrain (Desert) and Super-Jump (7.5). Their 29–38-point options carry Viral CC Weapon (PS=6), with Heavy Rocket Launcher, AP Spitfire, Chain of Command, Doctor or NCO/MSV L2. Namurr emphasize resilient mobile specialist assault and Tactical Awareness; Khawarijs offer lower-cost mobile firepower, stronger CC and broader specialist or command choices. Namurr have AVA 2 in Ramah, versus Khawarij AVA 5 there and 3 in Haqqislam.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/26",
+            "/filters/extras/31",
+            "/filters/extras/48",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/11",
+            "/units/34",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/27",
+            "/filters/extras/29",
+            "/filters/extras/42",
+            "/filters/extras/43",
+            "/filters/extras/48",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/13",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/37",
+            "/skills/38",
+            "/skills/39",
+            "/skills/40",
+            "/skills/58",
+            "/skills/61",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/74",
+            "/skills/92",
+            "/equips/7",
+            "/equips/13",
+            "/equips/15",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/35",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/57",
+            "/weapons/61",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/144",
+            "/weapons/154",
+            "/weapons/172"
+          ],
+          "section": "Shared skill, equipment and weapon identities"
+        }
+      ]
+    },
     "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f|search:23872d21a31553bd6ebccbb89d64ed3048125651950cf282d0e54605e9e4a3bb": {
       "status": "accepted",
       "fingerprint": "0f7bb8a6dd3e6f78c7aeddef28215ab3ae9db04a9748d6f4616f413bb801a98b",
