@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-aerial-remotes",
+      "endpoints": [
+        "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c",
+        "search:68bb22f002a94bd1a3b9d1ddcaf4d903ee0c00a310663c3b1ac4cbdddd6e192b"
+      ]
+    },
+    {
+      "facet": "unit-jet-propulsion-ranged-units",
+      "endpoints": [
+        "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c",
+        "search:677ae35196d29c3bd4aeb2a786617ca7fc39c00eb010c1ff024687850cdbf4f0"
+      ]
+    },
+    {
+      "facet": "unit-hacking-specialists",
+      "endpoints": [
+        "search:6500dfa58b984a270c2315a5b988ac2b0564d5517f7058a62401188e7e77007b",
+        "search:68a99bb544ca38816432c7c0d4c8e78b6fec388f9e68e7a562b71e3a8ba5138b"
+      ]
+    },
+    {
+      "facet": "unit-nanoscreen-specialist-infantry",
+      "endpoints": [
+        "search:65c292c906a96292cd5184c5de80df362ca11fb8c64e9aacc69dc3ee0becd508",
+        "search:68a99bb544ca38816432c7c0d4c8e78b6fec388f9e68e7a562b71e3a8ba5138b"
+      ]
+    },
+    {
       "facet": "unit-engineering-support-infantry",
       "endpoints": [
         "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1",
@@ -7675,6 +7703,36 @@
     }
   },
   "itemReviews": {
+    "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0fa6f3e4c712331dc6d15fc1f9fe50ba8fc028f5d14ff6590030ae4590b444a5",
+      "reason": "Reconciled three exact standard Army occurrences, aerial remote characteristics, Jet Propulsion, Sensor, GizmoKit, Tech-Recovery and three weapon options. Accepted comparisons with Haytham and Vector Operators."
+    },
+    "search:6500dfa58b984a270c2315a5b988ac2b0564d5517f7058a62401188e7e77007b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "84da83e1e2fec160e770cae430ba47bf0580244c4dde43c5e26b353585d4abce",
+      "reason": "Reconciled one exact standard Army occurrence, both Hacking Device upgrades, Journalist, No Wound Incapacitation, Pitcher and Minelayer options. Accepted comparison with Nexus Operatives."
+    },
+    "search:65c292c906a96292cd5184c5de80df362ca11fb8c64e9aacc69dc3ee0becd508": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "63f8da613ee597007bb036b9129fb84929367cf4f112ec5ea588f683a1ecee2f",
+      "reason": "Reconciled two exact standard Army occurrences, Nanoscreen, Specialist Operative, Tactical Awareness, FTO and Forward Deployment options, including Army-local Plasma Carbine identity. Accepted comparison with Nexus Operatives."
+    },
+    "search:677ae35196d29c3bd4aeb2a786617ca7fc39c00eb010c1ff024687850cdbf4f0": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e464b9cddc47a699ac7aea7815cf351c71d5bbf11d3ea6ebccc0eab0a8bcf2e1",
+      "reason": "Reconciled three exact Army occurrences, two standard and one Reinforcement, Jet Propulsion, visor, Exrah and source-specific Plasma Sniper Rifle availability. Accepted comparison with Fēiquán."
+    },
+    "search:68a99bb544ca38816432c7c0d4c8e78b6fec388f9e68e7a562b71e3a8ba5138b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "283fdcf6d8479375435cb93e015b5d45c4b4f212364aefb2499f726929ed98c3",
+      "reason": "Reconciled four exact Army occurrences, three standard and one Reinforcement. Preserved Hacking Device upgrades, Army-dependent command options, Nanoscreen, Engineer, Specialist Operative and distinct Reinforcement characteristics and loadouts. Accepted comparisons with Thamyris and Dr. Harper."
+    },
+    "search:68bb22f002a94bd1a3b9d1ddcaf4d903ee0c00a310663c3b1ac4cbdddd6e192b": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "30baa6e64c6910ecd28619e6f387bd7fc7a15c6cb97e7100ac10975d65894093",
+      "reason": "Reconciled two exact standard Army occurrences, aerial remote characteristics, Jet Propulsion, Multispectral Visor L1, Continuous Damage, Tech-Recovery and Army-specific Red Fury options. Accepted comparison with Fēiquán."
+    },
     "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "375b2c870a0c8654a15d92e005ab7546b518864825b7fb0f0be84701b5d16d81",
@@ -15197,6 +15255,538 @@
     }
   },
   "pairReviews": {
+    "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c|search:68bb22f002a94bd1a3b9d1ddcaf4d903ee0c00a310663c3b1ac4cbdddd6e192b": {
+      "status": "accepted",
+      "fingerprint": "963e8c4e25ffd04180332d95467c64534fbd9b171be421c67962d75488fe7162",
+      "reason": "Both are Regular S7 aerial remotes with MOV 20-5 cm, BS 13, ARM 3, BTS 6, two STR, Mimetism (-6), Super-Jump (Jet Propulsion), No Cover and Tech-Recovery.",
+      "description": "Fēiquán has PH 12, WIP 13, Sensor and GizmoKit (PH=13). Its 33–34-point options include E/M Carbine (+1B) with BS Attack (+1SD), Flash Pulse, Akrylat-Kanone and Pitcher; MULTI Rifle (+1B) with Akrylat-Kanone (+1SD) and Blitzen; or Spitfire with Akrylat-Kanone (+1SD). SWC is 0 for the first two options and 1.5 for Spitfire. Haytham has PH 13, WIP 14, Multispectral Visor L1 and BS Attack (Continuous Damage). Its 33-point Heavy Shotgun (+1B), Chain Rifle and Panzerfaust option costs 0 SWC. Its Red Fury with AP Heavy Pistol (+1B) costs 36 points and 1.5 SWC, or 37 points with Panzerfaust in the alternative Army entry. Both have AVA 1, Courage, Dodge (-3) and Terrain (Total). Fēiquán adds detection and self-support equipment; Haytham combines visor support and Continuous Damage with different weapon choices.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/28",
+            "/filters/extras/36",
+            "/filters/extras/57",
+            "/filters/equip/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/25",
+            "/filters/extras/32",
+            "/filters/extras/51",
+            "/filters/equip/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/29",
+            "/skills/37",
+            "/skills/40",
+            "/skills/63",
+            "/skills/86",
+            "/skills/94",
+            "/skills/95",
+            "/skills/105",
+            "/weapons/1",
+            "/weapons/8",
+            "/weapons/28",
+            "/weapons/37",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/82",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/127",
+            "/weapons/131",
+            "/weapons/143",
+            "/weapons/154"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c|search:677ae35196d29c3bd4aeb2a786617ca7fc39c00eb010c1ff024687850cdbf4f0": {
+      "status": "accepted",
+      "fingerprint": "586be09c748db2c39c84309027594163d97881353172c82fb4b05b4ef3fa9e80",
+      "reason": "Both offer Regular ranged units with Super-Jump (Jet Propulsion), Mimetism, ARM 3, Courage and Terrain (Total); their troop types and ranged equipment differ.",
+      "description": "Fēiquán is an S7 aerial remote with MOV 20-5 cm, BS 13, BTS 6, two STR, Mimetism (-6), Dodge (-3), No Cover, Sensor, GizmoKit (PH=13) and Tech-Recovery. Its 33–34-point options use E/M Carbine (+1B), MULTI Rifle (+1B) or Spitfire, each with Akrylat-Kanone. Vector Operators are S2 medium infantry with MOV 15-5 cm, BS 12, BTS 0, one VITA, Mimetism (-3), Dodge (+2.5 cm), Exrah and Multispectral Visor L2. Their 19-point Heavy Shotgun with D-Charges and Shock Mine, 24-point MULTI Marksman Rifle and 26-point Spitfire options cost 0, 0.5 and 1.5 SWC; the 29-point Plasma Sniper Rifle (1.5 SWC) is a standard-only option. Both have AVA 1. Fēiquán offers a faster, larger structural platform and support equipment; Vector offers a smaller visor-equipped infantry platform with less expensive ranged alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/50",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/32",
+            "/filters/extras/36",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/32",
+            "/filters/extras/54",
+            "/filters/equip/20",
+            "/filters/skills/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/extras/51",
+            "/filters/equip/20",
+            "/filters/skills/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/equip/7",
+            "/filters/skills/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/14",
+            "/skills/23",
+            "/skills/29",
+            "/skills/37",
+            "/skills/40",
+            "/skills/63",
+            "/skills/86",
+            "/skills/94",
+            "/skills/95",
+            "/skills/105",
+            "/weapons/1",
+            "/weapons/28",
+            "/weapons/45",
+            "/weapons/56",
+            "/weapons/71",
+            "/weapons/82",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/130",
+            "/weapons/131",
+            "/weapons/136",
+            "/weapons/137",
+            "/weapons/149",
+            "/weapons/154"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:6500dfa58b984a270c2315a5b988ac2b0564d5517f7058a62401188e7e77007b|search:68a99bb544ca38816432c7c0d4c8e78b6fec388f9e68e7a562b71e3a8ba5138b": {
+      "status": "accepted",
+      "fingerprint": "957851b577bec92e8104b5db6e92d1786e39d2ea4ef74d7413105e11b18cdf9c",
+      "reason": "Both offer Regular S2 hacking specialists with modified Hacking Devices and deployable or short-range weapon support.",
+      "description": "Thamyris has BS 12, WIP 14, ARM 1, BTS 3, No Wound Incapacitation, Journalist, Dodge (-3) and Hacking Device with Cybermask and Trinity upgrades. His 27- and 28-point options carry E/Mitter, Pitcher, Pulzar, Assault Pistol and CC Weapon, with Cybermine on the latter. His 21-point Minelayer option instead carries Pitcher, Pulzar, Flash Pulse (+1B), Cybermine, Assault Pistol and CC Weapon. All cost 0.5 SWC. Standard Nexus Operatives have BS 13, WIP 13, ARM 2, BTS 6, Courage, Dodge (+3), NCO, Number 2 and Mimetism (-3). Their 24-point Hacker has Oblivion (+1B), AP Submachine Gun, E/Mitter and D-Charges; the 27-point Hacker has Carbonite (+1B), Combi Rifle (+1SD), Zapper, D-Charges and E/M Mine, and is also available as Lieutenant. Other standard options include Engineer, Specialist Operative, Nanoscreen Spitfire and Army-dependent Chain of Command or non-Hacker Lieutenant. Reinforcement Nexus has BS 12, retains Courage, Dodge (+3) and NCO but omits Mimetism and Number 2; its 23-point Hacker has an unmodified Hacking Device. Thamyris offers higher WIP, hacking upgrades and Pitcher deployment; Nexus provides higher BTS, NCO and a wider range of specialist or command profiles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/49",
+            "/filters/extras/53",
+            "/filters/equip/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/52",
+            "/filters/extras/55",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/55",
+            "/filters/extras/58",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/4",
+            "/filters/equip/4",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/8",
+            "/skills/14",
+            "/skills/18",
+            "/skills/22",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/61",
+            "/skills/66",
+            "/skills/94",
+            "/skills/102",
+            "/skills/113",
+            "/weapons/15",
+            "/weapons/27",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/44",
+            "/weapons/45",
+            "/weapons/60",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/131",
+            "/weapons/142",
+            "/weapons/154",
+            "/weapons/184"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:65c292c906a96292cd5184c5de80df362ca11fb8c64e9aacc69dc3ee0becd508|search:68a99bb544ca38816432c7c0d4c8e78b6fec388f9e68e7a562b71e3a8ba5138b": {
+      "status": "accepted",
+      "fingerprint": "834d3de96e60348a605cf3435e4734cbc375ad306a134615cb6785cfa4d9a37f",
+      "reason": "Both are Regular S2 WIP 13 infantry offering Nanoscreen with No Cover and specialist or additional Order utility.",
+      "description": "Dr. Harper has BS 12, ARM 1, BTS 3, No Wound Incapacitation, Booty, Dodge (+3), Immunity (Shock), Specialist Operative, Nanoscreen, X Visor, No Cover and Tactical Awareness. Her Plasma Carbine, Nanopulser, E/M Mine, Viral Pistol (+1B) and CC Weapon loadout costs 32 points for FTO or 35 with Forward Deployment (+20 cm); both list +1 SWC. Standard Nexus Operatives have BS 13, ARM 2, BTS 6, one VITA, Courage, Dodge (+3), NCO, Number 2 and Mimetism (-3). Their 29-point, 1-SWC Spitfire/Zapper option has Nanoscreen and No Cover; separate 22-point Specialist Operative, Engineer and Hacker options offer other utility, with availability of Chain of Command and the 19-point Specialist Operative Lieutenant varying by Army. The Reinforcement profile has BS 12 and loses Number 2 and Mimetism, offering an 18-point Specialist Operative, 23-point Hacker and 27-point Nanoscreen Spitfire option. Harper combines Nanoscreen and specialist utility in one character with an extra Tactical Order; Nexus separates those roles into alternative profiles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/57",
+            "/filters/equip/23",
+            "/filters/equip/27",
+            "/filters/weapons/76"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/52",
+            "/filters/equip/22",
+            "/filters/equip/25",
+            "/filters/weapons/73"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/54",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/52",
+            "/filters/extras/55",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11",
+            "/filters/extras/55",
+            "/filters/extras/58",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/12",
+            "/filters/equip/21"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/extras/4",
+            "/filters/equip/4",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/6",
+            "/skills/7",
+            "/skills/8",
+            "/skills/14",
+            "/skills/18",
+            "/skills/40",
+            "/skills/42",
+            "/skills/46",
+            "/skills/49",
+            "/skills/57",
+            "/skills/58",
+            "/skills/61",
+            "/skills/66",
+            "/skills/67",
+            "/skills/94",
+            "/skills/113",
+            "/weapons/15",
+            "/weapons/27",
+            "/weapons/29",
+            "/weapons/30",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/60",
+            "/weapons/62",
+            "/weapons/119",
+            "/weapons/120",
+            "/weapons/121",
+            "/weapons/125",
+            "/weapons/132",
+            "/weapons/133",
+            "/weapons/154",
+            "/weapons/176",
+            "/weapons/184"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1|search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45": {
       "status": "accepted",
       "fingerprint": "086cc1899bc9d204fc6c4bdb392a623d7f9e33e01af209f4b62748df8ad6e2ae",

@@ -6139,6 +6139,18 @@ Report: `local/research/catalog-comparisons/systematic-250-final.json`.
 1,504/1,699 items reviewed, including 583/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 251 — aerial remotes and specialist infantry
+
+Reconciled fifteen exact Army occurrences across twelve members and six Units.
+Accepted Fēiquán versus Haytham and Vector Operators, Thamyris versus Nexus
+Operatives, and Dr. Harper versus Nexus Operatives. Preserved Army-specific
+weapon options, Hacking Device upgrades, Reinforcement differences and Orders.
+
+Report: `local/research/catalog-comparisons/systematic-251-final.json`.
+801 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,510/1,699 items reviewed, including 589/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
