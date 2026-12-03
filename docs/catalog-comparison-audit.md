@@ -6176,6 +6176,18 @@ Report: `local/research/catalog-comparisons/systematic-253-final.json`.
 1,518/1,699 items reviewed, including 597/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 254 — high-fanout character Hacker
+
+Reconciled 47 exact Army occurrences across 46 members and two Units,
+including Uhahu's two standard and 44 mercenary entries. Accepted Uhahu
+versus Thamyris, preserving Hacking Device variants, upgrades, loadouts and
+availability kinds. Refreshed Thamyris's existing review.
+
+Report: `local/research/catalog-comparisons/systematic-254-final.json`.
+807 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,519/1,699 items reviewed, including 598/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
