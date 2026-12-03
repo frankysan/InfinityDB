@@ -2,6 +2,34 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-engineering-support-infantry",
+      "endpoints": [
+        "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1",
+        "search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45"
+      ]
+    },
+    {
+      "facet": "unit-zero-g-climbing-infantry",
+      "endpoints": [
+        "search:5bc2aedc183b72ef14377bc1af181bc1bd1ce37c7841087e5c99e0ed953dd00d",
+        "search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45"
+      ]
+    },
+    {
+      "facet": "unit-khawarij-character",
+      "endpoints": [
+        "search:5dd01bf7142d06ac064eccf9be0d6a3daaeaee3fd950a9981dd34082e89e9468",
+        "search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c"
+      ]
+    },
+    {
+      "facet": "unit-concealed-ninja-infiltrators",
+      "endpoints": [
+        "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8",
+        "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a"
+      ]
+    },
+    {
       "facet": "unit-heavy-infantry-character-utility",
       "endpoints": [
         "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335",
@@ -7647,6 +7675,31 @@
     }
   },
   "itemReviews": {
+    "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "375b2c870a0c8654a15d92e005ab7546b518864825b7fb0f0be84701b5d16d81",
+      "reason": "Reconciled three exact Army occurrences, two standard and one Reinforcement, Engineer modifier, support equipment and both weapon options. Accepted comparison with Marspiders."
+    },
+    "search:5bc2aedc183b72ef14377bc1af181bc1bd1ce37c7841087e5c99e0ed953dd00d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "280f9eb82d6cf877a8d6cc4b30269db814e005d963cba425bddda27ffca2f7b5",
+      "reason": "Reconciled one exact Army occurrence, both Transmutation profiles, climbing, immunities, specialist capabilities and both loadouts. Accepted comparison with Marspiders."
+    },
+    "search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "602d4d2b181446d9b581c6c79d720999110051ddd60cb975f268d0d52ab3b3b6",
+      "reason": "Reconciled three exact Army occurrences, two standard and one Reinforcement. Preserved Engineer and Paramedic options, climbing, close-combat modifiers, GizmoKit, visor, AVA and Reinforcement Stealth difference. Accepted comparisons with Chief Jeong and Patchers."
+    },
+    "search:5dd01bf7142d06ac064eccf9be0d6a3daaeaee3fd950a9981dd34082e89e9468": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a529f6c750bda4c131daf3f52834df5698aa638880a7bc3647eaabc9487b3189",
+      "reason": "Reconciled one exact Army occurrence, Super-Jump, attack and defensive modifiers, both weapon families, Tactical Awareness and Lieutenant Order options. Accepted comparison with Khawarij."
+    },
+    "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "018faeea20f1007820c3928fab5fa9617fe3c6749cca8552bbed9b150857775b",
+      "reason": "Reconciled two exact standard Army occurrences, Hidden Deployment, Infiltration, Bangbomb modifier, Super-Jump, Viral Mine, Hacking Device and Minelayer options. Accepted comparison with Ninjas."
+    },
     "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "38242b7ffe16a40596b8e47bbad97133300ab2e7a31bd3bb4f8d18cc9e55d343",
@@ -8229,8 +8282,8 @@
     },
     "search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ccf6bdacd89fee0454ca14127c416c82308ea9f4b3866eccda2167c688143c77",
-      "reason": "Reconciled two Army occurrences; Super-Jump (7.5), CC Attack (-6), BS Attack (SR-1), Immunity (ARM), Natural Born Warrior, Doctor (+3), Chain of Command and NCO/MSV L2. Preserved source skill ordering. Accepted comparisons with Zhayedan and Namurr."
+      "fingerprint": "04240ad34f652fd4957b0b25080de2933c12c3eb654238b1dfbf83d85b2bf87c",
+      "reason": "Reconciled two Army occurrences; Super-Jump (7.5), CC Attack (-6), BS Attack (SR-1), Immunity (ARM), Natural Born Warrior, Doctor (+3), Chain of Command and NCO/MSV L2. Preserved source skill ordering. Accepted comparisons with Zhayedan, Namurr and Tarik Mansuri."
     },
     "search:0b7e5e28cd70aad0299207fd535c5a5bf1196447b1088760a692c992a032352f": {
       "status": "reviewed-with-comparisons",
@@ -8674,8 +8727,8 @@
     },
     "search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "43ab5013bf29f91891fe81bdd1acaf8cbc8bac31f32ac1f55e203a16d3c33afe",
-      "reason": "Reconciled seven Army and Reinforcement occurrences; standard concealed infiltration and specialist options, source-specific sniper availability, and separate Hayabusa Reinforcement profiles. Accepted comparison with Oniwaban."
+      "fingerprint": "99c02c5e42781b399594b46658dd0f7b9813328581c296f397b59ef42609edae",
+      "reason": "Reconciled seven Army and Reinforcement occurrences; standard concealed infiltration and specialist options, source-specific sniper availability, and separate Hayabusa Reinforcement profiles. Accepted comparisons with Oniwaban and Kurayami Ninjas."
     },
     "search:84e283ead193151041189b983b7660e2cb621a0f8c25d114bd2fa4ef1016a0e8": {
       "status": "reviewed-with-comparisons",
@@ -15144,6 +15197,533 @@
     }
   },
   "pairReviews": {
+    "search:58119b1d00457081e048acfb3200d91b60326abe6559e6c1d01244f28104e8b1|search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45": {
+      "status": "accepted",
+      "fingerprint": "086cc1899bc9d204fc6c4bdb392a623d7f9e33e01af209f4b62748df8ad6e2ae",
+      "reason": "Both offer Regular S2 light infantry engineers with ARM 1, BTS 3, Dodge (+2.5 cm) and GizmoKit; their repair and combat capabilities differ.",
+      "description": "Chief Jeong has BS 12, WIP 14, MOV 10-10 cm, Engineer (ReRoll -3), BS Attack (+1B), Immunity (Shock), Deactivator and Repeater. His 31-point Combi Rifle (AP) option includes E/Mitter, D-Charges and Armed Turret (AP Marksman Rifle); his 27-point K1 Combi Rifle option includes D-Charges and AP Mine (PS=5). Marspiders have BS 11, WIP 13, MOV 15-5 cm, CC 23, Martial Arts L1, CC Attack (+1B), Climbing Plus, Terrain (Zero-G) and 360º Visor. Their 22-point Engineer carries Heavy Flamethrower (+1B), Flash Pulse, Panzerfaust, Assault Pistol and DA CC Weapon (PS=7); 18-point combat and 19-point Paramedic options offer other roles. All these options cost 0 SWC. Jeong retains the same costs in Reinforcements; Marspiders retain their loadouts but have AVA 5 rather than 2 and lose Stealth in Reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/15",
+            "/filters/equip/1",
+            "/filters/equip/3",
+            "/filters/equip/8"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/21",
+            "/filters/extras/22",
+            "/filters/extras/43",
+            "/filters/extras/47",
+            "/filters/extras/50",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/20",
+            "/filters/extras/21",
+            "/filters/extras/41",
+            "/filters/extras/45",
+            "/filters/extras/48",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/47",
+            "/filters/extras/70",
+            "/filters/equip/0",
+            "/filters/equip/13",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/44",
+            "/filters/extras/61",
+            "/filters/equip/0",
+            "/filters/equip/12",
+            "/filters/equip/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/14",
+            "/filters/extras/21",
+            "/filters/equip/0",
+            "/filters/equip/7",
+            "/filters/equip/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/18",
+            "/skills/23",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/74",
+            "/weapons/10",
+            "/weapons/17",
+            "/weapons/18",
+            "/weapons/19",
+            "/weapons/20",
+            "/weapons/21",
+            "/weapons/22",
+            "/weapons/23",
+            "/weapons/24",
+            "/weapons/25",
+            "/weapons/26",
+            "/weapons/27",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/47",
+            "/weapons/62",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/76",
+            "/weapons/87",
+            "/weapons/127",
+            "/weapons/130"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:5bc2aedc183b72ef14377bc1af181bc1bd1ce37c7841087e5c99e0ed953dd00d|search:5d76e6741a1187791c6cd43a5ae1282c8f79a21a13c5b56775ac9b4e54060d45": {
+      "status": "accepted",
+      "fingerprint": "dcc3e36fe98ad19466a82e46a77d63067b047da5705a6a5223691121abb8387d",
+      "reason": "Both are Regular S2 infantry with Courage, Climbing Plus, Terrain (Zero-G), Dodge (+2.5 cm) on their initial profiles and a Heavy Flamethrower (+1B) option.",
+      "description": "Patchers are two-VITA heavy infantry with BS 12, ARM 3, BTS 3, MOV 10-10 cm, Specialist Operative, Immunity (Shock and Continuous Damage) and Transmutation (1); the second profile has ARM 2, BTS 0 and loses the Dodge modifier. Their 24-point Vulkan Shotgun (+1B) option carries Akrylat-Kanone, AP Heavy Pistol and AP CC Weapon; the 18-point Heavy Flamethrower (+1B) option has Adhesive Launcher Rifle, Grenades (Continuous Damage), AP Heavy Pistol and AP CC Weapon. Marspiders are one-VITA light infantry with BS 11, ARM 1, BTS 3, CC 23, MOV 15-5 cm, Martial Arts L1, CC Attack (+1B), GizmoKit and 360º Visor. Their 18–22-point options use Heavy Flamethrower (+1B) and offer Engineer and Paramedic alternatives. All cost 0 SWC. Standard Marspiders have Stealth and AVA 2; Reinforcements omit Stealth and have AVA 5. Patchers offer durable objective specialists, while Marspiders emphasize mobility, close combat and optional repair or medical support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/15",
+            "/filters/extras/25",
+            "/filters/extras/48",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/47",
+            "/filters/extras/70",
+            "/filters/equip/0",
+            "/filters/equip/13",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/44",
+            "/filters/extras/61",
+            "/filters/equip/0",
+            "/filters/equip/12",
+            "/filters/equip/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/14",
+            "/filters/extras/21",
+            "/filters/equip/0",
+            "/filters/equip/7",
+            "/filters/equip/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/0",
+            "/skills/14",
+            "/skills/18",
+            "/skills/23",
+            "/skills/28",
+            "/skills/38",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/61",
+            "/skills/74",
+            "/skills/78",
+            "/weapons/0",
+            "/weapons/1",
+            "/weapons/6",
+            "/weapons/8",
+            "/weapons/27",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/75",
+            "/weapons/76",
+            "/weapons/127",
+            "/weapons/182"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:5dd01bf7142d06ac064eccf9be0d6a3daaeaee3fd950a9981dd34082e89e9468|search:d592c5878440d3933efca498b807da9c3fb206bce6d114bf4d9292715c84f29c": {
+      "status": "accepted",
+      "fingerprint": "0c26688f65b3905a4f9cdd102cffbcd0aedaac2b1e391c11cccf8515921281a5",
+      "reason": "Tarik and Khawarij share BS 13, CC 23, BTS 3, CC Attack (-6), Natural Born Warrior, Immunity (ARM), Combat Instinct, Religious Troop and Super-Jump (7.5).",
+      "description": "Tarik is S5 with two VITA, ARM 3, WIP 15, PH 14, MOV 15-10 cm, BS Attack (-3), Dodge (+5), Warhorse, Stealth and Terrain (Total). His AP Spitfire or AP Rifle/Light Shotgun options cost 46–53 points, with Tactical Awareness or two-Lieutenant-Order variants; SWC is 0, +1 or 1.5 as listed. All carry Pulzar (+1B), Heavy Pistol and DA CC Weapon (PS=5). Khawarij are S2 with one VITA, ARM 2, WIP 14, PH 13, MOV 15-5 cm, BS Attack (SR-1), Dodge (+2.5 cm) and Terrain (Desert). Their 29–38-point options include Heavy Rocket Launcher, AP Spitfire, Chain of Command, Doctor (+3), and NCO with Multispectral Visor L2. They use Viral CC Weapon (PS=6) and Pistol. Tarik provides a larger resilient command or attack character; Khawarij offer cheaper repeatable troops and varied specialist or command-support roles, with AVA 3 or 5 versus Tarik's 1.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/18",
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/27",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/48",
+            "/filters/extras/51",
+            "/filters/equip/16",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/12",
+            "/filters/extras/21",
+            "/filters/extras/26",
+            "/filters/extras/31",
+            "/filters/extras/48",
+            "/filters/extras/54",
+            "/filters/equip/16",
+            "/filters/equip/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/7",
+            "/skills/13",
+            "/skills/14",
+            "/skills/20",
+            "/skills/23",
+            "/skills/37",
+            "/skills/39",
+            "/skills/46",
+            "/skills/58",
+            "/skills/59",
+            "/skills/63",
+            "/skills/66",
+            "/skills/67",
+            "/skills/74",
+            "/skills/92",
+            "/skills/97",
+            "/weapons/12",
+            "/weapons/14",
+            "/weapons/31",
+            "/weapons/47",
+            "/weapons/51",
+            "/weapons/52",
+            "/weapons/78",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/97",
+            "/weapons/104",
+            "/weapons/130",
+            "/weapons/142",
+            "/weapons/144",
+            "/weapons/172"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8|search:7ff76ebece2eb153ab49394139cc9842834cd0fbf1f1ecdc07ebe3e8dde6779a": {
+      "status": "accepted",
+      "fingerprint": "7a62defa5bb21d041816cd3ce6c5ab2173532e1799895a175fff9e5382dbfccb",
+      "reason": "Both are Regular S2, BS 11, WIP 13, one-VITA infiltrating martial infantry with Hidden Deployment, Surprise Attack (-3), Dodge (+2.5 cm), Courage, Stealth and Terrain (Total) in their standard profiles.",
+      "description": "Kurayami Ninjas have ARM 0, BTS 3, CC 22, PH 13, Martial Arts L2, Mimetism (-3), Super-Jump and Bangbomb (+4); they have Infiltration and Hidden Deployment but no listed Camouflage skill. Their 22-point Submachine Gun, 26-point Hacking Device/Light Shotgun and 23-point Minelayer options include Viral Mine and DA CC Weapon (PS=6); SWC is 0 or 0.5. Standard Ninjas have ARM 1, BTS 0, CC 23, PH 12, Martial Arts L3, Mimetism (-6), Camouflage, Climbing Plus and CC Attack (Shock). Their 24–33-point options include Tactical Bow (+1SD)/Shock Mine, Submachine Gun, Hacking Device, Killer Hacking Device and Forward Observer; a 31-point MULTI Sniper Rifle (1.5 SWC) is present only in some standard Army entries. Hayabusa Reinforcement Ninjas lack Camouflage, Hidden Deployment, Infiltration, Surprise Attack and Climbing Plus, with 22–24-point hacking and Forward Observer alternatives. Kurayami offer Bangbomb, Super-Jump and Viral Mines; standard Ninjas offer stronger Mimetism and martial skills and broader specialist options. Kurayami AVA is 2; Ninja AVA varies between 1 and 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/11",
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/36",
+            "/filters/extras/41",
+            "/filters/extras/45",
+            "/filters/equip/3",
+            "/filters/equip/11",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/39",
+            "/units/43",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/50",
+            "/filters/equip/3",
+            "/filters/equip/11",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/40",
+            "/filters/extras/45",
+            "/filters/extras/49",
+            "/filters/equip/11",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/14",
+            "/filters/equip/3",
+            "/filters/equip/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/46",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/50",
+            "/filters/extras/55",
+            "/filters/extras/59",
+            "/filters/equip/12",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/45",
+            "/filters/extras/50",
+            "/filters/extras/54",
+            "/filters/equip/12",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/33",
+            "/filters/extras/38",
+            "/filters/extras/43",
+            "/filters/equip/11",
+            "/filters/equip/15"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/2",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/38",
+            "/skills/40",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/74",
+            "/weapons/6",
+            "/weapons/31",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/166",
+            "/weapons/175"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335|search:5cb70b4262dcb61b4505d66cc0208751e45cb4971f4b956956d1d30969896b76": {
       "status": "accepted",
       "fingerprint": "cb8a54acb55dd08db0d898c18bdda3a6716e31af46e4df94db2089f57ad475d6",

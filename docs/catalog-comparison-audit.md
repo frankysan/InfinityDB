@@ -6126,6 +6126,19 @@ Report: `local/research/catalog-comparisons/systematic-249-final.json`.
 1,499/1,699 items reviewed, including 578/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 250 — engineering, climbing and named infantry
+
+Reconciled nineteen exact Army occurrences across sixteen members and seven Units.
+Accepted Chief Jeong versus Marspiders, Patchers versus Marspiders, Tarik
+Mansuri versus Khawarij, and Kurayami Ninjas versus Ninjas. Preserved
+standard and Reinforcement profile distinctions, modifiers, loadouts and Orders.
+Refreshed two existing endpoint reviews without removing prior comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-250-final.json`.
+797 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,504/1,699 items reviewed, including 583/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
