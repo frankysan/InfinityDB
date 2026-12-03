@@ -6151,6 +6151,19 @@ Report: `local/research/catalog-comparisons/systematic-251-final.json`.
 1,510/1,699 items reviewed, including 589/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 252 — warbands and concealed specialists
+
+Reconciled thirteen exact Army occurrences across twelve members and six Units.
+Accepted Taigha versus Zellenkrieger, Kurayami Ninjas versus Contrabandoleros,
+and Noctifers versus Hùndùn. Preserved Army-specific AVA and loadouts.
+Refreshed two existing endpoint reviews and corrected the earlier Kurayami
+Ninja comparison's AVA to 1 or 2.
+
+Report: `local/research/catalog-comparisons/systematic-252-final.json`.
+804 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,514/1,699 items reviewed, including 593/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

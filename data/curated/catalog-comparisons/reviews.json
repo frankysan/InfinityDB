@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-impetuous-melee-warband",
+      "endpoints": [
+        "search:67a0aa73c122e0cde6964cc7682e13516952369254449bba402785127062f342",
+        "search:6a3db7cee791d06b0fa202f13cff4873e189d02895ef5b20dfea9c07ebd93ad5"
+      ]
+    },
+    {
+      "facet": "unit-hidden-deployment-infiltrators",
+      "endpoints": [
+        "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8",
+        "search:6d57e0a19f8fdcc446db2896d354251a568ea0aaa0ab30236bdc190df2d7f860"
+      ]
+    },
+    {
+      "facet": "unit-concealed-ranged-ambush",
+      "endpoints": [
+        "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c",
+        "search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f"
+      ]
+    },
+    {
       "facet": "unit-aerial-remotes",
       "endpoints": [
         "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c",
@@ -7703,6 +7724,26 @@
     }
   },
   "itemReviews": {
+    "search:67a0aa73c122e0cde6964cc7682e13516952369254449bba402785127062f342": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "203070608fd05f3573dc1ad8d391f0cb527bfec755ff0fad3f90527b3bb85e8f",
+      "reason": "Reconciled one exact Army occurrence, Impetuous and Irregular Orders, Berserk, Dodge modifiers, Sixth Sense, Viral CC Weapon and AVA. Accepted comparison with Zellenkrieger."
+    },
+    "search:6a3db7cee791d06b0fa202f13cff4873e189d02895ef5b20dfea9c07ebd93ad5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e9fb73f4e4d750046d39365684139d75dbbf958f3af0e49afec0f9377d27af53",
+      "reason": "Reconciled four exact Army occurrences, structural profile, close-combat and MetaChemistry modifiers, smoke and FTO alternatives and Army-specific AVA. Accepted comparison with Taigha."
+    },
+    "search:6d57e0a19f8fdcc446db2896d354251a568ea0aaa0ab30236bdc190df2d7f860": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "63e0e8e9c1a5e8d26e52a7bf14c2c881c4ad0d4572f6a726e4c6e4d1868f7506",
+      "reason": "Reconciled one exact Army occurrence, enhanced Infiltration, Camouflage, Hidden Deployment and all five loadouts including Hacker, Killer Hacker, Minelayer and Forward Observer. Accepted comparison with Kurayami Ninjas."
+    },
+    "search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d5e464e5750a3858eb8efc51644dc7ef406a963005b3169e69e99148d9a68534",
+      "reason": "Reconciled two exact Army occurrences, Hidden Deployment, Camouflage, visor options, three ranged weapon loadouts and Army-dependent AVA. Accepted comparison with Noctifers."
+    },
     "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0fa6f3e4c712331dc6d15fc1f9fe50ba8fc028f5d14ff6590030ae4590b444a5",
@@ -7755,8 +7796,8 @@
     },
     "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "018faeea20f1007820c3928fab5fa9617fe3c6749cca8552bbed9b150857775b",
-      "reason": "Reconciled two exact standard Army occurrences, Hidden Deployment, Infiltration, Bangbomb modifier, Super-Jump, Viral Mine, Hacking Device and Minelayer options. Accepted comparison with Ninjas."
+      "fingerprint": "3d4d1a4c957cd5387924ab067d1a04493c6e62ddb7bb49d5f56174fc3e0f32b6",
+      "reason": "Reconciled two exact standard Army occurrences, Hidden Deployment, Infiltration, Bangbomb modifier, Super-Jump, Viral Mine, Hacking Device and Minelayer options. Preserved Army-dependent AVA of 1 or 2. Accepted comparisons with Ninjas and Contrabandoleros."
     },
     "search:56ace062140bf4d4bffd3d40335d6a76af9c10da884986b82d38e979f5de1335": {
       "status": "reviewed-with-comparisons",
@@ -7785,8 +7826,8 @@
     },
     "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f909d6488c89b7325428e6d5b89dd55a52f69ae88fa10e9d6de5d8973be8da3f",
-      "reason": "Reconciled three exact standard Army occurrences, AVA, Hidden Deployment, Dogged, X Visor and three weapon/deployment options. Accepted comparison with Intruders."
+      "fingerprint": "2cc7c48766c663c033d47282f1ccb3845326a1a2200b645f749dfb8c49507ff9",
+      "reason": "Reconciled three exact standard Army occurrences, AVA, Hidden Deployment, Dogged, X Visor and three weapon/deployment options. Accepted comparisons with Intruders and Hùndùn."
     },
     "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976": {
       "status": "reviewed-with-comparisons",
@@ -15255,6 +15296,301 @@
     }
   },
   "pairReviews": {
+    "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c|search:6de2cd33560a024da4adc0de2497384be4d7935bcfcd9e1e50e574b57def0c4f": {
+      "status": "accepted",
+      "fingerprint": "2a598ff0bee1464dd47ab5a844fc9b049c956d5f335dbed08943845efb16842a",
+      "reason": "Both are Regular S2 ranged ambushers with Camouflage, Hidden Deployment, Surprise Attack (-3), Mimetism and Stealth.",
+      "description": "Noctifers have BS 12, ARM 1, BTS 3, PH 10, Mimetism (-6), Dogged, Shasvastii, Courage and X Visor. Their Spitfire options cost 29 points/1 SWC or 31 points/1.5 SWC with Forward Deployment (+10 cm); the Missile Launcher costs 30 points/1.5 SWC. Hùndùn have BS 13, ARM 3, BTS 3, PH 11 and Mimetism (-3). They offer a 31-point MULTI Marksman Rifle with Multispectral Visor L1 (0.5 SWC), a 29-point MULTI Sniper Rifle (1.5 SWC), or a 22-point Heavy Rocket Launcher with X Visor (1.5 SWC). Both have MOV 10-10 cm and WIP 13. Noctifers emphasize stronger Mimetism and Dogged, while Hùndùn offer higher BS and ARM and different long-range weapon and visor options. Noctifer AVA varies between 1 and 3; Hùndùn AVA is 1 or 3.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/equip/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/equip/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/equip/25"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/extras/0",
+            "/filters/equip/18",
+            "/filters/equip/22"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/extras/0",
+            "/filters/equip/19",
+            "/filters/equip/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/8",
+            "/skills/9",
+            "/skills/40",
+            "/skills/41",
+            "/skills/57",
+            "/skills/59",
+            "/skills/62",
+            "/skills/72",
+            "/skills/73",
+            "/weapons/27",
+            "/weapons/34",
+            "/weapons/36",
+            "/weapons/80",
+            "/weapons/81",
+            "/weapons/102",
+            "/weapons/103",
+            "/weapons/110",
+            "/weapons/111",
+            "/weapons/112",
+            "/weapons/122",
+            "/weapons/123",
+            "/weapons/124",
+            "/weapons/130",
+            "/weapons/154"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:6566b30824d4490873d78572ca47e8f026c3329505ec6dbfee5d34bb084565e8|search:6d57e0a19f8fdcc446db2896d354251a568ea0aaa0ab30236bdc190df2d7f860": {
+      "status": "accepted",
+      "fingerprint": "3da2a5c2833546c8140c939891c93d201eacbfafe15de622aed92e7490e8f818",
+      "reason": "Both are Regular S2 infiltrating skirmishers with Hidden Deployment, Surprise Attack (-3), Mimetism (-3), Stealth, Terrain (Total), hacking and Minelayer options.",
+      "description": "Kurayami Ninjas have BS 11, CC 22, PH 13, ARM 0, BTS 3, Martial Arts L2, Courage, Dodge (+2.5 cm), Super-Jump and Bangbomb (+4). Their 22–26-point options use Submachine Gun or Light Shotgun with Viral Mine and DA CC Weapon (PS=6), including Hacker and Minelayer alternatives. Contrabandoleros have BS 12, CC 16, PH 11, ARM 1, BTS 3, Camouflage, Dodge (+3), Infiltration (PH=16) and Immunity (Shock). Their 26–29-point options include Combi Rifle with Zapper and PARA Mine, Hacking Device or Killer Hacking Device with Submachine Gun, Zapper and D-Charges, Minelayer with Shock Mine, and Forward Observer with Boarding Shotgun, Flash Pulse and D-Charges. Both Units list 0 or 0.5 SWC options and WIP 13. Kurayami emphasize martial ability, Super-Jump and Viral Mines; Contrabandoleros emphasize enhanced Infiltration, Camouflage and wider specialist choices. Kurayami AVA is 1 or 2; Contrabandoleros AVA is 2.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/36",
+            "/filters/extras/45",
+            "/filters/equip/3",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/12",
+            "/filters/extras/41",
+            "/filters/extras/50",
+            "/filters/equip/3",
+            "/filters/equip/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/39",
+            "/filters/extras/49",
+            "/filters/extras/54",
+            "/filters/equip/12",
+            "/filters/equip/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/1",
+            "/skills/8",
+            "/skills/9",
+            "/skills/14",
+            "/skills/16",
+            "/skills/22",
+            "/skills/23",
+            "/skills/24",
+            "/skills/37",
+            "/skills/40",
+            "/skills/58",
+            "/skills/59",
+            "/skills/62",
+            "/skills/73",
+            "/skills/113",
+            "/weapons/31",
+            "/weapons/36",
+            "/weapons/41",
+            "/weapons/45",
+            "/weapons/46",
+            "/weapons/47",
+            "/weapons/71",
+            "/weapons/97",
+            "/weapons/129",
+            "/weapons/130",
+            "/weapons/149",
+            "/weapons/159",
+            "/weapons/175",
+            "/weapons/184"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
+    "search:67a0aa73c122e0cde6964cc7682e13516952369254449bba402785127062f342|search:6a3db7cee791d06b0fa202f13cff4873e189d02895ef5b20dfea9c07ebd93ad5": {
+      "status": "accepted",
+      "fingerprint": "1b9d3f400d3a136f740788e6e101b26a39d6d376463ac6129aec125f8e7490bf",
+      "reason": "Both are inexpensive Irregular Impetuous warbands with Berserk, Courage, No Cover, PH 13, WIP 12 and a close-combat weapon with PS=7.",
+      "description": "Taigha Creatures are S1 with MOV 15-10 cm, CC 21, BS 9, ARM 0, BTS 0 and one VITA. Their 6-point, 0-SWC profile has Dodge (+3), Dodge (+5 cm), Sixth Sense and a Viral CC Weapon (PS=7), with AVA 8. Zellenkrieger are S2 with MOV 10-10 cm, CC 23, BS 10, ARM 1, BTS 3 and one STR, CC Attack (-3), Natural Born Warrior, Dodge (+2.5 cm) and MetaChemistry (ReRoll). Their 8-point, 0-SWC options offer Light Shotgun, Smoke Grenades and Heavy Pistol, or Pulzar with Smoke Grenades and Heavy Pistol (+1B); an Army-dependent FTO option has Pulzar (+1B) and Heavy Pistol (+1B) without Smoke Grenades. All use DA CC Weapon (PS=7). Zellenkrieger AVA varies between 1 and 2. Taigha offer cheaper, faster melee bodies; Zellenkrieger offer higher CC, structural durability and ranged or smoke utility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/35",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "908-dahshat.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/36",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/44",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/41",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "metadata.json",
+          "jsonPointers": [
+            "/skills/5",
+            "/skills/13",
+            "/skills/14",
+            "/skills/21",
+            "/skills/31",
+            "/skills/40",
+            "/skills/74",
+            "/skills/88",
+            "/skills/94",
+            "/weapons/47",
+            "/weapons/78",
+            "/weapons/97",
+            "/weapons/142",
+            "/weapons/152",
+            "/weapons/172"
+          ],
+          "section": "Shared skill and weapon identities"
+        }
+      ]
+    },
     "search:5b4d775dda5d8bd22c34bf0a74a2eae764972ddd24ee45126f305e157a7de01c|search:68bb22f002a94bd1a3b9d1ddcaf4d903ee0c00a310663c3b1ac4cbdddd6e192b": {
       "status": "accepted",
       "fingerprint": "963e8c4e25ffd04180332d95467c64534fbd9b171be421c67962d75488fe7162",
@@ -16141,7 +16477,7 @@
       "status": "accepted",
       "fingerprint": "7a62defa5bb21d041816cd3ce6c5ab2173532e1799895a175fff9e5382dbfccb",
       "reason": "Both are Regular S2, BS 11, WIP 13, one-VITA infiltrating martial infantry with Hidden Deployment, Surprise Attack (-3), Dodge (+2.5 cm), Courage, Stealth and Terrain (Total) in their standard profiles.",
-      "description": "Kurayami Ninjas have ARM 0, BTS 3, CC 22, PH 13, Martial Arts L2, Mimetism (-3), Super-Jump and Bangbomb (+4); they have Infiltration and Hidden Deployment but no listed Camouflage skill. Their 22-point Submachine Gun, 26-point Hacking Device/Light Shotgun and 23-point Minelayer options include Viral Mine and DA CC Weapon (PS=6); SWC is 0 or 0.5. Standard Ninjas have ARM 1, BTS 0, CC 23, PH 12, Martial Arts L3, Mimetism (-6), Camouflage, Climbing Plus and CC Attack (Shock). Their 24–33-point options include Tactical Bow (+1SD)/Shock Mine, Submachine Gun, Hacking Device, Killer Hacking Device and Forward Observer; a 31-point MULTI Sniper Rifle (1.5 SWC) is present only in some standard Army entries. Hayabusa Reinforcement Ninjas lack Camouflage, Hidden Deployment, Infiltration, Surprise Attack and Climbing Plus, with 22–24-point hacking and Forward Observer alternatives. Kurayami offer Bangbomb, Super-Jump and Viral Mines; standard Ninjas offer stronger Mimetism and martial skills and broader specialist options. Kurayami AVA is 2; Ninja AVA varies between 1 and 2.",
+      "description": "Kurayami Ninjas have ARM 0, BTS 3, CC 22, PH 13, Martial Arts L2, Mimetism (-3), Super-Jump and Bangbomb (+4); they have Infiltration and Hidden Deployment but no listed Camouflage skill. Their 22-point Submachine Gun, 26-point Hacking Device/Light Shotgun and 23-point Minelayer options include Viral Mine and DA CC Weapon (PS=6); SWC is 0 or 0.5. Standard Ninjas have ARM 1, BTS 0, CC 23, PH 12, Martial Arts L3, Mimetism (-6), Camouflage, Climbing Plus and CC Attack (Shock). Their 24–33-point options include Tactical Bow (+1SD)/Shock Mine, Submachine Gun, Hacking Device, Killer Hacking Device and Forward Observer; a 31-point MULTI Sniper Rifle (1.5 SWC) is present only in some standard Army entries. Hayabusa Reinforcement Ninjas lack Camouflage, Hidden Deployment, Infiltration, Surprise Attack and Climbing Plus, with 22–24-point hacking and Forward Observer alternatives. Kurayami offer Bangbomb, Super-Jump and Viral Mines; standard Ninjas offer stronger Mimetism and martial skills and broader specialist options. Both Units have Army-dependent AVA of 1 or 2.",
       "evidence": [
         {
           "sourceId": "army-20261125-162328",
