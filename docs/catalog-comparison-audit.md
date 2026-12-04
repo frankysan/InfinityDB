@@ -7130,6 +7130,32 @@ Coverage: 1,722/1,728 reviewed (63/64 Scenarios), 990 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates. Survival Horror and five catalog items remain.
 
+### Incremental comparison audit completion
+
+Reviewed Survival Horror and five newly distinct scenario-local Skills
+using the bilingual pinned publications and the established comparison
+evidence for the existing endpoints.
+
+- Open Spec-Box versus Use Panoply: automatic single-use opening versus
+  Short Skill acquisition, distinct reward procedures and reuse limits.
+- Repair Extraction Antenna versus Activate Antenna: cooperative cumulative
+  repairs and contact modifiers versus mission-specific activation.
+- Connect Console and Open the Armory Gates versus Activate Console:
+  distinct irreversible Heating Unit selection and simultaneous gate opening.
+- Data Erasure versus Trinity: scenario-specific Server damage versus
+  Core anti-Hacker offense, with different targets, range and damage.
+- Survival Horror: rejected Panic Room as a thematic rather than functional
+  comparison. Retain the distinct cooperative victory, equipment progression,
+  respawn and Slasher procedures and documented bilingual discrepancies.
+
+Five new pairs accepted, one rejected and five existing endpoints refreshed.
+Final report: `local/research/catalog-comparisons/incremental-final.json`.
+All 1,728 items are reviewed: 321 catalog, 853 expansion, 453 semantic,
+37 supporting and 64 Scenarios. There are 995 accepted and 13 rejected
+pairs, with all 329 applicability decisions current. No outstanding item
+or candidate reviews remain. Runtime projection and publication are separate
+implementation tasks.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,48 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-equipment-acquisition",
+      "endpoints": [
+        "catalog:skills:casual-scenarios-survival-horror-open-spec-box",
+        "catalog:skills:scenario-use-panoply"
+      ]
+    },
+    {
+      "facet": "scenario-antenna-activation",
+      "endpoints": [
+        "catalog:skills:casual-scenarios-survival-horror-repair-extraction-antenna",
+        "catalog:skills:scenario-activate-antenna"
+      ]
+    },
+    {
+      "facet": "scenario-console-activation",
+      "endpoints": [
+        "catalog:skills:its-16-frostbyte-connect-console",
+        "catalog:skills:scenario-activate-console"
+      ]
+    },
+    {
+      "facet": "scenario-objective-access",
+      "endpoints": [
+        "catalog:skills:its-16-the-armory-open-armory-gates",
+        "catalog:skills:scenario-activate-console"
+      ]
+    },
+    {
+      "facet": "scenario-damaging-hacking-program",
+      "endpoints": [
+        "catalog:skills:its-16-mindwipe-data-erasure",
+        "semantic:hacking-program:trinity"
+      ]
+    },
+    {
+      "facet": "scenario-survival-functional",
+      "endpoints": [
+        "scenario:casual-scenarios@2026.10.29:survival-horror",
+        "scenario:its-16@0.2:panic-room"
+      ]
+    },
+    {
       "facet": "scenario-supremacy-superiority-functional",
       "endpoints": [
         "scenario:its-16@0.2:superiority",
@@ -9026,6 +9068,36 @@
     }
   },
   "itemReviews": {
+    "catalog:skills:casual-scenarios-survival-horror-open-spec-box": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "20c66d5571380806c8dd2050ac379df54057752a21cac1b8bd432d59aa1434db",
+      "reason": "Reviewed both languages: automatic contact opening, separate escalating chart roll, one-use token and Specball unlock; accepted Use Panoply comparison."
+    },
+    "catalog:skills:casual-scenarios-survival-horror-repair-extraction-antenna": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c7e5d7a8f1342793d917835c9c867c1ccd634855425bd4089c5200e4bc1dc8e5",
+      "reason": "Reviewed both languages: Trooper/Peripheral contact, repeatable Normal WIP-3 replaced by WIP+3 with allied Trooper contact, three successful repairs and cooperative activation; accepted Activate Antenna comparison."
+    },
+    "catalog:skills:its-16-frostbyte-connect-console": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e252864d03259a825331dba675beb8c1655aefe947f0f5d8b7e55119f6b51d42",
+      "reason": "Reviewed bilingual Specialist contact, Normal WIP, retry, selection of one Heating Unit and irreversible Console connection; accepted Activate Console comparison."
+    },
+    "catalog:skills:its-16-mindwipe-data-erasure": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f57592826cd6c36e0227022f0ea429e41026e3f6f3714c7111621efcd968966b",
+      "reason": "Reviewed bilingual Data Pack eligibility, enemy Server target, ZoC without Repeaters, WIP Burst 1, DA PS3 BTS and Structure damage, plus activation and round prerequisites; accepted Trinity comparison."
+    },
+    "catalog:skills:its-16-the-armory-open-armory-gates": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "af5e44bf1c61f17251cb14b53727be21f51114a657e5ebe2625c010da26dfa32",
+      "reason": "Reviewed bilingual Specialist contact, WIP and retries, simultaneous opening of all four closed Narrow Gates and Spanish explicit Silhouette restriction; accepted Activate Console comparison."
+    },
+    "scenario:casual-scenarios@2026.10.29:survival-horror": {
+      "status": "reviewed-no-comparison",
+      "fingerprint": "68adefc11479bbef0be6ed264259c0486fe47ffc108269a940f4acc6fc08d96d",
+      "reason": "Reviewed bilingual roles, deployment and placement, cooperative victory, ten-round limit, repair and gear progression, respawn, Slasher profiles and autonomous decision-tree evidence. Retain the source discrepancies documented in the scenario data model; rejected Panic Room thematic comparison because the underlying mission procedures differ. No meaningful scenario-level alternative established."
+    },
     "scenario:its-16@0.2:supremacy": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9e354367b028e71d617c83f6a58b3956fde579709313c99f5a39050e4a40c462",
@@ -9048,8 +9120,8 @@
     },
     "scenario:its-16@0.2:panic-room": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f8d651ea1c1b32eb019353dc944d8d22e992aa17f99121a57a18b3a411130456",
-      "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons. Accepted ITS 16 The Armory functional comparison."
+      "fingerprint": "1f741c90f47a8aadeff98bff9e9f650b1de9b286c9b46f0b89f39d5b796f25ce",
+      "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons. Accepted ITS 16 The Armory functional comparison. Rejected Survival Horror thematic comparison; cooperative survival and extraction differ from competitive plague and room scoring."
     },
     "scenario:its-16@0.2:supplies": {
       "status": "reviewed-with-comparisons",
@@ -14398,8 +14470,8 @@
     },
     "catalog:skills:scenario-use-panoply": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3ac13938bc1f73a242719f7c75b5c87cbfd6b3ee7c89397673005b76f56c495f",
-      "reason": "Verified both seasons and Booty comparison. Preserve contact, Short Skill, WIP acquisition (ES explicitly Normal), D-Charges or chart choice, Booty or explicitly granted WIP exemption, once-successful-per-Panoply restriction, optional duplicate chart reroll and distinct Short Skill to cancel Unloaded State. ITS18 chart artwork was not reverified. Reviewed ITS 16 Firefight and The Armory Panoply action, Booty waiver, one success per Panoply, chart reroll and Unloaded cancellation; no direct D-Charges option."
+      "fingerprint": "b0efa3e8de182abd19c2a7ea43526e724567fa6ec17a60f398f3107539d25d2f",
+      "reason": "Verified both seasons and Booty comparison. Preserve contact, Short Skill, WIP acquisition (ES explicitly Normal), D-Charges or chart choice, Booty or explicitly granted WIP exemption, once-successful-per-Panoply restriction, optional duplicate chart reroll and distinct Short Skill to cancel Unloaded State. ITS18 chart artwork was not reverified. Reviewed ITS 16 Firefight and The Armory Panoply action, Booty waiver, one success per Panoply, chart reroll and Unloaded cancellation; no direct D-Charges option. Accepted Survival Horror Open Spec-Box comparison."
     },
     "catalog:skills:team-ops": {
       "status": "reviewed-with-comparisons",
@@ -14468,13 +14540,13 @@
     },
     "catalog:skills:scenario-activate-antenna": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "cdb24877c5ec8b251c8a00007854011e4acfcd2faec403b77bfadd6264622478",
-      "reason": "Verified all reviewed family contexts and direct activation/Inhibitor Antenna comparisons. Retain ordinary Specialist contact and Normal WIP, opposing activation replacement, Area of Interest no-Roll or opposed WIP procedure and bilingual ARO wording, and Double Bind destroyed-Antenna Hacker entirely inside its Zone of Influence with Normal WIP-3. Reviewed ITS 16 Acquisition and Uplink Center reversible ownership and fixed Engineer/Hacker bonus."
+      "fingerprint": "0127bf066f679aadbff002fd905ca4172a9081c9b272bc06951dec98f947613f",
+      "reason": "Verified all reviewed family contexts and direct activation/Inhibitor Antenna comparisons. Retain ordinary Specialist contact and Normal WIP, opposing activation replacement, Area of Interest no-Roll or opposed WIP procedure and bilingual ARO wording, and Double Bind destroyed-Antenna Hacker entirely inside its Zone of Influence with Normal WIP-3. Reviewed ITS 16 Acquisition and Uplink Center reversible ownership and fixed Engineer/Hacker bonus. Accepted Survival Horror Repair Extraction Antenna comparison."
     },
     "catalog:skills:scenario-activate-console": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "fb46a6b6c04fad3c26237b013a99481fd94bec1c88b04d7e0c526e654b433870",
-      "reason": "Verified Hardlock and B-Pong contexts and all four direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control. Checkpoint 76 adds the B-Pong direct relocation alternative, preserving differing Roll, contact, movement, frequency and bilingual path-origin rules. Reviewed ITS 16 B-Pong, Mindwipe and Unmasking contact, WIP, ownership, usage limits and identification outcomes; preserve local bonuses."
+      "fingerprint": "cf2521c6f53d6c045b0ea35d74f9a21ff7ceeb3efa23a48d9beef121186d6351",
+      "reason": "Verified Hardlock and B-Pong contexts and all four direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control. Checkpoint 76 adds the B-Pong direct relocation alternative, preserving differing Roll, contact, movement, frequency and bilingual path-origin rules. Reviewed ITS 16 B-Pong, Mindwipe and Unmasking contact, WIP, ownership, usage limits and identification outcomes; preserve local bonuses. Accepted ITS 16 Connect Console and Open the Armory Gates comparisons."
     },
     "catalog:skills:scenario-hack-consoles": {
       "status": "reviewed-with-comparisons",
@@ -16758,8 +16830,8 @@
     },
     "semantic:hacking-program:trinity": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "630d6819261fba90a9ef44e4b22870ed55ae30da4939c356fb80bcc743614231",
-      "reason": "Reviewed N5.3 file pages 55, 59 and 61. Retain Carbonite comparison: Short Skill/ARO, enemy Hacker only, active B3, +3 WIP, one BTS Save at PS6 per hit plus one on Critical, Wound per failed Save rather than a non-lethal State. Zero Pain is a defensive declaration, not an alternative damaging Program. Retain profile-specific Upgrades and enemy Repeater Firewall restrictions. Compare PT: Endgame as a damaging WIP-based Comms Attack with distinct target, range, Saving Attribute and expenditure rules."
+      "fingerprint": "9961448b1e26e37393acf943e94543d1a4d73feccd0f7c4e0418e49646778b77",
+      "reason": "Reviewed N5.3 file pages 55, 59 and 61. Retain Carbonite comparison: Short Skill/ARO, enemy Hacker only, active B3, +3 WIP, one BTS Save at PS6 per hit plus one on Critical, Wound per failed Save rather than a non-lethal State. Zero Pain is a defensive declaration, not an alternative damaging Program. Retain profile-specific Upgrades and enemy Repeater Firewall restrictions. Compare PT: Endgame as a damaging WIP-based Comms Attack with distinct target, range, Saving Attribute and expenditure rules. Accepted ITS 16 Data Erasure comparison."
     },
     "semantic:hacking-program:white-noise": {
       "status": "reviewed-with-comparisons",
@@ -17638,6 +17710,491 @@
     }
   },
   "pairReviews": {
+    "catalog:skills:casual-scenarios-survival-horror-open-spec-box|catalog:skills:scenario-use-panoply": {
+      "status": "accepted",
+      "fingerprint": "43df5ac4cb6dfd5483e0ed9c54d78b28cc5912a0b75e05c475af37aa1d529b6e",
+      "reason": "Shared functional procedure with distinct requirements, resolution and scenario-specific effects.",
+      "description": "Both enable in-game gear acquisition from contacted scenario objects, but Open Spec-Box automatically consumes a single-use token without an Order or success Roll, then grants a previously unselected Spec-Ops chart option or Request a Specball on a result above 20, adding +3 per previously opened box. Use Panoply costs a Short Skill and ordinarily requires successful WIP before rolling on its reward chart; Booty waives WIP, not the action. Its one-success limit is per Trooper per Panoply rather than removing the objective, and it separately permits cancellation of Unloaded State. Corporate Appropriation additionally permits direct D-Charges acquisition.",
+      "evidence": [
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "filePages": [
+            7,
+            8
+          ],
+          "section": "Open Spec-Box / Abrir Spec-Box"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "filePages": [
+            7,
+            8
+          ],
+          "section": "Open Spec-Box / Abrir Spec-Box"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            57
+          ],
+          "section": "Use Panoplies"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            56
+          ],
+          "section": "Usar Panoplia"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            43,
+            44
+          ],
+          "section": "Use Panoplies; Panoply Chart"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            36
+          ],
+          "section": "Usar Panoplia; Tabla de Panoplia"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33,
+            56
+          ],
+          "section": "Firefight; The Armory — Use Panoplies; Panoply Chart"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            43,
+            55,
+            56
+          ],
+          "section": "Firefight; The Armory — Use Panoplies; Panoply Chart"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
+    "catalog:skills:casual-scenarios-survival-horror-repair-extraction-antenna|catalog:skills:scenario-activate-antenna": {
+      "status": "accepted",
+      "fingerprint": "9ee7eddcc06d26b2ca5a7c207b706390f7a8c6ff9c99d9fd3fa251ac9de1eb9c",
+      "reason": "Shared functional procedure with distinct requirements, resolution and scenario-specific effects.",
+      "description": "Both interact with scenario Antennas in Silhouette contact. Repair Extraction Antenna permits any Trooper or Peripheral to make a Normal WIP-3 Roll, replaced by WIP+3 with an allied Trooper also in contact; three successful repairs activate the object cooperatively. Activate Antenna instead uses mission-specific Specialist activation, usually one successful Normal WIP Roll with reversible control, with distinct bonuses or special alternatives in ITS 16 Acquisition/Uplink Center, Area of Interest and Double Bind. Survival Horror does not use competing ownership or a Specialist requirement.",
+      "evidence": [
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "filePages": [
+            6,
+            7
+          ],
+          "section": "Repair Extraction Antenna / Reparar Antena"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "filePages": [
+            6,
+            7
+          ],
+          "section": "Repair Extraction Antenna / Reparar Antena"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            65,
+            75,
+            122,
+            140
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            65,
+            75,
+            76,
+            123,
+            129,
+            145
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            53,
+            54,
+            61,
+            62,
+            78,
+            94
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            44,
+            45,
+            56,
+            57,
+            81,
+            82,
+            100
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19,
+            20,
+            21,
+            45,
+            46,
+            59,
+            69,
+            70
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            22,
+            23,
+            27,
+            28,
+            38,
+            39,
+            68,
+            69
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
+    "catalog:skills:its-16-frostbyte-connect-console|catalog:skills:scenario-activate-console": {
+      "status": "accepted",
+      "fingerprint": "a744ab25698c2db2c08a2d9bf337f30be40cbe085e18a5308ec201fd570681aa",
+      "reason": "Shared functional procedure with distinct requirements, resolution and scenario-specific effects.",
+      "description": "Both require a Specialist in Silhouette contact, spending a Short Skill for a Normal WIP Roll and repeating failures. Frostbyte Connect Console activates one chosen Heating Unit per Console and forbids any reconnection. Activate Console varies by mission: Hardlock and Unmasking permit opposing activation, Mindwipe allows one exclusive activation per player to identify the Rogue AI Server, and B-Pong uses activation to manipulate the Beacon. Frostbyte does not simply credit the connected Console or reveal a hidden target.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            34,
+            35
+          ],
+          "section": "Frostbyte — Connect a Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            31,
+            32
+          ],
+          "section": "Congelación — Conectar Consola"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            65,
+            75,
+            122,
+            140
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            65,
+            75,
+            76,
+            123,
+            129,
+            145
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            53,
+            54,
+            61,
+            62,
+            78,
+            94
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            44,
+            45,
+            56,
+            57,
+            81,
+            82,
+            100
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19,
+            20,
+            21,
+            45,
+            46,
+            59,
+            69,
+            70
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            22,
+            23,
+            27,
+            28,
+            38,
+            39,
+            68,
+            69
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
+    "catalog:skills:its-16-the-armory-open-armory-gates|catalog:skills:scenario-activate-console": {
+      "status": "accepted",
+      "fingerprint": "eccbf840aef01e82cb886bb9dc0f4f192230e231505241a7f54fd16d7db27285",
+      "reason": "Shared functional procedure with distinct requirements, resolution and scenario-specific effects.",
+      "description": "Both require a Specialist in Silhouette contact and a Short Skill with a WIP Roll, repeating failed attempts. Open the Armory Gates acts on a gate, and one success opens all four initially closed Narrow Gates; it does not score a Console activation or transfer its ownership. Activate Console acts on Console scenery, with distinct mission-specific effects including reversible control, Beacon manipulation or hidden-target identification. The Armory Spanish explicitly limits gate access to Silhouette 2 or smaller, while English identifies the Narrow Gate token without repeating that restriction.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            55
+          ],
+          "section": "The Armory — Open the Armory Gates"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            42
+          ],
+          "section": "La Armería — Abrir Puertas Armería"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            52,
+            61,
+            65,
+            75,
+            122,
+            140
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            61,
+            65,
+            75,
+            76,
+            123,
+            129,
+            145
+          ],
+          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            38,
+            39,
+            53,
+            54,
+            61,
+            62,
+            78,
+            94
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            44,
+            45,
+            56,
+            57,
+            81,
+            82,
+            100
+          ],
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19,
+            20,
+            21,
+            45,
+            46,
+            59,
+            69,
+            70
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            22,
+            23,
+            27,
+            28,
+            38,
+            39,
+            68,
+            69
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
+    "catalog:skills:its-16-mindwipe-data-erasure|semantic:hacking-program:trinity": {
+      "status": "accepted",
+      "fingerprint": "db3130ce2898323f51b40e1db8c0bd289b110e3cee83c5548315e7918b237765",
+      "reason": "Shared functional procedure with distinct requirements, resolution and scenario-specific effects.",
+      "description": "Both use a WIP-based damaging Hacking Program and BTS Saving Rolls. Data Erasure is a Mindwipe-only Short Skill for the designated Data Pack carrier against enemy Servers within ZoC, without Repeaters: Burst 1, no attack MOD, DA at PS 3, two Saves per success and one Structure lost per failed Save. Trinity is a Core anti-Hacker Comms Attack in the Hacking Area, with active Burst 3, WIP+3 and PS 6, inflicting a Wound per failed Save. The Data Pack and Console/round attack prerequisites remain scenario-specific; the programs are not interchangeable.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            44,
+            45
+          ],
+          "section": "Mindwipe — Data Erasure"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "Borrado de Memoria — Data Erasure"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            59,
+            61
+          ],
+          "section": "Carbonite and Trinity"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
+    "scenario:casual-scenarios@2026.10.29:survival-horror|scenario:its-16@0.2:panic-room": {
+      "status": "rejected",
+      "fingerprint": "846612c01941cc2651a822203913b7e4a57ac438fd15b6bbb8e1500d1261590a",
+      "reason": "The survival theme does not establish a meaningful shared mission procedure. Panic Room is a competitive three-round OP mission with progressive environmental plague, protected Antenna contact, room domination and Essential Personnel scoring. Survival Horror is a separate cooperative ten-round binary-victory mission for individual Spec-Ops against an optional autonomous Slasher, with four cumulatively repaired extraction Antennas, player-positioned extraction, gear progression and respawn. It does not use competing room domination, Army Point lists or the ITS initiative/command structure. Thematic resemblance alone is insufficient.",
+      "evidence": [
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "filePages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "section": "Survival Horror — roles, setup, victory and mission actions"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "filePages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "section": "Survival Horror — roles, setup, victory and mission actions"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        }
+      ],
+      "reviewedOn": "2026-12-04"
+    },
     "scenario:its-16@0.2:superiority|scenario:its-16@0.2:supremacy": {
       "status": "accepted",
       "fingerprint": "64d4b475513820fbf83528ea112049dedc6c1487eb1651b174e770daa48ec21c",

@@ -74,16 +74,15 @@ Use these links to jump directly to a workstream:
 - [ ] **Data processing + Web backend + Web frontend:** Audit related and
   functionally similar catalog items and publish short comparative descriptions.
   See the [catalog comparison audit](catalog-comparison-audit.md).
-  - [ ] Generate the current canonical catalog inventory and comparison-review
+  - [x] Generate the current canonical catalog inventory and comparison-review
     coverage ledger; classify functional facets and cross-domain candidates.
-  - [ ] Review the 24 new Scenarios and five newly distinct Scenario Skills
+  - [x] Review the 24 new Scenarios and five newly distinct Scenario Skills
     against relevant counterparts, refreshing affected prior endpoints and
     discovering meaningful new comparisons for the expanded Skill families.
-    The prior 1,699 reviews, 936 pair dispositions and 329 applicability
-    decisions are current after the fingerprint migration and reconciliation.
-    Use the
+    All 1,728 item reviews, 1,008 pair dispositions and 329 applicability
+    decisions are current. Maintain them using the
     [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
-  - [ ] Review candidate groups against pinned sources and applicable FAQ;
+  - [x] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including
     exact variant, weapon-profile and publication scope.
   - [ ] Select the validated comparison data model and implement shared
