@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-superiority-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:superiority",
+        "scenario:its-18@2026.09.11:superiority"
+      ]
+    },
+    {
+      "facet": "scenario-provisioning-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:provisioning",
+        "scenario:its-18@2026.09.11:provisioning"
+      ]
+    },
+    {
+      "facet": "scenario-uplink-center-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:uplink-center",
+        "scenario:its-18@2026.09.11:uplink-center"
+      ]
+    },
+    {
       "facet": "scenario-cutthroat-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:cutthroat",
@@ -8451,6 +8472,36 @@
       "fingerprint": "b5e569085e93bda9fd53437a9e624fba4eca458a5dfd021e575a9928ac00a448",
       "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison."
     },
+    "scenario:its-17@0.2:provisioning": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e5ff48b3ca5941d58dbc5830483a582abaf74202835f7c7be9aeea7427e04c98",
+      "reason": "Reviewed four Supply Boxes, Safe Area scoring and placement, extraction contact discrepancy, explicit enemy Safe Area pickup and full-inside deposition, empty Coffin marking, Specialist and Baggage rules, Tactical Support and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:provisioning": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ccb31058162b9725f725395e16cbadb9e069c507d53efad8092f029b17d343cf",
+      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:superiority": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ee916e3aaae9e760a01c2bd74b16c01beba62f9a1f7fa8fae87523eb539576f5",
+      "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:superiority": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ea662cc95a5dd4bd9eea8adea7acb17951b837c8b19595cd69ac7f63299e3dea",
+      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:uplink-center": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df89e6f9a60afb6e73af51f54abfa70a7cacf37a8f0f5cb4e9487c447c622940",
+      "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:uplink-center": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fccdc05fb24dc5df1e83e8aae691b790622d4deed2d6ca0e1eb2313876c2822c",
+      "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1455cb8f00df740da3cf1d001cda62c122db17ea1063609588a1f82d528365de",
@@ -16763,6 +16814,156 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:superiority|scenario:its-18@2026.09.11:superiority": {
+      "status": "accepted",
+      "fingerprint": "eb1e67e2e4f598406d3193d3d039cf33b06e5ce6655a8b0dd13eb712a2b484a5",
+      "reason": "Shared four-quadrant area control and bilateral Console hacking; the historical Key Ops point is transferred to the Console scoring maximum.",
+      "description": "Both versions of Superiority award 2 OP per round for dominating more of the four Quadrants (up to 6 OP), and 1 OP per Hacked Console at game end. ITS 17 caps Console scoring at 3 OP and awards 1 OP for a non-Null Key Ops in a friendly-dominated Quadrant; ITS 18 removes Key Ops and permits all four Consoles to score. Both players can score the same Console after a successful Specialist WIP Roll in Silhouette contact. Domination, Baggage (+20 VP), Operational Learning, 8/12-inch deployment depths and three-round/Retreat! endings match. Both retain bilingual Shasvastii wording differences; historical English additionally excludes VH from Key Ops eligibility, unlike Spanish.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            140,
+            141,
+            142,
+            143
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:provisioning|scenario:its-18@2026.09.11:provisioning": {
+      "status": "accepted",
+      "fingerprint": "e04b2f034bf160ac9a682de1cc8a8bd6812417f4acafb702079f388e8911e193",
+      "reason": "Shared four-Box extraction, control and Safe Area scoring, with meaningful source-specific differences in handling and recovery.",
+      "description": "Both Provisioning versions use four Supply Boxes in three diagonal Tech-Coffins, opposed corner deployments and two player-placed Safe Areas. End-game scoring is up to 4 OP for controlled Boxes, 3 for more in one's Safe Area (or 1 for a positive tie), 2 for denying the opponent any there, and 1 Classified OP. Both use Specialist extraction, Model-only carrying (two Boxes with Baggage), and three-round/Retreat! endings. ITS 17 explicitly marks emptied Coffins and requires full deposition inside the Safe Area; both historical languages limit Specialist WIP-3 pickup to the enemy Safe Area. ITS 18 English instead removes emptied Coffin Tokens, broadens the pickup wording to a Safe Area and omits the full-inside deposition clause, while Spanish preserves the earlier conditions. Both versions have English base-contact versus Spanish Silhouette-contact extraction wording. ITS 17 specifies one Tactical Support option and Reinforcements suitability; ITS 18 only declares suitability in Spanish.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "section": "Reabastecimiento"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ],
+          "section": "Reabastecimiento"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:uplink-center|scenario:its-18@2026.09.11:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "8b7eaa1424c5b9807cf1f5968f0cab37fdabaf038a98c6c6123840f3dfb6d3ad",
+      "reason": "Independent historical and current source review supports the same objective and interaction structure, with distinct source context and geometry wording.",
+      "description": "Both Uplink Center versions award 2 OP per activated Antenna, 1 per controlled Antenna, 3 for controlling the central Tech-Coffin and 1 for an Active Lieutenant at game end. Specialist WIP activation can be reversed by the opponent, while physical control requires uncontested non-Null Models in Silhouette contact; activation and control score separately. Both use the same quarter-width Antenna positions, 12/16-inch deployment depths, no deployment in objective contact, Operational Learning and three-round/Retreat! endings. ITS 17 specifies zero Tactical Support options and gives the Antenna offsets explicitly; its Spanish 350-point omission is resolved by the reviewed maps and English text. ITS 18 references the maps and specifies 40 mm scenery directly. No substantive mission-mechanic change was identified.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            99,
+            100,
+            101,
+            102
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            139,
+            140,
+            141,
+            142
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            144,
+            145,
+            146,
+            147
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
     "scenario:its-17@0.2:cutthroat|scenario:its-18@2026.09.11:cutthroat": {
       "status": "accepted",
       "fingerprint": "4db609ae04caea97c368832ebdde0a4f95397a059ec6ea034325ceeb1cceea1d",

@@ -6767,6 +6767,21 @@ Report: `local/research/catalog-comparisons/systematic-298-final.json`.
 1,666/1,699 items reviewed; seven of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 299 — versioned Superiority, Provisioning and Uplink Center
+
+Compared three season-specific mission pairs using four hash-verified
+English/Spanish PDFs and previously reviewed geometry. Superiority
+transfers its Key Ops point to the fourth Console. Provisioning retains
+scoring and geometry but changes English handling of emptied Coffins,
+Safe Area recovery and deposition; bilingual contact and Reinforcements
+discrepancies remain explicit. Uplink Center retains its mission mechanics
+with distinct historical placement and Tactical Support context.
+
+Report: `local/research/catalog-comparisons/systematic-299-final.json`.
+908 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,672/1,699 items reviewed; thirteen of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
