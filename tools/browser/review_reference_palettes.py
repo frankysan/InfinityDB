@@ -18,7 +18,10 @@ def main() -> int:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument(
         "--case", action="append",
-        choices=("dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros"),
+        choices=(
+            "dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros",
+            "casevac", "civevac", "activate-antenna",
+        ),
     )
     parser.add_argument(
         "--palette", action="append", choices=[item["value"] for item in palette_options()],
@@ -41,7 +44,15 @@ def main() -> int:
          "domination"),
         ("/units/401?army_id=503", ".army-profile[open]", "zeros"),
     ]
-    cases = [case for case in cases if case[2] in args.case] if args.case else cases
+    if args.case:
+        cases += [
+            (f"/skills/{slug}", ".scenario-skill-variants", name)
+            for slug, name in (
+                ("casevac", "casevac"), ("civevac", "civevac"),
+                ("scenario-activate-antenna", "activate-antenna"),
+            )
+        ]
+        cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
         try:

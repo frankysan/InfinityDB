@@ -103,7 +103,13 @@ editorial comparisons. On single-definition Skill pages, place both sections
 in a responsive grid, using two equal columns when each has at least 320px
 and stacking them otherwise. Compare comes first, to the left on wide screens
 and above Related rules on narrow screens. Multi-definition pages retain
-individual rule contexts and a single catalog-level Compare section. Omit empty sections;
+individual rule contexts and a single catalog-level Compare section. For
+consolidated Scenario/ITS Skills, show the family overview as text, not a
+partial Skill card. Provide a rule-context selector with exact definition
+cards and an All definitions option; place Compare after the definitions,
+applicable contexts after Compare and Sources last. Do not duplicate the
+synthetic overview's citations when all exact contextual citations cover them
+and the overview has no source notes. Omit empty sections;
 show the exact reviewed endpoint name and scope where it differs from the
 catalog family. Do not copy comparison prose into frontend code.
 

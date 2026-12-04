@@ -210,6 +210,56 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
 
 
 @pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("slug", ("casevac", "civevac", "scenario-activate-antenna"))
+def test_contextual_skill_layout(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, slug: str,
+) -> None:
+    status, _, body = wsgi_response(release_scenario_app, f"/api/skills/{slug}")
+    assert status == 200
+    skill = json.loads(body)
+    variants = skill["context_variants"]
+    assert len(variants) > 1
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(f"{ORIGIN}/skills/{slug}", wait_until="domcontentloaded")
+        select = page.get_by_label("Rule context")
+        select.wait_for(state="visible", timeout=30000)
+        content = page.locator("#skill-content")
+        cards = content.locator(".skill-card")
+        groups = content.locator("[data-skill-context]")
+        assert groups.count() == len(variants)
+        assert cards.count() == len(variants)
+        assert cards.locator("[data-rule-fact='effects']").count() == len(variants)
+        assert cards.filter(visible=True).count() == 1
+        assert content.get_by_role("heading", name="Common mechanics").count() == 0
+        assert select.locator("option").count() == len(variants) + 1
+        for index, variant in enumerate(variants):
+            select.select_option(str(index))
+            group = groups.nth(index)
+            assert group.is_visible()
+            assert cards.filter(visible=True).count() == 1
+            assert variant["rules"][0]["name"] in group.locator(".skill-card").inner_text()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        select.select_option("all")
+        assert cards.filter(visible=True).count() == len(variants)
+        assert content.locator(".skill-sources-section").evaluate(
+            "node => node === node.parentElement.lastElementChild"
+        )
+        assert content.locator(".skill-reference-sources").count() >= len(variants)
+        if skill["comparisons"]:
+            assert content.locator(".scenario-skill-variants").evaluate(
+                "node => node.compareDocumentPosition("
+                "document.querySelector('.catalog-comparisons')) & Node.DOCUMENT_POSITION_FOLLOWING"
+            )
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
 def test_dodge_comparison_layout(
     release_scenario_app: Callable[..., Any], chrome: Any, width: int,
 ) -> None:

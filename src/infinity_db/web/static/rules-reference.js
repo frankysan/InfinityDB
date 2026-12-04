@@ -751,9 +751,11 @@ export function skillReferenceArticle(rule, {
   includeLocationDetails = false,
   comparisons = [],
   currentName = rule.name,
+  showDefinition = true,
 } = {}) {
   const article = document.createElement("article");
   article.className = "skill-reference-entry";
+  article.dataset.ruleName = rule.name;
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
 
   const description = document.createElement("div");
@@ -765,7 +767,7 @@ export function skillReferenceArticle(rule, {
   const sources = document.createElement("section");
   sources.className = "skill-reference-sources";
   const headingTag = titleTag === "h2" ? "h3" : "h4";
-  article.append(card);
+  if (showDefinition) article.append(card);
   appendRuleDetails(article, rule, {
     includeBadges: false,
     includeApplicability,

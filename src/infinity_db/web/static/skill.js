@@ -3,7 +3,7 @@ import { optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { renderUnitRows } from "./unit-list.js";
-import { comparisonSection, gameplayVariantRules, skillReferenceSection } from "./rules-reference.js";
+import { comparisonSection, gameplayVariantRules, skillReferenceArticle, skillReferenceSection } from "./rules-reference.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
@@ -17,6 +17,7 @@ const status = document.getElementById("skill-status");
 const content = document.getElementById("skill-content");
 let currentSkill;
 let displayedSkill;
+let selectedContext;
 let visibility = null;
 let faqItems = [];
 let restrictionsData = null;
@@ -308,11 +309,14 @@ function contextualSkillRules(skill) {
   section.className = "detail-group scenario-skill-variants";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
-  heading.textContent = "Season and scenario differences";
-  const note = document.createElement("p");
-  note.className = "detail-copy";
-  note.textContent = "Use the exact rule for your selected season and scenario.";
-  section.append(heading, note);
+  heading.textContent = "Season and scenario definitions";
+  const label = document.createElement("label");
+  label.className = "skill-context-choice";
+  label.textContent = "Rule context";
+  const select = document.createElement("select");
+  label.append(select);
+  section.append(heading, label);
+  const groups = [];
   for (const variant of skill.context_variants) {
     const contexts = [
       ...variant.scenarios.map((scenario) =>
@@ -337,8 +341,32 @@ function contextualSkillRules(skill) {
       applicable_scenarios: variant.scenarios,
       citations,
     };
-    section.append(skillReferenceSection([rule], contexts.join(" · ")));
+    const context = contexts.join(" · ");
+    const group = skillReferenceSection([rule], context);
+    group.dataset.skillContext = String(groups.length);
+    const option = document.createElement("option");
+    option.value = group.dataset.skillContext;
+    option.textContent = context;
+    select.append(option);
+    groups.push(group);
+    section.append(group);
   }
+  const all = document.createElement("option");
+  all.value = "all";
+  all.textContent = "All definitions";
+  select.append(all);
+  const fragment = location.hash.slice(1);
+  const matching = groups.find((group) => [...group.querySelectorAll("[id]")]
+    .some((node) => node.id === fragment));
+  select.value = selectedContext ?? matching?.dataset.skillContext ?? "0";
+  const update = () => {
+    selectedContext = select.value;
+    for (const group of groups) {
+      group.hidden = select.value !== "all" && group.dataset.skillContext !== select.value;
+    }
+  };
+  select.addEventListener("change", update);
+  update();
   return section;
 }
 
@@ -359,8 +387,9 @@ function moveSourcesToEnd() {
     if (sources.length > 1) {
       const title = document.createElement("h3");
       title.className = "detail-fact-heading";
-      const name = article.querySelector(".skill-card .rules-card-titlebar :is(h2, h3)")?.textContent;
-      const context = article.parentElement.querySelector(":scope > .detail-heading")?.textContent;
+      const name = article.dataset.ruleName;
+      const context = article.parentElement.querySelector(":scope > .detail-heading")?.textContent
+        || (article.querySelector(".skill-card") ? "" : "Overview");
       title.textContent = [name, context].filter(Boolean).join(" — ");
       group.prepend(title);
     }
@@ -411,19 +440,36 @@ function render(skill) {
     context.append(link);
     children.push(context);
   }
-  if (skill.rules?.length) {
-    children.push(skillReferenceSection(
-      skill.rules, skill.context_variants?.length ? "Common mechanics" : "",
-      skill.comparisons, skill.name,
-    ));
+  const contextualRules = contextualSkillRules(skill);
+  if (contextualRules) {
+    const overview = document.createElement("section");
+    overview.className = "detail-group rules-reference skill-reference";
+    const exactCitations = new Set(skill.context_variants.flatMap((variant) =>
+      variant.rules.flatMap((entry) => entry.citations || []))
+      .map((citation) => JSON.stringify(citation)));
+    for (const rule of skill.rules || []) {
+      // The family overview is not an exact playable definition. Its shared
+      // facts are already present in each exact context below.
+      const redundantCitations = !rule.facts?.sourceNotes?.length
+        && (rule.citations || []).every((citation) => exactCitations.has(JSON.stringify(citation)));
+      const reference = skillReferenceArticle(
+        redundantCitations ? { ...rule, citations: [] } : rule,
+        { titleTag: "h2", showDefinition: false, includeApplicability: false },
+      );
+      overview.append(reference);
+    }
+    if (overview.childElementCount) children.push(overview);
+    children.push(contextualRules);
+    const comparison = comparisonSection(skill.comparisons, "h2", skill.name);
+    if (comparison) children.push(comparison);
+  } else if (skill.rules?.length) {
+    children.push(skillReferenceSection(skill.rules, "", skill.comparisons, skill.name));
   } else {
     const comparison = comparisonSection(skill.comparisons, "h2", skill.name);
     if (comparison) children.push(comparison);
   }
   const applicable = applicableContexts(skill);
   if (applicable) children.push(applicable);
-  const contextualRules = contextualSkillRules(skill);
-  if (contextualRules) children.push(contextualRules);
   const variantRules = gameplayVariantRules(variants);
   if (variantRules.length) children.push(skillReferenceSection(variantRules, "Variant rules"));
   const context = restrictionsData && restrictionsContextSection(

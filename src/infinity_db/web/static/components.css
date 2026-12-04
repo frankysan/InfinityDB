@@ -1520,6 +1520,28 @@ h1>span {
   min-width: 0;
 }
 
+.scenario-skill-variants {
+  width: min(760px, 100%);
+  min-width: 0;
+}
+
+.skill-context-choice {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+  font-weight: 600;
+}
+
+.skill-context-choice select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.scenario-skill-variants > [hidden] {
+  display: none;
+}
+
 .skill-reference-description,
 .skill-reference-sources {
   display: grid;

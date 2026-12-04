@@ -92,6 +92,8 @@ Use these links to jump directly to a workstream:
     Extend consistent hierarchy and ordering to Weapon and Equipment pages;
     keep provenance, uncertainty, contextual links and developer-only boundaries.
     Preserve the distinct Compare section for editorial comparisons.
+    Contextual Skill pages now have an exact-definition selector; review the
+    Casevac, CivEvac and Activate Antenna pilot before Scenario-page reuse.
   - [ ] Reuse the same Skill card on Scenario pages and other applicable
     references, preserving exact contextual definitions and existing links.
   - [ ] Establish recognizable Weapon and Equipment card presentations using
