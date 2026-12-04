@@ -6502,6 +6502,19 @@ Report: `local/research/catalog-comparisons/systematic-278-final.json`.
 1,614/1,699 items reviewed, including 693/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 279 — shock infantry, specialists and concealed fire support
+
+Reconciled ten exact Army and Reinforcement occurrences across seven members
+for So-ra Kwon versus Jujak, Tensho versus Seed-Soldiers, and Wraith-1 versus
+Hexas. Distinguished standard and Reinforcement command options, two-form
+Hatching, detection, concealment, FTO and Hacker packages. Preserved previous
+Zúyǒng and Razor comparisons and explicit Order lists.
+
+Report: `local/research/catalog-comparisons/systematic-279-final.json`.
+871 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,618/1,699 items reviewed, including 697/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-jujak-shock-infantry",
+      "endpoints": [
+        "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e",
+        "search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27"
+      ]
+    },
+    {
+      "facet": "unit-economical-shasvastii-specialists",
+      "endpoints": [
+        "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32",
+        "search:dab67c17d41cd694a6995ab61a799ac4763d0e5b8a78006e0c66908709b9bd06"
+      ]
+    },
+    {
+      "facet": "unit-hidden-deployment-fire-support",
+      "endpoints": [
+        "search:dae4f6902773dd8771ee9af6e51a47c2fe9ccd647d0548ed05f10c7ede1f72ea",
+        "search:f0d437eb1c966f803c5edac5d10ac751784ea987c359d11816f9a1ef9ffabbb4"
+      ]
+    },
+    {
       "facet": "unit-pitcher-hacking-specialists",
       "endpoints": [
         "search:8eec84446a54239986ddf44590f26aef45cc4adb2d3260271319e638740da809",
@@ -8172,6 +8193,26 @@
     }
   },
   "itemReviews": {
+    "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "099e67d8e324249b580d2e4523ec1b56990f5210bd44852e207ef6120642e35f",
+      "reason": "Reconciled White Banner and Daebak Force occurrences, all four packages per variant, BS Attack (SR-1), Firewall, Minelayer versus NCO, costs and Regular Orders. Accepted comparison with Jujak."
+    },
+    "search:dab67c17d41cd694a6995ab61a799ac4763d0e5b8a78006e0c66908709b9bd06": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "aea789eaa940a461cac3895d174a59a749da11adcdd1746f6dc5d35135119757",
+      "reason": "Reconciled Shasvastii occurrence, three Regular specialist packages, Regeneration, Shock immunity, Journalist and equipment and weapon alternatives. Accepted comparison with Seed-Soldiers."
+    },
+    "search:dae4f6902773dd8771ee9af6e51a47c2fe9ccd647d0548ed05f10c7ede1f72ea": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7851bae1fe83fc40810e906e9639938de76942de871e8eca7e95d9d43c75c382",
+      "reason": "Reconciled Next Wave occurrence, detection visors, Marksmanship, three Regular packages and Hidden Deployment versus FTO differences. Accepted comparison with Hexas."
+    },
+    "search:f0d437eb1c966f803c5edac5d10ac751784ea987c359d11816f9a1ef9ffabbb4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7914ae9c0ee3138ba76a5bab14200774eb0a053b618ca54c526d75ded07bdb7b",
+      "reason": "Reconciled Neoterra occurrence, concealment, Counterintelligence, four Regular packages and sniper modifier, X Visor and Hacker alternatives. Accepted comparison with Wraith-1."
+    },
     "search:d6f9ab3a9bced87088a39bd0041c23a4801e43d3b674f2f57ce6ecca142deac6": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d0e012442a2fea78003cdc1f2bc99c88992746009c943c7821bf4947bcab5bb9",
@@ -9169,8 +9210,8 @@
     },
     "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "be9ba5915f821c252659824217cd1de66dd046b3672e12e15165a98e7557615d",
-      "reason": "Reconciled two Army occurrences and both forms; Hatching, forward deployment, concealment and specialist options. Accepted comparison with Razor."
+      "fingerprint": "5c815b16bc194a6ba7ecb5c167779afef4680a0afa0a08241504e52c6ead3b3b",
+      "reason": "Reconciled two Army occurrences and both forms; Hatching, forward deployment, concealment and specialist options. Accepted comparisons with Razor and Tensho."
     },
     "search:ed6d01e432a813be42992ddf9caef3be37c2bc1e75deeb9b09e8592f0038f9a2": {
       "status": "reviewed-with-comparisons",
@@ -10824,8 +10865,8 @@
     },
     "search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "606022874419a062a1842a3f599e9503b7a496ebad454cff4a7e57a0d7c98d86",
-      "reason": "Reconciled both exact variants and all three occurrences, eight standard and seven Reinforcement packages, Lieutenant versus NCO availability, Engineer, weapons, modifiers, Orders and AVA. Accepted comparison with Zúyǒng."
+      "fingerprint": "7f68cc1b8782fb901800e901c2e4152e955cdcef8eaf181fd1f447fc78c1cbac",
+      "reason": "Reconciled both exact variants and all three occurrences, eight standard and seven Reinforcement packages, Lieutenant versus NCO availability, Engineer, weapons, modifiers, Orders and AVA. Accepted comparisons with Zúyǒng and So-ra Kwon."
     },
     "search:f3a14209d12b3ff5c817ae5869bbf26d2ad2e9b9cfd37549efccdac11413b557": {
       "status": "reviewed-with-comparisons",
@@ -16244,6 +16285,310 @@
     }
   },
   "pairReviews": {
+    "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e|search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
+      "status": "accepted",
+      "fingerprint": "d9c45e7be7dffa0d19b63dceed718a2575744e73afd2d7985769eb4158cc84a0",
+      "reason": "Both are MOV 15-5, ARM 3, BTS 3, two-VITA Jujak heavy infantry with Courage, Dodge (+2.5), optional TinBot: Firewall (-6) and Regular Orders.",
+      "description": "So-ra Kwon has BS 14 rather than 13, BS Attack (SR-1), E/M Mine and Breaker Pistol; her 31–34-point standard zero-SWC packages combine MULTI Marksman Rifle and Light Shotgun or Combi Rifle (+1B) and Heavy Flamethrower, with Minelayer. Her 33–36-point Reinforcement packages retain the weapons but replace Minelayer with NCO. Ordinary Jujak cost 25–31 points in standard armies and 25–33 in Reinforcements, with broader choices including Breaker Combi Rifle, Vulkan Shotgun, Missile Launcher, Spitfire, Engineer and standard Lieutenant or Reinforcement NCO Spitfire. So-ra concentrates on enhanced ranged attacks and mine support, while Jujak cover more weapon and specialist roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/30",
+            "/filters/skills/41",
+            "/filters/equip/21",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/37",
+            "/filters/weapons/45",
+            "/filters/weapons/57",
+            "/filters/weapons/65",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/skills/3",
+            "/filters/skills/12",
+            "/filters/skills/17",
+            "/filters/skills/18",
+            "/filters/equip/9",
+            "/filters/weapons/6",
+            "/filters/weapons/7",
+            "/filters/weapons/8",
+            "/filters/weapons/14",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/26",
+            "/filters/extras/1",
+            "/filters/extras/2",
+            "/filters/extras/3",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/21",
+            "/filters/weapons/18",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/29",
+            "/filters/weapons/45",
+            "/filters/weapons/56",
+            "/filters/weapons/60",
+            "/filters/weapons/70",
+            "/filters/weapons/73",
+            "/filters/weapons/86",
+            "/filters/weapons/99",
+            "/filters/extras/1",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/31",
+            "/filters/skills/34",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/22",
+            "/filters/weapons/17",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/44",
+            "/filters/weapons/51",
+            "/filters/weapons/53",
+            "/filters/weapons/62",
+            "/filters/weapons/65",
+            "/filters/weapons/79",
+            "/filters/weapons/92",
+            "/filters/extras/1",
+            "/filters/extras/7"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "299-daebak-force.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/skills/3",
+            "/filters/skills/4",
+            "/filters/skills/12",
+            "/filters/skills/18",
+            "/filters/equip/1",
+            "/filters/equip/3",
+            "/filters/equip/9",
+            "/filters/weapons/5",
+            "/filters/weapons/7",
+            "/filters/weapons/8",
+            "/filters/weapons/10",
+            "/filters/weapons/18",
+            "/filters/weapons/21",
+            "/filters/weapons/24",
+            "/filters/weapons/29",
+            "/filters/weapons/31",
+            "/filters/weapons/35",
+            "/filters/weapons/38",
+            "/filters/extras/1",
+            "/filters/extras/3"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:261b9e393862903aa9932e62a1b713e8d9337bbe7ceb3a17924e905e231b2d32|search:dab67c17d41cd694a6995ab61a799ac4763d0e5b8a78006e0c66908709b9bd06": {
+      "status": "accepted",
+      "fingerprint": "bed2389c0897660e91b3cff3147610715968d800668efc41a26042c73706ca09",
+      "reason": "Both offer economical Regular Shasvastii infantry with BS 11, ARM 0, BTS 3 and one VITA in their mobile profiles, with zero-SWC close-range and objective-support packages.",
+      "description": "Tensho cost 14–16 points and have WIP 14, Specialist Operative, Regeneration, Immunity (Shock), Stealth and Warhorse, with Boarding Shotgun and Nanopulser or Submachine Gun packages including Journalist or E/Mitter and Disco Baller alternatives. Seed-Soldiers cost 15–18 points and begin with a distinct Seed-Embryo profile carrying Camouflage (1 Use), Forward Deployment (+20), Mimetism (-3) and Transmutation (Hatching); their Developed Shape has WIP 13. Their packages include Chest Mine, Panzerfaust and Boarding Shotgun or Combi Rifle, with Forward Observer and Paramedic options. Tensho provide immediate specialist utility and recovery, while Seed-Soldiers emphasize forward placement and their two-form deployment mechanic.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/skills/23",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/skills/68",
+            "/filters/skills/70",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/32",
+            "/filters/weapons/40",
+            "/filters/weapons/64",
+            "/filters/weapons/68",
+            "/filters/weapons/84",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/21",
+            "/filters/skills/24",
+            "/filters/skills/40",
+            "/filters/skills/44",
+            "/filters/skills/51",
+            "/filters/skills/56",
+            "/filters/equip/17",
+            "/filters/weapons/17",
+            "/filters/weapons/18",
+            "/filters/weapons/25",
+            "/filters/weapons/26",
+            "/filters/weapons/43",
+            "/filters/weapons/65",
+            "/filters/weapons/66",
+            "/filters/weapons/68",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/27"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/21",
+            "/filters/skills/24",
+            "/filters/skills/39",
+            "/filters/skills/43",
+            "/filters/skills/50",
+            "/filters/skills/55",
+            "/filters/equip/17",
+            "/filters/weapons/14",
+            "/filters/weapons/15",
+            "/filters/weapons/22",
+            "/filters/weapons/23",
+            "/filters/weapons/41",
+            "/filters/weapons/66",
+            "/filters/weapons/67",
+            "/filters/weapons/69",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/15",
+            "/filters/extras/30"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:dae4f6902773dd8771ee9af6e51a47c2fe9ccd647d0548ed05f10c7ede1f72ea|search:f0d437eb1c966f803c5edac5d10ac751784ea987c359d11816f9a1ef9ffabbb4": {
+      "status": "accepted",
+      "fingerprint": "5c89a7f2c1a1ff48f6defc36466d32e957f371a13adbf95ed6e524fb79e4193a",
+      "reason": "Both provide concealed Regular ranged support with Hidden Deployment and Surprise Attack (-3) options, MULTI Sniper Rifle, Courage and Immunity (Shock).",
+      "description": "Wraith-1 have BS 12, ARM 2, Mimetism (-3), Marksmanship, MSV L1 and Biometric Visor. Their 25–28-point packages include a hidden MULTI Sniper Rifle, a hidden Forward Deployment (+10) MULTI Marksman Rifle or a Forward Deployment FTO marksman without Hidden Deployment and Surprise Attack. Hexas have BS 13, ARM 1, Camouflage, Mimetism (-6), Stealth and Counterintelligence; their 27–31-point packages offer a MULTI Sniper Rifle (PS=4), Spitfire with X Visor, or Combi Rifle hackers with Hacking Device or Killer Hacking Device. Wraith-1 favor detection and accurate marksman fire, while Hexas offer stronger concealment, command support and hacking alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/8",
+            "/filters/skills/31",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/equip/4",
+            "/filters/equip/19",
+            "/filters/weapons/17",
+            "/filters/weapons/22",
+            "/filters/weapons/65",
+            "/filters/weapons/68",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/45",
+            "/filters/skills/51",
+            "/filters/skills/77",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/25",
+            "/filters/weapons/25",
+            "/filters/weapons/29",
+            "/filters/weapons/38",
+            "/filters/weapons/63",
+            "/filters/weapons/65",
+            "/filters/weapons/66",
+            "/filters/weapons/77",
+            "/filters/weapons/81",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/39",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:8eec84446a54239986ddf44590f26aef45cc4adb2d3260271319e638740da809|search:d6f9ab3a9bced87088a39bd0041c23a4801e43d3b674f2f57ce6ecca142deac6": {
       "status": "accepted",
       "fingerprint": "dccc7aa0a4503fbb0a1d68b2b78985238e1178668906b51d7a4c4a5fb6a61e40",
