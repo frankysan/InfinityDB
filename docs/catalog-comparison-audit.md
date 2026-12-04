@@ -6878,6 +6878,37 @@ The systematic research inventory is complete. This does not imply
 exhaustive all-pairs coverage or runtime publication: applicability and
 publication remain separate reviewed decisions.
 
+### Incremental migration — ITS 16 and Survival Horror
+
+After Scenario Skill consolidation, the inventory contains 1,728 items.
+The scoped fingerprint migration first restored 853 Army expansion item
+reviews and 506 pairs using the matched normalized Army exports.
+
+Reconstructed the pre-integration endpoint fingerprint algorithm from
+commit `380657940f5d1c12bcd84b4082e0203fec39678d`, applying its exact
+legacy publication pins to the current read models. Restored only decisions
+whose original endpoint evidence was reproduced, whose comparison scope
+and mappings remained unchanged, and whose dependent decisions resolved.
+Verified all six original Core/ITS 17/ITS 18 PDF hashes. The ITS 17
+collection-title changes were normalized solely for the legacy check;
+CivEvac/Casevac classification changes were not normalized away. The older
+shared-library checksum did not match the current file, but Git showed
+no library change from the pre-integration commit and the reconstructed
+legacy Scenario fingerprints matched.
+
+The proposal matched 830 prior non-expansion endpoint fingerprints.
+Applied 519 fingerprint-only changes: 170 catalog, 67 semantic and 36
+Scenario item reviews, 144 pair reviews and 102 applicability decisions.
+No comparison descriptions, evidence locators or dispositions changed.
+
+Final report: `local/research/catalog-comparisons/incremental-reconciled-final.json`.
+1,674/1,728 reviewed; 908 accepted and twelve rejected pairs, sixteen
+stale pairs; all 329 applicability decisions current. No missing or
+orphan decisions. Remaining work: 21 stale Skill items and four stale
+Evacuation/Outbreak Scenario versions; five new Skill items and 24 new
+Scenarios. Review the changed families and affected neighbors, then the
+new Scenarios and Skills, including new cross-version candidates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
