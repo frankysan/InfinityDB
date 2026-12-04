@@ -6398,6 +6398,19 @@ Report: `local/research/catalog-comparisons/systematic-270-final.json`.
 1,589/1,699 items reviewed, including 668/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 271 — economical infantry and engineering support
+
+Reconciled nineteen distinct Army and Reinforcement occurrences for Gūdǎn
+versus Daylami, Kulak versus Blade-Ops, and Brawlers versus Blade-Ops.
+Preserved Regular and Irregular distinctions, Army-specific AVA and SWC,
+Reinforcement weapon and Order differences, and the previous Daylami
+comparison with Naffatun.
+
+Report: `local/research/catalog-comparisons/systematic-271-final.json`.
+853 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,593/1,699 items reviewed, including 672/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
