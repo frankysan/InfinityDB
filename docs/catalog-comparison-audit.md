@@ -6621,6 +6621,18 @@ Report: `local/research/catalog-comparisons/systematic-287-final.json`.
 1,638/1,699 items reviewed, including 717/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 288 — resilient firepower and character specialists
+
+Reconciled eight exact Army and Reinforcement occurrences across eight archive
+members for Kyosot versus Genbutai and Corax Hasht versus Uma Sørensen.
+Distinguished offensive BS modifiers, specialist packages, Combat Instinct,
+deployment and concealment options, and the Reinforcement PARA CC Weapon modifier.
+
+Report: `local/research/catalog-comparisons/systematic-288-final.json`.
+891 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,642/1,699 items reviewed, including 721/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

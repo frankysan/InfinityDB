@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-resilient-modified-firepower-infantry",
+      "endpoints": [
+        "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f",
+        "search:facb591d6f34896387fa65d49a8fcd76ae7fd05b9da149f915545f252d583c19"
+      ]
+    },
+    {
+      "facet": "unit-combat-instinct-character-specialists",
+      "endpoints": [
+        "search:fcef91e5d463b8bf64fa29684a0f660a5073c1ea5ae62a6365967eee84019d1d",
+        "search:feef08839c36a7645c042e33b10354cf67e4a5eb30214b721000f8d92391e4b9"
+      ]
+    },
+    {
       "facet": "unit-o12-airborne-demolition",
       "endpoints": [
         "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27",
@@ -8319,6 +8333,26 @@
     }
   },
   "itemReviews": {
+    "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f9ce29078c4156d6034a483ef5602028a5872015e20f56c7035323cd1c6e0933",
+      "reason": "Reconciled Morat occurrence and all three Regular packages, BS Attack (T2, +1SD), Mimetism, visor equipment, AP weapons and melee modifiers. Accepted comparison with Genbutai."
+    },
+    "search:facb591d6f34896387fa65d49a8fcd76ae7fd05b9da149f915545f252d583c19": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7a27e0d2e50b546a2ba3977419088296a741a5b5e84ef08e5ab9e014df0faf48",
+      "reason": "Reconciled JSA, Oban and Hayabusa Reinforcement occurrences, five Regular packages per variant, Immunity (AP, Shock), BS Attack (SR-1), specialist and NCO options, and Reinforcement PARA CC Weapon modifier difference. Accepted comparison with Kyosot."
+    },
+    "search:fcef91e5d463b8bf64fa29684a0f660a5073c1ea5ae62a6365967eee84019d1d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9a67c04255b00abcdf2844257c3e5229cb502d04086963c017f6a8debe8d6987",
+      "reason": "Reconciled Shasvastii occurrence, four Regular packages, Combat Instinct, Nanoscreen, No Cover, No Wound Incapacitation, Strategic Deployment and Minelayer options. Accepted comparison with Uma Sørensen."
+    },
+    "search:feef08839c36a7645c042e33b10354cf67e4a5eb30214b721000f8d92391e4b9": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "34c6aa77677d9ee71b8dc105bbaeab628311943e4b1c48df14f54050851d5703",
+      "reason": "Reconciled three Army occurrences, all four packages, Combat Instinct, concealed forward deployment, X Visor FTO alternatives and explicit Lieutenant Orders. Accepted comparison with Corax Hasht."
+    },
     "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3d92c70e817ecb534d7198dedd3877030c98f1188f82d33c0e3c979437cd341e",
@@ -16511,6 +16545,271 @@
     }
   },
   "pairReviews": {
+    "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f|search:facb591d6f34896387fa65d49a8fcd76ae7fd05b9da149f915545f252d583c19": {
+      "status": "accepted",
+      "fingerprint": "14ba33944ce972b22f9aa57744b3af9f63b3d6280fdbd6f3c848f499359c6cac",
+      "reason": "Both are Regular infantry with BS 13, WIP 13, ARM 3, BTS 6, one VITA, Religious Troop, Warhorse, Immunity (Shock) and modified BS Attack.",
+      "description": "Kyosot have PH 12, CC 19, Mimetism (-3), Multispectral Visor L2, X Visor, BS Attack (T2, +1SD) and CC Attack (-3). Their three 23–31-point zero-SWC packages use AP Marksman Rifle or AP Submachine Gun, AP Heavy Pistol and Shock CC Weapon (PS=7), with a Chain-colt alternative. Genbutai have PH 11, CC 18, Immunity (AP) and BS Attack (SR-1). Their five 18–29-point packages include Boarding Shotgun, Paramedic, Submachine Gun Engineer, MULTI Rifle Specialist Operative and Red Fury NCO. JSA and Oban packages share the same costs; the Hayabusa Reinforcement Red Fury package lacks the PARA CC Weapon (-6) modifier found in the standard package. Kyosot specialize in offensive shooting; Genbutai provide broader objective, repair and command-order support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/skills/8",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/skills/65",
+            "/filters/equip/18",
+            "/filters/equip/21",
+            "/filters/weapons/5",
+            "/filters/weapons/6",
+            "/filters/weapons/11",
+            "/filters/weapons/25",
+            "/filters/weapons/80",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/43",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1199-hayabusa.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/skills/5",
+            "/filters/skills/8",
+            "/filters/skills/12",
+            "/filters/skills/15",
+            "/filters/skills/17",
+            "/filters/skills/18",
+            "/filters/skills/19",
+            "/filters/skills/26",
+            "/filters/equip/2",
+            "/filters/equip/5",
+            "/filters/weapons/4",
+            "/filters/weapons/5",
+            "/filters/weapons/8",
+            "/filters/weapons/12",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/25",
+            "/filters/weapons/26",
+            "/filters/weapons/29",
+            "/filters/weapons/31",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/16",
+            "/filters/skills/24",
+            "/filters/skills/29",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/64",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/26",
+            "/filters/weapons/32",
+            "/filters/weapons/49",
+            "/filters/weapons/65",
+            "/filters/weapons/68",
+            "/filters/weapons/69",
+            "/filters/weapons/76",
+            "/filters/weapons/88",
+            "/filters/extras/1",
+            "/filters/extras/21",
+            "/filters/extras/46",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1103-oban.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/skills/16",
+            "/filters/skills/24",
+            "/filters/skills/29",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/64",
+            "/filters/equip/10",
+            "/filters/equip/16",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/30",
+            "/filters/weapons/47",
+            "/filters/weapons/62",
+            "/filters/weapons/65",
+            "/filters/weapons/66",
+            "/filters/weapons/72",
+            "/filters/weapons/83",
+            "/filters/extras/1",
+            "/filters/extras/21",
+            "/filters/extras/45",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:fcef91e5d463b8bf64fa29684a0f660a5073c1ea5ae62a6365967eee84019d1d|search:feef08839c36a7645c042e33b10354cf67e4a5eb30214b721000f8d92391e4b9": {
+      "status": "accepted",
+      "fingerprint": "10bb77b193f9ba7d60c958fee2499a7f392325487305a339732a0d6ac89252e1",
+      "reason": "Both are character infantry specialists with BS 13, PH 11, WIP 13, BTS 3, one VITA, Combat Instinct, Specialist Operative, Stealth, Immunity (Shock) and alternative ranged packages.",
+      "description": "Uma Sørensen has ARM 3, Mimetism (-3), Terrain (Total) and Climbing Plus. Her 27-point Submachine Gun (+1B) package adds Camouflage, Surprise Attack (-3), Forward Deployment (+20) and E/M Mine. Her 23–25-point FTO packages use X Visor with either the Submachine Gun or Breaker Combi Rifle (PS=6), including a Lieutenant alternative; all four cost zero SWC. Corax Hasht has ARM 2, CC 19, Shasvastii, No Wound Incapacitation, Nanoscreen and No Cover. His four 29–33-point packages cost 0.5–1 SWC and offer Red Fury, AP Spitfire or AP Submachine Gun with E/Mitter and AP Mine; Strategic Deployment and Minelayer are available on specific options. Uma emphasizes mobile objective work, concealment and command flexibility; Hasht emphasizes resilient specialist firepower and deployment support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/21",
+            "/filters/skills/30",
+            "/filters/skills/35",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/64",
+            "/filters/equip/25",
+            "/filters/weapons/18",
+            "/filters/weapons/21",
+            "/filters/weapons/37",
+            "/filters/weapons/77",
+            "/filters/weapons/83",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/41",
+            "/filters/extras/46",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/34",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/62",
+            "/filters/equip/23",
+            "/filters/weapons/17",
+            "/filters/weapons/20",
+            "/filters/weapons/36",
+            "/filters/weapons/76",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/8",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/33",
+            "/filters/skills/36",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/62",
+            "/filters/equip/21",
+            "/filters/weapons/17",
+            "/filters/weapons/20",
+            "/filters/weapons/36",
+            "/filters/weapons/78",
+            "/filters/weapons/84",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/9",
+            "/filters/extras/42",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/skills/19",
+            "/filters/skills/34",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/skills/59",
+            "/filters/skills/66",
+            "/filters/skills/67",
+            "/filters/equip/21",
+            "/filters/weapons/8",
+            "/filters/weapons/10",
+            "/filters/weapons/11",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/40",
+            "/filters/weapons/73",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27|search:fdff72ad6d8cc92df3630d634f2b2d84649de7817d482cf313b9312c2cdf6d3d": {
       "status": "accepted",
       "fingerprint": "59ad4cf9059e067cb518fbd668fff149c28274255ab5d0c734e9dbcf7aa79f06",
