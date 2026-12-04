@@ -7081,6 +7081,29 @@ Coverage: 1,716/1,728 reviewed (57/64 Scenarios), 970 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates.
 
+### Incremental ITS 16 server, room and supply comparisons
+
+Reviewed Mindwipe, Panic Room and Supplies using bilingual ITS 16 mission
+text and six original diagram pages (EN 46, 49 and 52; ES 28, 49 and 52),
+retaining established later-season and Core evidence.
+
+- Mindwipe: Double Bind and both Critical Intervention versions share
+  activation or server-related objectives, but Mindwipe has irreversible
+  Console activation, Rogue AI identification and nonrepairable Servers.
+- Panic Room: compare all three Last Launch versions, distinguishing
+  room domination, Essential Personnel, expanding plague and protective
+  Antennas from Tower extraction. Retain the earlier Biotechvore pair.
+- Supplies: compare both Provisioning versions and Core Supplies; preserve
+  Specialist extraction, carrying limits, control, different scoring,
+  fixed Doctor/Paramedic Bonus and INTELCOM Counterespionage.
+
+Nine new pairs accepted and nine previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-server-room-supply-final.json`.
+Coverage: 1,719/1,728 reviewed (60/64 Scenarios), 979 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

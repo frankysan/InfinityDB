@@ -2,6 +2,69 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-mindwipe-double-bind-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:mindwipe",
+        "scenario:its-18@2026.09.11:double-bind"
+      ]
+    },
+    {
+      "facet": "scenario-mindwipe-critical-intervention-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:mindwipe",
+        "scenario:its-17@0.2:critical-intervention"
+      ]
+    },
+    {
+      "facet": "scenario-mindwipe-critical-intervention-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:mindwipe",
+        "scenario:its-18@2026.09.11:critical-intervention"
+      ]
+    },
+    {
+      "facet": "scenario-panic-room-last-launch-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:last-launch",
+        "scenario:its-16@0.2:panic-room"
+      ]
+    },
+    {
+      "facet": "scenario-panic-room-last-launch-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:panic-room",
+        "scenario:its-17@0.2:last-launch"
+      ]
+    },
+    {
+      "facet": "scenario-panic-room-last-launch-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:panic-room",
+        "scenario:its-18@2026.09.11:last-launch"
+      ]
+    },
+    {
+      "facet": "scenario-supplies-provisioning-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supplies",
+        "scenario:its-17@0.2:provisioning"
+      ]
+    },
+    {
+      "facet": "scenario-supplies-provisioning-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supplies",
+        "scenario:its-18@2026.09.11:provisioning"
+      ]
+    },
+    {
+      "facet": "scenario-supplies-supplies-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supplies",
+        "scenario:n5-core@5.3:supplies"
+      ]
+    },
+    {
       "facet": "scenario-firefight-firefight-functional",
       "endpoints": [
         "scenario:its-16@0.2:firefight",
@@ -8886,6 +8949,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:mindwipe": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3391e7c1fc3be30554f02daf60a7e72996e7605b7f8d2f0d59a653bdb06f73b9",
+      "reason": "Reviewed bilingual Server destruction and preservation, Console activation and Rogue AI determination, Data Pack and Data Erasure, Hacker Bonus, and source diagram geometry. Accepted comparisons with Double Bind and both Critical Intervention versions."
+    },
+    "scenario:its-16@0.2:panic-room": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "68ee0f96cfc9da11e03fccaa4589378b18159ecb10ad4159ca5d3014209d55e9",
+      "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons."
+    },
+    "scenario:its-16@0.2:supplies": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6b2965e5d260d441e2d21d399e43113aa14b210af64fae2fcc7ebe5af08b271e",
+      "reason": "Reviewed bilingual extraction, pickup, carrying and control, fixed Doctor/Paramedic Bonus, QAZ Creatures, INTELCOM Counterespionage, scoring and diagram geometry. Accepted both Provisioning comparisons and Core Supplies comparison."
+    },
     "scenario:its-16@0.2:firefight": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "270cbf12d488dda3eaaf97ca0daebf1cf614f1965f799fa3c664ecc4f40f0f06",
@@ -8943,8 +9021,8 @@
     },
     "scenario:its-16@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "25bb5128d38ef9a2184b9af1074de998e721857cb16a7411f0b3291357988ed5",
-      "reason": "Reviewed bilingual ID acquisition/transfer/extraction, Peripheral point wording, scoring, Baggage, Tower and gates, deployment table/map discrepancies and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+      "fingerprint": "c6761b7e95b3fecbc0d66ac0fe3c9703332a92073e0b4a8defa15db6e7cf2ab0",
+      "reason": "Reviewed bilingual ID acquisition/transfer/extraction, Peripheral point wording, scoring, Baggage, Tower and gates, deployment table/map discrepancies and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-16@0.2:superiority": {
       "status": "reviewed-with-comparisons",
@@ -8978,8 +9056,8 @@
     },
     "scenario:its-18@2026.09.11:double-bind": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9e27552fb2ca5910cdedeb351b996a2e40de821048d98700579b4f0a9a3732c9",
-      "reason": "Reviewed three mutually exclusive objective sets and selection order, Sabotage-only targeting, ADS, destruction cap, intact and destroyed Antenna activation, Zones of Influence, Baggage, bilingual Shasvastii wording, secondary and Classified scoring and endings. Accepted Corporate Appropriation comparison."
+      "fingerprint": "b4ac13d0389395fecd5033c7ce710ebf933520f89d9b896d8602d6ec27cf4ab8",
+      "reason": "Reviewed three mutually exclusive objective sets and selection order, Sabotage-only targeting, ADS, destruction cap, intact and destroyed Antenna activation, Zones of Influence, Baggage, bilingual Shasvastii wording, secondary and Classified scoring and endings. Accepted Corporate Appropriation comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-18@2026.09.11:neutralization": {
       "status": "reviewed-with-comparisons",
@@ -9003,8 +9081,8 @@
     },
     "scenario:n5-core@5.3:supplies": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "20c2a5c6e7efcece8e9fb37a5ee1fd95e0f877cfc4d738ad2fbf0519c6385b47",
-      "reason": "Reviewed three accessible boxes, control awards, Specialist pickup and one-box limit, contested carriage, reconciled marker geometry and minimum-VP ending. Accepted ITS 18 Provisioning comparison."
+      "fingerprint": "8cc7081e33ebb157d6f0580bd55efedc39b479ce94ba453e7f07757acf0df9c1",
+      "reason": "Reviewed three accessible boxes, control awards, Specialist pickup and one-box limit, contested carriage, reconciled marker geometry and minimum-VP ending. Accepted ITS 18 Provisioning comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-17@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
@@ -9028,13 +9106,13 @@
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "02c5f6f52376e8a76a3e19bc1e4429e70030db7ad85937eed8f415097a3109b4",
-      "reason": "Reviewed role-specific scoring and six thresholds, printed award sum, Defender Command Token choices, enemy Model reactions, STR 1 in both languages, Data Pack and Inhibitor, room geometry, INTELCOM and endings. Accepted ITS 18 comparison."
+      "fingerprint": "9225239159162bf73c24fe85cada83f5c9b33190e8c6809707868f10247a1a3f",
+      "reason": "Reviewed role-specific scoring and six thresholds, printed award sum, Defender Command Token choices, enemy Model reactions, STR 1 in both languages, Data Pack and Inhibitor, room geometry, INTELCOM and endings. Accepted ITS 18 comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-18@2026.09.11:critical-intervention": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "35d38df589b6579d1dd99b16b20c3f83f6ede91108aa621949d8d943c4ff261d",
-      "reason": "Reviewed matching asymmetric objectives, deployment and defense options, Attacker Model reaction wording, Spanish STR omission, extraction and Inhibitor, bilingual room, Shasvastii and INTELCOM differences and endings. Accepted ITS 17 comparison."
+      "fingerprint": "88a9752752337ab1ef8dcb683b57021ea2aa9c372cafa9f35af23a23bd92fc17",
+      "reason": "Reviewed matching asymmetric objectives, deployment and defense options, Attacker Model reaction wording, Spanish STR omission, extraction and Inhibitor, bilingual room, Shasvastii and INTELCOM differences and endings. Accepted ITS 17 comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-17@0.2:akial-interference": {
       "status": "reviewed-with-comparisons",
@@ -9098,13 +9176,13 @@
     },
     "scenario:its-17@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8bef58401642624f7f9306633633d893a743c741fad7a2ca152b74779848615f",
-      "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
+      "fingerprint": "ae4fdac88453f48f9abcddde0417479f6b2635e24454dbddfd031b8bbd7c2ab2",
+      "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-18@2026.09.11:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "58858665abad36516ddcb0186cb1b859cb03e16f6a0f5d784a199863d6ed3437",
-      "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
+      "fingerprint": "7817b5d62add9caa4a82c7cf6729e560563ee795cae41dcbeac55348c8c20d89",
+      "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-17@0.2:battleground": {
       "status": "reviewed-with-comparisons",
@@ -9128,13 +9206,13 @@
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9a1039702420bbb363d0562c6c804a316c0b71dc5aeed7537f4274124a43c22a",
-      "reason": "Reviewed four Supply Boxes, Safe Area scoring and placement, extraction contact discrepancy, explicit enemy Safe Area pickup and full-inside deposition, empty Coffin marking, Specialist and Baggage rules, Tactical Support and endings. Accepted ITS 18 comparison."
+      "fingerprint": "a762087955bb7f4a61a6e32f8ed0d9773751940257551174e8379f5b06c34ad6",
+      "reason": "Reviewed four Supply Boxes, Safe Area scoring and placement, extraction contact discrepancy, explicit enemy Safe Area pickup and full-inside deposition, empty Coffin marking, Specialist and Baggage rules, Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-18@2026.09.11:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "831ecc9bb9ac58a6fd786a49a89f0f61ca130621d1bf707a3b84e33a6a665d43",
-      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison. Also reviewed Data-Harvest's extraction, activation in enemy territory and specialized neutralization. Accepted functional comparison."
+      "fingerprint": "5c9445ee413088fe1c1a7fcf13e4d7c242c918fa679ebf17242768efec13716e",
+      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison. Also reviewed Data-Harvest's extraction, activation in enemy territory and specialized neutralization. Accepted functional comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
@@ -17468,6 +17546,443 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:mindwipe|scenario:its-18@2026.09.11:double-bind": {
+      "status": "accepted",
+      "fingerprint": "d8b50c4569a3be5ecce36aaf2f4906151cd4cab4cd5c5e78a980ff4db9aea071",
+      "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
+      "description": "Both combine Specialist activation with destructible scenario objects and Anti-materiel CC or D-Charges damage. Mindwipe has six owner-specific Servers (ARM 4, BTS 6, STR 2) and two one-use Consoles; activation identifies the enemy Rogue AI Server and unlocks attacks from round two. It scores Rogue AI destruction and preservation, comparative Server destruction and Console activation. Double Bind instead uses three Antennas (ARM/BTS 5, STR 3), competing Encryption, Sabotage or Secure Vector objectives, and fixed-roll automated CC defense. Mindwipe Servers cannot be repaired, unlike Double Bind Antennas, and can be attacked using the designated Hacker's Data Erasure program. Both have three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            44,
+            45,
+            46
+          ],
+          "section": "Mindwipe"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            26,
+            27,
+            28
+          ],
+          "section": "Borrado de Memoria"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "section": "Double Bind"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "section": "Doble Vínculo"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:mindwipe|scenario:its-17@0.2:critical-intervention": {
+      "status": "accepted",
+      "fingerprint": "f5f805299363848ce3ad66efda09f0556935d1e1c7cfde23405ac0d9d4cfe353",
+      "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
+      "description": "Both use server-themed objectives and Specialist interaction, but Mindwipe is a symmetric destruction mission with three Servers in each rear Deployment Zone. One-use Console activation identifies the Rogue AI Server by a die roll, unlocks attacks from round two and permits a designated Hacker's Data Erasure attacks. Critical Intervention assigns asymmetric Attacker/Defender roles, with a central Server Room, Data Pack extraction, Inhibitor unlocking, defense-system control and Turrets. Mindwipe scores comparative Server destruction and preservation rather than extraction and room control. Its Hacker Bonus is a fixed WIP+3 and two-roll activation allowance. Both include Classified scoring and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            44,
+            45,
+            46
+          ],
+          "section": "Mindwipe"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            26,
+            27,
+            28
+          ],
+          "section": "Borrado de Memoria"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "section": "Critical Intervention"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "section": "Intervención Crítica"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:mindwipe|scenario:its-18@2026.09.11:critical-intervention": {
+      "status": "accepted",
+      "fingerprint": "563eb13de478b6a83054a26a9ce89c26fda1f68181655125bae9fc72dd6005c2",
+      "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
+      "description": "Both use server-themed objectives and Specialist interaction, but Mindwipe is a symmetric destruction mission with three Servers in each rear Deployment Zone. One-use Console activation identifies the Rogue AI Server by a die roll, unlocks attacks from round two and permits a designated Hacker's Data Erasure attacks. Critical Intervention assigns asymmetric Attacker/Defender roles, with a central Server Room, Data Pack extraction, Inhibitor unlocking, defense-system control and Turrets. Mindwipe scores comparative Server destruction and preservation rather than extraction and room control. Its Hacker Bonus is a fixed WIP+3 and two-roll activation allowance. Both include Classified scoring and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            44,
+            45,
+            46
+          ],
+          "section": "Mindwipe"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            26,
+            27,
+            28
+          ],
+          "section": "Borrado de Memoria"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "section": "Critical Intervention"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "section": "Intervención Crítica"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:last-launch|scenario:its-16@0.2:panic-room": {
+      "status": "accepted",
+      "fingerprint": "58438ac9c6ab127dcd05bef5e913f36f4bb3a2616f77a5284ac64c7cba904f7d",
+      "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
+      "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            41,
+            42,
+            43
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            57,
+            58,
+            59
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:panic-room|scenario:its-17@0.2:last-launch": {
+      "status": "accepted",
+      "fingerprint": "861dccd9aa917536b35c73bdf7f8bb59067f29975414341eba3e6d3df287f852",
+      "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
+      "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:panic-room|scenario:its-18@2026.09.11:last-launch": {
+      "status": "accepted",
+      "fingerprint": "b10017568144cbe090438ce5ee3a6ac67f01cca5c72daa355d794031c85780e2",
+      "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
+      "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supplies|scenario:its-17@0.2:provisioning": {
+      "status": "accepted",
+      "fingerprint": "dd23f50af4d63659301849a0479fc3ef575e2c65b9be9326bd8d6f7457fc6733",
+      "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
+      "description": "Both require Specialist WIP extraction from Tech-Coffins, permit accessible Box pickup by ordinary Troopers, Model-only carrying and two Boxes with Baggage, and exclude contested or Null carriers from control. ITS 16 Supplies places three single-Box Coffins on the centerline, awards 2 OP per controlled Box, 1 for controlling more, 1 for denying any enemy control and two Classified OP. Provisioning instead has four Boxes in three diagonal Coffins, opposed corner deployments, Safe Area deposition and recovery, and 1 OP per controlled Box plus Safe Area objectives. Supplies uses the fixed Doctor/Paramedic WIP+3 and two-roll bonus, QAZ Creatures and INTELCOM Counterespionage rather than Operational Learning. Both end after three rounds or on Retreat!. ITS 16 removes an emptied Coffin Token or marks retained scenery; ITS 17 explicitly marks emptied Coffins.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Supplies"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Suministros"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "section": "Reabastecimiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supplies|scenario:its-18@2026.09.11:provisioning": {
+      "status": "accepted",
+      "fingerprint": "0b39c682956e6d2182b958a19bf59a8f2edacdc2aff7f7b6dbbd71211e0a1d16",
+      "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
+      "description": "Both require Specialist WIP extraction from Tech-Coffins, permit accessible Box pickup by ordinary Troopers, Model-only carrying and two Boxes with Baggage, and exclude contested or Null carriers from control. ITS 16 Supplies places three single-Box Coffins on the centerline, awards 2 OP per controlled Box, 1 for controlling more, 1 for denying any enemy control and two Classified OP. Provisioning instead has four Boxes in three diagonal Coffins, opposed corner deployments, Safe Area deposition and recovery, and 1 OP per controlled Box plus Safe Area objectives. Supplies uses the fixed Doctor/Paramedic WIP+3 and two-roll bonus, QAZ Creatures and INTELCOM Counterespionage rather than Operational Learning. Both end after three rounds or on Retreat!. ITS 16 removes emptied Coffin Tokens or marks retained scenery; ITS 18 English likewise removes emptied Tokens.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Supplies"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Suministros"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ],
+          "section": "Reabastecimiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supplies|scenario:n5-core@5.3:supplies": {
+      "status": "accepted",
+      "fingerprint": "ea1976d16ab03cafb0d27790559c50277e004f348fb91dcb7f85b9adc6c0d291",
+      "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
+      "description": "Both use three centerline Supply Boxes, opposing rear Deployment Zones, Model-only carriage, and uncontested non-Null carrier control. ITS 16 starts with Boxes inside Tech-Coffins and requires Specialist WIP extraction, after which any Trooper may pick up an accessible Box without a Roll; Baggage permits two Boxes. Core N5.3 starts with accessible Boxes, limits pickup to Specialists and carrying to one. ITS 16 awards 2 OP per controlled Box, 1 for more, 1 for denying enemy control and two Classified OP; Core awards 2 per Box, 2 for more and 2 for all. ITS 16 adds Doctor/Paramedic Bonus, QAZ Creatures and INTELCOM Counterespionage. ITS 16 uses the Retreat! ending rather than Core's minimum surviving VP threshold.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Supplies"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51,
+            52
+          ],
+          "section": "Suministros"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            153,
+            154
+          ],
+          "section": "Supplies"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            157,
+            158
+          ],
+          "section": "Suministros"
+        }
+      ]
+    },
     "scenario:its-16@0.2:firefight|scenario:n5-core@5.3:firefight": {
       "status": "accepted",
       "fingerprint": "38393c4ae33761bf6a6bf711e13be245f6471b557a0f65611f017a381c5b8210",
