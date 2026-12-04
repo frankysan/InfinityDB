@@ -166,7 +166,7 @@ def test_invalid_shared_skill_references_fail_closed(mutation: str, expected: st
 @pytest.mark.parametrize(("mutation", "message"), [
     ("invalid-page", "exact positive source pages"),
     ("unreviewed-import", "reviewed source evidence"),
-    ("incomplete-import", "Only versioned Skills"),
+    ("incomplete-import", "Imported provenance requires a supported versioned component"),
 ])
 def test_shared_skill_metadata_fails_closed(mutation: str, message: str) -> None:
     document = _source()

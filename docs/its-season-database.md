@@ -124,6 +124,9 @@ catalog and Search, with explicit scenario/season applicability. Reviewed
 contextual overrides and distinct pinned versions may share that identity,
 while legacy season/scenario Skill routes and cards continue to work.
 Conflicting unmodified facts for the same pinned version still fail closed.
+Every new or revised publication must follow the
+[Scenario Skill identity review](data-model-scenarios.md#scenario-skill-identity-review-when-adding-scenarios)
+before catalog acceptance.
 
 **Season-wide ITS Skills (implemented):** ITS 18 2026.09.11 publishes
 CivEvac (Common Basic Short Skill, pp. 22–23), Casevac (Common Short

@@ -12,9 +12,13 @@ are not retroactively relabeled.
 
 ### Player summary
 
-- No player-facing changes.
+- ITS 16 actions now share existing Scenario Skill pages where their functions match,
+  with exact rules and citations retained for each scenario.
 
 ### Fixed
+
+- **Data processing + Web backend:** Consolidated reviewed ITS 16 Scenario Skill
+  occurrences into existing Core/ITS canonical identities, retaining scoped routes.
 
 - **Project infrastructure + Deployment:** Migrated Python package license metadata to the
   supported setuptools format and ensured that the MIT license and third-party notices

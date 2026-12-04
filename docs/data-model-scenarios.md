@@ -66,6 +66,36 @@ pinned version or conflicting origins still fail closed; a reviewed override
 or distinct pinned version may differ. Similar names alone do not establish
 equivalence. Core and season databases remain independently materialized.
 
+#### Scenario Skill identity review when adding scenarios
+
+Every new or revised scenario publication (Core, ITS or casual) must complete
+a Scenario Skill identity review in the same integration change, before its
+catalog is accepted or comparison inventory is generated.
+
+1. Enumerate all authored Skill occurrences, including imported definitions
+   and changed versions. Compare their actual function and target with existing
+   canonical and scoped Skills across supported publications; use names and
+   mission ancestry only to discover candidates.
+2. Reuse an existing canonical identity for equivalent actions, even when
+   names, mission IDs, Requirements, Rolls, Effects or Labels differ by
+   context. Prefer pinned shared authoring definitions where mechanics really
+   match; otherwise retain exact source definitions and register explicit
+   occurrence membership in `scenario_skill_identity.py`. Never infer
+   membership from a matching name or automatically merge distinct functions.
+3. Keep genuinely distinct actions separate and record that decision in the
+   integration tests. Preserve stable canonical IDs, scoped routes, exact
+   applicability, source citations and contextual variants. Review the
+   canonical summary against every added occurrence; do not promote
+   scenario-specific conditions to common mechanics.
+4. Rebuild the complete runtime database set, including the embedded Skill
+   catalog and Search projections in `rules_n5.db`. Validate the full
+   selected-publication Skill catalog and Search, including
+   every new scoped route, canonical memberships, source facts and citations,
+   and intentional standalone actions. Update the integration regression
+   expectations rather than accepting a new duplicate count. Then follow the
+   [incremental comparison review](../data/curated/README.md#incremental-catalog-comparison-review)
+   for the resulting canonical inventory.
+
 `sharedSkillBindings.overrides` accepts exact `{scenarioId, ruleId, field, value}`
 entries with complete replacements of Requirements, Effects or Restrictions
 prose arrays. Missing bindings, duplicate/invalid fields and conflicting
