@@ -2,6 +2,83 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-firefight-firefight-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:n5-core@5.3:firefight"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:cutthroat",
+        "scenario:its-16@0.2:firefight"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:its-17@0.2:cutthroat"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:its-18@2026.09.11:cutthroat"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:its-17@0.2:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-frostbyte-crossing-lines-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:frostbyte",
+        "scenario:its-17@0.2:crossing-lines"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:its-18@2026.09.11:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-frostbyte-crossing-lines-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:frostbyte",
+        "scenario:its-18@2026.09.11:crossing-lines"
+      ]
+    },
+    {
+      "facet": "scenario-frontline-battleground-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:battleground",
+        "scenario:its-16@0.2:frontline"
+      ]
+    },
+    {
+      "facet": "scenario-frontline-battleground-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:frontline",
+        "scenario:its-17@0.2:battleground"
+      ]
+    },
+    {
+      "facet": "scenario-frontline-battleground-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:frontline",
+        "scenario:its-18@2026.09.11:battleground"
+      ]
+    },
+    {
       "facet": "scenario-countermeasures-highly-classified-functional",
       "endpoints": [
         "scenario:its-16@0.2:countermeasures",
@@ -8809,6 +8886,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:firefight": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "270cbf12d488dda3eaaf97ca0daebf1cf614f1965f799fa3c664ecc4f40f0f06",
+      "reason": "Reviewed bilingual elimination and Panoply scoring, former-Lieutenant Killing, Designated Landing Area, QAZ, reward chart, and deployment diagram evidence including edge-touching 150-point Panoplies. Accepted comparisons with Core Firefight, all three Cutthroat versions, and both Corporate Appropriation versions."
+    },
+    "scenario:its-16@0.2:frontline": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8cf5d329a72db39d77fef165e45ebf246f51d12625291868a418e3e09797dda7",
+      "reason": "Reviewed bilingual end-game Sector geometry and scoring, Classified Objectives, INTELCOM Support and Control, QAZ, and Shasvastii wording. Accepted functional comparisons with all three Battleground versions."
+    },
+    "scenario:its-16@0.2:frostbyte": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "edbad60d35412dd392a3115e3f0867b6efa78e4f60c9bede875a31b9951b5988",
+      "reason": "Reviewed bilingual Killer Cold, Heating Unit activation and destruction, Hazmat Ops, Dead and Exclusion Zones, domination, and diagram-confirmed placement. Accepted functional comparisons with both Crossing Lines versions; retained existing geometry reconciliation."
+    },
     "scenario:its-16@0.2:countermeasures": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "d056b8c191972dc5ba2343c911638f1f497da0c58a82a24e81ca1794e814ab9c",
@@ -8871,13 +8963,13 @@
     },
     "scenario:its-16@0.2:battleground": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "dbbe8baab60f2c5da3ba9a7abf80ff39cc94f577ffb9d7a96c88b7e64ee447df",
-      "reason": "Reviewed bilingual end-game Sector scoring, Kill/Threaten Key Ops alternatives, domination, Shasvastii wording, eligibility, Baggage and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+      "fingerprint": "1ad507974f13d3122724d958e19779d06356ae6567fdf7cb01714800541c5b83",
+      "reason": "Reviewed bilingual end-game Sector scoring, Kill/Threaten Key Ops alternatives, domination, Shasvastii wording, eligibility, Baggage and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Frontline functional comparison."
     },
     "scenario:its-16@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9305401646f1651059f21ec06fd061e00f06457639d6a50738a2600d0b008ab1",
-      "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Decapitation functional comparison."
+      "fingerprint": "f28d421f4b9f43a5ed0857e3630c2a42473f75fb7d82685551e2a5cc5383a0b2",
+      "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-18@2026.09.11:data-harvest": {
       "status": "reviewed-with-comparisons",
@@ -8906,8 +8998,8 @@
     },
     "scenario:n5-core@5.3:firefight": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "54302222a7d8149f5339e3aa5a2c63a3562376cca935b0c0843921328e167edb",
-      "reason": "Reviewed comparative Specialist survival and kills, Lieutenant and Army Point objectives, Reinforced Tactical Link including bilingual initial deployment difference, Designated Landing Area and all-Null ending. Accepted ITS 18 Cutthroat comparison."
+      "fingerprint": "f2a43d7af9db9bd45ec70ca439a95dc7c4945c1288a7e76c2ac3836ce9f51717",
+      "reason": "Reviewed comparative Specialist survival and kills, Lieutenant and Army Point objectives, Reinforced Tactical Link including bilingual initial deployment difference, Designated Landing Area and all-Null ending. Accepted ITS 18 Cutthroat comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:n5-core@5.3:supplies": {
       "status": "reviewed-with-comparisons",
@@ -8926,13 +9018,13 @@
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1570f205627647f1af27a68322dced76577d256991faf5f30df18e2c4da2bab9",
-      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison."
+      "fingerprint": "31965c457edd5c80d649524acf12b4c0c9b2a958416e1c9841ffde5926f4dfa7",
+      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "773d7f6d16b27909fd0b307ee5a6b1a6c9c779ed0413a12b3271d610bdd6ab59",
-      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison."
+      "fingerprint": "a5aa3925858ed6c27145a5e619cf6d309ebe4acbfa8ddf4b4ffbef28464f2ae9",
+      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
@@ -8966,13 +9058,13 @@
     },
     "scenario:its-17@0.2:crossing-lines": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "562adbbfd9d17121b4c55c61da6a9a245d6bb59d99e7325d04eae9ebfeb18be0",
-      "reason": "Reviewed split deployment and central cap, Dead Zone scoring, Antenna activation, historical table-width and representation discrepancies, compulsory HVT deployment, Shasvastii and endings. Accepted ITS 18 comparison."
+      "fingerprint": "fc461c82c69250afcbc160f134d4509f40e917de3343a0f76342c4d88aac57a0",
+      "reason": "Reviewed split deployment and central cap, Dead Zone scoring, Antenna activation, historical table-width and representation discrepancies, compulsory HVT deployment, Shasvastii and endings. Accepted ITS 18 comparison. Accepted ITS 16 Frostbyte functional comparison."
     },
     "scenario:its-18@2026.09.11:crossing-lines": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "7655e84ded8575b27ef308462c64c20e1c1b6504e99b3110358d435715cebfd8",
-      "reason": "Reviewed matching split deployments, Dead Zone and Antenna scoring, explicit HVT and Classified exclusion, Shasvastii discrepancy, Superior Deployment restriction and endings. Accepted ITS 17 comparison."
+      "fingerprint": "37d1ab9865b5c53e8852dc5b64db7421c6960d822a74873ac52cc5b9ea696d37",
+      "reason": "Reviewed matching split deployments, Dead Zone and Antenna scoring, explicit HVT and Classified exclusion, Shasvastii discrepancy, Superior Deployment restriction and endings. Accepted ITS 17 comparison. Accepted ITS 16 Frostbyte functional comparison."
     },
     "scenario:its-17@0.2:hardlock": {
       "status": "reviewed-with-comparisons",
@@ -9016,23 +9108,23 @@
     },
     "scenario:its-17@0.2:battleground": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "db7c7663d507b1a0f37bd6d6943d074b8335a9a1530a4bf8f3363dd3ecc8041f",
-      "reason": "Reviewed three end-game Sectors, 1/3/4 OP scoring, exclusive Key Ops kill/threat awards, domination, Baggage, bilingual Shasvastii and VH eligibility differences, zero Tactical Support and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison."
+      "fingerprint": "231520041573d1b6332afa646dc25c69ecc060c1f4659978e84cd7a79e5a47a6",
+      "reason": "Reviewed three end-game Sectors, 1/3/4 OP scoring, exclusive Key Ops kill/threat awards, domination, Baggage, bilingual Shasvastii and VH eligibility differences, zero Tactical Support and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Frontline functional comparison."
     },
     "scenario:its-18@2026.09.11:battleground": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "babc0133f41dcdc4c350cd9be1d24594820b3527d2b0889bca6745bd88447990",
-      "reason": "Reviewed three end-game Sectors, 2/3/5 OP scoring without Key Ops, domination, Baggage, bilingual Shasvastii differences and three-round ending. Accepted ITS 17 comparison. Accepted ITS 16 counterpart comparison."
+      "fingerprint": "6ead93a757c30b613d15c53868763a743c1b499addce0a75d9157f1c2a462cb7",
+      "reason": "Reviewed three end-game Sectors, 2/3/5 OP scoring without Key Ops, domination, Baggage, bilingual Shasvastii differences and three-round ending. Accepted ITS 17 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Frontline functional comparison."
     },
     "scenario:its-17@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e2f7801c3d7d31d1a6c59abdf57b456c8cfdb62ccddfd390579718b98bc6632c",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison."
+      "fingerprint": "e59c197b54c01c52d69e0f49f5bc84d8513ef59c0f72180be3d5eaf9637c8924",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-18@2026.09.11:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "05a206f0cac7705d18e886fb7bf3566c9a631bf6da20251934ab993a3040fc68",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison."
+      "fingerprint": "4f0f409c8acc222b280c2bc700aa42a0ccb111725db2fc55e2f26d122218fbad",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
@@ -17376,6 +17468,497 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:firefight|scenario:n5-core@5.3:firefight": {
+      "status": "accepted",
+      "fingerprint": "38393c4ae33761bf6a6bf711e13be245f6471b557a0f65611f017a381c5b8210",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both reward comparative Army Points, Lieutenant and Specialist elimination and provide a whole-table Designated Landing Area with Combat Jump PH+3 and enemy-zone Airborne Deployment permission. ITS 16 awards 2 OP each for the three kill comparisons, 1 for more Panoply acquisitions and up to 3 Classified OP; Core N5.3 instead awards 4/3/1 OP for Army Points/Lieutenant/Specialist kills and 2 for more surviving Specialists. ITS adds three Panoplies, QAZ and No Quarter, while Core uses public Lieutenant identity and replacement rules and an all-Null early ending. ITS 16 counts former Lieutenants in Killing; its bilingual maps confirm 12/16-inch rear zones and edge-touching 150-point Panoplies.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            155,
+            156
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            159,
+            160
+          ],
+          "section": "Tiroteo"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:cutthroat|scenario:its-16@0.2:firefight": {
+      "status": "accepted",
+      "fingerprint": "d2fc4fa4058c6c9ff9dbee21dd2b81c24a50bb8eeca392bae8d88c76a63af20d",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and additional Key Ops elimination and kill-attribution awards. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            65,
+            66
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:firefight|scenario:its-17@0.2:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "72993209cae836c122eb746415a94fb490928f8cfd3df7cdabfc52c1616391a9",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and additional Key Ops elimination and kill-attribution awards. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants, a definition omitted by ITS 17 Cutthroat Spanish.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            86,
+            87,
+            88
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            91,
+            92,
+            93
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:firefight|scenario:its-18@2026.09.11:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "1298f1257c10b7cc952014fae2b8b6d79ffaa04405feb8d86c960cf0a90d21b2",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and 4 for more kills by one's Lieutenants. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            132,
+            133,
+            134
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            137,
+            138,
+            139
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:firefight|scenario:its-17@0.2:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "25c603c59a0ee6780c15f9a807a4ce11015c124ad7aeb8b7688efe9606c76124",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both award 1 OP for more acquired weapons or equipment from Panoplies and up to 3 Classified OP. Both use a contact-based WIP acquisition action, a Booty bypass, duplicate reward rerolls and cancellation of Unloaded State. Firefight uses three centerline Panoplies, including edge-touching outer Panoplies at 150 points, and scores three comparative elimination objectives. Corporate Appropriation instead uses two Panoplies and enemy/own Prototype capture, return, destruction or preservation scoring. Firefight retains its own reward chart and does not provide the direct D-Charges acquisition option of Corporate Appropriation. Firefight adds Designated Landing Area, QAZ and No Quarter.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:frostbyte|scenario:its-17@0.2:crossing-lines": {
+      "status": "accepted",
+      "fingerprint": "a588363291aa08b70b9b4476958d29899f2508f194f2fee91fe748eebf4849d5",
+      "reason": "Shared Dead Zone and domination concepts, with distinct deployment, objective interaction and environmental rules.",
+      "description": "Both define Dead Zones and use Victory Point domination, the half-base test, Baggage (+20 VP) and Specialist console/antenna interaction. Frostbyte has rear Deployment Zones, a central 4/8-inch exclusion half-width, intervening Dead Zones and four destructible Heating Units. Its scoring combines comparative kills, end-game Exclusion Zone domination, comparative active Heating Units and two Classified Objectives. Crossing Lines instead uses exchanged central deployment strips, round-end and final Dead Zone domination, and reversible centerline Antenna activation. Frostbyte's one-use Consoles activate Heating Units; Killer Cold eliminates vulnerable Troopers at round three unless protected, with Hazmat Ops and specified Troop Type exemptions. Frostbyte uses No Quarter, unlike Crossing Lines' Retreat! ending. Both retain bilingual Shasvastii wording differences.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            34,
+            35,
+            36
+          ],
+          "section": "Frostbyte"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            31,
+            32,
+            33
+          ],
+          "section": "Congelación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            51,
+            52,
+            53,
+            54
+          ],
+          "section": "Crossing Lines"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44,
+            45
+          ],
+          "section": "Cruce de Líneas"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "High Value Target (HVT) Model"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            27,
+            28
+          ],
+          "section": "Miniatura HVT"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:firefight|scenario:its-18@2026.09.11:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "fdef961c85595c27929522fba0d003148dbff7018327ba9a523bbffc7392617d",
+      "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
+      "description": "Both award 1 OP for more acquired weapons or equipment from Panoplies and up to 3 Classified OP. Both use a contact-based WIP acquisition action, a Booty bypass, duplicate reward rerolls and cancellation of Unloaded State. Firefight uses three centerline Panoplies, including edge-touching outer Panoplies at 150 points, and scores three comparative elimination objectives. Corporate Appropriation instead uses two Panoplies and enemy/own Prototype capture, return, destruction or preservation scoring. Firefight retains its own reward chart and does not provide the direct D-Charges acquisition option of Corporate Appropriation. Firefight adds Designated Landing Area, QAZ and No Quarter.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:frostbyte|scenario:its-18@2026.09.11:crossing-lines": {
+      "status": "accepted",
+      "fingerprint": "c04a7006d96bdb4658c875e3eb8fdc2dfe06ddee99b02a5423fbc2f52af8cfaa",
+      "reason": "Shared Dead Zone and domination concepts, with distinct deployment, objective interaction and environmental rules.",
+      "description": "Both define Dead Zones and use Victory Point domination, the half-base test, Baggage (+20 VP) and Specialist console/antenna interaction. Frostbyte has rear Deployment Zones, a central 4/8-inch exclusion half-width, intervening Dead Zones and four destructible Heating Units. Its scoring combines comparative kills, end-game Exclusion Zone domination, comparative active Heating Units and two Classified Objectives. Crossing Lines instead uses exchanged central deployment strips, round-end and final Dead Zone domination, and reversible centerline Antenna activation. Frostbyte's one-use Consoles activate Heating Units; Killer Cold eliminates vulnerable Troopers at round three unless protected, with Hazmat Ops and specified Troop Type exemptions. Frostbyte uses No Quarter, unlike Crossing Lines' Retreat! ending. Both retain bilingual Shasvastii wording differences.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            34,
+            35,
+            36
+          ],
+          "section": "Frostbyte"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            31,
+            32,
+            33
+          ],
+          "section": "Congelación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66
+          ],
+          "section": "Crossing Lines"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66
+          ],
+          "section": "Cruce de Líneas"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:battleground|scenario:its-16@0.2:frontline": {
+      "status": "accepted",
+      "fingerprint": "4cca139f0f6962615cb6ef7989c042b2bc7772d28e77192e4827e4a56f10d989",
+      "reason": "Shared end-game Sector geometry and domination, with different scoring and mission-specific overlays.",
+      "description": "Both mark three full-width Sectors only at game end, 4 inches deep at 150 points and 8 inches at larger sizes, and use Victory Point domination, the half-base test and Baggage (+20 VP). Frontline awards 1/2/3 OP for near/central/far Sectors and four Classified OP. Battleground instead awards 1/3/4 OP for Sectors and either 2 OP for killing or 1 for threatening the enemy Key Ops. Frontline includes QAZ and optional private INTELCOM Support and Control, adding the card value to a selected occupied Sector (English Victory Points versus Spanish Army Points); Battleground excludes the Classified Deck and HVTs. Both end after three rounds. Both ITS 16 English rules count Shasvastii-Embryo or non-Null Troopers.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            37,
+            38
+          ],
+          "section": "Frontline"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            45,
+            46
+          ],
+          "section": "Línea de Frente"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            62,
+            63
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:frontline|scenario:its-17@0.2:battleground": {
+      "status": "accepted",
+      "fingerprint": "352fefc9279befbf0e473f318723ae88fe94f49e60be0e5e8c1a13b047ffcc67",
+      "reason": "Shared end-game Sector geometry and domination, with different scoring and mission-specific overlays.",
+      "description": "Both mark three full-width Sectors only at game end, 4 inches deep at 150 points and 8 inches at larger sizes, and use Victory Point domination, the half-base test and Baggage (+20 VP). Frontline awards 1/2/3 OP for near/central/far Sectors and four Classified OP. Battleground instead awards 1/3/4 OP for Sectors and either 2 OP for killing or 1 for threatening the enemy Key Ops. Frontline includes QAZ and optional private INTELCOM Support and Control, adding the card value to a selected occupied Sector (English Victory Points versus Spanish Army Points); Battleground excludes the Classified Deck and HVTs. Both end after three rounds. Frontline's English Shasvastii wording uses non-Null rather than the later English Unconscious wording.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            37,
+            38
+          ],
+          "section": "Frontline"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            45,
+            46
+          ],
+          "section": "Línea de Frente"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            83,
+            84,
+            85
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            88,
+            89,
+            90
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:frontline|scenario:its-18@2026.09.11:battleground": {
+      "status": "accepted",
+      "fingerprint": "bdde1b492207f38b22f8b538f79d1e00e732c58480e1dec7e12108fa06dc647d",
+      "reason": "Shared end-game Sector geometry and domination, with different scoring and mission-specific overlays.",
+      "description": "Both mark three full-width Sectors only at game end, 4 inches deep at 150 points and 8 inches at larger sizes, and use Victory Point domination, the half-base test and Baggage (+20 VP). Frontline awards 1/2/3 OP for near/central/far Sectors and four Classified OP. ITS 18 Battleground instead awards 2/3/5 OP solely for Sectors. Frontline includes QAZ and optional private INTELCOM Support and Control, adding the card value to a selected occupied Sector (English Victory Points versus Spanish Army Points); Battleground excludes the Classified Deck and HVTs. Both end after three rounds. Frontline's English Shasvastii wording uses non-Null rather than the later English Unconscious wording.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            37,
+            38
+          ],
+          "section": "Frontline"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            45,
+            46
+          ],
+          "section": "Línea de Frente"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            129,
+            130,
+            131
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            134,
+            135,
+            136
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
     "scenario:its-16@0.2:countermeasures|scenario:its-16@0.2:highly-classified": {
       "status": "accepted",
       "fingerprint": "4ef0ead8a54d241fc73030873e135a220ce1675c46e69dd3df769214d7653ff4",

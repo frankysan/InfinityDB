@@ -7056,6 +7056,31 @@ Coverage: 1,713/1,728 reviewed (54/64 Scenarios), 959 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates.
 
+### Incremental ITS 16 combat, environmental and Sector comparisons
+
+Reviewed Firefight, Frostbyte and Frontline using bilingual ITS 16 mission
+text and six original diagram pages (EN 33, 36 and 38; ES 56, 33 and 46),
+retaining the established evidence for Core and later-season counterparts.
+
+- Firefight: compare Core Firefight, all three Cutthroat versions and both
+  Corporate Appropriation versions. Preserve elimination scoring differences,
+  Designated Landing Area, Panoply acquisition and QAZ; the bilingual maps
+  confirm edge-touching 150-point outer Panoplies.
+- Frostbyte: compare both Crossing Lines versions, distinguishing the central
+  Exclusion Zone, Dead Zones, Heating Units and Killer Cold from exchanged
+  deployment strips and reversible Antenna objectives. Retain the existing
+  source-backed geometry reconciliation.
+- Frontline: compare all three Battleground versions. Shared end-game
+  Sector geometry and domination differ in scoring, Classified Objectives,
+  INTELCOM Support and Control and QAZ.
+
+Eleven new pairs accepted and eleven previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-combat-final.json`.
+Coverage: 1,716/1,728 reviewed (57/64 Scenarios), 970 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
