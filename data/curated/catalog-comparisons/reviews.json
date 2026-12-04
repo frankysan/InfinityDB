@@ -2,6 +2,69 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-acquisition-uplink-center-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:acquisition",
+        "scenario:its-16@0.2:uplink-center"
+      ]
+    },
+    {
+      "facet": "scenario-acquisition-uplink-center-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:acquisition",
+        "scenario:its-17@0.2:uplink-center"
+      ]
+    },
+    {
+      "facet": "scenario-acquisition-uplink-center-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:acquisition",
+        "scenario:its-18@2026.09.11:uplink-center"
+      ]
+    },
+    {
+      "facet": "scenario-biotechvore-annihilation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:annihilation",
+        "scenario:its-16@0.2:biotechvore"
+      ]
+    },
+    {
+      "facet": "scenario-biotechvore-panic-room-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:biotechvore",
+        "scenario:its-16@0.2:panic-room"
+      ]
+    },
+    {
+      "facet": "scenario-capture-and-protect-hardlock-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:capture-and-protect",
+        "scenario:its-17@0.2:hardlock"
+      ]
+    },
+    {
+      "facet": "scenario-capture-and-protect-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:capture-and-protect",
+        "scenario:its-17@0.2:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-capture-and-protect-hardlock-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:capture-and-protect",
+        "scenario:its-18@2026.09.11:hardlock"
+      ]
+    },
+    {
+      "facet": "scenario-capture-and-protect-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:capture-and-protect",
+        "scenario:its-18@2026.09.11:corporate-appropriation"
+      ]
+    },
+    {
       "facet": "scenario-b-pong-cross-season",
       "endpoints": [
         "scenario:its-16@0.2:b-pong",
@@ -8690,6 +8753,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:acquisition": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b85d18000279f475542b45f7e7a8c259e2bfe9f8e95a9cbd4b5fa6d0ab1c2044",
+      "reason": "Reviewed bilingual activation and control scoring, fixed Engineer/Hacker bonus, QAZ Creatures, Classified Objective and source-confirmed Antenna geometry. Accepted functional comparisons with ITS 16, ITS 17 and ITS 18 Uplink Center."
+    },
+    "scenario:its-16@0.2:biotechvore": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "042eaadf106a8f4ad36f91a95c24bf510d0f87abb4f85840bfac29238eeab05f",
+      "reason": "Reviewed bilingual survival bands, comparative kills and Classified scoring, Confused Deployment, fixed plague mechanics, EVO bonus, and diagram-confirmed deployment and Plague Area dimensions. Accepted functional comparisons with ITS 16 Annihilation and Panic Room."
+    },
+    "scenario:its-16@0.2:capture-and-protect": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f96ca76e56a91fd147a9c86886bfe87f56ff130cae9e90c757fa895fdd2d3497",
+      "reason": "Reviewed bilingual Beacon capture and return scoring, pickup, transfer and contact restrictions, QAZ, Hazmat Ops, INTELCOM and battlefield geometry. Accepted functional comparisons with ITS 17 and ITS 18 Hardlock and Corporate Appropriation."
+    },
     "scenario:its-16@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "115efffe5438c66357fb1f4a74d66462bbf55899752aa9336dfbfb4eaecabcd7",
@@ -8712,13 +8790,13 @@
     },
     "scenario:its-16@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "56d29e08b125d73575eda8c08298a5e40e1dc2b37d7061f33c8353c6005c4201",
-      "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons."
+      "fingerprint": "8d57d6c0d86558e1044655f6edca52833f1c2ef5b674dc09a04ffc6001a52cc3",
+      "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Acquisition functional comparison."
     },
     "scenario:its-16@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ed5ef85c84e62a9c96f4517a531ab677515a179b23570e4a4419bdd20c14fdaa",
-      "reason": "Reviewed bilingual scoring bands, 350-point gap, Killing, No Quarter, zero Tactical Support, deployment tables and three-round ending. Accepted ITS 17, ITS 18 and Core N5.3 comparisons."
+      "fingerprint": "81284889320db0e3f350b9c23ba53de129b34dacd78be8d0e081cfe6cd5ee2a2",
+      "reason": "Reviewed bilingual scoring bands, 350-point gap, Killing, No Quarter, zero Tactical Support, deployment tables and three-round ending. Accepted ITS 17, ITS 18 and Core N5.3 comparisons. Accepted ITS 16 Biotechvore functional comparison."
     },
     "scenario:its-16@0.2:battleground": {
       "status": "reviewed-with-comparisons",
@@ -8777,13 +8855,13 @@
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b73223389859a6c29c39db81307b7bc762c8e2e854c0fb578b35d78214b57ee0",
-      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison."
+      "fingerprint": "1570f205627647f1af27a68322dced76577d256991faf5f30df18e2c4da2bab9",
+      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "10d932e3c55ce083b7789c836589f0c4507785f6fdfd828a704624f5318ee395",
-      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison."
+      "fingerprint": "773d7f6d16b27909fd0b307ee5a6b1a6c9c779ed0413a12b3271d610bdd6ab59",
+      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
@@ -8827,13 +8905,13 @@
     },
     "scenario:its-17@0.2:hardlock": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a5058e9f6545dfa3032af705c03c86abe6166207525cd77bc56aef7de2e4c50a",
-      "reason": "Reviewed owner-specific Beacon positions, pickup and physical control, reversible Console activation, scoring, bilingual Normal State and terminology differences, Tactical Support and endings. Accepted ITS 18 comparison."
+      "fingerprint": "e2897798b994a4879fc4773260a8ec461d99f0163755ab7cf0ce68a3ad7484b6",
+      "reason": "Reviewed owner-specific Beacon positions, pickup and physical control, reversible Console activation, scoring, bilingual Normal State and terminology differences, Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-18@2026.09.11:hardlock": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c251690c23bd67b4f4ab6136aace0d421b1036e612472deca3f0ea6aa1c4f395",
-      "reason": "Reviewed matching Beacon and Console scoring, pickup, activation, geometry, bilingual carrier-state and terminology differences, Specialist rules and endings. Accepted ITS 17 comparison."
+      "fingerprint": "e7b4882969aad3cc29d10b37a58c6bb339838073c7f64b3082ca91827d78b244",
+      "reason": "Reviewed matching Beacon and Console scoring, pickup, activation, geometry, bilingual carrier-state and terminology differences, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-17@0.2:area-of-interest": {
       "status": "reviewed-with-comparisons",
@@ -8907,13 +8985,13 @@
     },
     "scenario:its-17@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5e7dcc51086b5c70ad303be8abca8feb0d5f13d005b6f5813b903ab4cbfb78c5",
-      "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
+      "fingerprint": "139c7cb674aa6a0c68a6593f0fa55725b67e2456a760aac8a7aad1dcd55088a8",
+      "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Acquisition functional comparison."
     },
     "scenario:its-18@2026.09.11:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a77ecc7bfa3579aa4fe4194614fe05353248920de7c7bd954f026d53753c68fd",
-      "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
+      "fingerprint": "d19ddc1a1a39cf5042a4eec18c439c3b3c9185e23e1e6682d66b575622b85f2e",
+      "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Acquisition functional comparison."
     },
     "scenario:its-17@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
@@ -17227,6 +17305,399 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:acquisition|scenario:its-16@0.2:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "d608968771adac3493358a779c025a25ce53861f54b3537ecaf01f768ee88581",
+      "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
+      "description": "Both award 2 OP per activated Antenna, 1 per controlled Antenna and 3 for controlling the central Tech-Coffin. Acquisition adds a Classified Objective instead of Uplink Center's Active Lieutenant award, one Tactical Support option instead of zero, and two player-placed QAZ Creatures. Both use reversible Specialist WIP activation, separate physical control, a fixed Engineer/Hacker WIP+3 and two-roll bonus, identical 12/16-inch deployment depths and 4/8/12-inch Antenna offsets, and three-round/Retreat! endings. Uplink Center excludes HVTs and the Classified Deck.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Acquisition"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Adquisición"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            69,
+            70
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            68,
+            69
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:acquisition|scenario:its-17@0.2:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "9315ff9cba56cc6cd84c6b1c330f7b3f3f2c3cc0091815c0ad851522b630fd48",
+      "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
+      "description": "Both use identical Antenna activation and physical control awards and central Tech-Coffin control. Acquisition adds a Classified Objective and QAZ Creatures rather than Uplink Center's Active Lieutenant award, and specifies one instead of zero Tactical Support options. ITS 16 Acquisition has a fixed Engineer/Hacker WIP+3 and two-roll bonus rather than ITS 17 Operational Learning, and its bilingual 150-point maps confirm 4-inch Antenna offsets versus 6 inches in ITS 17 V0.2. Larger layouts and three-round/Retreat! endings match.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Acquisition"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Adquisición"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            99,
+            100,
+            101,
+            102
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:acquisition|scenario:its-18@2026.09.11:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "d0e21afd20fc22e2b5a7cd00302c336cb97ecb41745700d8e39d598bfc088982",
+      "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
+      "description": "Both score reversible Antenna activation (2 OP each), separate control (1 each) and central Tech-Coffin control (3). Acquisition replaces the Active Lieutenant objective with one Classified Objective and adds player-placed QAZ Creatures. It uses a fixed Engineer/Hacker WIP+3 and two-roll bonus instead of Operational Learning. At 150 points both ITS 16 maps confirm 4-inch/10 cm Antenna offsets versus 6 inches in ITS 18; the larger layouts and three-round/Retreat! endings match.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Acquisition"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "Adquisición"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            139,
+            140,
+            141,
+            142
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            144,
+            145,
+            146,
+            147
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:annihilation|scenario:its-16@0.2:biotechvore": {
+      "status": "accepted",
+      "fingerprint": "a210ec7c2dfd06f66c701d8ab23dd46e1fcf613738892f042ef20a1450164be3",
+      "reason": "Shared survival or plague mechanics provide a functional comparison, with materially different scoring and battlefield rules.",
+      "description": "Both reward surviving Victory Points using the same six-size threshold bands, including the unassigned value of 275 at 350 Army Points, and apply Killing, No Quarter and a three-round limit. Biotechvore awards 1/2/3 OP for survival instead of Annihilation's 1/3/4, gives 2 OP for more enemy Army Points killed and 2 for more Classified Objectives plus three individual Classified awards, and has no Lieutenant kill objective. Its shallower 4/8-inch deployments, fixed Plague Areas, Confused Deployment and EVO Hacker Bonus distinguish it from Annihilation.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "Biotechvore"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Biotécvoro"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            61,
+            62
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            60,
+            61
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:biotechvore|scenario:its-16@0.2:panic-room": {
+      "status": "accepted",
+      "fingerprint": "b4a8fdea9a2ef7d0b6d5fffefffa7ff4ae71426d0a7e43d3e71df63ea029625f",
+      "reason": "Shared survival or plague mechanics provide a functional comparison, with materially different scoring and battlefield rules.",
+      "description": "Both use Confused Deployment, 4/8-inch rear zones, EVO Hacker Bonus, No Quarter and a Biotechvore plague that forces active-turn-end BTS PS 6 Saving Rolls (two for STR Troopers) and automatically kills exposed Troopers at the end of round three. Biotechvore has fixed 8/16-inch-deep rear Plague Areas; Panic Room expands the plague from all four edges each round and provides protective destructible Antennas. Biotechvore scores survival bands, comparative kills and Classified Objectives, while Panic Room scores round-end room domination and Essential Personnel, greater surviving points and one Classified Objective.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "Biotechvore"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Biotécvoro"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:capture-and-protect|scenario:its-17@0.2:hardlock": {
+      "status": "accepted",
+      "fingerprint": "4928e5d1d68bd7897a8fb87eaaed1a595f2472c350c49813717f92fd829a9312",
+      "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
+      "description": "Both use two owner-specific Beacons at the front deployment edges, roll-free pickup, Model-only carrying, Baggage capacity of two, and uncontested non-Null Model contact for enemy Beacon scoring. Capture and Protect awards 2 OP per round for enemy Beacon capture and 2 for bringing it into the friendly Deployment Zone, plus 1 for denying enemy capture of the friendly Beacon and 1 Classified OP. Hardlock instead awards 1 OP per round for control and replaces the return objective with Console activation scoring; pickup requires an activated Console. Capture and Protect adds QAZ, Hazmat Ops and INTELCOM Provisions, without HVTs. Both preserve the English Normal State transfer requirement absent from Spanish and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Capture and Protect"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Capturar y Proteger"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "Hardlock"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Hardlock"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:capture-and-protect|scenario:its-17@0.2:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "dae31b17c7a275915a97a4fdb60529a70b112aebfa67e4a4f2ed66d5ff2fb351",
+      "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
+      "description": "Both reward capture of an enemy-owned objective and returning it to the friendly Deployment Zone, with roll-free pickup and contact-based restrictions. Capture and Protect uses owner-specific Beacons, round-end 2 OP capture awards, 2 OP for returning the enemy Beacon and 1 OP for denying capture of one's own. Corporate Appropriation instead uses destructible Prototypes with end-game capture and return awards, own-Prototype destruction or preservation scoring and Panoply acquisitions. Capture and Protect has no Prototype defense or damage procedure; it adds QAZ, Hazmat Ops and one Classified Objective with INTELCOM Provisions rather than Corporate Appropriation's three Classified Objectives.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Capture and Protect"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Capturar y Proteger"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:capture-and-protect|scenario:its-18@2026.09.11:hardlock": {
+      "status": "accepted",
+      "fingerprint": "f7b98cbe5eb059214c00fab4986df9330817eec192cf7af010713ac7bf709de3",
+      "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
+      "description": "Both use two owner-specific Beacons at the front deployment edges, roll-free pickup, Model-only carrying, Baggage capacity of two, and uncontested non-Null Model contact for enemy Beacon scoring. Capture and Protect awards 2 OP per round for enemy Beacon capture and 2 for bringing it into the friendly Deployment Zone, plus 1 for denying enemy capture of the friendly Beacon and 1 Classified OP. Hardlock instead awards 1 OP per round for control and replaces the return objective with Console activation scoring; pickup requires an activated Console. Capture and Protect adds QAZ, Hazmat Ops and INTELCOM Provisions, without HVTs. Both preserve the English Normal State transfer requirement absent from Spanish and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Capture and Protect"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Capturar y Proteger"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            49,
+            50,
+            51,
+            52
+          ],
+          "section": "Hardlock"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            127,
+            128,
+            129,
+            130
+          ],
+          "section": "Hardlock"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:capture-and-protect|scenario:its-18@2026.09.11:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "a8dc386de9cdfe4c20ec51d9dc352063f868e6eced3af2cb014daaa60be7880e",
+      "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
+      "description": "Both reward capture of an enemy-owned objective and returning it to the friendly Deployment Zone, with roll-free pickup and contact-based restrictions. Capture and Protect uses owner-specific Beacons, round-end 2 OP capture awards, 2 OP for returning the enemy Beacon and 1 OP for denying capture of one's own. Corporate Appropriation instead uses destructible Prototypes with end-game capture and return awards, own-Prototype destruction or preservation scoring and Panoply acquisitions. Capture and Protect has no Prototype defense or damage procedure; it adds QAZ, Hazmat Ops and one Classified Objective with INTELCOM Provisions rather than Corporate Appropriation's three Classified Objectives.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24,
+            25
+          ],
+          "section": "Capture and Protect"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29,
+            30
+          ],
+          "section": "Capturar y Proteger"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
     "scenario:its-16@0.2:b-pong|scenario:its-17@0.2:b-pong": {
       "status": "accepted",
       "fingerprint": "50519717c9b01925c1d68fbe0f2d62853745351f196ebc95210e517789e25a75",

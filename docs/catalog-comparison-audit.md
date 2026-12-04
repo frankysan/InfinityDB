@@ -7000,6 +7000,35 @@ Coverage: 1,707/1,728 reviewed (48/64 Scenarios), 942 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates. All eight direct ITS 16 counterparts have now been reviewed.
 
+### Incremental ITS 16 functional comparisons: Antennas, plague and capture
+
+Reviewed Acquisition, Biotechvore and Capture and Protect against the
+closest functional neighbors, rather than treating shared actions or
+objectives as evidence of mission equivalence. Checked the bilingual ITS 16
+mission text and six diagram pages (EN 19, 23 and 25; ES 19, 25 and 30),
+with the existing later-season evidence retained.
+
+- Acquisition: all three Uplink Center versions share Antenna activation
+  and control and Tech-Coffin scoring. Acquisition adds a Classified
+  Objective and player-placed QAZ Creatures. Both original maps confirm
+  4-inch/10 cm Antenna offsets at 150 points, matching ITS 16 Uplink Center.
+- Biotechvore: Annihilation shares survival thresholds but not scoring;
+  Panic Room shares plague and deployment mechanics but uses progressive
+  hazard areas and protective Antennas. Both Biotechvore diagrams confirm
+  fixed 8/16-inch Plague Areas and 4/8-inch Deployment Zones.
+- Capture and Protect: Hardlock shares Beacon pickup and control; Corporate
+  Appropriation shares capture and return objectives. Retain the distinct
+  scoring, activation prerequisites, Prototype destruction, QAZ, Hazmat
+  Ops and INTELCOM provisions rather than assuming equivalent mechanics.
+
+Nine new pairs accepted and eight previously reviewed endpoints refreshed.
+Panic Room remains pending its own broader functional review.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-functional-final.json`.
+Coverage: 1,710/1,728 reviewed (51/64 Scenarios), 951 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
