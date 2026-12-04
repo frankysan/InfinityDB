@@ -6721,6 +6721,20 @@ Report: `local/research/catalog-comparisons/systematic-295-final.json`.
 1,658/1,699 items reviewed, including 737/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 296 — irregular motorcycle assault
+
+Reconciled 56 exact occurrences across 46 archive members for Motorized Bounty
+Hunters versus Kum Motorized Troops. Distinguished Booty (ReRoll), Limited
+Cover and disabling weapons from Dogged, No Cover, smoke and melee. Refreshed
+Kum's item review while preserving its existing comparison with Mavericks.
+All referenced source-local identities and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-296-final.json`.
+900 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,659/1,699 items reviewed, including all 738 Units.
+All non-scenario inventory reviewed; 40 scenarios remain pending.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
