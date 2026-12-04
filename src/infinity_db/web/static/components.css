@@ -1535,6 +1535,8 @@ h1>span {
 
 .skill-card {
   min-width: 0;
+  border: 2px solid var(--color-border-strong);
+  box-shadow: var(--shadow-card);
   overflow-wrap: anywhere;
   --color-skill-requirements: var(--color-status-warning-indicator);
   --color-skill-effects: var(--color-status-history-addition);
@@ -1890,19 +1892,42 @@ h1>span {
   color: var(--color-text-secondary);
 }
 
-.skill-category-badge {
+.skill-category-badge,
+.rule-tag {
   display: inline-flex;
   align-items: center;
   min-height: 22px;
   padding: 3px 8px;
   border-radius: 4px;
-  background: var(--color-text-secondary);
-  color: var(--color-text-on-inverse);
   font-size: var(--font-size-xs);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: .25px;
   white-space: nowrap;
+}
+
+.skill-category-badge {
+  background: var(--color-text-secondary);
+  color: var(--color-text-on-inverse);
+}
+
+.rule-tag {
+  background: var(--color-surface-default);
+  color: var(--color-text-primary);
+  box-shadow: inset 0 0 0 1px var(--color-border-strong);
+  text-decoration: none;
+}
+
+.rule-tag--trait {
+  background: var(--color-surface-subtle);
+  box-shadow: inset 0 0 0 1px var(--color-border-muted);
+}
+
+a.rule-tag:hover,
+a.rule-tag:focus-visible {
+  background: var(--color-surface-accent);
+  color: var(--color-text-primary);
+  text-decoration: none;
 }
 
 .skill-category-badge--automatic {

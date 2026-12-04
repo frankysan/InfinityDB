@@ -167,7 +167,7 @@ function ruleBadgeRow(rule) {
   for (const label of labels) {
     if (!label.id) {
       const element = document.createElement("span");
-      element.className = "badge";
+      element.className = "rule-tag rule-tag--label";
       element.textContent = label.name;
       badgeRow.append(element);
       continue;
@@ -183,7 +183,7 @@ function ruleBadgeRow(rule) {
       public_reference: { href: `/labels/${encodeURIComponent(label.id)}` },
       preview_tokens: previewTokens,
     }]);
-    fragment.querySelector(".maintained-reference")?.classList.add("badge");
+    fragment.querySelector(".maintained-reference")?.classList.add("rule-tag", "rule-tag--label");
     badgeRow.append(fragment);
   }
   for (const category of categories) {

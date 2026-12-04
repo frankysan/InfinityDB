@@ -265,6 +265,11 @@ function weaponTraitLinks(traits, showStatePrefix = true) {
     } else if (href) {
       const link = document.createElement("a");
       link.href = href;
+      if (href.startsWith("/labels/")) {
+        link.className = "rule-tag rule-tag--label";
+      } else if (href.startsWith("/traits/")) {
+        link.className = "rule-tag rule-tag--trait";
+      }
       link.textContent = showStatePrefix ? label : label.replace(/^State:\s*/i, "");
       fragment.append(link);
     } else {

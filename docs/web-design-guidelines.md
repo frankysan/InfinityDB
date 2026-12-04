@@ -92,7 +92,9 @@ accents mixed with the active theme's surface colors; retain text labels
 and readable contrast. Clarifications, reviewed interactions, Related rules,
 source notes, citations and additional contextual material remain outside the
 card and retain their semantic markup and fragment navigation. Omit empty
-groups. The same Skill card is intended for Scenario Skill references after
+groups. Use a stronger two-pixel outline and the shared theme-aware card
+shadow to distinguish the definition from surrounding reference material.
+The same Skill card is intended for Scenario Skill references after
 the detail-page pilot is accepted.
 
 **Show every source-declared Skill Label.** Standard Skill and Scenario Skill
@@ -100,7 +102,10 @@ cards use the same badge row for declaration types and applicable Labels.
 Preserve source order; link Labels with canonical N5 definitions and display
 source-only qualifiers (such as ITS **Scenario**) as plain badges rather than
 inventing a Label route. Do not infer Labels from a Skill category or hide
-them because a Scenario action already has a Short Skill badge.
+them because a Scenario action already has a Short Skill badge. Labels and
+Weapon Traits use a shared outlined tag treatment with the same geometry as
+Skill type badges, retaining their own reference links and source spelling.
+Use filled color coding for declaration types, not Labels or Traits.
 
 **Separate gameplay rules from editorial provenance.** Keep rules players act on
 at normal body size. Source-history, Army/PDF mismatches, and legacy terminology

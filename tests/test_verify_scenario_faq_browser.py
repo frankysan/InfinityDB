@@ -166,6 +166,11 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
         ).inner_text()
         assert card.locator(":scope > header").get_by_role("heading", name="Dodge").count() == 1
         assert "movement" in card.locator(".detail-badges").inner_text().casefold()
+        label = card.locator('a.rule-tag--label[href="/labels/movement"]')
+        assert label.count() == 1
+        assert label.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
+        assert card.evaluate("(node) => getComputedStyle(node).borderTopWidth") == "2px"
+        assert card.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
         facts = card.locator(":scope > [data-rule-fact]")
         assert facts.evaluate_all("(nodes) => nodes.map(node => node.dataset.ruleFact)") == [
             "requirements", "effects", "restrictions",

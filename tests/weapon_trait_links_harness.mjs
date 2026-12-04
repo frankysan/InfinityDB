@@ -46,6 +46,9 @@ assert.deepEqual(links.map((item) => [item.textContent, item.href]), [
   ["Stunned", "/states/stunned"],
   ["Immobilized-B", "/states/immobilized-b"],
 ]);
+assert.deepEqual(links.map((item) => item.className), [
+  ...Array(3).fill("rule-tag rule-tag--label"), "", "",
+]);
 const aliases = output.children.filter((item) => item?.className === "developer-only weapon-trait-source-alias");
 assert.equal(aliases.length, 2);
 assert(aliases[0].textContent.includes("Comms. Attack"));
@@ -72,6 +75,10 @@ assert.equal(grouped.States.length, 3);
 assert.equal(grouped.Properties.length, 1);
 assert.deepEqual(grouped.States.map((item) => item.label).join("|"),
   "State: Sepsitorized|State: Stunned / Immbolized-B|State: Unknown / Stunned");
+const traitOutput = render(grouped.Traits);
+assert(traitOutput.children.some((item) => item.tag === "a"
+  && item.href === "/traits/disposable-x"
+  && item.className === "rule-tag rule-tag--trait"));
 const stateOutput = render(grouped.States, false);
 assert(!stateOutput.children.includes("State: "));
 assert(stateOutput.children.some((item) => item.tag === "a"
