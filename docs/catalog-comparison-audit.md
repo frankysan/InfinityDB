@@ -6656,6 +6656,18 @@ Report: `local/research/catalog-comparisons/systematic-290-final.json`.
 1,648/1,699 items reviewed, including 727/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 291 — mercenary medical support
+
+Reconciled 97 exact standard and mercenary occurrences across 46 archive
+members for Avicenna versus Cube Jäger, consolidating provenance per member.
+Distinguished Doctor (+3), WIP, Immunity (ARM), Regular Orders and resilience
+from airborne Paramedic access, Shock immunity and Irregular Orders.
+
+Report: `local/research/catalog-comparisons/systematic-291-final.json`.
+895 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,650/1,699 items reviewed, including 729/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
