@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-data-harvest-provisioning-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:data-harvest",
+        "scenario:its-18@2026.09.11:provisioning"
+      ]
+    },
+    {
+      "facet": "scenario-corporate-appropriation-double-bind-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:corporate-appropriation",
+        "scenario:its-18@2026.09.11:double-bind"
+      ]
+    },
+    {
+      "facet": "scenario-neutralization-the-dig-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:neutralization",
+        "scenario:its-18@2026.09.11:the-dig"
+      ]
+    },
+    {
       "facet": "scenario-domination-superiority-functional",
       "endpoints": [
         "scenario:its-18@2026.09.11:superiority",
@@ -8543,6 +8564,26 @@
     }
   },
   "itemReviews": {
+    "scenario:its-18@2026.09.11:data-harvest": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3dc7602bdc96eb6571c3e716d355eb16372e69972e26f7aeb60cfb2416e9297f",
+      "reason": "Reviewed six extractable Harvesters, inactive carriage and active placement, Baggage, enemy-half Designated Zones, round and game-end scoring, Engineer/Hacker/Deactivator neutralization, bilingual contact differences, geometry and endings. Accepted Provisioning comparison."
+    },
+    "scenario:its-18@2026.09.11:double-bind": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e923af962bb6eb139aad54e0722412d23f5147ae83008d76c3aad6ec4b224f19",
+      "reason": "Reviewed three mutually exclusive objective sets and selection order, Sabotage-only targeting, ADS, destruction cap, intact and destroyed Antenna activation, Zones of Influence, Baggage, bilingual Shasvastii wording, secondary and Classified scoring and endings. Accepted Corporate Appropriation comparison."
+    },
+    "scenario:its-18@2026.09.11:neutralization": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2e13a67620c73ae9817f105601877d7b3490d1060a7d6b5bf2e7310036297038",
+      "reason": "Reviewed two Tech Boxes with unspecified contents count, extraction, Stun on pickup, carriage, Baggage, bilingual contact and Marker-state differences, automatic neutralization at Order/ARO end, Antenna control, geometry and endings. Accepted The Dig comparison."
+    },
+    "scenario:its-18@2026.09.11:the-dig": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c62c1a4cb026ad8c97e58848394c82fdf6744c6b0ec9029fa4abe9795d41ab5e",
+      "reason": "Reviewed six player-placed Techs, corner deployments and separation distances, Console analysis and opponent selection restriction, no-roll neutralization, round and Console scoring, bilingual Classified award wording, Operational Learning and endings. Accepted Neutralization comparison."
+    },
     "scenario:n5-core@5.3:domination": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f315279a54c59472644a2605b5563ce74bf5a3b9daf04d290d9b8a9c00517589",
@@ -8575,8 +8616,8 @@
     },
     "scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2a82580e798afc800c685cd4ab6053fbd949ac4f8c1dbd4fcedba9b1030108f9",
-      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison."
+      "fingerprint": "df3a628956752547204372d0bb9468cfcd29462d3ebc6d6237639f47be2e59bc",
+      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison."
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
@@ -8685,8 +8726,8 @@
     },
     "scenario:its-18@2026.09.11:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "238276a1f2a7d4be75e807fd9e81f3a0eb911b1db661688ed6093c92a6cc0ed2",
-      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison."
+      "fingerprint": "7359b4e3089e081fe33e477c78bbd7f03701eb1cabfaa92442f23ffc6bf6c50f",
+      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison. Also reviewed Data-Harvest's extraction, activation in enemy territory and specialized neutralization. Accepted functional comparison."
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
@@ -17020,6 +17061,167 @@
     }
   },
   "pairReviews": {
+    "scenario:its-18@2026.09.11:data-harvest|scenario:its-18@2026.09.11:provisioning": {
+      "status": "accepted",
+      "fingerprint": "b5596c7779a98c423839a95f77cc1e8edf6a8344780cdf38987a41cfa168d118",
+      "reason": "Shared Tech-Coffin extraction, Model-only carriage, Baggage capacity and player-placed delivery zones, with distinct placement and denial mechanics.",
+      "description": "Data-Harvest extracts six inactive Data-Harvesters from three Tech-Coffins; Provisioning extracts four Supply Boxes from three. Both use Specialist WIP extraction, no-roll ordinary pickup of available objects, one-object Model carriage (two with Baggage), and no-roll placement in player-designated circular areas. Data-Harvest requires two own Designated Zones in enemy territory, one within the enemy Deployment Zone, and scores activation at round or game end plus denial of enemy activation; Engineers, Hackers or Deactivators can remove active Harvesters with a WIP Roll. Provisioning has one own Safe Area outside Deployment Zones, permits carrying or depositing for control and Specialist WIP-3 enemy Safe Area recovery, and scores individual boxes and Safe Area comparisons. Data-Harvest has two Classified OP; Provisioning one and Operational Learning. Both end after three rounds or Retreat!, but use different deployment geometry. Both have bilingual extraction-contact differences; Data-Harvest also has a neutralization-contact discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "section": "Data-Harvest"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "section": "Data-Harvest"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ],
+          "section": "Reabastecimiento"
+        }
+      ]
+    },
+    "scenario:its-18@2026.09.11:corporate-appropriation|scenario:its-18@2026.09.11:double-bind": {
+      "status": "accepted",
+      "fingerprint": "ff0c1d8954a94f6e00bc2ba1e6f62cb792e004ba63f68ce1265acca0a706decc",
+      "reason": "Shared destructible scenario objects, automated CC defense, restricted damage and repair, with different objective eligibility and scoring.",
+      "description": "Corporate Appropriation has two owner-specific Prototypes (ARM/BTS 6, STR 3), rewards capture of the enemy object and destruction of one's own, and restricts attacks in the first round. Double Bind has three Antennas (ARM/BTS 5, STR 3) and competing selected main-objective sets: Encryption rewards activation, Sabotage destruction and Secure Vector domination. Only the Sabotage player can target Antennas and may destroy at most one per turn. Both use fixed CC Roll 8 automated defenses, Stun hits, Anti-materiel CC or D-Charges damage, and Engineer/GizmoKit repair. Double Bind prohibits positive CC MODs; Corporate Appropriation's English prohibits all attacker CC MODs while Spanish prohibits positive ones. Double Bind retains activation on destroyed Antennas and provides Hacker WIP-3 activation inside their Zones of Influence; intact activation is reversible. Corporate Appropriation instead supports physical capture and Panoply acquisition. Double Bind includes shared comparative kills and one 2-OP Classified; Corporate Appropriation has three 1-OP Classifieds. Both have a central Exclusion Zone and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Apropiación Corporativa"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "section": "Double Bind"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "section": "Doble Vínculo"
+        }
+      ]
+    },
+    "scenario:its-18@2026.09.11:neutralization|scenario:its-18@2026.09.11:the-dig": {
+      "status": "accepted",
+      "fingerprint": "9dfc76f73e091d17bb2ea263ee2510ba5e84cfef0b7c7632f29013052143bdc8",
+      "reason": "Shared Hyperthermal Tech neutralization objective with fundamentally different prerequisite, transport and interaction rules.",
+      "description": "Neutralization extracts Hyperthermal Tech from two fixed boxes with Specialist WIP; the source does not specify their contents count. Troopers can pick up and carry the Tech, with Stun on the pickup Skill, Baggage capacity two and Model-only carriage. A non-Null carrier wholly inside a Neutralization Area at Order or ARO end automatically neutralizes the Tech. The Dig instead starts with six player-placed Techs; Specialist WIP at one of three Consoles marks an analyzed Tech and changes Console ownership, with the opponent selecting an un-analyzed Tech while the active player has fewer than three analyzed or neutralized. Any Trooper can neutralize its own analyzed Tech in Silhouette contact without a Roll; no transport is required. Neutralization scores up to 4 OP per-Tech, 1 for more neutralized, 3 for more controlled Antennas and 2 Classified OP. The Dig scores 2 OP per analyzed-and-neutralized Tech up to 6, 1 for neutralizing in every round, 1 for more marked Consoles and 2 Classified OP; it includes Operational Learning. Neutralization retains bilingual extraction-contact and Marker-state differences; The Dig's Spanish Classified award does not explicitly say per objective. Both end after three rounds or Retreat!.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            105,
+            106,
+            107,
+            108,
+            109
+          ],
+          "section": "Neutralization"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            105,
+            106,
+            107,
+            108,
+            109
+          ],
+          "section": "Neutralización"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "section": "The Dig"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "section": "El Yacimiento"
+        }
+      ]
+    },
     "scenario:its-18@2026.09.11:superiority|scenario:n5-core@5.3:domination": {
       "status": "accepted",
       "fingerprint": "40508f98f2ea16e9ca42ee75d607d023cf036380379292ccb3ff2df6b556113c",

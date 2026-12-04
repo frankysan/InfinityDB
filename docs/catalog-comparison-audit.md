@@ -6858,6 +6858,26 @@ Report: `local/research/catalog-comparisons/systematic-304-final.json`.
 1,695/1,699 items reviewed; thirty-six of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 305 — remaining ITS 18-exclusive Scenarios
+
+Completed the four outstanding Scenario reviews using both hash-verified
+ITS 18 language PDFs and previously reviewed geometry. Data-Harvest
+versus Provisioning compares extraction, carriage, delivery and denial.
+Double Bind versus Corporate Appropriation compares destructible
+objectives, automated defenses and objective eligibility. Neutralization
+versus The Dig compares transported Tech neutralization with remote
+analysis and direct interaction. Refreshed both existing affected item
+reviews after their candidate sets expanded.
+
+Report: `local/research/catalog-comparisons/systematic-305-final.json`.
+924 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,699/1,699 items reviewed; all 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
+The systematic research inventory is complete. This does not imply
+exhaustive all-pairs coverage or runtime publication: applicability and
+publication remain separate reviewed decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
