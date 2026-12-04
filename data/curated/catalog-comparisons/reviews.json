@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-symbiont-demolition-fire-support",
+      "endpoints": [
+        "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2",
+        "search:f07f5b3582371d8701836371f36564e2d583a64566a572f7e7cdf351e4f93003"
+      ]
+    },
+    {
+      "facet": "unit-concealed-remote-heavy-support",
+      "endpoints": [
+        "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4",
+        "search:f2ef12c2a8950921eb1d83a423ea35c87820e6c00b468c4c16f7a534b110c500"
+      ]
+    },
+    {
       "facet": "unit-o12-infiltrating-demolition",
       "endpoints": [
         "search:e682a1ddb8119b4f4a625d0e3d19a18bc297af68f253430982802cb5c6daa6bc",
@@ -8298,6 +8312,16 @@
     }
   },
   "itemReviews": {
+    "search:f07f5b3582371d8701836371f36564e2d583a64566a572f7e7cdf351e4f93003": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0162a65b6f51610c364b2c262819ea71d5358bb4fa8a5f693d43cfbad3845664",
+      "reason": "Reconciled Tohaa and Deras Kaar Reinforcement occurrences, both Transmutation profiles, all seven Regular packages, active Mimetism, demolition, Dazer and mine options, and Reinforcement deployment and Minelayer distinctions. Accepted comparison with Sukeul."
+    },
+    "search:f2ef12c2a8950921eb1d83a423ea35c87820e6c00b468c4c16f7a534b110c500": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fc5afbec31b02abe6a19fce574ce8a0eedcc4f9ebfa5d91d9d7e641333e5b641",
+      "reason": "Reconciled Haqqislam and Hassassin Bahram occurrences, five Regular packages, Remote Presence, Camouflage (1 Use), Decoy (1), BS Attack (SR-1), Minelayer and Neurocinetics alternatives. Accepted comparison with Sphinx."
+    },
     "search:e682a1ddb8119b4f4a625d0e3d19a18bc297af68f253430982802cb5c6daa6bc": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f1112f4449acc19d58312bd92b06f7c20b0d3c32baf26f7d17c0fce6cf493310",
@@ -10850,8 +10874,8 @@
     },
     "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "66399f8c38bb75f268d611f62941e6cedc1f3d55d1bd37ae6b57a12b76f4cab8",
-      "reason": "Reconciled Tohaa occurrence and five packages, both Transmutation profiles, Mimetism, Warhorse, specialist, fire support and Lieutenant alternatives. Accepted comparison with Sakiel."
+      "fingerprint": "e179a1c5aaa49fa4e2eb25655b1715071993cb232ea4d74939148812142e93f3",
+      "reason": "Reconciled Tohaa occurrence and five packages, both Transmutation profiles, Mimetism, Warhorse, specialist, fire support and Lieutenant alternatives. Accepted comparisons with Sakiel and Draal."
     },
     "search:486a39ab6dba41e1ef84bdc4e8f032e55e87eca904cb076a2621458aa33dbd82": {
       "status": "reviewed-with-comparisons",
@@ -11330,8 +11354,8 @@
     },
     "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f4c763444fac231250128f40b9defaebf89a3417f1111355967570870d5e9029",
-      "reason": "Reviewed three exact standard Army variants, two AVA configurations, sole TAG selection, mandatory Ancillary Scindron, Tactical Awareness and exact local modifiers. Accepted comparison with Cutter."
+      "fingerprint": "3f9f3b7f887cafb8fd31f44c6b4f907bd8b463efc94076106602b00ba0dc01ce",
+      "reason": "Reviewed three exact standard Army variants, two AVA configurations, sole TAG selection, mandatory Ancillary Scindron, Tactical Awareness and exact local modifiers. Accepted comparisons with Cutter and Sunduqbut."
     },
     "search:5a7b02adc95af9ace63b7b031682e7de53028a1e2d9895a2179efa74ae1437eb": {
       "status": "reviewed-with-comparisons",
@@ -16470,6 +16494,288 @@
     }
   },
   "pairReviews": {
+    "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2|search:f07f5b3582371d8701836371f36564e2d583a64566a572f7e7cdf351e4f93003": {
+      "status": "accepted",
+      "fingerprint": "0d5cd85ec3532eff2c2ba8d81343c0b5751d71503ccd57167b7fb30bcc36e2b5",
+      "reason": "Both are Tohaa infantry with WIP 13, active BS 13 and ARM 2, two VITA in the source profiles, Transmutation (1), Mimetism, Stealth, Terrain (Total), D-Charges and specialist or fire-support options.",
+      "description": "Draal have active BTS 6, MOV 15-5, Mimetism (-6), Dodge (+3), Specialist Operative and standard Forward Deployment (+20). Standard 32–38-point packages offer Submachine Gun and Pulzar with Dazer, Viral Mine or Shock Mine Minelayer, or AP Marksman Rifle and Shock Mine Minelayer. Reinforcement packages cost 29–35 points and omit Forward Deployment and Minelayer. Sukeul have active BTS 3, Mimetism (-3), Courage and Warhorse, with 28–34-point K1 Combi Rifle Forward Observer, Heavy Machine Gun, K1 Sniper Rifle or Missile Launcher packages, including a Lieutenant Forward Observer option. Both lose Mimetism and BTS when their armor becomes inactive; Draal additionally lose speed, BS and advanced deployment, while Sukeul retain BS 13. Draal emphasize advanced demolition and area control; Sukeul offer more conventional ranged fire support and command flexibility.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/8",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/29",
+            "/filters/skills/34",
+            "/filters/skills/40",
+            "/filters/skills/54",
+            "/filters/skills/66",
+            "/filters/equip/7",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/41",
+            "/filters/weapons/45",
+            "/filters/weapons/50",
+            "/filters/weapons/52",
+            "/filters/weapons/54",
+            "/filters/weapons/55",
+            "/filters/weapons/66",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/15",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/54",
+            "/filters/equip/5",
+            "/filters/weapons/7",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/73",
+            "/filters/weapons/78",
+            "/filters/weapons/85",
+            "/filters/weapons/94",
+            "/filters/weapons/95",
+            "/filters/extras/1",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/15",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/skills/2",
+            "/filters/skills/3",
+            "/filters/skills/5",
+            "/filters/skills/15",
+            "/filters/skills/16",
+            "/filters/skills/22",
+            "/filters/equip/2",
+            "/filters/weapons/0",
+            "/filters/weapons/6",
+            "/filters/weapons/9",
+            "/filters/weapons/29",
+            "/filters/weapons/32",
+            "/filters/weapons/34",
+            "/filters/weapons/37",
+            "/filters/weapons/38",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:4394d3dadaa91fe2b2ee38623c708ad0fda3cd85fbcd0ee49abd268f21c285b4|search:f2ef12c2a8950921eb1d83a423ea35c87820e6c00b468c4c16f7a534b110c500": {
+      "status": "accepted",
+      "fingerprint": "6e17e088855fb6c2ec570585e58557166c12732ab6c0b20e3c640e8f530460f3",
+      "reason": "Both are armored Structure-based combat Units with Remote Presence, Camouflage, Surprise Attack (-3), Courage, BS Attack (SR-1) and Spitfire-family firepower.",
+      "description": "Sunduqbut have BS 13, WIP 12, ARM 4, BTS 3 and two STR, Camouflage (1 Use), Decoy (1) and Forward Deployment (+20). Their 38–46-point packages include AP Spitfire, Viral Rifle and Chain Rifle Minelayer with Viral Mine, or Neurocinetics alternatives with Feuerbach, Viral Rifle and Chain Rifle, or AP Spitfire. Sphinx is a 93-point, 2-SWC TAG with BS 14, WIP 13, ARM 6, BTS 6, three STR, Hidden Deployment, reusable Camouflage, Mimetism (-6), Climbing Plus, Tactical Awareness and ECM: Guided (-6), armed with Spitfire and Heavy Flamethrower (+1B), with an Ancillary Scindron specialist. Sunduqbut offers less expensive forward deployment and defensive fire-support choices; Sphinx emphasizes persistent concealment, mobility and heavier protection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/29",
+            "/filters/skills/31",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/46",
+            "/filters/skills/48",
+            "/filters/skills/50",
+            "/filters/skills/53",
+            "/filters/skills/58",
+            "/filters/equip/8",
+            "/filters/weapons/30",
+            "/filters/weapons/45",
+            "/filters/weapons/86",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/33",
+            "/filters/extras/35",
+            "/filters/extras/40",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/44",
+            "/filters/skills/47",
+            "/filters/skills/49",
+            "/filters/skills/51",
+            "/filters/skills/54",
+            "/filters/skills/60",
+            "/filters/equip/8",
+            "/filters/weapons/28",
+            "/filters/weapons/44",
+            "/filters/weapons/86",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/18",
+            "/filters/extras/35",
+            "/filters/extras/37",
+            "/filters/extras/43",
+            "/filters/extras/50",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/43",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/48",
+            "/filters/skills/50",
+            "/filters/skills/52",
+            "/filters/skills/55",
+            "/filters/skills/60",
+            "/filters/equip/8",
+            "/filters/weapons/31",
+            "/filters/weapons/46",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/30",
+            "/filters/extras/31",
+            "/filters/extras/36",
+            "/filters/extras/43",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/37",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/46",
+            "/filters/skills/47",
+            "/filters/weapons/11",
+            "/filters/weapons/21",
+            "/filters/weapons/22",
+            "/filters/weapons/41",
+            "/filters/weapons/55",
+            "/filters/weapons/68",
+            "/filters/weapons/91",
+            "/filters/weapons/93",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/9",
+            "/filters/extras/14",
+            "/filters/extras/15",
+            "/filters/extras/46"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/32",
+            "/filters/skills/35",
+            "/filters/skills/40",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/49",
+            "/filters/skills/50",
+            "/filters/weapons/10",
+            "/filters/weapons/20",
+            "/filters/weapons/21",
+            "/filters/weapons/41",
+            "/filters/weapons/57",
+            "/filters/weapons/72",
+            "/filters/weapons/95",
+            "/filters/weapons/97",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/10",
+            "/filters/extras/16",
+            "/filters/extras/17",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:e682a1ddb8119b4f4a625d0e3d19a18bc297af68f253430982802cb5c6daa6bc|search:f3f2588150aca9c8ca579e49472edb289b044750035562e2c72ffba684921734": {
       "status": "accepted",
       "fingerprint": "1c827e3c2e7027475ba3744d6f40141c64258d14ceafb603eb352fe4a871373c",

@@ -6596,6 +6596,19 @@ Report: `local/research/catalog-comparisons/systematic-285-final.json`.
 1,634/1,699 items reviewed, including 713/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 286 — symbiont demolition and concealed remote support
+
+Reconciled eight exact Army and Reinforcement occurrences across seven archive
+members for Draal versus Sukeul and Sunduqbut versus Sphinx. Distinguished
+active and inactive Transmutation profiles, Reinforcement deployment and
+Minelayer differences, reusable versus one-use concealment, Remote Presence
+and defensive fire-support options. Preserved previous comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-286-final.json`.
+888 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,636/1,699 items reviewed, including 715/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
