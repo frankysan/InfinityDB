@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-mobile-heavy-specialists",
+      "endpoints": [
+        "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2",
+        "search:d906f97fc5b0c20d532700342e5557d4a6d7a2fe17e4340cd33cd41e03d1a0d4"
+      ]
+    },
+    {
       "facet": "unit-aerial-fire-support",
       "endpoints": [
         "search:bff5f19da16292c01f383eb575fdd8287d07e2081878bbde62a37260b7a8a8c2",
@@ -8151,6 +8158,16 @@
     }
   },
   "itemReviews": {
+    "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e1a2474f3c409876edd4bbfaf12e88e87d5f5a27a07690ee346fae9ba17cd10d",
+      "reason": "Reconciled Nomads and Corregidor occurrences; AVA and classification differences, airborne deployment, Shock immunity, all five specialist packages and Regular Orders. Accepted comparison with Rindak."
+    },
+    "search:d906f97fc5b0c20d532700342e5557d4a6d7a2fe17e4340cd33cd41e03d1a0d4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fc2a9979b6482930ea9dfc5d9889af431608f82c5a4254737cd8e52fae26230f",
+      "reason": "Reconciled Combined Army and Morat occurrences; AVA, Structure, Sensor, Climbing Plus, Dodge modifiers, Critical immunity, all five Paramedic packages and Regular Orders. Accepted comparison with Bearcats."
+    },
     "search:bff5f19da16292c01f383eb575fdd8287d07e2081878bbde62a37260b7a8a8c2": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "8091881a9d6245f969f11553d27ac57059fcf907bae2ed97dac677cbbb5440ca",
@@ -16203,6 +16220,156 @@
     }
   },
   "pairReviews": {
+    "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2|search:d906f97fc5b0c20d532700342e5557d4a6d7a2fe17e4340cd33cd41e03d1a0d4": {
+      "status": "accepted",
+      "fingerprint": "b51b2b572ba863aa1c79b15ad6fb8da4edd3e5ddf8e163a2ca5998a0f86c0f8f",
+      "reason": "Both are mobile ARM 3, BTS 3, MOV 15-5 heavy infantry with WIP 13, PH 13, No Wound Incapacitation, Warhorse and specialist options including Paramedic.",
+      "description": "Bearcats use Combat Jump, Parachutist and Super-Jump (Jet Propulsion) to deliver BS 13, one-VITA infantry with Immunity (Shock). Their 27–35-point packages include Killer Hacking Device with Firewall (-3) upgrade, Engineer with GizmoKit and Deactivator, Spitfire Specialist Operative, and Paramedic with Deployable Repeater. Rindak are BS 12, one-STR Paramedics with Sensor, Climbing Plus, Religious Troop, Dodge modifiers, Immunity (Critical) and MediKit (+1B); their 24–33-point packages offer a Fireteam option without Forward Deployment, or Forward Deployment (+20) with weapons including Vulkan Shotgun, MULTI Rifle (+1B), Adhesive Launcher Rifle and a Minelayer option with Shock Mine. Bearcats offer airborne insertion and broader specialist roles; Rindak emphasize ground-based forward support and detection.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/16",
+            "/filters/skills/24",
+            "/filters/skills/27",
+            "/filters/skills/32",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/68",
+            "/filters/skills/76",
+            "/filters/equip/6",
+            "/filters/equip/8",
+            "/filters/equip/13",
+            "/filters/equip/18",
+            "/filters/equip/19",
+            "/filters/weapons/0",
+            "/filters/weapons/11",
+            "/filters/weapons/16",
+            "/filters/weapons/17",
+            "/filters/weapons/21",
+            "/filters/weapons/29",
+            "/filters/weapons/86",
+            "/filters/extras/5",
+            "/filters/extras/35",
+            "/filters/extras/51",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/16",
+            "/filters/skills/24",
+            "/filters/skills/27",
+            "/filters/skills/32",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/64",
+            "/filters/skills/73",
+            "/filters/equip/5",
+            "/filters/equip/7",
+            "/filters/equip/12",
+            "/filters/equip/17",
+            "/filters/equip/18",
+            "/filters/weapons/0",
+            "/filters/weapons/12",
+            "/filters/weapons/18",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/31",
+            "/filters/weapons/85",
+            "/filters/extras/6",
+            "/filters/extras/35",
+            "/filters/extras/48",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/24",
+            "/filters/skills/25",
+            "/filters/skills/30",
+            "/filters/skills/31",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/68",
+            "/filters/equip/17",
+            "/filters/weapons/0",
+            "/filters/weapons/13",
+            "/filters/weapons/37",
+            "/filters/weapons/41",
+            "/filters/weapons/46",
+            "/filters/weapons/63",
+            "/filters/weapons/67",
+            "/filters/weapons/81",
+            "/filters/weapons/88",
+            "/filters/weapons/100",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/23"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/24",
+            "/filters/skills/25",
+            "/filters/skills/29",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/65",
+            "/filters/equip/15",
+            "/filters/weapons/0",
+            "/filters/weapons/17",
+            "/filters/weapons/41",
+            "/filters/weapons/46",
+            "/filters/weapons/51",
+            "/filters/weapons/67",
+            "/filters/weapons/71",
+            "/filters/weapons/82",
+            "/filters/weapons/88",
+            "/filters/weapons/100",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/9",
+            "/filters/extras/10",
+            "/filters/extras/12",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:bff5f19da16292c01f383eb575fdd8287d07e2081878bbde62a37260b7a8a8c2|search:da1662fe56a550427a5eb7344487c6a8079b32906cd592fd2e59eb1f5e7a90f2": {
       "status": "accepted",
       "fingerprint": "7e0df851d9a86d5fcf96a0769d243fee10281ff31895fbb8249a8f693d91d265",

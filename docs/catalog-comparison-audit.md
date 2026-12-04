@@ -6476,6 +6476,19 @@ Report: `local/research/catalog-comparisons/systematic-276-final.json`.
 1,610/1,699 items reviewed, including 689/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 277 — mobile heavy infantry specialists
+
+Reconciled four exact Army occurrences across four members for Bearcats
+versus Rindak. Distinguished airborne specialist insertion from ground-based
+forward support, detection and Paramedic packages, including VITA versus
+Structure, immunity modifiers, AVA and source-local identities. All five
+packages per Unit retain their explicit Regular Orders.
+
+Report: `local/research/catalog-comparisons/systematic-277-final.json`.
+866 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,612/1,699 items reviewed, including 691/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
