@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-domination-superiority-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:superiority",
+        "scenario:n5-core@5.3:domination"
+      ]
+    },
+    {
+      "facet": "scenario-firefight-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:cutthroat",
+        "scenario:n5-core@5.3:firefight"
+      ]
+    },
+    {
+      "facet": "scenario-supplies-provisioning-functional",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:provisioning",
+        "scenario:n5-core@5.3:supplies"
+      ]
+    },
+    {
       "facet": "scenario-evacuation-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:evacuation",
@@ -8522,6 +8543,21 @@
     }
   },
   "itemReviews": {
+    "scenario:n5-core@5.3:domination": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f315279a54c59472644a2605b5563ce74bf5a3b9daf04d290d9b8a9c00517589",
+      "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison."
+    },
+    "scenario:n5-core@5.3:firefight": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4d7415a19b14c857e378a4020329900398349bb3e1932cd7dbef3aee7ebd2229",
+      "reason": "Reviewed comparative Specialist survival and kills, Lieutenant and Army Point objectives, Reinforced Tactical Link including bilingual initial deployment difference, Designated Landing Area and all-Null ending. Accepted ITS 18 Cutthroat comparison."
+    },
+    "scenario:n5-core@5.3:supplies": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "691e3bb18bbf5033456c7c727ef906e41095f5cc66a054040b20afcba71d2245",
+      "reason": "Reviewed three accessible boxes, control awards, Specialist pickup and one-box limit, contested carriage, reconciled marker geometry and minimum-VP ending. Accepted ITS 18 Provisioning comparison."
+    },
     "scenario:its-17@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ae6bd11677f93647ef20cfc510b3932de3260cbf2538e5503e940be456864893",
@@ -8639,8 +8675,8 @@
     },
     "scenario:its-18@2026.09.11:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b5e569085e93bda9fd53437a9e624fba4eca458a5dfd021e575a9928ac00a448",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison."
+      "fingerprint": "a197490f25b76abb7c2f94c33e4f64d22d360cb5bb70ac7ef25fa90d19ffae2d",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison."
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
@@ -8649,8 +8685,8 @@
     },
     "scenario:its-18@2026.09.11:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ccb31058162b9725f725395e16cbadb9e069c507d53efad8092f029b17d343cf",
-      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison."
+      "fingerprint": "238276a1f2a7d4be75e807fd9e81f3a0eb911b1db661688ed6093c92a6cc0ed2",
+      "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison."
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
@@ -8659,8 +8695,8 @@
     },
     "scenario:its-18@2026.09.11:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ea662cc95a5dd4bd9eea8adea7acb17951b837c8b19595cd69ac7f63299e3dea",
-      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison."
+      "fingerprint": "df4c9c0e3fb31ddf5b5b1c1ce3133d0d2465f8ff07216a0952b5b01b237dc2dd",
+      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison."
     },
     "scenario:its-17@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
@@ -16984,6 +17020,139 @@
     }
   },
   "pairReviews": {
+    "scenario:its-18@2026.09.11:superiority|scenario:n5-core@5.3:domination": {
+      "status": "accepted",
+      "fingerprint": "40508f98f2ea16e9ca42ee75d607d023cf036380379292ccb3ff2df6b556113c",
+      "reason": "Shared four-quadrant domination and four-Console hacking structure with materially different scoring and control rules.",
+      "description": "Core Domination and ITS 18 Superiority both award 2 OP per round for dominating more of four Quadrants and 1 OP per hacked Console at game end, with one Console at each Quadrant center. Domination additionally awards 1 OP for a positive tie, grants Hackers WIP+3 and credits only the last player to hack each Console. Superiority has no tie award, credits both players independently, adds Operational Learning and gives non-Null Baggage Troopers +20 VP for domination. Core uses a game-size minimum surviving VP early-ending threshold; ITS uses Retreat! at turn start. Core's 350-point setup has an unresolved English 6 versus Spanish 7 SWC discrepancy, and its Shasvastii wording matches ITS Spanish rather than ITS English. Both otherwise share rear deployment depths and a three-round limit.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            151,
+            152
+          ],
+          "section": "Domination"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            155,
+            156
+          ],
+          "section": "Dominación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            140,
+            141,
+            142,
+            143
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-18@2026.09.11:cutthroat|scenario:n5-core@5.3:firefight": {
+      "status": "accepted",
+      "fingerprint": "ff28b3da974866f825695b317d01fbd4b4959232cd5abf3021c825fb1e2abf07",
+      "reason": "Shared comparative elimination and Lieutenant objectives, with different incentives and scenario overlays.",
+      "description": "Core Firefight awards 4 OP for killing more Army Points, 3 for killing more Lieutenants, 2 for more surviving Specialists and 1 for killing more Specialists. ITS 18 Cutthroat awards 3 for more Army Points killed, 3 for more Lieutenants killed or 2 for a positive tie, and 4 for more kills by one's Lieutenants. Both use open Lieutenant identity and replacement without Order expenditure, but Cutthroat expressly disables Loss of Lieutenant and includes Isolated State in replacement conditions; Firefight's English text explicitly requires initial Lieutenant deployment while Spanish omits that clause. Firefight provides Designated Landing Area bonuses and enemy-zone Airborne Deployment permission; Cutthroat instead has No Quarter and deeper rear Deployment Zones. Both count Dead, end-game Null and undeployed Troopers as killed; Cutthroat retains residual Key Ops attribution wording despite replacing Key Ops objectives. Firefight has an all-Null early ending; Cutthroat ends after three rounds.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            155,
+            156
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            159,
+            160
+          ],
+          "section": "Tiroteo"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            132,
+            133,
+            134
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            137,
+            138,
+            139
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-18@2026.09.11:provisioning|scenario:n5-core@5.3:supplies": {
+      "status": "accepted",
+      "fingerprint": "81c43aa1da3224993640268efc1b57479d86d52e5fabe586749821038cbbd4db",
+      "reason": "Shared physical Supply Box acquisition, carriage and control with distinct extraction, Safe Area and scoring systems.",
+      "description": "Core Supplies starts with three accessible centerline Supply Boxes, awards 2 OP per controlled box, 2 for controlling more and 2 for controlling all. Specialists pick up boxes without a Roll, including from a Null Model or a Normal allied carrier, and may carry only one. ITS 18 Provisioning starts with four boxes inside three diagonal Tech-Coffins; Specialists extract using WIP, ordinary Troopers can pick up accessible boxes, and Baggage permits two. Provisioning awards 1 OP per controlled box, 3 for more in one's own Safe Area (1 for a positive tie), 2 for denying enemy Safe Area control and 1 Classified OP. Its player-placed Safe Areas allow deposited boxes to count without carriers, with Specialist WIP-3 recovery from enemy Safe Areas and a bilingual pickup-scope discrepancy. Both use Model-only carriage and disqualify contested carriers. Core uses opposing rear zones and minimum-VP early ending, whereas ITS uses opposed corner deployments, Operational Learning and Retreat! ending.",
+      "evidence": [
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            153,
+            154
+          ],
+          "section": "Supplies"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            157,
+            158
+          ],
+          "section": "Suministros"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "section": "Provisioning"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ],
+          "section": "Reabastecimiento"
+        }
+      ]
+    },
     "scenario:its-17@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
       "status": "accepted",
       "fingerprint": "38e8fef1fea64b854459247cb74f2777eebe1fa9f1e84bb3d8f6c3daba6a8f80",

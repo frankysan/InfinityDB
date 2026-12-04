@@ -6841,6 +6841,23 @@ Report: `local/research/catalog-comparisons/systematic-303-final.json`.
 1,692/1,699 items reviewed; thirty-three of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 304 — Core Domination, Firefight and Supplies
+
+Reviewed three functional comparisons with current ITS 18 counterparts
+using four hash-verified English/Spanish PDFs and previously reviewed
+geometry. Domination versus Superiority distinguishes positive ties,
+exclusive versus bilateral Console credit and learning modifiers.
+Firefight versus Cutthroat distinguishes Specialist and Lieutenant
+incentives, tactical overlays and endings. Supplies versus Provisioning
+distinguishes direct Specialist pickup, Tech-Coffin extraction, Safe
+Area scoring and carrying rules. Refreshed the three existing ITS item
+reviews after their candidate sets expanded.
+
+Report: `local/research/catalog-comparisons/systematic-304-final.json`.
+921 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,695/1,699 items reviewed; thirty-six of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
