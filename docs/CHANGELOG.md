@@ -16,8 +16,8 @@ are not retroactively relabeled.
   the definition card. Color-coded Requirements, Effects and Restrictions
   improve scanning in light/dark mode and faction themes.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons
-  and Equipment, with links in both directions. Skill pages display Related
-  rules and Compare side by side where space permits.
+  and Equipment, with links in both directions. Skill pages display Compare
+  before Related rules, side by side where space permits.
 - **Scenarios:**
   - Added all 23 ITS Season 16, Part II: Uncharted Horizons (V0.2) missions,
     including five Direct Action missions, with six Army Points choices,

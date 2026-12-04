@@ -740,7 +740,7 @@ function appendComparisons(container, comparisons, headingTag, currentName) {
   const grid = document.createElement("div");
   grid.className = "rule-comparison-grid";
   relations.replaceWith(grid);
-  grid.append(relations, section);
+  grid.append(section, relations);
 }
 
 // A Skill definition is a self-contained visual card. Keep the fragment

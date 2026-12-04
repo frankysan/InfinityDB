@@ -228,7 +228,7 @@ def test_dodge_comparison_layout(
         link = compare.locator('a[href="/skills/reset"]')
         assert link.count() == 1
         assert reset["description"] in compare.inner_text()
-        left, right = related.bounding_box(), compare.bounding_box()
+        left, right = compare.bounding_box(), related.bounding_box()
         assert left is not None and right is not None
         if width == 1440:
             assert abs(left["y"] - right["y"]) <= 1
