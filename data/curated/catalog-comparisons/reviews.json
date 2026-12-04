@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-area-of-interest-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:area-of-interest",
+        "scenario:its-18@2026.09.11:area-of-interest"
+      ]
+    },
+    {
+      "facet": "scenario-outbreak-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:outbreak",
+        "scenario:its-18@2026.09.11:outbreak"
+      ]
+    },
+    {
+      "facet": "scenario-last-launch-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:last-launch",
+        "scenario:its-18@2026.09.11:last-launch"
+      ]
+    },
+    {
       "facet": "scenario-superiority-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:superiority",
@@ -8452,6 +8473,36 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:area-of-interest": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c2a0133026d3a0f160e24473845b5b5676ceb4e30236ffed6ebbaff9168463ee",
+      "reason": "Reviewed three player-placed Areas, round-end Special Area and Antenna scoring, contested activation, INTELCOM, bilingual Reinforcements, Hacker ARO, Shasvastii and timing differences. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:area-of-interest": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d25f37b227f50d14cf18522aa6cfc15d6c6b71bcf6c98adff2f43b6189c65781",
+      "reason": "Reviewed matching scoring and placement, contested Antenna activation, INTELCOM, bilingual ARO obligation, Shasvastii, timing and Antenna dimension wording. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:outbreak": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5ef0ca53b425639b5fd757b2f23432322011e6af931825bc822ba6612e055625",
+      "reason": "Reviewed separate Alpha objectives, pair-local Infected spacing, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected, historical Secure Treasure exclusion and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:outbreak": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "42631c4ea9f89a749e196693a3cfa0fd5989d61d7adbddd5077e694087fac11d",
+      "reason": "Reviewed combined Alpha CivEvac objective, all-Infected separation, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected and endings. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:last-launch": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c40f6754880400e755a31581fff6bdc73100652d42d3bc988e6ec71aff45bc56",
+      "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:last-launch": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8bdf67963330084e58395fde2d860636586006106591cd1fda8ef89a0b5d57d5",
+      "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:battleground": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e28710f5b126b836653f08726efd8a0c549f8eca4295ab409cce18484c60d4a5",
@@ -16814,6 +16865,161 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:area-of-interest|scenario:its-18@2026.09.11:area-of-interest": {
+      "status": "accepted",
+      "fingerprint": "18ca6243ba32e52d5907df27e6366b32ac2c2156727fdde951de09f4e04b0cfe",
+      "reason": "Matching area domination, contested Antenna activation and INTELCOM scoring across independent season definitions.",
+      "description": "Both versions award up to 3 OP for end-game Area domination, 3 for round-end Special Area domination, 3 for round-end Antenna activation and 1 Classified OP. Three player-placed non-overlapping Areas lie outside the corner Deployment Zones; the first player places two, including the Special Area. Specialist activation of the central Antenna is normally automatic but an opposing Hacker in an Area can contest it by Face to Face WIP. Both retain English optional versus Spanish mandatory opposition wording, Shasvastii wording differences and last-round versus third-round INTELCOM timing. ITS 17 explicitly disagrees on Reinforcements (EN yes, ES no); ITS 18 supports them. The 40 mm Antenna is explicit in ITS 18 English and established by the historical token chart for ITS 17.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "section": "Area of Interest"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          "section": "Área de Interés"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            121,
+            122,
+            123,
+            124
+          ],
+          "section": "Area of Interest"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            122,
+            123,
+            124,
+            125,
+            126
+          ],
+          "section": "Área de Interés"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:outbreak|scenario:its-18@2026.09.11:outbreak": {
+      "status": "accepted",
+      "fingerprint": "70a3bce33802572aa669cdc3f20991d58ff2ad5cc4abf36bade5979d0b5084fa",
+      "reason": "Shared Infected scanning, stabilization and CivEvac structure with changed Alpha scoring and placement constraints.",
+      "description": "Both Outbreak versions use five Infected, one central Alpha, opposed corner deployments and player-placed Stabilization Zones. Scoring retains up to 3 OP for Scans, 2 for more Stabilizations, 2 for more stabilized Infected in CivEvac and 1 for securing at least one Infected. ITS 17 awards separate 1 OP objectives for stabilizing the Alpha and CivEvacing the stabilized Alpha; ITS 18 combines their value into 2 OP for CivEvacing the stabilized Alpha. Historical placement separates each player's two Infected from each other; ITS 18 requires separation from all other Infected. Both restrict CivEvac to one Infected, preserve exclusive Stabilization ownership and bilateral Scan credit, grant Doctors and Paramedics +1SD and end after three rounds or Retreat!; ITS 17 explicitly excludes Secure Treasure in addition to HVT and Classified exclusion. The bilingual placement-distance wording remains distinct.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            68,
+            69,
+            70,
+            71
+          ],
+          "section": "Outbreak"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            46,
+            47,
+            48,
+            49
+          ],
+          "section": "Estallido"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            83,
+            84,
+            85,
+            86,
+            87
+          ],
+          "section": "Outbreak"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            83,
+            84,
+            85,
+            86,
+            87
+          ],
+          "section": "Estallido"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:last-launch|scenario:its-18@2026.09.11:last-launch": {
+      "status": "accepted",
+      "fingerprint": "870bfce6cfe58ea09c2f11b88f1143c23045cdf774e77151f19cab32e646c633",
+      "reason": "Independent season sources retain the same extraction, Specialist elimination and Tower domination structure.",
+      "description": "Both Last Launch versions award 2 OP for extracting more Army Points, 2 for extracting more Specialists, 2 for killing more Specialists (1 for equal kills), 1 for Tower domination and up to 3 Classified OP. Two ID Scanners and a central ID Checker support Specialist ID download, allied ID transfer and identified Trooper extraction. Both remove eligible accompanying Peripherals inside the Tower, preserve extracted Troopers' Victory Points, add 20 extracted points for Baggage and apply Loss of Lieutenant if the current Lieutenant is extracted. Both use a central no-deployment Tower, four open Wide Gates, No Quarter and three rounds. English/Spanish differences remain for Tower size (8 inches versus 20 cm), explicit any-Silhouette gate access, Shasvastii states and singular/plural extracted-point wording. ITS 17 specifies two Tactical Support options; ITS 18 explicitly gives 40 mm Scanner and Checker scenery dimensions.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
     "scenario:its-17@0.2:superiority|scenario:its-18@2026.09.11:superiority": {
       "status": "accepted",
       "fingerprint": "eb1e67e2e4f598406d3193d3d039cf33b06e5ce6655a8b0dd13eb712a2b484a5",

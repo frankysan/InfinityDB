@@ -6782,6 +6782,20 @@ Report: `local/research/catalog-comparisons/systematic-299-final.json`.
 1,672/1,699 items reviewed; thirteen of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 300 — versioned Area of Interest, Outbreak and Last Launch
+
+Compared three season-specific mission pairs using four hash-verified
+English/Spanish PDFs and previously reviewed geometry. Area of Interest
+retains scoring and contested activation, with historical Reinforcements
+and bilingual ARO/INTELCOM differences. Outbreak combines Alpha scoring
+and extends Infected separation; Last Launch retains extraction and
+ID mechanics with distinct historical context and bilingual wording.
+
+Report: `local/research/catalog-comparisons/systematic-300-final.json`.
+911 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,678/1,699 items reviewed; nineteen of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
