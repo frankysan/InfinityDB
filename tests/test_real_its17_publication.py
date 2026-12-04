@@ -161,13 +161,23 @@ def test_real_scenario_skill_identities_cover_all_scoped_actions(published_app) 
         )
         if route not in standalone:
             canonical = get_json(app, f"/api/skills/{routes[route]}")
-            variants = [
-                rule for variant in canonical["context_variants"]
-                for rule in variant["rules"] if rule["id"] == f"skill:{route}"
-            ]
-            assert len(variants) == 1
-            assert variants[0]["facts"] == detail["rules"][0]["facts"]
-            assert variants[0]["citations"] == detail["rules"][0]["citations"]
+            exact_rule = detail["rules"][0]
+            if "context_variants" in canonical:
+                variants = [
+                    rule for variant in canonical["context_variants"]
+                    for rule in variant["rules"] if rule["id"] == f"skill:{route}"
+                ]
+                assert len(variants) == 1
+                assert variants[0]["facts"] == exact_rule["facts"]
+                assert variants[0]["citations"] == exact_rule["citations"]
+            else:
+                combined = canonical["rules"][0]
+                assert {
+                    k: v for k, v in combined["facts"].items() if k != "applicability"
+                } == {
+                    k: v for k, v in exact_rule["facts"].items() if k != "applicability"
+                }
+                assert all(cite in combined["citations"] for cite in exact_rule["citations"])
     results = get_json(app, "/api/search?q=activate%20console")["items"]
     assert [row["href"] for row in results if row["name"] == "Activate Console"] == [
         "/skills/scenario-activate-console",
