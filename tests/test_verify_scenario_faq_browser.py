@@ -172,9 +172,64 @@ def test_survival_horror_runtime(
         assert not page.get_by_role("heading", name="Objectives", exact=True).count()
         assert page.locator(".scenario-local-profile").count() == 3
         assert page.locator(".scenario-decision-tree").count() == 6
+        status, _, body = wsgi_response(
+            app, "/api/scenarios/survival-horror?collection=casual-scenarios",
+        )
+        assert status == 200
+        for profile in json.loads(body)["local_profiles"]:
+            card = page.locator("#scenario-profile-" + profile["id"])
+            for index, field in enumerate(("activeTree", "reactiveTree")):
+                tree = card.locator(".scenario-decision-tree").nth(index)
+                tree.locator("summary").click()
+                tree.locator(".scenario-decision-edge[d]").first.wait_for()
+                expected = profile[field]
+                actual = tree.locator(".scenario-decision-node").evaluate_all(
+                    "nodes => nodes.map(node => node.dataset.nodeId)"
+                )
+                assert len(actual) == len(set(actual)) == len(expected)
+                assert set(actual) == {node["id"] for node in expected}
+                edges = tree.locator(".scenario-decision-edge").evaluate_all(
+                    "paths => paths.map(path => [path.dataset.source, path.dataset.target])"
+                )
+                assert sorted(edges) == sorted(
+                    [node["id"], edge["target"]]
+                    for node in expected for edge in node["edges"]
+                )
+                assert tree.locator(".scenario-decision-edge-label").count() == len(edges)
+                assert tree.locator(".scenario-decision-graph").evaluate(
+                    """graph => {
+                        const bounds = graph.getBoundingClientRect();
+                        const nodes = [...graph.querySelectorAll(".scenario-decision-node")];
+                        const byId = new Map(nodes.map(node => [node.dataset.nodeId, node]));
+                        const paths = [...graph.querySelectorAll(".scenario-decision-edge")];
+                        return paths.every(path => {
+                            const a = byId.get(path.dataset.source).getBoundingClientRect();
+                            const b = byId.get(path.dataset.target).getBoundingClientRect();
+                            const start = path.getPointAtLength(0);
+                            const end = path.getPointAtLength(path.getTotalLength());
+                            return b.top > a.bottom
+                                && Math.abs(start.x - (a.left + a.width / 2 - bounds.left)) < 1
+                                && Math.abs(start.y - (a.bottom - bounds.top)) < 1
+                                && Math.abs(end.x - (b.left + b.width / 2 - bounds.left)) < 1
+                                && Math.abs(end.y - (b.top - bounds.top)) < 1
+                                && path.getAttribute("marker-end").startsWith("url(#")
+                                && getComputedStyle(path).stroke !== "none";
+                        }) && nodes.every((node, i) => {
+                            const a = node.getBoundingClientRect();
+                            return nodes.slice(i + 1).every(other => {
+                                const b = other.getBoundingClientRect();
+                                return a.right <= b.left || b.right <= a.left
+                                    || a.bottom <= b.top || b.bottom <= a.top;
+                            });
+                        });
+                    }"""
+                )
         trip = page.locator("#scenario-profile-terrifying-triphammer")
-        trip.get_by_text("Active Turn decision tree", exact=True).click()
-        trip.get_by_text("ARO decision tree", exact=True).click()
+        viewport = trip.locator(".scenario-decision-viewport").first
+        if width < 400:
+            assert viewport.evaluate("el => el.scrollWidth > el.clientWidth")
+            assert viewport.get_attribute("tabindex") == "0"
+            assert viewport.evaluate("el => el.scrollLeft > 0")
         assert trip.get_by_text("Spanish source:", exact=True).first.is_visible()
         assert trip.get_by_text("17–20 · Heavy Flamethrower (+1B)", exact=True).is_visible()
         assert trip.get_by_text("Trinity", exact=True).is_visible()

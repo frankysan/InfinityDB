@@ -918,6 +918,8 @@ function victorySection(item) {
   return section("Victory conditions", group);
 }
 
+let nextDecisionGraphId = 0;
+
 function decisionTree(title, nodes) {
   const panel = document.createElement("details");
   panel.className = "surface surface--subtle surface--clipped scenario-decision-tree";
@@ -926,14 +928,54 @@ function decisionTree(title, nodes) {
   heading.textContent = title;
   const body = document.createElement("div");
   body.className = "surface-body";
-  const byNodeId = new Map(nodes.map((node) => [node.id, node]));
-  function branch(id) {
-    const node = byNodeId.get(id);
-    const wrapper = document.createElement("div");
-    wrapper.className = "scenario-decision-branch";
-    wrapper.dataset.nodeId = id;
+  const hint = document.createElement("p");
+  hint.className = "scenario-decision-scroll-hint";
+  hint.textContent = "Scroll horizontally to see the full graph.";
+  hint.hidden = true;
+  const viewport = document.createElement("div");
+  viewport.className = "scenario-decision-viewport";
+  viewport.setAttribute("role", "region");
+  viewport.setAttribute("aria-label", title);
+  const graph = document.createElement("div");
+  graph.className = "scenario-decision-graph";
+  const namespace = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(namespace, "svg");
+  svg.classList.add("scenario-decision-connectors");
+  svg.setAttribute("aria-hidden", "true");
+  const markerId = `scenario-decision-arrow-${++nextDecisionGraphId}`;
+  const defs = document.createElementNS(namespace, "defs");
+  const marker = document.createElementNS(namespace, "marker");
+  for (const [key, value] of Object.entries({
+    id: markerId, viewBox: "0 0 10 10", refX: "9", refY: "5",
+    markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse",
+  })) marker.setAttribute(key, value);
+  const arrow = document.createElementNS(namespace, "path");
+  arrow.setAttribute("d", "M 0 0 L 10 5 L 0 10 z");
+  arrow.classList.add("scenario-decision-arrow");
+  marker.append(arrow);
+  defs.append(marker);
+  svg.append(defs);
+  graph.append(svg);
+
+  // The validated source order is topological. Longest-path ranks ensure
+  // every destination is below all of its predecessors, including joins.
+  const ranks = new Map(nodes.map((node) => [node.id, 0]));
+  for (const node of nodes) {
+    for (const edge of node.edges) {
+      ranks.set(edge.target, Math.max(ranks.get(edge.target), ranks.get(node.id) + 1));
+    }
+  }
+  const layers = Array.from({ length: 2 * Math.max(...ranks.values()) + 1 }, () => []);
+  const vertices = new Map();
+  function vertex(element, layer) {
+    const value = { element, incoming: [], position: 0 };
+    layers[layer].push(value);
+    return value;
+  }
+  for (const node of nodes) {
     const box = document.createElement("div");
     box.className = `scenario-decision-node scenario-decision-node--${node.kind}`;
+    box.dataset.nodeId = node.id;
     const copy = document.createElement("p");
     copy.className = "detail-copy";
     appendMaintainedText(copy, node.text_tokens, node.text);
@@ -947,24 +989,116 @@ function decisionTree(title, nodes) {
       appendMaintainedText(note, node.spanishReading_tokens, node.spanishReading);
       box.append(note);
     }
-    wrapper.append(box);
-    if (node.edges.length) {
-      const edges = document.createElement("ul");
-      edges.className = "scenario-decision-edges";
-      for (const edge of node.edges) {
-        const li = document.createElement("li");
-        const label = document.createElement("span");
-        label.className = "scenario-decision-edge-label";
-        label.textContent = edge.label;
-        li.append(label, branch(edge.target));
-        edges.append(li);
-      }
-      wrapper.append(edges);
-    }
-    return wrapper;
+    vertices.set(node.id, vertex(box, 2 * ranks.get(node.id)));
   }
-  body.append(branch(nodes[0].id));
+
+  const links = [];
+  for (const node of nodes) {
+    for (const edge of node.edges) {
+      const path = document.createElementNS(namespace, "path");
+      path.classList.add("scenario-decision-edge");
+      path.dataset.source = node.id;
+      path.dataset.target = edge.target;
+      path.setAttribute("marker-end", `url(#${markerId})`);
+      svg.append(path);
+      const label = document.createElement("span");
+      label.className = "scenario-decision-edge-label";
+      label.textContent = edge.label;
+      label.setAttribute("role", "group");
+      label.setAttribute("aria-label",
+        `From ${vertices.get(node.id).element.firstChild.textContent}: ${edge.label}; to ${vertices.get(edge.target).element.firstChild.textContent}`);
+      const chain = [
+        vertices.get(node.id),
+        vertex(label, 2 * ranks.get(node.id) + 1),
+      ];
+      // Route skipped ranks through reserved empty lanes instead of through
+      // intervening nodes. Only authored nodes get visible boxes.
+      for (let rank = 2 * ranks.get(node.id) + 2; rank < 2 * ranks.get(edge.target); rank++) {
+        const lane = document.createElement("span");
+        lane.className = "scenario-decision-lane";
+        lane.setAttribute("aria-hidden", "true");
+        chain.push(vertex(lane, rank));
+      }
+      chain.push(vertices.get(edge.target));
+      for (let i = 1; i < chain.length; i++) chain[i].incoming.push(chain[i - 1]);
+      links.push({ path, chain });
+    }
+  }
+  for (const layer of layers) {
+    const center = (value) => value.incoming.length
+      ? value.incoming.reduce((sum, parent) => sum + parent.position, 0) / value.incoming.length
+      : 0;
+    // Stable ordering retains the source's branch order for a common parent.
+    layer.sort((a, b) => center(a) - center(b));
+    const row = document.createElement("div");
+    row.className = "scenario-decision-layer";
+    layer.forEach((value, index) => {
+      value.position = index - (layer.length - 1) / 2;
+      row.append(value.element);
+    });
+    graph.append(row);
+  }
+  viewport.append(graph);
+  body.append(hint, viewport);
   panel.append(heading, body);
+
+  function draw() {
+    if (!panel.open || !graph.clientWidth) return;
+    const bounds = graph.getBoundingClientRect();
+    svg.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
+    const point = (value, bottom) => {
+      const rect = value.element.getBoundingClientRect();
+      return [
+        rect.left + rect.width / 2 - bounds.left,
+        (bottom ? rect.bottom : rect.top) - bounds.top,
+      ];
+    };
+    for (const { path, chain } of links) {
+      const [x, y] = point(chain[0], true);
+      const segments = [`M ${x} ${y}`];
+      for (let i = 1; i < chain.length; i++) {
+        const previous = chain[i - 1];
+        const next = chain[i];
+        const [x1] = point(previous, true);
+        const [x2, y2] = point(next, false);
+        // Horizontal movement stays between rows, even when nodes in a
+        // row differ in height. Opaque labels mask the continuous path.
+        const exit = previous.element.parentElement.getBoundingClientRect().bottom - bounds.top;
+        const entry = next.element.parentElement.getBoundingClientRect().top - bounds.top;
+        const middle = (exit + entry) / 2;
+        segments.push(`L ${x1} ${exit} C ${x1} ${middle}, ${x2} ${middle}, ${x2} ${entry} L ${x2} ${y2}`);
+        if (i < chain.length - 1) {
+          const [, bottom] = point(next, true);
+          segments.push(`L ${x2} ${bottom}`);
+        }
+      }
+      path.setAttribute("d", segments.join(" "));
+    }
+    const overflow = viewport.scrollWidth > viewport.clientWidth + 1;
+    hint.hidden = !overflow;
+    viewport.tabIndex = overflow ? 0 : -1;
+  }
+  // Measure actual HTML text, including semantic links and live distance
+  // preferences. Reflow on font, content or viewport changes without scaling text.
+  const observer = new ResizeObserver(draw);
+  let opened = false;
+  panel.addEventListener("toggle", () => {
+    observer.disconnect();
+    if (panel.open) {
+      observer.observe(viewport);
+      observer.observe(graph);
+      for (const layer of layers) {
+        for (const value of layer) observer.observe(value.element);
+      }
+      draw();
+      if (!opened) {
+        const root = vertices.get(nodes[0].id).element.getBoundingClientRect();
+        const visible = viewport.getBoundingClientRect();
+        viewport.scrollLeft += root.left + root.width / 2 - visible.left - visible.width / 2;
+        opened = true;
+      }
+    }
+  });
   return panel;
 }
 

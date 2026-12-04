@@ -295,7 +295,10 @@ exposes `setup.fixed_setup`, `victory_conditions`, `local_profiles` and
 the complete mission-scoped issues, with no synthetic game-size row.
 The browser presents fixed setups without a points selector, non-numeric
 victory cards, scenario-local profiles and expandable Active Turn/ARO
-decision trees with labelled branches and divergent source readings.
+decision graphs with labelled directional arrows and divergent source readings.
+Each authored node appears once, including shared destinations. A deterministic
+layered layout reserves lanes for longer edges; wide graphs scroll within their
+own keyboard-focusable region without reducing the text size.
 Use `infinity-db build --compact` and `infinity-db serve` from the
 repository root. Open <http://127.0.0.1:8000/scenarios?collection=casual-scenarios>.
 Routine local testing needs no separate preview databases. Visual review
