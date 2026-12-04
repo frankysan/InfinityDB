@@ -6708,6 +6708,19 @@ Report: `local/research/catalog-comparisons/systematic-294-final.json`.
 1,656/1,699 items reviewed, including 735/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 295 — mercenary mimetic positioning
+
+Reconciled 98 exact occurrences across 47 archive members for Highlander
+Caterans versus Raoul Spector. Distinguished concealed sniper positioning,
+Climbing Plus and optional Forward Deployment from airborne or Fireteam
+specialist assault, Super-Jump and melee. Preserved the distinct Vipera
+Pursuit Force Reinforcement profile. All referenced filter identities resolved.
+
+Report: `local/research/catalog-comparisons/systematic-295-final.json`.
+899 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,658/1,699 items reviewed, including 737/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
