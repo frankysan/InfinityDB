@@ -6360,6 +6360,19 @@ Report: `local/research/catalog-comparisons/systematic-267-final.json`.
 1,575/1,699 items reviewed, including 654/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 268 — Kunai and Samsa
+
+Reconciled 98 exact occurrences across 47 Army and Reinforcement members:
+51 Kunai and 47 Samsa occurrences, preserving distinct standard and
+mercenary identities, Kunai AVA differences and Samsa's Reinforcement
+package. Compared concealed precision attacks and close combat with mobile
+specialist shooting and objective work using source-local filter identities.
+
+Report: `local/research/catalog-comparisons/systematic-268-final.json`.
+844 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,577/1,699 items reviewed, including 656/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
