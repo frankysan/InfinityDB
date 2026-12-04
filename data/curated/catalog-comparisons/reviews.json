@@ -2,6 +2,62 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-countermeasures-highly-classified-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:countermeasures",
+        "scenario:its-16@0.2:highly-classified"
+      ]
+    },
+    {
+      "facet": "scenario-countermeasures-akial-interference-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:countermeasures",
+        "scenario:its-17@0.2:akial-interference"
+      ]
+    },
+    {
+      "facet": "scenario-countermeasures-akial-interference-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:countermeasures",
+        "scenario:its-18@2026.09.11:akial-interference"
+      ]
+    },
+    {
+      "facet": "scenario-highly-classified-akial-interference-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:highly-classified",
+        "scenario:its-17@0.2:akial-interference"
+      ]
+    },
+    {
+      "facet": "scenario-highly-classified-akial-interference-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:highly-classified",
+        "scenario:its-18@2026.09.11:akial-interference"
+      ]
+    },
+    {
+      "facet": "scenario-decapitation-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:cutthroat",
+        "scenario:its-16@0.2:decapitation"
+      ]
+    },
+    {
+      "facet": "scenario-decapitation-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:decapitation",
+        "scenario:its-17@0.2:cutthroat"
+      ]
+    },
+    {
+      "facet": "scenario-decapitation-cutthroat-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:decapitation",
+        "scenario:its-18@2026.09.11:cutthroat"
+      ]
+    },
+    {
       "facet": "scenario-acquisition-uplink-center-functional",
       "endpoints": [
         "scenario:its-16@0.2:acquisition",
@@ -8753,6 +8809,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:countermeasures": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d056b8c191972dc5ba2343c911638f1f497da0c58a82a24e81ca1794e814ab9c",
+      "reason": "Reviewed bilingual Current Mission Objective pool, replacement and completion timing, comparative awards, single-use HVTs, exclusion geometry, QAZ Creatures and EVO Hacker Bonus. Accepted functional comparisons with Highly Classified and both later Akial Interference versions."
+    },
+    "scenario:its-16@0.2:decapitation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5ca5f92e34dbc01e27f24fd46d9bdd7628e08ffe527009b0052c286bbe1e6f6d",
+      "reason": "Reviewed bilingual Army Points and Lieutenant elimination scoring, Reinforced Tactical Link timing ambiguity, hostile Designated Targets, QAZ, Hazmat Ops, deployment diagrams and English ending omission. Accepted functional comparisons with all three Cutthroat versions."
+    },
+    "scenario:its-16@0.2:highly-classified": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "bfa19d4142851362f5f90862af35c82e88c32725db690db4881b3d32c1c8713e",
+      "reason": "Reviewed bilingual four distinct shared Main objectives, private Secondary selection and scoring, Secure HVT restriction, High Difficulty Mode, Hazmat Ops, Joint Command, and deployment diagrams. Accepted functional comparisons with Countermeasures and both later Akial Interference versions."
+    },
     "scenario:its-16@0.2:acquisition": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b85d18000279f475542b45f7e7a8c259e2bfe9f8e95a9cbd4b5fa6d0ab1c2044",
@@ -8805,8 +8876,8 @@
     },
     "scenario:its-16@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "56bb1675380b74b28d90cf603a32a6e508033f91a6eaaebb5edd73fdde131624",
-      "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+      "fingerprint": "9305401646f1651059f21ec06fd061e00f06457639d6a50738a2600d0b008ab1",
+      "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Decapitation functional comparison."
     },
     "scenario:its-18@2026.09.11:data-harvest": {
       "status": "reviewed-with-comparisons",
@@ -8875,13 +8946,13 @@
     },
     "scenario:its-17@0.2:akial-interference": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "70d52b76c1ff11ff34d1dc4f5007778a1250bdb2e3fd4968f246d41e22ab3070",
-      "reason": "Reviewed Common and Private scoring, round card selection, redundancy, four single-use HVTs, Secure HVT/Treasure exclusion, Emit and Filter and retry ambiguity, historical Tactical Support and endings. Accepted ITS 18 comparison."
+      "fingerprint": "e42fa16a081bfb789104069a7ad4ad2857d86e3d523a886f1ee1f353c5f6dd17",
+      "reason": "Reviewed Common and Private scoring, round card selection, redundancy, four single-use HVTs, Secure HVT/Treasure exclusion, Emit and Filter and retry ambiguity, historical Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Countermeasures and Highly Classified functional comparisons."
     },
     "scenario:its-18@2026.09.11:akial-interference": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "bb04f21ebfce100f77fb5f5078ab5c2022e9ccb4857714b042c81f4953407cde",
-      "reason": "Reviewed matching scoring, public and private card mechanics, redundancy, four single-use HVTs, Secure HVT exclusion, Emit and Filter and retry ambiguity, geometry and endings. Accepted ITS 17 comparison."
+      "fingerprint": "f739c93fac407483e32ad7a3177e0e8b8c21220bfdbce9a26500f7e794989355",
+      "reason": "Reviewed matching scoring, public and private card mechanics, redundancy, four single-use HVTs, Secure HVT exclusion, Emit and Filter and retry ambiguity, geometry and endings. Accepted ITS 17 comparison. Accepted ITS 16 Countermeasures and Highly Classified functional comparisons."
     },
     "scenario:its-17@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
@@ -8955,13 +9026,13 @@
     },
     "scenario:its-17@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1eb087d3048a2a3c1a4fe21071e181ae13bd8484796607306caf713d3fddda4a",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison."
+      "fingerprint": "e2f7801c3d7d31d1a6c59abdf57b456c8cfdb62ccddfd390579718b98bc6632c",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison."
     },
     "scenario:its-18@2026.09.11:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b0e022e9007c632c8dbcd0f0145b0ec143b6e5e20bc4ef4fe8c7d128a678866e",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison."
+      "fingerprint": "05a206f0cac7705d18e886fb7bf3566c9a631bf6da20251934ab993a3040fc68",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison."
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
@@ -17305,6 +17376,354 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:countermeasures|scenario:its-16@0.2:highly-classified": {
+      "status": "accepted",
+      "fingerprint": "4ef0ead8a54d241fc73030873e135a220ce1675c46e69dd3df769214d7653ff4",
+      "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
+      "description": "Both award points for shared Classified Objectives and comparative completion, with nonzero tie awards. Countermeasures draws a shared three-card Current Mission Objective pool before list selection, allows one replacement at each Tactical Phase start, retains completed cards and replenishes the pool at turn end. It awards up to 8 completion OP plus 2 for more or 1 for a positive tie, with three single-use HVTs per player and no Secure HVT. Highly Classified instead uses four fixed distinct public objectives, a private Secondary worth 3 OP, and 3/2 OP for more/equal positive Main completions; Secure HVT may replace only the Secondary. Its High Difficulty Mode, Hazmat Ops and Joint Command contrast with Countermeasures' Exclusion Zone, QAZ Creatures and EVO Hacker Bonus.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "Countermeasures"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            34,
+            35
+          ],
+          "section": "Contramedidas"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            39,
+            40
+          ],
+          "section": "Highly Classified"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "Áltamente Clasificado"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:countermeasures|scenario:its-17@0.2:akial-interference": {
+      "status": "accepted",
+      "fingerprint": "3167cb3a1d16646637ab2e4ad3d15e4d00c45cffc0cbf4bfb65b4ae40c6c3db7",
+      "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
+      "description": "Both use public Classified Objectives, comparative completion scoring and single-use HVTs. Countermeasures maintains a shared three-card pool with optional Tactical Phase replacement and turn-end replenishment; completed cards are retained, and simultaneous completion can credit both players. It awards up to 8 completion OP and 2/1 OP for more/equal positive completions. Akial Interference instead uses two public cards per round, up to 6 Common OP, a 1 OP comparison, a 1 OP all-round completion award and a 2 OP Private objective, plus central Antenna Emit/Filter actions that cancel or replace Common cards. Countermeasures has three HVTs per player rather than four, no private objective or Antenna, a central Exclusion Zone, QAZ Creatures and EVO Hacker Bonus. ITS 17 also explicitly excludes Secure Treasure. Both use three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "Countermeasures"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            34,
+            35
+          ],
+          "section": "Contramedidas"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "Interferencia Akial"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:countermeasures|scenario:its-18@2026.09.11:akial-interference": {
+      "status": "accepted",
+      "fingerprint": "b1da980dc893e9ef48d37dba592feb0a12db4e45a53249cbe7adee0f0aa7f539",
+      "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
+      "description": "Both use public Classified Objectives, comparative completion scoring and single-use HVTs. Countermeasures maintains a shared three-card pool with optional Tactical Phase replacement and turn-end replenishment; completed cards are retained, and simultaneous completion can credit both players. It awards up to 8 completion OP and 2/1 OP for more/equal positive completions. Akial Interference instead uses two public cards per round, up to 6 Common OP, a 1 OP comparison, a 1 OP all-round completion award and a 2 OP Private objective, plus central Antenna Emit/Filter actions that cancel or replace Common cards. Countermeasures has three HVTs per player rather than four, no private objective or Antenna, a central Exclusion Zone, QAZ Creatures and EVO Hacker Bonus. Both exclude Secure HVT. Both use three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "Countermeasures"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            34,
+            35
+          ],
+          "section": "Contramedidas"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Interferencia Akial"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:highly-classified|scenario:its-17@0.2:akial-interference": {
+      "status": "accepted",
+      "fingerprint": "cc223906edc5d53d2eb329650dff48557e7713b0a84d0e9a4e6e7c0e2531ae71",
+      "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
+      "description": "Both combine public and private Classified Objectives with comparative completion scoring. Highly Classified uses four distinct Main cards shared by both players throughout the mission, awards 1 OP per Main and 3/2 OP for more/equal positive Main completions, plus 3 OP for a private Secondary selected from two non-Main cards (one draw in High Difficulty Mode). Akial Interference instead uses two Common cards per round, up to 6 Common OP, a 1 OP comparison, 1 OP for completing at least one per round and a 2 OP Private objective. Its central Antenna cancels completed Common cards or replaces current ones; Highly Classified has no such interference. Highly Classified permits Secure HVT only as a Secondary replacement, adds Hazmat Ops and Joint Command; Akial Interference uses four single-use HVTs per player and excludes Secure HVT and Secure Treasure. Both end after three rounds or on Retreat!.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            39,
+            40
+          ],
+          "section": "Highly Classified"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "Áltamente Clasificado"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "Interferencia Akial"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:highly-classified|scenario:its-18@2026.09.11:akial-interference": {
+      "status": "accepted",
+      "fingerprint": "584d74dae00a83a1f20fa028df9baeab686bfff70241dc2d15d31a9751f2b382",
+      "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
+      "description": "Both combine public and private Classified Objectives with comparative completion scoring. Highly Classified uses four distinct Main cards shared by both players throughout the mission, awards 1 OP per Main and 3/2 OP for more/equal positive Main completions, plus 3 OP for a private Secondary selected from two non-Main cards (one draw in High Difficulty Mode). Akial Interference instead uses two Common cards per round, up to 6 Common OP, a 1 OP comparison, 1 OP for completing at least one per round and a 2 OP Private objective. Its central Antenna cancels completed Common cards or replaces current ones; Highly Classified has no such interference. Highly Classified permits Secure HVT only as a Secondary replacement, adds Hazmat Ops and Joint Command; Akial Interference uses four single-use HVTs per player and excludes Secure HVT. Both end after three rounds or on Retreat!.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            39,
+            40
+          ],
+          "section": "Highly Classified"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "Áltamente Clasificado"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Interferencia Akial"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:cutthroat|scenario:its-16@0.2:decapitation": {
+      "status": "accepted",
+      "fingerprint": "c108d8d20c2bf92bff9c70cf46d4850a63a5f70140627625e0f15224cfd0033c",
+      "reason": "Shared Lieutenant elimination and Army Points comparison, with distinct hostile targets and source-specific kill timing.",
+      "description": "Both award 3 OP for more enemy Army Points killed and 2/3 OP for equal positive/more Lieutenant kills, with Reinforced Tactical Link, public Lieutenant identity, 12/16-inch rear deployment depths, No Quarter and no Classified Deck. Decapitation awards 2 OP per hostile Designated Target (two HVTs per player) instead of Cutthroat's Key Ops elimination and comparative Key Ops kill awards. Decapitation's Reinforced Tactical Link additionally counts Lieutenant Null State at current-turn end or entry into Null State, even if subsequently recovered; both languages retain the ambiguous slash-separated alternatives alongside the general former-Lieutenant Killing definition. Decapitation adds QAZ and Hazmat Ops. Its Spanish ending specifies three rounds, matching Cutthroat, whereas English omits the duration.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            28,
+            29
+          ],
+          "section": "Decapitation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            36,
+            37
+          ],
+          "section": "Decapitación"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            65,
+            66
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:decapitation|scenario:its-17@0.2:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "2e42e17dd90f474481747695ed6a3abca8185184c7b2e34a8e1f9ed1f03eafad",
+      "reason": "Shared Lieutenant elimination and Army Points comparison, with distinct hostile targets and source-specific kill timing.",
+      "description": "Both award 3 OP for more enemy Army Points killed and 2/3 OP for equal positive/more Lieutenant kills, with Reinforced Tactical Link, public Lieutenant identity, 12/16-inch rear deployment depths, No Quarter and no Classified Deck. Decapitation awards 2 OP per hostile Designated Target (two HVTs per player) instead of Cutthroat's Key Ops elimination and comparative Key Ops kill awards. Decapitation's Reinforced Tactical Link additionally counts Lieutenant Null State at current-turn end or entry into Null State, even if subsequently recovered; both languages retain the ambiguous slash-separated alternatives alongside the general former-Lieutenant Killing definition. ITS 17 Spanish omits the latter definition. Decapitation adds QAZ and Hazmat Ops. Its Spanish ending specifies three rounds, matching Cutthroat, whereas English omits the duration.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            28,
+            29
+          ],
+          "section": "Decapitation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            36,
+            37
+          ],
+          "section": "Decapitación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            86,
+            87,
+            88
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            91,
+            92,
+            93
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:decapitation|scenario:its-18@2026.09.11:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "5e27ba3cea99c2518663eb6a53b6a5a99b345c70d74c44f0ac9377fec95829c6",
+      "reason": "Shared Lieutenant elimination and Army Points comparison, with distinct hostile targets and source-specific kill timing.",
+      "description": "Both award 3 OP for more enemy Army Points killed and 2/3 OP for equal positive/more Lieutenant kills, with Reinforced Tactical Link, public Lieutenant identity, 12/16-inch rear deployment depths, No Quarter and no Classified Deck. Decapitation awards 2 OP per hostile Designated Target (two HVTs per player) instead of Cutthroat's 4 OP for more kills by Lieutenants. Decapitation's Reinforced Tactical Link additionally counts Lieutenant Null State at current-turn end or entry into Null State, even if subsequently recovered; both languages retain the ambiguous slash-separated alternatives alongside the general former-Lieutenant Killing definition. Decapitation adds QAZ and Hazmat Ops. Its Spanish ending specifies three rounds, matching Cutthroat, whereas English omits the duration.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            28,
+            29
+          ],
+          "section": "Decapitation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            36,
+            37
+          ],
+          "section": "Decapitación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            132,
+            133,
+            134
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            137,
+            138,
+            139
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
     "scenario:its-16@0.2:acquisition|scenario:its-16@0.2:uplink-center": {
       "status": "accepted",
       "fingerprint": "d608968771adac3493358a779c025a25ce53861f54b3537ecaf01f768ee88581",

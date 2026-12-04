@@ -7029,6 +7029,33 @@ Coverage: 1,710/1,728 reviewed (51/64 Scenarios), 951 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates.
 
+### Incremental ITS 16 Classified and Lieutenant comparisons
+
+Reviewed Countermeasures, Highly Classified and Decapitation using
+bilingual ITS 16 mission text and six diagram pages (EN 27, 29 and 40;
+ES 35, 37 and 21), retaining the established later-season evidence.
+
+- Countermeasures and Highly Classified: distinguish the replenished
+  three-card Current Mission Objective pool from four fixed public Main
+  objectives, private Secondary selection and Secure HVT substitution.
+  Both differ from Akial Interference's round-based Common objectives
+  and central Antenna cancellation/replacement actions.
+- Decapitation: all three Cutthroat versions share comparative Army Points
+  and Lieutenant elimination awards. Decapitation instead rewards hostile
+  Designated Targets and retains ambiguous Lieutenant Null State timing
+  in both languages; the English mission ending omits the explicit
+  three-round limit stated in Spanish.
+- The inspected diagrams confirm Countermeasures' 4/8-inch exclusion
+  half-widths and 8/12-inch deployment depths, Highly Classified's
+  8/12-inch depths, and Decapitation's 12/16-inch depths.
+
+Eight new pairs accepted and five previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-classified-final.json`.
+Coverage: 1,713/1,728 reviewed (54/64 Scenarios), 959 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
