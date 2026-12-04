@@ -6695,6 +6695,19 @@ Report: `local/research/catalog-comparisons/systematic-293-final.json`.
 1,654/1,699 items reviewed, including 733/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 294 — mercenary mobile assault
+
+Reconciled 107 exact occurrences across 47 archive members for Beasthunters
+versus Krakot Renegades. Distinguished Irregular concealed assault and area
+denial from Regular/Impetuous direct assault, Berserk and MetaChemistry.
+Preserved three army-specific 17-point Beasthunter packages and the Limited
+Cover Reinforcement variant. All referenced filter identities resolved.
+
+Report: `local/research/catalog-comparisons/systematic-294-final.json`.
+898 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,656/1,699 items reviewed, including 735/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
