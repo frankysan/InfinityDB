@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-character-hacking-support",
+      "endpoints": [
+        "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33",
+        "search:dd54ef0657c18db3b169758998eef0148815934d89cabb847e19e283db5785a5"
+      ]
+    },
+    {
+      "facet": "unit-concealed-command-hackers",
+      "endpoints": [
+        "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e",
+        "search:df808a932862b493585f85c526067316688603761618f0cee4c47fb91b00af78"
+      ]
+    },
+    {
+      "facet": "unit-bakunin-infiltrating-demolition",
+      "endpoints": [
+        "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6",
+        "search:e06300182f6d41404ebfd5c957a41b06d89760283c728a3ca84a61c8392e3c3f"
+      ]
+    },
+    {
       "facet": "unit-airborne-rem-specialists",
       "endpoints": [
         "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61",
@@ -8214,6 +8235,21 @@
     }
   },
   "itemReviews": {
+    "search:dd54ef0657c18db3b169758998eef0148815934d89cabb847e19e283db5785a5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2d033df453d0a3014ebc4fbb2d322e3c47162302206061707f919b0bdb5d386f",
+      "reason": "Reconciled Onyx occurrence, two Regular Hacker packages, White Noise upgrade, NCO, ARM immunity, Pitcher and optional Nanoscreen and No Cover. Accepted comparison with Victor Messer."
+    },
+    "search:df808a932862b493585f85c526067316688603761618f0cee4c47fb91b00af78": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d0417546eb89c85bd74e78ddc2cc56549c9396846946e40e060dca3e4f132e8f",
+      "reason": "Reconciled Yu Jing and Invincible Army occurrences, four and six packages respectively, concealed command, Lieutenant (+1 Order), Hacker SWC differences and Minelayer options. Accepted comparison with Mentor."
+    },
+    "search:e06300182f6d41404ebfd5c957a41b06d89760283c728a3ca84a61c8392e3c3f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c899a5ad7973a32065386d21c6433cf48eb1858b7f2348959301c6f70ba70119",
+      "reason": "Reconciled Bakunin occurrence, four Regular zero-SWC packages, Parachutist versus Camouflage (1 Use) infiltration, Killer Hacker, Minelayer and repeater options. Accepted comparison with Prowlers."
+    },
     "search:db6badc94e624a3ec87ee12a3bd1d61194c82457b07d65c612ad7e427a3c69b7": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e3dd874240a97f63a5a275fb0e66f27841924ea33e7b11b38a84df22060ae92f",
@@ -8611,8 +8647,8 @@
     },
     "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "292fde4ee937d3f610b984864c9acd8044e9a0cd42305c70947a1117278fe1be",
-      "reason": "Reconciled two exact Army occurrences, Technorganic, Nanoscreen, recovery modifiers, Hacking Device Plus upgrades, deployables and weapon alternatives. Accepted comparisons with Mentor and Mary Problems."
+      "fingerprint": "fddd9b4a6b1d0192e49a334b5b4195e63406607ef3f634b82dc2ea13c0a88af8",
+      "reason": "Reconciled two exact Army occurrences, Technorganic, Nanoscreen, recovery modifiers, Hacking Device Plus upgrades, deployables and weapon alternatives. Accepted comparisons with Mentor, Mary Problems and Kerr-Nau."
     },
     "search:8704b05fb8ddea3cdccd3b0695ee8c4cff3cdfdf7934356d7d7022e008eaf5ac": {
       "status": "reviewed-with-comparisons",
@@ -8641,8 +8677,8 @@
     },
     "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b72b1ae7066d8056ad389600075aef9b9f1f4de0ddc9f70bf3294382073ba844",
-      "reason": "Reconciled two exact Army occurrences, concealment, Counterintelligence, Decoy, Hacker and sectorial-only Lieutenant options. Accepted comparisons with Pheasant Imperial Agent and Victor Messer."
+      "fingerprint": "67d860bccff2eeeb28ae2e48bfb04ce9e1540b73371c4749eabcc4e6a072589a",
+      "reason": "Reconciled two exact Army occurrences, concealment, Counterintelligence, Decoy, Hacker and sectorial-only Lieutenant options. Accepted comparisons with Pheasant Imperial Agent, Victor Messer and Dāoyīng."
     },
     "search:801dc12c337b154deba02b3296abf8fd6e8986dae21e8dd0f6216bcc203c2404": {
       "status": "reviewed-with-comparisons",
@@ -10096,8 +10132,8 @@
     },
     "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "68117f2716041faa1ff3b83d4108085fffe76e33bebfb7ca41c10bc00bd1ade5",
-      "reason": "Reconciled two Army and Reinforcement occurrences; standard Hidden Deployment, Infiltration, Camouflage, Specialist Operative, ARM immunity and Reinforcement Tactical Awareness. Accepted comparison with Shujae."
+      "fingerprint": "41a942d69f11abd0f11374c9d28d8d989c54212b8e28950b7f74162e5bb01ee2",
+      "reason": "Reconciled two Army and Reinforcement occurrences; standard Hidden Deployment, Infiltration, Camouflage, Specialist Operative, ARM immunity and Reinforcement Tactical Awareness. Accepted comparisons with Shujae and Initiated Observants."
     },
     "search:84b86e0fa91d6a54738c9f2c73146182a3d47077bfb41db01289a7283f3d3b13": {
       "status": "reviewed-with-comparisons",
@@ -16321,6 +16357,323 @@
     }
   },
   "pairReviews": {
+    "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33|search:dd54ef0657c18db3b169758998eef0148815934d89cabb847e19e283db5785a5": {
+      "status": "accepted",
+      "fingerprint": "363867bdb18d94b38b5d0da31624b4fb90899950aeed3f4c9d34705c38c71dc3",
+      "reason": "Both are named Combined Army hackers with BS 12, WIP 14, BTS 3, Regular Orders, enhanced hacking programs, D-Charges and means of extending hacking coverage.",
+      "description": "Victor Messer has ARM 0, two VITA, Technorganic, No Cover and Nanoscreen, with 30–31-point, 0.5 SWC packages combining Hacking Device Plus upgraded with Trinity (PS=5) and Zero Pain, Deployable Repeater and Cybermine. Kerr-Nau has ARM 2, one VITA, Courage, Immunity (ARM), NCO, X Visor and Killer Hacking Device upgraded with White Noise. His 30- and 35-point zero-SWC packages include Plasma Rifle, Pitcher and D-Charges; the more expensive option adds No Cover and Nanoscreen. Messer offers broader hacking programs and deployable support, while Kerr-Nau combines killer hacking with ranged fire and NCO.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/skills/19",
+            "/filters/skills/41",
+            "/filters/skills/50",
+            "/filters/skills/60",
+            "/filters/skills/67",
+            "/filters/skills/71",
+            "/filters/skills/72",
+            "/filters/skills/76",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/22",
+            "/filters/equip/24",
+            "/filters/weapons/17",
+            "/filters/weapons/19",
+            "/filters/weapons/26",
+            "/filters/weapons/27",
+            "/filters/weapons/37",
+            "/filters/weapons/63",
+            "/filters/weapons/65",
+            "/filters/weapons/82",
+            "/filters/weapons/100",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/16",
+            "/filters/extras/37",
+            "/filters/extras/44",
+            "/filters/extras/66",
+            "/filters/extras/68"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/19",
+            "/filters/skills/42",
+            "/filters/skills/51",
+            "/filters/skills/60",
+            "/filters/skills/67",
+            "/filters/skills/71",
+            "/filters/skills/72",
+            "/filters/skills/75",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/21",
+            "/filters/equip/23",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/29",
+            "/filters/weapons/30",
+            "/filters/weapons/40",
+            "/filters/weapons/62",
+            "/filters/weapons/64",
+            "/filters/weapons/78",
+            "/filters/weapons/96",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/15",
+            "/filters/extras/31",
+            "/filters/extras/37",
+            "/filters/extras/51",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/skills/14",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/45",
+            "/filters/skills/65",
+            "/filters/skills/71",
+            "/filters/equip/16",
+            "/filters/equip/21",
+            "/filters/equip/25",
+            "/filters/weapons/16",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/29",
+            "/filters/weapons/71",
+            "/filters/weapons/73",
+            "/filters/extras/8",
+            "/filters/extras/11",
+            "/filters/extras/22",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e|search:df808a932862b493585f85c526067316688603761618f0cee4c47fb91b00af78": {
+      "status": "accepted",
+      "fingerprint": "b50f0ec3a9cd5d49caad7980c89319c4f374d118660a481b4b31a59cb5ef0b38",
+      "reason": "Both are concealed command infantry with BS 12, WIP 14, one VITA, Camouflage, Mimetism (-3), Surprise Attack (-3), Stealth, Regular Orders and Hacker and Lieutenant options.",
+      "description": "Mentor has ARM 1, BTS 6, Shasvastii, Counterintelligence and Decoy (1), with 20–25-point Vulkan Shotgun or Shock Marksman Rifle packages. Its Lieutenant choices are confined to the Shasvastii sectorial and generate one Lieutenant Order. Dāoyīng has ARM 3, BTS 3 and Immunity (Shock), with 19–34-point Boarding Shotgun, Hacker or MULTI Sniper Rifle Minelayer packages. Lieutenant (+1 Order) produces two Lieutenant Orders; Yu Jing offers the 28-point, 0.5 SWC Lieutenant Hacker, while Invincible Army adds non-Hacker Lieutenant alternatives and the zero-SWC Lieutenant Hacker. Mentor emphasizes deception and Counterintelligence, while Dāoyīng emphasizes command order economy and armored concealment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/36",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/46",
+            "/filters/skills/49",
+            "/filters/skills/51",
+            "/filters/skills/75",
+            "/filters/equip/12",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/76",
+            "/filters/weapons/96",
+            "/filters/extras/0",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/45",
+            "/filters/skills/48",
+            "/filters/skills/50",
+            "/filters/skills/76",
+            "/filters/equip/12",
+            "/filters/weapons/17",
+            "/filters/weapons/19",
+            "/filters/weapons/80",
+            "/filters/weapons/100",
+            "/filters/extras/0",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/35",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/75",
+            "/filters/equip/12",
+            "/filters/weapons/16",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/68",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/72",
+            "/filters/equip/11",
+            "/filters/weapons/17",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/67",
+            "/filters/weapons/80",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:7046dc00d46ec279cf007773c6b578578fc3c840a106b7d6635c8c39f7292cc6|search:e06300182f6d41404ebfd5c957a41b06d89760283c728a3ca84a61c8392e3c3f": {
+      "status": "accepted",
+      "fingerprint": "b856e03bde188cb352095cee6afe1ca3a004b3de38d9d1ad03185cacc52f0877",
+      "reason": "Both are Bakunin infantry with BS 12, ARM 2, one VITA, Mimetism (-3), Stealth, Regular Orders, demolition capability and concealed infiltration options as well as Killer Hacker packages.",
+      "description": "Initiated Observants have WIP 13, BTS 3 and Religious Troop, with 18–22-point zero-SWC packages split between Parachutist and Camouflage (1 Use) infiltration; the infiltrating choices include Boarding Shotgun with D-Charges or Submachine Gun Minelayer with Deployable Repeater. Standard Prowlers have WIP 14, BTS 6, Immunity (ARM), Specialist Operative, Terrain (Total), Hidden Deployment and Camouflage, with 30–36-point packages offering MULTI Rifle, Spitfire or Killer Hacking Device. Their separate 19–28-point Reinforcement profiles lose concealment and infiltration but gain Tactical Awareness. Initiated offer cheaper deployment flexibility, while Prowlers offer stronger standard concealment and broader specialist firepower.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "599-vipera-pursuit-force.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/3",
+            "/filters/skills/7",
+            "/filters/skills/17",
+            "/filters/skills/18",
+            "/filters/skills/19",
+            "/filters/skills/22",
+            "/filters/skills/29",
+            "/filters/equip/9",
+            "/filters/weapons/0",
+            "/filters/weapons/5",
+            "/filters/weapons/7",
+            "/filters/weapons/10",
+            "/filters/weapons/12",
+            "/filters/weapons/25",
+            "/filters/weapons/30",
+            "/filters/weapons/37",
+            "/filters/weapons/38",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/18"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/20",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/skills/50",
+            "/filters/skills/76",
+            "/filters/equip/17",
+            "/filters/weapons/0",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/30",
+            "/filters/weapons/61",
+            "/filters/weapons/63",
+            "/filters/weapons/76",
+            "/filters/weapons/80",
+            "/filters/extras/0",
+            "/filters/extras/25",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/10",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/29",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/76",
+            "/filters/equip/7",
+            "/filters/equip/17",
+            "/filters/weapons/15",
+            "/filters/weapons/16",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/17"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61|search:db6badc94e624a3ec87ee12a3bd1d61194c82457b07d65c612ad7e427a3c69b7": {
       "status": "accepted",
       "fingerprint": "c79f4d7d58a4d333702e4699324c2b2c0248ab2979b4f49e861cb316263ba316",

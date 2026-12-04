@@ -6529,6 +6529,20 @@ Report: `local/research/catalog-comparisons/systematic-280-final.json`.
 1,621/1,699 items reviewed, including 700/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 281 — hacking, concealed command and infiltration
+
+Reconciled ten exact Army and Reinforcement occurrences across seven archive
+members for Kerr-Nau versus Victor Messer, Dāoyīng versus Mentor, and
+Initiated Observants versus Prowlers. Distinguished hacking upgrades,
+Lieutenant Order generation and sectorial availability, airborne versus
+concealed insertion, and the separate Prowler Reinforcement packages.
+Preserved all previously accepted comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-281-final.json`.
+877 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,624/1,699 items reviewed, including 703/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
