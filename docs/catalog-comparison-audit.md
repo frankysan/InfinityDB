@@ -6668,6 +6668,20 @@ Report: `local/research/catalog-comparisons/systematic-291-final.json`.
 1,650/1,699 items reviewed, including 729/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 292 — mercenary command officers
+
+Reconciled 93 exact occurrences across 46 archive members for Hannibal versus
+John Hawkwood. Distinguished Tactical Awareness, Strategic Deployment and
+Neoterran/White Company command alternatives from resilient combat and command
+succession. The O-12 member lacks Hawkwood's weapon ID 110 filter entry;
+other pinned members identify it as K1 Sniper Rifle. Empty source weapon
+placeholders remain unchanged.
+
+Report: `local/research/catalog-comparisons/systematic-292-final.json`.
+896 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,652/1,699 items reviewed, including 731/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
