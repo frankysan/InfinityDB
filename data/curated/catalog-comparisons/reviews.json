@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-armoured-specialist-infantry",
+      "endpoints": [
+        "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac",
+        "search:adda0fadbc9337fa76330cfc2f98e19ecab45bb583c6d944f2089f0c981e0e74"
+      ]
+    },
+    {
+      "facet": "unit-airborne-specialist-infantry",
+      "endpoints": [
+        "search:af9010f55fcb72e9fcae1a8a92fb7fcd70ae84fb5f92c9f9f1f1daf9b4b0ef15",
+        "search:b1a5653c6625779053da2765b459cb5dc91e3a5888622c1be5863ceb13248d4f"
+      ]
+    },
+    {
+      "facet": "unit-engineering-support-infantry",
+      "endpoints": [
+        "search:b0a632cdf750714d6edb1ac946c83ad2ed42479f9447446e170d731af7aadf8d",
+        "search:b21975413c4ef09f683c11e8bc6c5c6857cc189762c3d856c9534e50fc7c8af4"
+      ]
+    },
+    {
       "facet": "unit-mercenary-advanced-position-attack",
       "endpoints": [
         "search:9cbc76eb3dddab2e830f48f774078d58c84689dd12d016552cfd79bcadacde21",
@@ -8004,6 +8025,36 @@
     }
   },
   "itemReviews": {
+    "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "65b7c0b78417e72b26c58ad6ff3b0a6c8664c5a204793c03324ef3c4ea347c30",
+      "reason": "Reconciled two Army occurrences and AVA differences; Albedo, specialist, Minelayer and Marksmanship packages with source-local weapon modifiers. Accepted comparison with Territorials."
+    },
+    "search:adda0fadbc9337fa76330cfc2f98e19ecab45bb583c6d944f2089f0c981e0e74": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "503d5af73e64eb6dd7b5832df1c7e4c6f954e9f60d9499479662888e6f58a56c",
+      "reason": "Reconciled two Army occurrences, AVA and classification differences, Tactical Awareness, Immunity, specialist, engineering and Lieutenant packages. Accepted comparison with Silver Snakes."
+    },
+    "search:af9010f55fcb72e9fcae1a8a92fb7fcd70ae84fb5f92c9f9f1f1daf9b4b0ef15": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "32b7e7948edc7529a1a80c5fd5c71ed1980e777516aae9bca75c119acbac5202",
+      "reason": "Reconciled two Army occurrences and four airborne packages, including both hacking devices and Forward Observer. Accepted comparison with Cadmus."
+    },
+    "search:b1a5653c6625779053da2765b459cb5dc91e3a5888622c1be5863ceb13248d4f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ca63cf00abe5e8593b89dd9a9e16f5db917f7f5e2e84eba77fc52a63d9343e2e",
+      "reason": "Reconciled Shasvastii occurrence, distinct seed and developed profiles, hatching, deployment, Morpho-scan and all three soldier packages. Accepted comparison with Teishin Guntai."
+    },
+    "search:b0a632cdf750714d6edb1ac946c83ad2ed42479f9447446e170d731af7aadf8d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "7e8474e1bb71eaef376ccd3aa8198814a9493554c3c919e6ec253a98a76c40b4",
+      "reason": "Reconciled Torchlight occurrence and all three recovery packages; mobility, Engineer, Doctor, and distinct support equipment. Accepted comparison with Orphans of the Observance."
+    },
+    "search:b21975413c4ef09f683c11e8bc6c5c6857cc189762c3d856c9534e50fc7c8af4": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2b910ed112cc041167418702c54389a9f6b80f8e806ec49c1b2b25a26889e5c4",
+      "reason": "Reconciled Bakunin occurrence and four packages; economical engineering, Repeater and E/M Mine, and MSV L2 shooting option. Accepted comparison with Kludgers."
+    },
     "search:9cbc76eb3dddab2e830f48f774078d58c84689dd12d016552cfd79bcadacde21": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "82a3cd024c84196657b76a35d2dd9ed31d6c6b7e243434d30edbf9f0c9f7d248",
@@ -15891,6 +15942,312 @@
     }
   },
   "pairReviews": {
+    "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac|search:adda0fadbc9337fa76330cfc2f98e19ecab45bb583c6d944f2089f0c981e0e74": {
+      "status": "accepted",
+      "fingerprint": "6f7d638a57d5e6d28486ab6ce8ec5faf7857884dcf3f755fbd8724a25ce28664",
+      "reason": "Both are Regular ARM 3, BS 13, WIP 13 infantry with Terrain (Total), specialist options and varied shooting packages.",
+      "description": "Silver Snakes (Yín-Shé) have Albedo (-6), Courage and Stealth, with 22–27-point packages including E/M Carbine, K1 or MULTI Marksman Rifle, and a Marksmanship K1 Sniper Rifle (PS=6). Their Boarding Shotgun (+1B) options provide Specialist Operative with D-Charges or Minelayer with Forward Deployment (+10). Territorials instead have Tactical Awareness, Combat Instinct, Marksmanship and Immunity (Shock and Critical), with 26–32-point packages including Engineer, Specialist Operative, AP Red Fury, AP Marksman Rifle with X Visor, and Lieutenant options. Silver Snakes favor visor-countering protection and flexible shooting; Territorials favor additional Orders, resilient gunfighting and engineering or command support. Both have AVA 2 in their main Army and 3 in their respective sectorial.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/31",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/equip/1",
+            "/filters/weapons/6",
+            "/filters/weapons/15",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/32",
+            "/filters/weapons/37",
+            "/filters/weapons/52",
+            "/filters/weapons/53",
+            "/filters/weapons/65",
+            "/filters/weapons/70",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/7",
+            "/filters/extras/50",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/30",
+            "/filters/skills/35",
+            "/filters/skills/36",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/equip/1",
+            "/filters/weapons/7",
+            "/filters/weapons/16",
+            "/filters/weapons/17",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/29",
+            "/filters/weapons/33",
+            "/filters/weapons/38",
+            "/filters/weapons/53",
+            "/filters/weapons/54",
+            "/filters/weapons/65",
+            "/filters/weapons/70",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/5",
+            "/filters/extras/42",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/skills/16",
+            "/filters/skills/20",
+            "/filters/skills/34",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/46",
+            "/filters/skills/63",
+            "/filters/equip/6",
+            "/filters/equip/13",
+            "/filters/equip/25",
+            "/filters/weapons/5",
+            "/filters/weapons/6",
+            "/filters/weapons/8",
+            "/filters/weapons/11",
+            "/filters/weapons/17",
+            "/filters/weapons/21",
+            "/filters/weapons/29",
+            "/filters/weapons/39",
+            "/filters/weapons/70",
+            "/filters/extras/5",
+            "/filters/extras/30",
+            "/filters/extras/51",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/skills/16",
+            "/filters/skills/20",
+            "/filters/skills/33",
+            "/filters/skills/35",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/44",
+            "/filters/skills/61",
+            "/filters/equip/5",
+            "/filters/equip/12",
+            "/filters/equip/24",
+            "/filters/weapons/6",
+            "/filters/weapons/7",
+            "/filters/weapons/9",
+            "/filters/weapons/12",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/31",
+            "/filters/weapons/41",
+            "/filters/weapons/70",
+            "/filters/extras/6",
+            "/filters/extras/26",
+            "/filters/extras/48",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:af9010f55fcb72e9fcae1a8a92fb7fcd70ae84fb5f92c9f9f1f1daf9b4b0ef15|search:b1a5653c6625779053da2765b459cb5dc91e3a5888622c1be5863ceb13248d4f": {
+      "status": "accepted",
+      "fingerprint": "d806b73c56355107f608ab20684eb9f6e6a4367927485c33010ddc5301860087",
+      "reason": "Both are Regular airborne infantry with Combat Jump, Boarding Shotgun and Killer Hacking Device options.",
+      "description": "Teishin Guntai have Parachutist as well as Combat Jump, Super-Jump (Jet Propulsion), Martial Arts L1, CC 21 and D-Charges on all four 19–23-point packages, including Hacking Device, Killer Hacking Device and Forward Observer options. Cadmus use distinct seed and developed profiles: the seed has Combat Jump, Decoy (1), Surprise Attack (-3), Transmutation (Hatching) and a Chest Mine (Continuous Damage); the developed shape has Morpho-scan, Stealth, Surprise Attack (-3) and BS Attack (+1B). Their 19–22-point zero-SWC soldier packages include Pulzar, DA CC Weapon (PS=6), a Boarding Shotgun or Combi Rifle (PS=6), and a Killer Hacking Device option. Teishin provide direct airborne specialist flexibility, while Cadmus offer a distinctive seed-based arrival and development mechanism.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1101-jsa.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/skills/0",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/14",
+            "/filters/skills/21",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/38",
+            "/filters/skills/70",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/weapons/20",
+            "/filters/weapons/32",
+            "/filters/weapons/46",
+            "/filters/weapons/71",
+            "/filters/weapons/78",
+            "/filters/weapons/80",
+            "/filters/weapons/88",
+            "/filters/extras/8",
+            "/filters/extras/30",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/skills/0",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/14",
+            "/filters/skills/21",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/39",
+            "/filters/skills/72",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/weapons/17",
+            "/filters/weapons/29",
+            "/filters/weapons/43",
+            "/filters/weapons/67",
+            "/filters/weapons/74",
+            "/filters/weapons/76",
+            "/filters/weapons/84",
+            "/filters/extras/8",
+            "/filters/extras/29",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/19",
+            "/filters/skills/11",
+            "/filters/skills/28",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/49",
+            "/filters/skills/51",
+            "/filters/skills/56",
+            "/filters/skills/75",
+            "/filters/equip/16",
+            "/filters/weapons/18",
+            "/filters/weapons/25",
+            "/filters/weapons/26",
+            "/filters/weapons/31",
+            "/filters/weapons/66",
+            "/filters/weapons/68",
+            "/filters/weapons/72",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/21",
+            "/filters/extras/27",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:b0a632cdf750714d6edb1ac946c83ad2ed42479f9447446e170d731af7aadf8d|search:b21975413c4ef09f683c11e8bc6c5c6857cc189762c3d856c9534e50fc7c8af4": {
+      "status": "accepted",
+      "fingerprint": "37251da7efe5626539a98a31b6ddfe70789b1569a221d7a10acc9847e1b3db2a",
+      "reason": "Both are Regular ARM 2 infantry with Mimetism (-3) and Engineer packages carrying GizmoKit and D-Charges.",
+      "description": "Kludgers are WIP 14, BTS 6 mobile support infantry with Super-Jump, Terrain (Total), Warhorse and Immunity (Shock). All three packages cost 23 points and zero SWC: two Engineer packages with Deactivator, GizmoKit and Panzerfaust, one of which adds Disco Baller, and a Doctor package with MediKit and Adhesive Launcher Rifle. Orphans of the Observance are WIP 13, BTS 3 infantry with Stealth and Religious Troop. Their 13–25-point zero-SWC options include cheaper 17- and 21-point Engineer packages, the latter adding Repeater and E/M Mine, and a MULTI Marksman Rifle with MSV L2. Kludgers favor mobile recovery and heavier support equipment; Orphans offer inexpensive engineering, network support or a visor-equipped gunfighter.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/20",
+            "/filters/skills/27",
+            "/filters/skills/38",
+            "/filters/skills/67",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/weapons/0",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/32",
+            "/filters/weapons/34",
+            "/filters/weapons/70",
+            "/filters/weapons/73",
+            "/filters/weapons/88",
+            "/filters/extras/0",
+            "/filters/extras/44",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "503-bakunin.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/29",
+            "/filters/skills/40",
+            "/filters/equip/12",
+            "/filters/equip/21",
+            "/filters/equip/22",
+            "/filters/weapons/15",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/36",
+            "/filters/weapons/59",
+            "/filters/weapons/82",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:9cbc76eb3dddab2e830f48f774078d58c84689dd12d016552cfd79bcadacde21|search:aced8350070f7f0ebcd43bb16d8454fc5a7b1aa8ffb4ef7595944b64a2b61611": {
       "status": "accepted",
       "fingerprint": "70b00ef14156aa94c780db49e5ebeec74b434901e0e0a07593a965a3dbcd600c",

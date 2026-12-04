@@ -6373,6 +6373,18 @@ Report: `local/research/catalog-comparisons/systematic-268-final.json`.
 1,577/1,699 items reviewed, including 656/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 269 — specialist infantry comparisons
+
+Reconciled nine exact Army occurrences for Silver Snakes versus Territorials,
+Teishin Guntai versus Cadmus, and Kludgers versus Orphans of the Observance.
+Preserved Army-specific AVA and classifications, distinct Cadmus seed and
+developed profiles, specialist packages and source-local weapon modifiers.
+
+Report: `local/research/catalog-comparisons/systematic-269-final.json`.
+847 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,583/1,699 items reviewed, including 662/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
