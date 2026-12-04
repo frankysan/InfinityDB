@@ -6438,6 +6438,19 @@ Report: `local/research/catalog-comparisons/systematic-273-final.json`.
 1,599/1,699 items reviewed, including 678/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 274 — command and mobile assault
+
+Reconciled eleven exact Army and Reinforcement occurrences across nine
+members for Katherine Cho versus Pheasant Rank Imperial Agent, Jamie
+Arantes versus Hector, and Void Operators versus Fraacta. Preserved distinct
+command and Tactical Orders, Fraacta forms, Reinforcement AVA and existing
+Pheasant Agent and Hector comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-274-final.json`.
+859 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,603/1,699 items reviewed, including 682/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

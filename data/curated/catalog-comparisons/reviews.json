@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-command-continuity-specialists",
+      "endpoints": [
+        "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1",
+        "search:d280eea94e94c8307b9012d9c7d9a79cded603460755cddaf75ab4b5b9755dea"
+      ]
+    },
+    {
+      "facet": "unit-heavy-command-combatants",
+      "endpoints": [
+        "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1",
+        "search:cd0ac0668f807c5d26e8080f86ace1d3847946384a79c33cf3ab83012e61b116"
+      ]
+    },
+    {
+      "facet": "unit-jet-propulsion-assault-infantry",
+      "endpoints": [
+        "search:cc158f08d5b488a07b1e2fad3266a95d83e8cc87548268abd9b2b9913ac8cdfe",
+        "search:fbbf37f285dbe29a6a8c1dca6c6f9a3e7275358c2304a632867eb898d48eae1d"
+      ]
+    },
+    {
       "facet": "unit-mobile-close-combat-specialists",
       "endpoints": [
         "search:b3a602a94edec0f8c12d827305bcc158b60efd9ab36fd43b137ab61b88a35445",
@@ -8088,6 +8109,26 @@
     }
   },
   "itemReviews": {
+    "search:cc158f08d5b488a07b1e2fad3266a95d83e8cc87548268abd9b2b9913ac8cdfe": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fc6a23ab9a9a3cd2b2793d04e1f094adf4d0c18d62524d86181037ab28af9f94",
+      "reason": "Reconciled three Army and Reinforcement occurrences; AVA, Exrah, NCO, Jet Propulsion, visor equipment and all four combat and hacking packages. Accepted comparison with Fraacta."
+    },
+    "search:cd0ac0668f807c5d26e8080f86ace1d3847946384a79c33cf3ab83012e61b116": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c23497bb63e782a2d66d991ef4e1a69b178b39e1e91cd91689150ab3bd546ee5",
+      "reason": "Reconciled Torchlight Brigade occurrence; Tactical Awareness, movement, Jump modifier, Parachutist and distinct Lieutenant Order packages. Accepted comparison with Hector."
+    },
+    "search:d280eea94e94c8307b9012d9c7d9a79cded603460755cddaf75ab4b5b9755dea": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "26ede69537375b894950690b82731939cb31d2c5b9d5460c26a83b43849892d8",
+      "reason": "Reconciled two Army occurrences; Holomask, Immunity (Shock), inexpensive Lieutenant and Chain of Command packages. Accepted comparison with Pheasant Rank Imperial Agent."
+    },
+    "search:fbbf37f285dbe29a6a8c1dca6c6f9a3e7275358c2304a632867eb898d48eae1d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a2fac2a818e61f8555fca67d3df220776bab32723264b4ec480e0316a6c58898",
+      "reason": "Reconciled Onyx occurrence; distinct Jump and Survival Forms, Combat Jump, Parachutist, Transmutation, Jet Propulsion and all three combat and hacking packages. Accepted comparison with Void Operators."
+    },
     "search:b3a602a94edec0f8c12d827305bcc158b60efd9ab36fd43b137ab61b88a35445": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e9369ab11f8589c46d92103a701f5e23e16fb5589bd8e06d8b679433deedfd29",
@@ -8400,8 +8441,8 @@
     },
     "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "14221799b7d6eac715f8c5867d2ee1f6b95e1e6b1d36f730529b64c0ae83a3b4",
-      "reason": "Reconciled two exact Army occurrences, Chain of Command, Strategic Deployment, specialist and Tactical Awareness options, AVA and weapon ordering. Accepted comparisons with Mentor and Neoterra Bolts."
+      "fingerprint": "dbc0b022b34d4d35ca7b31e1328c200ee05f61d80a8b5eec7cda9ef5cc49ee3c",
+      "reason": "Reconciled two exact Army occurrences, Chain of Command, Strategic Deployment, specialist and Tactical Awareness options, AVA and weapon ordering. Accepted comparisons with Mentor, Neoterra Bolts and Katherine Cho."
     },
     "search:7dfb88a011d4f57fb9a236661eeb23e8620a7a4ac3c0660611800be811c8780e": {
       "status": "reviewed-with-comparisons",
@@ -9075,8 +9116,8 @@
     },
     "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "cf817f63386332be32d3f8640ced7761b70b7fd1ba1ac3d17f1d629508cc9070",
-      "reason": "Reconciled two Army occurrences; Martial Arts L4, Strategos L1, additional Lieutenant Order and firewall-equipped assault packages. Accepted comparison with Ajax."
+      "fingerprint": "2b313328875398a6a12fc883546b9c92316bc509b41ac4224d7172bc328eded4",
+      "reason": "Reconciled two Army occurrences; Martial Arts L4, Strategos L1, additional Lieutenant Order and firewall-equipped assault packages. Accepted comparisons with Ajax and Jamie Arantes."
     },
     "search:124eafeac89c7ced717698b834b151c14590f25df877f04d6426f724e4a30060": {
       "status": "reviewed-with-comparisons",
@@ -16085,6 +16126,323 @@
     }
   },
   "pairReviews": {
+    "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1|search:d280eea94e94c8307b9012d9c7d9a79cded603460755cddaf75ab4b5b9755dea": {
+      "status": "accepted",
+      "fingerprint": "ff65e52f952afd4087c7bcfe082047fcc938517bbb8eca8b2d041aa9d3656e26",
+      "reason": "Both are Regular WIP 14, BTS 3 infantry with Immunity (Shock) and zero-SWC Chain of Command options.",
+      "description": "Katherine Cho is an economical command character with Holomask, ARM 1 and a MULTI Rifle and Nanopulser. Her 15-point Lieutenant and 20-point Chain of Command packages offer distinct command choices. Pheasant Rank Imperial Agents have ARM 2, BS 12, Stealth, Strategic Deployment, Dodge (+2.5) and Chain of Command on every package. Their 23–28-point options include Minelayer with Madtraps, Doctor, Hacker, Killer Hacker and Red Fury with Tactical Awareness. Cho favors inexpensive concealed command or succession; Pheasant Agents combine command continuity with broader specialist and combat capabilities. Pheasant AVA is 1 in Yu Jing and 3 in Imperial Service.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/skills/7",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/equip/14",
+            "/filters/weapons/23",
+            "/filters/weapons/69",
+            "/filters/weapons/71",
+            "/filters/weapons/75",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/skills/7",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/equip/14",
+            "/filters/weapons/23",
+            "/filters/weapons/67",
+            "/filters/weapons/69",
+            "/filters/weapons/73",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/skills/7",
+            "/filters/skills/14",
+            "/filters/skills/17",
+            "/filters/skills/19",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/46",
+            "/filters/skills/56",
+            "/filters/skills/75",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/weapons/16",
+            "/filters/weapons/18",
+            "/filters/weapons/24",
+            "/filters/weapons/37",
+            "/filters/weapons/58",
+            "/filters/weapons/71",
+            "/filters/weapons/78",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/skills/7",
+            "/filters/skills/14",
+            "/filters/skills/17",
+            "/filters/skills/19",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/46",
+            "/filters/skills/57",
+            "/filters/skills/75",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/weapons/16",
+            "/filters/weapons/18",
+            "/filters/weapons/24",
+            "/filters/weapons/38",
+            "/filters/weapons/56",
+            "/filters/weapons/67",
+            "/filters/weapons/73",
+            "/filters/extras/1",
+            "/filters/extras/9",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:18ac2df277e26a88e6c7cf5f2b0c12f6591dfa131ecdb42b46648c38bf6a67a1|search:cd0ac0668f807c5d26e8080f86ace1d3847946384a79c33cf3ab83012e61b116": {
+      "status": "accepted",
+      "fingerprint": "ab5a9c56c11110b6bc8b66641cc644c885eeedb2b606537d849658f0b1663e60",
+      "reason": "Both are Regular CC 24, BS 13, two-Wound combat characters with Martial Arts, Plasma Rifle, Stealth, Dodge (+5) and Lieutenant (+1 Order) packages.",
+      "description": "Hector has ARM 5, BTS 6, WIP 15, Martial Arts L4, No Wound Incapacitation, Strategos L1 and X Visor. His 60–65-point Plasma Rifle or Spitfire packages include TinBot: Firewall (-3), Nanopulser, E/M Grenades and EXP CC Weapon (PS=4); both Lieutenant options generate two Lieutenant Orders. Jamie Arantes has ARM 4, BTS 9, WIP 14, MOV 15-5, Martial Arts L1, Mimetism (-3), Warhorse, Jump (7.5), Terrain (Total) and Tactical Awareness. All four 46–52-point zero-SWC packages include Plasma Rifle, Akrylat-Kanone, Nanopulser and AP CC Weapon (PS=5); the Parachutist option adds Surprise Attack, Decoy and Armed Turret (Combi R.), while the Lieutenant options provide one or two Lieutenant Orders alongside a Tactical Order. Hector favors resilient elite combat and command support through Strategos; Jamie favors mobility, tactical order efficiency and cheaper command or airborne combat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/skills/3",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/40",
+            "/filters/equip/22",
+            "/filters/equip/23",
+            "/filters/weapons/38",
+            "/filters/weapons/43",
+            "/filters/weapons/49",
+            "/filters/weapons/69",
+            "/filters/weapons/75",
+            "/filters/weapons/85",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/15",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/3",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/equip/23",
+            "/filters/equip/24",
+            "/filters/weapons/36",
+            "/filters/weapons/41",
+            "/filters/weapons/49",
+            "/filters/weapons/66",
+            "/filters/weapons/73",
+            "/filters/weapons/83",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/12",
+            "/filters/extras/37"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/skills/0",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/30",
+            "/filters/skills/33",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/45",
+            "/filters/skills/46",
+            "/filters/skills/64",
+            "/filters/skills/67",
+            "/filters/weapons/1",
+            "/filters/weapons/4",
+            "/filters/weapons/14",
+            "/filters/weapons/69",
+            "/filters/weapons/75",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/13",
+            "/filters/extras/18",
+            "/filters/extras/25",
+            "/filters/extras/38",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:cc158f08d5b488a07b1e2fad3266a95d83e8cc87548268abd9b2b9913ac8cdfe|search:fbbf37f285dbe29a6a8c1dca6c6f9a3e7275358c2304a632867eb898d48eae1d": {
+      "status": "accepted",
+      "fingerprint": "43487a9b3416276f47ba75c4afbddbdac417f29cc72aeaf91b5e6bf15c09dc57",
+      "reason": "Both are Regular BS 12, WIP 13 assault infantry available in Onyx, with Courage, Super-Jump (Jet Propulsion), short-range weapons and hacking options.",
+      "description": "Void Operators have MOV 15-5, ARM 3, BTS 0, one wound, NCO, Exrah, Dodge (+2.5), Terrain (Zero-G), X Visor and 360º Visor. Their 19–26-point packages offer Heavy Shotgun with E/M Grenades, Red Fury, Combi Rifle with Light Rocket Launcher, or Killer Hacker with Submachine Gun and Cybermine. Their Reinforcement packages retain the same capabilities with AVA 4 instead of 2. Fraacta have two wounds and separate Jump and Survival Forms: the Jump Form has ARM 1, BTS 3, Parachutist, Combat Jump and Transmutation (1), while the Survival Form has ARM 2, BTS 6 and PH 10 instead of 12. Both forms retain Jet Propulsion and Courage. Their 19–27-point packages offer Boarding Shotgun with Adhesive Launcher Rifle and D-Charges, Spitfire with Nanopulser, or Hacker with Combi Rifle, Nanopulser and D-Charges. Void Operators favor mobile ground assault and NCO/visor utility; Fraacta favor airborne deployment and resilient follow-up combat.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/29",
+            "/filters/skills/32",
+            "/filters/skills/46",
+            "/filters/skills/63",
+            "/filters/skills/76",
+            "/filters/equip/0",
+            "/filters/equip/16",
+            "/filters/equip/26",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/26",
+            "/filters/weapons/34",
+            "/filters/weapons/49",
+            "/filters/weapons/54",
+            "/filters/weapons/69",
+            "/filters/weapons/75",
+            "/filters/weapons/88",
+            "/filters/extras/8",
+            "/filters/extras/32",
+            "/filters/extras/69"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/18",
+            "/units/30",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/45",
+            "/filters/skills/54",
+            "/filters/skills/61",
+            "/filters/skills/71",
+            "/filters/equip/0",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/25",
+            "/filters/weapons/0",
+            "/filters/weapons/17",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/28",
+            "/filters/weapons/29",
+            "/filters/weapons/36",
+            "/filters/weapons/50",
+            "/filters/weapons/56",
+            "/filters/weapons/66",
+            "/filters/weapons/70",
+            "/filters/weapons/77",
+            "/filters/weapons/86",
+            "/filters/weapons/88",
+            "/filters/extras/8",
+            "/filters/extras/14",
+            "/filters/extras/29",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "699-the-exrah-comissariat.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/skills/4",
+            "/filters/skills/6",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/17",
+            "/filters/skills/23",
+            "/filters/skills/25",
+            "/filters/equip/0",
+            "/filters/equip/6",
+            "/filters/equip/10",
+            "/filters/weapons/4",
+            "/filters/weapons/6",
+            "/filters/weapons/8",
+            "/filters/weapons/12",
+            "/filters/weapons/16",
+            "/filters/weapons/18",
+            "/filters/weapons/26",
+            "/filters/weapons/30",
+            "/filters/weapons/33",
+            "/filters/extras/3",
+            "/filters/extras/9",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:b3a602a94edec0f8c12d827305bcc158b60efd9ab36fd43b137ab61b88a35445|search:b897dada028f46f95eec73785ddec6c9d551a6fa808cf9ecf1f3d93c5130aad5": {
       "status": "accepted",
       "fingerprint": "f29267af63d07e532c82240c5e355d4b2a419729e6826e9323639dfffc2a77c6",
