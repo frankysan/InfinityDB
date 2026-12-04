@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-mimetic-panzerfaust-specialists",
+      "endpoints": [
+        "search:f561d306b3bd0401ccf898f9f6f641d37b92c5dbecb0dc3126562b8840f3f9b3",
+        "search:f93dfe5a2c2fba7a72f0fb7f3361dd74c04610d9709e2c4bf565cfd19ccc96ad"
+      ]
+    },
+    {
       "facet": "unit-mimetism-six-light-assault",
       "endpoints": [
         "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df",
@@ -8347,6 +8354,16 @@
     }
   },
   "itemReviews": {
+    "search:f561d306b3bd0401ccf898f9f6f641d37b92c5dbecb0dc3126562b8840f3f9b3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "229fddfd691dbf093c8cf491ea8ae333376c0ec1272e2769841804b2007b1fe9",
+      "reason": "Reconciled White Banner occurrence, all seven Regular packages, Mimetism (-3), Multispectral Visor L1, Super-Jump, Bangbomb (+4), fire-support and technical specialist alternatives. Accepted comparison with Lupe Balboa."
+    },
+    "search:f93dfe5a2c2fba7a72f0fb7f3361dd74c04610d9709e2c4bf565cfd19ccc96ad": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "31b649aa8de92296443a290ffecd15b5717cb8e312cf305e4940c212519709ca",
+      "reason": "Reconciled Corregidor occurrence, both Regular zero-SWC packages, Mimetism (-3), Immunity (Shock), smoke and disabling weapons, and Specialist Operative versus Chain of Command. Accepted comparison with Yě Māo."
+    },
     "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ab31055e776bbf5f0ab89d1b272af86cff9cfdde47426a0e45de97e16abae36c",
@@ -16579,6 +16596,67 @@
     }
   },
   "pairReviews": {
+    "search:f561d306b3bd0401ccf898f9f6f641d37b92c5dbecb0dc3126562b8840f3f9b3|search:f93dfe5a2c2fba7a72f0fb7f3361dd74c04610d9709e2c4bf565cfd19ccc96ad": {
+      "status": "accepted",
+      "fingerprint": "317e21fdfe2b700104a63d32a5478353602953ce3c7b22fc3ec2c49a5b1eb1fe",
+      "reason": "Both are Regular infantry with PH 11, WIP 13, ARM 2, one VITA, Mimetism (-3), Panzerfaust and Boarding Pistol availability, and specialist packages.",
+      "description": "Yě Māo have BS 13, BTS 6, Multispectral Visor L1, Terrain (Total), Super-Jump and Bangbomb (+4). Their seven 23–28-point packages offer MULTI Rifle and Panzerfaust, AP Spitfire, Missile Launcher, Hacker, Killer Hacker, Engineer and Forward Observer alternatives; the hacking and heavy-weapon packages omit the Panzerfaust. Lupe Balboa has BS 12, BTS 3 and Immunity (Shock). Her two zero-SWC packages share AP Submachine Gun, E/Mitter, Panzerfaust, Smoke Grenades and Boarding Pistol, with Specialist Operative at 19 points or Chain of Command at 23. Yě Māo emphasize mobile firepower and varied technical specialists; Lupe emphasizes economical smoke and disabling support or command succession.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/skills/8",
+            "/filters/skills/16",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/27",
+            "/filters/skills/73",
+            "/filters/equip/3",
+            "/filters/equip/4",
+            "/filters/equip/10",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/equip/18",
+            "/filters/weapons/9",
+            "/filters/weapons/16",
+            "/filters/weapons/21",
+            "/filters/weapons/29",
+            "/filters/weapons/42",
+            "/filters/weapons/60",
+            "/filters/weapons/67",
+            "/filters/weapons/70",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/38",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/weapons/12",
+            "/filters/weapons/18",
+            "/filters/weapons/23",
+            "/filters/weapons/41",
+            "/filters/weapons/70",
+            "/filters/weapons/83",
+            "/filters/extras/0",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df|search:f96668e9b0f7a7eb1fa7f9774901de803075df3fbdd0e866699a01af654e2f8a": {
       "status": "accepted",
       "fingerprint": "517d93324a38b20cfe6afcd7539e77239066962bcdfcfd69650694459ce0f310",

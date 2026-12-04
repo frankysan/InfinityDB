@@ -6645,6 +6645,17 @@ Report: `local/research/catalog-comparisons/systematic-289-final.json`.
 1,646/1,699 items reviewed, including 725/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 290 — mimetic Panzerfaust specialists
+
+Reconciled two exact Army occurrences across two archive members for Yě Māo
+versus Lupe Balboa. Distinguished mobile firepower and technical specialists
+from smoke, disabling support and command succession.
+
+Report: `local/research/catalog-comparisons/systematic-290-final.json`.
+894 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,648/1,699 items reviewed, including 727/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
