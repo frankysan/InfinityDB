@@ -6582,6 +6582,20 @@ Report: `local/research/catalog-comparisons/systematic-284-final.json`.
 1,631/1,699 items reviewed, including 710/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 285 — reconnaissance, concealed fire support and airborne demolition
+
+Reconciled sixteen exact Army and Reinforcement occurrences across twelve
+archive members for Ŝarko versus Razor, Lynx versus Hexas, and Shadowcrow
+versus Crushers. Distinguished deployment, hacking and specialist options,
+faction-specific equipment and Reinforcement capabilities. Preserved the
+Ariadna Shadowcrow's empty source Orders list without inferring order type.
+Preserved previous Razor, Hexas and Crusher comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-285-final.json`.
+886 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,634/1,699 items reviewed, including 713/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
