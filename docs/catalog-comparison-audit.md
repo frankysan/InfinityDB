@@ -6463,6 +6463,19 @@ Report: `local/research/catalog-comparisons/systematic-275-final.json`.
 1,607/1,699 items reviewed, including 686/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 276 — aerial support, hacking and servants
+
+Reconciled eighteen exact Army and Reinforcement occurrences across eighteen
+members for Redeye versus Skyhounds, Dokkaebi versus Cyberghosts, and Chaksa
+Servant versus Nasmat. Preserved source-local weapon identities, distinct
+Order lists, hacking upgrades, living and Structure-based servant profiles,
+Reinforcement differences and previous accepted comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-276-final.json`.
+865 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,610/1,699 items reviewed, including 689/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
