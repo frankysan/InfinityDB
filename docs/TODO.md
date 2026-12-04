@@ -71,6 +71,31 @@ Use these links to jump directly to a workstream:
 
 ### Catalog comparisons
 
+- [ ] **Web frontend:** Establish a consistent detail-page presentation before
+  publishing catalog comparisons. Use Dodge as the first Skill card pilot.
+  - [ ] Review current desktop/mobile layouts for Dodge, Immunity, Martial
+    Arts, MULTI Rifle, Hacking Device Plus and MediKit; identify redundant
+    wrappers, inconsistent typography, spacing and section ordering.
+  - [ ] Extract a reusable, visually identifiable Skill card containing only
+    the existing title row (name, labels and Skill types), Requirements,
+    Effects and Restrictions. Give the three fact headings distinct,
+    theme-aware amber, green and red treatments inspired by the official Wiki.
+    Preserve heading text and contrast in light/dark mode and faction palettes.
+    Place the Skill description above the card without a redundant Rules
+    reference heading.
+  - [ ] Render clarifications/examples, reviewed interactions, FAQ, Related
+    rules, sources/source discrepancies and Unit usage outside the card.
+    Use a consistent hierarchy and ordering across detail pages; keep
+    provenance, uncertainty, contextual links and developer-only boundaries.
+    Reserve a distinct Compare with section for editorial comparisons.
+  - [ ] Reuse the same Skill card on Scenario pages and other applicable
+    references, preserving exact contextual definitions and existing links.
+  - [ ] Establish recognizable Weapon and Equipment card presentations using
+    the same surrounding detail-page conventions and appropriate profile tables.
+  - [ ] Validate the representative pages at desktop/mobile widths, in light
+    and dark themes and representative faction palettes; inspect card
+    recognition, readability, alignment, overflow and navigation.
+
 - [ ] **Data processing + Web backend + Web frontend:** Audit related and
   functionally similar catalog items and publish short comparative descriptions.
   See the [catalog comparison audit](catalog-comparison-audit.md).
@@ -85,6 +110,10 @@ Use these links to jump directly to a workstream:
   - [x] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including
     exact variant, weapon-profile and publication scope.
+  - [ ] After the detail-page redesign pilot, prioritize publication on Skills,
+    Weapons and Equipment, including comparisons between these domains.
+    Preserve exact family/profile and variant applicability; defer other
+    catalog domains until the initial presentation is accepted.
   - [ ] Select the validated comparison data model and implement shared
     database/API projections and concise bidirectional detail-page presentation.
   - [ ] Validate source and endpoint integrity, review freshness, deterministic
