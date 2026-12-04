@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-reconnaissance-specialists",
+      "endpoints": [
+        "search:baa0528fe0e40e0574a7c6cb2f16cd2aff4a9d538df2153881105ede43a8ca9f",
+        "search:bf2d8505a03116a667d6f1244e208c0bd9e5e91a1252531f242f355088862998"
+      ]
+    },
+    {
+      "facet": "unit-armoured-utility-fighters",
+      "endpoints": [
+        "search:b861cab368fc1a3d69a35db93aeefa4be10dd8b37d9a5a6eae9460f7ed5fc2a2",
+        "search:b8d792bb739221aba44b3ead62003036741ef3efb699e741bff6c92efac982e6"
+      ]
+    },
+    {
+      "facet": "unit-close-range-disruption-specialists",
+      "endpoints": [
+        "search:b08243ddf657b7cbfa63d51c030242483c3dd2b32e2c88e6a9583f57095aaab2",
+        "search:bf9b1742af3a66a8a2da799dfc1c9875cc256998a980b5dc98ac2bc7cd5575d3"
+      ]
+    },
+    {
       "facet": "unit-armoured-specialist-infantry",
       "endpoints": [
         "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac",
@@ -8025,6 +8046,36 @@
     }
   },
   "itemReviews": {
+    "search:b08243ddf657b7cbfa63d51c030242483c3dd2b32e2c88e6a9583f57095aaab2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e99bfc62f5bf0fba66012de90935b449199b72fe87e89892ab28f58bdca1c78c",
+      "reason": "Reconciled four Army occurrences, Holomask, Counterintelligence, Specialist Operative, close-range disruption and Chain of Command option. Accepted comparison with Dragon Lords."
+    },
+    "search:b861cab368fc1a3d69a35db93aeefa4be10dd8b37d9a5a6eae9460f7ed5fc2a2": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ce84726ad08f9e70822b85dc7dfdf78c266cd80b3f01e942f999d6219a4596ef",
+      "reason": "Reconciled three Army occurrences; visor equipment, resilience, Super-Jump modifiers, Parachutist and Chain of Command packages. Accepted comparison with Lobos."
+    },
+    "search:b8d792bb739221aba44b3ead62003036741ef3efb699e741bff6c92efac982e6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "fbaae17a0e7185c3664dfc0b8da3b2de8890c9ebcb973f75366e1de84df3fedd",
+      "reason": "Reconciled Corregidor occurrence and all five packages, close-range control, FT Master, Specialist Operative and NCO. Accepted comparison with Léi Gōng."
+    },
+    "search:baa0528fe0e40e0574a7c6cb2f16cd2aff4a9d538df2153881105ede43a8ca9f": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e1f11cd99b8b4415d22cd80673cb0f386d2a3ad95549294728874a6b4b97af00",
+      "reason": "Reconciled O-12 occurrence and three packages; Infiltration, MSV L1, Minelayer, Madtraps and Killer Hacker. Accepted comparison with Zulú-Cobra."
+    },
+    "search:bf2d8505a03116a667d6f1244e208c0bd9e5e91a1252531f242f355088862998": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6b2286c1e66a264fd05a29ad0135491893876aaa99484b2b74adc13ca00b9747",
+      "reason": "Reconciled two Army occurrences; concealed reconnaissance, source-specific AVA, hacking, Sensor and Forward Observer, Varuna command and Minelayer packages, and empty weapon entries without inferred identities. Accepted comparison with Gangbusters."
+    },
+    "search:bf9b1742af3a66a8a2da799dfc1c9875cc256998a980b5dc98ac2bc7cd5575d3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e1e71c9dfd91c8c38ae59f4e749d83159ddb4ee43f85110ac9d4275e27aafd83",
+      "reason": "Reconciled Imperial Service occurrence; inexpensive Irregular Specialist Operative, Martial Arts L1 and close-range utility. Accepted comparison with Táowù."
+    },
     "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "65b7c0b78417e72b26c58ad6ff3b0a6c8664c5a204793c03324ef3c4ea347c30",
@@ -15942,6 +15993,362 @@
     }
   },
   "pairReviews": {
+    "search:baa0528fe0e40e0574a7c6cb2f16cd2aff4a9d538df2153881105ede43a8ca9f|search:bf2d8505a03116a667d6f1244e208c0bd9e5e91a1252531f242f355088862998": {
+      "status": "accepted",
+      "fingerprint": "10453b226b685ce1201a2aee8cf51691975808705804da1e472839ad964142ce",
+      "reason": "Both are Regular WIP 13 reconnaissance infantry with Mimetism (-3), advanced deployment, Killer Hacking Device and deployable control options.",
+      "description": "Gangbusters have Infiltration and MSV L1, with 17–23-point zero-SWC packages including Boarding Shotgun, Combi Rifle with Light Riotstopper, and a Killer Hacker with Submachine Gun. Their Minelayer packages carry Madtraps. Zulú-Cobra have BS 13, Camouflage, Surprise Attack (-3), Forward Deployment (+10), Stealth and Terrain (Total). Their 23–27-point packages offer Sensor with Triangulated Fire and Jammer, Killer Hacker with Pitcher, Forward Observer or Spitfire with E/M Mine; Varuna additionally has a Lieutenant option and a Minelayer with MULTI Marksman Rifle and X Visor. Gangbusters favor deeper deployment and visor-equipped control; Zulú-Cobra favor concealed reconnaissance and broader specialist and shooting choices. Zulú-Cobra have AVA 2 in PanOceania and 3 in Varuna.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/skills/8",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/74",
+            "/filters/equip/16",
+            "/filters/equip/19",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/25",
+            "/filters/weapons/27",
+            "/filters/weapons/58",
+            "/filters/weapons/61",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/0"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/21",
+            "/filters/skills/22",
+            "/filters/skills/26",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/54",
+            "/filters/skills/80",
+            "/filters/equip/17",
+            "/filters/weapons/13",
+            "/filters/weapons/17",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/36",
+            "/filters/weapons/43",
+            "/filters/weapons/53",
+            "/filters/weapons/75",
+            "/filters/weapons/88",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/27",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/25",
+            "/filters/skills/34",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/51",
+            "/filters/skills/70",
+            "/filters/equip/16",
+            "/filters/equip/23",
+            "/filters/weapons/13",
+            "/filters/weapons/17",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/36",
+            "/filters/weapons/42",
+            "/filters/weapons/51",
+            "/filters/weapons/59",
+            "/filters/weapons/68",
+            "/filters/weapons/80",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:b861cab368fc1a3d69a35db93aeefa4be10dd8b37d9a5a6eae9460f7ed5fc2a2|search:b8d792bb739221aba44b3ead62003036741ef3efb699e741bff6c92efac982e6": {
+      "status": "accepted",
+      "fingerprint": "8c70580c4b8d086b8ee27d97c9ba44092322b6e05a3691871079da208686a2b7",
+      "reason": "Both are Regular BS 13, ARM 3 combatants with disruptive short-range weaponry and additional utility.",
+      "description": "Léi Gōng has WIP 14, BTS 6, MOV 15-5, Albedo (-6), MSV L1, No Wound Incapacitation, Immunity (ARM), Courage and Super-Jump with Jet Propulsion and 7.5 modifiers. His 29–34-point zero-SWC packages carry AP Submachine Gun with E/Mitter or MULTI Marksman Rifle with Blitzen, all with Zapper; Parachutist and Chain of Command are separate options. Lobos have WIP 13, BTS 3, CC 19, Berserk, Natural Born Warrior, Religious Troop, Warhorse, BS Attack (SR-1), FT Master (Diablos), Biometric Visor and Deactivator. Their 20–28-point packages include Boarding Shotgun (+1B), Adhesive Launcher Rifle, Specialist Operative with Breaker Combi Rifle, and NCO with Red Fury, all with Disco Baller and PARA CC Weapon (-9). Léi Gōng favors mobility, resilience and visor-based shooting; Lobos favor close-range control, specialist utility and team support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/7",
+            "/filters/skills/10",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/39",
+            "/filters/equip/1",
+            "/filters/equip/19",
+            "/filters/weapons/9",
+            "/filters/weapons/14",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/37",
+            "/filters/weapons/65",
+            "/filters/weapons/101",
+            "/filters/extras/1",
+            "/filters/extras/19",
+            "/filters/extras/24",
+            "/filters/extras/36"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/skills/7",
+            "/filters/skills/10",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/38",
+            "/filters/equip/1",
+            "/filters/equip/18",
+            "/filters/weapons/10",
+            "/filters/weapons/15",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/38",
+            "/filters/weapons/64",
+            "/filters/weapons/99",
+            "/filters/extras/1",
+            "/filters/extras/18",
+            "/filters/extras/24",
+            "/filters/extras/34"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/skills/7",
+            "/filters/skills/10",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/37",
+            "/filters/equip/1",
+            "/filters/equip/18",
+            "/filters/weapons/10",
+            "/filters/weapons/15",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/38",
+            "/filters/weapons/65",
+            "/filters/weapons/100",
+            "/filters/extras/1",
+            "/filters/extras/17",
+            "/filters/extras/23",
+            "/filters/extras/32"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/5",
+            "/filters/skills/13",
+            "/filters/skills/14",
+            "/filters/skills/29",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/60",
+            "/filters/skills/64",
+            "/filters/equip/4",
+            "/filters/equip/5",
+            "/filters/weapons/0",
+            "/filters/weapons/19",
+            "/filters/weapons/20",
+            "/filters/weapons/21",
+            "/filters/weapons/33",
+            "/filters/weapons/52",
+            "/filters/weapons/58",
+            "/filters/weapons/71",
+            "/filters/weapons/77",
+            "/filters/extras/2",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/28",
+            "/filters/extras/43",
+            "/filters/extras/49"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:b08243ddf657b7cbfa63d51c030242483c3dd2b32e2c88e6a9583f57095aaab2|search:bf9b1742af3a66a8a2da799dfc1c9875cc256998a980b5dc98ac2bc7cd5575d3": {
+      "status": "accepted",
+      "fingerprint": "5223cdd4a2cb5a3ef238cf12b6fdf195af771496caaa4c28cc3d55e40ba08aa5",
+      "reason": "Both are Imperial Service-available Specialist Operatives with Stealth, close-range disruption weapons and inexpensive specialist utility, but different Order types and support roles.",
+      "description": "Dragon Lords are a 5-point zero-SWC Irregular option with CC 18, BS 10, WIP 13, ARM/BTS 0, Martial Arts L1, Nanopulser, Flash Pulse, Silenced Pistol and Monofilament CC Weapon. Táowù is a Regular WIP 14, BS 12, CC 19 character with ARM 1, BTS 3, Holomask, Counterintelligence, Natural Born Warrior, Immunity (Shock), Dodge (+3) and BS Attack (+1B). His 16–21-point packages offer Contender with Pulzar or Light Shotgun with E/Marat, all with Flash Pulse, Viral Pistol and PARA CC Weapon (-9); the 21-point Chain of Command option costs 0.5 SWC. Dragon Lords offer very cheap objective and close-range utility, while Táowù adds deception, order-pool protection and optional command continuity.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/7",
+            "/units/8",
+            "/filters/skills/0",
+            "/filters/skills/7",
+            "/filters/skills/13",
+            "/filters/skills/14",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/44",
+            "/filters/equip/14",
+            "/filters/weapons/25",
+            "/filters/weapons/37",
+            "/filters/weapons/42",
+            "/filters/weapons/55",
+            "/filters/weapons/60",
+            "/filters/weapons/65",
+            "/filters/weapons/67",
+            "/filters/weapons/72",
+            "/filters/weapons/78",
+            "/filters/weapons/92",
+            "/filters/extras/2",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "902-druze.json",
+          "jsonPointers": [
+            "/units/36",
+            "/filters/skills/7",
+            "/filters/skills/13",
+            "/filters/skills/14",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/equip/12",
+            "/filters/weapons/23",
+            "/filters/weapons/34",
+            "/filters/weapons/38",
+            "/filters/weapons/48",
+            "/filters/weapons/58",
+            "/filters/weapons/63",
+            "/filters/weapons/82",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "904-ikari.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/skills/7",
+            "/filters/skills/13",
+            "/filters/skills/14",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/42",
+            "/filters/equip/13",
+            "/filters/weapons/26",
+            "/filters/weapons/38",
+            "/filters/weapons/43",
+            "/filters/weapons/53",
+            "/filters/weapons/64",
+            "/filters/weapons/69",
+            "/filters/weapons/88",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/9",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "909-white-company.json",
+          "jsonPointers": [
+            "/units/42",
+            "/filters/skills/7",
+            "/filters/skills/13",
+            "/filters/skills/14",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/44",
+            "/filters/equip/14",
+            "/filters/weapons/25",
+            "/filters/weapons/36",
+            "/filters/weapons/41",
+            "/filters/weapons/52",
+            "/filters/weapons/63",
+            "/filters/weapons/69",
+            "/filters/weapons/89",
+            "/filters/extras/2",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:ac4b424b74913e8c086a977a8e2e78fda331ed0bf4237a754aa74f7a8b3ee7ac|search:adda0fadbc9337fa76330cfc2f98e19ecab45bb583c6d944f2089f0c981e0e74": {
       "status": "accepted",
       "fingerprint": "6f7d638a57d5e6d28486ab6ce8ec5faf7857884dcf3f755fbd8724a25ce28664",

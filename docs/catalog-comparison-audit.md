@@ -6385,6 +6385,19 @@ Report: `local/research/catalog-comparisons/systematic-269-final.json`.
 1,583/1,699 items reviewed, including 662/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 270 — reconnaissance and disruption specialists
+
+Reconciled twelve exact Army occurrences across eleven members for Gangbusters
+versus Zulú-Cobra, Léi Gōng versus Lobos, and Táowù versus Dragon Lords.
+Preserved Army-specific reconnaissance and command packages, distinct Order
+types and source-local modifiers; did not infer identities for empty weapon
+entries in Varuna's Zulú-Cobra packages.
+
+Report: `local/research/catalog-comparisons/systematic-270-final.json`.
+850 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,589/1,699 items reviewed, including 668/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
