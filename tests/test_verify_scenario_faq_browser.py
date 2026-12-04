@@ -186,7 +186,7 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
             ".detail-copy, .rules-relations, .rules-source-note, .rules-source-citations"
         ).count() == 0
         assert reference.locator(':scope > [data-rule-fact="clarifications"]').is_visible()
-        assert reference.locator(":scope > .rules-relations").is_visible()
+        assert reference.locator(".rules-relations").is_visible()
         assert reference.locator(".skill-reference-sources .rules-source-note").count() >= 1
         assert reference.get_by_role("heading", name="Sources", exact=True).count() == 1
         assert reference.locator(
@@ -196,6 +196,51 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
         assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
         assert page.get_by_role("heading", name="Unit usage", exact=True).is_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_dodge_comparison_layout(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    status, _, body = wsgi_response(release_scenario_app, "/api/skills/dodge")
+    assert status == 200
+    comparisons = json.loads(body)["comparisons"]
+    reset = next(row for row in comparisons if row["href"] == "/skills/reset")
+    status, _, body = wsgi_response(release_scenario_app, "/api/skills/reset")
+    assert status == 200
+    reverse = next(row for row in json.loads(body)["comparisons"] if row["id"] == reset["id"])
+    assert reverse["href"] == "/skills/dodge"
+    assert reverse["description"] == reset["description"]
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(f"{ORIGIN}/skills/dodge", wait_until="domcontentloaded")
+        grid = page.locator("#rule-skill-dodge .rule-comparison-grid")
+        grid.wait_for(state="visible", timeout=30000)
+        related = grid.locator(".rules-relations")
+        compare = grid.locator(".catalog-comparisons")
+        assert compare.get_by_role("heading", name="Compare", exact=True).count() == 1
+        link = compare.locator('a[href="/skills/reset"]')
+        assert link.count() == 1
+        assert reset["description"] in compare.inner_text()
+        left, right = related.bounding_box(), compare.bounding_box()
+        assert left is not None and right is not None
+        if width == 1440:
+            assert abs(left["y"] - right["y"]) <= 1
+            assert right["x"] >= left["x"] + left["width"]
+        else:
+            assert abs(left["x"] - right["x"]) <= 1
+            assert right["y"] >= left["y"] + left["height"]
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        link.focus()
+        link.press("Enter")
+        page.wait_for_url(f"{ORIGIN}/skills/reset")
+        page.locator('.catalog-comparisons a[href="/skills/dodge"]').wait_for(state="visible")
         assert not errors, errors
     finally:
         page.close()

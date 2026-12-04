@@ -7,7 +7,7 @@ import re
 import sqlite3
 from http import HTTPStatus
 from typing import Any, Literal
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, quote
 
 from infinity_db import __version__
 from infinity_db.application_domains import public_rule_record_domain
@@ -588,6 +588,7 @@ class ApiHandler:
         weapon_profile_citations: ProfileCitations | None = None,
         publication_registry: PublicationRegistry | None = None,
         search_index: PublishedSearchIndex | None = None,
+        catalog_comparisons: dict[str, list[dict[str, Any]]] | None = None,
         catalog_projection: CatalogProjection | None = None,
         unit_histories: dict[str, Any] | None = None,
     ) -> None:
@@ -599,6 +600,7 @@ class ApiHandler:
         self.deployed_objects = deployed_objects
         self.variant_usage = variant_usage
         self.variant_usage_revision = variant_usage_revision
+        self.catalog_comparisons = catalog_comparisons or {}
         self.weapon_profile_citations = weapon_profile_citations
         self._deployed_by_id = (
             {obj["id"]: obj for obj in deployed_objects["objects"]}
@@ -1282,6 +1284,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     payload["variant_usage_published"] = self.variant_usage is not None
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/skills/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read skill")
                 status = HTTPStatus.SERVICE_UNAVAILABLE
@@ -1318,6 +1323,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     payload["variant_usage_published"] = self.variant_usage is not None
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/equipment/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read reference item")
                 status = HTTPStatus.SERVICE_UNAVAILABLE
@@ -1354,6 +1362,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     attach_weapon_profile_citations(payload, self.weapon_profile_citations)
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/weapons/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read reference item")
                 status = HTTPStatus.SERVICE_UNAVAILABLE

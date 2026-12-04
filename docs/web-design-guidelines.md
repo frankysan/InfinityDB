@@ -97,6 +97,14 @@ card shadow to distinguish the definition from surrounding reference material.
 The same Skill card is intended for Scenario Skill references after
 the detail-page pilot is accepted.
 
+**Related rules and Compare:** Keep mechanical relationships distinct from
+editorial comparisons. On single-definition Skill pages, place both sections
+in a responsive grid, using two equal columns when each has at least 320px
+and stacking them otherwise. Multi-definition pages retain individual rule
+contexts and a single catalog-level Compare section. Omit empty sections;
+show the exact reviewed endpoint name and scope where it differs from the
+catalog family. Do not copy comparison prose into frontend code.
+
 **Show every source-declared Skill Label.** Standard Skill and Scenario Skill
 cards use the same badge row for declaration types and applicable Labels.
 Preserve source order; link Labels with canonical N5 definitions and display

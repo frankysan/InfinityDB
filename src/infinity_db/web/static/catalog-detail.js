@@ -9,6 +9,7 @@ import { referenceLoadMessage, tableViewport } from "./view-components.js";
 import { exactVariantUsageSection, loadExactVariantUsage } from "./variant-usage.js";
 import { weaponFootnotesForProfile, withoutWeaponFootnotes } from "./weapon-footnotes.js";
 import {
+  comparisonSection,
   gameplayVariantRules,
   levelEffectsSection,
   rulesCitationList,
@@ -709,9 +710,11 @@ function render(item) {
   const rules = mineFamily
     ? [...item.rules].sort((a, b) => Number(a.id === "weapon:mines") - Number(b.id === "weapon:mines"))
     : item.rules;
+  const comparisons = comparisonSection(item.comparisons, "h2", item.name);
   content.replaceChildren(
     ...(mineFamily && profiles ? [profiles] : []),
     ...(rules?.length ? [rulesReferenceSection(rules)] : []),
+    ...(comparisons ? [comparisons] : []),
     ...(context ? [context] : []),
     ...(levelEffects ? [levelEffects] : []),
     ...(variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),

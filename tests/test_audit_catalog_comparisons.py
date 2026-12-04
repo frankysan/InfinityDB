@@ -1,7 +1,7 @@
 """Comparison audit coverage must not imply accepted game relations."""
 import pytest
 
-from tools.data.audit_catalog_comparisons import (
+from infinity_db.catalog_comparison_review import (
     army_comparison_pins,
     citation_pins,
     discovery_hints,
@@ -42,7 +42,7 @@ def test_unresolved_citation_keeps_conservative_fallback():
 
 
 def test_army_pins_ignore_build_envelope(monkeypatch, tmp_path):
-    import tools.data.audit_catalog_comparisons as audit
+    import infinity_db.catalog_comparison_review as audit
 
     source = {"archiveSha256": "archive", "metadataSha256": "metadata"}
     record = {"manifest": {"source": source}}

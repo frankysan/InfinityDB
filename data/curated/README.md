@@ -92,6 +92,15 @@ the source and policy identities. A successful command alone is not acceptance.
    pending, blocked, stale, missing or orphan decisions, and commit only the
    validated batch. Do not equate research acceptance with publication.
 
+Complete database-set builds project current accepted comparisons into the
+Rules database after final catalog and search projection. The initial public
+scope is Skills, Weapons and Equipment: both endpoints must be current,
+directly identified catalog items or uniquely resolved through explicit
+applicability decisions. Stale, unsupported and ambiguous pairs are omitted.
+The audit command reports eligible pairs and pages and whether the embedded
+publication matches the current review. Rebuild after review changes; serving
+never reads the curated comparison policy.
+
 **Freshness contract:** endpoint-specific semantic facts, resolved source pins
 and relevant contextual dependencies should determine freshness. A database
 rebuild or unrelated collection addition must not by itself reopen an unchanged

@@ -3,7 +3,7 @@ import { optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { renderUnitRows } from "./unit-list.js";
-import { gameplayVariantRules, skillReferenceSection } from "./rules-reference.js";
+import { comparisonSection, gameplayVariantRules, skillReferenceSection } from "./rules-reference.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
@@ -387,7 +387,11 @@ function render(skill) {
   if (skill.rules?.length) {
     children.push(skillReferenceSection(
       skill.rules, skill.context_variants?.length ? "Common mechanics" : "",
+      skill.comparisons, skill.name,
     ));
+  } else {
+    const comparison = comparisonSection(skill.comparisons, "h2", skill.name);
+    if (comparison) children.push(comparison);
   }
   const applicable = applicableContexts(skill);
   if (applicable) children.push(applicable);

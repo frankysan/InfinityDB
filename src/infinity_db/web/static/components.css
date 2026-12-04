@@ -1527,7 +1527,44 @@ h1>span {
   min-width: 0;
 }
 
+.rule-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  align-items: start;
+  gap: var(--space-3);
+}
+
+.rule-comparison-grid > *,
+.catalog-comparisons {
+  min-width: 0;
+}
+
+.catalog-comparisons {
+  width: min(760px, 100%);
+  gap: var(--space-1);
+}
+
+.comparison-entry-list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comparison-entry-list > li {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.comparison-entry-list > li > a {
+  font-weight: 600;
+}
+
 .skill-reference-entry > .detail-fact-group > .detail-fact-heading,
+.rule-comparison-grid > .detail-fact-group > .detail-fact-heading,
+.catalog-comparisons > .detail-fact-heading,
 .skill-reference-sources > .detail-fact-heading {
   font-size: var(--font-size-base);
   color: var(--color-data-group-emphasis);

@@ -697,12 +697,60 @@ export function rulesReferenceSection(
   return section;
 }
 
+export function comparisonSection(comparisons, headingTag = "h2", currentName = "") {
+  if (!comparisons?.length) return null;
+  const section = document.createElement("section");
+  section.className = "detail-fact-group catalog-comparisons";
+  const heading = document.createElement(headingTag);
+  heading.className = "detail-fact-heading";
+  heading.textContent = "Compare";
+  const list = document.createElement("ul");
+  list.className = "comparison-entry-list";
+  for (const comparison of comparisons) {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = comparison.href;
+    link.textContent = comparison.name;
+    const description = document.createElement("p");
+    description.className = "detail-copy";
+    description.textContent = comparison.description;
+    item.append(link);
+    if (comparison.scope && comparison.scope !== currentName) {
+      const scope = document.createElement("p");
+      scope.className = "detail-source";
+      scope.textContent = `Applies to ${comparison.scope}`;
+      item.append(scope);
+    }
+    item.append(description);
+    list.append(item);
+  }
+  section.append(heading, list);
+  return section;
+}
+
+// Keep functional comparisons distinct from mechanical rule relations.
+function appendComparisons(container, comparisons, headingTag, currentName) {
+  const section = comparisonSection(comparisons, headingTag, currentName);
+  if (!section) return;
+  const relations = container.querySelector(":scope > .rules-relations");
+  if (!relations) {
+    container.append(section);
+    return;
+  }
+  const grid = document.createElement("div");
+  grid.className = "rule-comparison-grid";
+  relations.replaceWith(grid);
+  grid.append(relations, section);
+}
+
 // A Skill definition is a self-contained visual card. Keep the fragment
 // anchor on the complete reference so existing links still reach all evidence.
 export function skillReferenceArticle(rule, {
   titleTag = "h3",
   includeApplicability = true,
   includeLocationDetails = false,
+  comparisons = [],
+  currentName = rule.name,
 } = {}) {
   const article = document.createElement("article");
   article.className = "skill-reference-entry";
@@ -730,6 +778,7 @@ export function skillReferenceArticle(rule, {
   });
   if (description.childElementCount) article.prepend(description);
   appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, headingTag });
+  appendComparisons(article, comparisons, headingTag, currentName);
   if (sources.childElementCount) {
     const heading = document.createElement(headingTag);
     heading.className = "detail-fact-heading";
@@ -740,7 +789,7 @@ export function skillReferenceArticle(rule, {
   return article;
 }
 
-export function skillReferenceSection(rules, headingText = "") {
+export function skillReferenceSection(rules, headingText = "", comparisons = [], currentName = "") {
   const section = document.createElement("section");
   section.className = "detail-group rules-reference skill-reference";
   if (headingText) {
@@ -750,6 +799,12 @@ export function skillReferenceSection(rules, headingText = "") {
     section.append(heading);
   }
   const titleTag = headingText ? "h3" : "h2";
-  section.append(...rules.map((rule) => skillReferenceArticle(rule, { titleTag })));
+  section.append(...rules.map((rule) => skillReferenceArticle(rule, {
+    titleTag, comparisons: rules.length === 1 ? comparisons : [], currentName: currentName || rule.name,
+  })));
+  if (rules.length !== 1) {
+    const comparison = comparisonSection(comparisons, headingText ? "h3" : "h2", currentName);
+    if (comparison) section.append(comparison);
+  }
   return section;
 }

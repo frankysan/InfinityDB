@@ -106,8 +106,8 @@ Use these links to jump directly to a workstream:
   - [x] Review the 24 new Scenarios and five newly distinct Scenario Skills
     against relevant counterparts, refreshing affected prior endpoints and
     discovering meaningful new comparisons for the expanded Skill families.
-    All 1,728 item reviews, 1,008 pair dispositions and 329 applicability
-    decisions are current. Maintain them using the
+    The pre-publication audit verified 1,728 item reviews, 1,008 pair
+    dispositions and 329 applicability decisions. Maintain them using the
     [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
   - [x] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including
@@ -116,8 +116,15 @@ Use these links to jump directly to a workstream:
     Weapons and Equipment, including comparisons between these domains.
     Preserve exact family/profile and variant applicability; defer other
     catalog domains until the initial presentation is accepted.
-  - [ ] Select the validated comparison data model and implement shared
+  - [x] Select the validated comparison data model and implement shared
     database/API projections and concise bidirectional detail-page presentation.
+    Initial publication accepts exact, current, uniquely mapped pairs; ambiguous
+    or unsupported mappings remain unpublished. The pilot publishes 153 pairs
+    on 181 pages, with the responsive Related rules / Compare grid on Skills.
+  - [ ] Investigate rebuild-induced comparison review freshness changes. The
+    publication rebuild reopened 177 item and 114 pair reviews; all 329
+    applicability decisions remain current. Verify the changed endpoint
+    evidence before refreshing fingerprints; stale comparisons are withheld.
   - [ ] Validate source and endpoint integrity, review freshness, deterministic
     reverse projection and desktop/mobile behavior; reconcile coverage and
     retire bounded audit evidence when dispositioned.

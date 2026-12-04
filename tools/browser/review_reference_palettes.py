@@ -18,7 +18,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument(
         "--case", action="append",
-        choices=("dodge", "immunity", "fireteams", "domination", "zeros"),
+        choices=("dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros"),
     )
     parser.add_argument(
         "--palette", action="append", choices=[item["value"] for item in palette_options()],
@@ -34,6 +34,7 @@ def main() -> int:
     palettes = args.palette or [item["value"] for item in palette_options()]
     cases = [
         ("/skills/dodge", "#rule-skill-dodge", "dodge"),
+        ("/skills/dodge", ".rule-comparison-grid", "dodge-comparisons"),
         ("/skills/immunity", '[data-provenance="reviewed-explanation"]', "immunity"),
         ("/fireteams", '[data-provenance="source-discrepancy"]', "fireteams"),
         ("/scenarios/domination?army_points=350", '[data-provenance="source-uncertainty"]',

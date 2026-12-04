@@ -26,6 +26,7 @@ from .build_provenance import (
     canonical_bytes,
     file_sha256,
 )
+from .catalog_comparison_publication import publish_catalog_comparisons
 from .curated import load_curated_directory
 from .database.normalized_source import attest_normalized_source, verified_normalized_generation
 from .database_set import (
@@ -272,6 +273,10 @@ def build_database_set(
             {season: stage / filename for season, (filename, _) in SEASON_DATABASE_SOURCES.items()},
         )
         result = validate_database_set(stage, require_complete=True)
+        comparison_policy = root / "data/curated/catalog-comparisons/reviews.json"
+        if comparison_policy.is_file():
+            publish_catalog_comparisons(stage, result, comparison_policy)
+            result = validate_database_set(stage, require_complete=True)
         if result["buildProvenance"].get("buildSetId") != build_set_id(manifest):
             raise ValueError("Built runtime set does not match the selected build inputs")
         if (

@@ -11,6 +11,7 @@
         "test_audit_auxiliary_silhouette_provenance",
         "test_audit_army_faction_semantics",
         "test_audit_catalog_comparisons",
+        "test_catalog_comparison_publication",
         "test_prepare_unit_comparisons",
         "test_audit_database_separation",
         "test_audit_deployed_object_inventory",

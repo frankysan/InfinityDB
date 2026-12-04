@@ -15,6 +15,9 @@ are not retroactively relabeled.
 - **Skills:** Separated the Skill description and supplementary references from
   the definition card. Color-coded Requirements, Effects and Restrictions
   improve scanning in light/dark mode and faction themes.
+- **Catalog references:** Added reviewed comparisons between Skills, Weapons
+  and Equipment, with links in both directions. Skill pages display Related
+  rules and Compare side by side where space permits.
 - **Scenarios:**
   - Added all 23 ITS Season 16, Part II: Uncharted Horizons (V0.2) missions,
     including five Direct Action missions, with six Army Points choices,
@@ -30,6 +33,10 @@ are not retroactively relabeled.
 
 ### Added
 
+- **Data processing + Web backend + Web frontend:** Projected current accepted
+  catalog comparisons into the Rules database, requiring explicit applicability
+  and unambiguous endpoints for semantic comparisons. The catalog detail APIs
+  expose reciprocal descriptions and evidence without loading curated files.
 - **Data processing + Web backend + Web frontend:** Added the independently
   selectable ITS 16 Part II V0.2 publication with 18 standard missions and
   five Direct Action missions. Its 69 battlefield configurations cover six
