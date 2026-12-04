@@ -1131,3 +1131,178 @@ def test_all_core_scenarios_now_have_validated_mission_reference_facts() -> None
             350,
             400,
         ]
+
+
+@pytest.fixture
+def fixed_scenario_record() -> dict[str, Any]:
+    sides = [{"id": role, "name": role.title()} for role in ("survivors", "slasher")]
+    return {
+        "id": "scenario:fixed-test",
+        "name": "Fixed test",
+        "kind": "scenario",
+        "facts": {
+            "definitionVersion": 1,
+            "configurations": [{
+                "id": "fixed-table",
+                "selection": "fixed",
+                "geometry": {
+                    "format": "InfinityDB scenario geometry",
+                    "formatVersion": 1,
+                    "title": "Fixed test",
+                    "table": {"width": 48, "height": 48, "unit": "in"},
+                    "elements": [],
+                },
+            }],
+            "mission": {
+                "sides": sides,
+                "fixedSetup": {
+                    "configurationId": "fixed-table",
+                    "deployments": [
+                        {"sideId": "survivors", "description": "Deploy in extraction.",
+                         "combinedSwcCap": 2},
+                        {"sideId": "slasher", "description": "Deploy at the table center."},
+                    ],
+                },
+                "victoryConditions": [
+                    {"id": side["id"], "sideId": side["id"], "checkAt": "end-of-round",
+                     "round": 10, "condition": {"kind": "reviewed-prose", "text": "Win."}}
+                    for side in sides
+                ],
+                "rules": [{
+                    "id": "open-box", "name": "Open Box", "paragraphs": [],
+                    "skillTypeIds": ["automatic"], "sourceLabels": ["Attack", "Scenario"],
+                    "skillFacts": {"requirements": ["Contact."], "effects": ["Open the box."]},
+                }],
+                "endConditions": [{
+                    "id": "round-limit", "checkAt": "end-of-round", "finishAt": "end-of-round",
+                    "condition": {"kind": "round-limit", "rounds": 10},
+                }],
+                "sourceIssues": [{
+                    "id": "placement", "status": "needs-verification",
+                    "description": "The languages disagree on placement.",
+                }],
+            },
+        },
+    }
+
+
+def test_fixed_scenario_has_no_army_points_or_objective_points(
+    fixed_scenario_record: dict[str, Any],
+) -> None:
+    definition = parse_scenario_definition_record(fixed_scenario_record)
+    config, = definition.configurations
+    assert config.fixed
+    assert config.army_points == ()
+    assert select_scenario_geometry(definition).table.width == 48
+    with pytest.raises(ScenarioDefinitionError, match="does not accept Army Points"):
+        select_scenario_geometry(definition, 300)
+    mission = definition.mission
+    assert mission is not None
+    assert mission.game_sizes == mission.objectives == ()
+    assert mission.fixed_setup is not None
+    assert mission.fixed_setup.configuration_id == "fixed-table"
+    assert [d.combined_swc_cap for d in mission.fixed_setup.deployments] == [2, None]
+    assert [v.side_id for v in mission.victory_conditions] == ["survivors", "slasher"]
+    assert [v.round for v in mission.victory_conditions] == [10, 10]
+    assert mission.victory_conditions[0].condition == ProseCondition("Win.")
+    assert mission.rules[0].skill_type_ids == ("automatic",)
+    assert mission.source_issues[0].army_points == ()
+    assert mission.source_issues[0].status == "needs-verification"
+    assert mission.end_conditions[0].rounds == 10
+
+
+@pytest.mark.parametrize(
+    ("path", "value", "message"),
+    [
+        (("configurations", 0, "selection"), "unknown", "selection"),
+        (("configurations", 0, "armyPoints"), [], "stand alone without Army Points"),
+        (("mission", "gameSizes"), [], "unsupported fields"),
+        (("mission", "objectives"), [], "unsupported fields"),
+        (("mission", "fixedSetup", "configurationId"), "other", "fixed configuration"),
+        (("mission", "fixedSetup", "deployments", 0, "sideId"), "other", "unknown side"),
+        (("mission", "fixedSetup", "deployments", 0, "combinedSwcCap"), -1, "non-negative"),
+        (("mission", "fixedSetup", "deployments", 0, "combinedSwcCap"), True, "non-negative"),
+        (("mission", "fixedSetup", "deployments", 1, "sideId"), "survivors", "duplicates"),
+        (("mission", "victoryConditions"), [], "non-empty"),
+        (("mission", "victoryConditions", 0, "sideId"), "other", "unknown side"),
+        (("mission", "victoryConditions", 0, "sideId"), "slasher", "cover every side"),
+        (("mission", "victoryConditions", 0, "checkAt"), "immediate", "end-of-round"),
+        (("mission", "victoryConditions", 0, "round"), 0, "integer"),
+        (("mission", "victoryConditions", 0, "objectivePoints"), 1, "unsupported fields"),
+        (("mission", "sourceIssues", 0, "armyPoints"), [300], "unsupported fields"),
+    ],
+)
+def test_fixed_scenario_rejects_invalid_contract(
+    fixed_scenario_record: dict[str, Any], path: tuple[str | int, ...],
+    value: Any, message: str,
+) -> None:
+    target = fixed_scenario_record["facts"]
+    for part in path[:-1]:
+        target = target[part]
+    target[path[-1]] = value
+    with pytest.raises(ScenarioDefinitionError, match=message):
+        parse_scenario_definition_record(fixed_scenario_record)
+
+
+def test_fixed_scenario_rejects_multiple_configurations(
+    fixed_scenario_record: dict[str, Any],
+) -> None:
+    configs = fixed_scenario_record["facts"]["configurations"]
+    configs.append(deepcopy(configs[0]))
+    with pytest.raises(ScenarioDefinitionError, match="stand alone"):
+        parse_scenario_definition_record(fixed_scenario_record)
+
+
+_SURVIVAL_HORROR = Path("data/curated/scenarios/survival-horror-2026.json")
+
+
+def test_survival_horror_curated_reference() -> None:
+    document = load_curated_document(_SURVIVAL_HORROR)
+    definition = scenario_definition_from_curated_document(document, "scenario:survival-horror")
+    mission = definition.mission
+    assert mission is not None
+    geometry = select_scenario_geometry(definition)
+    assert (geometry.table.width, geometry.table.height) == (48, 48)
+    assert [element.id for element in geometry.elements] == ["slasher-start"]
+    assert mission.game_sizes == mission.objectives == ()
+    assert mission.fixed_setup is not None
+    assert [d.combined_swc_cap for d in mission.fixed_setup.deployments] == [2, None]
+    assert [v.round for v in mission.victory_conditions] == [10, None, 10]
+    dog, morat, trip = mission.local_profiles
+    assert [p.attributes["health"] for p in (dog, morat, trip)] == [5, 3, 5]
+    assert dog.health_labels == {"en": "STR", "es": "VITA"}
+    assert morat.movement_inches == (6, 2)
+    assert trip.movement_cm == (10, 10)
+    assert len(trip.citations) == 4
+    assert len(mission.source_issues) == 12
+    assert next(n for n in morat.active_tree if n.id == "advance").spanish_reading
+    roll = next(n for n in trip.active_tree if n.id == "weapon-roll")
+    assert len(roll.edges) == 5
+    assert trip.reactive_tree[0].id == "hacker"
+    assert {rule.id: rule.skill_type_ids for rule in mission.rules}["open-spec-box"] == (
+        "automatic",
+    )
+
+
+@pytest.mark.parametrize(
+    ("field", "value", "message"),
+    [
+        ("sideId", "unknown", "unknown side"),
+        ("movementInches", [6], "two movement values"),
+        ("citations", [{"sourceId": "unrelated-pdf", "page": 1}], "outside its mission source"),
+    ],
+)
+def test_survival_horror_profile_validation(field: str, value: Any, message: str) -> None:
+    record = load_curated_document(_SURVIVAL_HORROR)["records"][0]
+    record["facts"]["mission"]["localProfiles"][0][field] = value
+    with pytest.raises(ScenarioDefinitionError, match=message):
+        parse_scenario_definition_record(record)
+
+
+@pytest.mark.parametrize("target", ["engaged", "missing"])
+def test_survival_horror_rejects_invalid_decision_edges(target: str) -> None:
+    record = load_curated_document(_SURVIVAL_HORROR)["records"][0]
+    tree = record["facts"]["mission"]["localProfiles"][0]["activeTree"]
+    tree[0]["edges"][0]["target"] = target
+    with pytest.raises(ScenarioDefinitionError, match="unknown or backward target"):
+        parse_scenario_definition_record(record)

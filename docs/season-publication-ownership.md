@@ -2,9 +2,9 @@
 
 **Project domains:** Data processing, Web backend, Web frontend
 
-The selected runtime registers ITS 18 (2026.09.11) and ITS 17 (V0.2) as
-independent, currently authored season publications. Earlier revisions are not
-selectable. The phased P3 implementation and its exact-SHA acceptance
+The selected runtime registers ITS 16 Part II (V0.2), ITS 17 (V0.2),
+ITS 18 (2026.09.11) and Casual Scenarios (2026.10.29) as independent
+publications. Earlier revisions are not selectable. The phased P3 implementation and its exact-SHA acceptance
 results remain in Git history and
 [testing evidence](testing.md), not in this ownership contract.
 
@@ -22,10 +22,10 @@ see [the data model](data-model.md#accepted-authoring-direction-one-source-famil
 
 ## Existing source and runtime inventory
 
-The complete build loads reviewed curated Rules and ITS sources, but the
-Rules exporter accepts only N5-owned collections. ITS-authored Season 17 and 18
-facts project independently into `its_17.db` and `its_18.db`. Their current
-authority is:
+The complete build loads reviewed curated Rules, ITS and casual scenario
+sources, but the Rules exporter accepts only N5-owned collections.
+ITS Seasons 16–18 and Casual Scenarios project independently into their
+registered databases. Their current authority is:
 
 - `n5-core-v5.3.json` — `core-rules`, `n5-core-v5.3`, effective
   2026-08-10. Owns canonical N5 rules and four core scenario definitions:
@@ -56,9 +56,16 @@ authority is:
   and V0.1 review facts are preserved internally without user-facing revision
   selection.
 
-The selected `rules_n5.db` owns N5/FAQ/annex data. `its_18.db` and
-`its_17.db` each own their season's missions, scoring, geometry and citations;
-no ITS content is embedded in Rules or another ITS database. Shared scenario
+- `data/curated/its/n5-its-season-16.json` — `its`, 23 reviewed
+  Part II V0.2 missions. The current runtime pairs them with N5.3 for
+  presentation; it does not establish historical N5.1 rules equivalence.
+- `data/curated/scenarios/survival-horror-2026.json` — `casual-scenarios`,
+  the Halloween 2026 mission, with no ITS policies.
+
+The selected `rules_n5.db` owns N5/FAQ/annex data. Each ITS database
+owns its season's missions, scoring, geometry and citations.
+`casual_scenarios.db` owns the casual scenario reference. Neither ITS nor
+casual mission content is embedded in Rules or another publication. Shared scenario
 slugs are disambiguated by explicit season selection; same-named season-wide
 Skills and States retain distinct versioned routes when their facts differ.
 

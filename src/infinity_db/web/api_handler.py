@@ -198,7 +198,24 @@ def _enrich_scenario_api_item(
             for side in sides:
                 if isinstance(side, dict):
                     enrich_component(side)
-    for key in ("objectives", "special_rules", "end_conditions", "source_issues"):
+    if isinstance(setup, dict):
+        for deployment in setup.get("fixed_setup", {}).get("deployments", []):
+            enrich_component(deployment)
+    for profile in result.get("local_profiles", []):
+        for field in ("skills", "weapons", "characteristics", "notes"):
+            profile[f"{field}_tokens"] = [
+                _scenario_text_tokens(database, rules_database, text, scenario_id=scenario_id)
+                for text in profile[field]
+            ]
+        for field in ("activeTree", "reactiveTree"):
+            for node in profile[field]:
+                for key in ("text", "spanishReading"):
+                    if key in node:
+                        node[f"{key}_tokens"] = _scenario_text_tokens(
+                            database, rules_database, node[key], scenario_id=scenario_id,
+                        )
+    for key in ("objectives", "special_rules", "end_conditions", "source_issues",
+                "victory_conditions"):
         components = result.get(key)
         if isinstance(components, list):
             for component in components:
@@ -222,19 +239,20 @@ def _scenario_selection(params: dict[str, list[str]]) -> tuple[str | None, str |
 
 def _scenario_army_points(
     query_string: str,
-) -> tuple[int, str | None, str | None]:
+) -> tuple[int | None, str | None, str | None]:
     params = _validated_query_params(
         query_string, {"army_points", "collection", "revision", "cache_bust"}
     )
     army_points = _integer(params, "army_points", None, 1, 10000)
-    if army_points is None:
+    collection, revision = _scenario_selection(params)
+    if army_points is None and collection != "casual-scenarios":
         raise ValueError("Provide army_points exactly once")
-    return army_points, *_scenario_selection(params)
+    return army_points, collection, revision
 
 
 def _scenario_map_options(
     query_string: str,
-) -> tuple[int, Literal["in", "cm"], Literal["light", "dark"], str, str | None, str | None]:
+) -> tuple[int | None, Literal["in", "cm"], Literal["light", "dark"], str, str | None, str | None]:
     params = _validated_query_params(
         query_string,
         {
@@ -243,7 +261,8 @@ def _scenario_map_options(
         },
     )
     army_points = _integer(params, "army_points", None, 1, 10000)
-    if army_points is None:
+    collection, revision = _scenario_selection(params)
+    if army_points is None and collection != "casual-scenarios":
         raise ValueError("Provide army_points exactly once")
     distance_unit = params.get("distance_unit", ["in"])[0]
     if distance_unit == "in":
@@ -262,7 +281,7 @@ def _scenario_map_options(
     palette = params.get("palette", [DEFAULT_PALETTE])[0]
     if palette not in PALETTE_IDS:
         raise ValueError("unknown theme palette")
-    return army_points, unit, theme, palette, *_scenario_selection(params)
+    return army_points, unit, theme, palette, collection, revision
 
 
 def _scenario_summary(
@@ -1545,7 +1564,16 @@ class ApiHandler:
                         status=HTTPStatus.NOT_FOUND,
                         cache_control=cache_control,
                     )
-                if army_points not in summary["supported_army_points"]:
+                if not summary["supported_army_points"] and army_points is not None:
+                    return WebResponse.json(
+                        {"error": "Fixed scenario does not accept Army Points"},
+                        status=HTTPStatus.BAD_REQUEST,
+                        cache_control=cache_control,
+                    )
+                if (
+                    summary["supported_army_points"]
+                    and army_points not in summary["supported_army_points"]
+                ):
                     supported = ", ".join(
                         str(value) for value in summary["supported_army_points"]
                     )
@@ -1606,7 +1634,13 @@ class ApiHandler:
                 if summary is None:
                     status = HTTPStatus.NOT_FOUND
                     payload = {"error": "Scenario not found"}
-                elif army_points not in summary["supported_army_points"]:
+                elif not summary["supported_army_points"] and army_points is not None:
+                    status = HTTPStatus.BAD_REQUEST
+                    payload = {"error": "Fixed scenario does not accept Army Points"}
+                elif (
+                    summary["supported_army_points"]
+                    and army_points not in summary["supported_army_points"]
+                ):
                     status = HTTPStatus.BAD_REQUEST
                     supported = ", ".join(
                         str(value) for value in summary["supported_army_points"]

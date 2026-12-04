@@ -447,6 +447,27 @@ def _validate_season_extra(
         raise ValueError("ITS tournament Extra requires season-local reviewed provenance")
 
 
+CASUAL_SCENARIO_DOMAIN = "casual-scenarios"
+
+
+def _publication_domain(set_id: str, source_id: str) -> str:
+    """Identify independent scenario ownership without conflating casual games with ITS."""
+    if set_id == CASUAL_SCENARIO_DOMAIN and source_id.startswith("casual-scenarios-"):
+        return CASUAL_SCENARIO_DOMAIN
+    if set_id.startswith("its-") and set_id[4:] and source_id.startswith(
+        f"its-season-{set_id[4:]}-"
+    ):
+        return "its"
+    raise ValueError("Scenario builder requires matching season and source collection identities")
+
+
+def _publication_format(domain: str) -> str:
+    return (
+        "InfinityDB casual scenario database" if domain == CASUAL_SCENARIO_DOMAIN
+        else "InfinityDB ITS season database"
+    )
+
+
 def _validate_its_document(document: dict[str, Any], core_revision: str) -> None:
     from .domain_slugs import require_domain_slug
 
@@ -455,11 +476,9 @@ def _validate_its_document(document: dict[str, Any], core_revision: str) -> None
     if not isinstance(season, dict):
         raise ValueError("ITS builder requires a season scenario set")
     season_id = require_domain_slug(season.get("id"), context="ITS season")
+    domain = _publication_domain(season_id, collection["id"])
     if (
-        not season_id.startswith("its-")
-        or not season_id[4:]
-        or collection["domain"] != "its"
-        or not collection["id"].startswith(f"its-season-{season_id[4:]}-")
+        collection["domain"] != domain
         or not isinstance(season.get("revision"), str)
         or not season["revision"]
     ):
@@ -483,6 +502,8 @@ def _validate_its_document(document: dict[str, Any], core_revision: str) -> None
     policies = document.get("seasonPolicies", [])
     if not isinstance(policies, list):
         raise ValueError("ITS season policies must be an array")
+    if domain == CASUAL_SCENARIO_DOMAIN and policies:
+        raise ValueError("Casual scenarios cannot publish ITS tournament policies")
     seen_policy_ids: set[str] = set()
     for policy in policies:
         _validate_season_policy(
@@ -496,6 +517,8 @@ def _validate_its_document(document: dict[str, Any], core_revision: str) -> None
         scope = record["scope"]
         if scope.get("game") != "N5" or season_id not in scope.get("seasons", []):
             raise ValueError(f"ITS publication contains out-of-season record {record['id']!r}")
+        if domain == CASUAL_SCENARIO_DOMAIN and record["kind"] != "scenario":
+            raise ValueError("Casual publication records must be scenarios")
         if record["kind"] == "skill":
             _validate_season_skill(record, season_id=season_id, revision=season["revision"])
         elif record["kind"] == "state":
@@ -628,7 +651,7 @@ def _populate(
                 connection.execute(
                     "INSERT INTO scenario_configurations VALUES (?, ?, ?, ?, ?)",
                     (collection_id, record["id"], configuration["id"],
-                     _canonical(configuration["armyPoints"]).decode("utf-8"),
+                     _canonical(configuration.get("armyPoints", [])).decode("utf-8"),
                      _canonical(configuration["geometry"]).decode("utf-8")),
                 )
             if len(parsed.configurations) != len(record["facts"]["configurations"]):
@@ -657,7 +680,7 @@ def _populate(
                 ),
             )
     for key, value in {
-        "format": "InfinityDB ITS season database",
+        "format": _publication_format(collection["domain"]),
         "formatVersion": ITS_SCHEMA_VERSION,
         "inputIdentity": identity,
         "buildId": _digest(identity),
@@ -696,7 +719,6 @@ def inspect_its_database(
                 "format", "formatVersion", "inputIdentity", "buildId",
                 "scenarioCount", "policyCount",
             }
-            or metadata["format"] != "InfinityDB ITS season database"
             or metadata["formatVersion"] != ITS_SCHEMA_VERSION
             or not isinstance(metadata["inputIdentity"], dict)
             or metadata["buildId"] != _digest(metadata["inputIdentity"])
@@ -705,17 +727,22 @@ def inspect_its_database(
         identity = metadata["inputIdentity"]
         if (
             not isinstance(identity.get("seasonId"), str)
-            or not identity["seasonId"].startswith("its-")
-            or not identity["seasonId"][4:]
             or not isinstance(identity.get("sourceCollectionId"), str)
-            or not identity["sourceCollectionId"].startswith(
-                f"its-season-{identity['seasonId'][4:]}-"
-            )
             or identity.get("schemaVersion") != ITS_SCHEMA_VERSION
             or not isinstance(identity.get("builderRevision"), str)
             or len(identity["builderRevision"]) != 64
         ):
             raise ValueError("ITS season or builder identity is invalid")
+        domain = _publication_domain(identity["seasonId"], identity["sourceCollectionId"])
+        collection_rows = connection.execute("SELECT id, domain FROM collections").fetchall()
+        if (
+            metadata["format"] != _publication_format(domain)
+            or [(row["id"], row["domain"]) for row in collection_rows]
+            != [(identity["sourceCollectionId"], domain)]
+        ):
+            raise ValueError("Scenario publication ownership differs from its stored identity")
+        if domain == CASUAL_SCENARIO_DOMAIN and metadata["policyCount"] != 0:
+            raise ValueError("Casual scenarios cannot publish ITS tournament policies")
         if require_current_builder and identity["builderRevision"] != _builder_revision():
             raise ValueError("ITS database requires rebuilding after builder change")
         if core_revision is not None and identity.get("requiredCoreRulesRevision") != core_revision:
@@ -754,6 +781,8 @@ def inspect_its_database(
         skill_rows = [row for row in record_rows if row["kind"] == "skill"]
         state_rows = [row for row in record_rows if row["kind"] == "state"]
         extra_rows = [row for row in record_rows if row["kind"] == "rule"]
+        if domain == CASUAL_SCENARIO_DOMAIN and len(scenario_rows) != len(record_rows):
+            raise ValueError("Casual publication records must be scenarios")
         if (
             len(scenario_rows) != metadata["scenarioCount"]
             or len(scenario_rows) + len(skill_rows) + len(state_rows) + len(extra_rows)
@@ -841,7 +870,7 @@ def inspect_its_database(
             }
             for configuration in record["facts"]["configurations"]:
                 if indexed.get(configuration["id"]) != (
-                    configuration["armyPoints"], configuration["geometry"]
+                    configuration.get("armyPoints", []), configuration["geometry"]
                 ):
                     raise ValueError("ITS scenario geometry or Army Points mismatch")
             citations = connection.execute(

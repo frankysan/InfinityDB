@@ -116,6 +116,11 @@ function refreshScenarioDistances() {
     const size = JSON.parse(li.dataset.resilienceSize);
     li.textContent = `${size.armyPoints} Army Points / ${size.swc} SWC: ${scenarioDistance(size.tableWidthIn)} × ${scenarioDistance(size.tableHeightIn)}; Deployment Zone depth ${scenarioDistance(size.deploymentDepthIn)}.`;
   }
+  for (const value of elements.content.querySelectorAll("[data-profile-movement]")) {
+    const movement = JSON.parse(value.dataset.profileMovement);
+    const unit = distanceUnit();
+    value.textContent = `${movement[unit === "cm" ? "cm" : "in"].join("-")}${unit === "cm" ? " cm" : "″"}`;
+  }
   const image = elements.content.querySelector("img.scenario-map");
   if (!image) return;
   const url = new URL(image.src);
@@ -130,6 +135,7 @@ function refreshScenarioDistances() {
 function setupCard(item) {
   const card = document.createElement("section");
   card.className = "surface surface--subtle scenario-setup-card";
+  if (item.setup?.fixed_setup) card.classList.add("scenario-setup-card--fixed");
   const heading = document.createElement("h3");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Forces and table";
@@ -157,11 +163,28 @@ function setupCard(item) {
     note.append(link);
     card.append(note);
   }
-  facts.append(
-    fact("Army Points", String(item.selected_army_points)),
-    swcFact,
-    tableFact,
-  );
+  if (item.setup?.fixed_setup) {
+    facts.append(tableFact);
+    for (const deployment of item.setup.fixed_setup.deployments) {
+      const side = item.setup.sides.find((entry) => entry.id === deployment.sideId);
+      if (deployment.combinedSwcCap != null) {
+        facts.append(fact(`${side.name} · combined SWC`, String(deployment.combinedSwcCap)));
+      }
+      const note = document.createElement("p");
+      note.className = "scenario-setup-note";
+      const label = document.createElement("strong");
+      label.textContent = `${side.name}: `;
+      note.append(label);
+      appendMaintainedText(note, deployment.description_tokens, deployment.description);
+      card.append(note);
+    }
+  } else {
+    facts.append(
+      fact("Army Points", String(item.selected_army_points)),
+      swcFact,
+      tableFact,
+    );
+  }
   if (gameSize.minimumVictoryPoints != null) {
     facts.append(fact("Minimum Victory Points", String(gameSize.minimumVictoryPoints)));
   }
@@ -241,17 +264,26 @@ function mapCard(item) {
   heading.textContent = "Deployment and scenario map";
   const image = document.createElement("img");
   image.className = "scenario-map";
-  image.alt = `${item.name} deployment and scenario map for ${item.selected_army_points} Army Points`;
+  image.alt = item.selected_army_points == null
+    ? `${item.name} deployment and scenario map`
+    : `${item.name} deployment and scenario map for ${item.selected_army_points} Army Points`;
   const params = new URLSearchParams({
-    army_points: String(item.selected_army_points), distance_unit: distanceUnit(),
+    distance_unit: distanceUnit(),
     theme: document.documentElement.dataset.theme === "dark" ? "dark" : "light",
   });
+  if (item.selected_army_points != null) params.set("army_points", String(item.selected_army_points));
   const palette = document.documentElement.dataset.themePalette;
   if (palette && palette !== "infinitydb") params.set("palette", palette);
   if (selectedPublication.collection) params.set("collection", selectedPublication.collection);
   if (selectedPublication.revision) params.set("revision", selectedPublication.revision);
   image.src = `/api/scenarios/${encodeURIComponent(item.slug)}/map.svg?${params}`;
   figure.append(heading, image);
+  if (item.setup?.fixed_setup) {
+    const note = document.createElement("p");
+    note.className = "scenario-map-placement-note";
+    note.textContent = "Only the Slasher's starting position is fixed. Place the Extraction Zone, antennas and Spec-Boxes according to the scenario rules and source notes.";
+    figure.append(note);
+  }
   // The current ITS influence circles represent fixed Circular Template areas.
   // Player-placed templates have no map footprint and state their size in the rules.
   const template = item.placement?.circular_template;
@@ -419,6 +451,7 @@ function objectiveCard(objective) {
 function objectivesSection(item) {
   const objectives = item.objectives || [];
   const selection = item.objective_selection;
+  if (!objectives.length && !selection) return null;
   if (!selection) {
     const grid = document.createElement("div");
     grid.className = "scenario-objective-grid";
@@ -851,6 +884,161 @@ function seasonRulesSection(item, controller) {
   return disclosure;
 }
 
+function victorySection(item) {
+  if (!item.victory_conditions?.length) return null;
+  const sides = new Map((item.setup.sides || []).map((side) => [side.id, side.name]));
+  const timing = {
+    immediate: "Immediately",
+    "end-of-player-turn": "End of Player Turn",
+    "end-of-round": "End of Game Round",
+    "end-of-game": "End of game",
+  };
+  const group = document.createElement("div");
+  group.className = "rules-card-stack";
+  for (const [id, name] of sides) {
+    const card = document.createElement("article");
+    card.className = "surface surface--subtle surface--clipped";
+    const heading = document.createElement("h3");
+    heading.className = "surface-titlebar surface-titlebar--subtle";
+    heading.textContent = name;
+    const body = document.createElement("div");
+    body.className = "surface-body rules-card-stack";
+    for (const entry of item.victory_conditions.filter((condition) => condition.sideId === id)) {
+      const row = document.createElement("p");
+      row.className = "detail-copy";
+      const label = document.createElement("strong");
+      label.textContent = (timing[entry.checkAt] || entry.checkAt)
+        + (entry.round != null ? ` ${entry.round}` : "");
+      row.append(label, " — ", conditionNode(entry.condition));
+      body.append(row);
+    }
+    card.append(heading, body);
+    group.append(card);
+  }
+  return section("Victory conditions", group);
+}
+
+function decisionTree(title, nodes) {
+  const panel = document.createElement("details");
+  panel.className = "surface surface--subtle surface--clipped scenario-decision-tree";
+  const heading = document.createElement("summary");
+  heading.className = "surface-titlebar surface-titlebar--subtle";
+  heading.textContent = title;
+  const body = document.createElement("div");
+  body.className = "surface-body";
+  const byNodeId = new Map(nodes.map((node) => [node.id, node]));
+  function branch(id) {
+    const node = byNodeId.get(id);
+    const wrapper = document.createElement("div");
+    wrapper.className = "scenario-decision-branch";
+    wrapper.dataset.nodeId = id;
+    const box = document.createElement("div");
+    box.className = `scenario-decision-node scenario-decision-node--${node.kind}`;
+    const copy = document.createElement("p");
+    copy.className = "detail-copy";
+    appendMaintainedText(copy, node.text_tokens, node.text);
+    box.append(copy);
+    if (node.spanishReading) {
+      const note = document.createElement("p");
+      note.className = "scenario-decision-variant";
+      const label = document.createElement("strong");
+      label.textContent = "Spanish source: ";
+      note.append(label);
+      appendMaintainedText(note, node.spanishReading_tokens, node.spanishReading);
+      box.append(note);
+    }
+    wrapper.append(box);
+    if (node.edges.length) {
+      const edges = document.createElement("ul");
+      edges.className = "scenario-decision-edges";
+      for (const edge of node.edges) {
+        const li = document.createElement("li");
+        const label = document.createElement("span");
+        label.className = "scenario-decision-edge-label";
+        label.textContent = edge.label;
+        li.append(label, branch(edge.target));
+        edges.append(li);
+      }
+      wrapper.append(edges);
+    }
+    return wrapper;
+  }
+  body.append(branch(nodes[0].id));
+  panel.append(heading, body);
+  return panel;
+}
+
+function localProfilesSection(item) {
+  if (!item.local_profiles?.length) return null;
+  const group = document.createElement("div");
+  group.className = "rules-card-stack";
+  for (const profile of item.local_profiles) {
+    const card = document.createElement("article");
+    card.className = "surface surface--subtle surface--clipped scenario-local-profile";
+    card.id = `scenario-profile-${profile.id}`;
+    const heading = document.createElement("h3");
+    heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
+    heading.textContent = profile.name;
+    const body = document.createElement("div");
+    body.className = "surface-body rules-card-stack";
+    const stats = document.createElement("dl");
+    stats.className = "scenario-profile-stats";
+    const movement = fact("MOV", "");
+    const movementValue = movement.querySelector("dd");
+    movementValue.dataset.profileMovement = JSON.stringify({
+      in: profile.movementInches, cm: profile.movementCm,
+    });
+    stats.append(movement);
+    for (const key of ["CC", "BS", "PH", "WIP", "ARM", "BTS", "health", "AVA", "S"]) {
+      const label = key !== "health" ? key : profile.healthLabels.en === profile.healthLabels.es
+        ? profile.healthLabels.en : `${profile.healthLabels.en} / ${profile.healthLabels.es}`;
+      stats.append(fact(label, String(profile.attributes[key])));
+    }
+    body.append(stats);
+    for (const [field, title] of [
+      ["characteristics", "Characteristics"], ["skills", "Skills"],
+      ["weapons", "Weapons and equipment"], ["notes", "Source notes"],
+    ]) {
+      if (!profile[field].length) continue;
+      const block = document.createElement("div");
+      block.className = "detail-fact-group";
+      const label = document.createElement("h4");
+      label.className = "detail-fact-heading";
+      label.textContent = title;
+      const list = document.createElement("ul");
+      list.className = "detail-list";
+      for (const [index, value] of profile[field].entries()) {
+        const li = document.createElement("li");
+        appendMaintainedText(li, profile[`${field}_tokens`]?.[index], value);
+        list.append(li);
+      }
+      block.append(label, list);
+      body.append(block);
+    }
+    const trees = document.createElement("div");
+    trees.className = "scenario-decision-trees";
+    trees.append(
+      decisionTree("Active Turn decision tree", profile.activeTree),
+      decisionTree("ARO decision tree", profile.reactiveTree),
+    );
+    body.append(trees);
+    const sources = document.createElement("p");
+    sources.className = "detail-source";
+    for (const pin of profile.citations) {
+      const citation = item.citations.find((entry) => (
+        entry.source_id === pin.sourceId && entry.page === pin.page
+      ));
+      if (!citation) continue;
+      if (sources.childNodes.length) sources.append(" · ");
+      sources.append(rulesCitationNode(citation));
+    }
+    body.append(sources);
+    card.append(heading, body);
+    group.append(card);
+  }
+  return section("Slasher profiles", group);
+}
+
 function render(item, faqItems, controller) {
   updateDocumentIdentity(item);
   const placement = document.createElement("div");
@@ -860,7 +1048,9 @@ function render(item, faqItems, controller) {
     section("Setup", placement),
     tacticalSupportSection(item),
     objectivesSection(item),
+    victorySection(item),
     rulesSection(item),
+    localProfilesSection(item),
     seasonRulesSection(item, controller),
     faqRulingsSection(faqItems),
     endSection(item),
@@ -877,12 +1067,16 @@ async function loadDetail(points) {
   detailController?.abort();
   const controller = new AbortController();
   detailController = controller;
-  elements.status.textContent = `Loading ${points} Army Point setup.`;
+  elements.status.textContent = points == null
+    ? "Loading fixed scenario setup."
+    : `Loading ${points} Army Point setup.`;
   show(elements.status);
   try {
     const [item, faq] = await Promise.all([
       getScenario(slug, points, controller.signal, selectedPublication),
-      fetchReviewedFaqRulings(`scenario:${slug}`, {
+      selectedPublication.collection === "casual-scenarios"
+        ? Promise.resolve({ items: [] })
+        : fetchReviewedFaqRulings(`scenario:${slug}`, {
         scenarioId: `scenario:${slug}`,
         seasonId: selectedPublication.collection === "n5-core" ? "" : selectedPublication.collection,
         seasonRevision: selectedPublication.collection === "n5-core" ? "" : selectedPublication.revision,
@@ -939,8 +1133,19 @@ async function initialize() {
       selectedPublication.revision = summary.publication?.revision || "";
     }
     updateDocumentIdentity(summary);
-    populatePoints(summary);
     const { points: requested, source } = selectedArmyPointsFromUrl();
+    if (!summary.supported_army_points.length) {
+      elements.config.hidden = true;
+      if (requested != null) {
+        elements.errorMessage.textContent = "This fixed scenario does not use Army Points.";
+        show(elements.error);
+        return;
+      }
+      if (source !== "token") setSelectedArmyPoints(null);
+      await loadDetail(null);
+      return;
+    }
+    populatePoints(summary);
     if (requested != null && summary.supported_army_points.includes(requested)) {
       elements.points.value = String(requested);
       if (source !== "token") setSelectedArmyPoints(requested);

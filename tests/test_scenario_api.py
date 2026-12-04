@@ -244,6 +244,14 @@ def test_scenario_list_api_exposes_current_publications_without_selecting_game_s
     assert payload["collections"] == [
         {"id": "n5-core", "revision": "5.3", "title": "N5 Core Scenarios", "scenario_count": 4},
         {
+            "id": "casual-scenarios", "revision": "2026.10.29",
+            "title": "Casual Scenarios", "scenario_count": 1,
+        },
+        {
+            "id": "its-16", "revision": "0.2",
+            "title": "ITS Season 16, Part II: Uncharted Horizons", "scenario_count": 23,
+        },
+        {
             "id": "its-17", "revision": "0.2",
             "title": "ITS Season 17: Seekers", "scenario_count": 16,
         },
@@ -788,7 +796,7 @@ def test_browser_api_module_owns_scenario_endpoint_shapes(
     )
     assert b'getJson(`/api/scenarios${query ? `?${query}` : ""}`, signal)' in script
     assert b"export function getScenario(scenarioId, armyPoints, signal, " in script
-    assert b'new URLSearchParams({ army_points: String(armyPoints) })' in script
+    assert b'if (armyPoints != null) params.set("army_points", String(armyPoints));' in script
     assert b'if (collection) params.set("collection", collection);' in script
     assert b'if (revision) params.set("revision", revision);' in script
     assert (
@@ -1198,7 +1206,8 @@ def test_scenario_api_accepts_explicit_collection_revision_without_implicit_its_
     assert len(season_payload["items"]) == 20
     assert any(item["slug"] == "battleground" for item in season_payload["items"])
     assert {(row["id"], row["revision"]) for row in season_payload["collections"]} == {
-        ("n5-core", "5.3"), ("its-17", "0.2"), ("its-18", "2026.09.11"),
+        ("n5-core", "5.3"), ("its-16", "0.2"), ("its-17", "0.2"), ("its-18", "2026.09.11"),
+        ("casual-scenarios", "2026.10.29"),
     }
     for query in (
         "collection=its-17&revision=2025.09.01",
@@ -1451,3 +1460,72 @@ def test_scenario_faq_requires_explicit_matching_context_and_client_supplies_it(
     assert b"fetchReviewedFaqRulings(`scenario:${slug}`" in javascript
     assert b"scenarioId: `scenario:${slug}`" in javascript
     assert b"seasonRevision: selectedPublication.collection" in javascript
+
+
+@pytest.fixture(scope="module")
+def casual_scenario_app(tmp_path_factory: pytest.TempPathFactory) -> Application:
+    from infinity_db.its_season_database import build_its_database
+
+    root = Path(__file__).parents[1]
+    output = tmp_path_factory.mktemp("casual-publication") / "casual.db"
+    build_its_database(root / "data/curated/scenarios/survival-horror-2026.json", output)
+    return Application(
+        root / "data/generated/army.db", root / "data/generated/rules_n5.db",
+        season_databases={"casual-scenarios": output},
+    )
+
+
+def test_casual_scenario_api_uses_explicit_owner_and_fixed_setup(
+    casual_scenario_app: Application,
+) -> None:
+    query = "collection=casual-scenarios"
+    status, _, body = request(casual_scenario_app, "/api/scenarios", query=query)
+    assert status == 200
+    payload = json.loads(body)
+    assert {"id": "casual-scenarios", "revision": "2026.10.29",
+            "title": "Casual Scenarios", "scenario_count": 1} in payload["collections"]
+    item, = payload["items"]
+    assert item["slug"] == "survival-horror"
+    assert item["supported_army_points"] == []
+    status, _, body = request(
+        casual_scenario_app, "/api/scenarios/survival-horror", query=query,
+    )
+    assert status == 200, body
+    item = json.loads(body)
+    assert item["selected_army_points"] is None
+    assert item["publication"]["collection_id"] == "casual-scenarios"
+    assert "game_size" not in item["setup"]
+    assert item["setup"]["fixed_setup"]["deployments"][0]["combinedSwcCap"] == 2
+    assert len(item["victory_conditions"]) == 3
+    assert item["victory_conditions"][0]["condition"]["text_tokens"]
+    assert len(item["local_profiles"]) == 3
+    assert item["local_profiles"][0]["activeTree"][0]["text_tokens"]
+    assert item["objectives"] == []
+    assert len(item["source_issues"]) == 12
+    box = next(rule for rule in item["special_rules"] if rule["id"] == "open-spec-box")
+    assert box["skill"]["skill_types"] == [{"id": "automatic", "name": "Automatic Skill"}]
+    assert "season_rules" not in item
+
+
+@pytest.mark.parametrize("suffix", ["", "/map.svg"])
+def test_casual_scenario_api_rejects_points_and_wrong_revision(
+    casual_scenario_app: Application, suffix: str,
+) -> None:
+    path = "/api/scenarios/survival-horror" + suffix
+    assert request(casual_scenario_app, path, query="army_points=300")[0] == 404
+    assert request(
+        casual_scenario_app, path, query="collection=casual-scenarios&army_points=300",
+    )[0] == 400
+    assert request(
+        casual_scenario_app, path, query="collection=casual-scenarios&revision=2026.10.30",
+    )[0] == 404
+
+
+def test_casual_scenario_map_renders_without_points(casual_scenario_app: Application) -> None:
+    status, headers, body = request(
+        casual_scenario_app, "/api/scenarios/survival-horror/map.svg",
+        query="collection=casual-scenarios&revision=2026.10.29",
+    )
+    assert status == 200, body
+    assert headers["content-type"].startswith("image/svg+xml")
+    assert b"Slasher start (table center)" in body

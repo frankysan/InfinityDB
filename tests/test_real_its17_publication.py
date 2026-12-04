@@ -33,13 +33,15 @@ def get_json(app, url: str) -> dict:
 
 def test_both_seasons_are_required_and_registered(published_app) -> None:
     report = validate_database_set(GENERATED, require_complete=True)
-    assert report["layout"] == "v24-four-file"
+    assert report["layout"] == "v24-six-file"
     assert set(report["sha256"]) == COMPLETE_RUNTIME_FILES == {
-        "army.db", "rules_n5.db", "its_17.db", "its_18.db",
+        "army.db", "rules_n5.db", "its_16.db", "its_17.db", "its_18.db", "casual_scenarios.db",
     }
     assert {key: value["revision"] for key, value in report["seasons"].items()} == {
+        "its-16": "0.2",
         "its-17": "0.2",
         "its-18": "2026.09.11",
+        "casual-scenarios": "2026.10.29",
     }
     assert report["seasons"]["its-17"]["sharedScenarioLibrary"]["id"] == "its17-scenarios"
 
@@ -103,8 +105,20 @@ def test_real_scenario_skill_identities_cover_all_scoped_actions(published_app) 
         item for item in get_json(app, "/api/skills")["items"]
         if item["category"] == "Scenario-specific Skills"
     ]
-    assert len(skills) == 26
-    routes = [slug for item in skills for slug in item.get("aliases", [item["slug"]])]
+    def collections(item):
+        contexts = [item["scenario"]] if "scenario" in item else item["scenarios"]
+        return {context["collection"] for context in contexts}
+
+    assert len(skills) == 48
+    assert sum(collections(item) == {"its-16"} for item in skills) == 20
+    casual = [item for item in skills if collections(item) == {"casual-scenarios"}]
+    assert {item["name"] for item in casual} == {"Open Spec-Box", "Repair Extraction Antenna"}
+    legacy = [
+        item for item in skills
+        if not collections(item) & {"its-16", "casual-scenarios"}
+    ]
+    assert len(legacy) == 26
+    routes = [slug for item in legacy for slug in item.get("aliases", [item["slug"]])]
     assert len(routes) == len(set(routes)) == 55
     assert sum(slug.startswith("its-17-") for slug in routes) == 22
     assert sum(slug.startswith("its-18-") for slug in routes) == 31

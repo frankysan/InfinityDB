@@ -67,14 +67,15 @@ registered ITS source compiles into its own database; see
 
 ## Current runtime schemas
 
-The tracked runtime uses four matched files:
+The tracked runtime uses six matched files:
 
 - `army.db`: Army schema **35**, compatibility **44**, with Unit history.
   The supported history-free development option produces schema 34,
   compatibility 43 (`--no-unit-history`).
 - `rules_n5.db`: Rules schema **24**, compatibility **26**.
-- `its_17.db` and `its_18.db`: ITS schema **2**, independently selected
-  current season publications.
+- `its_16.db`, `its_17.db` and `its_18.db`: ITS schema **2**, independently
+  selected current season publications.
+- `casual_scenarios.db`: independent casual scenario publication using schema **2**.
 
 `src/infinity_db/database_set.py` owns complete-set selection.
 Normal checkout/Docker serving requires every registered file, current

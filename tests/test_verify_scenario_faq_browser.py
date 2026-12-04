@@ -140,6 +140,53 @@ def test_known_source_disclosures_normal_browser(
         page.close()
 
 
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_survival_horror_runtime(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    app = release_scenario_app
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    errors: list[str] = []
+    failures: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("response", lambda response: failures.append(response.url)
+            if response.status >= 400 else None)
+    try:
+        page.goto(f"{ORIGIN}/scenarios?collection=casual-scenarios")
+        link = page.locator(
+            '#scenario-grid a[href="/scenarios/survival-horror?collection=casual-scenarios"]'
+        )
+        link.wait_for(state="visible", timeout=30000)
+        assert page.locator(".scenario-card").count() == 1
+        assert "Fixed battlefield" in page.locator(".scenario-card-sizes").inner_text()
+        link.click()
+        page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+        assert not page.locator("#scenario-army-points").is_visible()
+        assert "army_points" not in page.url
+        assert "combined SWC" in page.locator(".scenario-setup-card").inner_text()
+        assert "48″ × 48″" in page.locator(".scenario-table-size").inner_text()
+        assert "army_points" not in page.locator("img.scenario-map").get_attribute("src")
+        assert _rendered_scenario_image(page).get("viewBox") == "0 0 48 48"
+        assert page.get_by_role("heading", name="Victory conditions", exact=True).is_visible()
+        assert not page.get_by_role("heading", name="Objectives", exact=True).count()
+        assert page.locator(".scenario-local-profile").count() == 3
+        assert page.locator(".scenario-decision-tree").count() == 6
+        trip = page.locator("#scenario-profile-terrifying-triphammer")
+        trip.get_by_text("Active Turn decision tree", exact=True).click()
+        trip.get_by_text("ARO decision tree", exact=True).click()
+        assert trip.get_by_text("Spanish source:", exact=True).first.is_visible()
+        assert trip.get_by_text("17–20 · Heavy Flamethrower (+1B)", exact=True).is_visible()
+        assert trip.get_by_text("Trinity", exact=True).is_visible()
+        assert page.locator(".scenario-source-issue").count() == 12
+        assert page.locator("#scenario-content").inner_text().find("[[") == -1
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+        assert not failures, failures
+    finally:
+        page.close()
+
+
 def test_its16_annihilation_preview(tmp_path: Path, chrome: Any) -> None:
     """Exercise the unregistered pilot with the existing N5.3 preview core."""
     curated = ROOT / "data/curated/its"

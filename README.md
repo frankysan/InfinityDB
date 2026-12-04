@@ -213,7 +213,7 @@ Docker deployment** for internet serving. See
 [architecture](docs/architecture.md#runtime-targets) and
 [deployment](docs/deployment.md) for the separate contracts.
 
-A clean checkout includes the four tracked runtime databases and processed graphics.
+A clean checkout includes the tracked runtime databases and processed graphics.
 Without a local rebuild, the development server uses the complete SQLite set:
 
 ```powershell
@@ -228,14 +228,15 @@ infinity-db serve
 ```
 
 The offline build validates and replaces the complete tracked set in
-`data/generated/`: `army.db`, `rules_n5.db`, `its_17.db` and `its_18.db`. Stop a server
+`data/generated/`: `army.db`, `rules_n5.db`, `its_16.db`, `its_17.db`,
+`its_18.db` and `casual_scenarios.db`. Stop a server
 before rebuilding its selected directory and restart after success. A failed
 build before replacement preserves the previous set; rerun an interrupted replacement.
 
 `serve --db-dir PATH` selects another complete directory. Otherwise serving
 uses `INFINITY_DB_DB_DIR`, then `data/generated/` relative to the working
 directory. Missing or incompatible files fail startup. Production WSGI requires
-`INFINITY_DB_DB_DIR` explicitly. Both hosting targets use the same four
+`INFINITY_DB_DB_DIR` explicitly. Both hosting targets use the same six
 databases; Docker copies them directly into its immutable image.
 
 Open <http://127.0.0.1:8000> on the development machine. The development server
@@ -266,8 +267,9 @@ lists the source auditors that also support an explicit physical PDF layout.
 
 The normal `infinity-db build --compact` includes curated Rules, reviewed
 deployed objects, exact variants, Weapon citations and maintained reference facts
-in the complete SQLite set. ITS Seasons 17 and 18 are published separately in
-`its_17.db` and `its_18.db`. No JSON sidecar is required to serve the built set.
+in the complete SQLite set. ITS Seasons 16–18 and Casual Scenarios are
+published in their respective independent databases. No JSON sidecar is
+required to serve the built set.
 
 For independent Rules-export development, `infinity-db build-rules` writes a
 standalone v10 database under ignored `local/work/build/rules-standalone.db`.

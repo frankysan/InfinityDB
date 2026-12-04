@@ -941,6 +941,82 @@ html:not([data-developer-mode="true"])
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
+.scenario-profile-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  margin: 0;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.scenario-profile-stats .scenario-fact {
+  grid-template-columns: 1fr;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  border: 0;
+  text-align: center;
+}
+
+.scenario-profile-stats .scenario-fact dd {
+  text-align: center;
+  font-weight: 600;
+}
+
+.scenario-decision-trees {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-3);
+  align-items: start;
+}
+
+.scenario-decision-tree {
+  min-width: 0;
+}
+
+.scenario-decision-tree > summary {
+  cursor: pointer;
+}
+
+.scenario-decision-node {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}
+
+.scenario-decision-node--decision {
+  border-inline-start: 3px solid var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.scenario-decision-node > p {
+  margin: 0;
+}
+
+.scenario-decision-node > .scenario-decision-variant {
+  margin-top: var(--space-2);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: 400;
+}
+
+.scenario-decision-edges {
+  list-style: none;
+  margin: 0 0 0 var(--space-2);
+  padding: 0 0 0 var(--space-2);
+  border-inline-start: 1px solid var(--color-border-subtle);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.scenario-decision-edge-label {
+  display: block;
+  padding: var(--space-1) 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  overflow-wrap: anywhere;
+}
+
 .scenario-setup-grid {
   display: grid;
   grid-template-columns: minmax(240px, .72fr) minmax(360px, 1.28fr);
@@ -976,6 +1052,10 @@ html:not([data-developer-mode="true"])
 
 .scenario-setup-card .scenario-fact dd {
   white-space: nowrap;
+}
+
+.scenario-setup-card--fixed .scenario-fact {
+  grid-template-columns: minmax(0, 1fr) max-content;
 }
 
 .scenario-fact:first-child {

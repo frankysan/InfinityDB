@@ -30,7 +30,7 @@ _IMAGE_VERIFY = """
 from importlib.metadata import distribution
 from pathlib import Path
 from infinity_db.web import create_app_from_database_set
-from infinity_db.database_set import validate_database_set
+from infinity_db.database_set import COMPLETE_RUNTIME_FILES, validate_database_set
 package = distribution("infinity-db")
 expected = {"LICENSE", "THIRD_PARTY_NOTICES.md"}
 assert package.metadata.get("License-Expression") == "MIT"
@@ -42,7 +42,7 @@ for name in expected:
 print("Container installed license metadata and files: PASS")
 d = Path('/app/data')
 report = validate_database_set(d, require_complete=True)
-assert set(report['sha256']) == {'army.db', 'rules_n5.db', 'its_17.db', 'its_18.db'}
+assert set(report['sha256']) == COMPLETE_RUNTIME_FILES
 assert {p.name for p in d.iterdir()} == set(report['sha256'])
 app = create_app_from_database_set(d)
 assert len(app.deployed_objects['objects']) == 17

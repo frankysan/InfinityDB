@@ -2,8 +2,8 @@
 
 **Project domain:** Data processing
 
-Schema v2 participates in the complete four-file build and serving set:
-Army, Rules, ITS Season 18 and ITS Season 17. This page owns the ITS
+Schema v2 participates in the complete six-file build and serving set:
+Army, Rules, ITS Seasons 16–18 and Casual Scenarios. This page owns the ITS
 database format, selection and build contract; release acceptance belongs in
 [releasing](releasing.md).
 
@@ -459,22 +459,22 @@ Build the 23-mission pilot outside the serving set:
 python -m tools.data.build_its_season --source data/curated/its/n5-its-season-16.json --shared-library data/curated/its/shared/its-cross-season-components-v1.json --output local/work/its/its_16_pilot.db --core-revision 5.1
 ```
 
-For a local presentation preview only, build a separate copy against the
-current N5.3 core and use the explicit application factory. This does not
-assert historical compatibility or change the complete serving set:
+For routine local testing, the standard integrated build registers
+`data/generated/its_16.db` against the current N5.3 core alongside the
+other collections. This is a presentation pairing, not a claim of
+historical N5.1 rules equivalence. Separate databases remain useful only
+for explicit historical research and isolated tests.
 
 ```powershell
-python -m tools.data.build_its_season --source data/curated/its/n5-its-season-16.json --shared-library data/curated/its/shared/its-cross-season-components-v1.json --output local/work/its/its_16_preview.db --core-revision 5.3
-python -c "from pathlib import Path; from wsgiref.simple_server import make_server; from infinity_db.web.app import create_app; app = create_app(Path('data/generated/army.db'), Path('data/generated/rules_n5.db'), season_databases={'its-16': Path('local/work/its/its_16_preview.db'), 'its-17': Path('data/generated/its_17.db'), 'its-18': Path('data/generated/its_18.db')}); make_server('127.0.0.1', 8001, app).serve_forever()"
+infinity-db build --compact
+infinity-db serve
 ```
 
-Open <http://127.0.0.1:8001/scenarios?collection=its-16>. Global search
-is outside this preview's validation scope. The focused Chromium regression
-checks overview navigation, all six Army Points selections, rendered map
-dimensions and the 350-point source issues.
-
-Do not register ITS 16 in the runtime set before completing the 23-mission
-baseline and historical core compatibility review.
+Open <http://127.0.0.1:8000/scenarios?collection=its-16>. The focused
+Chromium regression checks overview navigation, all six Army Points
+selections, rendered map dimensions and the 350-point source issues.
+Historical compatibility and season-wide scope review remain release
+considerations.
 
 **Initial ITS 17/18 source comparison (2026-11-18; not an ITS 17 import):**
 The official [ITS 17 English PDF v1.0.2](https://downloads.corvusbelli.com/infinity/organized-play/its-rules-season-17-en-v1.0.2.pdf)
@@ -1718,8 +1718,8 @@ From the repository root, with the project virtual environment:
 The standalone developer tool still defaults to the ignored
 `local/work/its/its_18.db` and cannot overwrite the tracked runtime artifact.
 Use `infinity-db build --compact` to regenerate the complete
-`army.db` / `rules_n5.db` / `its_17.db` / `its_18.db` set. The builder validates
-all four outputs and their cross-publication references, then replaces the
+`army.db` / `rules_n5.db` / `its_16.db` / `its_17.db` / `its_18.db` /
+`casual_scenarios.db` set. The builder validates all six outputs and their cross-publication references, then replaces the
 selected files. A changed or invalid source before replacement preserves
 the previous outputs. Identical builds produce byte-identical SQLite data.
 
@@ -1744,11 +1744,11 @@ only for an exact season, revision and explicit play context. The validated
 manifest exposes publication identity and SHA, not physical paths.
 
 `ScenarioCatalog` uses the registry for ITS-owned publications, while
-N5 core missions continue to use Rules. The complete-set factory registers both
-`its-18` and `its-17` from their independent databases, validates the
-four-file set, and resolves each ITS season to its sole published revision.
-Both local `serve` and production WSGI/Docker use this same factory;
-the runtime cache fingerprint includes all four exact file hashes.
+N5 core missions continue to use Rules. The complete-set factory registers
+ITS Seasons 16–18 and Casual Scenarios from their independent databases,
+validates the six-file set, and resolves each collection to its sole
+published revision. Both local `serve` and production WSGI/Docker use this
+same factory; the runtime cache fingerprint includes all six exact file hashes.
 The HTTP API accepts season-only selection by default and may validate an
 explicit revision in an older link; unregistered revisions never fall back
 to core or silently show current facts. The internal explicit
@@ -1767,9 +1767,9 @@ by their registered season and revision, not by slug alone. An absent or
 mismatched owner, missing N5 target, stale revision, unregistered source
 or altered source/geometry fails closed.
 
-**The release bundle contains four files:**
-`army.db`, `rules_n5.db`, `its_18.db` and `its_17.db`. The selected set
-does not autodiscover additional files. ITS 17's 16 source-reviewed scenarios
+**The complete runtime bundle contains six files:**
+`army.db`, `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and
+`casual_scenarios.db`. The selected set does not autodiscover additional files. ITS 17's 16 source-reviewed scenarios
 are explicitly registered at V0.2 using the pinned shared authoring library;
 ITS 18 remains at its hotfix revision. The historical V0.0/V0.1 ITS 17
 revisions remain internal evidence and are not selectable.
@@ -1778,7 +1778,7 @@ revisions remain internal evidence and are not selectable.
 
 The Rules exporter excludes ITS-owned curated collections. Each ITS season
 owns its own Battleground scenario membership and source citations in
-`its_17.db` or `its_18.db`; the four-file runtime exposes each only under
+its corresponding independent database; the runtime exposes each only under
 its selected season. Earlier source-family revisions remain internal
 historical facts, not independently selectable publications. N5 core
 scenario facts, attribution and the shared renderer remain unchanged.
@@ -1806,7 +1806,7 @@ reused scenario ID, while rules-wide N5 FAQ applies to a valid selected
 season. Exact season/revision/mission selection fails closed when unregistered.
 No ITS-authored FAQ is inferred. Changing maintained `src/` or curated files
 changes the complete build fingerprint;
-regenerate the four-file release set before source-bound deployment
+regenerate the complete runtime set before source-bound deployment
 checks or merge.
 
 For the ownership and scope exceptions (Spec-Ops, TEAM-OPS,

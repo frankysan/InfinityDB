@@ -53,7 +53,10 @@ def project(
         "data/curated/rules/sample.json",
         "data/curated/its/n5-its-season-18.json",
         "data/curated/its/n5-its-season-17.json",
+        "data/curated/its/n5-its-season-16.json",
         "data/curated/its/shared/its17-scenarios-v1.json",
+        "data/curated/its/shared/its-cross-season-components-v1.json",
+        "data/curated/scenarios/survival-horror-2026.json",
         "data/manifests/symbol-publication.json",
         "src/infinity_db/web/static/restrictions-reference.json",
         "config/catalogs/equipment-presentation-encodings.json",
@@ -75,16 +78,18 @@ def project(
         content = '[project]\nname = "demo"\n' if name == "pyproject.toml" else "{}"
         path.write_text(content, encoding="utf-8")
     for name in (
-        "n5-its-season-18.json", "n5-its-season-17.json",
+        "n5-its-season-18.json", "n5-its-season-17.json", "n5-its-season-16.json",
     ):
         shutil.copyfile(
             RELEASE.parent.parent / "data/curated/its" / name,
             root / "data/curated/its" / name,
         )
-    shutil.copyfile(
-        RELEASE.parent.parent / "data/curated/its/shared/its17-scenarios-v1.json",
-        root / "data/curated/its/shared/its17-scenarios-v1.json",
-    )
+    for name in (
+        "data/curated/its/shared/its17-scenarios-v1.json",
+        "data/curated/its/shared/its-cross-season-components-v1.json",
+        "data/curated/scenarios/survival-horror-2026.json",
+    ):
+        shutil.copyfile(RELEASE.parent.parent / name, root / name)
     shutil.copyfile(
         RELEASE.parent.parent / "config/catalogs/equipment-presentation-encodings.json",
         root / "config/catalogs/equipment-presentation-encodings.json",
@@ -474,7 +479,7 @@ def test_complete_build_publishes_only_selected_files_and_is_repeatable(
     (args.db_dir / "weapon-profile-sources.json").write_bytes(b"obsolete publication")
     first = builder.build_database_set(args, _fake_army, root=root)
     assert first["buildProvenance"]["status"] == "matched"
-    assert first["layout"] == "v24-four-file"
+    assert first["layout"] == "v24-six-file"
     assert first["seasons"]["its-17"]["revision"] == "0.2"
     assert first["seasons"]["its-18"]["revision"] == "2026.09.11"
     assert first["restrictionChartRows"] == 6

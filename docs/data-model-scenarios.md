@@ -107,12 +107,207 @@ Skill consolidation does not establish that all season mechanics are
 equivalent. Generic component payload overrides and broader historical
 replay remain future work in [TODO](TODO.md#its-scenarios-and-game-tools).
 
+### Survival Horror — reviewed casual-scenario source evidence
+
+The 2026 Halloween publication is a separate casual mission, not a Core or
+ITS membership. Both 12-page English and Spanish PDFs match the pinned
+identities in the [data lifecycle](../data/README.md). This is source-review
+evidence, not an implemented publication. Page references identify both PDF
+file and printed pages. The Slasher profile tables and decision-tree arrows
+were inspected visually in both languages.
+
+- **Roles and setup (pp. 2–5):** Four Spec-Ops Survivors are intended;
+  fewer players can share them or play with fewer Survivors. The Slasher
+  can be autonomous or controlled by an additional player. Survivors
+  deploy first and take Initiative; Lieutenant, Initiative Roll, Combat
+  Groups and Command Tokens do not apply. Combined Survivor SWC is at
+  most 2. Each Survivor receives two Regular Orders and spends all
+  available Orders when activated; the Slasher has two Regular Orders
+  plus any applicable Impetuous/Tactical Orders.
+- **Battlefield (pp. 3, 5–7):** One 48-inch square table (120 cm in ES);
+  one player-positioned Circular Template for extraction, four
+  player-positioned 40 mm Extraction Antennas and variable numbers of
+  25 mm Spec-Boxes. Survivors deploy in extraction; the Slasher starts
+  at table center on the ground or an accessible surface. Placement
+  order is extraction, antennas, boxes, Survivors, Slasher. Antennas
+  are separated from extraction and each other by 16 inches; boxes
+  are separated from antennas and each other by 8 inches (boundary
+  wording differs below). No official fixed objective coordinates.
+- **Survivor progression (pp. 5, 7–8):** Start with the chosen base
+  loadout, without initial chart options. Dead State reverts to
+  Unconscious; once per player per game, an Unconscious Survivor may
+  be removed during the Survivor Turn and return at the beginning
+  of their next Turn, clearing Wounds and chart selections.
+  Repair Extraction Antenna is a Short Skill (Attack, Scenario):
+  Silhouette contact by a Trooper or Peripheral permits a Normal
+  WIP-3 Roll, replaced by WIP+3 with an allied Trooper also in contact.
+  Three successful repairs activate an antenna; retries cost another
+  Short Skill. Open Spec-Box is an Automatic Skill (Attack, Scenario):
+  Silhouette contact opens the box without an Order or success roll,
+  then a separate roll gains +3 per previously opened box. A result
+  up to 20 permits a previously unselected chart option; above 20
+  grants Request a Specball. Remove the opened token. Request a
+  Specball is unavailable initially and limited to once per Spec-Ops
+  per game; the mission refers to existing Spec-Ops charts.
+- **Victory (pp. 3, 8):** At Round 10 end, Survivors win if all four
+  antennas are active and all Survivors are completely inside extraction;
+  otherwise the Slasher wins. All Survivors becoming Unconscious is
+  an early Slasher win, subject to the timing conflict below.
+  Slasher death does not itself end the mission.
+
+The scenario has three independent, scenario-local Slasher profiles
+(pp. 9–12), not playable Army Units. The printed MOV/CC/BS/PH/WIP/ARM/
+BTS/health/AVA/S values are respectively:
+
+- Terrifying Dog-Warrior: 6-4 / 25 / 5 / 16 / 5 / 5 / 6 / 5 / 1 / 6.
+- Terrifying Morat Hunter: 6-2 / 23 / 14 / 14 / 14 / 3 / 9 / 3 / 1 / 2.
+- Terrifying Triphammer: 4-4 / 18 / 14 / 16 / 13 / 9 / 9 / 5 / 1 / 7.
+
+All three print Regular and Not Impetuous; only Triphammer explicitly
+declares Hackable and Firewall (-3). Preserve their scenario-specific
+Skills, weapon MODs and unlimited disposable equipment, not Army equivalents.
+
+All Slashers choose the nearest visible Spec-Ops at each Order start,
+then the nearest HI if none is visible, otherwise the nearest Spec-Ops
+(p. 5). The visually reviewed decision-tree structure is:
+
+- Dog-Warrior (p. 9): CC Attack if Engaged; otherwise Super-Jump toward
+  target, recheck Engaged, then Dodge if smoke was thrown or throw
+  smoke toward target within ZoC if not. ARO: CC Attack if Engaged,
+  otherwise Dodge toward target.
+- Morat Hunter (p. 10): CC Attack if Engaged; otherwise advance toward
+  target and recheck Engaged. Without LoS the second action advances
+  regardless of ZoC; with LoS outside ZoC use the Tactical Bow; with LoS
+  inside ZoC the printed chart calls for BS Attack with Vorpal. ARO:
+  CC Attack if Engaged, otherwise Tactical Bow against the visible
+  active Trooper, otherwise Dodge toward target.
+- Triphammer (pp. 11–12): CC Attack if Engaged, otherwise advance and
+  recheck Engaged. Remaining branch uses d20 weapon selection:
+  1–4 Drop Bears, 5–8 PARA Mines Dispenser, 9–12 Smoke Grenade Launcher,
+  13–16 Heavy Shotgun (+1SD), 17–20 Heavy Flamethrower (+1B). Drop
+  Bears are directed within ZoC; mine/smoke placement has a 16-inch
+  limit. The shotgun/flamethrower branches Idle without LoS. ARO
+  priority is Trinity against an active Hacker within ZoC, then CC
+  Attack if Engaged, then Heavy Shotgun against a visible active Trooper,
+  otherwise Dodge toward target.
+
+**Unresolved source differences and ambiguities.** Do not silently select
+one language or treat these as corrections:
+
+- Extraction placement (p. 5): EN minimum 4 inches from any edge, ES
+  maximum 10 cm from an edge (opposite inequality).
+- Spec-Box quantity (pp. 3, 7): both deployment summaries say four per
+  Spec-Ops, ES p. 7 also says four, but EN p. 7 says five.
+- Placement distances (pp. 6–7): EN antenna separation says 16 inches
+  away and ES strictly more than 40 cm; EN boxes require at least 8
+  inches, ES strictly more than 20 cm.
+- Early termination (pp. 3, 8): both victory sections check all
+  Unconscious at round end; EN end section finishes at turn end,
+  while ES says at the moment all are Unconscious.
+- Dog-Warrior health and smoke (p. 9): EN health column STR versus ES
+  VITA; EN smoke decision has no explicit time scope, ES specifies
+  the current Turn. EN Dodge notation also prints a single prime
+  where ES supplies 5 cm.
+- Morat Hunter (p. 10) and Triphammer (p. 12) first action: EN Move,
+  ES Super-Jump, despite neither profile listing Super-Jump. Morat
+  also calls for a BS Attack with Vorpal in both trees, although the
+  table identifies a Vorpal CC Weapon.
+- Triphammer weapon selection (pp. 11–12): both prose sections roll
+  at Order start, while both trees place the roll after advancing
+  and rechecking Engaged. The EN profile list omits the flamethrower's
+  +1B shown in both selection tables and the ES profile. EN smoke
+  branch specifies two grenades, ES does not specify a count.
+
+**Implementation boundary:** extend the common configuration contract
+to support a fixed battlefield independently of Army Points, and
+represent role-specific victory without numeric awards. Keep a
+scenario-local combined SWC cap distinct from the existing per-Army
+game-size rows. Reuse semantic marker footprints, circular-template
+dimensions, Rule/Skill cards, citations and reference links. A map
+may illustrate the center start and example placements, but must
+distinguish illustrative positions and unresolved placement rules
+from official coordinates. Keep Slasher profiles and ordered decision
+branches scoped to this publication, with source-specific variants;
+do not evaluate live match state. Publication registration, selection,
+browser rendering and source-aware validation are still required.
+
+### Fixed-battlefield reference contract (implemented validation)
+
+Inline v1 definitions may instead declare exactly one configuration with
+`selection: fixed`, its stable `id` and ordinary `geometry`. Omit
+`armyPoints` entirely. Mixing fixed and points-based configurations is
+invalid. Geometry selection requires no Army Points for fixed scenarios;
+an explicit points value is rejected rather than ignored.
+
+The fixed mission replaces `gameSizes` and `objectives` with
+`fixedSetup` and `victoryConditions`. `fixedSetup.configurationId` must
+match the sole configuration. Its ordered `deployments` contain exactly
+one entry per side, with `sideId`, reviewed `description` and optional
+non-negative `combinedSwcCap` applying to the entire side. No artificial
+Army Points, deployment-region coordinates or numeric scoring awards
+are required.
+
+Each victory condition has a unique `id`, a known `sideId`, `checkAt`
+(immediate, end-of-player-turn, end-of-round or end-of-game), optional
+positive `round` for end-of-round checks, and a `reviewed-prose`
+condition. Every side has at least one victory condition. Common rules,
+Skills and end conditions retain their existing contract, except that
+minimum-Victory-Points endings cannot apply to fixed scenarios.
+Automatic scenario Skills are accepted alongside Short and Long Skills.
+Fixed `sourceIssues` contain `id`, `status` and `description`, applying
+to the fixed mission without a synthetic points row.
+
+Fixed missions may include `localProfiles`, each with a unique scoped
+ID and side, source-native movement pairs in inches and centimeters,
+numeric profile attributes (including neutral `health` with separately
+preserved EN/ES column labels), ordered characteristics, Skills, weapons,
+notes and exact citation pins. Pins must belong to the owning mission.
+These are scenario-local reference profiles, not Army Unit records.
+
+Each profile supplies `activeTree` and `reactiveTree` as ordered acyclic
+reference graphs. The first node is the entry; each node has a stable
+ID, kind (action or decision), maintained text and ordered labelled
+edges referencing later nodes. Actions have zero or one outgoing
+edge; decisions have at least two distinct branch labels. All nodes
+must be reachable. A divergent Spanish reading can be retained as
+`spanishReading` on the affected node without duplicating identical
+graph topology. Graphs document the source, not a match-state engine.
+
+The reviewed Survival Horror source is authored in
+[its independent curated collection](../data/curated/scenarios/survival-horror-2026.json).
+The map only fixes the Slasher's central start; objective positions are
+player-selected, not inferred. The source conflicts are retained as
+mission issues and profile/branch notes. The definition and source
+validation layer and explicit independent-publication registration are
+implemented. The existing deterministic SQLite scenario publication schema
+is reused with a separate casual owner, source collection and format marker.
+Casual publications cannot contain ITS tournament policies or standalone
+season records. The fixed configuration indexes an empty Army Points array
+without adding an Army Points field to the curated record.
+
+The normal integrated build registers `casual-scenarios@2026.10.29`
+in `data/generated/casual_scenarios.db`. Local testing and production
+use the same complete database set and independent publication mapping.
+The list exposes an empty `supported_army_points` array; detail and map
+requests select the collection without `army_points`. An explicit points
+value is rejected, and an unknown revision returns not found. Detail
+exposes `setup.fixed_setup`, `victory_conditions`, `local_profiles` and
+the complete mission-scoped issues, with no synthetic game-size row.
+The browser presents fixed setups without a points selector, non-numeric
+victory cards, scenario-local profiles and expandable Active Turn/ARO
+decision trees with labelled branches and divergent source readings.
+Use `infinity-db build --compact` and `infinity-db serve` from the
+repository root. Open <http://127.0.0.1:8000/scenarios?collection=casual-scenarios>.
+Routine local testing needs no separate preview databases. Visual review
+and release acceptance remain separate from normal local registration.
+
 ## Publication identity and selection
 
 Current publications are `n5-core@5.3` (four Core missions),
-`its-17@0.2` (sixteen missions) and `its-18@2026.09.11`
-(twenty missions). Both ITS seasons cover 150/200/250/300/350/400
-Army Points. Superseded versions remain in the authored source families.
+`its-16@0.2` (23 missions), `its-17@0.2` (16 missions),
+`its-18@2026.09.11` (20 missions) and `casual-scenarios@2026.10.29`
+(one fixed mission). ITS seasons cover 150/200/250/300/350/400 Army Points.
+Superseded versions remain in the authored source families.
 The [publication registry](season-publication-ownership.md#stable-selection-and-identity-contract)
 resolves the exact collection/revision/typed scenario identity. Normal
 selection is latest-only per season; the unqualified catalog is Core.

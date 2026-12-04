@@ -419,9 +419,10 @@ the retired source roots.
 - `curated/snapshot-notes/` — source-controlled, human-authored descriptions,
   comparison targets, and notable-change notes bound to immutable snapshots by
   SHA-256. Acquisition tools never modify this subtree.
-- `generated/` — four tracked runtime databases: `army.db`
+- `generated/` — six tracked runtime databases: `army.db`
   (Army v35/compatibility 44), `rules_n5.db` (Rules v24/compatibility 26),
-  `its_17.db` (16 missions, V0.2) and `its_18.db` (20 missions, 2026.09.11).
+  `its_16.db` (23 missions, V0.2), `its_17.db` (16 missions, V0.2),
+  `its_18.db` (20 missions, 2026.09.11) and `casual_scenarios.db` (Survival Horror).
   Exact variants, reviewed Weapon citations, deployed objects, Restrictions,
   symbol mappings, General profiles and Unit history remain embedded in Army/Rules. The ITS databases
   publish season-specific missions and applicable tournament/Extra policies.
@@ -498,7 +499,7 @@ final Rules publications bind the resulting Army bytes. The standalone CLI
 exports application-only SQLite; legacy paired inspection remains a research
 interface with explicit inputs.
 The builder validates all
-four runtime databases, cross-domain references and source/build provenance,
+six runtime databases, cross-domain references and source/build provenance,
 checks that its inputs remain unchanged, then replaces the selected set and
 discards intermediates.
 Generation/validation failure before replacement preserves destination bytes.
@@ -510,7 +511,7 @@ Normal serving opens only that completed directory. Precedence is explicit
 to the working directory. WSGI requires the environment setting. The retired
 individual-database variables are rejected. There is no automatic checkout
 bundle selection or older-file fallback. Docker copies the same tracked
-four-file set into its image. The cache revision hashes sorted active filenames and
+six-file set into its image. The cache revision hashes sorted active filenames and
 their exact file hashes.
 
 `infinity-army build --output-dir PATH` retains the source JSON pipeline;
@@ -531,7 +532,8 @@ exist for independent development commands; they are not serving dependencies.
 **Selected runtime health:** `infinity-db database-health --db-dir PATH`
 validates exactly the selected directory through the shared
 `infinity_db.database_set` validator. Startup and directory health require
-`army.db`, `rules_n5.db`, `its_17.db` and `its_18.db`,
+`army.db`, `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and
+`casual_scenarios.db`,
 Army v34/v35 / Rules v24 / ITS v2, with matched provenance
 and compatible source and core revisions.
 Low-level fixture APIs retain explicit older-model injection for semantic tests;
@@ -574,10 +576,10 @@ all apply this complete-set contract. The low-level validator can inspect
 transitional fixtures when explicitly requested by development code.
 
 `infinity_db.web.create_app_from_database_set(PATH)` validates and opens exactly
-the selected four-database set, without selecting environment paths or discovering
+the selected six-database set, without selecting environment paths or discovering
 another directory. The semantic-baseline tool's `--db-dir` exercises this factory.
 
-The current four-file runtime layout embeds Army Equipment presentation
+The current six-file runtime layout embeds Army Equipment presentation
 encodings, reviewed Skill source classifications, Unit filter semantics,
 Army overview text, legacy identities, symbol mappings/hashes, General profiles,
 Unit history, and the Rules projections described above. See the
@@ -633,7 +635,7 @@ Raw inputs, generated acquisition/build provenance, and intermediate outputs sta
 source control so machine-local snapshot state does not obscure code changes.
 For the private Linux worker, [Syncthing-staged development assets](../docs/syncthing-assets.md)
 defines the separate source staging and explicit, verified checkout activation procedure.
-The tracked `army.db`, `rules_n5.db`, `its_17.db` and `its_18.db` are release artifacts:
+The six tracked runtime databases are release artifacts:
 a tagged checkout includes exactly what production serves. Their embedded
 projections bind reviewed source relationships and common build provenance;
 runtime JSON sidecars are not release inputs. Rebuild the complete set when inputs in the
@@ -648,7 +650,7 @@ validates the entire normalized source and its relational staging database,
 publishes only a temporary application database, and uses the deterministic
 `export_pair_sha256` generation fingerprint to bind source-only rows and
 shared metadata to its subsequent Army overlays and Rules publication.
-It creates no `army.raw.db`. Only the four selected runtime databases are
+It creates no `army.raw.db`. Only the six selected runtime databases are
 installed into the target directory, after complete-set validation.
 
 The standalone `infinity-db export` command publishes **application-only**

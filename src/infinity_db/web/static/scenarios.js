@@ -64,9 +64,10 @@ function renderScenario(item, headingTag = "h3") {
   sizes.className = "scenario-card-sizes";
   const sizesLabel = document.createElement("span");
   sizesLabel.className = "small-label";
-  sizesLabel.textContent = "Army Points";
+  const fixed = !item.supported_army_points?.length;
+  sizesLabel.textContent = fixed ? "Setup" : "Army Points";
   const sizesValue = document.createElement("strong");
-  sizesValue.textContent = supportedPointsLabel(item.supported_army_points);
+  sizesValue.textContent = fixed ? "Fixed battlefield" : supportedPointsLabel(item.supported_army_points);
   sizes.append(sizesLabel, sizesValue);
 
   const footer = document.createElement("footer");
