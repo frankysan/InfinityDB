@@ -257,7 +257,8 @@ layouts, Killing, No Quarter, round limits, no HVT/Classified Deck,
 domination eligibility, scenario actions and recurring marker geometry.
 Keep exact source citations and scenario memberships independent.
 CivEvac on ITS 16 EN/ES p. 11 is a Basic Short Skill, matching the ITS 18
-type rather than ITS 17's Short Movement Skill; its requirements and
+type rather than ITS 17's normalized Short Skill with Movement Label;
+its requirements and
 cancellation clauses still require version-specific comparison. Do not
 copy later state eligibility or season-level Tactical Support by name.
 Use the existing pinned shared-library composer where it can express the
@@ -487,10 +488,12 @@ The pinned ITS 18 2026.09.11 English PDF calls CivEvac a **Basic Short
 Skill** (p. 23) and Casevac a **Short Skill** (p. 25). Matching
 Requirements/Effects prose is therefore insufficient for one shared
 Skill definition/version; the declared type is part of its semantics.
-The ITS season Skill validator and catalog now support the historical
-`short-movement-skill` designation, displaying "Short Movement Skill"
-without adding it to the current N5 core declaration matrix. Synthetic
-cross-season tests verify its independent API presentation. When one
+The reviewed ITS 17 presentation normalizes both Skills to `short-skill`
+with the canonical Movement Label. The English wording and conflicting
+Spanish Basic Short Skill classification remain explicit in each Skill's
+clarification; this is a maintainer-approved interpretation, not publisher
+errata. Legacy declaration support remains for compatible historical data.
+When one
 canonical Skill has distinct, explicitly pinned definition versions from
 the same reviewed library origin, the unqualified `/skills/<slug>` route
 presents the common mechanics and contextual definitions. Season-qualified
@@ -878,10 +881,10 @@ adds `skill:civevac`, `skill:casevac` and `state:casevac` to the
 historical season's own `records`, without modifying the 16-member
 scenario library or registering ITS 17 for serving. Both English
 Skills are declared **Short Movement Skills**; both Spanish Skills
-are **Habilidades Cortas Básicas**. The original English classification
-is retained in the historical typed facts, with the different Spanish
-classification recorded rather than silently treated as equivalent
-to ITS 18's distinct Basic Short / Short Skill types. EN p. 20 permits
+are **Habilidades Cortas Básicas**. The current reviewed presentation
+uses Short Skill with Movement Label for both ITS 17 Skills, while their
+clarifications preserve both original classifications. ITS 18 remains
+independent. EN p. 20 permits
 Casevac State to continue for the specified Cautious Movement, Climb,
 Dodge, Jump, Reset or **Short Movement Skill** declarations; ES p. 22
 instead uses **Habilidad Corta Básica** for its general permitted class.

@@ -42,7 +42,7 @@ def test_all_original_its17_scenarios_are_present_without_resilience_extra() -> 
         "rule:direct-action", "rule:reinforcements-extra",
         "rule:spec-ops-extra",
     }
-    assert "short-movement-skill" in {
+    assert "short-movement-skill" not in {
         item["id"] for item in document["skillTypes"]
     }
 
@@ -59,7 +59,12 @@ def test_original_casevac_and_civevac_types_have_bilingual_citations() -> None:
         skill = records[identifier]
         assert skill["kind"] == "skill"
         assert skill["facts"]["category"] == "common-skill"
-        assert skill["facts"]["typeIds"] == ["short-movement-skill"]
+        assert skill["facts"]["typeIds"] == ["short-skill"]
+        assert "Movement" in skill["facts"]["sourceLabels"]
+        assert any(
+            "Short Movement Skill" in note and "Basic Short Skill" in note
+            for note in skill["facts"]["clarifications"]
+        )
         assert skill["facts"]["applicability"] == {
             "context": "season", "revision": "0.2",
         }

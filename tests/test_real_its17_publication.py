@@ -87,11 +87,16 @@ def test_historical_casevac_routes_are_distinct(published_app) -> None:
     assert {use["collection"] for use in skills["casevac"]["seasons"]} == {"its-17", "its-18"}
     for slug, season, declaration in (
         ("its-18-casevac", "its-18", "short-skill"),
-        ("its-17-casevac", "its-17", "short-movement-skill"),
+        ("its-17-casevac", "its-17", "short-skill"),
+        ("its-17-civevac", "its-17", "short-skill"),
+        ("its-18-civevac", "its-18", "basic-short-skill"),
     ):
         detail = get_json(app, f"/api/skills/{slug}")
         assert detail["rules"][0]["scope"]["seasons"] == [season]
         assert detail["categories"][0]["id"] == declaration
+        assert ("movement" in {
+            label.get("id") for label in detail["rules"][0]["labels"]
+        }) == (season == "its-17")
     states = {row["slug"]: row for row in get_json(app, "/api/states")["items"]}
     for slug, season in (("casevac", "its-18"), ("its-17-casevac", "its-17")):
         assert states[slug]["season"]["collection"] == season
