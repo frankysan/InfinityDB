@@ -6827,6 +6827,20 @@ Report: `local/research/catalog-comparisons/systematic-302-final.json`.
 1,690/1,699 items reviewed; thirty-one of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 303 — versioned Evacuation
+
+Compared both Evacuation versions using four hash-verified English/Spanish
+PDFs and previously reviewed geometry. Extraction scoring, Civilian and HVT
+setup, Specialist Console interaction and Operational Learning agree.
+Bilingual Classified award, first-round restriction and reactivation
+wording differences persist. All sixteen same-name ITS season pairs
+have now been reviewed.
+
+Report: `local/research/catalog-comparisons/systematic-303-final.json`.
+918 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,692/1,699 items reviewed; thirty-three of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

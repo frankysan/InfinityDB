@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-evacuation-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:evacuation",
+        "scenario:its-18@2026.09.11:evacuation"
+      ]
+    },
+    {
       "facet": "scenario-corporate-appropriation-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:corporate-appropriation",
@@ -8515,6 +8522,16 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:evacuation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ae6bd11677f93647ef20cfc510b3932de3260cbf2538e5503e940be456864893",
+      "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:evacuation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "51106d49748df86ee2e04aa15d5f8c3e3f1e26bb7cf03f71942011779ccc05d1",
+      "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c03595cde3be2fca0c34ae13e44cc38fe560aa79d476ff1f722b38f7c556fb45",
@@ -16967,6 +16984,54 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
+      "status": "accepted",
+      "fingerprint": "38e8fef1fea64b854459247cb74f2777eebe1fa9f1e84bb3d8f6c3daba6a8f80",
+      "reason": "Independent season sources retain the same Civilian and enemy HVT extraction objectives and Specialist interaction, including unresolved bilingual differences.",
+      "description": "Both versions of Evacuation award 1 OP per extracted Civilian and per extracted enemy HVT, with four fixed Civilians, two HVTs deployed by each player and two centerline Extraction Consoles. English awards 2 OP per Classified Objective (up to 4), whereas Spanish names two Classified Objectives and 2 OP without expressly stating per objective. A Specialist in Silhouette contact with a Console while CivEvacing a Civilian or enemy HVT makes a WIP Roll and removes one chosen CivEvaced subject on success. Both English editions forbid this action during the first Game Round; both Spanish editions say first Game Turn and explicitly allow reactivation of a Console previously activated by the opponent. Both retain Operational Learning, 8/12-inch deployment depths, no deployment in Civilian contact, and three-round/Retreat! endings. ITS 17 specifies two Tactical Support options and explicit placement distances; ITS 18 uses the reviewed equivalent maps and explicitly specifies 40 mm Console scenery.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51,
+            52,
+            53
+          ],
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            88,
+            89,
+            90,
+            91
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            88,
+            89,
+            90,
+            91
+          ],
+          "section": "Evacuación"
+        }
+      ]
+    },
     "scenario:its-17@0.2:corporate-appropriation|scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "accepted",
       "fingerprint": "4a55999d5792f2ae9be34d597bfcdd2144847b226e094f9ab91e34745ab7c634",
