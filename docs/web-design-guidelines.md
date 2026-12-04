@@ -77,12 +77,23 @@ Restrictions. Put explanatory examples and clarifying interpretations in a separ
 **Clarifications and examples** section after Restrictions, not in Effects.
 When reviewed, condition-scoped interaction cases are available, display
 **Reviewed interactions** after those clarifications, retaining their evidence
-labels. Do not infer new interactions from presentation markup; all these
-sections use the same shared rules-card renderer. In a reference card, omit
+labels. Do not infer new interactions from presentation markup. Use the shared
+rule renderers rather than duplicating content. In a reference card, omit
 a summary that only repeats its title as `Rules for Title` (with optional
 final period). Preserve the maintained source value, meaningful summaries,
 linked summary text, facts, source notes, applicability and citations.
 Apply this in the shared renderer, not by deleting source data.
+
+**Skill definition cards:** On Skill detail pages, render the description above
+a distinct Skill card without a redundant Rules reference heading. The card
+contains only the name, declaration types, Labels, Requirements, Effects and
+Restrictions. The three fact headings use semantic amber, green and red
+accents mixed with the active theme's surface colors; retain text labels
+and readable contrast. Clarifications, reviewed interactions, Related rules,
+source notes, citations and additional contextual material remain outside the
+card and retain their semantic markup and fragment navigation. Omit empty
+groups. The same Skill card is intended for Scenario Skill references after
+the detail-page pilot is accepted.
 
 **Show every source-declared Skill Label.** Standard Skill and Scenario Skill
 cards use the same badge row for declaration types and applicable Labels.

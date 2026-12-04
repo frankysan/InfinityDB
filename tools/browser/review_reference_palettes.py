@@ -16,6 +16,13 @@ ROOT = Path(__file__).resolve().parents[2]
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--case", action="append",
+        choices=("dodge", "immunity", "fireteams", "domination", "zeros"),
+    )
+    parser.add_argument(
+        "--palette", action="append", choices=[item["value"] for item in palette_options()],
+    )
     args = parser.parse_args()
     output = args.output.resolve()
     if not output.is_relative_to(ROOT / "local/validation"):
@@ -24,14 +31,16 @@ def main() -> int:
     app = create_app_from_database_set(ROOT / "data/generated")
     sync_playwright = importlib.import_module("playwright.sync_api").sync_playwright
 
-    palettes = [item["value"] for item in palette_options()]
+    palettes = args.palette or [item["value"] for item in palette_options()]
     cases = [
+        ("/skills/dodge", "#rule-skill-dodge", "dodge"),
         ("/skills/immunity", '[data-provenance="reviewed-explanation"]', "immunity"),
         ("/fireteams", '[data-provenance="source-discrepancy"]', "fireteams"),
         ("/scenarios/domination?army_points=350", '[data-provenance="source-uncertainty"]',
          "domination"),
         ("/units/401?army_id=503", ".army-profile[open]", "zeros"),
     ]
+    cases = [case for case in cases if case[2] in args.case] if args.case else cases
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
         try:
@@ -41,7 +50,8 @@ def main() -> int:
                 errors: list[str] = []
                 page.on("pageerror", lambda error, errors=errors: errors.append(str(error)))
                 page.add_init_script(
-                    "sessionStorage.setItem('infinitydb-accuracy-notice-collapsed','true');"
+                    "localStorage.setItem('infinitydb-accuracy-notice-collapsed-until',"
+                    "String(Date.now() + 3600000));"
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
@@ -76,7 +86,7 @@ def main() -> int:
                                     }""",
                                     arg=[palette, mode],
                                 )
-                            if name != "immunity" and palette not in {
+                            if not args.palette and name != "immunity" and palette not in {
                                 "infinitydb", "panoceania", "yu-jing", "combined-army",
                                 "tohaa", "jsa",
                             }:
@@ -86,13 +96,19 @@ def main() -> int:
                                 path=output / f"{name}-{width}-{palette}-{mode}.jpg",
                                 type="jpeg", quality=65, animations="disabled",
                             )
-                            if name != "immunity" or palette in {"infinitydb", "tohaa", "jsa"}:
+                            if (
+                                args.palette or name != "immunity"
+                                or palette in {"infinitydb", "tohaa", "jsa"}
+                            ):
                                 target.scroll_into_view_if_needed()
                                 page.screenshot(
                                     path=output / f"{name}-{width}-{palette}-{mode}-detail.jpg",
                                     type="jpeg", quality=65, animations="disabled",
                                 )
-                    print(f"{name}: {width}px, 24 palette/mode combinations PASS", flush=True)
+                    print(
+                        f"{name}: {width}px, {len(palettes) * 2} palette/mode combinations PASS",
+                        flush=True,
+                    )
                 assert not errors, errors
                 page.close()
         finally:

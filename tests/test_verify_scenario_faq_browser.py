@@ -141,6 +141,58 @@ def test_known_source_disclosures_normal_browser(
 
 
 @pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("theme", ("light", "dark"))
+def test_dodge_skill_card_definition_and_reference_are_separate(
+    release_scenario_app: Callable[..., Any], chrome: Any,
+    width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    page.add_init_script(
+        f"sessionStorage.setItem('infinity-db-theme', '{theme}');"
+    )
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        response = page.goto(f"{ORIGIN}/skills/dodge#rule-skill-dodge")
+        assert response is not None and response.status == 200
+        reference = page.locator("#rule-skill-dodge")
+        card = reference.locator(":scope > .skill-card")
+        card.wait_for(state="visible", timeout=30000)
+        assert reference.count() == 1
+        assert reference.locator(":scope > .skill-reference-description + .skill-card").count() == 1
+        assert "evading applicable Attacks" in reference.locator(
+            ".skill-reference-description"
+        ).inner_text()
+        assert card.locator(":scope > header").get_by_role("heading", name="Dodge").count() == 1
+        assert "movement" in card.locator(".detail-badges").inner_text().casefold()
+        facts = card.locator(":scope > [data-rule-fact]")
+        assert facts.evaluate_all("(nodes) => nodes.map(node => node.dataset.ruleFact)") == [
+            "requirements", "effects", "restrictions",
+        ]
+        headings = facts.locator(".detail-fact-heading")
+        assert headings.all_inner_texts() == ["Requirements", "Effects", "Restrictions"]
+        assert len(set(headings.evaluate_all(
+            "(nodes) => nodes.map(node => getComputedStyle(node).backgroundColor)"
+        ))) == 3
+        assert card.locator(":scope > *").count() == 4
+        assert card.locator('a[href="/skills/reset"]').count() >= 1
+        assert card.locator(
+            ".detail-copy, .rules-relations, .rules-source-note, .rules-source-citations"
+        ).count() == 0
+        assert reference.locator(':scope > [data-rule-fact="clarifications"]').is_visible()
+        assert reference.locator(":scope > .rules-relations").is_visible()
+        assert reference.locator(".skill-reference-sources .rules-source-note").count() >= 1
+        assert reference.locator(".skill-reference-sources .rules-source-citations a").count() >= 1
+        assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
+        assert page.get_by_role("heading", name="Unit usage", exact=True).is_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
 def test_survival_horror_runtime(
     release_scenario_app: Callable[..., Any], chrome: Any, width: int,
 ) -> None:

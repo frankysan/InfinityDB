@@ -12,6 +12,9 @@ are not retroactively relabeled.
 
 ### Player summary
 
+- **Skills:** Separated the Skill description and supplementary references from
+  the definition card. Color-coded Requirements, Effects and Restrictions
+  improve scanning in light/dark mode and faction themes.
 - **Scenarios:**
   - Added all 23 ITS Season 16, Part II: Uncharted Horizons (V0.2) missions,
     including five Direct Action missions, with six Army Points choices,
@@ -42,6 +45,9 @@ are not retroactively relabeled.
 
 ### Changed
 
+- **Web frontend:** Introduced a dedicated Skill definition card on Skill
+  detail pages, with consistent title metadata, theme-aware fact headings,
+  separate clarifications, source references and Unit usage.
 - **Data processing + Web frontend:** Standardized season display titles:
   ITS Season 16, Part II: Uncharted Horizons; ITS Season 17: Seekers; and
   ITS Season 18: Overheat. Collection IDs and source revisions remain separate.

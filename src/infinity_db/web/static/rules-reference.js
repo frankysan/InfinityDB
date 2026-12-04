@@ -104,7 +104,7 @@ function relationNode(presentation) {
   return item;
 }
 
-function appendRuleRelations(container, rule) {
+function appendRuleRelations(container, rule, headingTag = "h4") {
   const relations = (rule.display_relations || [])
     .map(relationPresentation)
     .filter(Boolean);
@@ -112,7 +112,7 @@ function appendRuleRelations(container, rule) {
 
   const group = document.createElement("div");
   group.className = "detail-fact-group rules-relations";
-  const heading = document.createElement("h4");
+  const heading = document.createElement(headingTag);
   heading.className = "detail-fact-heading";
   heading.textContent = "Related rules";
   group.append(heading);
@@ -136,7 +136,7 @@ function appendRuleRelations(container, rule) {
 
     const relationGroupElement = document.createElement("div");
     relationGroupElement.className = "rules-relation-group";
-    const groupHeading = document.createElement("h5");
+    const groupHeading = document.createElement(headingTag === "h3" ? "h4" : "h5");
     groupHeading.className = "rules-relation-group-heading";
     groupHeading.textContent = relationGroup.label;
     const list = document.createElement("ul");
@@ -194,14 +194,15 @@ function ruleBadgeRow(rule) {
   return badgeRow;
 }
 
-function appendRuleFactGroup(container, rule, key, label) {
+function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
   const facts = rule.facts || {};
   if (!Array.isArray(facts[key]) || !facts[key].length) return;
   const group = document.createElement("div");
   group.className = "detail-fact-group";
+  group.dataset.ruleFact = key;
   group.setAttribute("data-provenance", key === "clarifications"
     ? "reviewed-explanation" : "maintained-rule");
-  const heading = document.createElement("h4");
+  const heading = document.createElement(headingTag);
   heading.className = "detail-fact-heading";
   heading.textContent = label;
   if (key === "clarifications") {
@@ -402,13 +403,13 @@ function appendAmmunitionFacts(container, rule) {
   container.append(group);
 }
 
-function appendImmunityCases(container, rule) {
+function appendImmunityCases(container, rule, headingTag = "h4") {
   if (rule.id !== "skill:immunity") return;
   const rows = immunityCaseRows(rule.facts);
   if (!rows.length) return;
   const group = document.createElement("div");
   group.className = "detail-fact-group immunity-reviewed-cases";
-  const heading = document.createElement("h4");
+  const heading = document.createElement(headingTag);
   heading.className = "detail-fact-heading";
   heading.textContent = "Reviewed interactions";
   const list = document.createElement("ul");
@@ -472,6 +473,10 @@ function appendRuleDetails(
     includeApplicability = true,
     beforeRelations = [],
     includeLocationDetails = false,
+    summaryContainer = container,
+    definitionContainer = container,
+    sourceContainer = container,
+    headingTag = "h4",
   } = {},
 ) {
   for (const paragraphTokens of (
@@ -481,15 +486,15 @@ function appendRuleDetails(
     paragraph.className = "detail-copy";
     paragraph.setAttribute("data-provenance", "maintained-rule");
     appendMaintainedText(paragraph, paragraphTokens);
-    container.append(paragraph);
+    summaryContainer.append(paragraph);
   }
 
   const badgeRow = includeBadges ? ruleBadgeRow(rule) : null;
   if (badgeRow) container.append(badgeRow);
 
   const facts = rule.facts || {};
-  appendRuleFactGroup(container, rule, "requirements", "Requirements");
-  appendRuleFactGroup(container, rule, "effects", "Effects");
+  appendRuleFactGroup(definitionContainer, rule, "requirements", "Requirements", headingTag);
+  appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag);
   appendGameSetupTable(container, rule);
   appendTemplateDimensions(container, rule);
   appendTerrainExamples(container, rule);
@@ -499,7 +504,7 @@ function appendRuleDetails(
   if (Array.isArray(specialists) && specialists.length) {
     const group = document.createElement("div");
     group.className = "detail-fact-group";
-    const heading = document.createElement("h4");
+    const heading = document.createElement(headingTag);
     heading.className = "detail-fact-heading";
     heading.textContent = "Qualifying Skills";
     const list = document.createElement("ul");
@@ -513,12 +518,12 @@ function appendRuleDetails(
     container.append(group);
   }
 
-  appendRuleFactGroup(container, rule, "restrictions", "Restrictions");
-  appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples");
-  appendImmunityCases(container, rule);
+  appendRuleFactGroup(definitionContainer, rule, "restrictions", "Restrictions", headingTag);
+  appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples", headingTag);
+  appendImmunityCases(container, rule, headingTag);
 
   container.append(...beforeRelations);
-  appendRuleRelations(container, rule);
+  appendRuleRelations(container, rule, headingTag);
 
   for (const [index, note] of (rule.facts?.sourceNotes || []).entries()) {
     const paragraph = document.createElement("p");
@@ -528,7 +533,7 @@ function appendRuleDetails(
     label.textContent = "Source context: ";
     paragraph.append(label);
     appendMaintainedText(paragraph, rule.fact_tokens?.sourceNotes?.[index], note);
-    container.append(paragraph);
+    sourceContainer.append(paragraph);
   }
 
   const applicability = includeApplicability && !rule.citations?.length
@@ -537,11 +542,11 @@ function appendRuleDetails(
     const context = document.createElement("p");
     context.className = "detail-source";
     context.textContent = applicability;
-    container.append(context);
+    sourceContainer.append(context);
   }
 
   if (rule.citations?.length) {
-    container.append(rulesCitationList(rule.citations, { includeLocationDetails }));
+    sourceContainer.append(rulesCitationList(rule.citations, { includeLocationDetails }));
   }
 }
 
@@ -623,6 +628,30 @@ export function levelEffectsSection(rules) {
   return section;
 }
 
+function ruleTitlebar(rule, titleTag, headerContent = []) {
+  const header = document.createElement("header");
+  header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
+  const title = document.createElement(titleTag);
+  title.textContent = rule.name;
+  header.append(title);
+  const badgeRow = ruleBadgeRow(rule);
+  if (badgeRow) header.append(badgeRow);
+  header.append(...headerContent);
+  return header;
+}
+
+function appendRuleSupplements(container, rule, { includeApplicability, includeLocationDetails, headingTag = "h4" }) {
+  for (const supplement of rule.supplements || []) {
+    const supplemental = document.createElement("div");
+    supplemental.className = "rules-supplement";
+    const supplementTitle = document.createElement(headingTag);
+    supplementTitle.textContent = "Additional rules";
+    supplemental.append(supplementTitle);
+    appendRuleDetails(supplemental, supplement, { includeApplicability, includeLocationDetails });
+    container.append(supplemental);
+  }
+}
+
 export function rulesReferenceArticle(
   rule,
   {
@@ -636,14 +665,7 @@ export function rulesReferenceArticle(
   const article = document.createElement("article");
   article.className = "surface surface--subtle detail-section";
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
-  const header = document.createElement("header");
-  header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
-  const title = document.createElement("h3");
-  title.textContent = rule.name;
-  header.append(title);
-  const badgeRow = ruleBadgeRow(rule);
-  if (badgeRow) header.append(badgeRow);
-  header.append(...headerContent);
+  const header = ruleTitlebar(rule, "h3", headerContent);
   article.append(header, ...leadingContent);
   appendRuleDetails(article, rule, {
     includeBadges: false,
@@ -652,15 +674,7 @@ export function rulesReferenceArticle(
     includeLocationDetails,
   });
 
-  for (const supplement of rule.supplements || []) {
-    const supplemental = document.createElement("div");
-    supplemental.className = "rules-supplement";
-    const supplementTitle = document.createElement("h4");
-    supplementTitle.textContent = "Additional rules";
-    supplemental.append(supplementTitle);
-    appendRuleDetails(supplemental, supplement, { includeApplicability, includeLocationDetails });
-    article.append(supplemental);
-  }
+  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails });
   return article;
 }
 
@@ -675,5 +689,61 @@ export function rulesReferenceSection(
   section.append(heading, ...rules.map((rule) => rulesReferenceArticle(
     rule, { includeLocationDetails },
   )));
+  return section;
+}
+
+// A Skill definition is a self-contained visual card. Keep the fragment
+// anchor on the complete reference so existing links still reach all evidence.
+export function skillReferenceArticle(rule, {
+  titleTag = "h3",
+  includeApplicability = true,
+  includeLocationDetails = false,
+} = {}) {
+  const article = document.createElement("article");
+  article.className = "skill-reference-entry";
+  if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
+
+  const description = document.createElement("div");
+  description.className = "skill-reference-description";
+  const card = document.createElement("div");
+  card.className = "surface surface--subtle skill-card";
+  card.append(ruleTitlebar(rule, titleTag));
+
+  const sources = document.createElement("section");
+  sources.className = "skill-reference-sources";
+  const headingTag = titleTag === "h2" ? "h3" : "h4";
+  article.append(card);
+  appendRuleDetails(article, rule, {
+    includeBadges: false,
+    includeApplicability,
+    includeLocationDetails,
+    summaryContainer: description,
+    definitionContainer: card,
+    sourceContainer: sources,
+    headingTag,
+  });
+  if (description.childElementCount) article.prepend(description);
+  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, headingTag });
+  if (sources.childElementCount) {
+    const heading = document.createElement(headingTag);
+    heading.className = "detail-fact-heading";
+    heading.textContent = "Sources";
+    sources.prepend(heading);
+    article.append(sources);
+  }
+  return article;
+}
+
+export function skillReferenceSection(rules, headingText = "") {
+  const section = document.createElement("section");
+  section.className = "detail-group rules-reference skill-reference";
+  if (headingText) {
+    const heading = document.createElement("h2");
+    heading.className = "detail-heading";
+    heading.textContent = headingText;
+    section.append(heading);
+  }
+  const titleTag = headingText ? "h3" : "h2";
+  section.append(...rules.map((rule) => skillReferenceArticle(rule, { titleTag })));
   return section;
 }

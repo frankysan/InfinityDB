@@ -3,7 +3,7 @@ import { optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { renderUnitRows } from "./unit-list.js";
-import { gameplayVariantRules, rulesReferenceSection } from "./rules-reference.js";
+import { gameplayVariantRules, skillReferenceSection } from "./rules-reference.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
@@ -239,7 +239,7 @@ function variantSection(variant, parameterSemantics) {
   section.className = "surface surface--clipped content-frame army-profile";
   const heading = document.createElement("summary");
   heading.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
-  const title = document.createElement("h2");
+  const title = document.createElement("h3");
   title.textContent = formatVariantName(variant, parameterSemantics);
   const count = document.createElement("span");
   count.className = "section-index";
@@ -337,7 +337,7 @@ function contextualSkillRules(skill) {
       applicable_scenarios: variant.scenarios,
       citations,
     };
-    section.append(rulesReferenceSection([rule], contexts.join(" · ")));
+    section.append(skillReferenceSection([rule], contexts.join(" · ")));
   }
   return section;
 }
@@ -385,8 +385,8 @@ function render(skill) {
     children.push(context);
   }
   if (skill.rules?.length) {
-    children.push(rulesReferenceSection(
-      skill.rules, skill.context_variants?.length ? "Common mechanics" : "Rules reference",
+    children.push(skillReferenceSection(
+      skill.rules, skill.context_variants?.length ? "Common mechanics" : "",
     ));
   }
   const applicable = applicableContexts(skill);
@@ -394,7 +394,7 @@ function render(skill) {
   const contextualRules = contextualSkillRules(skill);
   if (contextualRules) children.push(contextualRules);
   const variantRules = gameplayVariantRules(variants);
-  if (variantRules.length) children.push(rulesReferenceSection(variantRules, "Variant rules"));
+  if (variantRules.length) children.push(skillReferenceSection(variantRules, "Variant rules"));
   const context = restrictionsData && restrictionsContextSection(
     restrictionsData, (skill.rules || []).map((rule) => rule.id),
   );
@@ -404,8 +404,13 @@ function render(skill) {
   if (faqItems.length) children.push(faqRulingsSection(faqItems));
   const exactSection = exactVariantUsageSection(exactUsage, currentSkill || skill);
   if (exactSection) children.push(exactSection);
-  children.push(sections);
-  sections.append(...variants.map((variant) => variantSection(variant, skill.parameter_semantics)));
+  if (variants.length) {
+    const heading = document.createElement("h2");
+    heading.className = "detail-heading";
+    heading.textContent = "Unit usage";
+    sections.append(heading, ...variants.map((variant) => variantSection(variant, skill.parameter_semantics)));
+    children.push(sections);
+  }
   content.replaceChildren(...children);
   status.hidden = true;
   content.hidden = false;

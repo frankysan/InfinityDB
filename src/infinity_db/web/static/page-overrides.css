@@ -1478,7 +1478,7 @@ svg.scenario-map .label {
 }
 
 /* Keep linked rule cards visible below the sticky navigation bar. */
-.rules-reference .detail-section[id] {
+.rules-reference :is(.detail-section, .skill-reference-entry)[id] {
   scroll-margin-top: 6rem;
 }
 

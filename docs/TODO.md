@@ -76,7 +76,8 @@ Use these links to jump directly to a workstream:
   - [ ] Review current desktop/mobile layouts for Dodge, Immunity, Martial
     Arts, MULTI Rifle, Hacking Device Plus and MediKit; identify redundant
     wrappers, inconsistent typography, spacing and section ordering.
-  - [ ] Extract a reusable, visually identifiable Skill card containing only
+    Dodge and Immunity reviewed in the Skill pilot; four pages remain.
+  - [x] Extract a reusable, visually identifiable Skill card containing only
     the existing title row (name, labels and Skill types), Requirements,
     Effects and Restrictions. Give the three fact headings distinct,
     theme-aware amber, green and red treatments inspired by the official Wiki.
@@ -85,8 +86,9 @@ Use these links to jump directly to a workstream:
     reference heading.
   - [ ] Render clarifications/examples, reviewed interactions, FAQ, Related
     rules, sources/source discrepancies and Unit usage outside the card.
-    Use a consistent hierarchy and ordering across detail pages; keep
-    provenance, uncertainty, contextual links and developer-only boundaries.
+    Skill detail pages now separate these from the definition card.
+    Extend consistent hierarchy and ordering to Weapon and Equipment pages;
+    keep provenance, uncertainty, contextual links and developer-only boundaries.
     Reserve a distinct Compare with section for editorial comparisons.
   - [ ] Reuse the same Skill card on Scenario pages and other applicable
     references, preserving exact contextual definitions and existing links.
