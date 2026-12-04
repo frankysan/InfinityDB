@@ -92,8 +92,8 @@ accents mixed with the active theme's surface colors; retain text labels
 and readable contrast. Clarifications, reviewed interactions, Related rules,
 source notes, citations and additional contextual material remain outside the
 card and retain their semantic markup and fragment navigation. Omit empty
-groups. Use a stronger two-pixel outline and the shared theme-aware card
-shadow to distinguish the definition from surrounding reference material.
+groups. Use a stronger two-pixel outline and the dedicated theme-aware Skill
+card shadow to distinguish the definition from surrounding reference material.
 The same Skill card is intended for Scenario Skill references after
 the detail-page pilot is accepted.
 

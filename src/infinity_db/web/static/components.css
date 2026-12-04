@@ -1536,7 +1536,7 @@ h1>span {
 .skill-card {
   min-width: 0;
   border: 2px solid var(--color-border-strong);
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow-skill-card);
   overflow-wrap: anywhere;
   --color-skill-requirements: var(--color-status-warning-indicator);
   --color-skill-effects: var(--color-status-history-addition);
