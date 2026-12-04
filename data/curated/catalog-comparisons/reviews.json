@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-b-pong-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:b-pong",
+        "scenario:its-18@2026.09.11:b-pong"
+      ]
+    },
+    {
+      "facet": "scenario-crossing-lines-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:crossing-lines",
+        "scenario:its-18@2026.09.11:crossing-lines"
+      ]
+    },
+    {
+      "facet": "scenario-hardlock-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:hardlock",
+        "scenario:its-18@2026.09.11:hardlock"
+      ]
+    },
+    {
       "facet": "scenario-area-of-interest-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:area-of-interest",
@@ -8473,6 +8494,36 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:b-pong": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5bb6b6f0101b65fdb2d6a09491bd69e715c6006a5769216624283647fdc757c1",
+      "reason": "Reviewed round-end control and enemy-half scoring, previous-position relocation, Console activation restrictions, chart-backed footprints, Magnetize and terminology differences, historical Tactical Support and No Quarter. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:b-pong": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dc8ac41b90dfc7ec61e4908fcdf4dc899b868c074763f46acecfce874be30705",
+      "reason": "Reviewed matching scoring and geometry, bilingual relocation origin, Beacon diameter, control timing, Console activation restrictions and Magnetize differences, and No Quarter. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:crossing-lines": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d23fb2300898f05d9bae071563a6694f6435fd19a47704fba5239287234618fd",
+      "reason": "Reviewed split deployment and central cap, Dead Zone scoring, Antenna activation, historical table-width and representation discrepancies, compulsory HVT deployment, Shasvastii and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:crossing-lines": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f5acf82635a95e63c11359d3b4cf41d1333a92a20472d61a3cc110fa1a5c68e3",
+      "reason": "Reviewed matching split deployments, Dead Zone and Antenna scoring, explicit HVT and Classified exclusion, Shasvastii discrepancy, Superior Deployment restriction and endings. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:hardlock": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "df23856149bc8394179d1ba172b511087300dabd464aef0715f3694924bb49d3",
+      "reason": "Reviewed owner-specific Beacon positions, pickup and physical control, reversible Console activation, scoring, bilingual Normal State and terminology differences, Tactical Support and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:hardlock": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "05d027a37354a4bca6403c5d6647ea3e19b03e1a4cd3bc6f9ea27a1018bb798a",
+      "reason": "Reviewed matching Beacon and Console scoring, pickup, activation, geometry, bilingual carrier-state and terminology differences, Specialist rules and endings. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:area-of-interest": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c2a0133026d3a0f160e24473845b5b5676ceb4e30236ffed6ebbaff9168463ee",
@@ -17017,6 +17068,181 @@
             121
           ],
           "section": "Último Lanzamiento"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:b-pong|scenario:its-18@2026.09.11:b-pong": {
+      "status": "accepted",
+      "fingerprint": "bb72d1655703716689eb0a86d4e54cec129e5d17c2a5b96326b1ca3447c89406",
+      "reason": "Shared mobile Beacon and physical Console control objectives, with source-specific differences in Beacon movement and activation constraints.",
+      "description": "Both B-Pong versions award 2 OP for moving the Tracking Beacon into the enemy half at game end, up to 3 each for round-end Beacon control and control of at least one Console, and 2 Classified OP. Both use a central Beacon, two quarter-width Consoles, 12/16-inch deployment depths, an Exclusion Zone and No Quarter. Historical English and Spanish measure relocation from the Beacon's previous position and impose no Trooper contact plus one successful Console activation per Specialist per round. ITS 18 English retains these restrictions; Spanish measures relocation from the acting Trooper and omits the two Console activation restrictions. Its Spanish Beacon control definition says game end despite round-end objectives. The historical 25 mm Beacon footprint is chart-backed; ITS 18 specifies conflicting 40 mm English and 25 mm Spanish scenery diameters. Preserve Magnetize distance and activation terminology differences rather than treating the two current languages as interchangeable.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            13
+          ],
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            14
+          ],
+          "section": "Diámetro de los Tokens de ITS"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:crossing-lines|scenario:its-18@2026.09.11:crossing-lines": {
+      "status": "accepted",
+      "fingerprint": "909176b168c003a97b218a981775de5d12e574944a9fa03becd83b2893185eb3",
+      "reason": "Same split deployments, Dead Zone domination and reversible Antenna objectives, with a historical HVT deployment distinction.",
+      "description": "Both Crossing Lines versions score up to 6 OP for round-end Dead Zone domination, 2 for dominating both at game end and 2 for activated Antennas; neither has Classified Objectives. Each player has a rear Deployment Zone and an exchanged central strip zone limited to 75 Army Points during deployment. Both use the intervening Dead Zones, two centerline Antennas, Specialist WIP activation that can be reversed, Baggage domination bonus, the Superior Deployment prohibition except Impersonation, and three-round/Retreat! endings. ITS 17 excludes Secure HVT and Secure Treasure but does not exempt compulsory HVT Model deployment, so one HVT per player remains; ITS 18 explicitly excludes HVT Models and the Classified Deck. The historical English central-strip width inconsistency is reconciled by the maps and Spanish table. ITS 17 Spanish specifies Console A rather than Transmission Antenna Tokens (both 40 mm); ITS 18 agrees on Transmission Antennas. Both retain bilingual Shasvastii eligibility differences.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            51,
+            52,
+            53,
+            54
+          ],
+          "section": "Crossing Lines"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44,
+            45
+          ],
+          "section": "Cruce de Líneas"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            26,
+            27
+          ],
+          "section": "High Value Target (HVT) Model"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            27,
+            28
+          ],
+          "section": "Miniatura HVT"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66
+          ],
+          "section": "Crossing Lines"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66
+          ],
+          "section": "Cruce de Líneas"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:hardlock|scenario:its-18@2026.09.11:hardlock": {
+      "status": "accepted",
+      "fingerprint": "857ee4bdf68a5f7748620e71d4fb5d93edf8720b942fbcaa1f852619281dc712",
+      "reason": "Independent season sources retain the same owner-specific Beacon pickup, control and reversible Console activation structure.",
+      "description": "Both Hardlock versions award up to 3 OP for round-end enemy Beacon control, 1 for denying enemy control of one's own Beacon at game end, 2 for more activated Consoles, up to 3 for activated Consoles and 1 Classified OP. Two owner-specific Beacons begin at the inner Deployment Zone edges; three Consoles lie on the centerline. Picking up the enemy Beacon requires an activated Console and eligible Silhouette contact, but no Roll. Only Models carry Beacons, with Baggage increasing capacity to two; control requires uncontested non-Null Models in contact. Specialist WIP activation is reversible. English requires a friendly transferring carrier in Normal State, whereas Spanish omits this condition and uses Connected Console wording; both differences persist. Both retain deployment contact restrictions and three-round/Retreat! endings; ITS 17 specifies one Tactical Support option.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "Hardlock"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Hardlock"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            49,
+            50,
+            51,
+            52
+          ],
+          "section": "Hardlock"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            127,
+            128,
+            129,
+            130
+          ],
+          "section": "Hardlock"
         }
       ]
     },

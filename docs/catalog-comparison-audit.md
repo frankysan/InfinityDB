@@ -6796,6 +6796,20 @@ Report: `local/research/catalog-comparisons/systematic-300-final.json`.
 1,678/1,699 items reviewed; nineteen of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 301 — versioned B-Pong, Crossing Lines and Hardlock
+
+Compared three season-specific mission pairs using four hash-verified
+English/Spanish PDFs and previously reviewed geometry. B-Pong retains
+scoring while current bilingual relocation, diameter, control timing
+and Console restrictions differ. Crossing Lines retains scoring and
+split deployments but explicitly removes HVT Models in ITS 18.
+Hardlock retains Beacon and Console mechanics and bilingual differences.
+
+Report: `local/research/catalog-comparisons/systematic-301-final.json`.
+914 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,684/1,699 items reviewed; twenty-five of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
