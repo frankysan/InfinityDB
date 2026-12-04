@@ -6810,6 +6810,23 @@ Report: `local/research/catalog-comparisons/systematic-301-final.json`.
 1,684/1,699 items reviewed; twenty-five of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 302 — versioned Corporate Appropriation, Critical Intervention and Akial Interference
+
+Compared three season-specific mission pairs using four hash-verified
+English/Spanish PDFs and previously reviewed geometry. Corporate
+Appropriation retains scoring with current bilingual targeting, ADS and
+capture differences. The curated Panoply charts agree; historical PDF
+text column ordering does not establish a chart change. Critical
+Intervention retains asymmetric awards and distinguishes the printed
+Defender sum from mutually exclusive objectives, with current Turret
+reaction and STR wording differences. Akial Interference retains card
+mechanics and the unresolved Emit retry restriction.
+
+Report: `local/research/catalog-comparisons/systematic-302-final.json`.
+917 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,690/1,699 items reviewed; thirty-one of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-corporate-appropriation-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:corporate-appropriation",
+        "scenario:its-18@2026.09.11:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-critical-intervention-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:critical-intervention",
+        "scenario:its-18@2026.09.11:critical-intervention"
+      ]
+    },
+    {
+      "facet": "scenario-akial-interference-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:akial-interference",
+        "scenario:its-18@2026.09.11:akial-interference"
+      ]
+    },
+    {
       "facet": "scenario-b-pong-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:b-pong",
@@ -8494,6 +8515,36 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:corporate-appropriation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c03595cde3be2fca0c34ae13e44cc38fe560aa79d476ff1f722b38f7c556fb45",
+      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:corporate-appropriation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2a82580e798afc800c685cd4ab6053fbd949ac4f8c1dbd4fcedba9b1030108f9",
+      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:critical-intervention": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "29cfda0d3dc8779dab70e3a412206d1e4bc928e9df83df3a4d1fe2806b9d6e93",
+      "reason": "Reviewed role-specific scoring and six thresholds, printed award sum, Defender Command Token choices, enemy Model reactions, STR 1 in both languages, Data Pack and Inhibitor, room geometry, INTELCOM and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:critical-intervention": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5be2cda370fa928255838e881d9ed0cf09afa779b4280556a9e648c5506b8710",
+      "reason": "Reviewed matching asymmetric objectives, deployment and defense options, Attacker Model reaction wording, Spanish STR omission, extraction and Inhibitor, bilingual room, Shasvastii and INTELCOM differences and endings. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:akial-interference": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "557a566ac74a2044bc269fdbf2fe238348caa439e4d9d3592f6f5366da60b5b4",
+      "reason": "Reviewed Common and Private scoring, round card selection, redundancy, four single-use HVTs, Secure HVT/Treasure exclusion, Emit and Filter and retry ambiguity, historical Tactical Support and endings. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:akial-interference": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2c53aa54899273d20a4cce177f4eba78492878cbacdbafccb9acb1150dc85aed",
+      "reason": "Reviewed matching scoring, public and private card mechanics, redundancy, four single-use HVTs, Secure HVT exclusion, Emit and Filter and retry ambiguity, geometry and endings. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "5bb6b6f0101b65fdb2d6a09491bd69e715c6006a5769216624283647fdc757c1",
@@ -16916,6 +16967,174 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:corporate-appropriation|scenario:its-18@2026.09.11:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "4a55999d5792f2ae9be34d597bfcdd2144847b226e094f9ab91e34745ab7c634",
+      "reason": "Shared asymmetric Prototype ownership, capture and destruction scoring, with current bilingual targeting and defense differences.",
+      "description": "Both versions award 2 OP for capturing the enemy Prototype plus 1 for bringing it home, either 3 for destroying one's own Prototype or 1 for keeping it intact and uncaptured, 1 for more Panoply acquisitions and up to 3 Classified OP. Both use two Prototypes and two Panoplies, second-player ownership assignment, ARM/BTS 6 and STR 3, ADS fixed CC Roll 8, Anti-materiel CC or D-Charges damage, first-round protection, no-roll pickup and the Baggage movement exception. Both ITS 17 languages prohibit attacks also affecting other Troopers and all attacker CC Attribute MODs. ITS 18 English omits the collateral clause and retains the all-MOD prohibition; Spanish retains collateral protection but prohibits only positive MODs. ITS 18 English explicitly limits capture-disqualifying enemy contact to non-Null Models, unlike its Spanish wording. Historical Reinforcements suitability differs by language; both ITS 18 languages support it. The reviewed curated Panoply tables agree; no chart change is established from ambiguous historical text extraction.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "section": "Apropiación Corporativa"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:critical-intervention|scenario:its-18@2026.09.11:critical-intervention": {
+      "status": "accepted",
+      "fingerprint": "a76a536e3055a0bb5bc40601294ac8b92cf7ee28c6cb96865af3a463cf364aae",
+      "reason": "Matching role-specific scoring, Server Room geometry and Data Pack/Inhibitor mechanics, with version-specific Turret wording and Profile.",
+      "description": "Both versions assign Attacker to first turn and Defender to second, with different objective awards and Army Point kill thresholds for all six game sizes. The printed awards sum to 10 OP for Attacker and 12 for Defender including Classified, although preventing extraction and killing the extractor are incompatible objectives; no unprinted cap is imposed. The Defender may spend an additional Command Token to activate the defense system or deploy up to 65 Army Points in the Server Room. Both retain Specialist WIP-6 extraction (normal WIP if unlocked), Inhibitor unlocking and defense toggling, room domination, INTELCOM and three-round/Retreat! endings. ITS 17 Turrets react to active enemy Models and both languages print STR 1; ITS 18 explicitly names Attacker Models, and its Spanish Profile omits STR while English retains 1. Both preserve bilingual room dimensions, gate access wording, Shasvastii and INTELCOM differences.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "section": "Critical Intervention"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "section": "Intervención Crítica"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "section": "Critical Intervention"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "section": "Intervención Crítica"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:akial-interference|scenario:its-18@2026.09.11:akial-interference": {
+      "status": "accepted",
+      "fingerprint": "e102017d759dc4c7693543d646f4bd5d39cce5d5a94db697cc6c31a3774f6562",
+      "reason": "Shared round-based public Classified Objectives, protected private objective and central Antenna card interactions.",
+      "description": "Both versions award up to 6 OP for completed Common Classified Objectives, 1 for more completed Classified Objectives at game end, 1 total for completing at least one per round even if subsequently canceled, and 2 for the Private Classified Objective. Both use two public Common cards per round, matching-name redundancy, four single-use HVTs per player and a central Akial Antenna. Specialist Emit uses a completed Common card with a matching symbol to cancel an opponent's completed Common objective after a WIP Roll; Filter replaces a current Common card without a Roll. Private objectives cannot fuel or be canceled by interference. Both retain the unresolved once-per-round versus failed-roll retry wording, deployment contact restrictions and three-round/Retreat! endings. ITS 17 explicitly excludes both Secure HVT and Secure Treasure, whereas ITS 18 names Secure HVT only.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "Interferencia Akial"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Akial Interference"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Interferencia Akial"
+        }
+      ]
+    },
     "scenario:its-17@0.2:area-of-interest|scenario:its-18@2026.09.11:area-of-interest": {
       "status": "accepted",
       "fingerprint": "18ca6243ba32e52d5907df27e6366b32ac2c2156727fdde951de09f4e04b0cfe",
