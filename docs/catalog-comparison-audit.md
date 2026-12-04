@@ -6556,6 +6556,19 @@ Report: `local/research/catalog-comparisons/systematic-282-final.json`.
 1,626/1,699 items reviewed, including 705/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 283 — elite infiltrating ninja
+
+Reconciled all 46 Saito Tōgan occurrences and both Oniwaban occurrences across
+46 archive members. Preserved the five standard versus 41 mercenary Saito
+entries and the Druze-specific Specialist Operative package. Distinguished
+concealment, Bangbomb, Smoke Grenades, infiltration and close-combat modifiers,
+demolition and Lieutenant alternatives. Preserved previous Oniwaban comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-283-final.json`.
+880 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,627/1,699 items reviewed, including 706/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
