@@ -2,8 +2,8 @@
 
 **Project domain:** Data processing
 
-This document owns the shared Core/ITS scenario definition, configuration,
-scoring and geometry model. [Season publication ownership](season-publication-ownership.md)
+This document owns the shared Core, ITS and casual scenario definition,
+configuration, scoring and geometry model. [Season publication ownership](season-publication-ownership.md)
 owns authority and selection; [ITS database](its-season-database.md)
 owns season-specific schema, registered source libraries and reviewed
 mission/diagram evidence. The [curated format](../data/curated/README.md)
@@ -130,7 +130,8 @@ sharing definitions does not combine independent official source histories.
 Only current applicable versions remain player-facing by default.
 
 The complete builder registers the source and any shared library explicitly;
-ITS 17 uses its pinned authoring library, ITS 18 remains source-local.
+ITS 16 and ITS 17 use their respective pinned authoring libraries;
+ITS 18 remains source-local.
 Library, source and selected publication hashes are validated, and compiled
 season databases remain independent. Current reviewed cross-context
 Skill consolidation does not establish that all season mechanics are
@@ -142,7 +143,7 @@ replay remain future work in [TODO](TODO.md#its-scenarios-and-game-tools).
 The 2026 Halloween publication is a separate casual mission, not a Core or
 ITS membership. Both 12-page English and Spanish PDFs match the pinned
 identities in the [data lifecycle](../data/README.md). This is source-review
-evidence, not an implemented publication. Page references identify both PDF
+evidence supporting the implemented casual publication. Page references identify both PDF
 file and printed pages. The Slasher profile tables and decision-tree arrows
 were inspected visually in both languages.
 
@@ -248,7 +249,7 @@ one language or treat these as corrections:
   +1B shown in both selection tables and the ES profile. EN smoke
   branch specifies two grenades, ES does not specify a count.
 
-**Implementation boundary:** extend the common configuration contract
+**Implemented contract:** the common configuration contract is extended
 to support a fixed battlefield independently of Army Points, and
 represent role-specific victory without numeric awards. Keep a
 scenario-local combined SWC cap distinct from the existing per-Army
@@ -258,8 +259,8 @@ may illustrate the center start and example placements, but must
 distinguish illustrative positions and unresolved placement rules
 from official coordinates. Keep Slasher profiles and ordered decision
 branches scoped to this publication, with source-specific variants;
-do not evaluate live match state. Publication registration, selection,
-browser rendering and source-aware validation are still required.
+do not evaluate live match state. The implemented publication registration,
+selection, browser rendering and validation contracts are described below.
 
 ### Fixed-battlefield reference contract (implemented validation)
 

@@ -296,8 +296,9 @@ diagram and focused browser acceptance. All 36 season-mission definitions
 (216 setups) have been reviewed; known source discrepancies remain disclosed.
 See [release browser acceptance](its-season-database.md#release-browser-acceptance).
 Final-candidate acceptance is governed by [the release checklist](releasing.md).
-Season 16 Part II and Survival Horror are active additions; the initial
-local source inventory is recorded in the [data lifecycle](../data/README.md).
+ITS 16 Part II and Survival Horror are implemented and registered in the
+development build; outstanding acceptance and source-scope work is below.
+The pinned source inventory is in the [data lifecycle](../data/README.md).
 
 - [ ] Extend the versioned ITS reference library to remaining archived seasons
   and historical revision browsing as appropriate. ITS 17 V0.2 and ITS 18
@@ -317,28 +318,22 @@ local source inventory is recorded in the [data lifecycle](../data/README.md).
     bilingual discrepancies, optional Extras and reusable components as
     justified by further publication or historical replay. All six original
     PDFs are pinned; do not infer cross-revision or cross-season equivalence.
-  - [ ] Add ITS Season 16 Part II (N5-compatible revision), keeping original
-    N4-era Season 16 distinct. Both V0.2 language originals are hash-pinned.
-    Start with the [cross-season reuse findings](its-season-database.md#initial-its-16-part-ii-cross-season-comparison).
-    Establish the applicable historical N5 revision without implying current
-    N5.3 equivalence. Curate the 18
-    standard and five Direct Action missions, with cited scoring, objectives,
-    six game sizes, geometry, marker sizes, Classified Objectives, Tactical
-    Support and scenario rules. Review reusable definitions against both
-    languages and retain season-specific differences. Register an independent
-    ITS 16 publication only after its complete mission baseline is validated.
-    Review Resilience Operations separately as a tournament format and
-    Stealth Operations as a mid-season event rule, not additional missions.
-    Include the new versions in the catalog comparison inventory.
-  - [ ] Add the official 2026 Halloween scenario, Survival Horror, as a
-    separate casual-game publication, not an ITS season or Core mission.
-    Review both source PDFs and model the cooperative survivor roles,
-    optional human-controlled or autonomous Slasher, fixed table and setup,
-    scenario-local profiles, upgrades, decision trees and victory conditions.
-    Extend the shared scenario definition, selection and renderer contracts
-    only where their current Army Points/SWC and Objective Points assumptions
-    cannot represent these facts. Do not invent six game sizes or numeric
-    scoring; preserve explicit source discrepancies and contextual rules.
+  - [ ] Complete ITS 16 Part II V0.2 source and diagram acceptance.
+    All 23 missions, six Army Points choices, independent registration and
+    comparison inventory are implemented. Establish historical N5 compatibility
+    without implying N5.3 equivalence, keeping the original N4-era Season 16
+    distinct. Finish reviewing season-wide rules and event scope, including
+    Resilience Operations as a tournament format and Stealth Operations as
+    a mid-season event rule, not additional missions. Retain the bilingual
+    discrepancies and remaining diagram checks identified in the
+    [ITS 16 integration evidence](its-season-database.md#initial-its-16-part-ii-cross-season-comparison).
+  - [ ] Complete Survival Horror visual and source-aware acceptance against the
+    pinned bilingual PDFs. Its independent casual publication, fixed setup,
+    victory conditions, scenario-local profiles, decision graphs, scoped Skills
+    and comparison inventory are implemented. Preserve unresolved source
+    discrepancies and verify the final presentation, including labelled
+    decision branches, without treating player-selected placements as fixed
+    official coordinates. See the [scenario data model](data-model-scenarios.md#fixed-battlefield-reference-contract-implemented-validation).
 
 - [ ] **Data processing + Web frontend:** Extend the shared scenario geometry
   model and SVG renderer only when later seasonal content or the scenario

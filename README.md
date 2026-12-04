@@ -87,17 +87,14 @@ its application metrics.
   catalogs, including reviewed current weapons not yet used by an Army Unit,
   with reverse Unit usage links where that relationship applies. Search and filter state
   uses compact self-contained share links while legacy explicit query parameters remain readable.
-- Provides independently selectable ITS Season 17 V0.2 (16 reviewed scenarios)
-  and Season 18 September-hotfix (20 reviewed scenarios), including
-  Battleground, Annihilation, Crossing Lines,
-  Double Bind, The Dig, Cutthroat, Superiority, Uplink Center, Hardlock,
-  B-Pong, Akial Interference, Evacuation, Neutralization, Provisioning,
-  Area of Interest, Data-Harvest, Last Launch, Corporate Appropriation, Outbreak
-  and Critical Intervention, with game-size deployment maps, scoring,
-  reviewed source citations, and explicit Double Bind Main Objective choices.
-  All twenty Season 18 and sixteen Season 17 missions are represented;
-  earlier revisions remain preserved as research evidence, and known source
-  discrepancies are disclosed on the relevant scenario pages.
+- Provides independently selectable ITS Season 16, Part II: Uncharted Horizons
+  (V0.2, 23 missions), ITS Season 17: Seekers (V0.2, 16 missions) and
+  ITS Season 18: Overheat (September hotfix, 20 missions) in the v1.4.0
+  development branch. All missions in those revisions are represented with
+  game-size maps, scoring, source citations and contextual rules, including
+  explicit Double Bind Main Objective choices. Known source discrepancies
+  remain visible. ITS 16 is paired with N5.3 for presentation; historical
+  rules compatibility review remains outstanding.
 - Includes global search with live navigation suggestions and live full results, plus a
   live-filtering federated Glossary across player-facing reference domains, with
   canonical Equipment, embedded Attributes, scoped Game terms and searchable Weapon Properties
@@ -124,10 +121,13 @@ its application metrics.
   reference presents 17 reviewed objects in individual cards, retaining disputed
   or unknown attributes and verified delivery/Unit-use context.
 - Includes a browsable **Scenarios** reference with four N5.3 Core missions
-  and independently selectable ITS Season 17/18 missions. Explicit
-  Army Points selection, structured setup/objectives/scoring, scenario Rules
-  and Skills, source-verification notes and deterministic maps all derive
-  from maintained scenario definitions. Maps can be saved as standalone SVGs
+  and independently selectable ITS seasons, plus a separate Casual Scenarios
+  collection. Points-based missions have explicit Army Points selection and
+  structured setup, objectives and scoring. Survival Horror instead has fixed
+  setup, role-specific victory conditions, local Slasher profiles and expandable
+  Active Turn and ARO decision graphs. Scenario Rules and Skills,
+  source-verification notes and deterministic maps derive from maintained
+  scenario definitions. Maps can be saved as standalone SVGs
   using the browser's image context menu, with the selected theme and units.
   ITS scenarios include a collapsed Season Rules reference for season-wide
   rules and tournament/Extra policies. ITS Season 18 also offers optional

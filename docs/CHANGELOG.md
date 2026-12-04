@@ -12,17 +12,68 @@ are not retroactively relabeled.
 
 ### Player summary
 
-- ITS 16 actions now share existing Scenario Skill pages where their functions match,
-  with exact rules and citations retained for each scenario.
+- **Scenarios:**
+  - Added all 23 ITS Season 16, Part II: Uncharted Horizons (V0.2) missions,
+    including five Direct Action missions, with six Army Points choices,
+    scoring, scenario rules, battlefield maps and source citations.
+  - Added Survival Horror in a separate Casual Scenarios collection, with
+    fixed setup, cooperative Survivor and Slasher roles, scenario-specific
+    profiles, victory conditions and Active Turn and ARO decision graphs.
+  - Standardized ITS season titles and improved battlefield diagrams,
+    including placement rulers, Heating Unit markers, gates and plague areas.
+  - Consolidated equivalent ITS 16 actions into existing Scenario Skill pages
+    while retaining contextual rules and citations. Corrected the ITS 17
+    CivEvac and Casevac Skill classification.
+
+### Added
+
+- **Data processing + Web backend + Web frontend:** Added the independently
+  selectable ITS 16 Part II V0.2 publication with 18 standard missions and
+  five Direct Action missions. Its 69 battlefield configurations cover six
+  Army Points choices. Retained version-specific mechanics, scoring and
+  source discrepancies. ITS 16 is presented alongside current N5.3 rules;
+  this is not a declaration of historical N5.1 rules equivalence.
+- **Data processing + Web backend + Web frontend:** Added the official 2026
+  Halloween scenario, Survival Horror, as an independent casual publication.
+  It includes a fixed 48-inch battlefield without an Army Points selector,
+  role-specific setup and victory conditions without Objective Points, three
+  scenario-local Slasher profiles and expandable, labelled decision graphs.
+  Player-selected marker positions and divergent source readings remain explicit.
+
+### Changed
+
+- **Data processing + Web frontend:** Standardized season display titles:
+  ITS Season 16, Part II: Uncharted Horizons; ITS Season 17: Seekers; and
+  ITS Season 18: Overheat. Collection IDs and source revisions remain separate.
+- **Data processing + Web frontend:** Expanded battlefield map geometry and
+  visual guidance for ITS 16, including Heating Unit markers, schematic gates,
+  contiguous Panic Room plague bands and centreline-based Exclusion Zone
+  measurements.
+- **Data processing + Deployment:** Expanded the matched runtime database set
+  from four to six files, adding independent ITS 16 and Casual Scenarios
+  databases. Local serving and container deployments use the same complete set.
+- **Data processing:** Updated build provenance so descriptive package metadata
+  edits no longer invalidate database freshness after rebuilding with the new
+  manifest format. Build-relevant settings and source pins remain checked;
+  existing manifests retain their original validation rules.
 
 ### Fixed
 
 - **Data processing + Web backend:** Consolidated reviewed ITS 16 Scenario Skill
-  occurrences into existing Core/ITS canonical identities, retaining scoped routes.
+  occurrences into existing Core/ITS canonical identities, retaining scoped
+  routes, contextual rules and citations. Distinct actions remain separate.
+- **Data processing:** Corrected the ITS 17 CivEvac and Casevac catalog types
+  to Short Skill with the Movement Label, retaining the English/Spanish
+  source wording as a disclosed interpretation.
+- **Project infrastructure + Deployment:** Migrated Python package license
+  metadata to the supported setuptools format and included the MIT license
+  and third-party notices in the package and container build configuration.
 
-- **Project infrastructure + Deployment:** Migrated Python package license metadata to the
-  supported setuptools format and ensured that the MIT license and third-party notices
-  are included in installed packages and application containers.
+### Upgrade notes
+
+- **Deployment:** Upgrade the complete matched six-file database set together;
+  do not combine the new application with a four-file v1.3.1 database set.
+  See the [deployment guide](deployment.md).
 
 ## [1.3.1] - 2026-11-30
 

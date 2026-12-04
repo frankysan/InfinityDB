@@ -1,4 +1,4 @@
-# ITS Season 17 and 18 SQLite databases
+# ITS Season 16, 17 and 18 SQLite databases
 
 **Project domain:** Data processing
 
@@ -21,6 +21,13 @@ titles separate from the season display title.
 
 ## Current source and scope
 
+The development branch registers three independent ITS publications:
+ITS 16 Part II V0.2 (23 missions), ITS 17 V0.2 (16 missions) and ITS 18
+2026.09.11 (20 missions). ITS 16 is presented with N5.3; historical rules
+compatibility and season-wide scope review remain outstanding. See the
+[ITS 16 integration evidence](#initial-its-16-part-ii-cross-season-comparison).
+The following details describe the existing ITS 17/18 baseline.
+
 - **Input:** `data/curated/its/n5-its-season-18.json`, one maintained
   source-family file with explicit per-fact revision tags and field-level
   historical overrides. The original 2026.09.01 source-file hash
@@ -37,11 +44,11 @@ titles separate from the season display title.
   six Army Points configurations per mission, and three ITS-owned event policies
   for Spec-Ops, TEAM-OPS and optional Reinforcements. These policies are
   **not** new N5 core Rule definitions. There is no ITS-authored FAQ publication.
-- **Public selection:** Choose ITS Season 18 or 17 by season in Scenarios.
-  Their current authored revisions (2026.09.11 and 0.2, respectively) resolve
+- **Public selection:** Choose ITS Season 16, 17 or 18 by season in Scenarios.
+  Their current authored revisions (0.2, 0.2 and 2026.09.11, respectively) resolve
   automatically; explicit older revision links still fail closed without
   silently displaying replacement facts. Historical revision browsing remains deferred.
-- **Event context:** All 36 published missions carry `eventContext` with separate
+- **Event context:** All 36 ITS 17/18 missions carry `eventContext` with separate
   English and Spanish Reinforcements declarations (`suitable`, `not-suitable`,
   or `not-declared`). ITS 17 also records `tacticalSupportOptions` per player
   (including explicit zeroes), distinct from Tactical Objectives. The ITS 17
@@ -444,11 +451,12 @@ end of the revealing Order. Preserve the Designated Target profile
 (EN/ES p. 12), distinct decoy scoring and no Classified Deck.
 Both missions pin the shared three-round and Retreat! endings.
 This completes the 18 standard missions and five Direct Action
-missions of the Part II V0.2 inventory. The pilot is not yet a complete
-season publication: original diagrams, historical rules compatibility,
-season-wide rules and event scope still require review.
+missions of the Part II V0.2 inventory. All 23 missions are registered
+in the integrated development build. Remaining diagram and source acceptance,
+historical rules compatibility, season-wide rules and event scope are tracked
+in the [backlog](TODO.md#its-scenarios-and-game-tools).
 
-The local preview groups the five Direct Action missions separately,
+The scenario overview groups the five Direct Action missions separately,
 using the existing ITS 17/18 presentation. All three battlefield sizes
 of the nine refined missions have curated placement rulers. Exclusion
 Zone depth rulers measure from the centreline; Firefight's 150-point
@@ -457,7 +465,7 @@ invented centre offset. Gate widths are schematic, not rules-defined
 measurements. The progressive plague bands are static round boundaries,
 not a dynamic game-round selector.
 
-Build the 23-mission pilot outside the serving set:
+For historical research only, build the N5.1 pilot outside the serving set:
 
 ```powershell
 python -m tools.data.build_its_season --source data/curated/its/n5-its-season-16.json --shared-library data/curated/its/shared/its-cross-season-components-v1.json --output local/work/its/its_16_pilot.db --core-revision 5.1
@@ -1199,9 +1207,10 @@ serves independently without an on-disk authoring library. New libraries must
 retain byte-stable LF source text across systems, matching the repository
 `.gitattributes` policy and exact library SHA-256 pins.
 
-**Current registration:** ITS 18 remains source-local, while ITS 17 is
-registered with its pinned `its17-scenarios-v1.json` shared authoring library.
-Both compile to separate tracked SQLite files in the four-file runtime bundle;
+**Current registration:** ITS 18 remains source-local. ITS 17 uses its pinned
+`its17-scenarios-v1.json` authoring library; ITS 16 uses the pinned
+`its-cross-season-components-v1.json` library. Each compiles to a separate
+SQLite file in the six-file runtime bundle;
 source and library hashes, exact season/revision membership and independent
 citations are checked during build, application startup and deployment validation.
 

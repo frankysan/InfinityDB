@@ -387,9 +387,10 @@ copies/overlays, not mutate authoritative source publications or `rules_n5.db`.
 Its serialization follows the stateless-sharing direction below and its custom
 rule semantics follow `docs/data-model.md`.
 The implemented deterministic SVG projection covers all four N5.3 Core
-scenarios and the published ITS Season 17/18 missions. See the
+scenarios, ITS Seasons 16–18 and the fixed Survival Horror mission. See the
 [ITS database](its-season-database.md#release-diagram-acceptance) for reviewed
-season geometry and acceptance.
+season geometry and acceptance, and the [scenario data model](data-model-scenarios.md)
+for the casual publication's fixed battlefield and decision graphs.
 Point markers retain semantic marker identity;
 known marker types resolve through canonical marker metadata, including physical diameter where that
 affects the represented game object. N5.3 Domination requires a Console A Marker or same-diameter
