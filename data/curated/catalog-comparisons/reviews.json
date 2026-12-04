@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-cutthroat-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:cutthroat",
+        "scenario:its-18@2026.09.11:cutthroat"
+      ]
+    },
+    {
+      "facet": "scenario-battleground-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:battleground",
+        "scenario:its-18@2026.09.11:battleground"
+      ]
+    },
+    {
       "facet": "scenario-annihilation-cross-season",
       "endpoints": [
         "scenario:its-17@0.2:annihilation",
@@ -8417,6 +8431,26 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:battleground": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e28710f5b126b836653f08726efd8a0c549f8eca4295ab409cce18484c60d4a5",
+      "reason": "Reviewed three end-game Sectors, 1/3/4 OP scoring, exclusive Key Ops kill/threat awards, domination, Baggage, bilingual Shasvastii and VH eligibility differences, zero Tactical Support and three-round ending. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:battleground": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "0d7fc23a2f6df423c3cb92c0a153dc085e0b3b0a334724d4b2ddf9776a3ea27b",
+      "reason": "Reviewed three end-game Sectors, 2/3/5 OP scoring without Key Ops, domination, Baggage, bilingual Shasvastii differences and three-round ending. Accepted ITS 17 comparison."
+    },
+    "scenario:its-17@0.2:cutthroat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "617b830314f58a7667a08fe2d4ca62897cc938f156cdbfeb61d565b2283f37a7",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison."
+    },
+    "scenario:its-18@2026.09.11:cutthroat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b5e569085e93bda9fd53437a9e624fba4eca458a5dfd021e575a9928ac00a448",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison."
+    },
     "scenario:its-17@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "1455cb8f00df740da3cf1d001cda62c122db17ea1063609588a1f82d528365de",
@@ -16729,6 +16763,94 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:cutthroat|scenario:its-18@2026.09.11:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "4db609ae04caea97c368832ebdde0a4f95397a059ec6ea034325ceeb1cceea1d",
+      "reason": "Both versions reward greater enemy Army Points killed and Lieutenant elimination, with reinforced tactical link and forward deployment-zone geometry, but their special kill attribution and scoring differ.",
+      "description": "Both Cutthroat versions award 3 OP for killing more Army Points, 2 OP for equal positive Lieutenant kills or 3 OP for more Lieutenant kills. ITS 17 adds 1 OP for killing the enemy Key Ops and 3 OP for more kills by one's own Key Ops, which gains Dodge (+3) and Tactical Awareness. ITS 18 replaces those objectives with 4 OP for more Trooper kills by one's Lieutenants; its remaining Key Ops attribution text is an unresolved source issue, not a restored Key Ops mechanic. Both use 12/16-inch rear Deployment Zones, Reinforced Tactical Link, No Quarter, no HVT or Classified Deck, and three rounds. ITS 17 English excludes VH from Key Ops eligibility, unlike Spanish; Spanish also omits the historical Lieutenant-kill definition.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            86,
+            87,
+            88
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            91,
+            92,
+            93
+          ],
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            132,
+            133,
+            134
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            137,
+            138,
+            139
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:battleground|scenario:its-18@2026.09.11:battleground": {
+      "status": "accepted",
+      "fingerprint": "f012814e0b05555ee9612f3e3f85f3a428f383bf5f106c9766bd381db70a5643",
+      "reason": "The same end-game three-sector geometry and domination mechanics support direct comparison, with the historical Key Ops scoring replaced by more heavily weighted sector scoring.",
+      "description": "ITS 17 Battleground awards 1/3/4 OP for the near, central and far Sectors, plus either 2 OP for killing the opposing Key Ops or 1 OP for threatening it with a non-Null Model in its Zone of Control. ITS 18 removes Key Ops and awards 2/3/5 OP solely for the three Sectors. Both use end-game full-width Sectors 4 inches deep at 150 points or 8 inches at larger sizes, Victory Point domination, the half-base test, Baggage (+20 VP), no HVT or Classified Deck and a three-round limit. Both retain English/Spanish Shasvastii wording differences; historical Key Ops eligibility additionally differs over VH.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            83,
+            84,
+            85
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            88,
+            89,
+            90
+          ],
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            129,
+            130,
+            131
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            134,
+            135,
+            136
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
     "scenario:its-17@0.2:annihilation|scenario:its-18@2026.09.11:annihilation": {
       "status": "accepted",
       "fingerprint": "6c7f4aae99dbeeedefddcf84e1010c61dc7cab541f0ac2949544f40c3edab4ec",

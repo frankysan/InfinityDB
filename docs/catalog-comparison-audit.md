@@ -6752,6 +6752,21 @@ Report: `local/research/catalog-comparisons/systematic-297-final.json`.
 1,662/1,699 items reviewed; three of 40 scenarios reviewed.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 298 — versioned Cutthroat and Battleground
+
+Compared both ITS versions of Cutthroat and Battleground using four
+hash-verified English/Spanish PDFs and previously reviewed geometry.
+Cutthroat replaces historical Key Ops objectives with Lieutenant-led
+kills; residual Key Ops attribution wording remains a source issue.
+Battleground transfers Key Ops awards to near/far Sector scoring.
+Retained the bilingual eligibility, Lieutenant-kill and Shasvastii
+distinctions without changing curated mission definitions.
+
+Report: `local/research/catalog-comparisons/systematic-298-final.json`.
+905 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,666/1,699 items reviewed; seven of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
