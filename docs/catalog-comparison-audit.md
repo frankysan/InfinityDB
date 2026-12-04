@@ -6735,6 +6735,23 @@ Report: `local/research/catalog-comparisons/systematic-296-final.json`.
 All non-scenario inventory reviewed; 40 scenarios remain pending.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 297 — versioned Annihilation
+
+Reviewed ITS 17 V0.2, ITS 18 2026.09.11 and Core N5.3 Annihilation
+as distinct endpoints. ITS 17 uses the pinned shared scenario definition;
+ITS 18 uses its revisioned source family; Core composes typed components.
+Reused the existing PDF source-ID/file-page provenance format. All six
+English and Spanish PDF hashes matched their curated pins. Compared source
+text and previously reviewed geometry (see `its-season-database.md`).
+Both ITS versions share English scoring, No Quarter and three-round ending;
+Core differs at 350 points and has an additional all-Null ending. Preserved
+the separate Spanish scoring discrepancies and the ITS 350-point gap.
+
+Report: `local/research/catalog-comparisons/systematic-297-final.json`.
+903 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,662/1,699 items reviewed; three of 40 scenarios reviewed.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

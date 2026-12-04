@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-annihilation-cross-season",
+      "endpoints": [
+        "scenario:its-17@0.2:annihilation",
+        "scenario:its-18@2026.09.11:annihilation"
+      ]
+    },
+    {
+      "facet": "scenario-annihilation-core-its",
+      "endpoints": [
+        "scenario:its-17@0.2:annihilation",
+        "scenario:n5-core@5.3:annihilation"
+      ]
+    },
+    {
+      "facet": "scenario-annihilation-core-its",
+      "endpoints": [
+        "scenario:its-18@2026.09.11:annihilation",
+        "scenario:n5-core@5.3:annihilation"
+      ]
+    },
+    {
       "facet": "unit-irregular-motorcycle-assault",
       "endpoints": [
         "search:dd7a78c5740cae2d466d701207476094b233b59bb735b37f27c5666d00587531",
@@ -8396,6 +8417,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-17@0.2:annihilation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "1455cb8f00df740da3cf1d001cda62c122db17ea1063609588a1f82d528365de",
+      "reason": "Reviewed six scoring configurations, English/Spanish survival conflict, 350-point gap, historical deployment typo, Reinforcements, zero Tactical Support, Killing, No Quarter and three-round end. Accepted comparisons with ITS 18 and N5.3 Core Annihilation."
+    },
+    "scenario:its-18@2026.09.11:annihilation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a7473bbc31d5bd5d3784b7178be48dbdb7de8b51be2063e69dd1107a44e8df7c",
+      "reason": "Reviewed six scoring configurations, shared ITS 350-point gap, Spanish 400-point survival typo, opposed deployment, Reinforcements, Killing, No Quarter and three-round end. Accepted comparisons with ITS 17 and N5.3 Core Annihilation."
+    },
+    "scenario:n5-core@5.3:annihilation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "18b8eec67c0893b1dcbc2a91e9ba17bf137d6d8668fc507a7c7a33e7a78d9eba",
+      "reason": "Reviewed six scoring configurations, bilingual resolution of 350-point survival bands, standard opposed deployment, Killing, three-round end and additional all-Null ending. Accepted comparisons with both ITS Annihilation versions."
+    },
     "search:f488c957b5ecef8d89403174510c8d52cbf284c64ca9051e56a04f3c38467c08": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2a1659ec4eba549b64aa0a6d2c34934e0dd943a8e8bea2f640390d905e812056",
@@ -16693,6 +16729,134 @@
     }
   },
   "pairReviews": {
+    "scenario:its-17@0.2:annihilation|scenario:its-18@2026.09.11:annihilation": {
+      "status": "accepted",
+      "fingerprint": "6c7f4aae99dbeeedefddcf84e1010c61dc7cab541f0ac2949544f40c3edab4ec",
+      "reason": "Both tournament versions use identical English kill and survival scoring bands, Lieutenant elimination, deployment geometries and Killing/No Quarter rules; language-specific discrepancies require distinct citations.",
+      "description": "ITS 17 and ITS 18 Annihilation share 1/3/4 OP bands for enemy Army Points killed and surviving Victory Points, 2 OP for eliminating the enemy Lieutenant, no HVT or Classified Objectives, no Retreat!, and a three-round limit. Both leave exactly 275 points unassigned in the 350-point kill and survival tables. ITS 17 Spanish survival awards 3/4/4 OP instead of 1/3/4; ITS 18 Spanish matches the English awards but prints an inconsistent 400-point survival threshold (>30 rather than >300). ITS 17 specifies zero Tactical Support options; ITS 18 has no such count. Both are suitable for Reinforcements.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            81,
+            82
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            85,
+            86,
+            87
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            125,
+            126,
+            127,
+            128
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            131,
+            132,
+            133
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-17@0.2:annihilation|scenario:n5-core@5.3:annihilation": {
+      "status": "accepted",
+      "fingerprint": "1351074ab98daea67d4b7f55506d72343ef8dfc20d2c8071efc66f8942e2241e",
+      "reason": "The shared scoring structure, opposed deployment and Killing rule make the tournament and Core versions comparable, but their thresholds and ending rules differ.",
+      "description": "Core N5.3 and ITS 17 Annihilation score kills, survival and the enemy Lieutenant (2 OP), with the same three-round limit and reviewed deployment geometry. At 350 Army Points, Core's reconciled bands award 3 OP for 176–270 and 4 for more than 270, while ITS 17 uses 176–274 and more than 275, leaving 275 unassigned. Core also ends after the Player Turn if all that player's Troopers are Null during the Tactical Phase; ITS 17 instead explicitly disables Retreat! and has no such early-ending clause. ITS 17's Spanish survival awards conflict with English; Core uses Spanish to resolve its own 350-point survival bands.",
+      "evidence": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            81,
+            82
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            85,
+            86,
+            87
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            149,
+            150
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            153,
+            154
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-18@2026.09.11:annihilation|scenario:n5-core@5.3:annihilation": {
+      "status": "accepted",
+      "fingerprint": "cf2d90ed1756cbd5e61aab2c385a4d1218551560485c0678d8c5d63598c10c8f",
+      "reason": "Both versions share the kill/survival/Lieutenant scoring model and standard opposed deployment; the tournament version differs in its 350-point scoring and ending conditions.",
+      "description": "Core N5.3 and ITS 18 Annihilation award 1/3/4 OP for enemy points killed and surviving points, plus 2 OP for killing the enemy Lieutenant. Core's reconciled 350-point bands award 3 OP at 176–270 and 4 above 270; ITS 18 uses 176–274 and above 275, with 275 unassigned. Core has an additional end-of-Player-Turn condition when all that player's Troopers are Null during their Tactical Phase. ITS 18 explicitly disables Retreat!, HVT and Classified Objectives and specifies the three-round ending without that extra condition. ITS 18 retains a distinct Spanish 400-point survival threshold discrepancy.",
+      "evidence": [
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            125,
+            126,
+            127,
+            128
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            131,
+            132,
+            133
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            149,
+            150
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            153,
+            154
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
     "search:dd7a78c5740cae2d466d701207476094b233b59bb735b37f27c5666d00587531|search:f488c957b5ecef8d89403174510c8d52cbf284c64ca9051e56a04f3c38467c08": {
       "status": "accepted",
       "fingerprint": "fc8125aa44ea972b113ec0106440b353062e9b6b25f865ffde2e29e9090b8f3f",
