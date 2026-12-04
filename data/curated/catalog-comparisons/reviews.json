@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-haqqislam-medical-support",
+      "endpoints": [
+        "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8",
+        "search:e47eadcfa01694f1eb70321dd81d1d82d2dcb59402e8e70fbe932e5ce73640cf"
+      ]
+    },
+    {
+      "facet": "unit-pitcher-cybercombat",
+      "endpoints": [
+        "search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf",
+        "search:e673668bfa61172d81bf05ce51200fb42571ab13df22984a903af211bbdfacdd"
+      ]
+    },
+    {
+      "facet": "unit-concealed-midfield-specialists",
+      "endpoints": [
+        "search:e5823a9c33be23a4500a1367eb7353c0bf188796e0262e5e4f28ebd5b2e8d653",
+        "search:f42eb2238932dc3a578f1daacd1950ef51c266f8533a79636507ec3a88414484"
+      ]
+    },
+    {
       "facet": "unit-elite-infiltrating-ninja",
       "endpoints": [
         "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad",
@@ -8256,6 +8277,26 @@
     }
   },
   "itemReviews": {
+    "search:e47eadcfa01694f1eb70321dd81d1d82d2dcb59402e8e70fbe932e5ce73640cf": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ca5faa1c7656a3432c2c06e6b62b2d57131c1ebdf5135adb09262f59948b0252",
+      "reason": "Reconciled four standard and Reinforcement occurrences, Doctor (+3), No Wound Incapacitation, MediKit and consistent 21-point package. Accepted comparison with Hakims."
+    },
+    "search:e673668bfa61172d81bf05ce51200fb42571ab13df22984a903af211bbdfacdd": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "13489f60e21fde8780c0d566c62ca45f135278040c81e518845550771c89bee8",
+      "reason": "Reconciled Combined Army and Morat occurrences, Trinity (SR-1), Firewall (-3), Dogged, Warhorse, Pitcher and Morat FTO alternative. Accepted comparison with Barid."
+    },
+    "search:e5823a9c33be23a4500a1367eb7353c0bf188796e0262e5e4f28ebd5b2e8d653": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "038a923671b53fb9e90511277632731fe3108db9b8b98154f1eb0e076674fc76",
+      "reason": "Reconciled Haqqislam and Ramah occurrences, all six concealed infiltration packages, Firewall (-3) upgrades, Doctor (2W), Shock and Viral Mine alternatives. Accepted comparison with Shrouded."
+    },
+    "search:f42eb2238932dc3a578f1daacd1950ef51c266f8533a79636507ec3a88414484": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ca7ad480a40ef36dd29f6068a661113c2b6aa2a15200a9b9e07e10e6d5d96e75",
+      "reason": "Reconciled Combined Army and Shasvastii occurrences, all seven packages, Regeneration, specialist and Minelayer options, and Dazer SWC difference. Accepted comparison with Tuareg."
+    },
     "search:e14eb7ed987ba1898161ba5c8f085d9f055a3fbce58e35d41fe0fc9a7ff93532": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "9acfd11ac29ede7682679761064591cc52d807908b7731969d67411021356d3e",
@@ -10203,8 +10244,8 @@
     },
     "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "658c750a0eda02fdc1d28a5aa10e1ec2aa7aa1139abbec8009cfa71783675e3d",
-      "reason": "Reconciled two Army and Reinforcement occurrences; Doctor (+3), MediKit (+1B), Regeneration, standard Parachutist and Shock immunity, Reinforcement differences and included Nasmat A2 Servant. Accepted comparison with Tomcats."
+      "fingerprint": "029c4b5996f68f29c2f3a52359e35b70b619da2e25af64cb2fd0f4d70546dc10",
+      "reason": "Reconciled two Army and Reinforcement occurrences; Doctor (+3), MediKit (+1B), Regeneration, standard Parachutist and Shock immunity, Reinforcement differences and included Nasmat A2 Servant. Accepted comparisons with Tomcats and Rouhani."
     },
     "search:914b55d59990ffdb6c4ddd6d8a23c1aad15528c25d96e50194319e0b2f6de16d": {
       "status": "reviewed-with-comparisons",
@@ -10248,8 +10289,8 @@
     },
     "search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "452ea020789985e387ea88c14a99e05ccbf2c2d3f8cd0355e595197c744058d2",
-      "reason": "Reconciled two Army occurrences; Pitcher, WIP 14, Hacking Device and upgraded Killer Hacking Device, Forward Observer and Lieutenant choices. Accepted comparison with Interventors."
+      "fingerprint": "c6c14dbb046fca908b0fc3bde0f57167df5012cf8a0f4515b560492ace66a48a",
+      "reason": "Reconciled two Army occurrences; Pitcher, WIP 14, Hacking Device and upgraded Killer Hacking Device, Forward Observer and Lieutenant choices. Accepted comparisons with Interventors and Dartok."
     },
     "search:78b2d90301a88730cc7dadfbb90c0ac966ccb3bc056d0626934efdb771f94ce5": {
       "status": "reviewed-with-comparisons",
@@ -16393,6 +16434,387 @@
     }
   },
   "pairReviews": {
+    "search:785873bf3586d395fdf88df4fb54c390c36830479693ad3b1446b6bf95dcb6c8|search:e47eadcfa01694f1eb70321dd81d1d82d2dcb59402e8e70fbe932e5ce73640cf": {
+      "status": "accepted",
+      "fingerprint": "4cb4acc11a38748ec06ffb33c355e624525a85a083360ad6c59e526bc1131e4d",
+      "reason": "Both are Haqqislam medical specialists with WIP 15, one VITA, Doctor (+3), MediKit and standard and Reinforcement occurrences.",
+      "description": "Rahman Rouhani costs 21 points and zero SWC in both standard and Reinforcement profiles, with BS 11, ARM 1, BTS 6, Courage, No Wound Incapacitation, Submachine Gun and Flash Pulse. Hakims have BS 12, ARM 2, BTS 3, Regeneration, Terrain (Total) and MediKit (+1B). Their standard 24–29-point packages add Parachutist and Immunity (Shock), with Boarding Shotgun (+1B) or Submachine Gun, including an E/Mitter alternative and Nasmat A2 Servant options. Reinforcement packages cost 19–24 points, omit Parachutist and Shock immunity, and include an E/M Carbine alternative. Rouhani offers a consistent, resilient individual Doctor; Hakims offer more varied medical delivery and equipment.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/skills/0",
+            "/filters/skills/4",
+            "/filters/skills/5",
+            "/filters/skills/7",
+            "/filters/skills/12",
+            "/filters/skills/22",
+            "/filters/equip/7",
+            "/filters/weapons/6",
+            "/filters/weapons/7",
+            "/filters/weapons/9",
+            "/filters/weapons/16",
+            "/filters/weapons/30",
+            "/filters/weapons/40",
+            "/filters/extras/0",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/10",
+            "/filters/extras/13"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/17",
+            "/filters/skills/20",
+            "/filters/skills/23",
+            "/filters/skills/30",
+            "/filters/skills/37",
+            "/filters/skills/51",
+            "/filters/equip/16",
+            "/filters/weapons/17",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/40",
+            "/filters/weapons/70",
+            "/filters/weapons/86",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/45",
+            "/filters/extras/47",
+            "/filters/extras/51"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/43",
+            "/filters/skills/18",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/equip/16",
+            "/filters/weapons/20",
+            "/filters/weapons/43",
+            "/filters/weapons/72",
+            "/filters/weapons/87",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/24",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/equip/16",
+            "/filters/weapons/20",
+            "/filters/weapons/42",
+            "/filters/weapons/68",
+            "/filters/weapons/83",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/skills/17",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/equip/16",
+            "/filters/weapons/22",
+            "/filters/weapons/44",
+            "/filters/weapons/72",
+            "/filters/weapons/86",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/4",
+            "/filters/skills/12",
+            "/filters/skills/13",
+            "/filters/equip/7",
+            "/filters/weapons/9",
+            "/filters/weapons/19",
+            "/filters/weapons/31",
+            "/filters/weapons/40",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:6f79d4169877b71b64022160a46aa610b127e3b8c2d661d8f33f0528b55c2caf|search:e673668bfa61172d81bf05ce51200fb42571ab13df22984a903af211bbdfacdd": {
+      "status": "accepted",
+      "fingerprint": "7365448ee8355009b3e9fe92e1a08929b4db58e7b352d3eff77322d724439b16",
+      "reason": "Both are Religious Troop infantry with ARM 1, BTS 3, one VITA, Pitcher and upgraded hacking options.",
+      "description": "Barids have BS 12, WIP 14 and Terrain (Desert), with 12–16-point Rifle and Pitcher packages including Forward Observer, Hacking Device, Killer Hacking Device upgraded with Trinity (-3), and Lieutenant alternatives. Dartoks have BS 11, WIP 13, Dogged and Warhorse, with Hacking Device upgraded with Trinity (SR-1). The 23-point package adds Firewall (-3), Combi Rifle and Cybermine; Morat additionally offers an 18-point FTO with Submachine Gun and E/M Grenades. Both Dartok packages cost 0.5 SWC. Barids offer cheaper and broader specialist and command choices, while Dartoks concentrate on protected hacking and persistence.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "402-hassassin-bahram.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/29",
+            "/filters/skills/34",
+            "/filters/skills/72",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/43",
+            "/filters/weapons/69",
+            "/filters/weapons/73",
+            "/filters/extras/26",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/skills/21",
+            "/filters/skills/22",
+            "/filters/skills/31",
+            "/filters/skills/36",
+            "/filters/skills/78",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/43",
+            "/filters/weapons/73",
+            "/filters/weapons/77",
+            "/filters/extras/31",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/65",
+            "/filters/skills/71",
+            "/filters/equip/10",
+            "/filters/weapons/23",
+            "/filters/weapons/27",
+            "/filters/weapons/30",
+            "/filters/weapons/38",
+            "/filters/weapons/51",
+            "/filters/weapons/74",
+            "/filters/weapons/88",
+            "/filters/extras/54",
+            "/filters/extras/58"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/45",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/68",
+            "/filters/skills/76",
+            "/filters/equip/12",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/26",
+            "/filters/weapons/46",
+            "/filters/weapons/70",
+            "/filters/extras/57",
+            "/filters/extras/67"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:e5823a9c33be23a4500a1367eb7353c0bf188796e0262e5e4f28ebd5b2e8d653|search:f42eb2238932dc3a578f1daacd1950ef51c266f8533a79636507ec3a88414484": {
+      "status": "accepted",
+      "fingerprint": "16fc849cc33cbf14a24a595509442354675cd9f83731db5662bf9dd1db86ac07",
+      "reason": "Both are concealed infiltrating infantry with one VITA, Camouflage, Infiltration, Surprise Attack (-3), Stealth, Terrain (Total), Shock Mine, Hacker, Killer Hacker and Minelayer options.",
+      "description": "Tuareg have BS 11, WIP 15, ARM 1, Hidden Deployment and Mimetism (-6). Their 26–33-point packages include Boarding Shotgun, Sniper Rifle, Rifle and Light Shotgun, Firewall (-3) upgrades for either hacking device, Doctor (2W), or Viral Mine Minelayer. Shrouded have BS 12, WIP 13, ARM 0, Mimetism (-3), Shasvastii and Regeneration, with 20–28-point packages featuring Boarding Shotgun, MULTI Sniper Rifle, Combi Rifle, hacking devices, Forward Observer or Minelayer. Their 21-point Dazer package costs 0.5 SWC in Combined Army and zero SWC in Shasvastii. Tuareg favor stronger concealment and higher-WIP medical and hacking support; Shrouded offer less expensive midfield utility and recovery.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/18",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/52",
+            "/filters/skills/78",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/equip/16",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/57",
+            "/filters/weapons/72",
+            "/filters/weapons/77",
+            "/filters/weapons/80",
+            "/filters/weapons/84",
+            "/filters/weapons/87",
+            "/filters/weapons/95",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/20",
+            "/filters/extras/57",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "404-ramah-taskforce.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/17",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/48",
+            "/filters/skills/73",
+            "/filters/equip/11",
+            "/filters/equip/15",
+            "/filters/equip/16",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/30",
+            "/filters/weapons/58",
+            "/filters/weapons/72",
+            "/filters/weapons/77",
+            "/filters/weapons/80",
+            "/filters/weapons/83",
+            "/filters/weapons/86",
+            "/filters/weapons/93",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/18",
+            "/filters/extras/51",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/18",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/23",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/50",
+            "/filters/skills/76",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/weapons/15",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/41",
+            "/filters/weapons/64",
+            "/filters/weapons/69",
+            "/filters/weapons/81",
+            "/filters/extras/0",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/1",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/23",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/51",
+            "/filters/skills/75",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/26",
+            "/filters/weapons/43",
+            "/filters/weapons/63",
+            "/filters/weapons/68",
+            "/filters/weapons/77",
+            "/filters/extras/0",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:973261d366a6d763c33684cfeae8916ef1cbcc9d76bd2ec08f922565450c9fad|search:e14eb7ed987ba1898161ba5c8f085d9f055a3fbce58e35d41fe0fc9a7ff93532": {
       "status": "accepted",
       "fingerprint": "61ad30afa4fefb8a43f3d17d057d270d20ee2ec90a0ba2a37fa9a2e09f0d49bd",

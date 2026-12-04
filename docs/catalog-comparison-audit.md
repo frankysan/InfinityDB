@@ -6569,6 +6569,19 @@ Report: `local/research/catalog-comparisons/systematic-283-final.json`.
 1,627/1,699 items reviewed, including 706/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 284 — medical support, cybercombat and midfield specialists
+
+Reconciled fourteen exact Army and Reinforcement occurrences across eight
+archive members for Rouhani versus Hakims, Dartok versus Barid, and Tuareg
+versus Shrouded. Distinguished medical delivery and recovery, hacking upgrades,
+concealment, specialist packages and the Dazer SWC difference. Preserved
+previous Hakim and Barid comparisons and Reinforcement distinctions.
+
+Report: `local/research/catalog-comparisons/systematic-284-final.json`.
+883 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,631/1,699 items reviewed, including 710/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
