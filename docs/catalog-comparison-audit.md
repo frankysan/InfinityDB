@@ -6515,6 +6515,20 @@ Report: `local/research/catalog-comparisons/systematic-279-final.json`.
 1,618/1,699 items reviewed, including 697/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 280 — airborne insertion and concealed reconnaissance
+
+Reconciled thirteen exact Army occurrences across twelve archive members for
+Jīnyào versus Garuda, Crushers versus Hellcats, and Scarecrows versus Croc Men.
+Distinguished REM mobility and restraint weapons, forward versus airborne
+deployment, resilient demolition, concealed infiltration and specialist
+packages. Preserved previous comparisons and the Starco duplicate-sidearm
+source anomaly.
+
+Report: `local/research/catalog-comparisons/systematic-280-final.json`.
+874 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,621/1,699 items reviewed, including 700/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

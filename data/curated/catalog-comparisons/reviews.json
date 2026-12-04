@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-airborne-rem-specialists",
+      "endpoints": [
+        "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61",
+        "search:db6badc94e624a3ec87ee12a3bd1d61194c82457b07d65c612ad7e427a3c69b7"
+      ]
+    },
+    {
+      "facet": "unit-airborne-demolition-infantry",
+      "endpoints": [
+        "search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f",
+        "search:dc1c54f1ad75de22fdd778b1f07547dbaeb35c83f7c82553a703ea026c51835a"
+      ]
+    },
+    {
+      "facet": "unit-hidden-infiltrating-recon",
+      "endpoints": [
+        "search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89",
+        "search:dd427ee0b2279fcdef4800bfd4ae6b5e1d42d0d32f3cd60b13f400363fd3874a"
+      ]
+    },
+    {
       "facet": "unit-jujak-shock-infantry",
       "endpoints": [
         "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e",
@@ -8193,6 +8214,21 @@
     }
   },
   "itemReviews": {
+    "search:db6badc94e624a3ec87ee12a3bd1d61194c82457b07d65c612ad7e427a3c69b7": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e3dd874240a97f63a5a275fb0e66f27841924ea33e7b11b38a84df22060ae92f",
+      "reason": "Reconciled Imperial Service occurrence, four Regular airborne REM packages, Combat Jump (PH=13), Albedo, adhesive and PARA weapons, repeater and Paramedic choices. Accepted comparison with Garuda."
+    },
+    "search:dc1c54f1ad75de22fdd778b1f07547dbaeb35c83f7c82553a703ea026c51835a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5dacb1a24dfb73ab36d3d5c52355786612ef3668bc9e85d09fd5bc654bb5f4a3",
+      "reason": "Reconciled O-12 and Starmada occurrences, four Regular Forward Observer packages, Forward Deployment (+20) versus airborne insertion, Shock immunity, No Wound Incapacitation and demolition weapons. Accepted comparison with Hellcats."
+    },
+    "search:dd427ee0b2279fcdef4800bfd4ae6b5e1d42d0d32f3cd60b13f400363fd3874a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4abf28d600ea772e74ccc5e9abff6ceb6ba4d8e4ae24027b721873dda6a967f1",
+      "reason": "Reconciled PanOceania and Kestrel occurrences, all five Regular infiltrating packages, Hidden Deployment, Mimetism (-6), AP Mine (PS=6), demolition and specialist choices. Accepted comparison with Croc Men."
+    },
     "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "099e67d8e324249b580d2e4523ec1b56990f5210bd44852e207ef6120642e35f",
@@ -9390,8 +9426,8 @@
     },
     "search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9556007130f340a5d52bfb7c7f3d579a741c8790c2199fa37619d7961e73cc02",
-      "reason": "Reconciled two Army occurrences; Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Mimetism (-6), X Visor, Shock Mine, D-Charges and repeater support. Accepted comparison with Nøkken."
+      "fingerprint": "8a4ff111db6a2b5c298f800f6bf4fd4779de51137d0ab13d15632343524c3e8b",
+      "reason": "Reconciled two Army occurrences; Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Mimetism (-6), X Visor, Shock Mine, D-Charges and repeater support. Accepted comparisons with Nøkken and Scarecrows."
     },
     "search:63a1912291937f5410164ca88355cfc46563f053afab68a80d766f38ac482d86": {
       "status": "reviewed-with-comparisons",
@@ -10190,8 +10226,8 @@
     },
     "search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "28015c79f4a37d43e50a36b4cae83371e0425a068c48f4d710c43c4aec3c9158",
-      "reason": "Reconciled three Army occurrences; Combat Jump (+3), jet propulsion, Zero-G Terrain, specialist options and duplicate sidearm entries in the Starco source. Accepted comparison with Ragiks."
+      "fingerprint": "492546e717f48e337fd3ee6a60ef4882988ee8f5cd0a3a704ded14cb222ba073",
+      "reason": "Reconciled three Army occurrences; Combat Jump (+3), jet propulsion, Zero-G Terrain, specialist options and duplicate sidearm entries in the Starco source. Accepted comparisons with Ragiks and Crushers."
     },
     "search:d13e56ba4feab74f38f181a352b52e5021cfa515921a5d505ea4f80a2ede117c": {
       "status": "reviewed-with-comparisons",
@@ -11385,8 +11421,8 @@
     },
     "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e734d70bee781bf22ede89101077dd9de86ef4cc27b461574bf4ccd4894656dd",
-      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Garuda: three variants, three occurrences. S2 airborne REM, Mimetism (-3), Jet Propulsion and loadout-specific Forward Observer; compare Meteor and Riksha."
+      "fingerprint": "72f13afa0957e6f4e3bc18b79e0865b5422254ffcce8f2f4a3cf9621c50503b8",
+      "reason": "Verified pinned 2026-11-25 source and checkpoint 107 exact indexed variants. Garuda: three variants, three occurrences. S2 airborne REM, Mimetism (-3), Jet Propulsion and loadout-specific Forward Observer; compare Meteor, Riksha and Jīnyào."
     },
     "search:38dcd61fbd6059b4eddc6d3e49dace8a47a03b47b25488eb349b763a6c93564d": {
       "status": "reviewed-with-comparisons",
@@ -16285,6 +16321,420 @@
     }
   },
   "pairReviews": {
+    "search:20388f23b4d54a526db2ebb33a026268e030230bd72a6d5b3ecfd65860812d61|search:db6badc94e624a3ec87ee12a3bd1d61194c82457b07d65c612ad7e427a3c69b7": {
+      "status": "accepted",
+      "fingerprint": "c79f4d7d58a4d333702e4699324c2b2c0248ab2979b4f49e861cb316263ba316",
+      "reason": "Both are BS 12, WIP 13, BTS 3, one-STR airborne REMs with Remote Presence, Courage, Parachutist, Combat Jump, Super-Jump (Jet Propulsion), PARA CC Weapon (-3) and Regular Orders.",
+      "description": "Garuda have MOV 20-5, ARM 0 and Mimetism (-3), with 18–25-point packages offering Boarding Shotgun and Chain-colt (PS=6), Spitfire or Combi Rifle and Forward Observer. Jīnyào have MOV 15-5, ARM 2, Albedo (-3) and Combat Jump (PH=13), with 17–24-point packages centered on Heavy Riotstopper, Boarding Shotgun and PARA Mine, Red Fury or Submachine Gun and Adhesive Launcher Rifle with Deployable Repeater or Paramedic. Garuda favor speed and direct fire, while Jīnyào offer greater armor, adhesive and PARA weapons and different specialist choices.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/21",
+            "/filters/skills/29",
+            "/filters/skills/32",
+            "/filters/skills/49",
+            "/filters/weapons/15",
+            "/filters/weapons/21",
+            "/filters/weapons/23",
+            "/filters/weapons/42",
+            "/filters/weapons/74",
+            "/filters/weapons/90",
+            "/filters/extras/0",
+            "/filters/extras/40",
+            "/filters/extras/55"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "104-neoterran-capitaline-army.json",
+          "jsonPointers": [
+            "/units/23",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/22",
+            "/filters/skills/29",
+            "/filters/skills/32",
+            "/filters/skills/49",
+            "/filters/weapons/17",
+            "/filters/weapons/23",
+            "/filters/weapons/25",
+            "/filters/weapons/44",
+            "/filters/weapons/66",
+            "/filters/weapons/81",
+            "/filters/extras/0",
+            "/filters/extras/31",
+            "/filters/extras/41"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/21",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/48",
+            "/filters/weapons/16",
+            "/filters/weapons/22",
+            "/filters/weapons/24",
+            "/filters/weapons/43",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/0",
+            "/filters/extras/39",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/24",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/48",
+            "/filters/equip/1",
+            "/filters/equip/7",
+            "/filters/equip/17",
+            "/filters/weapons/0",
+            "/filters/weapons/16",
+            "/filters/weapons/48",
+            "/filters/weapons/67",
+            "/filters/weapons/68",
+            "/filters/weapons/73",
+            "/filters/weapons/84",
+            "/filters/extras/0",
+            "/filters/extras/35",
+            "/filters/extras/40"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:c8188dd1db04ad93c8a6ee8f5e72c79a1336fef3ac58a62d4c29745fcd33328f|search:dc1c54f1ad75de22fdd778b1f07547dbaeb35c83f7c82553a703ea026c51835a": {
+      "status": "accepted",
+      "fingerprint": "7d14e6c05c2f31aca784e50b70c64028d251470c6ecb04ca579433c0874c888c",
+      "reason": "Both are ARM 2, BTS 3, one-VITA infantry with Courage, Terrain (Zero-G), Regular Orders and airborne packages with Parachutist, Combat Jump, Super-Jump (Jet Propulsion), Boarding Shotgun and D-Charges.",
+      "description": "Hellcats have BS 12 and Combat Jump (+3) on all four 19–26-point packages, including Boarding Shotgun and Adhesive Launcher Rifle, Spitfire, Hacker or Paramedic with Deployable Repeater. Crushers have BS 13, Mimetism (-3), Immunity (Shock), No Wound Incapacitation and Forward Observer throughout. Their 25–31-point packages offer Forward Deployment (+20) with MULTI Rifle or Submachine Gun, optionally Light Rocket Launcher, or a 27-point airborne Boarding Shotgun and Panzerfaust package. Crushers emphasize resilient demolition and flexible initial positioning, while Hellcats offer cheaper airborne insertion and hacking or medical support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/20",
+            "/filters/skills/24",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/73",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/18",
+            "/filters/weapons/0",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/27",
+            "/filters/weapons/31",
+            "/filters/weapons/73",
+            "/filters/weapons/85",
+            "/filters/extras/11",
+            "/filters/extras/35",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/40",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/20",
+            "/filters/skills/24",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/76",
+            "/filters/equip/8",
+            "/filters/equip/14",
+            "/filters/equip/19",
+            "/filters/weapons/0",
+            "/filters/weapons/17",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/29",
+            "/filters/weapons/73",
+            "/filters/weapons/86",
+            "/filters/extras/10",
+            "/filters/extras/35",
+            "/filters/extras/70"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "905-starco-free-company-of-the-star.json",
+          "jsonPointers": [
+            "/units/22",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/20",
+            "/filters/skills/24",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/70",
+            "/filters/equip/6",
+            "/filters/equip/11",
+            "/filters/equip/16",
+            "/filters/weapons/0",
+            "/filters/weapons/15",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/27",
+            "/filters/weapons/62",
+            "/filters/weapons/74",
+            "/filters/extras/9",
+            "/filters/extras/25",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/weapons/18",
+            "/filters/weapons/19",
+            "/filters/weapons/31",
+            "/filters/weapons/36",
+            "/filters/weapons/44",
+            "/filters/weapons/58",
+            "/filters/weapons/67",
+            "/filters/weapons/70",
+            "/filters/weapons/87",
+            "/filters/extras/0",
+            "/filters/extras/11",
+            "/filters/extras/33",
+            "/filters/extras/48",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/13",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/weapons/18",
+            "/filters/weapons/19",
+            "/filters/weapons/31",
+            "/filters/weapons/36",
+            "/filters/weapons/46",
+            "/filters/weapons/59",
+            "/filters/weapons/69",
+            "/filters/weapons/72",
+            "/filters/weapons/91",
+            "/filters/extras/0",
+            "/filters/extras/10",
+            "/filters/extras/34",
+            "/filters/extras/47",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:7d70330589d47a90b87988766fb7b006d9fe9c186c252d0b7a9e7dd5f11b5d89|search:dd427ee0b2279fcdef4800bfd4ae6b5e1d42d0d32f3cd60b13f400363fd3874a": {
+      "status": "accepted",
+      "fingerprint": "f2443c6ccad03b7f303028ab18f2bb4bac0caa7cb81fedf8e9209bfd29c329d0",
+      "reason": "Both are PanOceanian infiltrators with Camouflage, Hidden Deployment, Infiltration, Surprise Attack (-3), Mimetism (-6), Stealth, Terrain (Total), ARM 1, WIP 13 and Regular Orders, with demolition, repeater, Hacker, Minelayer and Forward Observer packages.",
+      "description": "Croc Men have BS 12, BTS 0 and X Visor, with 25–33-point packages featuring Shock Mines, Boarding Shotgun, Combi Rifle, or MULTI Sniper Rifle; the Forward Observer also carries a Deployable Repeater. Scarecrows have BS 13 and BTS 3, with 25–29-point packages featuring Nanopulser and D-Charges throughout, Boarding Shotgun or Submachine Gun, a dedicated Deployable Repeater option, AP Mine (PS=6) Minelayer and both Hacking Device and Killer Hacking Device choices. Croc Men offer longer-range fire support and Shock Mines, while Scarecrows favor close-range demolition and flexible hacking support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/22",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/52",
+            "/filters/skills/80",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/27",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/43",
+            "/filters/weapons/69",
+            "/filters/weapons/83",
+            "/filters/weapons/84",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/49",
+            "/filters/skills/70",
+            "/filters/equip/6",
+            "/filters/equip/12",
+            "/filters/equip/23",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/42",
+            "/filters/weapons/62",
+            "/filters/weapons/75",
+            "/filters/weapons/76",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/22",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/52",
+            "/filters/skills/80",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/weapons/6",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/43",
+            "/filters/weapons/70",
+            "/filters/weapons/84",
+            "/filters/weapons/90",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/51",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/19",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/50",
+            "/filters/skills/75",
+            "/filters/equip/7",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/weapons/6",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/28",
+            "/filters/weapons/42",
+            "/filters/weapons/67",
+            "/filters/weapons/81",
+            "/filters/weapons/87",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/46",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:db3c9f09eac1510f2ec6990576a355cd7e6756c2f8d2bfe8458079429b66ad7e|search:f54cf3f7fac787e3ceee6337ea39e51114cb01c4ec836fd339b46167965e9a27": {
       "status": "accepted",
       "fingerprint": "d9c45e7be7dffa0d19b63dceed718a2575744e73afd2d7985769eb4158cc84a0",
