@@ -210,6 +210,50 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
 
 
 @pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("path", (
+    "/scenarios/domination?army_points=350",
+    "/scenarios/survival-horror?collection=casual-scenarios",
+    "/equipment/medikit",
+))
+def test_embedded_skill_cards(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, path: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(ORIGIN + path, wait_until="domcontentloaded")
+        if path.startswith("/equipment/"):
+            references = page.locator("#rule-equipment-medikit")
+        else:
+            references = page.locator(".scenario-rules > .skill-reference-entry")
+        references.first.wait_for(state="visible", timeout=30000)
+        for reference in references.all():
+            card = reference.locator(":scope > .skill-card")
+            assert card.count() == 1
+            assert card.locator(":scope > header .detail-badges").count() == 1
+            types = card.locator(".skill-category-badge").all_inner_texts()
+            assert len(types) == len(set(types))
+            if path.startswith("/equipment/"):
+                assert types == ["Short Skill"]
+            assert card.locator(":scope > [data-rule-fact='effects']").count() == 1
+            assert card.locator(
+                ".rules-source-citations, .rules-source-note, .rules-relations, "
+                "[data-rule-fact='clarifications'], .skill-reference-links"
+            ).count() == 0
+            assert card.evaluate("node => getComputedStyle(node).borderTopWidth") == "2px"
+            assert card.evaluate("node => getComputedStyle(node).boxShadow !== 'none'")
+            assert reference.locator(".rules-source-citations a").count() >= 1
+        if path.startswith("/scenarios/"):
+            assert page.locator(".scenario-rules > .detail-section").count() >= 1
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
 @pytest.mark.parametrize("slug", ("casevac", "civevac", "scenario-activate-antenna"))
 def test_contextual_skill_layout(
     release_scenario_app: Callable[..., Any], chrome: Any, width: int, slug: str,
@@ -3567,7 +3611,7 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             assert svg.attrib["viewBox"] == f"0 0 {table_width} {table_height}"
             assert len(svg.findall("{http://www.w3.org/2000/svg}rect[@class='table']")) == 1
             assert page.locator(".scenario-objective").count() == objective_count
-            assert page.locator(".scenario-rules .detail-section").count() == rule_count
+            assert page.locator(".scenario-rules > article").count() == rule_count
             assert page.locator(".scenario-citations a").count() >= 1
             assert f"p. {source_page}" in page.locator(
                 ".scenario-citations"

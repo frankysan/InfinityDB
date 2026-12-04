@@ -16,7 +16,8 @@ are not retroactively relabeled.
   the definition card. Color-coded Requirements, Effects and Restrictions
   improve scanning in light/dark mode and faction themes. Consolidated Scenario
   and ITS Skills display exact definitions through a context selector instead
-  of partial overview cards; comparisons follow the definitions.
+  of partial overview cards; comparisons follow the definitions. The same Skill
+  cards appear within Scenario and Skill-typed Equipment references.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons
   and Equipment, with links in both directions. Skill pages display Compare
   before Related rules, side by side where space permits.

@@ -20,7 +20,7 @@ def main() -> int:
         "--case", action="append",
         choices=(
             "dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros",
-            "casevac", "civevac", "activate-antenna",
+            "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
         ),
     )
     parser.add_argument(
@@ -51,6 +51,11 @@ def main() -> int:
                 ("casevac", "casevac"), ("civevac", "civevac"),
                 ("scenario-activate-antenna", "activate-antenna"),
             )
+        ]
+        cases += [
+            ("/scenarios/domination?army_points=350", ".scenario-rules .skill-card",
+             "domination-skill"),
+            ("/equipment/medikit", "#rule-equipment-medikit .skill-card", "medikit"),
         ]
         cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:

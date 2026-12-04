@@ -96,7 +96,11 @@ pages, place one Sources section last, after Unit usage, grouping evidence by
 exact definition and context where necessary. Omit empty
 groups. Use a stronger two-pixel outline and the dedicated theme-aware Skill
 card shadow to distinguish the definition from surrounding reference material.
-Reuse the accepted Skill card presentation on Scenario Skill references.
+Use the same renderer for embedded Skill definitions on Scenario and other
+reference pages, and Equipment definitions with an explicit Skill type. Keep
+navigation links and supplemental material outside the definition card; keep
+embedded sources with their owning reference. Do not infer a Skill type from
+prose or apply the Skill card to passive Equipment or other rule kinds.
 
 **Compare and Related rules:** Keep mechanical relationships distinct from
 editorial comparisons. On single-definition Skill pages, place both sections

@@ -1520,6 +1520,13 @@ h1>span {
   min-width: 0;
 }
 
+.skill-reference-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  font-size: var(--font-size-sm);
+}
+
 .scenario-skill-variants {
   width: min(760px, 100%);
   min-width: 0;

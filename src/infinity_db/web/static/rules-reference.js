@@ -156,7 +156,7 @@ function ruleBadgeRow(rule) {
   const categories = [];
   const seenCategories = new Set();
   for (const category of [...skillTypes, ...declarationCategories]) {
-    const key = category?.id || category?.category_name || category?.name;
+    const key = (category?.category_name || category?.name || category?.id)?.trim().toLowerCase();
     if (!key || seenCategories.has(key)) continue;
     seenCategories.add(key);
     categories.push(category);
@@ -667,6 +667,14 @@ export function rulesReferenceArticle(
     includeLocationDetails = false,
   } = {},
 ) {
+  // Use the definition's declared type, not the page it happens to appear on.
+  // Equipment with a Skill declaration type uses the same action-card grammar.
+  if (rule.kind === "skill" || (rule.kind === "equipment"
+    && (rule.skill_types?.length || rule.skill_type))) {
+    return skillReferenceArticle(rule, {
+      leadingContent, headerContent, beforeRelations, includeApplicability, includeLocationDetails,
+    });
+  }
   const article = document.createElement("article");
   article.className = "surface surface--subtle detail-section";
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
@@ -747,6 +755,9 @@ function appendComparisons(container, comparisons, headingTag, currentName) {
 // anchor on the complete reference so existing links still reach all evidence.
 export function skillReferenceArticle(rule, {
   titleTag = "h3",
+  leadingContent = [],
+  headerContent = [],
+  beforeRelations = [],
   includeApplicability = true,
   includeLocationDetails = false,
   comparisons = [],
@@ -768,9 +779,17 @@ export function skillReferenceArticle(rule, {
   sources.className = "skill-reference-sources";
   const headingTag = titleTag === "h2" ? "h3" : "h4";
   if (showDefinition) article.append(card);
+  if (headerContent.length) {
+    const links = document.createElement("div");
+    links.className = "skill-reference-links";
+    links.append(...headerContent);
+    article.append(links);
+  }
+  article.append(...leadingContent);
   appendRuleDetails(article, rule, {
     includeBadges: false,
     includeApplicability,
+    beforeRelations,
     includeLocationDetails,
     summaryContainer: description,
     definitionContainer: card,
