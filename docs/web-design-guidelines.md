@@ -91,18 +91,19 @@ Restrictions. The three fact headings use semantic amber, green and red
 accents mixed with the active theme's surface colors; retain text labels
 and readable contrast. Clarifications, reviewed interactions, Related rules,
 source notes, citations and additional contextual material remain outside the
-card and retain their semantic markup and fragment navigation. Omit empty
+card and retain their semantic markup and fragment navigation. On Skill detail
+pages, place one Sources section last, after Unit usage, grouping evidence by
+exact definition and context where necessary. Omit empty
 groups. Use a stronger two-pixel outline and the dedicated theme-aware Skill
 card shadow to distinguish the definition from surrounding reference material.
-The same Skill card is intended for Scenario Skill references after
-the detail-page pilot is accepted.
+Reuse the accepted Skill card presentation on Scenario Skill references.
 
 **Compare and Related rules:** Keep mechanical relationships distinct from
 editorial comparisons. On single-definition Skill pages, place both sections
 in a responsive grid, using two equal columns when each has at least 320px
 and stacking them otherwise. Compare comes first, to the left on wide screens
-and above Related rules on narrow screens. Multi-definition pages retain individual rule
-contexts and a single catalog-level Compare section. Omit empty sections;
+and above Related rules on narrow screens. Multi-definition pages retain
+individual rule contexts and a single catalog-level Compare section. Omit empty sections;
 show the exact reviewed endpoint name and scope where it differs from the
 catalog family. Do not copy comparison prose into frontend code.
 

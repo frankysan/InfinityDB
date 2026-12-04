@@ -83,13 +83,15 @@ Use these links to jump directly to a workstream:
     theme-aware amber, green and red treatments inspired by the official Wiki.
     Preserve heading text and contrast in light/dark mode and faction palettes.
     Place the Skill description above the card without a redundant Rules
-    reference heading.
+    reference heading. The maintainer accepted the basic Skill layout after
+    the Compare/Related rules ordering and final Sources placement refinements.
   - [ ] Render clarifications/examples, reviewed interactions, FAQ, Related
     rules, sources/source discrepancies and Unit usage outside the card.
-    Skill detail pages now separate these from the definition card.
+    Skill detail pages now separate these from the definition card, with
+    Sources after Unit usage.
     Extend consistent hierarchy and ordering to Weapon and Equipment pages;
     keep provenance, uncertainty, contextual links and developer-only boundaries.
-    Reserve a distinct Compare with section for editorial comparisons.
+    Preserve the distinct Compare section for editorial comparisons.
   - [ ] Reuse the same Skill card on Scenario pages and other applicable
     references, preserving exact contextual definitions and existing links.
   - [ ] Establish recognizable Weapon and Equipment card presentations using

@@ -342,6 +342,33 @@ function contextualSkillRules(skill) {
   return section;
 }
 
+// Keep source evidence grouped by definition, but place it after all uses.
+function moveSourcesToEnd() {
+  const sources = [...content.querySelectorAll(".skill-reference-entry > .skill-reference-sources")];
+  if (!sources.length) return;
+  const section = document.createElement("section");
+  section.className = "detail-group rules-reference skill-sources-section";
+  const heading = document.createElement("h2");
+  heading.className = "detail-heading";
+  heading.textContent = "Sources";
+  section.append(heading);
+  for (const group of sources) {
+    const article = group.parentElement;
+    group.dataset.ruleSourceFor = article.id;
+    group.firstElementChild.remove();
+    if (sources.length > 1) {
+      const title = document.createElement("h3");
+      title.className = "detail-fact-heading";
+      const name = article.querySelector(".skill-card .rules-card-titlebar :is(h2, h3)")?.textContent;
+      const context = article.parentElement.querySelector(":scope > .detail-heading")?.textContent;
+      title.textContent = [name, context].filter(Boolean).join(" — ");
+      group.prepend(title);
+    }
+    section.append(group);
+  }
+  content.append(section);
+}
+
 function render(skill) {
   displayedSkill = skill;
   document.title = `${skill.name} · InfinityDB`;
@@ -416,6 +443,7 @@ function render(skill) {
     children.push(sections);
   }
   content.replaceChildren(...children);
+  moveSourcesToEnd();
   status.hidden = true;
   content.hidden = false;
 }

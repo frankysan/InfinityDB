@@ -120,14 +120,18 @@ def test_known_source_disclosures_normal_browser(
         page.wait_for_url(f"{ORIGIN}/{domain}/{slug}", timeout=30000)
         card = page.locator(f"#rule-{kind}-{slug}")
         card.wait_for(state="visible", timeout=30000)
-        note = card.locator(".rules-source-note").filter(has_text=issue)
+        sources = (
+            page.locator(f'[data-rule-source-for="rule-{kind}-{slug}"]')
+            if kind == "skill" else card
+        )
+        note = sources.locator(".rules-source-note").filter(has_text=issue)
         assert note.count() == 1
         assert note.is_visible()
         content = note.inner_text()
         assert "Source context:" in content
         assert all(limit in content for limit in limits), content
         assert "[[" not in content
-        assert card.locator(".rules-source-citations").inner_text().strip()
+        assert sources.locator(".rules-source-citations").inner_text().strip()
         assert any(url.endswith(f"/api/{domain}/{slug}") and status == 200
                    for url, status in responses), responses
         assert not any(status >= 400 for _, status in responses), responses
@@ -187,12 +191,16 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
         ).count() == 0
         assert reference.locator(':scope > [data-rule-fact="clarifications"]').is_visible()
         assert reference.locator(".rules-relations").is_visible()
-        assert reference.locator(".skill-reference-sources .rules-source-note").count() >= 1
-        assert reference.get_by_role("heading", name="Sources", exact=True).count() == 1
-        assert reference.locator(
+        sources = page.locator("#skill-content > .skill-sources-section")
+        assert sources.locator(".rules-source-note").count() >= 1
+        assert reference.locator(".skill-reference-sources").count() == 0
+        assert sources.evaluate("node => node === node.parentElement.lastElementChild")
+        assert sources.locator('[data-rule-source-for="rule-skill-dodge"]').count() == 1
+        assert page.get_by_role("heading", name="Sources", exact=True).count() == 1
+        assert sources.locator(
             ".skill-reference-sources .rules-source-citations .rules-provenance-label"
         ).count() == 0
-        assert reference.locator(".skill-reference-sources .rules-source-citations a").count() >= 1
+        assert sources.locator(".skill-reference-sources .rules-source-citations a").count() >= 1
         assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
         assert page.get_by_role("heading", name="Unit usage", exact=True).is_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
@@ -882,8 +890,8 @@ def test_reactive_burst_skill_permissions_normal_browser(
         for phrase in required:
             assert phrase in visible, (slug, width, phrase)
         assert excluded not in visible, (slug, width, excluded)
-        assert f"p. {page_number}" in card.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         link = card.locator('a[href="/skills/bs-attack"]').first
         link.wait_for(state="visible", timeout=10000)
@@ -957,7 +965,9 @@ def test_stealth_counter_reaction_permissions_normal_browser(
             assert "The user can respond to Attacks directed at them" not in visible
         else:
             assert "ignores Surprise Attack MODs" not in visible
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
+        ).inner_text()
         for number in pages:
             assert f"p. {number}" in citations, (slug, width, number)
         assert page.evaluate(
@@ -1024,8 +1034,8 @@ def test_added_source_skills_normal_browser(
             # ITS 18 TEAM-OPS restrictions are shown only after selecting
             # that season's explicit Extra context, never on this N5 Skill.
             assert "TEAM-OPS" not in visible
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         outbound = rule.locator(f'a[href="{outbound_path}"]').first
         outbound.wait_for(state="visible", timeout=10000)
@@ -2568,8 +2578,8 @@ def test_selected_conditional_skills_normal_browser(
         visible = card.inner_text()
         for fragment in clauses:
             assert fragment in visible, (slug, width, fragment)
-        assert f"p. {page_number}" in card.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -2617,7 +2627,11 @@ def test_conditional_reaction_source_slices_visible_in_normal_browser(
         visible = card.inner_text()
         for fragment in expected:
             assert fragment in visible, (path, fragment)
-        assert card.locator(".rules-source-citations").count() == 1
+        sources = (
+            page.locator(f'[data-rule-source-for="{card_id[1:]}"]')
+            if path.startswith("/skills/") else card
+        )
+        assert sources.locator(".rules-source-citations").count() == 1
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
         ), width
@@ -3932,11 +3946,12 @@ def test_esx02_jet_propulsion_variant_scope_is_visible_in_browser(
         assert "does not add Jump distance or remove the once-per-Order limit" in body
         assert "first MOV value plus 4" in body
         assert "Short Skill Jump adds that distance" in body
-        assert "complete path to be declared in advance" in body
-        source_note = card.locator(".rules-source-note")
+        sources = page.locator('[data-rule-source-for="rule-skill-super-jump"]')
+        source_note = sources.locator(".rules-source-note")
         assert source_note.count() == 1
+        assert "complete path to be declared in advance" in source_note.inner_text()
         assert "Spanish N5.3 p. 116" in source_note.inner_text()
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = sources.locator(".rules-source-citations").inner_text()
         assert "p. 113" in citations and "p. 116" in citations
         assert card.locator('a[href="/skills/jump"]').count() >= 1
         assert page.evaluate(
@@ -3970,7 +3985,9 @@ def test_esx01_stealth_contact_reaction_choices_are_published_in_browser(
         for slug in ("cc-attack", "dodge", "reset"):
             assert card.locator(f'a[href="/skills/{slug}"]').count() >= 1
         assert card.locator('a[href="/states/engaged"]').count() >= 1
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = page.locator(
+            '[data-rule-source-for="rule-skill-stealth"] .rules-source-citations'
+        ).inner_text()
         assert "p. 112" in citations and "p. 114" in citations
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"

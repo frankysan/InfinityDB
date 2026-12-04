@@ -195,7 +195,9 @@ def test_movement_catalog_skill_links_and_source_citations(chrome: Any, width: i
         for phrase in ("Requirements", "at least half", "half as wide", "entire base",
                        "second Basic Short Skill", "after the first"):
             assert phrase in text, (width, phrase)
-        assert "p. 28" in card.locator(".rules-source-citations").inner_text()
+        assert "p. 28" in page.locator(
+            '[data-rule-source-for="rule-skill-move"] .rules-source-citations'
+        ).inner_text()
         assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")
         measuring = card.locator('a[href="/rules/moving-and-measuring"]').first
         measuring.focus()
@@ -375,7 +377,11 @@ def test_cover_and_vertical_skills_with_separate_dated_faq(chrome: Any, width: i
         card.wait_for(state="visible", timeout=30000)
         for phrase in phrases:
             assert phrase in card.inner_text(), (width, identity, phrase)
-        citations = card.locator(".rules-source-citations").inner_text()
+        sources = (
+            page.locator(f'[data-rule-source-for="rule-{identity.replace(":", "-")}"]')
+            if identity.startswith("skill:") else card
+        )
+        citations = sources.locator(".rules-source-citations").inner_text()
         for number in numbers:
             assert f"p. {number}" in citations
         assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")

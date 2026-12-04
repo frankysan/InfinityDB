@@ -138,7 +138,9 @@ def test_optional_annex_disclosures_and_links_stay_outside_core_matrix(
         assert page.locator("#skill-name").inner_text().startswith("Commlink")
         assert "N4-origin" in skill.inner_text()
         assert "maximum Trooper count" in skill.inner_text()
-        assert skill.locator(".rules-source-citations a").count() >= 1
+        assert page.locator(
+            '[data-rule-source-for="rule-skill-commlink"] .rules-source-citations a'
+        ).count() >= 1
 
         request = skill.locator('a[href="/skills/request-reinforcements"]').first
         assert request.is_visible()
