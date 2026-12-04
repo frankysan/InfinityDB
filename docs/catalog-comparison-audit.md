@@ -6927,6 +6927,31 @@ The remaining inventory is the 24 new Scenarios and five new Scenario Skills;
 the existing-pair reconciliation does not replace targeted discovery of new
 cross-version or functional comparisons.
 
+### Incremental ITS 16 Direct Action comparisons
+
+Reviewed ITS 16 V0.2 Annihilation, Battleground and Cutthroat against their
+ITS 17 and ITS 18 counterparts, plus Core N5.3 Annihilation. Reused the
+existing pinned later-publication evidence and checked ITS 16 English file
+pages 61–66 and Spanish file pages 60–65.
+
+- Annihilation: matching bilingual 1/3/4 survival awards, shared ITS 350-point
+  gap, distinct Core bands and all-Null ending, and no explicit ITS 16
+  Reinforcements suitability declaration.
+- Battleground: historical 1/3/4 Sector awards and exclusive Kill/Threaten Key
+  Ops awards versus ITS 18 Sector-only scoring; distinct Shasvastii wording
+  and bilingual REM/VH exclusion.
+- Cutthroat: historical Key Ops scoring versus ITS 18 Lieutenant-led kills;
+  both ITS 16 languages retain former-Lieutenant kill attribution and REM/VH
+  exclusion.
+
+Seven new pairs accepted and seven previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-direct-action-final.json`.
+Coverage: 1,702/1,728 reviewed (43/64 Scenarios), 931 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates. The remaining 26 items are new inventory; no unrelated reviews
+were reopened.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,55 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-annihilation-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:annihilation",
+        "scenario:its-17@0.2:annihilation"
+      ]
+    },
+    {
+      "facet": "scenario-annihilation-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:annihilation",
+        "scenario:its-18@2026.09.11:annihilation"
+      ]
+    },
+    {
+      "facet": "scenario-annihilation-core",
+      "endpoints": [
+        "scenario:its-16@0.2:annihilation",
+        "scenario:n5-core@5.3:annihilation"
+      ]
+    },
+    {
+      "facet": "scenario-battleground-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:battleground",
+        "scenario:its-17@0.2:battleground"
+      ]
+    },
+    {
+      "facet": "scenario-battleground-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:battleground",
+        "scenario:its-18@2026.09.11:battleground"
+      ]
+    },
+    {
+      "facet": "scenario-cutthroat-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:cutthroat",
+        "scenario:its-17@0.2:cutthroat"
+      ]
+    },
+    {
+      "facet": "scenario-cutthroat-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:cutthroat",
+        "scenario:its-18@2026.09.11:cutthroat"
+      ]
+    },
+    {
       "facet": "scenario-data-harvest-provisioning-functional",
       "endpoints": [
         "scenario:its-18@2026.09.11:data-harvest",
@@ -8564,6 +8613,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:annihilation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ed5ef85c84e62a9c96f4517a531ab677515a179b23570e4a4419bdd20c14fdaa",
+      "reason": "Reviewed bilingual scoring bands, 350-point gap, Killing, No Quarter, zero Tactical Support, deployment tables and three-round ending. Accepted ITS 17, ITS 18 and Core N5.3 comparisons."
+    },
+    "scenario:its-16@0.2:battleground": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "dbbe8baab60f2c5da3ba9a7abf80ff39cc94f577ffb9d7a96c88b7e64ee447df",
+      "reason": "Reviewed bilingual end-game Sector scoring, Kill/Threaten Key Ops alternatives, domination, Shasvastii wording, eligibility, Baggage and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+    },
+    "scenario:its-16@0.2:cutthroat": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "56bb1675380b74b28d90cf603a32a6e508033f91a6eaaebb5edd73fdde131624",
+      "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+    },
     "scenario:its-18@2026.09.11:data-harvest": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "59eb596f1de9cb07656f9017ee51444faf3e8ce3c59953d95eca2389d3f5b378",
@@ -8701,23 +8765,23 @@
     },
     "scenario:its-17@0.2:battleground": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e7ed5bb47b3e459550fed7807812667b33b10f80deea9907da90f107cf652b5a",
-      "reason": "Reviewed three end-game Sectors, 1/3/4 OP scoring, exclusive Key Ops kill/threat awards, domination, Baggage, bilingual Shasvastii and VH eligibility differences, zero Tactical Support and three-round ending. Accepted ITS 18 comparison."
+      "fingerprint": "db7c7663d507b1a0f37bd6d6943d074b8335a9a1530a4bf8f3363dd3ecc8041f",
+      "reason": "Reviewed three end-game Sectors, 1/3/4 OP scoring, exclusive Key Ops kill/threat awards, domination, Baggage, bilingual Shasvastii and VH eligibility differences, zero Tactical Support and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison."
     },
     "scenario:its-18@2026.09.11:battleground": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "0d558d6e1c1c800227b6246eecf4fdd99e9ccb7c4821b819de79ccf01fbe08bd",
-      "reason": "Reviewed three end-game Sectors, 2/3/5 OP scoring without Key Ops, domination, Baggage, bilingual Shasvastii differences and three-round ending. Accepted ITS 17 comparison."
+      "fingerprint": "babc0133f41dcdc4c350cd9be1d24594820b3527d2b0889bca6745bd88447990",
+      "reason": "Reviewed three end-game Sectors, 2/3/5 OP scoring without Key Ops, domination, Baggage, bilingual Shasvastii differences and three-round ending. Accepted ITS 17 comparison. Accepted ITS 16 counterpart comparison."
     },
     "scenario:its-17@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "193ec7f44eee7a6840c851c85e1e60e89de8f6116ff9f6bdf4342fd3d363ba00",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison."
+      "fingerprint": "1eb087d3048a2a3c1a4fe21071e181ae13bd8484796607306caf713d3fddda4a",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison."
     },
     "scenario:its-18@2026.09.11:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1bdcf3cdb7a8facda893daf7471df1aaf3854cf4e60116df6476d84ebf99f714",
-      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison."
+      "fingerprint": "b0e022e9007c632c8dbcd0f0145b0ec143b6e5e20bc4ef4fe8c7d128a678866e",
+      "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison."
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
@@ -8751,18 +8815,18 @@
     },
     "scenario:its-17@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "4494f36a998eb39dfbe67e99bcfcbf5e2c3d9136b7d2dbe4d66194900a203781",
-      "reason": "Reviewed six scoring configurations, English/Spanish survival conflict, 350-point gap, historical deployment typo, Reinforcements, zero Tactical Support, Killing, No Quarter and three-round end. Accepted comparisons with ITS 18 and N5.3 Core Annihilation."
+      "fingerprint": "66cf1d69a31d2e6f597336c009cbd94364ce018f206e4837ab7a84b5461ec5d0",
+      "reason": "Reviewed six scoring configurations, English/Spanish survival conflict, 350-point gap, historical deployment typo, Reinforcements, zero Tactical Support, Killing, No Quarter and three-round end. Accepted comparisons with ITS 18 and N5.3 Core Annihilation. Accepted ITS 16 counterpart comparison."
     },
     "scenario:its-18@2026.09.11:annihilation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9fdb84431b92314cc8d53d1b1be22de3e3b9cc52b8a019f47032ccacb62ab15d",
-      "reason": "Reviewed six scoring configurations, shared ITS 350-point gap, Spanish 400-point survival typo, opposed deployment, Reinforcements, Killing, No Quarter and three-round end. Accepted comparisons with ITS 17 and N5.3 Core Annihilation."
+      "fingerprint": "9a9b1f8c53bae7b8e6c98dc9b4b247496acc4c38d9e94c7f858c24ff16fedc20",
+      "reason": "Reviewed six scoring configurations, shared ITS 350-point gap, Spanish 400-point survival typo, opposed deployment, Reinforcements, Killing, No Quarter and three-round end. Accepted comparisons with ITS 17 and N5.3 Core Annihilation. Accepted ITS 16 counterpart comparison."
     },
     "scenario:n5-core@5.3:annihilation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f4a17deb28bf8d31deeb5939c0fe144b3ab1c0beafe33fa67575af721ee981bf",
-      "reason": "Reviewed six scoring configurations, bilingual resolution of 350-point survival bands, standard opposed deployment, Killing, three-round end and additional all-Null ending. Accepted comparisons with both ITS Annihilation versions."
+      "fingerprint": "870f38020057d918b9074d96937426d69944d298057b6bd89d1210494526d8c9",
+      "reason": "Reviewed six scoring configurations, bilingual resolution of 350-point survival bands, standard opposed deployment, Killing, three-round end and additional all-Null ending. Accepted comparisons with both ITS Annihilation versions. Accepted ITS 16 counterpart comparison."
     },
     "search:f488c957b5ecef8d89403174510c8d52cbf284c64ca9051e56a04f3c38467c08": {
       "status": "reviewed-with-comparisons",
@@ -17061,6 +17125,298 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:annihilation|scenario:its-17@0.2:annihilation": {
+      "status": "accepted",
+      "fingerprint": "59af44a5b39cff3df83089f0ca6ab24824b5d4daf759e7c44ffbad23505bc18c",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both use the same English kill and survival awards (1/3/4 OP), 2 OP for eliminating the enemy Lieutenant, No Quarter and three rounds. ITS 16 also agrees with its Spanish survival awards, unlike ITS 17 Spanish (3/4/4 OP). Both retain the 350-point gap at exactly 275 and zero Tactical Support options; ITS 16 does not explicitly declare Reinforcements suitability.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            61,
+            62
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            60,
+            61
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            81,
+            82
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            85,
+            86,
+            87
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:annihilation|scenario:its-18@2026.09.11:annihilation": {
+      "status": "accepted",
+      "fingerprint": "fc1d1f8e6d4b234a9caf9dd9c6dbffa9544e522ae69300c56a4431bc6f2ef739",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "ITS 16 and ITS 18 share the English kill/survival bands, 2 OP for the enemy Lieutenant, No Quarter and the three-round ending. Both leave exactly 275 unassigned at 350 points. ITS 16 has matching bilingual 400-point survival thresholds, unlike the ITS 18 Spanish >30 typo; ITS 16 specifies zero Tactical Support options and lacks an explicit Reinforcements suitability declaration.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            61,
+            62
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            60,
+            61
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            125,
+            126,
+            127,
+            128
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            131,
+            132,
+            133
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:annihilation|scenario:n5-core@5.3:annihilation": {
+      "status": "accepted",
+      "fingerprint": "2c5fc0d1bec8865c97c51d0ffddce6d226479b50cdf1b7bcab4b32fb7a44846a",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both score enemy Army Points killed, surviving Victory Points and the enemy Lieutenant over three rounds. Core N5.3 uses reconciled 350-point bands ending at 270 and above 270, while ITS 16 leaves exactly 275 unassigned. Core also ends after a Player Turn if all that player's Troopers are Null during the Tactical Phase; ITS 16 instead explicitly disables Retreat! and has no such early ending.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            61,
+            62
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            60,
+            61
+          ],
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            149,
+            150
+          ],
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            153,
+            154
+          ],
+          "section": "Aniquilación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:battleground|scenario:its-17@0.2:battleground": {
+      "status": "accepted",
+      "fingerprint": "29cbe1eae4787a0725c485a187a45ae2d58db9064b83f970f22bf02c3f8268af",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both award 1/3/4 OP for end-game near, central and far Sectors, plus 2 OP for killing or alternatively 1 OP for threatening the enemy Key Ops. Both use VP domination, the half-base test, Baggage (+20 VP) and three rounds. ITS 16 English counts Shasvastii-Embryo or non-Null Troopers rather than the later English Unconscious wording; ITS 16 excludes REM and VH Key Ops in both languages.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            62,
+            63
+          ],
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            83,
+            84,
+            85
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            88,
+            89,
+            90
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:battleground|scenario:its-18@2026.09.11:battleground": {
+      "status": "accepted",
+      "fingerprint": "c6660664f95e35a28249b0351b40387af0d4e76a2fbaea2930674807503e2a56",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both use three end-game full-width Sectors and VP domination with Baggage (+20 VP). ITS 16 awards 1/3/4 OP for the Sectors plus 2 OP for killing or alternatively 1 OP for threatening the enemy Key Ops. ITS 18 removes Key Ops and instead awards 2/3/5 OP for the Sectors. ITS 16 English counts Shasvastii-Embryo or non-Null Troopers rather than the later English Unconscious wording.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            62,
+            63
+          ],
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            129,
+            130,
+            131
+          ],
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            134,
+            135,
+            136
+          ],
+          "section": "Campo de Batalla"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:cutthroat|scenario:its-17@0.2:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "3b02869c9779a9883b8bb80fdb4f3cda5bc2f7c05beae2923dee8c75ac64c67a",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both award 3 OP for more Army Points killed, 2/3 OP for equal positive/more Lieutenant kills, 1 OP for killing the enemy Key Ops and 3 OP for more kills by one's Key Ops. They share Reinforced Tactical Link, No Quarter and three rounds. Both ITS 16 languages exclude REM and VH Key Ops and count former Lieutenants in the Killing rule, unlike ITS 17 Spanish's omissions.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            65,
+            66
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            86,
+            87,
+            88
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            91,
+            92,
+            93
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:cutthroat|scenario:its-18@2026.09.11:cutthroat": {
+      "status": "accepted",
+      "fingerprint": "0dc0d34311852ca4023239a4f8eeba476449bef3b02449a7ecadd65016e15b8f",
+      "reason": "Shared version-specific mission identity and scoring mechanics support direct comparison; the cited publications retain distinct rules and source discrepancies.",
+      "description": "Both reward greater Army Points killed and equal positive or greater Lieutenant kills, with Reinforced Tactical Link, No Quarter and three rounds. ITS 16 adds 1 OP for killing the enemy Key Ops and 3 OP for more kills by one's Key Ops, which gains Dodge (+3) and Tactical Awareness. ITS 18 replaces those objectives with 4 OP for more kills by one's Lieutenants; its residual Key Ops attribution wording does not restore that mechanic.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            65,
+            66
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            64,
+            65
+          ],
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            132,
+            133,
+            134
+          ],
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            137,
+            138,
+            139
+          ],
+          "section": "Degüello"
+        }
+      ]
+    },
     "scenario:its-18@2026.09.11:data-harvest|scenario:its-18@2026.09.11:provisioning": {
       "status": "accepted",
       "fingerprint": "e413183c4d824f9e12b96fcc470fe6c9de80ab6ece536534d2f4ecbfe238eb72",
