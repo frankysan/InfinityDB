@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-dual-medical-engineering-support",
+      "endpoints": [
+        "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499",
+        "search:a7fd2da38205cd1ba13ed81627b6976d1dfeeb58674b44760f172693775a124a"
+      ]
+    },
+    {
       "facet": "unit-close-assault-specialists",
       "endpoints": [
         "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120",
@@ -7990,6 +7997,11 @@
     }
   },
   "itemReviews": {
+    "search:a7fd2da38205cd1ba13ed81627b6976d1dfeeb58674b44760f172693775a124a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "19f98c3062959e6b4da574fa85b9c1b3a49add72a4e05acb945b0f5a08b37a20",
+      "reason": "Reconciled all three Army occurrences; single WIP 15 Doctor (2W) and Engineer (+3) package, two STR, Remote Presence, mobility and recovery equipment. Accepted comparison with Sophotects."
+    },
     "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "b9a56a42f8f77704103ad122d484e5dac48a7a48502189ba7a56176693a2a7a5",
@@ -9352,8 +9364,8 @@
     },
     "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "86e78907b98741cb5fb863adfcaabd7e1400f45b13f19f3fe9c6721d3ff00194",
-      "reason": "Reconciled three Army and Reinforcement occurrences; combined Doctor/Engineer support, WIP 15, resilience and mobility, distinct Reinforcement medical option. Accepted comparisons with Dactyls and Claire Lazhari."
+      "fingerprint": "acc8a445ce8efaa8e569cea6613c9d970f50573a2b6643ed406df34607b98b64",
+      "reason": "Reconciled three Army and Reinforcement occurrences; combined Doctor/Engineer support, WIP 15, resilience and mobility, distinct Reinforcement medical option. Accepted comparisons with Dactyls, Claire Lazhari and Parvati."
     },
     "search:8f1de4689385eb6b22a91ee8b82a538a9ab77f2f2f58d9b332354d2dcbb50a26": {
       "status": "reviewed-with-comparisons",
@@ -15862,6 +15874,169 @@
     }
   },
   "pairReviews": {
+    "search:5234b211d350d22912b5e1fce3efa6cc97cbd65607b10c290f56653ab0361499|search:a7fd2da38205cd1ba13ed81627b6976d1dfeeb58674b44760f172693775a124a": {
+      "status": "accepted",
+      "fingerprint": "4475273c36275a63a9f590ac59d8bd3db7e5c7198854779c55093073c24577fd",
+      "reason": "Both are mobile WIP 15 Regular specialists combining medical and engineering support, with GizmoKit and MediKit on their medical packages.",
+      "description": "Parvati combines Doctor (2W), Engineer (+3), Remote Presence, two STR, BTS 6, Super-Jump and Deactivator in one 36-point, zero-SWC package with a Submachine Gun (+1B) and Flash Pulse. Standard Sophotects have one VITA, BTS 3, No Wound Incapacitation, Immunity (Shock), Engineer (ReRoll -3), Doctor, Deployable Cover and GizmoKit (+1B); their 25–32-point zero-SWC packages include Pulzar and D-Charges, with Armed Turret options. Reinforcement Sophotects have BTS 0 and split Doctor/MediKit access into the 25-point package, alongside a 23-point Boarding Shotgun engineering package. Parvati offers a single enhanced recovery specialist; Sophotects offer less expensive support and more loadout choices.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "701-aleph.json",
+          "jsonPointers": [
+            "/units/31",
+            "/units/39",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/39",
+            "/filters/skills/48",
+            "/filters/skills/66",
+            "/filters/equip/5",
+            "/filters/equip/6",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/weapons/11",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/43",
+            "/filters/weapons/77",
+            "/filters/weapons/81",
+            "/filters/weapons/93",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/10",
+            "/filters/extras/17",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/40",
+            "/filters/extras/56",
+            "/filters/extras/59"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/10",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/48",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/weapons/23",
+            "/filters/weapons/46",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/7",
+            "/filters/extras/12",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/30",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/48",
+            "/filters/equip/5",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/weapons/23",
+            "/filters/weapons/44",
+            "/filters/weapons/73",
+            "/filters/weapons/87",
+            "/filters/extras/8",
+            "/filters/extras/13",
+            "/filters/extras/20"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "799-ank-program.json",
+          "jsonPointers": [
+            "/units/4",
+            "/filters/skills/5",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/31",
+            "/filters/equip/2",
+            "/filters/equip/6",
+            "/filters/equip/9",
+            "/filters/weapons/5",
+            "/filters/weapons/7",
+            "/filters/weapons/12",
+            "/filters/weapons/18",
+            "/filters/weapons/30",
+            "/filters/weapons/31",
+            "/filters/weapons/36",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/8",
+            "/filters/extras/22",
+            "/filters/extras/24"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/44",
+            "/filters/skills/14",
+            "/filters/skills/16",
+            "/filters/skills/17",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/skills/40",
+            "/filters/skills/68",
+            "/filters/equip/6",
+            "/filters/equip/11",
+            "/filters/equip/17",
+            "/filters/weapons/11",
+            "/filters/weapons/19",
+            "/filters/weapons/23",
+            "/filters/weapons/27",
+            "/filters/weapons/42",
+            "/filters/weapons/76",
+            "/filters/weapons/80",
+            "/filters/weapons/92",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/18",
+            "/filters/extras/28",
+            "/filters/extras/41",
+            "/filters/extras/58",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120|search:a68311370c09c568ec9a61192cd109873d9eac8937d28b576bcc636821124c20": {
       "status": "accepted",
       "fingerprint": "dc3f9b269a91500d49ab8a9fe78e0c02e817b8b5cd4118d252a67d318e1c237c",

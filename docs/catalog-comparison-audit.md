@@ -6347,6 +6347,19 @@ Report: `local/research/catalog-comparisons/systematic-266-final.json`.
 1,574/1,699 items reviewed, including 653/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 267 — dual medical and engineering specialists
+
+Reconciled six exact Army and Reinforcement occurrences for Parvati versus
+Sophotects, including source-local skill, equipment, weapon and modifier
+identities. Distinguished Parvati's two STR and enhanced recovery package
+from Sophotect resilience, deployable support and Reinforcement-specific
+medical access. Preserved previous Sophotect comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-267-final.json`.
+843 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,575/1,699 items reviewed, including 654/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
