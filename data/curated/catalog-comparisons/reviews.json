@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-hidden-ranged-ambush",
+      "endpoints": [
+        "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c",
+        "search:e06a4b960de76e509e3ad2d1d771ff980f26d7601843e2e765ff3be87004e353"
+      ]
+    },
+    {
+      "facet": "unit-mnemonica-heavy-command",
+      "endpoints": [
+        "search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8",
+        "search:e3c37c1c56c0dce20c984c5a04ac887e9e70f765f62e8a4980dd0ca291d47f20"
+      ]
+    },
+    {
       "facet": "unit-character-hacking-support",
       "endpoints": [
         "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33",
@@ -8235,6 +8249,16 @@
     }
   },
   "itemReviews": {
+    "search:e06a4b960de76e509e3ad2d1d771ff980f26d7601843e2e765ff3be87004e353": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c2ddb679a2a31462265792f0190f83215d7f883a37527902bfbe67186fdaf8bc",
+      "reason": "Reconciled PanOceania and Kestrel occurrences, all three Regular concealed fire-support packages, Shock Mine, WildParrot, Heavy Rocket Launcher (PS=5) and X Visor. Accepted comparison with Noctifers."
+    },
+    "search:e3c37c1c56c0dce20c984c5a04ac887e9e70f765f62e8a4980dd0ca291d47f20": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c19ba917149e8483f3fb7f731404a05811bd22d451b5459f3baf21a58ad15b5c",
+      "reason": "Reconciled Combined Army occurrence, all five packages, Mnemonica, concealed deployment, Trinity (+1B), Lieutenant (+1 Command Token) and explicit Order lists. Accepted comparison with Charontids."
+    },
     "search:dd54ef0657c18db3b169758998eef0148815934d89cabb847e19e283db5785a5": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2d033df453d0a3014ebc4fbb2d322e3c47162302206061707f919b0bdb5d386f",
@@ -8887,8 +8911,8 @@
     },
     "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2cc7c48766c663c033d47282f1ccb3845326a1a2200b645f749dfb8c49507ff9",
-      "reason": "Reconciled three exact standard Army occurrences, AVA, Hidden Deployment, Dogged, X Visor and three weapon/deployment options. Accepted comparisons with Intruders and Hùndùn."
+      "fingerprint": "8ff1518be2222bdcd8bbe0adcadd625199f139340ea36f0531e9e7d130809ddc",
+      "reason": "Reconciled three exact standard Army occurrences, AVA, Hidden Deployment, Dogged, X Visor and three weapon/deployment options. Accepted comparisons with Intruders, Hùndùn and BLINK."
     },
     "search:5592a6eff4443d036e5cf6377796d0f6e89e0fa128151e75a12853b6d9a60976": {
       "status": "reviewed-with-comparisons",
@@ -10972,8 +10996,8 @@
     },
     "search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "bde0b486d83331defd6cfba3750d3a25bffefb526d54c5f60a607077f2831d4d",
-      "reason": "Reconciled exact Combined Army occurrence, all six selectable packages, visor and upgraded Hacker distinctions, Mnemonica, No Wound Incapacitation, Lieutenant Orders, modifiers and AVA. Accepted comparison with Bøyg."
+      "fingerprint": "13848baa956bf9d2cf4502bf0007c10a6d7579cc4ecff704f5daa0d4db9b54bd",
+      "reason": "Reconciled exact Combined Army occurrence, all six selectable packages, visor and upgraded Hacker distinctions, Mnemonica, No Wound Incapacitation, Lieutenant Orders, modifiers and AVA. Accepted comparisons with Bøyg and Anathematics."
     },
     "search:dd745bd049b47a50a9d11893d8dd122da4bcaa42cceaac985fee71e15f037da4": {
       "status": "reviewed-with-comparisons",
@@ -16357,6 +16381,216 @@
     }
   },
   "pairReviews": {
+    "search:5537d504a5788b2f948bfc428701d5ec994b5bdf231f574b41c82f21316d3f5c|search:e06a4b960de76e509e3ad2d1d771ff980f26d7601843e2e765ff3be87004e353": {
+      "status": "accepted",
+      "fingerprint": "bbfb2a96d46f418fb6297941bec02375d7570c4d75be74ed1d5ae23bd7c1e772",
+      "reason": "Both are Regular concealed fire-support infantry with ARM 1, BTS 3, one VITA, Camouflage, Hidden Deployment, Mimetism (-6), Surprise Attack (-3), Stealth and three ranged packages.",
+      "description": "BLINK have BS 13 and WIP 12, with 28–32-point packages featuring Shock Marksman Rifle and Shock Mine, MULTI Sniper Rifle, or Heavy Rocket Launcher (PS=5) with X Visor and WildParrot. Noctifers have BS 12 and WIP 13, Shasvastii, Courage, Dogged and X Visor throughout, with 29–31-point packages featuring Spitfire, Missile Launcher, or Spitfire with Forward Deployment (+10). BLINK emphasize varied ranged ambush and deployable equipment, while Noctifers add resilience and an advanced deployment option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/32",
+            "/filters/skills/33",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/50",
+            "/filters/skills/51",
+            "/filters/equip/26",
+            "/filters/weapons/12",
+            "/filters/weapons/17",
+            "/filters/weapons/19",
+            "/filters/weapons/56",
+            "/filters/weapons/86",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/32",
+            "/filters/skills/33",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/51",
+            "/filters/skills/52",
+            "/filters/equip/24",
+            "/filters/weapons/15",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/56",
+            "/filters/weapons/82",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/4"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "604-onyx.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/31",
+            "/filters/skills/32",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/49",
+            "/filters/skills/50",
+            "/filters/equip/25",
+            "/filters/weapons/14",
+            "/filters/weapons/19",
+            "/filters/weapons/21",
+            "/filters/weapons/58",
+            "/filters/weapons/86",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/50",
+            "/filters/equip/25",
+            "/filters/weapons/13",
+            "/filters/weapons/20",
+            "/filters/weapons/49",
+            "/filters/weapons/66",
+            "/filters/weapons/79",
+            "/filters/weapons/80",
+            "/filters/weapons/100",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/52",
+            "/filters/equip/27",
+            "/filters/weapons/13",
+            "/filters/weapons/20",
+            "/filters/weapons/50",
+            "/filters/weapons/69",
+            "/filters/weapons/82",
+            "/filters/weapons/83",
+            "/filters/weapons/101",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:a732e54269e3c7cc4bd0e9fa56f6b809b0da11cba119c52518fd454f2f48f2d8|search:e3c37c1c56c0dce20c984c5a04ac887e9e70f765f62e8a4980dd0ca291d47f20": {
+      "status": "accepted",
+      "fingerprint": "a341b4e7d2c10f50fe3b92a8041aaca4905abd49fb2d8732ac898e6d4ccd2617",
+      "reason": "Both are elite Combined Army heavy infantry with MOV 15-5, WIP 16, ARM 5, BTS 6, two VITA, Courage, Mnemonica, No Wound Incapacitation, Plasma Rifle and Lieutenant and Hacker options.",
+      "description": "Anathematics have BS 13, Camouflage, Mimetism (-6), Surprise Attack (-3), Stealth and Dodge (+5), with 70–75-point packages offering Hidden Deployment in non-Lieutenant profiles, Sepsitor or Hacking Device upgraded with Trinity (+1B), and Lieutenant (+1 Command Token) alternatives. Charontids have BS 14, ECM: Hacker (-3), X Visor and Dodge (+2.5), with 67–71-point packages featuring Multispectral Visor L3 and Plasma Rifle or AP Heavy Machine Gun, or Hacking Device Plus upgraded with SR-1 and Sepsitor Plus. Their Lieutenant Hacker generates two Lieutenant Orders. Anathematics favor concealed deployment and command-token flexibility; Charontids favor detection, direct fire and additional Lieutenant Order generation.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/skills/14",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/skills/35",
+            "/filters/skills/56",
+            "/filters/skills/76",
+            "/filters/equip/9",
+            "/filters/equip/13",
+            "/filters/equip/21",
+            "/filters/equip/26",
+            "/filters/weapons/4",
+            "/filters/weapons/5",
+            "/filters/weapons/72",
+            "/filters/weapons/74",
+            "/filters/weapons/78",
+            "/filters/weapons/79",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/8",
+            "/filters/extras/45",
+            "/filters/extras/60"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "601-combined-army.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/14",
+            "/filters/skills/32",
+            "/filters/skills/34",
+            "/filters/skills/35",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/skills/56",
+            "/filters/skills/76",
+            "/filters/equip/12",
+            "/filters/weapons/5",
+            "/filters/weapons/58",
+            "/filters/weapons/72",
+            "/filters/weapons/74",
+            "/filters/weapons/77",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/6",
+            "/filters/extras/13",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:8603609c3adde9f8cbba2b55eb3711400c3cafa21c4ed1e0241b3840eaad6c33|search:dd54ef0657c18db3b169758998eef0148815934d89cabb847e19e283db5785a5": {
       "status": "accepted",
       "fingerprint": "363867bdb18d94b38b5d0da31624b4fb90899950aeed3f4c9d34705c38c71dc3",

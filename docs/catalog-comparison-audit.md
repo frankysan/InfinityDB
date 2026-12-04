@@ -6543,6 +6543,19 @@ Report: `local/research/catalog-comparisons/systematic-281-final.json`.
 1,624/1,699 items reviewed, including 703/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 282 — concealed fire support and Mnemonica command
+
+Reconciled seven exact Army occurrences across five archive members for BLINK
+versus Noctifers and Anathematics versus Charontids. Distinguished concealed
+ranged packages, Dogged and deployment modifiers, Mnemonica, upgraded hacking,
+detection equipment, and Lieutenant Order versus Command Token benefits.
+Preserved all previously accepted comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-282-final.json`.
+879 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,626/1,699 items reviewed, including 705/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
