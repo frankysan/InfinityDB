@@ -6411,6 +6411,18 @@ Report: `local/research/catalog-comparisons/systematic-271-final.json`.
 1,593/1,699 items reviewed, including 672/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 272 — detection and mobile disruption
+
+Reconciled nine exact Army and Reinforcement occurrences for Jìnwèi versus
+Kaauri Sentinels and Treitak Anyat versus Ruby Monday. Preserved Structure
+and Wound distinctions, Regular and Irregular Orders, source-specific
+Kaauri Reinforcement packages and detection and disruption modifiers.
+
+Report: `local/research/catalog-comparisons/systematic-272-final.json`.
+855 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,597/1,699 items reviewed, including 676/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

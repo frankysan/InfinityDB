@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-structure-based-detection-control",
+      "endpoints": [
+        "search:c9f715fe2d1c119c3166565f5dfbfb00e3b958bb6773a287ff37732d50613aef",
+        "search:cb8e1086f4f70e593327bc1c43c045fa9adf40809415e50009bfd2ef78affc15"
+      ]
+    },
+    {
+      "facet": "unit-climbing-disruption-specialists",
+      "endpoints": [
+        "search:c73bc097a5c38e90d107492ba9845770f0facdd7016f7defcea4567837cf70e1",
+        "search:cac96764e2bc70c8ae0c9ada1c0609ce1477ffa4312468acb33651e3afad27b1"
+      ]
+    },
+    {
       "facet": "unit-economical-forward-deployment",
       "endpoints": [
         "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9",
@@ -8067,6 +8081,26 @@
     }
   },
   "itemReviews": {
+    "search:c73bc097a5c38e90d107492ba9845770f0facdd7016f7defcea4567837cf70e1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "a88d34ec4efadfa22aaf300947a6735585b221adde3203469e7dbeaa844121c9",
+      "reason": "Reconciled Morat occurrence; Regular Specialist Operative, Climbing Plus, K1 shooting, smoke and E/M disruption. Accepted comparison with Ruby Monday."
+    },
+    "search:c9f715fe2d1c119c3166565f5dfbfb00e3b958bb6773a287ff37732d50613aef": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "2f216c7689d10f513f0ab894c9fde6b9d78dd73689ce6422e34296c299a34aa2",
+      "reason": "Reconciled Imperial Service occurrence and four packages; Structure, Remote Presence, Sensor, Sixth Sense, adhesive control and firewall option. Accepted comparison with Kaauri."
+    },
+    "search:cac96764e2bc70c8ae0c9ada1c0609ce1477ffa4312468acb33651e3afad27b1": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab104656f86d79a0d8369e0a2ec32fe13b2a24f00dbbc4381067a7f1b73f9324",
+      "reason": "Reconciled five Army occurrences; Irregular Specialist Operative, Structure, Climbing Plus, Technorganic and disruption package. Accepted comparison with Treitak Anyat."
+    },
+    "search:cb8e1086f4f70e593327bc1c43c045fa9adf40809415e50009bfd2ef78affc15": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "757f1fc4e9428fade79095cc59bb8709f1a80d80eb634a5ce8f436e8b4fe8632",
+      "reason": "Reconciled two Army and Reinforcement occurrences; AVA and package differences, Sixth Sense, Discover modifier, visor equipment and deployable control. Accepted comparison with Jìnwèi."
+    },
     "search:c1849c5ca4803f3147ec3334d4ceba05d95008812c6d490f51c719d794ea929c": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "3c09f6eae4b6536ce2784432e5d2164df10666af6584d469cafdab97ba3c22d4",
@@ -16034,6 +16068,247 @@
     }
   },
   "pairReviews": {
+    "search:c9f715fe2d1c119c3166565f5dfbfb00e3b958bb6773a287ff37732d50613aef|search:cb8e1086f4f70e593327bc1c43c045fa9adf40809415e50009bfd2ef78affc15": {
+      "status": "accepted",
+      "fingerprint": "28d3686470a8b4058b88429ff5a7309b40ea9c3eb3fa4620ffd4cfcf960ab973",
+      "reason": "Both are Regular WIP 13, BTS 3, Structure-based troops with Sixth Sense, detection tools and close-range control packages.",
+      "description": "Jìnwèi have BS 12, ARM 2, two STR, Remote Presence, Immunity (BTS), Sensor, Religious Troop and BS Attack (+1B). Their 18–23-point zero-SWC packages include Heavy Riotstopper with Adhesive Launcher Rifle, optional Akrylat-Kanone or TinBot: Firewall (-3), and an E/Mitter with Triangulated Fire. Kaauri instead have BS 11, ARM 0, one STR, Discover (+3), Biometric Visor and MSV L1. Their 11–17-point standard packages carry E/M Mine and offer Vulkan Shotgun, Submachine Gun with Nanopulser (+1B) and Minelayer, Sniper Rifle, or Combi Rifle with PT: Mirrorball. The 11-point Reinforcement packages retain both short-range weapon choices but omit Minelayer, the sniper and Mirrorball options. Jìnwèi favor durable Sensor-based detection and adhesive control; Kaauri favor economical visor-assisted detection and deployable deterrence.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "202-imperial-service.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/25",
+            "/filters/skills/26",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/43",
+            "/filters/skills/48",
+            "/filters/skills/52",
+            "/filters/equip/22",
+            "/filters/weapons/0",
+            "/filters/weapons/1",
+            "/filters/weapons/38",
+            "/filters/weapons/47",
+            "/filters/weapons/48",
+            "/filters/weapons/67",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/26"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "801-tohaa.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/skills/19",
+            "/filters/skills/25",
+            "/filters/skills/36",
+            "/filters/equip/4",
+            "/filters/equip/18",
+            "/filters/weapons/24",
+            "/filters/weapons/36",
+            "/filters/weapons/62",
+            "/filters/weapons/64",
+            "/filters/weapons/66",
+            "/filters/weapons/72",
+            "/filters/weapons/82",
+            "/filters/weapons/85",
+            "/filters/weapons/99",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "899-deras-kaar.json",
+          "jsonPointers": [
+            "/units/2",
+            "/filters/skills/10",
+            "/filters/skills/13",
+            "/filters/equip/1",
+            "/filters/equip/7",
+            "/filters/weapons/13",
+            "/filters/weapons/23",
+            "/filters/weapons/25",
+            "/filters/weapons/26",
+            "/filters/weapons/34",
+            "/filters/weapons/39",
+            "/filters/extras/1",
+            "/filters/extras/3",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:c73bc097a5c38e90d107492ba9845770f0facdd7016f7defcea4567837cf70e1|search:cac96764e2bc70c8ae0c9ada1c0609ce1477ffa4312468acb33651e3afad27b1": {
+      "status": "accepted",
+      "fingerprint": "bb51e7d81cbf4f5c70c2ea352f1683baa8256680e597d61a68cdbfe16492f949",
+      "reason": "Both are BS 12, WIP 13, PH 12 Specialist Operative characters with Climbing Plus and E/M Grenades.",
+      "description": "Treitak Anyat is a 22-point zero-SWC Regular Morat with CC 19, ARM 1, BTS 3, one wound, Religious Troop, Warhorse and Immunity (Shock). Her K1 Combi Rifle, Chain-colt, Smoke Grenades, E/M Grenades and Heavy Pistol combine conventional attacks, concealment support and disruption. Ruby Monday is a 19-point zero-SWC Irregular character with MOV 15-5, ARM 3, BTS 6, two STR, Booty, Technorganic, Terrain (Total), Dodge (+3), BS Attack (+1B) and Immunity (IMM-B). Ruby's Adhesive Launcher Rifle, Flash Pulse, E/M Grenades and Stun Pistol emphasize disabling and non-damaging attacks. Anyat favors Regular-order flexibility and smoke-assisted conventional combat; Ruby favors mobile objective work and disruption with a more durable profile.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "602-morat.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/skills/29",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/65",
+            "/filters/weapons/23",
+            "/filters/weapons/25",
+            "/filters/weapons/38",
+            "/filters/weapons/51",
+            "/filters/weapons/56",
+            "/filters/weapons/84",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/41",
+            "/filters/skills/6",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/29",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/72",
+            "/filters/weapons/0",
+            "/filters/weapons/20",
+            "/filters/weapons/35",
+            "/filters/weapons/42",
+            "/filters/weapons/86",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/33",
+            "/filters/extras/56"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1102-shindenbutai.json",
+          "jsonPointers": [
+            "/units/37",
+            "/filters/skills/6",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/29",
+            "/filters/skills/38",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/69",
+            "/filters/weapons/0",
+            "/filters/weapons/21",
+            "/filters/weapons/36",
+            "/filters/weapons/43",
+            "/filters/weapons/83",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/28",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/skills/6",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/37",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/68",
+            "/filters/weapons/0",
+            "/filters/weapons/23",
+            "/filters/weapons/38",
+            "/filters/weapons/46",
+            "/filters/weapons/86",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/34",
+            "/filters/extras/53"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/skills/6",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/29",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/75",
+            "/filters/weapons/0",
+            "/filters/weapons/22",
+            "/filters/weapons/37",
+            "/filters/weapons/45",
+            "/filters/weapons/88",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/31",
+            "/filters/extras/54"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "703-operations.json",
+          "jsonPointers": [
+            "/units/17",
+            "/filters/skills/6",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/30",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/77",
+            "/filters/weapons/0",
+            "/filters/weapons/19",
+            "/filters/weapons/34",
+            "/filters/weapons/42",
+            "/filters/weapons/91",
+            "/filters/extras/5",
+            "/filters/extras/10",
+            "/filters/extras/38",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:3cd6beece353b1292dc950aa889f72f1817f0ae1021f0163cf0e2fbeab835ad9|search:c1849c5ca4803f3147ec3334d4ceba05d95008812c6d490f51c719d794ea929c": {
       "status": "accepted",
       "fingerprint": "6c0856479a459330d5a71927239a800db5edb45036fd72a8820db46c33956c55",
