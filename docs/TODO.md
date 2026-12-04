@@ -76,15 +76,12 @@ Use these links to jump directly to a workstream:
   See the [catalog comparison audit](catalog-comparison-audit.md).
   - [ ] Generate the current canonical catalog inventory and comparison-review
     coverage ledger; classify functional facets and cross-domain candidates.
-  - [ ] Finish migration of the comparison freshness contract: scoped fingerprints
-    and regression tests are implemented; normalized Army evidence and exact
-    legacy endpoint fingerprint reconstruction restored 1,126 item reviews,
-    650 pairs and 102 applicability decisions. Reconcile the remaining 25 stale
-    items (21 Skills and four Evacuation/Outbreak Scenario versions) and sixteen
-    stale pairs. All 329 applicability decisions are current.
-  - [ ] Review the 24 new Scenarios, five newly distinct Scenario Skills and
-    changed canonical Skill families against relevant counterparts, refreshing
-    affected prior endpoints. Use the
+  - [ ] Review the 24 new Scenarios and five newly distinct Scenario Skills
+    against relevant counterparts, refreshing affected prior endpoints and
+    discovering meaningful new comparisons for the expanded Skill families.
+    The prior 1,699 reviews, 936 pair dispositions and 329 applicability
+    decisions are current after the fingerprint migration and reconciliation.
+    Use the
     [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
   - [ ] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including

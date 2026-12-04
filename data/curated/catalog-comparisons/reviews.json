@@ -8601,13 +8601,13 @@
     },
     "scenario:its-17@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ae6bd11677f93647ef20cfc510b3932de3260cbf2538e5503e940be456864893",
-      "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison."
+      "fingerprint": "bb9530f71583faa4407912fcac88791f8865929a07b9e68df283428f7992a9cc",
+      "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison. Reconciled the ITS 17 CivEvac declaration classification with the source-specific ITS 18 counterpart; existing mission scoring and extraction comparison retained."
     },
     "scenario:its-18@2026.09.11:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "51106d49748df86ee2e04aa15d5f8c3e3f1e26bb7cf03f71942011779ccc05d1",
-      "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison."
+      "fingerprint": "c6137ff1939bf70196a50e6e1d75ecbc1b788695c61a7a435a31478ebc1e692c",
+      "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison. Reconciled the ITS 17 CivEvac declaration classification against ITS 18 and retained the existing mission extraction comparison."
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
@@ -8681,13 +8681,13 @@
     },
     "scenario:its-17@0.2:outbreak": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5ef0ca53b425639b5fd757b2f23432322011e6af931825bc822ba6612e055625",
-      "reason": "Reviewed separate Alpha objectives, pair-local Infected spacing, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected, historical Secure Treasure exclusion and endings. Accepted ITS 18 comparison."
+      "fingerprint": "7902aeedcd4e542516fe4a9bcaa4e425e5eccaf3bc23eb2abc0439faf7bc5c2f",
+      "reason": "Reviewed separate Alpha objectives, pair-local Infected spacing, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected, historical Secure Treasure exclusion and endings. Accepted ITS 18 comparison. Reconciled the ITS 17 CivEvac declaration classification and retained the one-Infected mission restriction and existing ITS 18 scoring comparison."
     },
     "scenario:its-18@2026.09.11:outbreak": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "42631c4ea9f89a749e196693a3cfa0fd5989d61d7adbddd5077e694087fac11d",
-      "reason": "Reviewed combined Alpha CivEvac objective, all-Infected separation, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected and endings. Accepted ITS 17 comparison."
+      "fingerprint": "1ffd10902fe12ca003d1d696017dec73eba58fc3a451bb357a80605a1061ac7a",
+      "reason": "Reviewed combined Alpha CivEvac objective, all-Infected separation, Scan and Stabilize, CivEvac restrictions, Doctor/Paramedic bonus, Secure Infected and endings. Accepted ITS 17 comparison. Reconciled the ITS 17 CivEvac declaration classification against ITS 18 and retained the local one-Infected restriction and existing scoring comparison."
     },
     "scenario:its-17@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
@@ -13821,8 +13821,8 @@
     },
     "catalog:skills:scenario-use-panoply": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "901cf9964f3de85d79a7a3ac72eb923aeb8c5efa2dd416fc38304287c303967d",
-      "reason": "Verified both seasons and Booty comparison. Preserve contact, Short Skill, WIP acquisition (ES explicitly Normal), D-Charges or chart choice, Booty or explicitly granted WIP exemption, once-successful-per-Panoply restriction, optional duplicate chart reroll and distinct Short Skill to cancel Unloaded State. ITS18 chart artwork was not reverified."
+      "fingerprint": "3ac13938bc1f73a242719f7c75b5c87cbfd6b3ee7c89397673005b76f56c495f",
+      "reason": "Verified both seasons and Booty comparison. Preserve contact, Short Skill, WIP acquisition (ES explicitly Normal), D-Charges or chart choice, Booty or explicitly granted WIP exemption, once-successful-per-Panoply restriction, optional duplicate chart reroll and distinct Short Skill to cancel Unloaded State. ITS18 chart artwork was not reverified. Reviewed ITS 16 Firefight and The Armory Panoply action, Booty waiver, one success per Panoply, chart reroll and Unloaded cancellation; no direct D-Charges option."
     },
     "catalog:skills:team-ops": {
       "status": "reviewed-with-comparisons",
@@ -13851,63 +13851,63 @@
     },
     "catalog:skills:scenario-download-id": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a9a217ba641272b80d42545950d30293c6c9a17ebdb65cf6ea1ff0bfeb3c09a6",
-      "reason": "Verified both seasons and the direct Swap ID comparison. Retain Specialist contact with Scanner, repeatable Normal WIP and shared ID Token restrictions. Acquisition is distinct from extraction at the ID Checker."
+      "fingerprint": "45c82c94e08477d9a86a728096ffcc628ab89e9fdc84d959b55b7346e2c7922c",
+      "reason": "Verified both seasons and the direct Swap ID comparison. Retain Specialist contact with Scanner, repeatable Normal WIP and shared ID Token restrictions. Acquisition is distinct from extraction at the ID Checker. Reviewed ITS 16 Last Launch Specialist download, contact, repeatable WIP and shared ID rules."
     },
     "catalog:skills:scenario-swap-id": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2eef145f6a854db3c477b4d11253cbe87ce76854d5000ef9c79af300683d0d5d",
-      "reason": "Verified both seasons and the direct Download ID comparison. An allied ID carrier in contact supplies the existing Token without a Roll; the declaring Trooper receives it, with no stated Specialist requirement. Preserve shared one-Token, no-Marker and Dead State removal rules."
+      "fingerprint": "c9e3aea62d86e5ef2d16d1f3f4ba788ebb922c8a63142d5db43bd94c4ddc90f7",
+      "reason": "Verified both seasons and the direct Download ID comparison. An allied ID carrier in contact supplies the existing Token without a Roll; the declaring Trooper receives it, with no stated Specialist requirement. Preserve shared one-Token, no-Marker and Dead State removal rules. Reviewed ITS 16 Last Launch recipient-led allied transfer and shared ID restrictions."
     },
     "catalog:skills:scenario-relocate-tracking-beacon": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "25bc0e9111998ce17dbea4490b8831f7aa4bc67de4ee39f2f8457e0b2e0f4471",
-      "reason": "Verified both seasons and the B-Pong Console-mediated alternative. Retain Specialist contact, once-per-round declaration, no Roll and placement at Order Conclusion. Preserve ITS18 ES Trooper-relative distance versus Beacon-relative distance in both ITS17 editions and ITS18 EN, bilingual path origin, support and passage constraints, diameter discrepancy, and ITS18 ES end-of-game rather than end-of-round control wording."
+      "fingerprint": "2ddc60bfe574caf733ae409fe882b51124b164f2ef68a1c5dca439508c8ae4de",
+      "reason": "Verified both seasons and the B-Pong Console-mediated alternative. Retain Specialist contact, once-per-round declaration, no Roll and placement at Order Conclusion. Preserve ITS18 ES Trooper-relative distance versus Beacon-relative distance in both ITS17 editions and ITS18 EN, bilingual path origin, support and passage constraints, diameter discrepancy, and ITS18 ES end-of-game rather than end-of-round control wording. Reviewed ITS 16 B-Pong Trooper-relative relocation, bilingual path wording and declaration/retry restriction."
     },
     "catalog:skills:casevac": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1f2f37a25ae5069b00b8f28d860498cd03dc5b906ca22f01c2afaaec8659fa02",
-      "reason": "Verified both season definitions and direct CivEvac comparison. Retain allied casualty eligibility, Model/reveal, PH with Baggage exception, no-Roll activation, carrier MOV, single ARO, normally one carried Trooper and State-specific cancellation. ITS17 EN calls this a Short Movement Skill, ES a Basic Short Skill; ITS18 calls it a Short Skill in both languages. The State activation text restates PH without the Skill's Baggage exception, and ITS18 EN retains Short Movement Skill terminology for cancellation where ES uses Basic Short Skill."
+      "fingerprint": "7e9466588a774d90b778cfec71cf4bdc4c4e9029c40a60560abc43c7559a71f0",
+      "reason": "Verified both season definitions and direct CivEvac comparison. Retain allied casualty eligibility, Model/reveal, PH with Baggage exception, no-Roll activation, carrier MOV, single ARO, normally one carried Trooper and State-specific cancellation. ITS17 EN calls this a Short Movement Skill, ES a Basic Short Skill; ITS18 calls it a Short Skill in both languages. The State activation text restates PH without the Skill's Baggage exception, and ITS18 EN retains Short Movement Skill terminology for cancellation where ES uses Basic Short Skill. Reconciled ITS 17 curated Movement Label classification and the original ITS 16/18 declaration-type, PH and cancellation context."
     },
     "catalog:skills:civevac": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "bc2010b8a3bf5166732f910c103273d1377d6c2177a222039d250f79429c7e78",
-      "reason": "Verified both season definitions and direct Casevac comparison. Retain WIP+3 or WIP without the +3 MOD for Hostile Civilian, carrier exclusions, two-Civilian limit and cancellation. EN separates enemy Model contact and existing Token exclusions; ES joins them in one clause. ITS17 EN Short Movement Skill versus ES Basic Short Skill; ITS18 both Basic Short Skill. Extraction requires a separate mission action."
+      "fingerprint": "ca2d38ae45d410159199aaf99c228dda19d1004fe45f4eb2390c6402a1cb0bf5",
+      "reason": "Verified both season definitions and direct Casevac comparison. Retain WIP+3 or WIP without the +3 MOD for Hostile Civilian, carrier exclusions, two-Civilian limit and cancellation. EN separates enemy Model contact and existing Token exclusions; ES joins them in one clause. ITS17 EN Short Movement Skill versus ES Basic Short Skill; ITS18 both Basic Short Skill. Extraction requires a separate mission action. Reconciled ITS 17 curated Movement Label classification against the bilingual ITS 17 originals and ITS 16/18 Basic Short Skill terminology; retain mission-specific overrides."
     },
     "catalog:skills:scenario-activate-extraction-console": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e66f06cddc82c971670044ab42363b64b6dd4eaf8314909f6a262eb5f85078b5",
-      "reason": "Verified both Evacuation definitions and direct Last Launch extraction comparison. Retain Specialist contact, existing CivEvac of Civilian or enemy HVT, Normal WIP and one-model removal. Preserve EN first Game Round versus ES first Game Turn and explicit ES opposing Console reactivation; CivEvac itself is a prerequisite, not an alternative extraction procedure."
+      "fingerprint": "b4c33e48653b5dff5980e1cf6cd1ab2f303a13845a05f022eaa4a1d51208df2e",
+      "reason": "Verified both Evacuation definitions and direct Last Launch extraction comparison. Retain Specialist contact, existing CivEvac of Civilian or enemy HVT, Normal WIP and one-model removal. Preserve EN first Game Round versus ES first Game Turn and explicit ES opposing Console reactivation; CivEvac itself is a prerequisite, not an alternative extraction procedure. Reviewed ITS 16 Evacuation first-Round restriction in both languages and fixed Forward Observer bonus."
     },
     "catalog:skills:scenario-extract-identified-trooper": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b0a8173019258da7a4ad796bc8a4f8acf30f71db7171bb2ac5cad7dff14d9ef7",
-      "reason": "Verified both Last Launch definitions and direct Evacuation extraction comparison. Retain ID Token and contact, no Roll, Coordinated Order exclusion, removal of Peripherals within the Tower, continued Victory Points and Loss of Lieutenant. Both seasons EN plural versus ES singular removed Trooper cost leaves Peripheral scoring unresolved."
+      "fingerprint": "53166cae8f7a7b70b17172418ed44a6e6bcadfc06e7297d70103adf64a20f0ce",
+      "reason": "Verified both Last Launch definitions and direct Evacuation extraction comparison. Retain ID Token and contact, no Roll, Coordinated Order exclusion, removal of Peripherals within the Tower, continued Victory Points and Loss of Lieutenant. Both seasons EN plural versus ES singular removed Trooper cost leaves Peripheral scoring unresolved. Reviewed ITS 16 Last Launch no-Roll extraction, coordinated-order exclusion, Peripheral removal and bilingual scoring wording."
     },
     "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "78b7e82c9351bfa2af8ba41f72ec481fbbccf8675d402d98dea4fe4fa153f487",
-      "reason": "Verified scoped catalog identity and direct Console comparison. Retain own-Token exclusion, Specialist Silhouette contact, repeatable Normal WIP Roll, removal of opposing Console Token and opponent selection of an un-Analyzed Tech below the three Analyzed or Neutralized Tech threshold."
+      "fingerprint": "1c75f8b3c987d57353ab1d2044143338e824327241c2018ece4ba3ff8c72c475",
+      "reason": "Verified scoped catalog identity and direct Console comparison. Retain own-Token exclusion, Specialist Silhouette contact, repeatable Normal WIP Roll, removal of opposing Console Token and opponent selection of an un-Analyzed Tech below the three Analyzed or Neutralized Tech threshold. Reconciled the new Mindwipe and Unmasking activation variants, including unique Server/HVT identification outcomes."
     },
     "catalog:skills:scenario-activate-antenna": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "89c5ec40710eee43f12468c6aaa38eba9ffdb4d5247053f9090e2bd78d18fcac",
-      "reason": "Verified all reviewed family contexts and direct activation/Inhibitor Antenna comparisons. Retain ordinary Specialist contact and Normal WIP, opposing activation replacement, Area of Interest no-Roll or opposed WIP procedure and bilingual ARO wording, and Double Bind destroyed-Antenna Hacker entirely inside its Zone of Influence with Normal WIP-3."
+      "fingerprint": "cdb24877c5ec8b251c8a00007854011e4acfcd2faec403b77bfadd6264622478",
+      "reason": "Verified all reviewed family contexts and direct activation/Inhibitor Antenna comparisons. Retain ordinary Specialist contact and Normal WIP, opposing activation replacement, Area of Interest no-Roll or opposed WIP procedure and bilingual ARO wording, and Double Bind destroyed-Antenna Hacker entirely inside its Zone of Influence with Normal WIP-3. Reviewed ITS 16 Acquisition and Uplink Center reversible ownership and fixed Engineer/Hacker bonus."
     },
     "catalog:skills:scenario-activate-console": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c2d5441c2893b07218930374aa82d56225a17368c53aa245df90b6ae2f1c92a6",
-      "reason": "Verified Hardlock and B-Pong contexts and all four direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control. Checkpoint 76 adds the B-Pong direct relocation alternative, preserving differing Roll, contact, movement, frequency and bilingual path-origin rules."
+      "fingerprint": "fb46a6b6c04fad3c26237b013a99481fd94bec1c88b04d7e0c526e654b433870",
+      "reason": "Verified Hardlock and B-Pong contexts and all four direct comparisons. Retain Normal WIP and repeatable failure, exclusive Hardlock activation versus B-Pong Beacon repositioning, bilingual activation terminology and B-Pong ITS18 Spanish omissions and distance wording; activation is distinct from control. Checkpoint 76 adds the B-Pong direct relocation alternative, preserving differing Roll, contact, movement, frequency and bilingual path-origin rules. Reviewed ITS 16 B-Pong, Mindwipe and Unmasking contact, WIP, ownership, usage limits and identification outcomes; preserve local bonuses."
     },
     "catalog:skills:scenario-hack-consoles": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "4a834e765ab70f275cce50ade14f5d1e5c2d81b59726517f37c7eba81c91f184",
-      "reason": "Verified both ITS Superiority contexts and direct Console comparison. Retain Specialist Silhouette contact, Normal WIP and repeatable failure, independent credit for both players and applicable scenario-specific MODs; do not substitute the core Domination procedure."
+      "fingerprint": "4e1b57d7aea030a22af13330fc3033a190d98ef5f96cf0bfe060bc6b5cd13d5a",
+      "reason": "Verified both ITS Superiority contexts and direct Console comparison. Retain Specialist Silhouette contact, Normal WIP and repeatable failure, independent credit for both players and applicable scenario-specific MODs; do not substitute the core Domination procedure. Reviewed ITS 16 Superiority and Supremacy bilateral credit and fixed Hacker bonus, including conflicting Spanish Supremacy Move-only clause."
     },
     "catalog:skills:scenario-use-inhibitor-antenna": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "da3e4c0502243cfcc7fc616a82b54553bf90e9d66694efca660966ce53ec0a98",
-      "reason": "Verified both Critical Intervention contexts and direct Antenna comparison. Retain Specialist Silhouette contact, repeatable Normal WIP, Attacker-only unlocking and either-side Defense System operation rather than generic activation ownership."
+      "fingerprint": "6dc46e60adef369f1cc36d47ee11ff354f12951110c376216ac7dc5fe2e6e5a1",
+      "reason": "Verified both Critical Intervention contexts and direct Antenna comparison. Retain Specialist Silhouette contact, repeatable Normal WIP, Attacker-only unlocking and either-side Defense System operation rather than generic activation ownership. Reconciled ITS 16 Acquisition and Uplink Center reversible ownership and fixed Engineer/Hacker bonus."
     },
     "catalog:equipment:360o-visor": {
       "status": "reviewed-with-comparisons",
@@ -14156,8 +14156,8 @@
     },
     "catalog:skills:its-18-data-harvest-extract-data-harvester": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "283c8952e218ee3bccdf57f439a78d414c9769bc528412ec852d454ac50fd10f",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist and Normal WIP requirement, two Inactive Harvesters per Tech-Coffin, removal after depletion, repeatable failure and bilingual contact discrepancy."
+      "fingerprint": "b18e2dba5bb44876d72db91e4fb645221206c499d357d0c8b9513bde02082260",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist and Normal WIP requirement, two Inactive Harvesters per Tech-Coffin, removal after depletion, repeatable failure and bilingual contact discrepancy. Reconciled the ITS 16 single-box Tech-Coffin extraction and Doctor/Paramedic bonus in the expanded Supply Box family."
     },
     "catalog:skills:its-18-data-harvest-neutralize-data-harvester": {
       "status": "reviewed-with-comparisons",
@@ -14166,8 +14166,8 @@
     },
     "catalog:skills:its-18-data-harvest-pickup-data-harvester": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f2d07b156aa20ffedf38b9d58ec815de2f604520baee7ea740f68f26c76af501",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain Inactive-only eligibility, no-Roll contact pickup/transfer, Model and Baggage carrying limits, and Null State drop."
+      "fingerprint": "12b3be7e2b956d3bbb9fb5ace1eaca340da1b193835e417ca0c5dc7976375787",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain Inactive-only eligibility, no-Roll contact pickup/transfer, Model and Baggage carrying limits, and Null State drop. Reconciled the ITS 16 ordinary no-Roll Supply Box pickup without Safe Areas."
     },
     "catalog:skills:its-18-neutralization-extract-hyperthermal-tech": {
       "status": "reviewed-with-comparisons",
@@ -14186,28 +14186,28 @@
     },
     "catalog:skills:scenario-extract-data-pack": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "54c875a2a441167c9bdea9556d6ea9845d32d9ad1deef642d51a07f85c0b152b",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. The Supply Boxes extraction comparison applies; retain Attacker Specialist, Data Console contact, WIP-6 unless Unlocked, repeatable failure, Model carrier and Dead State Token removal."
+      "fingerprint": "a233a356036be5a15c00cb5d3eed7f03ee1fca7b939ed5539dda0be0c712639d",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Supply Boxes extraction comparison applies; retain Attacker Specialist, Data Console contact, WIP-6 unless Unlocked, repeatable failure, Model carrier and Dead State Token removal. Reconciled the expanded Supply Box extraction family, including ITS 16 single-box containers and Doctor/Paramedic bonus."
     },
     "catalog:skills:scenario-extract-supply-boxes": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "0976585e99726281045a9a56e948289af3ee0fe931d7ccf60d2efc30a34d4579",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist, Normal WIP, central two/outer one inventory, language-specific contact and season-specific empty-container handling."
+      "fingerprint": "cd0d4dd7661021e47e4db9e99c4072e3de4a3732d0fc608bda11fd9e132b0f02",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both extraction comparisons apply; retain Specialist, Normal WIP, central two/outer one inventory, language-specific contact and season-specific empty-container handling. Reviewed ITS 16 Supplies single-box containers, Silhouette contact, empty-container handling and fixed Doctor/Paramedic bonus."
     },
     "catalog:skills:scenario-pick-up-beacon": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "43b39949e20498418ba2e839d59574301b51236f0f8afb690d182e05ed837a36",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain enemy Beacon, Activated/Connected Console source distinction, allied Normal State carrier or unattended objective without opposing non-Null contact, and no Roll."
+      "fingerprint": "9e8cca31233fcf7460749bc214843dc6f5f6147fa1e02a68982047f548862f30",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain enemy Beacon, Activated/Connected Console source distinction, allied Normal State carrier or unattended objective without opposing non-Null contact, and no Roll. Reviewed ITS 16 Capture and Protect no-Roll enemy Beacon pickup, absent Console prerequisite, bilingual allied-carrier State distinction and Baggage."
     },
     "catalog:skills:scenario-pick-up-prototype": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8a67f2a58425140c1cc188e27849a3ae55185939921023d663dd3b6e171acc1f",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. The Beacon pickup comparison applies; retain enemy-only objective, no-Roll contact pickup/transfer, carrier second-Move restriction with Baggage exception and distinct control conditions."
+      "fingerprint": "0dd0b30338c034942b161e1b457b5ace07070e605d366267ac6572a111f37b59",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. The Beacon pickup comparison applies; retain enemy-only objective, no-Roll contact pickup/transfer, carrier second-Move restriction with Baggage exception and distinct control conditions. Reconciled the ITS 16 Capture and Protect comparison, including its lack of a Console prerequisite and bilingual transfer condition."
     },
     "catalog:skills:scenario-pick-up-supply-boxes": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e5644ad87e1459df0ae6c2f07225a056bfc8ac33b6de703b4b538df1ef8ff510",
-      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain ordinary no-Roll contact pickup/transfer and Specialist Normal WIP-3 Safe Area exception, including ITS18 English broader wording."
+      "fingerprint": "8d7637f3e12fb0dd38c06792aebcd19df09df3033075c9eb4616f6b17862e725",
+      "reason": "Verified scoped catalog identity and direct comparison evidence. Both pickup comparisons apply; retain ordinary no-Roll contact pickup/transfer and Specialist Normal WIP-3 Safe Area exception, including ITS18 English broader wording. Reviewed ITS 16 Supplies no-Roll pickup, Model-only carriage, Baggage and carrier-based control without Safe Areas."
     },
     "catalog:skills:commlink": {
       "status": "reviewed-no-comparison",
@@ -14256,8 +14256,8 @@
     },
     "catalog:skills:booty": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "35f3900388ac7f53b9e3e5d6a6b5f5ea54ce4336376fe6075e12dda17b2ffc2c",
-      "reason": "Verified exact catalog identity. The MetaChemistry comparison applies; retain optional one-roll Deployment Chart benefit after Model placement and additive equipment. Checkpoint 78 adds the direct Panoply comparison, including the explicit WIP exemption."
+      "fingerprint": "68804950576310c829afe7c606acb2d2786774b4cc10c837d2c256b297f4a23f",
+      "reason": "Verified exact catalog identity. The MetaChemistry comparison applies; retain optional one-roll Deployment Chart benefit after Model placement and additive equipment. Checkpoint 78 adds the direct Panoply comparison, including the explicit WIP exemption. Reconciled ITS 16 Firefight/The Armory Panoply exceptions and absence of direct D-Charges acquisition."
     },
     "catalog:skills:g-jumper": {
       "status": "reviewed-with-comparisons",
@@ -17357,9 +17357,9 @@
     },
     "scenario:its-17@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
       "status": "accepted",
-      "fingerprint": "38e8fef1fea64b854459247cb74f2777eebe1fa9f1e84bb3d8f6c3daba6a8f80",
+      "fingerprint": "3ce5106aae4ca3395641df97bf3d06d739a4cd4c0814b27f62533b036e96c307",
       "reason": "Independent season sources retain the same Civilian and enemy HVT extraction objectives and Specialist interaction, including unresolved bilingual differences.",
-      "description": "Both versions of Evacuation award 1 OP per extracted Civilian and per extracted enemy HVT, with four fixed Civilians, two HVTs deployed by each player and two centerline Extraction Consoles. English awards 2 OP per Classified Objective (up to 4), whereas Spanish names two Classified Objectives and 2 OP without expressly stating per objective. A Specialist in Silhouette contact with a Console while CivEvacing a Civilian or enemy HVT makes a WIP Roll and removes one chosen CivEvaced subject on success. Both English editions forbid this action during the first Game Round; both Spanish editions say first Game Turn and explicitly allow reactivation of a Console previously activated by the opponent. Both retain Operational Learning, 8/12-inch deployment depths, no deployment in Civilian contact, and three-round/Retreat! endings. ITS 17 specifies two Tactical Support options and explicit placement distances; ITS 18 uses the reviewed equivalent maps and explicitly specifies 40 mm Console scenery.",
+      "description": "Both versions of Evacuation award 1 OP per extracted Civilian and per extracted enemy HVT, with four fixed Civilians, two HVTs deployed by each player and two centerline Extraction Consoles. English awards 2 OP per Classified Objective (up to 4), whereas Spanish names two Classified Objectives and 2 OP without expressly stating per objective. A Specialist in Silhouette contact with a Console while CivEvacing a Civilian or enemy HVT makes a WIP Roll and removes one chosen CivEvaced subject on success. Both English editions forbid this action during the first Game Round; both Spanish editions say first Game Turn and explicitly allow reactivation of a Console previously activated by the opponent. Both retain Operational Learning, 8/12-inch deployment depths, no deployment in Civilian contact, and three-round/Retreat! endings. ITS 17 specifies two Tactical Support options and explicit placement distances; ITS 18 uses the reviewed equivalent maps and explicitly specifies 40 mm Console scenery. The general CivEvac declaration type differs: ITS 17 EN Short Movement Skill and ES Basic Short Skill (curated as Short Skill with Movement Label), versus ITS 18 Basic Short Skill. Extraction remains a separate Short Skill in both.",
       "evidence": [
         {
           "sourceId": "its-season-17-v0.2-en-pdf",
@@ -17400,6 +17400,38 @@
             91
           ],
           "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            17,
+            18
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            23,
+            24
+          ],
+          "section": "CivEvac — declaration type and requirements"
         }
       ]
     },
@@ -17623,9 +17655,9 @@
     },
     "scenario:its-17@0.2:outbreak|scenario:its-18@2026.09.11:outbreak": {
       "status": "accepted",
-      "fingerprint": "70a3bce33802572aa669cdc3f20991d58ff2ad5cc4abf36bade5979d0b5084fa",
+      "fingerprint": "1f6392111fff51a5c994ffc66dfc1c92996c6d155b296a43ccbba2d57032c14a",
       "reason": "Shared Infected scanning, stabilization and CivEvac structure with changed Alpha scoring and placement constraints.",
-      "description": "Both Outbreak versions use five Infected, one central Alpha, opposed corner deployments and player-placed Stabilization Zones. Scoring retains up to 3 OP for Scans, 2 for more Stabilizations, 2 for more stabilized Infected in CivEvac and 1 for securing at least one Infected. ITS 17 awards separate 1 OP objectives for stabilizing the Alpha and CivEvacing the stabilized Alpha; ITS 18 combines their value into 2 OP for CivEvacing the stabilized Alpha. Historical placement separates each player's two Infected from each other; ITS 18 requires separation from all other Infected. Both restrict CivEvac to one Infected, preserve exclusive Stabilization ownership and bilateral Scan credit, grant Doctors and Paramedics +1SD and end after three rounds or Retreat!; ITS 17 explicitly excludes Secure Treasure in addition to HVT and Classified exclusion. The bilingual placement-distance wording remains distinct.",
+      "description": "Both Outbreak versions use five Infected, one central Alpha, opposed corner deployments and player-placed Stabilization Zones. Scoring retains up to 3 OP for Scans, 2 for more Stabilizations, 2 for more stabilized Infected in CivEvac and 1 for securing at least one Infected. ITS 17 awards separate 1 OP objectives for stabilizing the Alpha and CivEvacing the stabilized Alpha; ITS 18 combines their value into 2 OP for CivEvacing the stabilized Alpha. Historical placement separates each player's two Infected from each other; ITS 18 requires separation from all other Infected. Both restrict CivEvac to one Infected, preserve exclusive Stabilization ownership and bilateral Scan credit, grant Doctors and Paramedics +1SD and end after three rounds or Retreat!; ITS 17 explicitly excludes Secure Treasure in addition to HVT and Classified exclusion. The bilingual placement-distance wording remains distinct. The general CivEvac declaration type differs: ITS 17 EN Short Movement Skill and ES Basic Short Skill (curated as Short Skill with Movement Label), versus ITS 18 Basic Short Skill. The mission-specific one-Infected restriction remains distinct from that general Skill.",
       "evidence": [
         {
           "sourceId": "its-season-17-v0.2-en-pdf",
@@ -17668,6 +17700,38 @@
             87
           ],
           "section": "Estallido"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            17,
+            18
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            23,
+            24
+          ],
+          "section": "CivEvac — declaration type and requirements"
         }
       ]
     },
@@ -104752,9 +104816,9 @@
     },
     "catalog:skills:booty|catalog:skills:scenario-use-panoply": {
       "status": "accepted",
-      "fingerprint": "f58bc210666a21055531cb75cf7f95e74559e00f608b799ac4c0db51944ce532",
+      "fingerprint": "f4282ab7351573d90c2076b8a98547f32c5eb1f8f29bad5a23a7d3e338c6cbc3",
       "reason": "Compare extra gear acquisition via deployment Skill and mission-specific scenery, including the explicit Booty exception.",
-      "description": "Booty is an optional Deployment Skill: after placing the Trooper as a Model, roll on the Booty Chart and add the result to existing gear. Use Panoply instead requires Silhouette contact with a Panoply and an Attack, Scenario Short Skill, succeeding at WIP to obtain D-Charges or roll for a different item on the Panoply Chart. Booty and other Skills explicitly granting the exception waive that WIP Roll, not the Panoply action or contact requirement. Each Trooper is limited to one successful acquisition from that Panoply; an already-owned chart item can be rerolled. A separate Short Skill in contact can cancel Unloaded State. ES expressly calls the WIP Roll Normal.",
+      "description": "Booty is an optional Deployment Skill: after placing the Trooper as a Model, roll on the Booty Chart and add the result to existing gear. Use Panoply instead requires Silhouette contact with a Panoply and an Attack, Scenario Short Skill, succeeding at WIP to roll on the Panoply Chart (or take D-Charges in Corporate Appropriation). Booty and other Skills explicitly granting the exception waive that WIP Roll, not the Panoply action or contact requirement. Each Trooper is limited to one successful acquisition from that Panoply; an already-owned chart item can be rerolled. A separate Short Skill in contact can cancel Unloaded State. ES expressly calls the WIP Roll Normal. In ITS 16 Firefight and The Armory the acquisition is a Panoply Chart roll only, not the additional direct D-Charges option in Corporate Appropriation.",
       "evidence": [
         {
           "sourceId": "n5-core-v5.3-pdf",
@@ -104792,9 +104856,27 @@
             36
           ],
           "section": "Usar Panoplia; Tabla de Panoplia"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33,
+            56
+          ],
+          "section": "Firefight; The Armory — Use Panoplies; Panoply Chart"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            43,
+            55,
+            56
+          ],
+          "section": "Firefight; The Armory — Use Panoplies; Panoply Chart"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:infinity-spec-ops|catalog:skills:team-ops": {
       "status": "accepted",
@@ -104993,9 +105075,9 @@
     },
     "catalog:skills:scenario-activate-console|catalog:skills:scenario-relocate-tracking-beacon": {
       "status": "accepted",
-      "fingerprint": "7d33555ea98b23b4ad68e0759db8089911a36961395285df3c9886b26953fc8d",
+      "fingerprint": "e5a85fdf4030545d77a206e0d8ac3de45dc6163b0ea8f7d32e87d27b406ac7e1",
       "reason": "Compare the direct and Console-mediated methods of moving the Tracking Beacon in B-Pong, not ordinary Console control.",
-      "description": "In B-Pong, a Specialist touching the Tracking Beacon may relocate it without a Roll once per Game Round, within 4 inches of its previous position (ITS17 ES: 10 cm; ITS18 ES instead measures from the declaring Trooper). A Specialist at a Console instead needs a Normal WIP Roll to Nudge the Beacon within 2 inches (ES 5 cm) or Magnetize it toward the center up to 6 inches without crossing it (ES specifies 15 cm rather than up to). Both ITS17 editions and ITS18 EN prohibit Console activation while any Trooper touches the Beacon and limit each Specialist to one successful activation per round; ITS18 ES omits these requirements. Beacon placement requires a supported nonvertical surface and a traversable path, with EN describing the path from the previous Beacon position and ES wording it from the Trooper. Placement occurs at the Conclusion of the Order; neither action itself establishes control.",
+      "description": "In B-Pong, a Specialist touching the Tracking Beacon may relocate it without a Roll once per Game Round, within 4 inches/10 cm of its previous position in ITS 17 and ITS 18 EN (ITS 18 ES instead measures from the declaring Trooper). A Specialist at a Console instead needs a Normal WIP Roll to Nudge the Beacon within 2 inches (ES 5 cm) or Magnetize it toward the center up to 6 inches without crossing it (ES specifies 15 cm rather than up to). Both ITS17 editions and ITS18 EN prohibit Console activation while any Trooper touches the Beacon and limit each Specialist to one successful activation per round; ITS18 ES omits these requirements. Beacon placement requires a supported nonvertical surface and a traversable path, with EN describing the path from the previous Beacon position and ES wording it from the Trooper. Placement occurs at the Conclusion of the Order; neither action itself establishes control. In both ITS 16 languages, direct relocation is measured from the declaring Trooper, with the same EN/ES path-origin distinction; Console activation requires no Trooper touching the Beacon, alternate ownership and a once-per-round declaration restriction alongside the failed-roll retry clause.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105031,15 +105113,31 @@
             41
           ],
           "section": "B-Pong — Relocate the Tracking Beacon; Common Rules; Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Activate Console; Common Rules"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "B-Pong — Relocate the Tracking Beacon; Activate Console; Common Rules"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-download-id|catalog:skills:scenario-swap-id": {
       "status": "accepted",
-      "fingerprint": "81394725eb7e4606d31a350c4747c267c70e6aa291bcb496f6ee6a35a6dc7398",
+      "fingerprint": "931a57868ae6dd19d04b63799431511155b4146f1db6db26a9a2cbf81587bf8c",
       "reason": "Compare acquisition of the same Last Launch ID Token by download or allied transfer; do not merge the two actions.",
-      "description": "Download ID requires a Specialist Troop in Silhouette contact with an ID Scanner and a successful Normal WIP Roll to gain an ID Token; failed attempts can be repeated at a Short Skill each. Swap ID instead lets a Trooper in Silhouette contact with an allied ID carrier take that existing Token without a Roll; the declaring Trooper is the recipient, and no Specialist requirement is stated. Both are Attack, Scenario Short Skills. The common ID rules apply to either: one Token per Trooper, no Marker State while carrying it, and removal on Dead State. An ID is a prerequisite for the separate extraction action at the ID Checker.",
+      "description": "Download ID requires a Specialist Troop in Silhouette contact with an ID Scanner and a successful Normal WIP Roll to gain an ID Token; failed attempts can be repeated at a Short Skill each. Swap ID instead lets a Trooper in Silhouette contact with an allied ID carrier take that existing Token without a Roll; the declaring Trooper is the recipient, and no Specialist requirement is stated. Both are Attack, Scenario Short Skills. The common ID rules apply to either: one Token per Trooper, no Marker State while carrying it, and removal on Dead State. An ID is a prerequisite for the separate extraction action at the ID Checker. The ITS 16 Last Launch originals confirm the same download, recipient-led no-Roll transfer and shared ID restrictions in both languages.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105076,15 +105174,31 @@
             79
           ],
           "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            41,
+            42
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            57,
+            58
+          ],
+          "section": "Last Launch — Download ID; Swap ID; Common Rules of ID Tokens; Extract Identified Trooper"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-activate-antenna|catalog:skills:scenario-activate-console": {
       "status": "accepted",
-      "fingerprint": "5f9420607fd0bebbafd45f02d4f4032a5a6aa81a6f6186a67b4d64dc33e5ad09",
+      "fingerprint": "3d2097fb1b97545f6f641cdaa3c319efd76384ba377830df2ff55c7acd4819a9",
       "reason": "Compare scenario-specific contact activation and the distinct alternatives in the consolidated families.",
-      "description": "In Crossing Lines, Uplink Center and intact Double Bind Antennas, a Specialist in Silhouette contact makes a Normal WIP Roll; Hardlock Console activation uses the same procedure, and opposing success replaces prior activation. Area of Interest instead normally needs no Roll, with an opposing Hacker ARO causing a Face to Face WIP Roll (EN optional, ES mandatory selection wording). Destroyed Double Bind Antennas require a Hacker wholly within their Zone of Influence and Normal WIP-3. B-Pong uses successful Console activation to move the Tracking Beacon, not simply transfer activation; its Beacon contact and once-per-round limits are absent from ITS18 Spanish.",
+      "description": "In Crossing Lines, Uplink Center and intact Double Bind Antennas, a Specialist in Silhouette contact makes a Normal WIP Roll; Hardlock Console activation uses the same procedure, and opposing success replaces prior activation. Area of Interest instead normally needs no Roll, with an opposing Hacker ARO causing a Face to Face WIP Roll (EN optional, ES mandatory selection wording). Destroyed Double Bind Antennas require a Hacker wholly within their Zone of Influence and Normal WIP-3. B-Pong uses successful Console activation to move the Tracking Beacon, not simply transfer activation; its Beacon contact and once-per-round limits are absent from ITS18 Spanish. ITS 16 Acquisition and Uplink Center retain reversible Antenna ownership and give Engineers and Hackers WIP+3 and two rolls. ITS 16 Mindwipe Console activation is non-reversible, one per player and identifies the enemy Rogue AI's Server; Unmasking reveals a selected HVT and permits opposing reactivation. Both give Hackers the fixed +3/two-roll bonus.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105123,7 +105237,7 @@
             78,
             94
           ],
-          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
         },
         {
           "sourceId": "its-season-17-v0.2-es-pdf",
@@ -105138,16 +105252,47 @@
             82,
             100
           ],
-          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Hardlock; B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19,
+            20,
+            21,
+            45,
+            46,
+            59,
+            69,
+            70
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            22,
+            23,
+            27,
+            28,
+            38,
+            39,
+            68,
+            69
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; B-Pong; Mindwipe; Unmasking — Activate Console"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-activate-console|catalog:skills:scenario-hack-consoles": {
       "status": "accepted",
-      "fingerprint": "7b4b4de22c222d8b6a3d4b5ecb2c8c0fe3de4193b81805e70c4cf0797f786cb3",
+      "fingerprint": "41a86f3fb169f458bdd4960ed88928b0f5e7cd016ac599d7dfddc85be6633040",
       "reason": "Distinguish exclusive activation, independent hacking credit and beacon manipulation.",
-      "description": "Both use a contact-based Specialist Normal WIP Roll with repeatable failures. In Hardlock, an opponent's successful activation replaces the previous player's activation; Spanish calls initial success Connected. In Superiority, both players retain credit for a Console they have each Hacked. B-Pong activation instead moves the Tracking Beacon and is distinct from end-of-round Console Control; its once-per-round and Beacon contact restrictions differ between ITS18 languages.",
+      "description": "Both use a contact-based Specialist Normal WIP Roll with repeatable failures. In Hardlock, an opponent's successful activation replaces the previous player's activation; Spanish calls initial success Connected. In Superiority, both players retain credit for a Console they have each Hacked. B-Pong activation instead moves the Tracking Beacon and is distinct from end-of-round Console Control; its once-per-round and Beacon contact restrictions differ between ITS18 languages. ITS 16 Superiority and Supremacy likewise grant independent hacking credit to both players and give Hackers WIP+3 and two rolls (Supremacy ES also prints a conflicting Move-only clause). ITS 16 Mindwipe permits one exclusive Console activation to identify a Server, whereas Unmasking reveals an HVT and transfers activation on opposing success.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105189,15 +105334,46 @@
             96
           ],
           "section": "Hardlock and B-Pong — Activate Console; Superiority — Hack Consoles"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            20,
+            21,
+            45,
+            46,
+            53,
+            54,
+            59,
+            67,
+            68
+          ],
+          "section": "B-Pong; Mindwipe; Unmasking — Activate Console; Supremacy; Superiority — Hack Consoles and Hacker Bonus"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            22,
+            23,
+            27,
+            28,
+            38,
+            39,
+            53,
+            54,
+            66,
+            67
+          ],
+          "section": "B-Pong; Mindwipe; Unmasking — Activate Console; Supremacy; Superiority — Hack Consoles and Hacker Bonus"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:its-18-the-dig-analyze-hyperthermal-tech|catalog:skills:scenario-activate-console": {
       "status": "accepted",
-      "fingerprint": "147e13c58ee5b1adb0eb8ce1d41df70015a8fb368fe8a6051ed663eb56279b12",
+      "fingerprint": "cc63443a52d9b040e92a972b309d92e76e86fe62f798559ee1c28c84ad77d8cf",
       "reason": "Compare the additional Tech-selection mechanic with ordinary Console activation.",
-      "description": "Both use a Specialist in Silhouette contact and a repeatable Normal WIP Roll. Hardlock transfers Console activation to the successful player. The Dig permits analysis only at a Console without the player's own Token, removes the opposing Token on success and marks the Console; while fewer than three Techs have been Analyzed or Neutralized by that player, the opponent selects an un-Analyzed Tech to mark. B-Pong instead repositions its Tracking Beacon after activation. These are mission-specific outcomes, not interchangeable actions.",
+      "description": "Both use a Specialist in Silhouette contact and a repeatable Normal WIP Roll. Hardlock transfers Console activation to the successful player. The Dig permits analysis only at a Console without the player's own Token, removes the opposing Token on success and marks the Console; while fewer than three Techs have been Analyzed or Neutralized by that player, the opponent selects an un-Analyzed Tech to mark. B-Pong instead repositions its Tracking Beacon after activation. These are mission-specific outcomes, not interchangeable actions. ITS 16 Mindwipe instead permits one non-reversible activation per player and identifies the enemy Rogue AI's Server by a D20 roll. Unmasking reveals a selected enemy HVT and permits opposing reactivation. Both have a fixed Hacker Bonus (WIP+3 and two rolls).",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105225,7 +105401,7 @@
             61,
             62
           ],
-          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+          "section": "Hardlock and B-Pong — Activate Console"
         },
         {
           "sourceId": "its-season-17-v0.2-es-pdf",
@@ -105235,16 +105411,39 @@
             56,
             57
           ],
-          "section": "The Dig — Analyze Hyperthermal Tech; Hardlock and B-Pong — Activate Console"
+          "section": "Hardlock and B-Pong — Activate Console"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            20,
+            21,
+            45,
+            46,
+            59
+          ],
+          "section": "B-Pong; Mindwipe; Unmasking — Activate Console; Hacker Bonus"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            22,
+            23,
+            27,
+            28,
+            38,
+            39
+          ],
+          "section": "B-Pong; Mindwipe; Unmasking — Activate Console; Hacker Bonus"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-activate-antenna|catalog:skills:scenario-use-inhibitor-antenna": {
       "status": "accepted",
-      "fingerprint": "f7210fba327d3082c5199f01c69c8c5f836797b166b7685eb1bf2c8ba02ac680",
+      "fingerprint": "60f6b3d0eba15b6ebf81ea90a2bf645a2dc464b415f689f9fc26169ba9d15808",
       "reason": "Distinguish ownership activation from selecting a mission system operation.",
-      "description": "The Inhibitor Antenna uses a Specialist in Silhouette contact and a Normal WIP Roll, as do ordinary Antenna activations. Instead of assigning activation ownership, the Inhibitor Antenna performs the chosen action: unlocking the Data Console (Attacker only) or activating/deactivating the Server Room Defense System (either side). Area of Interest's no-Roll/opposed activation and Double Bind's destroyed-Antenna Hacker WIP-3 procedure do not apply to the Inhibitor Antenna.",
+      "description": "The Inhibitor Antenna uses a Specialist in Silhouette contact and a Normal WIP Roll, as do ordinary Antenna activations. Instead of assigning activation ownership, the Inhibitor Antenna performs the chosen action: unlocking the Data Console (Attacker only) or activating/deactivating the Server Room Defense System (either side). Area of Interest's no-Roll/opposed activation and Double Bind's destroyed-Antenna Hacker WIP-3 procedure do not apply to the Inhibitor Antenna. ITS 16 Acquisition and Uplink Center also use reversible Antenna ownership and a fixed Engineer/Hacker bonus of WIP+3 and two rolls per declaration.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105279,7 +105478,7 @@
             78,
             94
           ],
-          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
         },
         {
           "sourceId": "its-season-17-v0.2-es-pdf",
@@ -105291,16 +105490,36 @@
             82,
             100
           ],
-          "section": "Crossing Lines; Double Bind; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+          "section": "Crossing Lines; Area of Interest; Uplink Center — Activate Antenna; Critical Intervention — Use Inhibitor Antenna"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            18,
+            19,
+            69,
+            70
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; Engineer and Hacker Bonus"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19,
+            68,
+            69
+          ],
+          "section": "Acquisition; Uplink Center — Activate Communication Antenna; Engineer and Hacker Bonus"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:casevac|catalog:skills:civevac": {
       "status": "accepted",
-      "fingerprint": "2ac859e10ddc0d1b976f08a69966776e3e07ebe4f43cbdcf37824a5dbfdc067f",
+      "fingerprint": "c077fb7953a3f5ed2cd5b2b83ffb474fa3635d7964821bfe79774a94b99b50f9",
       "reason": "Distinguish two season-scoped transport procedures with different targets, activation and cancellation.",
-      "description": "Casevac carries an allied Stunned, Immobilized or Unconscious Trooper without a Roll; the carrier must meet the PH requirement unless Baggage waives it. Normally one casualty is carried, moves using the carrier's MOV, and cannot act independently; recovery of the casualty or specified carrier actions/states cancel transport. CivEvac instead establishes control of up to two eligible Civilians with WIP+3 (WIP without the +3 MOD for Hostile Civilians), with separate carrier eligibility and cancellation conditions. Both use Silhouette contact and reveal a declaring Marker. CivEvac cancellation leaves the Civilian on the table; it is not extraction.",
+      "description": "Casevac carries an allied Stunned, Immobilized or Unconscious Trooper without a Roll; the carrier must meet the PH requirement unless Baggage waives it. Normally one casualty is carried, moves using the carrier's MOV, and cannot act independently; recovery of the casualty or specified carrier actions/states cancel transport. CivEvac instead establishes control of up to two eligible Civilians with WIP+3 (WIP without the +3 MOD for Hostile Civilians), with separate carrier eligibility and cancellation conditions. Both use Silhouette contact and reveal a declaring Marker. CivEvac cancellation leaves the Civilian on the table; it is not extraction. ITS 16 and ITS 18 describe CivEvac as a Basic Short Skill and Casevac as a Short Skill; ITS 17 EN uses Short Movement Skill for both, while ES uses Basic Short Skill for both. The curated ITS 17 Short Skill with Movement Label interpretation is not an official source correction. The Casevac State activation paragraph restates PH without the Skill's Baggage exception.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105343,15 +105562,33 @@
             22
           ],
           "section": "CivEvac; Casevac Common Skill and State"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            11,
+            12,
+            13
+          ],
+          "section": "Season-wide CivEvac and Casevac; Casevac State"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            11,
+            12,
+            13
+          ],
+          "section": "Season-wide CivEvac and Casevac; Casevac State"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-activate-extraction-console|catalog:skills:scenario-extract-identified-trooper": {
       "status": "accepted",
-      "fingerprint": "9d07508f1deeeee2f5e7c2fa7c7d038bb297785306d2c711a5f02d9959c6d22b",
+      "fingerprint": "417d48af6cf55227cd3a05ce2db2c932ed74447d310bfa8896df43421f78d3b2",
       "reason": "Compare removal from the table at mission-specific extraction points, not permanent activation ownership.",
-      "description": "In Evacuation, a Specialist in Silhouette contact with an Extraction Console and CivEvacing a Civilian or enemy HVT needs a Normal WIP Roll to remove one such model. EN prohibits first-Game-Round use, ES specifies first Game Turn and expressly allows reactivation after opposing activation. Last Launch instead lets an ID-bearing Trooper in contact with the ID Checker extract itself without a Roll, except in a Coordinated Order; its Peripherals inside the Tower are also removed. Extracted Troopers retain Victory Points, and extracting the Lieutenant triggers Loss of Lieutenant in the Tactical Phase. EN counts removed Troopers' costs toward Extracted Army Points, whereas ES uses the singular Trooper cost in both seasons; Peripheral scoring remains unresolved.",
+      "description": "In Evacuation, a Specialist in Silhouette contact with an Extraction Console and CivEvacing a Civilian or enemy HVT needs a Normal WIP Roll to remove one such model. In ITS 17/18, EN prohibits first-Game-Round use, ES specifies first Game Turn and expressly allows reactivation after opposing activation. Last Launch instead lets an ID-bearing Trooper in contact with the ID Checker extract itself without a Roll, except in a Coordinated Order; its Peripherals inside the Tower are also removed. Extracted Troopers retain Victory Points, and extracting the Lieutenant triggers Loss of Lieutenant in the Tactical Phase. EN counts removed Troopers' costs toward Extracted Army Points, whereas ES uses the singular Trooper cost in ITS 17/18; Peripheral scoring remains unresolved. ITS 16 Evacuation prohibits use in the first Game Round in both languages, gives Forward Observers WIP+3 and two rolls, and removes one CivEvaced subject. ITS 16 Last Launch uses the same no-Roll ID extraction and retains the bilingual plural/singular removed-cost wording.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105385,15 +105622,37 @@
             79
           ],
           "section": "Evacuation — Activate Extraction Console; Last Launch — Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            30,
+            31,
+            41,
+            42,
+            43
+          ],
+          "section": "Evacuation — Activate Extraction Console; Forward Observer Bonus; Last Launch — Extract Identified Trooper"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41,
+            57,
+            58,
+            59
+          ],
+          "section": "Evacuation — Activate Extraction Console; Forward Observer Bonus; Last Launch — Extract Identified Trooper"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:scenario-extract-supply-boxes": {
       "status": "accepted",
-      "fingerprint": "c22c42472eeb4e894e5892ad8f65fa199bbd2d3300c5bd266bba9767e7053a7e",
+      "fingerprint": "6ba94f8fe3d3b2d8fdf7bc182dd96feb3148774b70664ef8abac4ad22842f95a",
       "reason": "Compare extraction from finite containers; preserve season and language differences.",
-      "description": "Both require a Specialist Troop contacting a Tech-Coffin and a successful Normal WIP Roll to extract one Token. Data-Harvest has two Harvesters in each Tech-Coffin, which is removed after both are extracted. Provisioning has two Boxes in the central Tech-Coffin and one in each outer one. ITS17 marks emptied Tech-Coffins; ITS18 English removes empty Tokens or marks scenery, while Spanish marks the emptied container. The English base-contact and Spanish Silhouette-contact wording must remain distinct.",
+      "description": "Both require a Specialist Troop contacting a Tech-Coffin and a successful Normal WIP Roll to extract one Token. Data-Harvest has two Harvesters in each Tech-Coffin, which is removed after both are extracted. Provisioning has two Boxes in the central Tech-Coffin and one in each outer one. ITS17 marks emptied Tech-Coffins; ITS18 English removes empty Tokens or marks scenery, while Spanish marks the emptied container. The English base-contact and Spanish Silhouette-contact wording must remain distinct. ITS 16 Supplies has one Box in each of three Tech-Coffins, uses Silhouette contact in both languages and removes the empty Token (or marks scenery); Doctors and Paramedics receive non-cumulative WIP+3 and two rolls per declaration.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105416,7 +105675,7 @@
           "filePages": [
             74
           ],
-          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+          "section": "Provisioning — Extract Supply Boxes"
         },
         {
           "sourceId": "its-season-17-v0.2-es-pdf",
@@ -105424,16 +105683,32 @@
             71,
             72
           ],
-          "section": "Extract Data-Harvester; Extract Supply Boxes (Provisioning)"
+          "section": "Provisioning — Extract Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            50,
+            51
+          ],
+          "section": "Supplies — Extract Supply Boxes; Doctor and Paramedic Bonus"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51
+          ],
+          "section": "Supplies — Extract Supply Boxes; Doctor and Paramedic Bonus"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:its-18-data-harvest-pickup-data-harvester|catalog:skills:scenario-pick-up-supply-boxes": {
       "status": "accepted",
-      "fingerprint": "4bec4827f6bc83ec6a8e2383a142a407a64342bd0a99bc227af955b2c4b861e2",
+      "fingerprint": "57aef1abd9aa3f4f37906127bbc8707a9f481ae0413fdc938c0a234215ae7335",
       "reason": "Compare ordinary objective pickup with the additional Safe Area restriction.",
-      "description": "Both allow a Trooper in Silhouette contact with an uncarried Token or an allied Normal State carrier to pick it up without a Roll, normally carrying one Token or two with Baggage. Data-Harvest requires an Inactive Harvester. Provisioning additionally requires a Specialist Troop and Normal WIP-3 Roll when taking a Box from the opponent's Safe Area; ITS18 English extends that wording to any Safe Area, unlike Spanish and both ITS17 versions.",
+      "description": "Both allow a Trooper in Silhouette contact with an uncarried Token or an allied Normal State carrier to pick it up without a Roll, normally carrying one Token or two with Baggage. Data-Harvest requires an Inactive Harvester. Provisioning additionally requires a Specialist Troop and Normal WIP-3 Roll when taking a Box from the opponent's Safe Area; ITS18 English extends that wording to any Safe Area, unlike Spanish and both ITS17 versions. ITS 16 Supplies uses ordinary no-Roll pickup with no Safe Area requirement; control depends on an eligible carrier rather than deposition.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105456,23 +105731,38 @@
           "filePages": [
             74
           ],
-          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+          "section": "Provisioning — Pick Up Supply Boxes"
         },
         {
           "sourceId": "its-season-17-v0.2-es-pdf",
           "filePages": [
             72
           ],
-          "section": "Pick Up Data-Harvester; Pick Up Supply Boxes"
+          "section": "Provisioning — Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            51
+          ],
+          "section": "Supplies — Pick Up Supply Boxes; Common Rules; Control"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51
+          ],
+          "section": "Supplies — Pick Up Supply Boxes; Common Rules; Control"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-extract-data-pack|catalog:skills:scenario-extract-supply-boxes": {
       "status": "accepted",
-      "fingerprint": "fd51b815b3fb4155fef985e0698c4e8868700e9d34d59a1959f7911d450a4ccc",
+      "fingerprint": "df1222ca98ac2c7fb791d2837b2b2e5e311b9a96b2c3b748bf78611209287f32",
       "reason": "Compare WIP-based acquisition with different side, target and carrier rules.",
-      "description": "Both use a Specialist Troop and a repeatable WIP Roll to extract an objective Token. In Critical Intervention, only the Attacker may Extract Data Pack at the Data Console, with WIP-6 unless it has been Unlocked. The extracting Trooper is the relevant carrier, and its Dead State removes the Token. Provisioning instead extracts Supply Boxes at Tech-Coffins with unmodified WIP, limited by their contents; Boxes can subsequently be picked up or transferred under their own rules.",
+      "description": "Both use a Specialist Troop and a repeatable WIP Roll to extract an objective Token. In Critical Intervention, only the Attacker may Extract Data Pack at the Data Console, with WIP-6 unless it has been Unlocked. The extracting Trooper is the relevant carrier, and its Dead State removes the Token. Provisioning instead extracts Supply Boxes at Tech-Coffins with unmodified WIP, limited by their contents; Boxes can subsequently be picked up or transferred under their own rules. ITS 16 Supplies uses one Box per Tech-Coffin and a Doctor/Paramedic WIP+3 (non-cumulative) and two-roll bonus, removing the emptied Token or marking scenery. Its Boxes also support subsequent no-Roll pickup.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105507,15 +105797,31 @@
             72
           ],
           "section": "Extract Data Pack; Extract Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            50,
+            51
+          ],
+          "section": "Supplies — Extract Supply Boxes; Pick Up Supply Boxes; Doctor and Paramedic Bonus"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51
+          ],
+          "section": "Supplies — Extract Supply Boxes; Pick Up Supply Boxes; Doctor and Paramedic Bonus"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-pick-up-beacon|catalog:skills:scenario-pick-up-prototype": {
       "status": "accepted",
-      "fingerprint": "98d7a48e8c30288b81e389cf69f02c0d2fa70db6a47e7396bb90b162592e4509",
+      "fingerprint": "1fbf5a9b2d96caeea3ca6ab46f067c758edbae6a19461c46423641d111856ec6",
       "reason": "Compare enemy-objective collection with different access and movement restrictions.",
-      "description": "Both allow no-Roll pickup of an enemy objective in Silhouette contact, including transfer from an allied Normal State carrier. Hardlock additionally requires an Activated Console (Spanish says Connected Console) and excludes an unattended Beacon contacted by an opposing non-Null Trooper. Corporate Appropriation instead restricts a Prototype carrier from declaring Move as the second Basic Short Skill unless it has Baggage. The objectives retain separate control and carrying rules.",
+      "description": "Both allow no-Roll pickup of an enemy objective in Silhouette contact, including transfer from an allied Normal State carrier. Hardlock additionally requires an Activated Console (Spanish says Connected Console) and excludes an unattended Beacon contacted by an opposing non-Null Trooper. Corporate Appropriation instead restricts a Prototype carrier from declaring Move as the second Basic Short Skill unless it has Baggage. The objectives retain separate control and carrying rules. ITS 16 Capture and Protect does not require prior Console activation; EN requires a friendly Normal State carrier for transfer, ES omits that State qualification, and both exclude enemy contact on unattended Beacons.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105550,15 +105856,29 @@
             35
           ],
           "section": "Pick Up Beacon; Pick Up Prototype and Common Rules"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24
+          ],
+          "section": "Capture and Protect — Pick Up Beacon; Common Rules"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29
+          ],
+          "section": "Capture and Protect — Pick Up Beacon; Common Rules"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:scenario-pick-up-beacon|catalog:skills:scenario-pick-up-supply-boxes": {
       "status": "accepted",
-      "fingerprint": "a45fa3956fff108c8e4185655a4ee592f558dc55894d8e8dadc79c24106033ea",
+      "fingerprint": "c416c0efe60f6ffa959ca19b62d88efcd3d0000b26a881c2ba4935650ededd67",
       "reason": "Compare shared pickup procedure with different objective eligibility and access restrictions.",
-      "description": "Both ordinarily permit no-Roll pickup in Silhouette contact with an uncarried objective or an allied Normal State carrier. Hardlock requires an enemy Beacon and an Activated Console (Spanish says Connected Console), with no opposing non-Null Trooper contacting an unattended Beacon. Provisioning allows Supply Box pickup but requires a Specialist and Normal WIP-3 Roll in the opponent's Safe Area; ITS18 English says any Safe Area. Each scenario has its own scoring and carrying rules.",
+      "description": "Both ordinarily permit no-Roll pickup in Silhouette contact with an uncarried objective or an allied Normal State carrier. Hardlock requires an enemy Beacon and an Activated Console (Spanish says Connected Console), with no opposing non-Null Trooper contacting an unattended Beacon. Provisioning allows Supply Box pickup but requires a Specialist and Normal WIP-3 Roll in the opponent's Safe Area; ITS18 English says any Safe Area. Each scenario has its own scoring and carrying rules. ITS 16 Capture and Protect lacks Hardlock's Console prerequisite (ES omits the allied Normal State condition), while ITS 16 Supplies lacks Provisioning's Safe Areas; ordinary pickup and Baggage capacity remain shared.",
       "evidence": [
         {
           "sourceId": "its-season-18-en-pdf",
@@ -105591,9 +105911,27 @@
             72
           ],
           "section": "Pick Up Beacon; Pick Up Supply Boxes"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            24,
+            50,
+            51
+          ],
+          "section": "Capture and Protect — Pick Up Beacon; Supplies — Pick Up Supply Boxes; Common Rules"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            29,
+            50,
+            51
+          ],
+          "section": "Capture and Protect — Pick Up Beacon; Supplies — Pick Up Supply Boxes; Common Rules"
         }
       ],
-      "reviewedOn": "2026-12-01"
+      "reviewedOn": "2026-12-04"
     },
     "catalog:skills:its-18-data-harvest-extract-data-harvester|catalog:skills:its-18-neutralization-extract-hyperthermal-tech": {
       "status": "accepted",

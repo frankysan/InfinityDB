@@ -105,12 +105,12 @@ content or individual Unit and Fireteam details. Core-rule and FAQ dependencies
 and unresolved source pins retain conservative fallbacks. Candidate discovery
 remains an explicit research step.
 
-The migration from the 1,699-item baseline restored 853 Army expansion item
-reviews and 506 pair reviews after verifying equality of the normalized exports
-apart from the build envelope. Other stale decisions still require evidence
-reconciliation; never bulk replace fingerprints based only on equal identities
-or a successful rebuild. Preserve unresolved reviews if equivalence cannot be
-established. See the [active backlog](../../docs/TODO.md).
+The migration from the 1,699-item baseline restored all prior decisions using
+verified normalized Army evidence, reconstruction of unchanged endpoint
+fingerprints and targeted review of changed Scenario Skill families.
+Never bulk replace fingerprints based only on equal identities or a successful
+rebuild. Preserve unresolved reviews if equivalence cannot be established.
+See the [active backlog](../../docs/TODO.md).
 
 Use the [incremental comparison review skill](../../.agents/skills/infinity-comparison-review/SKILL.md)
 for bounded maintenance batches.

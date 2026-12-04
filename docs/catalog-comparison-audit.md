@@ -6909,6 +6909,24 @@ Evacuation/Outbreak Scenario versions; five new Skill items and 24 new
 Scenarios. Review the changed families and affected neighbors, then the
 new Scenarios and Skills, including new cross-version candidates.
 
+### Incremental review — changed Scenario Skills and existing pairs
+
+Reconciled the fourteen changed Skill families, seven comparison neighbors
+and four Evacuation/Outbreak Scenario versions against the pinned ITS 16, 17
+and 18 sources. All sixteen stale comparison pairs were reviewed, with
+version-specific declaration types, activation and extraction procedures,
+Bonuses, objective handling and scoring distinctions retained. Added ITS 16
+source locators and clarified historical ITS 17/18 comparison scope; corrected
+older ITS 17 section labels that had named ITS 18-only Scenarios. Refreshed
+the 25 dependent item fingerprints using the regenerated pair ledger.
+
+Final report: `local/research/catalog-comparisons/incremental-scenario-skill-final.json`.
+1,699/1,728 reviewed; 924 accepted and twelve rejected pairs; all 329
+applicability decisions current. No stale or missing candidate decisions.
+The remaining inventory is the 24 new Scenarios and five new Scenario Skills;
+the existing-pair reconciliation does not replace targeted discovery of new
+cross-version or functional comparisons.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
