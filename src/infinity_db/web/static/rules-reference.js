@@ -35,10 +35,12 @@ export function rulesCitationList(citations, {
 } = {}) {
   const paragraph = document.createElement("p");
   paragraph.className = "detail-source rules-source-citations";
-  const heading = document.createElement("strong");
-  heading.className = "rules-provenance-label";
-  heading.textContent = label;
-  paragraph.append(heading);
+  if (label) {
+    const heading = document.createElement("strong");
+    heading.className = "rules-provenance-label";
+    heading.textContent = label;
+    paragraph.append(heading);
+  }
   if (!citations.length) {
     paragraph.append("Unavailable.");
   } else {
@@ -476,6 +478,7 @@ function appendRuleDetails(
     summaryContainer = container,
     definitionContainer = container,
     sourceContainer = container,
+    citationLabel = "Sources: ",
     headingTag = "h4",
   } = {},
 ) {
@@ -546,7 +549,9 @@ function appendRuleDetails(
   }
 
   if (rule.citations?.length) {
-    sourceContainer.append(rulesCitationList(rule.citations, { includeLocationDetails }));
+    sourceContainer.append(rulesCitationList(rule.citations, {
+      label: citationLabel, includeLocationDetails,
+    }));
   }
 }
 
@@ -720,6 +725,7 @@ export function skillReferenceArticle(rule, {
     summaryContainer: description,
     definitionContainer: card,
     sourceContainer: sources,
+    citationLabel: "",
     headingTag,
   });
   if (description.childElementCount) article.prepend(description);

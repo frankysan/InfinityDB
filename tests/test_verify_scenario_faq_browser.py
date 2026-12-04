@@ -188,6 +188,10 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
         assert reference.locator(':scope > [data-rule-fact="clarifications"]').is_visible()
         assert reference.locator(":scope > .rules-relations").is_visible()
         assert reference.locator(".skill-reference-sources .rules-source-note").count() >= 1
+        assert reference.get_by_role("heading", name="Sources", exact=True).count() == 1
+        assert reference.locator(
+            ".skill-reference-sources .rules-source-citations .rules-provenance-label"
+        ).count() == 0
         assert reference.locator(".skill-reference-sources .rules-source-citations a").count() >= 1
         assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
         assert page.get_by_role("heading", name="Unit usage", exact=True).is_visible()
