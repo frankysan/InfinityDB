@@ -6973,6 +6973,33 @@ Coverage: 1,704/1,728 reviewed (45/64 Scenarios), 936 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates. The remaining 24 items are new inventory.
 
+### Incremental ITS 16 Beacon and extraction comparisons
+
+Reviewed B-Pong, Evacuation and Last Launch against both later-season
+counterparts. Checked ITS 16 English file pages 20–21, 30–31 and 41–43,
+Spanish pages 22–23, 40–41 and 57–59, and all six original diagram pages.
+Reused the established later-season evidence.
+
+- B-Pong: Trooper-relative relocation, bilingual path wording and activation
+  declaration/retry restrictions. Both ITS 16 maps show 8/12/12-inch-equivalent
+  rear zones instead of the English table's 12/16/16 inches; both 150-point
+  maps show a 4-inch/10 cm exclusion half-width instead of the 2-inch/5 cm
+  prose. The existing curated configuration was not changed in this audit.
+- Evacuation: historical HVT/Classified scoring, fixed Forward Observer Bonus
+  and explicit bilingual first-round extraction restriction. The maps support
+  the same Civilian and Console placement as the later versions.
+- Last Launch: shared ID and extraction sequence, Peripheral scoring ambiguity,
+  and English 8/12/12-inch deployment depths versus Spanish 30/40/40 cm
+  force-table entries and 30 cm diagram labels. Drawn zones match the English
+  proportions; no geometry change was made.
+
+Six new pairs accepted and six previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-extraction-final.json`.
+Coverage: 1,707/1,728 reviewed (48/64 Scenarios), 942 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates. All eight direct ITS 16 counterparts have now been reviewed.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

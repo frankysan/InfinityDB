@@ -2,6 +2,48 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-b-pong-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:b-pong",
+        "scenario:its-17@0.2:b-pong"
+      ]
+    },
+    {
+      "facet": "scenario-b-pong-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:b-pong",
+        "scenario:its-18@2026.09.11:b-pong"
+      ]
+    },
+    {
+      "facet": "scenario-evacuation-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:evacuation",
+        "scenario:its-17@0.2:evacuation"
+      ]
+    },
+    {
+      "facet": "scenario-evacuation-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:evacuation",
+        "scenario:its-18@2026.09.11:evacuation"
+      ]
+    },
+    {
+      "facet": "scenario-last-launch-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:last-launch",
+        "scenario:its-17@0.2:last-launch"
+      ]
+    },
+    {
+      "facet": "scenario-last-launch-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:last-launch",
+        "scenario:its-18@2026.09.11:last-launch"
+      ]
+    },
+    {
       "facet": "scenario-superiority-cross-season",
       "endpoints": [
         "scenario:its-16@0.2:superiority",
@@ -8648,6 +8690,21 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:b-pong": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "115efffe5438c66357fb1f4a74d66462bbf55899752aa9336dfbfb4eaecabcd7",
+      "reason": "Reviewed bilingual Beacon relocation, path wording, activation restrictions, declaration/retry discrepancy, scoring and deployment tables/maps. Both maps show 8/12/12-inch-equivalent rear zones rather than the English force table's 12/16/16 inches. Accepted ITS 17 and ITS 18 comparisons."
+    },
+    "scenario:its-16@0.2:evacuation": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "affd1ccd7818d440b4bc64cd39a93b10c7bb38a7e102d7a84ca346b1f665ba00",
+      "reason": "Reviewed bilingual extraction scoring, first-round restriction, fixed Forward Observer Bonus, CivEvacing requirement, civilian and Console placement and endings. Accepted ITS 17 and ITS 18 comparisons."
+    },
+    "scenario:its-16@0.2:last-launch": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "25bb5128d38ef9a2184b9af1074de998e721857cb16a7411f0b3291357988ed5",
+      "reason": "Reviewed bilingual ID acquisition/transfer/extraction, Peripheral point wording, scoring, Baggage, Tower and gates, deployment table/map discrepancies and three-round ending. Accepted ITS 17 and ITS 18 comparisons."
+    },
     "scenario:its-16@0.2:superiority": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "c9b5f58f1ce58b3755428aff2c801839e8f70a9f064c3d7a469113c1f109458e",
@@ -8710,13 +8767,13 @@
     },
     "scenario:its-17@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "bb9530f71583faa4407912fcac88791f8865929a07b9e68df283428f7992a9cc",
-      "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison. Reconciled the ITS 17 CivEvac declaration classification with the source-specific ITS 18 counterpart; existing mission scoring and extraction comparison retained."
+      "fingerprint": "2a6d0c669ed1580dc83b165092bf6b5b585dd431e8d6b3a98c3e1fb4dd3df198",
+      "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison. Reconciled the ITS 17 CivEvac declaration classification with the source-specific ITS 18 counterpart; existing mission scoring and extraction comparison retained. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c6137ff1939bf70196a50e6e1d75ecbc1b788695c61a7a435a31478ebc1e692c",
-      "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison. Reconciled the ITS 17 CivEvac declaration classification against ITS 18 and retained the existing mission extraction comparison."
+      "fingerprint": "81087dba03ac8f6338f858ecf081975bcc3218dad4869ad399ddcb6a71c41456",
+      "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison. Reconciled the ITS 17 CivEvac declaration classification against ITS 18 and retained the existing mission extraction comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
@@ -8750,13 +8807,13 @@
     },
     "scenario:its-17@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f48ef432254372c354266de824b1d66cfcbe42ebd860aec0e49e095aa4c94be9",
-      "reason": "Reviewed round-end control and enemy-half scoring, previous-position relocation, Console activation restrictions, chart-backed footprints, Magnetize and terminology differences, historical Tactical Support and No Quarter. Accepted ITS 18 comparison."
+      "fingerprint": "30d7aca5fbdc063c2a9afbf916ec7b0f12d1cf3db3f713b6bb8912c8da3a71fd",
+      "reason": "Reviewed round-end control and enemy-half scoring, previous-position relocation, Console activation restrictions, chart-backed footprints, Magnetize and terminology differences, historical Tactical Support and No Quarter. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:b-pong": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "4ae92416d5af79534144f5630ad03a7c07c30c8da7bee3023db91ab827b22cb1",
-      "reason": "Reviewed matching scoring and geometry, bilingual relocation origin, Beacon diameter, control timing, Console activation restrictions and Magnetize differences, and No Quarter. Accepted ITS 17 comparison."
+      "fingerprint": "acb44e1e825674ff52f6ae02ec1b8e08a3d4172c0b71bc25bf75a9134a0b5d1a",
+      "reason": "Reviewed matching scoring and geometry, bilingual relocation origin, Beacon diameter, control timing, Console activation restrictions and Magnetize differences, and No Quarter. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:crossing-lines": {
       "status": "reviewed-with-comparisons",
@@ -8800,13 +8857,13 @@
     },
     "scenario:its-17@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "087a08e3cadb7a2bd78ec28192f710cf8ef07603edd143ed8b0aa4a0fd742fc8",
-      "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison."
+      "fingerprint": "8bef58401642624f7f9306633633d893a743c741fad7a2ca152b74779848615f",
+      "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "058ae785e2459f436cb7de6a9de64362a49f66e44597a8900258b946eb1a971f",
-      "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison."
+      "fingerprint": "58858665abad36516ddcb0186cb1b859cb03e16f6a0f5d784a199863d6ed3437",
+      "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:battleground": {
       "status": "reviewed-with-comparisons",
@@ -17170,6 +17227,328 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:b-pong|scenario:its-17@0.2:b-pong": {
+      "status": "accepted",
+      "fingerprint": "50519717c9b01925c1d68fbe0f2d62853745351f196ebc95210e517789e25a75",
+      "reason": "Shared Beacon relocation and control scoring, with distinct source-specific movement, activation and geometry rules.",
+      "description": "Both score enemy-half Beacon placement, round-end Beacon and Console control, and two Classified Objectives. ITS 16 Relocate measures 4 inches/10 cm from the declaring Trooper rather than the Beacon's previous position in ITS 17; its English and Spanish path wording also differs. ITS 16's once-per-round declaration limit conflicts with repeat-on-failure wording for Console activation; both preserve opposing-player activation and no Beacon contact restrictions. Both ITS 16 maps show 8/12/12-inch-equivalent deployment depths, conflicting with its English 12/16/16-inch force table but matching its Spanish table's available rows. ITS 17 uses 12/16/16 inches. The ITS 16 150-point maps also mark a 4-inch/10 cm Exclusion Zone half-width instead of the 2-inch/5 cm prose.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            13
+          ],
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            14
+          ],
+          "section": "Diámetro de los Tokens de ITS"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:b-pong|scenario:its-18@2026.09.11:b-pong": {
+      "status": "accepted",
+      "fingerprint": "728cce7622a0335de5cdc6465f0fa293e85ff5687027fcbb5d7124f18d99042d",
+      "reason": "Shared Beacon relocation and control scoring, with distinct source-specific movement, activation and geometry rules.",
+      "description": "Both score enemy-half Beacon placement, round-end Beacon and Console control, and two Classified Objectives. ITS 16 relocates relative to the declaring Trooper in both languages, matching ITS 18 Spanish but not ITS 18 English's previous-Beacon reference. ITS 16 retains no Beacon contact, opposing-player activation and once-per-round declaration restrictions, whereas ITS 18 Spanish omits contact and per-Specialist activation restrictions. ITS 16 maps show 8/12/12-inch-equivalent deployment depths despite the English force table's 12/16/16 inches; ITS 18 uses 12/16/16 inches. The ITS 16 150-point maps also disagree with the prose's 2-inch/5 cm Exclusion Zone half-width. Both disable Retreat!.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            20,
+            21
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "section": "B-Pong"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:evacuation|scenario:its-17@0.2:evacuation": {
+      "status": "accepted",
+      "fingerprint": "64b9d47b1d499c5b8ae6b55ea4012cddd23ea55d06ecd8d6c2a971b19382c121",
+      "reason": "Shared Civilian and HVT extraction mechanics, with different scoring, Specialist bonuses and first-round source wording.",
+      "description": "Both use four Civilians, two HVTs per player and two centerline Extraction Consoles. ITS 16 awards 2 OP per extracted enemy HVT and 1 per Classified Objective, versus ITS 17's 1 per HVT and English 2 per Classified Objective. ITS 16 grants Forward Observers WIP+3 and two rolls per activation rather than Operational Learning. Both require a CivEvacing Specialist in contact with the Console; ITS 16 explicitly forbids extraction in the first Game Round in both languages, while ITS 17 Spanish says first Game Turn. The layouts and three-round/Retreat! endings match.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41
+          ],
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            50,
+            51,
+            52,
+            53
+          ],
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            17,
+            18
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            18,
+            19
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
+      "status": "accepted",
+      "fingerprint": "8451b2e644c6ff5dc3795b1c281e27cc3e504293993793aff363adb4b1e7e903",
+      "reason": "Shared Civilian and HVT extraction mechanics, with different scoring, Specialist bonuses and first-round source wording.",
+      "description": "Both extract Civilians or enemy HVTs through a Specialist's WIP Roll at an Extraction Console and use the same battlefield layout. ITS 16 awards 2 OP per enemy HVT and 1 per Classified Objective, versus ITS 18's 1 per HVT and English 2 per Classified Objective. ITS 16 grants Forward Observers WIP+3 and two rolls rather than Operational Learning. Both ITS 16 languages prohibit first-round extraction; ITS 18 Spanish instead says first Game Turn and includes an opponent-reactivation clause. Both retain three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            30,
+            31
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            40,
+            41
+          ],
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            88,
+            89,
+            90,
+            91
+          ],
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            88,
+            89,
+            90,
+            91
+          ],
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            22,
+            23
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            23,
+            24
+          ],
+          "section": "CivEvac — declaration type and requirements"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:last-launch|scenario:its-17@0.2:last-launch": {
+      "status": "accepted",
+      "fingerprint": "9a6af5a5d37d5cfdb174585e8faa19044c2defb8ba2721f91da3450172feaed4",
+      "reason": "Shared ID-based extraction and Tower scoring structure, with distinct historical setup and bilingual source discrepancies.",
+      "description": "Both score comparative extracted Army Points and Specialists, Specialist kills, Tower domination and three Classified Objectives. The ID download, allied transfer and roll-free identified extraction sequence, Baggage bonus, No Quarter and three-round ending match. ITS 16 English uses plural removed-Trooper points while Spanish uses singular wording, preserving uncertainty about Peripheral scoring. ITS 16 English maps and force table match ITS 17's 8/12/12-inch deployment depths; Spanish prints 30/40/40 cm in the force table and 30 cm in all three diagram labels, while the drawn zones match the English proportions. Both have an eight-inch-equivalent central Tower and four open Wide Gates.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            41,
+            42,
+            43
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            57,
+            58,
+            59
+          ],
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:last-launch|scenario:its-18@2026.09.11:last-launch": {
+      "status": "accepted",
+      "fingerprint": "6e6b516a641f614106f52a03462071964e91d2f0475ce09f23730d87fb9e9719",
+      "reason": "Shared ID-based extraction and Tower scoring structure, with distinct historical setup and bilingual source discrepancies.",
+      "description": "Both use identical extraction, Specialist elimination, Tower domination and Classified scoring, with ID download, transfer and extraction actions. Extracted Troopers retain Victory Points, Baggage adds 20 extracted points and extracting the Lieutenant triggers Loss of Lieutenant. ITS 16 specifies two Tactical Support options and leaves Peripheral extracted-point wording bilingual and ambiguous. Its English 8/12/12-inch deployment geometry matches ITS 18; the ITS 16 Spanish force table and map labels disagree with it. Both use a central no-deployment Tower, four open Wide Gates, No Quarter and three rounds.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            41,
+            42,
+            43
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            57,
+            58,
+            59
+          ],
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "section": "Último Lanzamiento"
+        }
+      ]
+    },
     "scenario:its-16@0.2:superiority|scenario:its-17@0.2:superiority": {
       "status": "accepted",
       "fingerprint": "907ef18ef084e3efd406b977aad629ae63bfa8ada6c215b49e0894ed92ea6e24",
