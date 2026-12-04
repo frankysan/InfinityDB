@@ -76,6 +76,17 @@ Use these links to jump directly to a workstream:
   See the [catalog comparison audit](catalog-comparison-audit.md).
   - [ ] Generate the current canonical catalog inventory and comparison-review
     coverage ledger; classify functional facets and cross-domain candidates.
+  - [ ] Make comparison freshness incremental: replace unnecessarily broad
+    database-hash dependencies with verified endpoint-specific evidence, retain
+    conservative fallbacks, and migrate prior decisions only when unchanged
+    relevant evidence is demonstrated. Test unrelated rebuild/addition, real
+    source changes and new candidate effects. Use the completed 1,699-item
+    checkpoint and the ITS 16 / Survival Horror 1,745-item inventory as the
+    acceptance case (46 new entries; 1,151 stale item reviews, 666 stale pairs
+    and 102 stale applicability decisions under the current generator).
+  - [ ] Review the 24 new Scenarios and 22 new scenario Skills against existing
+    relevant counterparts, refreshing affected prior endpoints. Use the
+    [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
   - [ ] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including
     exact variant, weapon-profile and publication scope.
