@@ -1,0 +1,3462 @@
+{
+  "format": "InfinityDB shared scenario library",
+  "formatVersion": 1,
+  "id": "its-cross-season-components",
+  "definitions": [],
+  "standaloneComponents": [
+    {
+      "id": "objective:annihilation-destroy-forces",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "destroy-forces",
+        "name": "Enemy Army Points Killed",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 40,
+              "maximum": 75
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 50,
+              "maximum": 100
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 65,
+              "maximum": 125
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 75,
+              "maximum": 150
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 85,
+              "maximum": 175
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 100,
+              "maximum": 200
+            }
+          },
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 76,
+              "maximum": 125
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 101,
+              "maximum": 150
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 126,
+              "maximum": 200
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 151,
+              "maximum": 250
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 176,
+              "maximum": 274
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 201,
+              "maximum": 300
+            }
+          },
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 126,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 151,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 201,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 251,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 276,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "enemy-army-points-killed",
+              "minimum": 301,
+              "maximum": null
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 81,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 82,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 85,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 86,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 87,
+          "section": "Aniquilación"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:annihilation-preserve-forces",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "preserve-forces",
+        "name": "Surviving Victory Points",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 40,
+              "maximum": 75
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 50,
+              "maximum": 100
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 65,
+              "maximum": 125
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 75,
+              "maximum": 150
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 85,
+              "maximum": 175
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 100,
+              "maximum": 200
+            }
+          },
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 76,
+              "maximum": 125
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 101,
+              "maximum": 150
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 126,
+              "maximum": 200
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 151,
+              "maximum": 250
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 176,
+              "maximum": 274
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 201,
+              "maximum": 300
+            }
+          },
+          {
+            "armyPoints": [
+              150
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 126,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              200
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 151,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              250
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 201,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              300
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 251,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              350
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 276,
+              "maximum": null
+            }
+          },
+          {
+            "armyPoints": [
+              400
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "numeric-range",
+              "metric": "surviving-victory-points",
+              "minimum": 301,
+              "maximum": null
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 81,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 82,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 85,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 86,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 87,
+          "section": "Aniquilación"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:annihilation-eliminate-lieutenant",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "eliminate-lieutenant",
+        "name": "Eliminate the enemy Lieutenant",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Kill the enemy [[skill:lieutenant]]."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 81,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 82,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 85,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 86,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 87,
+          "section": "Aniquilación"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "end-condition:three-round-limit",
+      "kind": "end-condition",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "round-limit",
+        "checkAt": "end-of-round",
+        "finishAt": "end-of-round",
+        "condition": {
+          "kind": "round-limit",
+          "rounds": 3
+        }
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 81,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 82,
+          "section": "Annihilation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 85,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 86,
+          "section": "Aniquilación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 87,
+          "section": "Aniquilación"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-near-sector-a",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "near-sector-a",
+        "name": "Nearest Sector (Side A)",
+        "sideIds": [
+          "side-a"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "sector-near-a"
+              ],
+              "comparison": "greater",
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-near-sector-b",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "near-sector-b",
+        "name": "Nearest Sector (Side B)",
+        "sideIds": [
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "sector-near-b"
+              ],
+              "comparison": "greater",
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-central-sector",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "central-sector",
+        "name": "Central Sector",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "sector-center"
+              ],
+              "comparison": "greater",
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-far-sector-a",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "far-sector-a",
+        "name": "Farthest Sector (Side A)",
+        "sideIds": [
+          "side-a"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "sector-near-b"
+              ],
+              "comparison": "greater",
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-far-sector-b",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "far-sector-b",
+        "name": "Farthest Sector (Side B)",
+        "sideIds": [
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 4,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "sector-near-a"
+              ],
+              "comparison": "greater",
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:battleground-enemy-key-ops",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "enemy-key-ops",
+        "name": "Enemy Key Ops: Kill or Threaten",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Kill the enemy Key Ops: it enters Dead State, is in a Null State at the end of the game, or has not been deployed on the table as a Model or Marker by game end."
+            }
+          },
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Alternatively to Killing (not in addition), at the end of the game Threaten the enemy Key Ops with at least one friendly non-Null Trooper represented as a Model (not a Marker) inside its Zone of Control."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 83,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 84,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 85,
+          "section": "Battleground"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 88,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 89,
+          "section": "Campo de Batalla"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 90,
+          "section": "Campo de Batalla"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:superiority-dominate-more-quadrants",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "dominate-more-quadrants",
+        "name": "Dominate more Quadrants each Game Round",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-round",
+        "aggregation": "exclusive",
+        "maximumPoints": 6,
+        "maximumPointsPerRound": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "dominated-region-comparison",
+              "elementIds": [
+                "quadrant-1",
+                "quadrant-2",
+                "quadrant-3",
+                "quadrant-4"
+              ],
+              "comparison": "greater"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 89,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 90,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 91,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 92,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 94,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 95,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 96,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 97,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 98,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:superiority-hack-consoles",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "hack-consoles",
+        "name": "Hack Consoles",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "element-status-count",
+              "elementIds": [
+                "console-q1",
+                "console-q2",
+                "console-q3",
+                "console-q4"
+              ],
+              "status": "hacked"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 89,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 90,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 91,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 92,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 94,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 95,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 96,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 97,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 98,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:superiority-dominant-key-ops",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "dominant-key-ops",
+        "name": "Dominant Key Ops",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, have your designated Key Ops in a non-Null State within a Zone of Operations that you Dominate."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 89,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 90,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 91,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 92,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 94,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 95,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 96,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 97,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 98,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "end-condition:retreat-turn-end",
+      "kind": "end-condition",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "retreat",
+        "checkAt": "tactical-phase",
+        "finishAt": "end-of-player-turn",
+        "condition": {
+          "kind": "reviewed-prose",
+          "text": "If a player begins their Active Turn in a Retreat! situation, the mission ends at the end of that Player Turn."
+        }
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 89,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 90,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 91,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 92,
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 94,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 95,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 96,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 97,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 98,
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:uplink-center-activate-communication-antennas",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "activate-communication-antennas",
+        "name": "Activated Communication Antennas",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "element-status-count",
+              "elementIds": [
+                "antenna-left",
+                "antenna-right"
+              ],
+              "status": "activated"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 93,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 94,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 95,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 96,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 99,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 100,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 101,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 102,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:uplink-center-control-communication-antennas",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "control-communication-antennas",
+        "name": "Controlled Communication Antennas",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "element-status-count",
+              "elementIds": [
+                "antenna-left",
+                "antenna-right"
+              ],
+              "status": "controlled"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 93,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 94,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 95,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 96,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 99,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 100,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 101,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 102,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:uplink-center-control-tech-coffin",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "control-tech-coffin",
+        "name": "Control the Tech-Coffin",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "element-status-count",
+              "elementIds": [
+                "tech-coffin"
+              ],
+              "status": "controlled"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 93,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 94,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 95,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 96,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 99,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 100,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 101,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 102,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:uplink-center-active-lieutenant",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "active-lieutenant",
+        "name": "Active Lieutenant",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Have a [[skill:lieutenant|Lieutenant]] who is not in a Null, Isolated or Immobilized State at the end of the game."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 93,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 94,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 95,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 96,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 99,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 100,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 101,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 102,
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:cutthroat-kill-more-army-points",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-more-army-points",
+        "name": "Kill more enemy Army Points",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "metric-comparison",
+              "metric": "enemy-army-points-killed",
+              "comparison": "greater"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 86,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 87,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 88,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 91,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 92,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 93,
+          "section": "Degüello"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:cutthroat-kill-same-lieutenants",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-same-lieutenants",
+        "name": "Kill the same number of enemy Lieutenants",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Kill the same number of enemy [[skill:lieutenant|Lieutenants]] as the opponent, provided this player killed at least one enemy Lieutenant."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 86,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 87,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 88,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 91,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 92,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 93,
+          "section": "Degüello"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:cutthroat-kill-more-lieutenants",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-more-lieutenants",
+        "name": "Kill more enemy Lieutenants",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "metric-comparison",
+              "metric": "enemy-lieutenants-killed",
+              "comparison": "greater"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 86,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 87,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 88,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 91,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 92,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 93,
+          "section": "Degüello"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:cutthroat-kill-enemy-key-ops",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-enemy-key-ops",
+        "name": "Kill the enemy Key Ops",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Kill the opposing Key Ops: the selected Trooper is Killed under the mission's Killing criteria."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 86,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 87,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 88,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 91,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 92,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 93,
+          "section": "Degüello"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:cutthroat-kill-more-with-key-ops",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-more-with-key-ops",
+        "name": "Key Ops enemy Trooper kills",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 3,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Kill more enemy Troopers with your Key Ops than the opposing player kills with theirs. Credit a Key Ops when they cause a Trooper to be in a Null State at game end, or cause Wounds/STR loss during the Order in which that Trooper enters Dead State."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 86,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 87,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 88,
+          "section": "Cutthroat"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 91,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 92,
+          "section": "Degüello"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 93,
+          "section": "Degüello"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:b-pong-beacon-in-enemy-half",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "beacon-in-enemy-half",
+        "name": "Tracking Beacon in Enemy Half",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, the entire Tracking Beacon is inside the opponent's half of the table. The initial center position does not qualify."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 36,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 37,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 40,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 41,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:b-pong-control-tracking-beacon",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "control-tracking-beacon",
+        "name": "Control the Tracking Beacon",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-round",
+        "aggregation": "cumulative",
+        "maximumPoints": 3,
+        "maximumPointsPerRound": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "element-status-any",
+              "elementIds": [
+                "tracking-beacon"
+              ],
+              "status": "controlled"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 36,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 37,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 40,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 41,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:b-pong-control-any-console",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "control-any-console",
+        "name": "Control at Least One Console",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-round",
+        "aggregation": "cumulative",
+        "maximumPoints": 3,
+        "maximumPointsPerRound": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "element-status-any",
+              "elementIds": [
+                "console-left",
+                "console-right"
+              ],
+              "status": "controlled"
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 36,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 37,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 40,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 41,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:b-pong-classified-objectives",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "classified-objectives",
+        "name": "Classified Objectives",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "For each of your two completed Classified Objectives, score 1 Objective Point (up to 2)."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 36,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 37,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 38,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 39,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 40,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 41,
+          "section": "B-Pong"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:evacuation-extracted-civilians",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "extracted-civilians",
+        "name": "Extracted Civilians",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 4,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, score 1 Objective Point for each of the four Civilians successfully Extracted using an Extraction Console (up to four)."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 55,
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 56,
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 57,
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 58,
+          "section": "Evacuation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 50,
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 51,
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 52,
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 53,
+          "section": "Evacuación"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:last-launch-extract-more-army-points",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "extract-more-army-points",
+        "name": "Extract More Army Points",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, your total Extracted Army Points exceeds the opponent's total. Extracted Baggage Troops add 20 points to their contributing total."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 63,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 64,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 65,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 66,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 67,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 75,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 76,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 77,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 78,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 79,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 80,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:last-launch-extract-more-specialists",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "extract-more-specialists",
+        "name": "Extract More Specialists",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, your number of Extracted Specialist Troops exceeds the opponent's."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 63,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 64,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 65,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 66,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 67,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 75,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 76,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 77,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 78,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 79,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 80,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:last-launch-kill-specialists-comparison",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "kill-specialists-comparison",
+        "name": "Kill Specialist Troops",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 2,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 2,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, the number of the opponent's Specialist Troops you have Killed exceeds the number of your Specialist Troops Killed by the opponent."
+            }
+          },
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, both players have Killed the same number of opposing Specialist Troops. This 1-point tie award is an alternative to the 2-point greater-than award."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 63,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 64,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 65,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 66,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 67,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 75,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 76,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 77,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 78,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 79,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 80,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:last-launch-dominate-launching-tower",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "dominate-launching-tower",
+        "name": "Dominate the Launching Tower",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "exclusive",
+        "maximumPoints": 1,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "At game end, Dominate the central Launching Tower Zone of Operations by having more eligible Victory Points inside than the opponent."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 63,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 64,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 65,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 66,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 67,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 75,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 76,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 77,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 78,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 79,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 80,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    },
+    {
+      "id": "objective:last-launch-classified-objectives",
+      "kind": "objective",
+      "version": "v1",
+      "origin": {
+        "sourceCollectionId": "its-season-17-v0.2",
+        "seasonId": "its-17",
+        "revision": "0.2",
+        "sourceIds": [
+          "its-season-17-v0.2-en-pdf",
+          "its-season-17-v0.2-es-pdf"
+        ]
+      },
+      "payload": {
+        "id": "classified-objectives",
+        "name": "Classified Objectives",
+        "sideIds": [
+          "side-a",
+          "side-b"
+        ],
+        "timing": "end-of-game",
+        "aggregation": "cumulative",
+        "maximumPoints": 3,
+        "awards": [
+          {
+            "armyPoints": [
+              150,
+              200,
+              250,
+              300,
+              350,
+              400
+            ],
+            "objectivePoints": 1,
+            "condition": {
+              "kind": "reviewed-prose",
+              "text": "Complete each of your three Classified Objectives for 1 Objective Point each, up to 3."
+            }
+          }
+        ]
+      },
+      "citations": [
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 63,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 64,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 65,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 66,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 67,
+          "section": "Last Launch"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 75,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 76,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 77,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 78,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 79,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 80,
+          "section": "Último Lanzamiento"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "page": 13,
+          "section": "Diameter of ITS Tokens"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "page": 14,
+          "section": "Diámetro de los Tokens ITS"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-11-18"
+      }
+    }
+  ]
+}

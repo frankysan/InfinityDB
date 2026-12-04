@@ -340,6 +340,30 @@ the retired source roots.
   `tools/research/acquire_its_pdf.py`; current ITS 18 PDFs remain under
   `its/`. Do not infer a document revision from the historical ITS 17
   download URL suffix `v1.0.2` (it contains the document labelled V0.2).
+  The following additional unpublished research inputs were measured
+  locally on 2026-12-04 (SHA-256, byte count and file page count):
+  - `its/its-rules-season-16-part-2-v0.2-en.pdf`:
+    `2f0139a2df8deb6cced950fd67148016389ed6c6fb1f7751c69c7252d72df7fb`,
+    30,209,851 bytes, 77 pages. The document labels itself V0.2 on
+    page 2; standard missions begin on p. 18, Direct Action on p. 61,
+    Resilience Operations on p. 71 and Stealth Operations on p. 75.
+  - `its/its-rules-season-16-part-2-v0.2-es.pdf`:
+    `25708e6fd8abb9960d997a8f7213bc03314b04ab00fa27ae1dec62b93832e7e0`,
+    30,194,465 bytes, 76 pages. Page 2 confirms V0.2; standard missions
+    begin on p. 18, Direct Action on p. 60, Resilience Operations on p. 70
+    and Stealth Operations on p. 74. The Spanish changelog identifies B-Pong
+    specifically for the map-layout correction; English refers more generally
+    to some scenario maps. Both original files are now locally hash-pinned.
+  - `scenarios/infinity-survival-horror-halloween-en.pdf`:
+    `61219740cbdb1906161395e688b6f791976fd3dbc3362123ac53867193e56561`,
+    17,229,581 bytes, 12 pages.
+  - `scenarios/infinity-survival-horror-halloween-es.pdf`:
+    `c20216fab148f391e833c265374e5182ca2e2eb32e00b42024ae8537e0f984d5`,
+    17,248,907 bytes, 12 pages.
+    Both Halloween PDFs are associated with the publisher's
+    [Survival Horror announcement](https://infinityuniverse.com/en/news/survival-horror)
+    of 2026-10-29 in the local source index. These are source identities,
+    not completed bilingual audits or runtime publication declarations.
 - The independent Wiki acquisition checkout keeps incomplete crawl work
   under its own `local/work/wiki/`.
 - `local/archive/symbols/` retains historical in-tree symbol work, reports,

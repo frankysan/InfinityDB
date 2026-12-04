@@ -18,8 +18,9 @@ hand those parts to the appropriate workflow after the source semantics are clea
 
 Where connected MCP tools are available, use the
 [source and artifact workflow](../infinity-mcp-workspace/SKILL.md#source-and-artifact-research)
-to inspect pinned archives, PDF text and file identity efficiently. Treat live
-browser observations as supplementary evidence, not authoritative rules.
+to inspect pinned archives, PDF text, native PDF page images and file identity
+efficiently. Treat live browser observations as supplementary evidence, not
+authoritative rules.
 
 ## Procedure
 

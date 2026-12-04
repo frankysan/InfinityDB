@@ -89,8 +89,10 @@ class ScenarioComponents:
             ):
                 raise ValueError(f"Invalid scenario component version for {identifier!r}")
             if "origin" in entry or "review" in entry:
-                if kind != "skill" or not {"version", "origin", "review"} <= entry.keys():
-                    raise ValueError("Only versioned Skills may carry imported provenance")
+                if kind not in {"skill", "objective", "end-condition"} or not {
+                    "version", "origin", "review",
+                } <= entry.keys():
+                    raise ValueError("Imported provenance requires a supported versioned component")
                 _object(
                     entry["origin"],
                     {"sourceCollectionId", "seasonId", "revision", "sourceIds"},
@@ -338,6 +340,16 @@ class ScenarioComponents:
             result = deepcopy(record)
             if result.get("facts", {}).get("definitionVersion") == 1:
                 self.used.clear()
+                mission = result["facts"].get("mission", {})
+                for field, kind in (
+                    ("objectives", "objective"), ("endConditions", "end-condition"),
+                ):
+                    if isinstance(mission.get(field), list):
+                        mission[field] = [
+                            self.resolve(item, kind, result["id"])
+                            if isinstance(item, dict) and "ref" in item else item
+                            for item in mission[field]
+                        ]
                 self._compose_skill_references(result)
                 if self.used:
                     result["facts"]["componentSources"] = self._used_component_sources(

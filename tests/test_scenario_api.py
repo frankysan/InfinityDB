@@ -245,7 +245,7 @@ def test_scenario_list_api_exposes_current_publications_without_selecting_game_s
         {"id": "n5-core", "revision": "5.3", "title": "N5 Core Scenarios", "scenario_count": 4},
         {
             "id": "its-17", "revision": "0.2",
-            "title": "ITS Season 17 Seekers", "scenario_count": 16,
+            "title": "ITS Season 17: Seekers", "scenario_count": 16,
         },
         {
             "id": "its-18", "revision": "2026.09.11",

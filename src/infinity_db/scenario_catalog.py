@@ -98,6 +98,7 @@ _MARKER_LABELS = {
     "civilian": "Civilian Model or Token",
     "defensive-turret": "Defensive Turret Token or S2 Model",
     "objective": "Objective Token",
+    "heating-unit": "Heating Unit (Objective Token)",
     "player-a-b": "Player A/B Token",
     "data-pack": "Data Pack Token",
     "civevac": "CivEvac Token",
@@ -164,7 +165,9 @@ class ScenarioCatalog:
                 # Synthetic/historical fixtures predate this source-verified
                 # publication; do not fabricate a V0.2 source citation.
                 return dict(_MARKER_SIZE_CITATION)
-            if season_id == "its-17":
+            if season_id == "its-16":
+                chart_page, source_id = 9, "its-season-16-v0.2-en-pdf"
+            elif season_id == "its-17":
                 chart_page, source_id = 13, "its-season-17-v0.2-en-pdf"
             else:
                 # ITS 18 hotfix moved the chart from p.17 to p.18.
@@ -856,10 +859,10 @@ class ScenarioCatalog:
                     configuration["geometry"],
                     self._marker_size_source(
                         season_id=(publication["collection"]
-                                   if publication["collection"] in {"its-17", "its-18"}
+                                   if publication["collection"] in {"its-16", "its-17", "its-18"}
                                    else "its-18"),
                         revision=(str(publication["revision"])
-                                  if publication["collection"] in {"its-17", "its-18"}
+                                  if publication["collection"] in {"its-16", "its-17", "its-18"}
                                   else None),
                     ),
                 ),

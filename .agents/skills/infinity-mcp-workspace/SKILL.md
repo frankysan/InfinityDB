@@ -129,10 +129,23 @@ harness or authorized direct access for other builds. See
   recover a few fields.
 
 - Browse ZIP members and read relevant text without extracting everything.
-  Read selected PDF pages and use native image inspection for permitted static
-  images. Batch 2–4 preview images for comparisons; use hash-pinned exact mode
-  when original bytes are necessary and within its limits. Distinguish source
-  from derived preview identity, and retry only failed or budget-omitted rows.
+  Use `read_workspace_pdf_pages` for text-only PDF research. Prefer
+  `inspect_workspace_pdf_pages` for visual PDF research when discovered:
+  request explicit 1-based file pages, reuse the observed source SHA-256,
+  and inspect the actual native images using each row's content index.
+  Use normalized displayed-page crops [left, top, right, bottom] for
+  small diagram details and optional whole-page text when both forms of
+  evidence are needed. Start with one or two complex pages at a suitable
+  resolution; group up to the discovered page limit when useful. Check
+  encoding, dimensions, source and rendered-image identities, and ordered
+  per-page status; retry only failed or budget-omitted pages. Do not equate
+  extracted text with visual evidence or a derived image with original PDF bytes.
+  Preserve `tools.research.render_its_source_pages` for unsupported workloads,
+  larger batches and retained research artifacts.
+- Use native image inspection for permitted static images. Batch 2–4 preview
+  images for comparisons; use hash-pinned exact mode when original bytes
+  are necessary and within its limits. Distinguish source from derived preview
+  identity, and retry only failed or budget-omitted rows.
   Avoid binary reconstruction and whole-file transfers for visual inspection.
 - Use `verify_workspace_files` for up to 50 explicit files in a single call.
   Reuse complete observed hashes for unchanged inputs; reverify on suspected
@@ -169,7 +182,15 @@ Exact-file search located all three names; the later `systematic-178-final.json`
 returned their updated reviewed status by exact ID. These are retrieval-stage
 results, not complete audit timings. Prefer this workflow for scoped evidence;
 preserve standalone project tools for full validation and unsupported operations.
-Do not assume arbitrary JSON queries or general SVG/PDF visual previews.
+On 2026-12-04, authenticated direct PDF inspection delivered and visually
+verified eight English/Spanish ITS 16 pages, targeted retries and a lossless
+Mindwipe diagram crop with independently verified native-byte SHA-256.
+The two-page direct request took 5.424 s versus 9.673 s across four calls
+for the previous render/locate/inspect workflow; delivered 577,459 versus
+537,111 bytes and eliminated intermediate PNGs. This is one representative
+retrieval measurement, not an end-to-end research benchmark. Prefer direct
+inspection for ordinary visual PDF research within discovered limits.
+Do not assume arbitrary JSON queries or general SVG visual previews.
 
 Measure representative workflow improvements by calls, launches, job runtime,
 response volume and useful completed work; distinguish these from complete

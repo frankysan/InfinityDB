@@ -259,7 +259,7 @@ def _validate_season_rule(
                           "options", "sourceNotes"}
         or facts["category"] != "basic-rule"
         or facts["applicability"] != {"context": "tactical-support", "revision": revision}
-        or season_id != "its-17"
+        or season_id not in {"its-16", "its-17"}
         or record["scope"] != {"game": "N5", "seasons": [season_id]}
         or record["composition"] != {"role": "definition"}
         or record.get("armyLinks")

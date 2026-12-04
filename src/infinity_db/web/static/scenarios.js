@@ -2,10 +2,10 @@ import { getScenarios } from "./api.js";
 import { appendMaintainedText } from "./maintained-text.js";
 import { collectionLoadMessage, createPanelSwitcher } from "./view-components.js";
 
-// Source-reviewed overview grouping: ITS 17 V0.2 contents (p. 2) and
-// ITS 18 2026.09.11 contents (p. 4) list the same five Direct Action missions.
+// ITS 16 Part II, ITS 17 V0.2 contents (p. 2) and ITS 18 2026.09.11
+// contents (p. 4) share the same five Direct Action missions.
 // Keep the classification season-scoped: Core Annihilation is not Direct Action.
-const GROUPED_ITS_COLLECTIONS = new Set(["its-17", "its-18"]);
+const GROUPED_ITS_COLLECTIONS = new Set(["its-16", "its-17", "its-18"]);
 const DIRECT_ACTION_SCENARIOS = new Set([
   "annihilation", "battleground", "cutthroat", "superiority", "uplink-center",
 ]);

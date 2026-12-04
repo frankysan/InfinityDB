@@ -70,9 +70,15 @@ def parse_scenario_definition_record(
     root = _object(record, "scenario record")
     if isinstance(root.get("facts"), dict) and root["facts"].get("definitionVersion") == 1 and (
         definitions is not None
-        and any(
-            "skillDefinition" in rule
-            for rule in root["facts"].get("mission", {}).get("rules", [])
+        and (
+            any("skillDefinition" in rule
+                for rule in root["facts"].get("mission", {}).get("rules", []))
+            or any(
+                isinstance(item, dict) and "ref" in item
+                for field in ("objectives", "endConditions")
+                if isinstance(root["facts"].get("mission", {}).get(field), list)
+                for item in root["facts"]["mission"][field]
+            )
         )
     ):
         try:
@@ -125,7 +131,11 @@ def parse_scenario_definition_record(
         _only_keys(
             requirements,
             {"classifiedObjectives", "tacticalObjectives", "hvts"},
-            {"sharedClassifiedObjectivesPerRound"},
+            {
+                "sharedClassifiedObjectivesPerRound",
+                "sharedClassifiedObjectives",
+                "sharedClassifiedObjectivesPool",
+            },
             context,
         )
         for key, count in requirements.items():

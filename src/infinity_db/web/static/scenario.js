@@ -169,17 +169,30 @@ function setupCard(item) {
   if (requirements) {
     const countLabel = (count) => count === 0 ? "Not used" : String(count);
     const shared = requirements.sharedClassifiedObjectivesPerRound;
-    facts.append(fact("Classified Objectives", countLabel(requirements.classifiedObjectives)));
+    const fixedShared = requirements.sharedClassifiedObjectives;
+    const sharedPool = requirements.sharedClassifiedObjectivesPool;
+    const personalLabel = fixedShared || sharedPool
+      ? "Personal Classified Objectives"
+      : "Classified Objectives";
+    facts.append(fact(personalLabel, countLabel(requirements.classifiedObjectives)));
     if (shared) facts.append(fact("Shared per round", String(shared)));
+    if (fixedShared) facts.append(fact("Shared Main Classified Objectives", String(fixedShared)));
+    if (sharedPool) facts.append(fact("Shared Current Mission Objectives", String(sharedPool)));
     facts.append(
       fact("Tactical Objectives", countLabel(requirements.tacticalObjectives)),
       fact("HVTs", countLabel(requirements.hvts)),
     );
     const note = document.createElement("p");
     note.className = "scenario-setup-note";
-    note.textContent = shared
-      ? "Counts are per player unless marked shared. Shared counts are the starting amount per round."
-      : "Objective and HVT counts are per player.";
+    if (sharedPool) {
+      note.textContent = "The shared pool is replenished during play; it is not a limit on completed objectives. Other counts are per player.";
+    } else if (fixedShared) {
+      note.textContent = "Main Classified Objectives are shared by both players. Other counts are per player.";
+    } else {
+      note.textContent = shared
+        ? "Counts are per player unless marked shared. Shared counts are the starting amount per round."
+        : "Objective and HVT counts are per player.";
+    }
     card.append(note);
   }
   const event = item.setup?.event_context;
