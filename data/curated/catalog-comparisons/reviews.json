@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-pitcher-hacking-specialists",
+      "endpoints": [
+        "search:8eec84446a54239986ddf44590f26aef45cc4adb2d3260271319e638740da809",
+        "search:d6f9ab3a9bced87088a39bd0041c23a4801e43d3b674f2f57ce6ecca142deac6"
+      ]
+    },
+    {
+      "facet": "unit-myrmidon-assault-specialists",
+      "endpoints": [
+        "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662",
+        "search:da1914fa878a77566d81b758fa523d898b95cf5eb0e6b7e0c2f5100d37d88705"
+      ]
+    },
+    {
       "facet": "unit-mobile-heavy-specialists",
       "endpoints": [
         "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2",
@@ -8158,6 +8172,16 @@
     }
   },
   "itemReviews": {
+    "search:d6f9ab3a9bced87088a39bd0041c23a4801e43d3b674f2f57ce6ecca142deac6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d0e012442a2fea78003cdc1f2bc99c88992746009c943c7821bf4947bcab5bb9",
+      "reason": "Reconciled the Next Wave occurrence, all four Regular Hacker packages, Zero Pain upgrade, FT Master (Stingers), MediKit and Chain of Command alternatives. Accepted comparison with Mary Problems."
+    },
+    "search:da1914fa878a77566d81b758fa523d898b95cf5eb0e6b7e0c2f5100d37d88705": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "91094c4a34384fc201ab72d1db41f7ed5c04320d153b4c9ee0cc6afedf76f335",
+      "reason": "Reconciled Nomads and Tunguska occurrences, both Regular rifle packages, Super-Jump, BS Attack modifier, Smoke Grenades and close assault capabilities. Accepted comparison with Myrmidon Officer."
+    },
     "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "e1a2474f3c409876edd4bbfaf12e88e87d5f5a27a07690ee346fae9ba17cd10d",
@@ -8490,8 +8514,8 @@
     },
     "search:8eec84446a54239986ddf44590f26aef45cc4adb2d3260271319e638740da809": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d0970a9adf653b9d00fff50c81f2ddf29d4d0034d57d67c400d76c976b29ff03",
-      "reason": "Reconciled two exact Army occurrences, both hacking devices and distinct upgrades, forward deployment, climbing and Pitcher loadout. Accepted comparison with Victor Messer."
+      "fingerprint": "ab537947693889cf41af71cc4feeb2395e239efbc42c18d51ef3ae86ae8d9ca3",
+      "reason": "Reconciled two exact Army occurrences, both hacking devices and distinct upgrades, forward deployment, climbing and Pitcher loadout. Accepted comparisons with Victor Messer and Pandora."
     },
     "search:90c9afd6e2fee5ff89c4f6c939454c8d08936c0c3a990d3418642662efe1f412": {
       "status": "reviewed-with-comparisons",
@@ -8520,8 +8544,8 @@
     },
     "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5891a214ab6b3b450d7f17c823e0c5b2d2b3f6160d6a19bc9d3cdcf0d3ff61b4",
-      "reason": "Reconciled one exact Army occurrence, close assault, Eclipse Grenades, Chain of Command and Lieutenant costs. Accepted comparison with Saladin."
+      "fingerprint": "0980ad3207835df2982ddcdcdb528ba042ad9deeadf9263753f4d3819fd7c8ed",
+      "reason": "Reconciled one exact Army occurrence, close assault, Eclipse Grenades, Chain of Command and Lieutenant costs. Accepted comparisons with Saladin and Perseus."
     },
     "search:88415ceb464c9c0ec82add8439bc2b811b410c86a7c0715bad9afcc68c996a08": {
       "status": "reviewed-with-comparisons",
@@ -16220,6 +16244,187 @@
     }
   },
   "pairReviews": {
+    "search:8eec84446a54239986ddf44590f26aef45cc4adb2d3260271319e638740da809|search:d6f9ab3a9bced87088a39bd0041c23a4801e43d3b674f2f57ce6ecca142deac6": {
+      "status": "accepted",
+      "fingerprint": "dccc7aa0a4503fbb0a1d68b2b78985238e1178668906b51d7a4c4a5fb6a61e40",
+      "reason": "Both are BS 12, WIP 14, ARM 1 hackers with Pitchers, upgraded Hacking Devices and Regular Orders, supporting remote hacking coverage.",
+      "description": "Mary Problems has BTS 6, Mimetism (-6), Forward Deployment (+10), Climbing Plus and Dodge (+3); her 27-point, 0.5 SWC package combines a Hacking Device upgraded with Oblivion (+1B), a Killer Hacking Device upgraded with Trinity (AP), Submachine Gun and Zapper. Pandora has BTS 3, Courage, No Wound Incapacitation, Dodge (-6) and FT Master (Stingers), with a Hacking Device upgraded with Zero Pain. Her 24–29-point, 0.5 SWC packages offer Pulzar and Viral Pistol (+1B), a Submachine Gun alternative, or additional MediKit (+1B) or Chain of Command. Mary favors mobile offensive hacking; Pandora offers defensive hacking and team support.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/21",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/28",
+            "/filters/skills/38",
+            "/filters/skills/76",
+            "/filters/equip/14",
+            "/filters/equip/18",
+            "/filters/weapons/21",
+            "/filters/weapons/73",
+            "/filters/weapons/74",
+            "/filters/weapons/88",
+            "/filters/weapons/100",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/10",
+            "/filters/extras/60",
+            "/filters/extras/65"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/28",
+            "/filters/skills/38",
+            "/filters/skills/75",
+            "/filters/equip/14",
+            "/filters/equip/18",
+            "/filters/weapons/22",
+            "/filters/weapons/71",
+            "/filters/weapons/72",
+            "/filters/weapons/86",
+            "/filters/weapons/98",
+            "/filters/extras/1",
+            "/filters/extras/4",
+            "/filters/extras/10",
+            "/filters/extras/52",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/skills/7",
+            "/filters/skills/14",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/64",
+            "/filters/skills/79",
+            "/filters/equip/12",
+            "/filters/equip/17",
+            "/filters/weapons/22",
+            "/filters/weapons/45",
+            "/filters/weapons/73",
+            "/filters/weapons/74",
+            "/filters/weapons/78",
+            "/filters/weapons/89",
+            "/filters/weapons/97",
+            "/filters/extras/1",
+            "/filters/extras/6",
+            "/filters/extras/51",
+            "/filters/extras/62"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:881e4fdd1ab4c4ab2179f040711f411a1e7e0e7e1b8e9a2df7ad06941050d662|search:da1914fa878a77566d81b758fa523d898b95cf5eb0e6b7e0c2f5100d37d88705": {
+      "status": "accepted",
+      "fingerprint": "fec2e9bc94ca6bc71ec733dd1a3d119aa6ea939513185e0ab1ae23b9527ef662",
+      "reason": "Both are ARM 2, one-VITA Myrmidon combatants with Martial Arts L3, Mimetism (-6), Courage, Frenzy, Stealth, No Wound Incapacitation, Dodge (+2.5), Nanopulser and DA CC Weapon (PS=5).",
+      "description": "The Myrmidon Officer has BS 12, WIP 14, BTS 3 and Immunity (Shock); its 25–31-point packages combine Boarding Shotgun or AP Submachine Gun with Eclipse Grenades and either Lieutenant or Chain of Command. Perseus has BS 13, WIP 13, BTS 0, Super-Jump and BS Attack (+1B); his 33–34-point zero-SWC packages offer Breaker Combi Rifle or MULTI Rifle, Smoke Grenades and AP Heavy Pistol, with Regular Orders and no Lieutenant or Chain of Command package. The Officer emphasizes command continuity and Eclipse support, whereas Perseus provides mobile ranged and close assault.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "702-steel-phalanx.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/skills/2",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/34",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/55",
+            "/filters/weapons/10",
+            "/filters/weapons/17",
+            "/filters/weapons/30",
+            "/filters/weapons/40",
+            "/filters/weapons/66",
+            "/filters/weapons/70",
+            "/filters/extras/1",
+            "/filters/extras/7",
+            "/filters/extras/38",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "501-nomads.json",
+          "jsonPointers": [
+            "/units/51",
+            "/filters/skills/2",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/43",
+            "/filters/skills/55",
+            "/filters/weapons/5",
+            "/filters/weapons/18",
+            "/filters/weapons/30",
+            "/filters/weapons/67",
+            "/filters/weapons/69",
+            "/filters/weapons/84",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "504-tunguska.json",
+          "jsonPointers": [
+            "/units/26",
+            "/filters/skills/2",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/30",
+            "/filters/skills/32",
+            "/filters/skills/40",
+            "/filters/skills/43",
+            "/filters/skills/55",
+            "/filters/weapons/6",
+            "/filters/weapons/19",
+            "/filters/weapons/31",
+            "/filters/weapons/65",
+            "/filters/weapons/67",
+            "/filters/weapons/82",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/7",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:d8a20cc596043911d146be327b2cb6895442e8e74b10d05aabaad515cc58b4e2|search:d906f97fc5b0c20d532700342e5557d4a6d7a2fe17e4340cd33cd41e03d1a0d4": {
       "status": "accepted",
       "fingerprint": "b51b2b572ba863aa1c79b15ad6fb8da4edd3e5ddf8e163a2ca5998a0f86c0f8f",

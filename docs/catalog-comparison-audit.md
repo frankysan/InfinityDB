@@ -6489,6 +6489,19 @@ Report: `local/research/catalog-comparisons/systematic-277-final.json`.
 1,612/1,699 items reviewed, including 691/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 278 — hacking and Myrmidon assault specialists
+
+Reconciled six exact Army occurrences across four members for Pandora versus
+Mary Problems and Perseus versus the Myrmidon Officer. Distinguished defensive
+and offensive hacking upgrades, specialist support, Smoke versus Eclipse,
+mobility, command options and exact Regular and Lieutenant Order lists.
+Preserved the existing Victor Messer and Saladin comparisons.
+
+Report: `local/research/catalog-comparisons/systematic-278-final.json`.
+868 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,614/1,699 items reviewed, including 693/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
