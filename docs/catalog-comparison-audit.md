@@ -6451,6 +6451,18 @@ Report: `local/research/catalog-comparisons/systematic-274-final.json`.
 1,603/1,699 items reviewed, including 682/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 275 — concealed support and economical infantry
+
+Reconciled nine distinct Army occurrences across seven members for Zenit-7
+versus Haiduks and Sombras, and Gūdǎn versus Rokots. Preserved AVA,
+deployment and specialist package differences, source-local modifiers and
+the existing Gūdǎn comparison with Daylami.
+
+Report: `local/research/catalog-comparisons/systematic-275-final.json`.
+862 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,607/1,699 items reviewed, including 686/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

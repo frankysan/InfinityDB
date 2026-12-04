@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-ap-marksman-fire-support",
+      "endpoints": [
+        "search:cf4b55dee4c1ff222a885fa722ddddf3a206b4306e03e230ae24af34a7f3d129",
+        "search:d36e3c1ad67b599bbdd571be6fe7fcc8c87f21393781799e79a265bc29d50366"
+      ]
+    },
+    {
+      "facet": "unit-concealed-specialist-infantry",
+      "endpoints": [
+        "search:cf4b55dee4c1ff222a885fa722ddddf3a206b4306e03e230ae24af34a7f3d129",
+        "search:d31caefd7dbf920c6d8b8acee734bee0c9159f00b4fe7f755cb4162a9065eff3"
+      ]
+    },
+    {
+      "facet": "unit-economical-forward-deployment",
+      "endpoints": [
+        "search:c1849c5ca4803f3147ec3334d4ceba05d95008812c6d490f51c719d794ea929c",
+        "search:d45d6faa904beefccfd16af5143eb741f81172c4ad57deb5bc55cf8ac02991d6"
+      ]
+    },
+    {
       "facet": "unit-command-continuity-specialists",
       "endpoints": [
         "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1",
@@ -8109,6 +8130,26 @@
     }
   },
   "itemReviews": {
+    "search:cf4b55dee4c1ff222a885fa722ddddf3a206b4306e03e230ae24af34a7f3d129": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "887d2634112109622c75a4ab71c114a998a497fa395d130e970385aa833d4789",
+      "reason": "Reconciled two Army occurrences; AVA, concealed ranged support, Decoy, BS Attack modifiers, Chain of Command and Forward Observer packages. Accepted comparisons with Haiduks and Sombras."
+    },
+    "search:d31caefd7dbf920c6d8b8acee734bee0c9159f00b4fe7f755cb4162a9065eff3": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "986f315d8d8edd7409ede2c022cb12140abe9f8f371b673fdb4cf2138f2b96b8",
+      "reason": "Reconciled Corregidor occurrence; advanced deployment, camouflage, resilience and all five combat and specialist packages including the Carbonite upgrade. Accepted comparison with Zenit-7."
+    },
+    "search:d36e3c1ad67b599bbdd571be6fe7fcc8c87f21393781799e79a265bc29d50366": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "4fb1575cde883110bdb577a0ca21771b30610afb7313b2ea69399f4dfd88878e",
+      "reason": "Reconciled Shasvastii occurrence; Sapper, MSV L2, BS Attack (Shock) and both marksman and sniper packages. Accepted comparison with Zenit-7."
+    },
+    "search:d45d6faa904beefccfd16af5143eb741f81172c4ad57deb5bc55cf8ac02991d6": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "6bfc916dfbc55f2d6374271a51e080f4b389b4116f1baba6a52b8117e2808f64",
+      "reason": "Reconciled two Army occurrences; economical Regular packages, one-use Camouflage and Infiltration, AVA and Kosmoflot-specific Chain Rifle and Commlink options. Accepted comparison with Gūdǎn."
+    },
     "search:cc158f08d5b488a07b1e2fad3266a95d83e8cc87548268abd9b2b9913ac8cdfe": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "fc6a23ab9a9a3cd2b2793d04e1f094adf4d0c18d62524d86181037ab28af9f94",
@@ -8161,8 +8202,8 @@
     },
     "search:c1849c5ca4803f3147ec3334d4ceba05d95008812c6d490f51c719d794ea929c": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3c09f6eae4b6536ce2784432e5d2164df10666af6584d469cafdab97ba3c22d4",
-      "reason": "Reconciled three Army occurrences, AVA differences, all four economical Regular packages, Warhorse and one-use Camouflage with Forward Deployment. Accepted comparison with Daylami."
+      "fingerprint": "d2977e461f4fd200e65dd7467810e678bd8318ca00d91452279910ff72882b2e",
+      "reason": "Reconciled three Army occurrences, AVA differences, all four economical Regular packages, Warhorse and one-use Camouflage with Forward Deployment. Accepted comparisons with Daylami and Rokots."
     },
     "search:c2b4e36a55d2ce7a06e6575328649c894bfbe68da5ebeb94a8667f8a1e8ecd53": {
       "status": "reviewed-with-comparisons",
@@ -16126,6 +16167,313 @@
     }
   },
   "pairReviews": {
+    "search:cf4b55dee4c1ff222a885fa722ddddf3a206b4306e03e230ae24af34a7f3d129|search:d36e3c1ad67b599bbdd571be6fe7fcc8c87f21393781799e79a265bc29d50366": {
+      "status": "accepted",
+      "fingerprint": "77336ff34b2a8206ecd59c5b848ea7acfc4850aaa4167b6f48dcde77f2cf6143",
+      "reason": "Both are Regular BS 12, WIP 13, BTS 0 infantry with BS Attack (Shock), AP Marksman Rifle and sniper packages.",
+      "description": "Haiduks have ARM 1, Shasvastii, Sapper and MSV L2. Their 21-point AP Marksman Rifle with X Visor and 23-point MULTI Sniper Rifle provide dedicated ranged support. Zenit-7 have ARM 2, Camouflage, Mimetism (-3), Surprise Attack (-3), Decoy (1), Stealth and BS Attack (SR-1). Their 25-point AP Marksman Rifle, 30-point Chain of Command variant and 27-point Forward Observer with AP Sniper Rifle and Light Shotgun offer concealed fire support and specialist utility. Haiduks favor established firing positions and visor-assisted attacks; Zenit-7 favor concealed ranged threats and additional command or objective roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/22",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/49",
+            "/filters/weapons/8",
+            "/filters/weapons/11",
+            "/filters/weapons/23",
+            "/filters/weapons/57",
+            "/filters/weapons/71",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/22",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/47",
+            "/filters/weapons/8",
+            "/filters/weapons/11",
+            "/filters/weapons/24",
+            "/filters/weapons/57",
+            "/filters/weapons/70",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/48",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "603-shasvastii.json",
+          "jsonPointers": [
+            "/units/0",
+            "/filters/skills/35",
+            "/filters/skills/45",
+            "/filters/skills/51",
+            "/filters/equip/20",
+            "/filters/equip/24",
+            "/filters/weapons/7",
+            "/filters/weapons/22",
+            "/filters/weapons/63",
+            "/filters/weapons/68",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:cf4b55dee4c1ff222a885fa722ddddf3a206b4306e03e230ae24af34a7f3d129|search:d31caefd7dbf920c6d8b8acee734bee0c9159f00b4fe7f755cb4162a9065eff3": {
+      "status": "accepted",
+      "fingerprint": "f2e0c6328e48c4bf3961a6c04543bf0ec8cd042b172c76cb3ce19f71eabc296b",
+      "reason": "Both are Regular BS 12, WIP 13 concealed infantry with Camouflage, Mimetism (-3), Surprise Attack (-3), Stealth and Forward Observer packages.",
+      "description": "Zenit-7 have ARM 2, BTS 0, Decoy (1), BS Attack (Shock and SR-1), and 25–30-point AP Marksman Rifle or AP Sniper Rifle packages including Chain of Command and Forward Observer. Sombras have ARM 3, BTS 6, No Wound Incapacitation, Immunity (Shock), Forward Deployment (+20), Climbing Plus and Terrain (Zero-G). Their 29–40-point packages include Red Fury, MULTI Rifle with Hacking Device and Carbonite upgrade (PS=6), Killer Hacker, Specialist Operative and Forward Observer; AP Submachine Gun packages carry D-Charges and AP Mine. Zenit-7 favor economical concealed ranged support and command continuity; Sombras favor resilient forward-area interdiction and broader objective and hacking capabilities.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/47",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/22",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/49",
+            "/filters/weapons/8",
+            "/filters/weapons/11",
+            "/filters/weapons/23",
+            "/filters/weapons/57",
+            "/filters/weapons/71",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/50",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/7",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/22",
+            "/filters/skills/40",
+            "/filters/skills/42",
+            "/filters/skills/43",
+            "/filters/skills/47",
+            "/filters/weapons/8",
+            "/filters/weapons/11",
+            "/filters/weapons/24",
+            "/filters/weapons/57",
+            "/filters/weapons/70",
+            "/filters/extras/0",
+            "/filters/extras/15",
+            "/filters/extras/48",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "502-corregidor.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/skills/28",
+            "/filters/skills/32",
+            "/filters/skills/36",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/73",
+            "/filters/equip/13",
+            "/filters/equip/17",
+            "/filters/weapons/8",
+            "/filters/weapons/12",
+            "/filters/weapons/18",
+            "/filters/weapons/23",
+            "/filters/weapons/31",
+            "/filters/weapons/46",
+            "/filters/weapons/59",
+            "/filters/weapons/67",
+            "/filters/weapons/77",
+            "/filters/extras/0",
+            "/filters/extras/9",
+            "/filters/extras/48",
+            "/filters/extras/55",
+            "/filters/extras/63"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:c1849c5ca4803f3147ec3334d4ceba05d95008812c6d490f51c719d794ea929c|search:d45d6faa904beefccfd16af5143eb741f81172c4ad57deb5bc55cf8ac02991d6": {
+      "status": "accepted",
+      "fingerprint": "edc18e9dc222fc046158e8430a73193e8504cf4787e9f20573b10ff28599097e",
+      "reason": "Both are economical Regular WIP 13, ARM 1 infantry with zero-SWC Submachine Gun and one-use Camouflage packages.",
+      "description": "Gūdǎn have BS 11, BTS 3, Warhorse and Terrain (Mountain). Their 11–13-point packages pair Light Shotgun with Heavy Flamethrower or Submachine Gun with Zapper, with Camouflage (1 Use), Forward Deployment (+10) and Shock Mine on advanced options. Rokots have BS 10, BTS 0, Courage and 9–12-point packages including Submachine Gun with Grenades and D-Charges, Forward Observer, Paramedic, Lieutenant, and Camouflage (1 Use) with Infiltration and either Rifle or Submachine Gun. Kosmoflot additionally offers an 8-point Chain Rifle with Light Shotgun and an 11-point Specialist Operative with Commlink (+2), with AVA 5 rather than Ariadna's 2. Gūdǎn favor short-range control and forward mine deployment; Rokots favor economical orders, deeper deployment and varied specialist or command roles.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "201-yu-jing.json",
+          "jsonPointers": [
+            "/units/53",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/38",
+            "/filters/skills/68",
+            "/filters/weapons/20",
+            "/filters/weapons/45",
+            "/filters/weapons/57",
+            "/filters/weapons/73",
+            "/filters/weapons/82",
+            "/filters/weapons/89",
+            "/filters/weapons/101",
+            "/filters/extras/6",
+            "/filters/extras/17",
+            "/filters/extras/38"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "204-invincible-army.json",
+          "jsonPointers": [
+            "/units/31",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/37",
+            "/filters/skills/66",
+            "/filters/weapons/21",
+            "/filters/weapons/46",
+            "/filters/weapons/56",
+            "/filters/weapons/72",
+            "/filters/weapons/80",
+            "/filters/weapons/87",
+            "/filters/weapons/99",
+            "/filters/extras/5",
+            "/filters/extras/16",
+            "/filters/extras/35"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "205-white-banner.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/9",
+            "/filters/skills/20",
+            "/filters/skills/36",
+            "/filters/skills/66",
+            "/filters/weapons/21",
+            "/filters/weapons/45",
+            "/filters/weapons/57",
+            "/filters/weapons/73",
+            "/filters/weapons/81",
+            "/filters/weapons/88",
+            "/filters/weapons/100",
+            "/filters/extras/4",
+            "/filters/extras/15",
+            "/filters/extras/33"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "301-ariadna.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/22",
+            "/filters/skills/25",
+            "/filters/skills/32",
+            "/filters/skills/37",
+            "/filters/equip/15",
+            "/filters/weapons/23",
+            "/filters/weapons/31",
+            "/filters/weapons/43",
+            "/filters/weapons/45",
+            "/filters/weapons/57",
+            "/filters/weapons/71",
+            "/filters/weapons/76",
+            "/filters/weapons/86",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/6",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/22",
+            "/filters/skills/25",
+            "/filters/skills/31",
+            "/filters/skills/34",
+            "/filters/skills/41",
+            "/filters/skills/61",
+            "/filters/equip/15",
+            "/filters/weapons/24",
+            "/filters/weapons/25",
+            "/filters/weapons/32",
+            "/filters/weapons/45",
+            "/filters/weapons/47",
+            "/filters/weapons/57",
+            "/filters/weapons/70",
+            "/filters/weapons/75",
+            "/filters/weapons/85",
+            "/filters/extras/7",
+            "/filters/extras/16"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:7df85675d4f08d88a9cc6457eec19dc40000fe9f98cc6a0fccb0ba8383871cb1|search:d280eea94e94c8307b9012d9c7d9a79cded603460755cddaf75ab4b5b9755dea": {
       "status": "accepted",
       "fingerprint": "ff65e52f952afd4087c7bcfe082047fcc938517bbb8eca8b2d041aa9d3656e26",
