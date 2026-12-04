@@ -99,13 +99,18 @@ review. Whole-publication hashes remain useful for report provenance and as a
 conservative fallback where granular evidence cannot be established. Relevant
 FAQ, source, mapping or semantic changes must still reopen affected decisions.
 
-The current generator does not yet meet this contract: some endpoint
-fingerprints include whole database hashes, and the ledger does not discover
-new candidate pairs automatically. Until the migration is validated, inspect
-stale evidence against the previous accepted baseline; never bulk replace
-fingerprints based only on equal identities or on a successful rebuild.
-Preserve unresolved reviews if equivalence cannot be established. The
-[active backlog](../../docs/TODO.md) owns the migration and follow-up research.
+Scenario fingerprints use resolved mission configurations and cited source
+versions; Army fingerprints use validated source identities and published
+content or individual Unit and Fireteam details. Core-rule and FAQ dependencies
+and unresolved source pins retain conservative fallbacks. Candidate discovery
+remains an explicit research step.
+
+The migration from the 1,699-item baseline restored 853 Army expansion item
+reviews and 506 pair reviews after verifying equality of the normalized exports
+apart from the build envelope. Other stale decisions still require evidence
+reconciliation; never bulk replace fingerprints based only on equal identities
+or a successful rebuild. Preserve unresolved reviews if equivalence cannot be
+established. See the [active backlog](../../docs/TODO.md).
 
 Use the [incremental comparison review skill](../../.agents/skills/infinity-comparison-review/SKILL.md)
 for bounded maintenance batches.

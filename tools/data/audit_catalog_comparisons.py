@@ -10,11 +10,17 @@ from collections import Counter, defaultdict
 from contextlib import closing
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
-from infinity_db.build_provenance import canonical_bytes
+from infinity_db.build_provenance import (
+    BUILD_PROVENANCE_KEY,
+    _metadata,
+    canonical_bytes,
+    validate_build_record,
+)
 from infinity_db.catalog_projection import CatalogProjection
 from infinity_db.catalog_rules import CatalogRules
+from infinity_db.database.publication import PUBLISHED_CONTENT_SHA256_KEY
 from infinity_db.database.repository import Database
 from infinity_db.database_set import (
     DEFAULT_DATABASE_DIRECTORY,
@@ -118,6 +124,79 @@ def equipment_variant_mappings(detail: dict[str, Any]) -> dict[str, list[str]]:
     }
 
 
+def army_comparison_pins(directory: Path, publication: dict[str, Any]) -> tuple[Any, Any]:
+    """Retain source and logical-content identities, not the build envelope.
+
+    Complete sets have already passed database and build provenance validation.
+    Keep the byte hash for old unrecorded publications.
+    """
+    fallback = publication["sha256"]["army.db"]
+    if publication.get("buildProvenance", {}).get("status") != "matched":
+        return fallback, fallback
+    metadata = _metadata(directory / "army.db")
+    record = validate_build_record(metadata[BUILD_PROVENANCE_KEY], "army")
+    source = record["manifest"]["source"]
+    pin = {key: source[key] for key in ("archiveSha256", "metadataSha256")}
+    return pin, metadata.get(PUBLISHED_CONTENT_SHA256_KEY) or fallback
+
+
+def citation_pins(
+    value: Any, source_pins: dict[str, list[Any]], fallback: Any,
+) -> list[Any]:
+    """Resolve source IDs actually used by an endpoint, including nested variants.
+
+    An unresolved citation retains a conservative publication fallback rather
+    than silently losing its dependency. Versionless IDs retain all matching pins.
+    """
+    found: set[tuple[str, str]] = set()
+
+    def visit(node: Any) -> None:
+        if isinstance(node, dict):
+            source_id = node.get("source_id", node.get("sourceId"))
+            if isinstance(source_id, str):
+                version = node.get("source_version", node.get("sourceVersion"))
+                found.add((source_id, version if isinstance(version, str) else ""))
+            for child in node.values():
+                visit(child)
+        elif isinstance(node, list):
+            for child in node:
+                visit(child)
+
+    visit(value)
+    result = []
+    for source, version in sorted(found):
+        matching = sorted([
+            pin for pin in source_pins.get(source, [])
+            if not version or pin[1] == version
+        ], key=canonical_bytes)
+        if not matching or any(not pin[2] for pin in matching):
+            result.append([source, version, matching, fallback])
+        else:
+            result.append([source, version, matching])
+    return result
+
+
+def scenario_comparison_evidence(
+    item: dict[str, Any], details: list[dict[str, Any]],
+    source_pins: dict[str, list[Any]], fallback: Any, faq_pin: str,
+) -> list[Any]:
+    """Use complete resolved mission configurations and cited source identities."""
+    scope = item["publication"]
+    # Collection display titles are not scenario rules or publication identities.
+    identity = {key: scope[key] for key in (
+        "collection_id", "revision", "source_collection_id", "content_sha256",
+        "status", "effective_from", "authority",
+    )}
+    facts = [{key: value for key, value in detail.items() if key != "publication"}
+             for detail in details]
+    sources = [{"source_id": source["id"], "source_version": source["version"]}
+               for source in scope["sources"]]
+    return [
+        "scenario-evidence-v2", identity, facts,
+        citation_pins([facts, sources], source_pins, fallback), faq_pin,
+    ]
+
+
 def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, Any]]:
     """Read the selected validated projections, retaining public and semantic identities."""
     army = Database(directory / "army.db")
@@ -128,6 +207,8 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
         season: directory / filename
         for season, (filename, _) in SEASON_DATABASE_SOURCES.items()
     })
+    scenarios = ScenarioCatalog(rules, registry)
+    army_source_pin, army_content_pin = army_comparison_pins(directory, publication)
     glossary = projection.reference_page("glossary")
     by_href: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for item in glossary:
@@ -153,11 +234,38 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
             [body, source_evidence(body, source_pins)]
             for body in core.values() if body["kind"] == "faq-ruling"
         ])
+        # Core definitions (including scoped definitions) are independent of
+        # the generated global search and newly registered season databases.
+        core_pin = digest([
+            [
+                [record_id, scope, json.loads(body)]
+                for record_id, scope, body in db.execute(
+                    "SELECT record_id,scenario_id,body FROM composed_rule_records "
+                    "ORDER BY record_id,scenario_id"
+                )
+            ], sorted(source_pins.items()),
+        ])
+        cited_pins: dict[str, list[Any]] = defaultdict(list)
+        for (collection, source_id), pin in sorted(source_pins.items()):
+            cited_pins[source_id].append([collection, *pin])
+        for filename, _ in SEASON_DATABASE_SOURCES.values():
+            with closing(sqlite3.connect(
+                (directory / filename).resolve().as_uri() + "?mode=ro", uri=True,
+            )) as season_db:
+                for collection, source_id, raw in season_db.execute(
+                    "SELECT collection_id,id,descriptor_json FROM sources "
+                    "ORDER BY collection_id,id"
+                ):
+                    descriptor = json.loads(raw)
+                    cited_pins[source_id].append([
+                        collection, descriptor.get("version"), descriptor.get("sha256"),
+                        descriptor.get("language"),
+                    ])
         for item in glossary:
             record_id = item["id"]
             body = core.get(record_id)
             citations = source_evidence(body, source_pins) if body else item.get("citations", [])
-            fallback = publication["sha256"]["rules_n5.db"] if body is None else None
+            fallback = core_pin if body is None else None
             rows.append(entry(
                 f"semantic:{record_id}", item["domain_slug"], item["name"],
                 [item, body, citations, faq_pin, fallback],
@@ -214,15 +322,25 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
                 variant_ids = sorted({
                     sid for ids in variant_mappings.values() for sid in ids
                 })
-                # Source changes for profiles without a complete curated definition
-                # conservatively reopen review against the pinned Army publication.
-                army_pin = publication["sha256"]["army.db"] if domain == "weapons" else None
+                scenario_skill = (
+                    scenarios.get_scenario_skill(str(slug)) if domain == "skills"
+                    and type(item["id"]) is not int else None
+                )
+                # Weapon source facts are part of the detail; retain the exact
+                # Army input identity instead of its rebuilt SQLite bytes.
+                army_pin = army_source_pin if domain == "weapons" else None
+                fallback = [core_pin, army_content_pin, army_source_pin] if not matches else None
+                if scenario_skill is not None:
+                    fallback = [
+                        _without_usage(scenario_skill),
+                        citation_pins(scenario_skill, cited_pins, publication["sha256"]),
+                    ]
                 evidence = [
                     _without_usage(item), _without_usage(detail),
                     [[match, core.get(match["id"]),
                       source_evidence(core.get(match["id"], {}), source_pins)]
                      for match in matches],
-                    army_pin, faq_pin, publication["sha256"] if not matches else None,
+                    army_pin, faq_pin, fallback,
                 ]
                 if variant_ids:
                     # Preserve the exact variant definitions and their source pins;
@@ -260,7 +378,22 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
             if key in seen_search:
                 continue
             seen_search.add(key)
-            pin = publication["sha256"]["army.db"] if expansion else publication["sha256"]
+            # Preserve exact Unit and Fireteam facts when a scoped read model
+            # exists; roster and unsupported search records retain a conservative
+            # logical-content fallback.
+            if item["domain"] == "Unit" and href.startswith("/units/"):
+                detail = army.get_unit(unquote(href.removeprefix("/units/")))
+            elif item["domain"] == "Fireteam chart" and scope:
+                detail = army.get_fireteam_chart(scope.get("values", {}).get("army", ""))
+            else:
+                detail = None
+            if expansion:
+                # Preserve the conservative core context boundary until exact
+                # rule dependencies are recorded for Army comparisons.
+                pin = [army_source_pin, detail if detail is not None else army_content_pin,
+                       core_pin]
+            else:
+                pin = [core_pin, army_source_pin, army_content_pin]
             evidence = [item, pin]
             rows.append(entry(
                 f"search:{key}", item["domain"], item["name"], evidence,
@@ -268,14 +401,24 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
                 **({"shareState": scope} if scope else {}),
             ))
 
-    scenarios = ScenarioCatalog(rules, registry)
     for season in (None, *SEASON_DATABASE_SOURCES):
         for item in scenarios.list_scenarios(collection=season):
             scope = item["publication"]
             collection, revision = scope["collection_id"], scope["revision"]
+            details = []
+            for points in item["supported_army_points"] or [None]:
+                detail = scenarios.get_scenario(
+                    item["slug"], army_points=points, collection=season,
+                    revision=revision if season is not None else None,
+                )
+                if detail is None:
+                    raise ValueError(f"Missing scenario configuration: {collection}:{item['slug']}")
+                details.append(detail)
             rows.append(entry(
                 f"scenario:{collection}@{revision}:{item['slug']}", "scenarios", item["name"],
-                [item, publication["sha256"]], layer="scenario",
+                scenario_comparison_evidence(
+                    item, details, cited_pins, publication["sha256"], faq_pin,
+                ), layer="scenario",
                 scope={"collection": collection, "revision": revision},
                 slug=item["slug"],
             ))

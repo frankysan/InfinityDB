@@ -2,12 +2,79 @@
 import pytest
 
 from tools.data.audit_catalog_comparisons import (
+    army_comparison_pins,
+    citation_pins,
     discovery_hints,
     entry,
     equipment_variant_mappings,
     ledger,
+    scenario_comparison_evidence,
     source_evidence,
 )
+
+
+def test_scenario_evidence_ignores_unrelated_publication_changes():
+    item = {"publication": {
+        "collection_id": "its", "revision": "1", "source_collection_id": "source",
+        "content_sha256": "content", "status": "active", "effective_from": None,
+        "authority": "official", "sources": [{"id": "mission", "version": "1"}],
+    }}
+    details = [{"objectives": ["score"], "publication": {"title": "Original"}}]
+    pins = {"mission": [["its", "1", "sha", "en"]]}
+    baseline = scenario_comparison_evidence(item, details, pins, "old-db", "faq")
+    details[0]["publication"]["title"] = "Renamed"
+    pins["other"] = [["other", "1", "other-sha", "en"]]
+    pins["mission"].append(["its", "2", "new-version-sha", "en"])
+    assert scenario_comparison_evidence(item, details, pins, "new-db", "faq") == baseline
+    assert scenario_comparison_evidence(item, details, pins, "new-db", "new-faq") != baseline
+    assert scenario_comparison_evidence(
+        item, [*details, {"objectives": ["different"]}], pins, "new-db", "faq",
+    ) != baseline
+    pins["mission"][0] = ["its", "1", "changed", "en"]
+    assert scenario_comparison_evidence(item, details, pins, "new-db", "faq") != baseline
+
+
+def test_unresolved_citation_keeps_conservative_fallback():
+    citation = {"source_id": "pdf", "source_version": "1"}
+    for pins in ({}, {"pdf": [["core", "1", None, "en"]]},
+                 {"pdf": [["core", "2", "sha", "en"]]}):
+        assert citation_pins(citation, pins, "old") != citation_pins(citation, pins, "new")
+
+
+def test_army_pins_ignore_build_envelope(monkeypatch, tmp_path):
+    import tools.data.audit_catalog_comparisons as audit
+
+    source = {"archiveSha256": "archive", "metadataSha256": "metadata"}
+    record = {"manifest": {"source": source}}
+    monkeypatch.setattr(audit, "_metadata", lambda _: {
+        audit.BUILD_PROVENANCE_KEY: record,
+        audit.PUBLISHED_CONTENT_SHA256_KEY: "content",
+    })
+    monkeypatch.setattr(audit, "validate_build_record", lambda body, _: body)
+    publication = {"sha256": {"army.db": "old"}, "buildProvenance": {"status": "matched"}}
+    baseline = army_comparison_pins(tmp_path, publication)
+    assert baseline == (source, "content")
+    publication["sha256"]["army.db"] = "new"
+    assert army_comparison_pins(tmp_path, publication) == baseline
+    source["archiveSha256"] = "new-archive"
+    assert army_comparison_pins(tmp_path, publication) != baseline
+    publication["buildProvenance"]["status"] = "unrecorded"
+    assert army_comparison_pins(tmp_path, publication) == ("new", "new")
+
+
+def test_new_candidate_only_reopens_related_review():
+    rows, policy = fixture()
+    policy["candidates"] = []
+    for item in ledger(rows, policy)["items"]:
+        policy["itemReviews"][item["id"]] = {
+            "fingerprint": item["reviewFingerprint"], "status": "reviewed-no-comparison",
+            "reason": "reviewed",
+        }
+    rows.append(entry("c", "skills", "C", {"fact": 3}, layer="semantic"))
+    assert ledger(rows, policy)["counts"]["semantic"]["reviewed-no-comparison"] == 2
+    policy["candidates"].append({"facet": "test", "endpoints": ["a", "c"]})
+    statuses = {row["id"]: row["status"] for row in ledger(rows, policy)["items"]}
+    assert statuses == {"a": "stale", "b": "reviewed-no-comparison", "c": "pending"}
 
 
 def fixture():

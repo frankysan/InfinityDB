@@ -76,16 +76,14 @@ Use these links to jump directly to a workstream:
   See the [catalog comparison audit](catalog-comparison-audit.md).
   - [ ] Generate the current canonical catalog inventory and comparison-review
     coverage ledger; classify functional facets and cross-domain candidates.
-  - [ ] Make comparison freshness incremental: replace unnecessarily broad
-    database-hash dependencies with verified endpoint-specific evidence, retain
-    conservative fallbacks, and migrate prior decisions only when unchanged
-    relevant evidence is demonstrated. Test unrelated rebuild/addition, real
-    source changes and new candidate effects. Use the completed 1,699-item
-    checkpoint and the ITS 16 / Survival Horror integration as the acceptance
-    case; regenerate the inventory after Scenario Skill consolidation.
-  - [ ] Review the 24 new Scenarios, newly distinct Scenario Skills and changed
-    canonical Skill families against relevant counterparts, refreshing affected
-    prior endpoints. Use the
+  - [ ] Finish migration of the comparison freshness contract: scoped fingerprints
+    and regression tests are implemented; normalized Army evidence justified
+    migrating 853 item and 506 pair reviews. Reconcile the remaining 298 stale
+    items, 160 stale pairs and 102 stale applicability decisions against the
+    accepted baseline before refreshing fingerprints.
+  - [ ] Review the 24 new Scenarios, five newly distinct Scenario Skills and
+    changed canonical Skill families against relevant counterparts, refreshing
+    affected prior endpoints. Use the
     [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
   - [ ] Review candidate groups against pinned sources and applicable FAQ;
     record accepted, rejected, no-comparison and blocked dispositions, including
