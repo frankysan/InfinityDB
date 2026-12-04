@@ -2,6 +2,41 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-superiority-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:superiority",
+        "scenario:its-17@0.2:superiority"
+      ]
+    },
+    {
+      "facet": "scenario-superiority-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:superiority",
+        "scenario:its-18@2026.09.11:superiority"
+      ]
+    },
+    {
+      "facet": "scenario-superiority-domination-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:superiority",
+        "scenario:n5-core@5.3:domination"
+      ]
+    },
+    {
+      "facet": "scenario-uplink-center-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:uplink-center",
+        "scenario:its-17@0.2:uplink-center"
+      ]
+    },
+    {
+      "facet": "scenario-uplink-center-cross-season",
+      "endpoints": [
+        "scenario:its-16@0.2:uplink-center",
+        "scenario:its-18@2026.09.11:uplink-center"
+      ]
+    },
+    {
       "facet": "scenario-annihilation-cross-season",
       "endpoints": [
         "scenario:its-16@0.2:annihilation",
@@ -8613,6 +8648,16 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:superiority": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "c9b5f58f1ce58b3755428aff2c801839e8f70a9f064c3d7a469113c1f109458e",
+      "reason": "Reviewed bilingual Quadrant and Console scoring, independent hacking credit, fixed Hacker Bonus, Dominant Key Ops, Baggage, Shasvastii wording, endings and all three source map sizes. Accepted ITS 17, ITS 18 and Core Domination comparisons."
+    },
+    "scenario:its-16@0.2:uplink-center": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "56d29e08b125d73575eda8c08298a5e40e1dc2b37d7061f33c8353c6005c4201",
+      "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons."
+    },
     "scenario:its-16@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "ed5ef85c84e62a9c96f4517a531ab677515a179b23570e4a4419bdd20c14fdaa",
@@ -8650,8 +8695,8 @@
     },
     "scenario:n5-core@5.3:domination": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6008d7ccc08adf11f486714202d0eeea8764c8cf3f997cfbeed8d4b1180136ac",
-      "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison."
+      "fingerprint": "89e74bb6aa6f5ae9cd7ef8ebf45b295e6c81e795db65980b5f91132ad6157787",
+      "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison. Accepted ITS 16 comparison."
     },
     "scenario:n5-core@5.3:firefight": {
       "status": "reviewed-with-comparisons",
@@ -8795,23 +8840,23 @@
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "36be86d39671e7b223c05fdc9aba456bdeea747ff128e3e81dcee6977a9dfc67",
-      "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison."
+      "fingerprint": "6d1e5f14518f7e060a57bd918e40df59516aa100c8ec64de08e87968a445ce8c",
+      "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "7ffab9b6abd8fb022131013a47be3f68cff079dda6d3e2bec0b0b0b06a797b49",
-      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison."
+      "fingerprint": "c3510a71ae23b2849b89e6e2839fd8999ddafbbbcafbda61a2458420ee907f96",
+      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "0d0bee4354004a0601f1a252a342f41966eee11959a88b2393ef57fccca923b5",
-      "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison."
+      "fingerprint": "5e7dcc51086b5c70ad303be8abca8feb0d5f13d005b6f5813b903ab4cbfb78c5",
+      "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "874900346079f545e0bbb7f4d7ce77c2dedfe9c255c826e628e3747f9684fbda",
-      "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison."
+      "fingerprint": "a77ecc7bfa3579aa4fe4194614fe05353248920de7c7bd954f026d53753c68fd",
+      "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
@@ -17125,6 +17170,223 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:superiority|scenario:its-17@0.2:superiority": {
+      "status": "accepted",
+      "fingerprint": "907ef18ef084e3efd406b977aad629ae63bfa8ada6c215b49e0894ed92ea6e24",
+      "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
+      "description": "Both versions award 2 OP per round for dominating more Quadrants, 1 OP per independently hacked Console (maximum 3), and 1 OP for a Dominant Key Ops. ITS 16 grants Hackers WIP+3 and two rolls per Short Skill instead of ITS 17 Operational Learning. Both share four central Quadrants, Baggage (+20 VP) and three-round/Retreat! endings. ITS 16 excludes REM and VH Key Ops in both languages and has different English Shasvastii wording.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            67,
+            68
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            66,
+            67
+          ],
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:superiority|scenario:its-18@2026.09.11:superiority": {
+      "status": "accepted",
+      "fingerprint": "253c74064af0ec958eb2d7fa5ed141b3d41e41bd48e7b700ed2f8166133fe8c8",
+      "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
+      "description": "Both reward dominating more Quadrants each round and allow both players to credit the same Console. ITS 16 caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops; ITS 18 removes Key Ops and permits 4 Console OP. ITS 16 grants Hackers WIP+3 and two rolls per Short Skill rather than Operational Learning. Both use four central Quadrants, Baggage (+20 VP) and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            67,
+            68
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            66,
+            67
+          ],
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            140,
+            141,
+            142,
+            143
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:superiority|scenario:n5-core@5.3:domination": {
+      "status": "accepted",
+      "fingerprint": "6511c1b87b5cac60996c063cc4d35ab8d5b8cfb34406291a26d78d4fd80b567e",
+      "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
+      "description": "Both use four Quadrants with centered Consoles, award 2 OP per round for dominating more Quadrants and give Hackers WIP+3. Core Domination also rewards positive ties and credits only the last player to hack a Console; ITS 16 Superiority credits both players independently, caps Console scoring at 3 OP, adds a Dominant Key Ops award and allows Hackers two rolls per Short Skill. ITS adds Baggage (+20 VP) and a Retreat! ending rather than Core's minimum surviving VP threshold.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            67,
+            68
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            66,
+            67
+          ],
+          "section": "Superioridad"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            151,
+            152
+          ],
+          "section": "Domination"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            155,
+            156
+          ],
+          "section": "Dominación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:uplink-center|scenario:its-17@0.2:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "e9a1b95d5a223d1782c608edeb6830f94119ec94df7672c323b1b7c35518c10b",
+      "reason": "Shared activation and control objectives, with distinct Specialist bonuses and verified 150-point placement.",
+      "description": "Both score Antenna activation (2 OP each), physical control (1 each), central Tech-Coffin control (3) and an Active Lieutenant (1), with reversible activation and separate control. ITS 16 gives Engineers and Hackers WIP+3 and two rolls per activation instead of Operational Learning. Both ITS 16 maps and prose place the 150-point Antennas 4 inches/10 cm from the edges, versus 6 inches/15 cm in ITS 17 V0.2. Larger layouts and three-round/Retreat! endings match.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            69,
+            70
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            68,
+            69
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            93,
+            94,
+            95,
+            96
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            99,
+            100,
+            101,
+            102
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:uplink-center|scenario:its-18@2026.09.11:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "4cab1ab19e16e4aa5482b98d87cb8984d0d8ee3ae209eccfb0fa8eba89d7f637",
+      "reason": "Shared activation and control objectives, with distinct Specialist bonuses and verified 150-point placement.",
+      "description": "Both use reversible Antenna activation, separate physical control, central Tech-Coffin control and Active Lieutenant scoring, with identical awards. ITS 16 provides a fixed Engineer/Hacker WIP+3 and two-roll bonus rather than Operational Learning. Its 150-point Antennas are 4 inches/10 cm from the lateral edges in both languages and maps, versus 6 inches in ITS 18; the larger layouts and three-round/Retreat! endings match. ITS 16 explicitly specifies zero Tactical Support options.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            69,
+            70
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            68,
+            69
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            139,
+            140,
+            141,
+            142
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            144,
+            145,
+            146,
+            147
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
     "scenario:its-16@0.2:annihilation|scenario:its-17@0.2:annihilation": {
       "status": "accepted",
       "fingerprint": "59af44a5b39cff3df83089f0ca6ab24824b5d4daf759e7c44ffbad23505bc18c",

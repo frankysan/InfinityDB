@@ -6952,6 +6952,27 @@ rejected pairs, 329 current applicability decisions, no stale or missing
 candidates. The remaining 26 items are new inventory; no unrelated reviews
 were reopened.
 
+### Incremental ITS 16 Quadrant and Antenna comparisons
+
+Reviewed ITS 16 Superiority and Uplink Center against their ITS 17 and
+ITS 18 counterparts, plus Core N5.3 Domination. Reused the established
+later-publication evidence and checked ITS 16 English file pages 67–70
+and Spanish file pages 66–69. Native PDF inspection confirmed the maps
+on English pages 68 and 70 and Spanish pages 67 and 69.
+
+- Superiority: bilateral Console hacking, fixed Hacker Bonus, historical
+  Dominant Key Ops scoring and Core's positive-tie/exclusive-credit rules.
+- Uplink Center: fixed Engineer/Hacker Bonus, independent activation and
+  physical control, and bilingual diagram-confirmed 4-inch/10 cm Antenna
+  offsets at 150 points versus 6 inches in the later seasons.
+
+Five new pairs accepted and five previously reviewed endpoints refreshed.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-control-final.json`.
+Coverage: 1,704/1,728 reviewed (45/64 Scenarios), 936 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates. The remaining 24 items are new inventory.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
