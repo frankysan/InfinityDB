@@ -673,6 +673,7 @@ export function rulesReferenceArticle(
     && (rule.skill_types?.length || rule.skill_type))) {
     return skillReferenceArticle(rule, {
       leadingContent, headerContent, beforeRelations, includeApplicability, includeLocationDetails,
+      sourceHeading: `Sources — ${rule.name}`,
     });
   }
   const article = document.createElement("article");
@@ -763,6 +764,7 @@ export function skillReferenceArticle(rule, {
   comparisons = [],
   currentName = rule.name,
   showDefinition = true,
+  sourceHeading = "Sources",
 } = {}) {
   const article = document.createElement("article");
   article.className = "skill-reference-entry";
@@ -779,12 +781,6 @@ export function skillReferenceArticle(rule, {
   sources.className = "skill-reference-sources";
   const headingTag = titleTag === "h2" ? "h3" : "h4";
   if (showDefinition) article.append(card);
-  if (headerContent.length) {
-    const links = document.createElement("div");
-    links.className = "skill-reference-links";
-    links.append(...headerContent);
-    article.append(links);
-  }
   article.append(...leadingContent);
   appendRuleDetails(article, rule, {
     includeBadges: false,
@@ -797,13 +793,19 @@ export function skillReferenceArticle(rule, {
     citationLabel: "",
     headingTag,
   });
+  if (headerContent.length) {
+    const footer = document.createElement("footer");
+    footer.className = "skill-reference-links";
+    footer.append(...headerContent);
+    (showDefinition ? card : article).append(footer);
+  }
   if (description.childElementCount) article.prepend(description);
   appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, headingTag });
   appendComparisons(article, comparisons, headingTag, currentName);
   if (sources.childElementCount) {
     const heading = document.createElement(headingTag);
     heading.className = "detail-fact-heading";
-    heading.textContent = "Sources";
+    heading.textContent = sourceHeading;
     sources.prepend(heading);
     article.append(sources);
   }

@@ -240,11 +240,25 @@ def test_embedded_skill_cards(
             assert card.locator(":scope > [data-rule-fact='effects']").count() == 1
             assert card.locator(
                 ".rules-source-citations, .rules-source-note, .rules-relations, "
-                "[data-rule-fact='clarifications'], .skill-reference-links"
+                "[data-rule-fact='clarifications']"
             ).count() == 0
             assert card.evaluate("node => getComputedStyle(node).borderTopWidth") == "2px"
             assert card.evaluate("node => getComputedStyle(node).boxShadow !== 'none'")
             assert reference.locator(".rules-source-citations a").count() >= 1
+            name = reference.get_attribute("data-rule-name")
+            assert reference.get_by_role(
+                "heading", name=f"Sources — {name}", exact=True
+            ).count() == 1
+            if path.startswith("/scenarios/survival-horror"):
+                footer = card.locator(":scope > footer.skill-reference-links")
+                link = footer.get_by_role("link", name="Skill details", exact=True)
+                assert link.count() == 1
+                assert link.get_attribute("href") == "/skills/" + reference.get_attribute("id")[11:]
+                assert footer.evaluate("node => node === node.parentElement.lastElementChild")
+                bounds, link_bounds = footer.bounding_box(), link.bounding_box()
+                assert bounds is not None and link_bounds is not None
+                right_gap = bounds["x"] + bounds["width"] - link_bounds["x"] - link_bounds["width"]
+                assert 0 <= right_gap <= 20
         if path.startswith("/scenarios/"):
             assert page.locator(".scenario-rules > .detail-section").count() >= 1
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
