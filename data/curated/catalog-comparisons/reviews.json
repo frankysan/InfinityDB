@@ -2,6 +2,13 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-o12-airborne-demolition",
+      "endpoints": [
+        "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27",
+        "search:fdff72ad6d8cc92df3630d634f2b2d84649de7817d482cf313b9312c2cdf6d3d"
+      ]
+    },
+    {
       "facet": "unit-symbiont-demolition-fire-support",
       "endpoints": [
         "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2",
@@ -8312,6 +8319,16 @@
     }
   },
   "itemReviews": {
+    "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3d92c70e817ecb534d7198dedd3877030c98f1188f82d33c0e3c979437cd341e",
+      "reason": "Reconciled Torchlight Brigade occurrence, four Regular airborne packages, Mimetism (-3), Dodge (+5), Jet Propulsion, Specialist Operative, Hacker and demolition alternatives. Accepted comparison with Cuervo Goldstein."
+    },
+    "search:fdff72ad6d8cc92df3630d634f2b2d84649de7817d482cf313b9312c2cdf6d3d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "d9052e069cd120a22ce2869c9376dc1989ddf292c2e67b40826f73289bbe6244",
+      "reason": "Reconciled O-12 and Teams Gladius Reinforcement occurrences, both Regular packages in each variant, Martial Arts L4, Monofilament and DA CC Weapon (PS=4), and standard versus Reinforcement airborne deployment and cost distinctions. Accepted comparison with Yellowjackets."
+    },
     "search:f07f5b3582371d8701836371f36564e2d583a64566a572f7e7cdf351e4f93003": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "0162a65b6f51610c364b2c262819ea71d5358bb4fa8a5f693d43cfbad3845664",
@@ -16494,6 +16511,97 @@
     }
   },
   "pairReviews": {
+    "search:fc313b27cef3444bd4466c513cf545911c8fc465ce6df4b6679a54f376d36e27|search:fdff72ad6d8cc92df3630d634f2b2d84649de7817d482cf313b9312c2cdf6d3d": {
+      "status": "accepted",
+      "fingerprint": "59ad4cf9059e067cb518fbd668fff149c28274255ab5d0c734e9dbcf7aa79f06",
+      "reason": "Both are O-12 infantry with WIP 13, ARM 3, No Wound Incapacitation, Immunity (Shock), Stealth, standard Combat Jump, Parachutist and Super-Jump (Jet Propulsion), and demolition loadouts.",
+      "description": "Cuervo Goldstein has CC 23, BS 13, PH 13, BTS 0, Martial Arts L4 and Courage. His two 33-point, zero-SWC standard packages combine D-Charges, Monofilament and DA CC Weapon (PS=4) with Boarding Shotgun and Chain-colt or Submachine Gun and Akrylat-Kanone. The two 26-point Reinforcement packages retain the melee and demolition equipment but omit Combat Jump, Parachutist and Super-Jump. Yellowjackets have CC 15, BS 12, PH 12, BTS 6, Mimetism (-3) and Dodge (+5). Their four 25–29-point packages offer Boarding Shotgun and D-Charges, Combi Rifle and Light Riotstopper, or Submachine Gun and D-Charges with Specialist Operative or Hacker. Cuervo emphasizes close combat and demolition; Yellowjackets offer cheaper airborne specialist and ranged-control choices with greater BTS.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/skills/3",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/skills/20",
+            "/filters/skills/21",
+            "/filters/weapons/1",
+            "/filters/weapons/6",
+            "/filters/weapons/9",
+            "/filters/weapons/11",
+            "/filters/weapons/12",
+            "/filters/weapons/26",
+            "/filters/weapons/33",
+            "/filters/weapons/38",
+            "/filters/extras/10",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/16",
+            "/filters/skills/3",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/28",
+            "/filters/skills/31",
+            "/filters/skills/33",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/weapons/1",
+            "/filters/weapons/19",
+            "/filters/weapons/25",
+            "/filters/weapons/31",
+            "/filters/weapons/32",
+            "/filters/weapons/65",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/34",
+            "/filters/extras/40",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/33",
+            "/filters/skills/8",
+            "/filters/skills/10",
+            "/filters/skills/11",
+            "/filters/skills/14",
+            "/filters/skills/27",
+            "/filters/skills/32",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/73",
+            "/filters/equip/12",
+            "/filters/weapons/19",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/28",
+            "/filters/weapons/32",
+            "/filters/weapons/58",
+            "/filters/weapons/88",
+            "/filters/extras/0",
+            "/filters/extras/13",
+            "/filters/extras/31",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:3b2f5c9a14f5d30bfe775c069862b21c000e39d6a37a823987ccb93c337202e2|search:f07f5b3582371d8701836371f36564e2d583a64566a572f7e7cdf351e4f93003": {
       "status": "accepted",
       "fingerprint": "0d5cd85ec3532eff2c2ba8d81343c0b5751d71503ccd57167b7fb30bcc36e2b5",

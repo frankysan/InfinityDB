@@ -6609,6 +6609,18 @@ Report: `local/research/catalog-comparisons/systematic-286-final.json`.
 1,636/1,699 items reviewed, including 715/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 287 — O-12 airborne demolition
+
+Reconciled three exact Army and Reinforcement occurrences across three archive
+members for Cuervo Goldstein versus Yellowjackets. Distinguished close-combat
+and specialist packages, Mimetism, BTS, demolition and deployment options.
+Cuervo's Reinforcement variant omits the standard airborne and Super-Jump skills.
+
+Report: `local/research/catalog-comparisons/systematic-287-final.json`.
+889 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,638/1,699 items reviewed, including 717/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
