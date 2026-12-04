@@ -6633,6 +6633,18 @@ Report: `local/research/catalog-comparisons/systematic-288-final.json`.
 1,642/1,699 items reviewed, including 721/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 289 — concealed assault and biometric command support
+
+Reconciled eight exact Army and Reinforcement occurrences across eight archive
+members for Trinitarians versus Raindancers and BCA Magistrates versus Ment Agents.
+Distinguished Regular and Irregular Orders, concealed infiltration versus melee
+assault, and optional versus inherent Chain of Command with specialist alternatives.
+
+Report: `local/research/catalog-comparisons/systematic-289-final.json`.
+893 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,646/1,699 items reviewed, including 725/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

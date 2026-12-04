@@ -2,6 +2,20 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-mimetism-six-light-assault",
+      "endpoints": [
+        "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df",
+        "search:f96668e9b0f7a7eb1fa7f9774901de803075df3fbdd0e866699a01af654e2f8a"
+      ]
+    },
+    {
+      "facet": "unit-biometric-command-support",
+      "endpoints": [
+        "search:fba081afb1c56538a08bcb72e7a9dbbe7dd6df29c48ed14f05cd4541c226ea18",
+        "search:febf67bb00b27c082481e712a1340e72b49df03c8c67e5aa31397e5338d8931d"
+      ]
+    },
+    {
       "facet": "unit-resilient-modified-firepower-infantry",
       "endpoints": [
         "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f",
@@ -8333,6 +8347,26 @@
     }
   },
   "itemReviews": {
+    "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ab31055e776bbf5f0ab89d1b272af86cff9cfdde47426a0e45de97e16abae36c",
+      "reason": "Reconciled Military Orders occurrence, all six Regular packages, concealed infiltration, Killer Hacker and Forward Observer options, Shock Mine and Deployable Repeater Minelayer alternatives. Accepted comparison with Raindancers."
+    },
+    "search:f96668e9b0f7a7eb1fa7f9774901de803075df3fbdd0e866699a01af654e2f8a": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "e7d21fbb5888414d9a49bc974465b2c91cd303bcf16cccec6b6de1194dbab798",
+      "reason": "Reconciled Next Wave occurrence, all five Irregular packages, Mimetism (-6), Martial Arts L3, both Dodge modifiers, FTO options and Forward Deployment (+10) Minelayer alternative. Accepted comparison with Trinitarians."
+    },
+    "search:fba081afb1c56538a08bcb72e7a9dbbe7dd6df29c48ed14f05cd4541c226ea18": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "5b967787c144766a8eed3a8bca69acd8d33391157e737d100040290e9c806b33",
+      "reason": "Reconciled PanOceania and Kestrel occurrences, six Regular packages per variant, Biometric Visor, Counterintelligence, FT Master (Jackals), optional Chain of Command and Lieutenant Strategos L1 packages. Accepted comparison with Ment Agents."
+    },
+    "search:febf67bb00b27c082481e712a1340e72b49df03c8c67e5aa31397e5338d8931d": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "95034befcd484ac1406afd09d8ac7cc52210079acfbdbf918d104b35e4f38353",
+      "reason": "Reconciled three standard and one Teams Gladius Reinforcement occurrence, all four Regular packages, inherent Chain of Command, Number 2, Biometric Visor, Riotstopper modifiers and Hacker alternative. Accepted comparison with BCA Magistrates."
+    },
     "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "f9ce29078c4156d6034a483ef5602028a5872015e20f56c7035323cd1c6e0933",
@@ -16545,6 +16579,230 @@
     }
   },
   "pairReviews": {
+    "search:f74abffccab8ffadfd755c77e027133766a9460de774c53b101350a251dc97df|search:f96668e9b0f7a7eb1fa7f9774901de803075df3fbdd0e866699a01af654e2f8a": {
+      "status": "accepted",
+      "fingerprint": "517d93324a38b20cfe6afcd7539e77239066962bcdfcfd69650694459ce0f310",
+      "reason": "Both are light infantry with BS 12, WIP 13, ARM 1, one VITA, Mimetism (-6), Stealth, Religious Troop and options for forward positioning and area denial.",
+      "description": "Trinitarian Tertiaries have Regular Orders, CC 18, PH 11, BTS 0, Camouflage, Hidden Deployment, Infiltration and Surprise Attack (-3). Their six 22–25-point packages include MULTI Sniper Rifle, Killer Hacker and Forward Observer options with D-Charges, Shock Mine or Deployable Repeater, including Minelayer alternatives. Raindancers have Irregular Orders, CC 23, PH 12, BTS 3, Martial Arts L3, Dodge (+3) and Dodge (+5). Their five 18–24-point packages include four FTO alternatives with Chain Rifle and DA CC Weapon (PS=5), plus a Light Shotgun Minelayer with Forward Deployment (+10) and E/M Mine. Trinitarians emphasize concealed infiltration and objective work; Raindancers emphasize close-range assault and melee, with a forward-deployed area-control option.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/11",
+            "/filters/skills/8",
+            "/filters/skills/9",
+            "/filters/skills/15",
+            "/filters/skills/20",
+            "/filters/skills/22",
+            "/filters/skills/30",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/51",
+            "/filters/skills/72",
+            "/filters/equip/7",
+            "/filters/equip/16",
+            "/filters/weapons/18",
+            "/filters/weapons/22",
+            "/filters/weapons/30",
+            "/filters/weapons/44",
+            "/filters/weapons/64",
+            "/filters/weapons/69",
+            "/filters/weapons/77",
+            "/filters/weapons/83",
+            "/filters/extras/0",
+            "/filters/extras/1",
+            "/filters/extras/45"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/29",
+            "/filters/skills/2",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/44",
+            "/filters/weapons/20",
+            "/filters/weapons/23",
+            "/filters/weapons/27",
+            "/filters/weapons/31",
+            "/filters/weapons/38",
+            "/filters/weapons/47",
+            "/filters/weapons/59",
+            "/filters/weapons/79",
+            "/filters/weapons/89",
+            "/filters/extras/1",
+            "/filters/extras/5",
+            "/filters/extras/6",
+            "/filters/extras/11",
+            "/filters/extras/13",
+            "/filters/extras/43"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:fba081afb1c56538a08bcb72e7a9dbbe7dd6df29c48ed14f05cd4541c226ea18|search:febf67bb00b27c082481e712a1340e72b49df03c8c67e5aa31397e5338d8931d": {
+      "status": "accepted",
+      "fingerprint": "1385ba146dcb8375ac9a57137583fb7f795451f1b8a676dad8dfeddf1121d77d",
+      "reason": "Both are Regular infantry with BS 12, PH 10, WIP 13, ARM 1, BTS 3, one VITA, Biometric Visor, Chain of Command availability and short-range disabling weapons.",
+      "description": "BCA Magistrates have CC 15, Counterintelligence, FT Master (Jackals), Immunity (Shock) and Specialist Operative. Their six 17–25-point zero-SWC packages offer Combi Rifle or MULTI Marksman Rifle with Nanopulser and Stun Pistol (+1B), including optional Chain of Command or Lieutenant with Strategos L1. Ment Agents have CC 17, inherent Chain of Command, Stealth and Number 2. Their four 14–20-point packages offer Heavy Riotstopper (+2B), FTO Heavy Riotstopper (+1B), Light Shotgun or Light Shotgun Hacker, all with PARA CC Weapon (-3); standard and Teams Gladius Reinforcement variants share these costs and capabilities. Magistrates offer broader command and objective flexibility; Ment Agents emphasize economical command succession, Fireteam continuity and close-range control.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "107-kestrel-colonial-force.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/skills/7",
+            "/filters/skills/27",
+            "/filters/skills/35",
+            "/filters/skills/39",
+            "/filters/skills/41",
+            "/filters/skills/44",
+            "/filters/skills/62",
+            "/filters/equip/4",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/47",
+            "/filters/weapons/62",
+            "/filters/weapons/67",
+            "/filters/weapons/86",
+            "/filters/extras/6",
+            "/filters/extras/34",
+            "/filters/extras/52"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "101-panoceania.json",
+          "jsonPointers": [
+            "/units/35",
+            "/filters/skills/7",
+            "/filters/skills/28",
+            "/filters/skills/36",
+            "/filters/skills/41",
+            "/filters/skills/43",
+            "/filters/skills/46",
+            "/filters/skills/65",
+            "/filters/equip/4",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/48",
+            "/filters/weapons/65",
+            "/filters/weapons/70",
+            "/filters/weapons/89",
+            "/filters/extras/7",
+            "/filters/extras/37",
+            "/filters/extras/57"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1099-teams-gladius.json",
+          "jsonPointers": [
+            "/units/5",
+            "/filters/skills/4",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/31",
+            "/filters/equip/2",
+            "/filters/equip/5",
+            "/filters/weapons/4",
+            "/filters/weapons/21",
+            "/filters/weapons/25",
+            "/filters/weapons/32",
+            "/filters/weapons/33",
+            "/filters/extras/0",
+            "/filters/extras/3",
+            "/filters/extras/5"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/skills/7",
+            "/filters/skills/35",
+            "/filters/skills/40",
+            "/filters/skills/74",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/weapons/16",
+            "/filters/weapons/52",
+            "/filters/weapons/60",
+            "/filters/weapons/73",
+            "/filters/weapons/75",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/34",
+            "/filters/skills/7",
+            "/filters/skills/35",
+            "/filters/skills/40",
+            "/filters/skills/73",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/weapons/16",
+            "/filters/weapons/50",
+            "/filters/weapons/59",
+            "/filters/weapons/71",
+            "/filters/weapons/73",
+            "/filters/extras/0",
+            "/filters/extras/8",
+            "/filters/extras/12"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/28",
+            "/filters/skills/7",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/skills/73",
+            "/filters/equip/4",
+            "/filters/equip/12",
+            "/filters/weapons/17",
+            "/filters/weapons/52",
+            "/filters/weapons/60",
+            "/filters/weapons/71",
+            "/filters/weapons/73",
+            "/filters/extras/0",
+            "/filters/extras/6",
+            "/filters/extras/10"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:f73060b4dd97ef12850303cdd5c03a729e88397b0d4e37206e968508ef53301f|search:facb591d6f34896387fa65d49a8fcd76ae7fd05b9da149f915545f252d583c19": {
       "status": "accepted",
       "fingerprint": "14ba33944ce972b22f9aa57744b3af9f63b3d6280fdbd6f3c848f499359c6cac",
