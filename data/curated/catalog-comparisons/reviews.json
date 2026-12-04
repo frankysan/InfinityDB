@@ -2,6 +2,83 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "scenario-supremacy-superiority-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:superiority",
+        "scenario:its-16@0.2:supremacy"
+      ]
+    },
+    {
+      "facet": "scenario-supremacy-superiority-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supremacy",
+        "scenario:its-17@0.2:superiority"
+      ]
+    },
+    {
+      "facet": "scenario-supremacy-superiority-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supremacy",
+        "scenario:its-18@2026.09.11:superiority"
+      ]
+    },
+    {
+      "facet": "scenario-supremacy-domination-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:supremacy",
+        "scenario:n5-core@5.3:domination"
+      ]
+    },
+    {
+      "facet": "scenario-the-armory-panic-room-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:panic-room",
+        "scenario:its-16@0.2:the-armory"
+      ]
+    },
+    {
+      "facet": "scenario-the-armory-firefight-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:firefight",
+        "scenario:its-16@0.2:the-armory"
+      ]
+    },
+    {
+      "facet": "scenario-the-armory-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:the-armory",
+        "scenario:its-17@0.2:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-the-armory-corporate-appropriation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:the-armory",
+        "scenario:its-18@2026.09.11:corporate-appropriation"
+      ]
+    },
+    {
+      "facet": "scenario-unmasking-decapitation-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:decapitation",
+        "scenario:its-16@0.2:unmasking"
+      ]
+    },
+    {
+      "facet": "scenario-unmasking-mindwipe-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:mindwipe",
+        "scenario:its-16@0.2:unmasking"
+      ]
+    },
+    {
+      "facet": "scenario-unmasking-uplink-center-functional",
+      "endpoints": [
+        "scenario:its-16@0.2:unmasking",
+        "scenario:its-16@0.2:uplink-center"
+      ]
+    },
+    {
       "facet": "scenario-mindwipe-double-bind-functional",
       "endpoints": [
         "scenario:its-16@0.2:mindwipe",
@@ -8949,15 +9026,30 @@
     }
   },
   "itemReviews": {
+    "scenario:its-16@0.2:supremacy": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "9e354367b028e71d617c83f6a58b3956fde579709313c99f5a39050e4a40c462",
+      "reason": "Reviewed bilingual round-end Quadrant scoring, positive ties, independent Console credit, fixed Hacker Bonus and Spanish Move-only discrepancy, QAZ Creatures, INTELCOM Provisions and diagram geometry. Accepted comparisons with all three Superiority versions and Core Domination."
+    },
+    "scenario:its-16@0.2:the-armory": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "8c5e3f5dc7a9fb932efa06313061508f8e3b90d33616e862087e53243aa1f00c",
+      "reason": "Reviewed bilingual central-room domination, closed Narrow Gates and Specialist opening, Panoply acquisition and reward chart, deployment restrictions, EVO Hacker Bonus, INTELCOM Support and Control timing and wording differences, and maps. Accepted Panic Room, Firefight and both Corporate Appropriation comparisons."
+    },
+    "scenario:its-16@0.2:unmasking": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "3d29422342d750d0e24a22d233c24bac2bddbaca545a2aff2aab1b49aa6ab459",
+      "reason": "Reviewed bilingual private target designation, decoy revelation, hostile HVT profile transition, reversible Console activation and repeat restriction, scoring, fixed Hacker Bonus, no Classified Deck and map geometry. Accepted Decapitation, Mindwipe and Uplink Center comparisons."
+    },
     "scenario:its-16@0.2:mindwipe": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3391e7c1fc3be30554f02daf60a7e72996e7605b7f8d2f0d59a653bdb06f73b9",
-      "reason": "Reviewed bilingual Server destruction and preservation, Console activation and Rogue AI determination, Data Pack and Data Erasure, Hacker Bonus, and source diagram geometry. Accepted comparisons with Double Bind and both Critical Intervention versions."
+      "fingerprint": "57460ea33debf53a4079c31eceff0064340dc8d1ea613b62bb33fd9e33dea343",
+      "reason": "Reviewed bilingual Server destruction and preservation, Console activation and Rogue AI determination, Data Pack and Data Erasure, Hacker Bonus, and source diagram geometry. Accepted comparisons with Double Bind and both Critical Intervention versions. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:panic-room": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "68ee0f96cfc9da11e03fccaa4589378b18159ecb10ad4159ca5d3014209d55e9",
-      "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons."
+      "fingerprint": "f8d651ea1c1b32eb019353dc944d8d22e992aa17f99121a57a18b3a411130456",
+      "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-16@0.2:supplies": {
       "status": "reviewed-with-comparisons",
@@ -8966,8 +9058,8 @@
     },
     "scenario:its-16@0.2:firefight": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "270cbf12d488dda3eaaf97ca0daebf1cf614f1965f799fa3c664ecc4f40f0f06",
-      "reason": "Reviewed bilingual elimination and Panoply scoring, former-Lieutenant Killing, Designated Landing Area, QAZ, reward chart, and deployment diagram evidence including edge-touching 150-point Panoplies. Accepted comparisons with Core Firefight, all three Cutthroat versions, and both Corporate Appropriation versions."
+      "fingerprint": "54e6a2031ef76b77c252c0ccd7a073827e12aa410c85a81cffde3abefb885c45",
+      "reason": "Reviewed bilingual elimination and Panoply scoring, former-Lieutenant Killing, Designated Landing Area, QAZ, reward chart, and deployment diagram evidence including edge-touching 150-point Panoplies. Accepted comparisons with Core Firefight, all three Cutthroat versions, and both Corporate Appropriation versions. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-16@0.2:frontline": {
       "status": "reviewed-with-comparisons",
@@ -8986,8 +9078,8 @@
     },
     "scenario:its-16@0.2:decapitation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5ca5f92e34dbc01e27f24fd46d9bdd7628e08ffe527009b0052c286bbe1e6f6d",
-      "reason": "Reviewed bilingual Army Points and Lieutenant elimination scoring, Reinforced Tactical Link timing ambiguity, hostile Designated Targets, QAZ, Hazmat Ops, deployment diagrams and English ending omission. Accepted functional comparisons with all three Cutthroat versions."
+      "fingerprint": "7999ab072bc336a5f8e31e94b031c71e641e2c52ab99eaa1e2452a65a20e49a0",
+      "reason": "Reviewed bilingual Army Points and Lieutenant elimination scoring, Reinforced Tactical Link timing ambiguity, hostile Designated Targets, QAZ, Hazmat Ops, deployment diagrams and English ending omission. Accepted functional comparisons with all three Cutthroat versions. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:highly-classified": {
       "status": "reviewed-with-comparisons",
@@ -9026,13 +9118,13 @@
     },
     "scenario:its-16@0.2:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c9b5f58f1ce58b3755428aff2c801839e8f70a9f064c3d7a469113c1f109458e",
-      "reason": "Reviewed bilingual Quadrant and Console scoring, independent hacking credit, fixed Hacker Bonus, Dominant Key Ops, Baggage, Shasvastii wording, endings and all three source map sizes. Accepted ITS 17, ITS 18 and Core Domination comparisons."
+      "fingerprint": "31eafad0864e3d7ecc3c530860a817eeba268a06281b1e9828c02856e55db0ce",
+      "reason": "Reviewed bilingual Quadrant and Console scoring, independent hacking credit, fixed Hacker Bonus, Dominant Key Ops, Baggage, Shasvastii wording, endings and all three source map sizes. Accepted ITS 17, ITS 18 and Core Domination comparisons. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-16@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8d57d6c0d86558e1044655f6edca52833f1c2ef5b674dc09a04ffc6001a52cc3",
-      "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Acquisition functional comparison."
+      "fingerprint": "297a6adaebe99ddbcfc37e05a87b06d5e97d6552f342611a801226891f658b16",
+      "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Acquisition functional comparison. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:annihilation": {
       "status": "reviewed-with-comparisons",
@@ -9071,8 +9163,8 @@
     },
     "scenario:n5-core@5.3:domination": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "89e74bb6aa6f5ae9cd7ef8ebf45b295e6c81e795db65980b5f91132ad6157787",
-      "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison. Accepted ITS 16 comparison."
+      "fingerprint": "3a05945754cecd31d5aa2dc081700cc6e1b9cb82ae108b6d2f3ef6e91a4ec89a",
+      "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:n5-core@5.3:firefight": {
       "status": "reviewed-with-comparisons",
@@ -9096,13 +9188,13 @@
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "31965c457edd5c80d649524acf12b4c0c9b2a958416e1c9841ffde5926f4dfa7",
-      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison."
+      "fingerprint": "ce065d1ad0dda37d0caf5f7e419ee53b9a36fbe1aef50fbc50c67ba7592d5e97",
+      "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a5aa3925858ed6c27145a5e619cf6d309ebe4acbfa8ddf4b4ffbef28464f2ae9",
-      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison."
+      "fingerprint": "98c19878f3b51f1f089464043fb391ea4320ecc2adcaa131ce829a76db839a26",
+      "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
@@ -9216,13 +9308,13 @@
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6d1e5f14518f7e060a57bd918e40df59516aa100c8ec64de08e87968a445ce8c",
-      "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
+      "fingerprint": "7fccc7373113df10401c8a5d42ca7ca7a12fd0c24c7fa8f4c6b8b014369c3887",
+      "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-18@2026.09.11:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c3510a71ae23b2849b89e6e2839fd8999ddafbbbcafbda61a2458420ee907f96",
-      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison. Accepted ITS 16 comparison."
+      "fingerprint": "56e3893a1847bd5913a428c130a002b8e8ae2d8bb83013360e77ff8da63bcea4",
+      "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-17@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
@@ -17546,6 +17638,485 @@
     }
   },
   "pairReviews": {
+    "scenario:its-16@0.2:superiority|scenario:its-16@0.2:supremacy": {
+      "status": "accepted",
+      "fingerprint": "64d4b475513820fbf83528ea112049dedc6c1487eb1651b174e770daa48ec21c",
+      "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
+      "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. Superiority instead caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops. Both have a fixed Hacker WIP+3 and two-roll bonus. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacy"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacía"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            67,
+            68
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            66,
+            67
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supremacy|scenario:its-17@0.2:superiority": {
+      "status": "accepted",
+      "fingerprint": "e3be5b119b6eb310904de354db61789d542abb2bacc22e24c7ec07b22aa211ea",
+      "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
+      "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. Superiority instead caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops. Supremacy has a fixed Hacker WIP+3 and two-roll bonus instead of Operational Learning. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacy"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacía"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supremacy|scenario:its-18@2026.09.11:superiority": {
+      "status": "accepted",
+      "fingerprint": "e637551a1f737928a2da66342246a52135d8b31a6f11a8d03f74aa237809df99",
+      "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
+      "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. ITS 18 Superiority instead permits four Console OP and has no Classified or Key Ops award. Supremacy has a fixed Hacker WIP+3 and two-roll bonus instead of Operational Learning. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacy"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacía"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            135,
+            136,
+            137,
+            138
+          ],
+          "section": "Superiority"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            140,
+            141,
+            142,
+            143
+          ],
+          "section": "Superioridad"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:supremacy|scenario:n5-core@5.3:domination": {
+      "status": "accepted",
+      "fingerprint": "945932934dda1d01b0ef9cfff58da47ca2265f27b99be7dc2591815db507b975",
+      "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
+      "description": "Both award 2 OP per round for greater Quadrant domination and 1 OP for a positive tie, with four Consoles at Quadrant centers and Hacker WIP+3. Supremacy credits both players independently for a hacked Console, caps Console scoring at 3 OP, permits two WIP rolls per Hacker attempt and adds one Classified Objective, INTELCOM Provisions, QAZ Creatures and Baggage (+20 VP). Core Domination credits only the last player to hack each Console and allows four Console OP. Supremacy Spanish adds a conflicting Move-only restriction to the Hacker Bonus. Supremacy ends on Retreat! rather than Core's minimum surviving VP threshold.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacy"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            53,
+            54
+          ],
+          "section": "Supremacía"
+        },
+        {
+          "sourceId": "n5-core-v5.3-pdf",
+          "filePages": [
+            151,
+            152
+          ],
+          "section": "Domination"
+        },
+        {
+          "sourceId": "n5-core-v5.3-es-pdf",
+          "filePages": [
+            155,
+            156
+          ],
+          "section": "Dominación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:panic-room|scenario:its-16@0.2:the-armory": {
+      "status": "accepted",
+      "fingerprint": "513fc0f1e32484f952a4120527c60a17677e325a7d6519d0ba9bbdd85378cf8c",
+      "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
+      "description": "Both use a central 8-inch-equivalent room, infinite-height walls, four gates, Victory Point domination, the half-base test, Baggage (+20 VP), and an EVO Hacker Bonus. The Armory has initially closed Narrow Gates opened together by a successful Specialist WIP Roll, two internal Panoplies, a central deployment-skill Exclusion Zone and 8/12-inch rear zones. It scores 2 OP for domination each round, 1 for final domination, 2 for more Panoply acquisitions and one Classified OP. Panic Room instead has open Wide Gates, no deployment inside the room, shallower rear zones, Essential Personnel, expanding plague and comparative survival scoring. The Armory adds INTELCOM Support and Control and ends on Retreat!, whereas Panic Room uses No Quarter.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57
+          ],
+          "section": "The Armory"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44
+          ],
+          "section": "La Armería"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Panic Room"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            47,
+            48,
+            49
+          ],
+          "section": "Sala del Pánico"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:firefight|scenario:its-16@0.2:the-armory": {
+      "status": "accepted",
+      "fingerprint": "d65bd1be3b609b027bff2539ae235201d1c8d75da33dbcc91b8c6801a7eba864",
+      "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
+      "description": "Both use the same bilingual Panoply reward chart, WIP acquisition in Silhouette contact, Booty bypass, duplicate rerolls, one success per Trooper per Panoply and Unloaded cancellation. The Armory places two Panoplies inside a central room behind initially closed Narrow Gates and awards 2 OP for more acquisitions, plus round-end and final room domination and one Classified Objective. Firefight uses three centerline Panoplies, awards 1 OP for more acquisitions and emphasizes comparative elimination, three Classified Objectives, Designated Landing Area and QAZ. The Armory adds EVO Hacker Bonus and INTELCOM Support and Control, with Retreat! rather than Firefight's No Quarter.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57
+          ],
+          "section": "The Armory"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44
+          ],
+          "section": "La Armería"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            32,
+            33
+          ],
+          "section": "Firefight"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            55,
+            56
+          ],
+          "section": "Tiroteo"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:the-armory|scenario:its-17@0.2:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "ac8286fd9253cbb3cffcb564937b5b87dc67f7857185a801d4c41117bfcffe09",
+      "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
+      "description": "Both use two Panoplies with contact-based WIP acquisition, Booty bypass, duplicate rerolls and Unloaded cancellation. The Armory places them in opposite corners of a central room behind initially closed Narrow Gates, rewards more acquisitions with 2 OP and scores room domination each round and at game end. Corporate Appropriation instead awards 1 OP for more acquisitions and scores Prototype capture, return, destruction or preservation. The Armory has one Classified Objective and optional INTELCOM Support and Control, an EVO Hacker Bonus and a distinct reward chart without the direct D-Charges acquisition option. Both have an Exclusion Zone and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57
+          ],
+          "section": "The Armory"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44
+          ],
+          "section": "La Armería"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-en-pdf",
+          "filePages": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-17-v0.2-es-pdf",
+          "filePages": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:the-armory|scenario:its-18@2026.09.11:corporate-appropriation": {
+      "status": "accepted",
+      "fingerprint": "594fcc1edfb3cedd03668d3698c2c8970dbf7ada3b0c497fde0e13243f581d97",
+      "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
+      "description": "Both use two Panoplies with contact-based WIP acquisition, Booty bypass, duplicate rerolls and Unloaded cancellation. The Armory places them in opposite corners of a central room behind initially closed Narrow Gates, rewards more acquisitions with 2 OP and scores room domination each round and at game end. Corporate Appropriation instead awards 1 OP for more acquisitions and scores Prototype capture, return, destruction or preservation. The Armory has one Classified Objective and optional INTELCOM Support and Control, an EVO Hacker Bonus and a distinct reward chart without the direct D-Charges acquisition option. Both have an Exclusion Zone and three-round/Retreat! endings.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            55,
+            56,
+            57
+          ],
+          "section": "The Armory"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            42,
+            43,
+            44
+          ],
+          "section": "La Armería"
+        },
+        {
+          "sourceId": "its-season-18-en-pdf",
+          "filePages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "section": "Corporate Appropriation"
+        },
+        {
+          "sourceId": "its-season-18-es-pdf",
+          "filePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "section": "Apropiación Corporativa"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:decapitation|scenario:its-16@0.2:unmasking": {
+      "status": "accepted",
+      "fingerprint": "39243c2f7e80731b29eb6896dbef1e647aa71dd8b5013b96660ddaaba5d418bd",
+      "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
+      "description": "Both use hostile Designated Targets, Killing and no Classified Deck. Unmasking starts with three Neutral HVTs per player, one privately designated and two decoys. Specialist Console activation reveals a chosen HVT, changing its Profile and hostility at Order end; unrevealed HVTs cannot be killed. It scores revealed target and decoy kills, comparative decoy kills, comparative Console activation and survival of one's own Designated Target. Decapitation instead starts with two hostile Designated Targets per player and scores their elimination alongside comparative Army Points and Lieutenant kills. Unmasking uses a central Exclusion Zone, fixed Hacker Bonus and Retreat! ending; Decapitation adds QAZ, Hazmat Ops, Reinforced Tactical Link and No Quarter.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            58,
+            59,
+            60
+          ],
+          "section": "Unmasking"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            38,
+            39
+          ],
+          "section": "Desenmascaramiento"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            28,
+            29
+          ],
+          "section": "Decapitation"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            36,
+            37
+          ],
+          "section": "Decapitación"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:mindwipe|scenario:its-16@0.2:unmasking": {
+      "status": "accepted",
+      "fingerprint": "28d12c35809dc6f6a34f1dc45d1cefc4cd988f1bd2ae89527d04023f1d1175b5",
+      "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
+      "description": "Both use Specialist Console activation to identify a previously unknown enemy objective and provide a fixed Hacker WIP+3 and two-roll bonus. Unmasking uses three reversible Consoles and three HVTs per player, with a privately chosen Designated Target and two decoys revealed individually by selection. Mindwipe uses two irreversible Consoles and six destructible Servers, determining the Rogue AI Server by a die roll and unlocking Server attacks from round two. Unmasking scores revealed hostile HVT kills, target survival and comparative Console activation; Mindwipe scores Server destruction and preservation, Console activation and one Classified Objective. Unmasking has no Classified Deck or Data Erasure program. Both end after three rounds or on Retreat!.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            58,
+            59,
+            60
+          ],
+          "section": "Unmasking"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            38,
+            39
+          ],
+          "section": "Desenmascaramiento"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            44,
+            45,
+            46
+          ],
+          "section": "Mindwipe"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            26,
+            27,
+            28
+          ],
+          "section": "Borrado de Memoria"
+        }
+      ]
+    },
+    "scenario:its-16@0.2:unmasking|scenario:its-16@0.2:uplink-center": {
+      "status": "accepted",
+      "fingerprint": "23dae248f669151c58ea991c03474facdaeeef63beb9836affe56ab34433dc20",
+      "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
+      "description": "Both use reversible Specialist WIP Console or Antenna activation in Silhouette contact, a fixed Hacker WIP+3 and two-roll bonus, no Classified Deck and three-round/Retreat! endings. Unmasking uses three centerline Consoles; activation reveals a selected enemy HVT and transfers Console credit from the opponent. Its English text prohibits repeated activation by the same player to reveal another HVT, whereas Spanish states a general repeat restriction before allowing opponent reactivation. It scores comparative Console activation and revealed hostile HVT elimination and preservation. Uplink Center uses two Antennas, separate physical control, central Tech-Coffin control and Active Lieutenant scoring, with Engineers also receiving the fixed bonus and no HVTs.",
+      "evidence": [
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            58,
+            59,
+            60
+          ],
+          "section": "Unmasking"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            38,
+            39
+          ],
+          "section": "Desenmascaramiento"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-en-pdf",
+          "filePages": [
+            69,
+            70
+          ],
+          "section": "Uplink Center"
+        },
+        {
+          "sourceId": "its-season-16-v0.2-es-pdf",
+          "filePages": [
+            68,
+            69
+          ],
+          "section": "Uplink Center"
+        }
+      ]
+    },
     "scenario:its-16@0.2:mindwipe|scenario:its-18@2026.09.11:double-bind": {
       "status": "accepted",
       "fingerprint": "d8b50c4569a3be5ecce36aaf2f4906151cd4cab4cd5c5e78a980ff4db9aea071",

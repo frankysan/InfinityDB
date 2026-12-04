@@ -7104,6 +7104,32 @@ Coverage: 1,719/1,728 reviewed (60/64 Scenarios), 979 accepted and twelve
 rejected pairs, 329 current applicability decisions, no stale or missing
 candidates.
 
+### Incremental ITS 16 final mission comparisons
+
+Reviewed Supremacy, The Armory and Unmasking using bilingual ITS 16
+mission text and six original diagram pages (EN 54, 57 and 60; ES 54, 44
+and 39), retaining established later-season and Core evidence.
+
+- Supremacy: all three Superiority versions and Core Domination share
+  Quadrant and Console scoring. Preserve positive ties, independent
+  hacking credit, the Spanish Move-only Hacker Bonus discrepancy,
+  QAZ Creatures and INTELCOM Provisions.
+- The Armory: Panic Room shares central-room domination; Firefight and
+  both Corporate Appropriation versions share Panoply mechanics. Retain
+  closed Narrow Gates, the separate opening action, and bilingual
+  INTELCOM timing and wording differences.
+- Unmasking: Decapitation, Mindwipe and Uplink Center share hostile-target
+  or activation mechanics, but private HVT designation, decoy revelation
+  and reversible Console control remain distinct.
+
+Eleven new pairs accepted and eleven previously reviewed endpoints refreshed.
+All 23 ITS 16 missions have now received item reviews.
+Final report:
+`local/research/catalog-comparisons/incremental-its16-final-missions-final.json`.
+Coverage: 1,722/1,728 reviewed (63/64 Scenarios), 990 accepted and twelve
+rejected pairs, 329 current applicability decisions, no stale or missing
+candidates. Survival Horror and five catalog items remain.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
