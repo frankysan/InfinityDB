@@ -6334,6 +6334,19 @@ Report: `local/research/catalog-comparisons/systematic-265-final.json`.
 1,568/1,699 items reviewed, including 647/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 266 — assault, command and naval infantry
+
+Reconciled 13 exact Army and Reinforcement occurrences for Gunnar Lundmark
+versus Hellblazers, Harbingers versus Raveneye Officers, and Sekban versus
+Echo-Bravo. Preserved distinct additional Order types, specialist roles,
+Torchlight-only command options, AVA and Reinforcement package differences.
+Used exact Army-local filter identities for weapons, skills and modifiers.
+
+Report: `local/research/catalog-comparisons/systematic-266-final.json`.
+842 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,574/1,699 items reviewed, including 653/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting

@@ -2,6 +2,27 @@
   "formatVersion": 1,
   "candidates": [
     {
+      "facet": "unit-close-assault-specialists",
+      "endpoints": [
+        "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120",
+        "search:a68311370c09c568ec9a61192cd109873d9eac8937d28b576bcc636821124c20"
+      ]
+    },
+    {
+      "facet": "unit-line-infantry-support-command",
+      "endpoints": [
+        "search:9d92da04c2469e6b6eb4bbf6c34e981380fc278084519729e250d3b9c757a339",
+        "search:adc4e0eb6ef688563b76465c3dc276e98afa475f51c6d416abc054ca158e1e15"
+      ]
+    },
+    {
+      "facet": "unit-naval-specialist-infantry",
+      "endpoints": [
+        "search:aa80395fd9a5d1cdf2f16590be5d744a57d3f8a27a0de73114cc6df50e7dc056",
+        "search:ad747f8fe5456301f45973371f2a333cb0314d295d7cffa29c7a8eb551dea7c5"
+      ]
+    },
+    {
       "facet": "unit-character-support-specialists",
       "endpoints": [
         "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765",
@@ -7969,6 +7990,36 @@
     }
   },
   "itemReviews": {
+    "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "b9a56a42f8f77704103ad122d484e5dac48a7a48502189ba7a56176693a2a7a5",
+      "reason": "Reconciled Winter Force occurrence, both packages, tactical order, specialist and close-assault capabilities, deployment and weapon modifiers. Accepted comparison with Hellblazers."
+    },
+    "search:a68311370c09c568ec9a61192cd109873d9eac8937d28b576bcc636821124c20": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "f0674a7ce86701a77f752beb32a2c9381258b4f34d2e67a571d17d85d9995b30",
+      "reason": "Reconciled two Army occurrences and three packages, AVA differences, Limited Cover, Jump and Impetuous Orders. Accepted comparison with Gunnar Lundmark."
+    },
+    "search:9d92da04c2469e6b6eb4bbf6c34e981380fc278084519729e250d3b9c757a339": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "ae1a56f7153545472469ceb0b985c05743713dccfc63f29d1f925e175288901d",
+      "reason": "Reconciled Next Wave occurrence and eleven packages, specialist, hacking, command and deployable options, and source-local weapon identities. Accepted comparison with Raveneye Officers."
+    },
+    "search:adc4e0eb6ef688563b76465c3dc276e98afa475f51c6d416abc054ca158e1e15": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "32fbed3634669b31c905bbfd2cf632a5b99b18da2da9b1a9cedcd43b7c4d6f7b",
+      "reason": "Reconciled five Army occurrences, four source variants, AVA and differing command packages, including Torchlight-specific Holomask options. Accepted comparison with Harbingers."
+    },
+    "search:aa80395fd9a5d1cdf2f16590be5d744a57d3f8a27a0de73114cc6df50e7dc056": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "716b959dbaf5a57f13ce339d0fbaa24753391404aa1afaf0c0f853b399c9a4c3",
+      "reason": "Reconciled three Army and Reinforcement occurrences, AVA, NCO, medical and specialist options, and reduced Reinforcement packages. Accepted comparison with Echo-Bravo."
+    },
+    "search:ad747f8fe5456301f45973371f2a333cb0314d295d7cffa29c7a8eb551dea7c5": {
+      "status": "reviewed-with-comparisons",
+      "fingerprint": "eda6ca5661047cd89665e185943bf5374686a5ca74e2d9a41ebce469071434cc",
+      "reason": "Reconciled Varuna occurrence and four packages, airborne deployment, Decoy, aquatic terrain, specialist roles and weapon identities. Accepted comparison with Sekban."
+    },
     "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765": {
       "status": "reviewed-with-comparisons",
       "fingerprint": "2d78857946d4213ef98869251fd08f0f0b6fd41e140c2fc7a30bec34b58746e1",
@@ -15811,6 +15862,388 @@
     }
   },
   "pairReviews": {
+    "search:9c5a5fe3862a6b8cc9f195b7f2dbebb0648276475a1fe6d794faa8d6a95e8120|search:a68311370c09c568ec9a61192cd109873d9eac8937d28b576bcc636821124c20": {
+      "status": "accepted",
+      "fingerprint": "dc3f9b269a91500d49ab8a9fe78e0c02e817b8b5cd4118d252a67d318e1c237c",
+      "reason": "Both are Regular close-assault infantry with Martial Arts L2, Courage, Stealth, PH 13, WIP 13, ARM 3 and an additional Order type.",
+      "description": "Gunnar Lundmark has CC 23, BS 13, one VITA, BTS 3, Mimetism (-3), Immunity (Shock), Berserk (+3), Frenzy, Specialist Operative, Tactical Awareness, Climbing Plus and Terrain (Mountain). His 30-point MULTI Rifle (PS=6) or 28-point Boarding Shotgun (+1SD) options include Chain-colt, Pistol, Trench-Hammer and AP CC Weapon (PS=5); the shotgun option adds Surprise Attack (-3), Forward Deployment (+20) and Decoy (2). Hellblazers have CC 22, BS 12, two VITA, BTS 6, MOV 15-5 cm, Dodge (+5), Limited Cover, Impetuous and Jump (7.5). Their 18–19-point zero-SWC options combine Light Shotgun/Flammenspeer, SMG/Blitzen or Boarding Shotgun/Akrylat-Kanone with Pistol and EXP CC Weapon (PS=6). Gunnar offers specialist and tactical-order flexibility; Hellblazers offer cheaper, tougher close-assault bodies with Impetuous Orders, AVA 2 in O-12 and 3 in Torchlight.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "106-svalarheima-s-winter-force.json",
+          "jsonPointers": [
+            "/units/39",
+            "/filters/skills/1",
+            "/filters/skills/5",
+            "/filters/skills/8",
+            "/filters/skills/14",
+            "/filters/skills/20",
+            "/filters/skills/28",
+            "/filters/skills/30",
+            "/filters/skills/36",
+            "/filters/skills/37",
+            "/filters/skills/38",
+            "/filters/skills/39",
+            "/filters/skills/40",
+            "/filters/skills/44",
+            "/filters/skills/45",
+            "/filters/skills/53",
+            "/filters/weapons/4",
+            "/filters/weapons/16",
+            "/filters/weapons/22",
+            "/filters/weapons/63",
+            "/filters/weapons/69",
+            "/filters/weapons/89",
+            "/filters/extras/0",
+            "/filters/extras/7",
+            "/filters/extras/8",
+            "/filters/extras/9",
+            "/filters/extras/11",
+            "/filters/extras/17",
+            "/filters/extras/33",
+            "/filters/extras/41",
+            "/filters/extras/42",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/skills/1",
+            "/filters/skills/14",
+            "/filters/skills/31",
+            "/filters/skills/40",
+            "/filters/skills/59",
+            "/filters/skills/65",
+            "/filters/skills/69",
+            "/filters/weapons/1",
+            "/filters/weapons/17",
+            "/filters/weapons/19",
+            "/filters/weapons/43",
+            "/filters/weapons/45",
+            "/filters/weapons/60",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/14",
+            "/filters/extras/21",
+            "/filters/extras/42"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/12",
+            "/filters/skills/1",
+            "/filters/skills/14",
+            "/filters/skills/30",
+            "/filters/skills/39",
+            "/filters/skills/58",
+            "/filters/skills/64",
+            "/filters/skills/68",
+            "/filters/weapons/1",
+            "/filters/weapons/18",
+            "/filters/weapons/20",
+            "/filters/weapons/44",
+            "/filters/weapons/45",
+            "/filters/weapons/60",
+            "/filters/weapons/73",
+            "/filters/weapons/88",
+            "/filters/extras/13",
+            "/filters/extras/18",
+            "/filters/extras/39"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:9d92da04c2469e6b6eb4bbf6c34e981380fc278084519729e250d3b9c757a339|search:adc4e0eb6ef688563b76465c3dc276e98afa475f51c6d416abc054ca158e1e15": {
+      "status": "accepted",
+      "fingerprint": "2e654b0546e1ed71d3e8e361e181eadc67b6492029f75e34c395d7fea5bfdd22",
+      "reason": "Both have the same basic attributes, Regular Orders, inexpensive Forward Observer, Minelayer and Lieutenant options, but different specialist and command packages.",
+      "description": "Harbingers have Courage, Dodge (+3) and Combat Instinct, AVA 5 in Next Wave. Their 13–20-point profiles include Combi Rifle/Zapper, HMG, Missile Launcher, AP Marksman Rifle with BS Attack (-3), Specialist Operative with Commlink (+1), Hacker/Minelayer, Killer Hacker with Deployable Repeater, Forward Observer and Paramedic. Raveneye Officers have Immunity (Shock), Minelayer, Forward Observer and Deactivator as standard; their 12-point zero-SWC SMG/E/Marat/Flash Pulse packages carry E/M Mine or Cybermine. O-12 and Starmada include a 12-point Lieutenant; Torchlight instead offers an 18-point Chain of Command or 17-point Lieutenant (+1 Order), both with Holomask. Military Orders and Kosmoflot omit the command options. Harbingers offer a broader line infantry and specialist roster; Raveneye concentrates deployable control and objective support in a cheap officer, with command alternatives varying by Army.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "605-next-wave.json",
+          "jsonPointers": [
+            "/units/25",
+            "/filters/equip/7",
+            "/filters/equip/12",
+            "/filters/equip/16",
+            "/filters/equip/17",
+            "/filters/skills/14",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/24",
+            "/filters/skills/31",
+            "/filters/skills/35",
+            "/filters/skills/42",
+            "/filters/skills/44",
+            "/filters/skills/63",
+            "/filters/skills/65",
+            "/filters/skills/79",
+            "/filters/weapons/7",
+            "/filters/weapons/11",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/26",
+            "/filters/weapons/38",
+            "/filters/weapons/45",
+            "/filters/weapons/49",
+            "/filters/weapons/61",
+            "/filters/weapons/83",
+            "/filters/weapons/101",
+            "/filters/weapons/102",
+            "/filters/weapons/103",
+            "/filters/extras/0",
+            "/filters/extras/4",
+            "/filters/extras/6",
+            "/filters/extras/11"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1001-o-12.json",
+          "jsonPointers": [
+            "/units/48",
+            "/filters/equip/5",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/weapons/23",
+            "/filters/weapons/30",
+            "/filters/weapons/39",
+            "/filters/weapons/40",
+            "/filters/weapons/46",
+            "/filters/weapons/75",
+            "/filters/weapons/91",
+            "/filters/extras/47"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1002-starmada.json",
+          "jsonPointers": [
+            "/units/9",
+            "/filters/equip/5",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/34",
+            "/filters/skills/39",
+            "/filters/weapons/23",
+            "/filters/weapons/30",
+            "/filters/weapons/39",
+            "/filters/weapons/40",
+            "/filters/weapons/44",
+            "/filters/weapons/73",
+            "/filters/weapons/87",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "1003-torchlight-brigade.json",
+          "jsonPointers": [
+            "/units/14",
+            "/filters/equip/5",
+            "/filters/equip/14",
+            "/filters/skills/7",
+            "/filters/skills/19",
+            "/filters/skills/21",
+            "/filters/skills/33",
+            "/filters/skills/38",
+            "/filters/weapons/24",
+            "/filters/weapons/31",
+            "/filters/weapons/40",
+            "/filters/weapons/41",
+            "/filters/weapons/46",
+            "/filters/weapons/73",
+            "/filters/weapons/88",
+            "/filters/extras/4",
+            "/filters/extras/44"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "103-military-orders.json",
+          "jsonPointers": [
+            "/units/3",
+            "/filters/equip/5",
+            "/filters/skills/20",
+            "/filters/skills/22",
+            "/filters/skills/40",
+            "/filters/weapons/22",
+            "/filters/weapons/29",
+            "/filters/weapons/38",
+            "/filters/weapons/39",
+            "/filters/weapons/44",
+            "/filters/weapons/69",
+            "/filters/weapons/83",
+            "/filters/extras/50"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "306-kosmoflot.json",
+          "jsonPointers": [
+            "/units/32",
+            "/filters/equip/5",
+            "/filters/skills/20",
+            "/filters/skills/22",
+            "/filters/skills/39",
+            "/filters/weapons/24",
+            "/filters/weapons/31",
+            "/filters/weapons/39",
+            "/filters/weapons/40",
+            "/filters/weapons/45",
+            "/filters/weapons/70",
+            "/filters/weapons/85",
+            "/filters/extras/48"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
+    "search:aa80395fd9a5d1cdf2f16590be5d744a57d3f8a27a0de73114cc6df50e7dc056|search:ad747f8fe5456301f45973371f2a333cb0314d295d7cffa29c7a8eb551dea7c5": {
+      "status": "accepted",
+      "fingerprint": "d71413921d9aa7209bc6990799bbe52fe654c6a80c7f7470e14e4eb92a804b43",
+      "reason": "Both are Regular BS 13, PH 11, BTS 3, one-VITA infantry with MOV 10-10 cm, terrain-specific skills, Boarding Shotgun and Red Fury options, but different deployment and specialist roles.",
+      "description": "Sekban have ARM 3, WIP 14, NCO, 360º Visor and Terrain (Zero-G). Their 19–28-point standard profiles include Boarding Shotgun, Red Fury, Heavy Rocket Launcher, Spitfire, AP Rifle/Light Shotgun Specialist Operative or Lieutenant and Doctor (+3), all with Chain-colt (+1B). AVA is 2 in Haqqislam and 5 in Qapu Khalqi; the AVA 4 Melek Reaction Group Reinforcement entry omits Spitfire and Lieutenant. Echo-Bravo have ARM 1, WIP 12, Parachutist, Decoy (1), Surprise Attack (-3) and Terrain (Aquatic). Their 25–27-point profiles offer Boarding Shotgun (+1B)/Light Rocket Launcher, Red Fury, Paramedic with Combi Rifle/Light Shotgun/WildParrot or Hacker with Combi Rifle/Panzerfaust. Sekban emphasize durable NCO and medical support; Echo-Bravo emphasize airborne deployment and reactive specialist alternatives.",
+      "evidence": [
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "401-haqqislam.json",
+          "jsonPointers": [
+            "/units/20",
+            "/filters/equip/0",
+            "/filters/equip/16",
+            "/filters/skills/18",
+            "/filters/skills/21",
+            "/filters/skills/36",
+            "/filters/skills/43",
+            "/filters/skills/47",
+            "/filters/weapons/8",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/50",
+            "/filters/weapons/57",
+            "/filters/weapons/72",
+            "/filters/weapons/76",
+            "/filters/weapons/85",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/66"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "403-qapu-khalqi.json",
+          "jsonPointers": [
+            "/units/15",
+            "/filters/equip/0",
+            "/filters/equip/16",
+            "/filters/skills/17",
+            "/filters/skills/20",
+            "/filters/skills/33",
+            "/filters/skills/40",
+            "/filters/skills/44",
+            "/filters/weapons/8",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/22",
+            "/filters/weapons/49",
+            "/filters/weapons/55",
+            "/filters/weapons/68",
+            "/filters/weapons/72",
+            "/filters/weapons/81",
+            "/filters/extras/6",
+            "/filters/extras/12",
+            "/filters/extras/61"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "499-melek-reaction-group.json",
+          "jsonPointers": [
+            "/units/7",
+            "/filters/equip/0",
+            "/filters/equip/7",
+            "/filters/skills/4",
+            "/filters/skills/5",
+            "/filters/skills/16",
+            "/filters/skills/18",
+            "/filters/weapons/2",
+            "/filters/weapons/7",
+            "/filters/weapons/9",
+            "/filters/weapons/11",
+            "/filters/weapons/24",
+            "/filters/weapons/27",
+            "/filters/weapons/31",
+            "/filters/weapons/33",
+            "/filters/extras/2",
+            "/filters/extras/4",
+            "/filters/extras/14"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        },
+        {
+          "sourceId": "army-20261125-162328",
+          "archiveSha256": "8e2c53fc3425ab80627ba99c88629bc33df6403971465ba1fcccef7882da0715",
+          "member": "105-varuna-immediate-reaction-division.json",
+          "jsonPointers": [
+            "/units/8",
+            "/filters/equip/12",
+            "/filters/equip/17",
+            "/filters/skills/10",
+            "/filters/skills/20",
+            "/filters/skills/24",
+            "/filters/skills/41",
+            "/filters/skills/46",
+            "/filters/skills/70",
+            "/filters/weapons/16",
+            "/filters/weapons/20",
+            "/filters/weapons/24",
+            "/filters/weapons/53",
+            "/filters/weapons/54",
+            "/filters/weapons/64",
+            "/filters/weapons/67",
+            "/filters/weapons/71",
+            "/filters/weapons/94",
+            "/filters/extras/0",
+            "/filters/extras/5",
+            "/filters/extras/13",
+            "/filters/extras/19"
+          ],
+          "section": "Unit profiles, loadouts and source-local identities and modifiers"
+        }
+      ]
+    },
     "search:987c4283bc65cafd0cc7810a9d14605ed11c71bec847848d087ce9d372b3d765|search:a33278ed09f0f57c15b184a98442eb2897685d60dbb256c266cf1eda2c504d7d": {
       "status": "accepted",
       "fingerprint": "e512efbb79c030b0fe53c0a429c27e369efd3fd485cb92e026a0ecd735ade6cc",
