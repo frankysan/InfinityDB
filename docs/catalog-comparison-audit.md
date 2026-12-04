@@ -6682,6 +6682,19 @@ Report: `local/research/catalog-comparisons/systematic-292-final.json`.
 1,652/1,699 items reviewed, including 731/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 293 — mercenary mimetic specialists
+
+Reconciled 92 exact occurrences across 46 archive members for Emily Handelman
+versus Laxmee. Distinguished Forward Observer, Dogged, Number 2, ranged fire
+support and the White Company Chain of Command option from Hacking Device Plus
+with Fairy Dust, Minelayer, Pitcher and Cybermine. All referenced source-local
+identities and modifiers resolved.
+
+Report: `local/research/catalog-comparisons/systematic-293-final.json`.
+897 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,654/1,699 items reviewed, including 733/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
