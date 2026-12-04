@@ -6423,6 +6423,21 @@ Report: `local/research/catalog-comparisons/systematic-272-final.json`.
 1,597/1,699 items reviewed, including 676/738 Units.
 No pending pair decisions, stale, missing or orphan decisions.
 
+### Systematic checkpoint 273 — dedicated close-combat specialists
+
+Reconciled 49 exact Army and Reinforcement occurrences across 48 members for
+Shona Carano versus Igao. Preserved standard, mercenary and Reinforcement
+identities, distinct deployment, resilience, movement and CC modifiers.
+Shona's weapon ID 227 is absent from 16 local weapon filters; its identity
+is corroborated by the same profile reference and explicit definitions in
+other cited members. Preserved the duplicated raw Reinforcement Igao
+DA CC Weapon entry without inferring an additional capability.
+
+Report: `local/research/catalog-comparisons/systematic-273-final.json`.
+856 accepted and twelve rejected pairs; 329 applicable catalog endpoints.
+1,599/1,699 items reviewed, including 678/738 Units.
+No pending pair decisions, stale, missing or orphan decisions.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
