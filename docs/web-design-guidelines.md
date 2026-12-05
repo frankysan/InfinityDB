@@ -874,6 +874,15 @@ Cells should not individually solve insufficient horizontal space through arbitr
 
 Long unbreakable source strings may use defensive overflow handling, but `overflow-wrap: anywhere` should not be a general solution for ordinary names or labels.
 
+Use `table-row--stacked` for explicitly selected statistics rows that become
+a labelled grid at 600px and below. Supply each data cell's original column
+heading as `data-label`; the shared component owns label typography and grid
+geometry. Use `data-table--stacked` when the entire table adopts this
+responsive policy. Keep native table markup, captions and column headings.
+Native tables, including Weapon family statistics and range bands, do not
+opt in: their viewport owns any necessary horizontal overflow. Unit loadout
+and composite option rows retain their distinct column and grouping behavior.
+
 ### Group rows span the active table
 
 Group rows should visually and semantically span the active set of columns. Their behavior must remain correct when optional or developer columns are shown or hidden.

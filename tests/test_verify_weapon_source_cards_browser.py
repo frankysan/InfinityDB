@@ -890,6 +890,19 @@ def test_component_gallery_respects_developer_mode(
         fact_group = gallery.locator(".skill-card .detail-fact-group").first
         assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
         assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
+        native = gallery.locator("#gallery-native-statistics")
+        stacked = gallery.locator("#gallery-stacked-statistics")
+        assert native.locator("tbody tr").evaluate(
+            "node => getComputedStyle(node).display"
+        ) == "table-row"
+        assert stacked.locator("tbody tr").evaluate(
+            "node => getComputedStyle(node).display"
+        ) == ("grid" if width <= 600 else "table-row")
+        assert stacked.locator("thead").is_visible() == (width > 600)
+        assert stacked.locator("td").first.evaluate(
+            "node => getComputedStyle(node, '::before').content"
+        ) == ('"Ammunition"' if width <= 600 else "none")
+        assert native.evaluate("node => node.parentElement.scrollWidth >= node.offsetWidth")
         checkbox = gallery.locator('.checkbox-control input[type="checkbox"]')
         assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
         checkbox.check()
@@ -908,6 +921,34 @@ def test_component_gallery_respects_developer_mode(
         )
         assert not gallery.is_visible()
         assert notice.is_visible()
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (601, 600, 320))
+def test_responsive_statistics_use_explicit_layout_policy(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        cases = (
+            ("/weapons/plasma-carbine", ".weapon-card .weapon-statline tbody tr", False),
+            ("/weapons/plasma-carbine", ".weapon-card .weapon-ranges tbody tr", False),
+            ("/weapons/armed-turret", ".special-weapon-statline tbody tr", True),
+            ("/units/401?army_id=503", ".army-profile[open] .loadout-table .profile-summary", True),
+        )
+        for path, selector, stacks in cases:
+            page.goto(origin + path, wait_until="domcontentloaded")
+            row = page.locator(selector).first
+            row.wait_for(state="visible")
+            expected = "grid" if stacks and width <= 600 else "table-row"
+            assert row.evaluate("node => getComputedStyle(node).display") == expected
+            cell = row.locator("td[data-label]").first
+            label = cell.get_attribute("data-label")
+            assert cell.evaluate("node => getComputedStyle(node, '::before').content") == (
+                json.dumps(label) if expected == "grid" else "none"
+            )
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
     finally:
         page.close()
 

@@ -5153,27 +5153,21 @@ html[data-distance-unit="in"] .unit-extended-statline {
     height: 17px;
   }
 
-  .unit-detail .profile-summary {
+  /* Opt-in responsive row; domain layouts may adjust its columns and insets. */
+  .table-row--stacked {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 0 12px;
   }
 
-  .unit-detail .profile-summary>* {
+  .table-row--stacked > * {
     min-width: 0;
     padding: 8px 4px;
     font-size: var(--font-size-xs);
     overflow-wrap: break-word;
   }
 
-  .unit-detail .profile-summary> :first-child {
-    grid-column: 1 / -1;
-    padding-top: 15px;
-    color: var(--color-text-heading);
-    font-size: var(--font-size-sm);
-  }
-
-  .unit-detail .profile-summary>td::before {
+  .table-row--stacked > td::before {
     content: attr(data-label);
     display: block;
     margin-bottom: 3px;
@@ -5183,6 +5177,30 @@ html[data-distance-unit="in"] .unit-extended-statline {
     letter-spacing: .6px;
     line-height: 1.2;
     text-transform: uppercase;
+  }
+
+  .data-table--stacked,
+  .data-table--stacked > tbody {
+    display: block;
+  }
+
+  .data-table--stacked > thead {
+    display: none;
+  }
+
+  .data-table--stacked .table-row--stacked {
+    padding-block: 8px;
+  }
+
+  .data-table--stacked .table-row--stacked > td {
+    padding-inline: 6px;
+  }
+
+  .unit-detail .profile-summary> :first-child {
+    grid-column: 1 / -1;
+    padding-top: 15px;
+    color: var(--color-text-heading);
+    font-size: var(--font-size-sm);
   }
 
   .unit-detail .general-profile .profile-title {
@@ -5317,111 +5335,28 @@ html[data-distance-unit="in"] .unit-extended-statline {
     padding: 7px 4px;
   }
 
-  .weapon-profile table {
-    display: block;
-  }
-
   .weapon-variants,
   .weapon-variant,
   .weapon-profile {
     width: 100%;
   }
 
-  .weapon-profile thead,
-  .weapon-profile tbody,
-  .weapon-profile tr {
-    display: block;
-  }
-
-  .weapon-profile thead {
-    display: none;
-  }
-
-  .weapon-profile tbody tr {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    padding: 8px 12px;
-  }
-
-  .weapon-profile tbody td {
-    min-width: 0;
-    padding: 8px 6px;
-    border-bottom: 1px solid var(--color-border-subtle);
-    font-size: var(--font-size-xs);
-    overflow-wrap: break-word;
-  }
-
-  .weapon-profile tbody td::before {
-    content: attr(data-label);
-    display: block;
-    margin-bottom: 3px;
-    color: var(--color-text-table-heading);
-    font-size: var(--font-size-xs);
-    font-weight: 550;
-    letter-spacing: .6px;
-    line-height: 1.2;
-    text-transform: uppercase;
-  }
-
-  .weapon-profile .weapon-ranges tbody tr {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .weapon-profile .weapon-ranges {
-    display: table;
     width: 100%;
     table-layout: auto;
   }
 
-  .weapon-profile .weapon-ranges thead {
-    display: table-header-group;
-  }
-
-  .weapon-profile .weapon-ranges tbody {
-    display: table-row-group;
-  }
-
-  .weapon-profile .weapon-ranges tr {
-    display: table-row;
-  }
-
   .weapon-profile .weapon-ranges th,
   .weapon-profile .weapon-ranges td {
-    display: table-cell;
     width: auto;
     padding: 9px 2px;
     font-size: var(--font-size-xs);
     text-align: center;
   }
 
-  .weapon-profile .weapon-ranges td::before {
-    display: none;
-  }
-
-  .weapon-card .weapon-statline {
-    display: table;
-  }
-
-  .weapon-card .weapon-statline thead {
-    display: table-header-group;
-  }
-
-  .weapon-card .weapon-statline tbody {
-    display: table-row-group;
-  }
-
-  .weapon-card .weapon-statline tr {
-    display: table-row;
-  }
-
   .weapon-card .weapon-statline :is(th, td) {
-    display: table-cell;
     padding: 8px 3px;
     font-size: var(--font-size-xs);
-  }
-
-  .weapon-card .weapon-statline td::before {
-    display: none;
   }
 
   .pagination {

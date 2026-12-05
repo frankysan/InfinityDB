@@ -79,6 +79,9 @@ Use these links to jump directly to a workstream:
   geometry.
   - [ ] Review repeated responsive table-label styles and table geometry,
     preserving actual table semantics and distinct breakpoint needs.
+    Shared mobile statistics rows and labels are consolidated; native Weapon
+    tables no longer require display-mode resets. Review remaining viewport
+    ownership and geometry, including Fireteam and comparison tables.
   - [ ] Review route-specific surface, heading, control, metadata and source
     styles; migrate repeated roles into shared components and remove obsolete
     overrides. Extend the gallery with real reusable renderers as they become

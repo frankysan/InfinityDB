@@ -685,11 +685,6 @@ html:not([data-developer-mode="true"])
   min-width: 0;
 }
 
-.orders-aros-group .table-viewport,
-.orders-aros-group .data-table--listing {
-  width: 100%;
-}
-
 .orders-aros-intro {
   margin: 0;
   padding: var(--space-2) 26px 0;

@@ -69,14 +69,32 @@
         <div class="state-panel"><h3>Empty state</h3><p>No matching entries.</p></div>
       </section>
       <section class="detail-group rules-reference" aria-labelledby="gallery-table-heading">
-        <h2 id="gallery-table-heading" class="detail-heading">Listing table</h2>
+        <h2 id="gallery-table-heading" class="detail-heading">Tables and responsive layout</h2>
+        <h3 class="detail-fact-heading">Full-width listing</h3>
         <div class="surface surface--clipped"><div class="table-viewport">
           <table class="data-table--listing"><caption class="sr-only">Sample catalog entries</caption>
             <thead><tr><th scope="col" class="table-column--primary">Name</th><th scope="col" class="table-column--descriptor">Type</th><th scope="col" class="table-column--metric">Uses</th></tr></thead>
-            <tbody><tr><th scope="row"><a href="/skills/dodge">Dodge</a></th><td>Skill</td><td>12</td></tr><tr><th scope="row"><a href="/weapons/plasma-carbine">Plasma Carbine</a></th><td>Weapon</td><td>8</td></tr></tbody>
+            <tbody><tr><th scope="row"><a href="/skills/dodge">Dodge</a></th><td class="table-column--descriptor">Skill</td><td class="table-column--metric">12</td></tr><tr><th scope="row"><a href="/weapons/plasma-carbine">Plasma Carbine</a></th><td class="table-column--descriptor">Weapon</td><td class="table-column--metric">8</td></tr></tbody>
           </table>
         </div></div>
-        <p class="detail-copy">Illustrative values only.</p>
+        <h3 class="detail-fact-heading">Compact native statistics</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table id="gallery-native-statistics" class="data-table--compact data-table--profile">
+            <caption class="sr-only">Sample native statistics</caption>
+            <thead><tr><th scope="col" class="table-column--metric">MOV</th><th scope="col" class="table-column--metric">CC</th><th scope="col" class="table-column--metric">BS</th><th scope="col" class="table-column--metric">PH</th><th scope="col" class="table-column--metric">WIP</th><th scope="col" class="table-column--metric">ARM</th><th scope="col" class="table-column--metric">BTS</th></tr></thead>
+            <tbody><tr><td class="table-column--metric">10-10 cm</td><td class="table-column--metric">15</td><td class="table-column--metric">12</td><td class="table-column--metric">11</td><td class="table-column--metric">13</td><td class="table-column--metric">2</td><td class="table-column--metric">0</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">Native columns remain intact; the table viewport scrolls when necessary.</p>
+        <h3 class="detail-fact-heading">Responsive statistics</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table id="gallery-stacked-statistics" class="data-table--compact data-table--profile data-table--stacked">
+            <caption class="sr-only">Sample responsive statistics</caption>
+            <thead><tr><th scope="col" class="table-column--descriptor">Ammunition</th><th scope="col" class="table-column--metric">B</th><th scope="col" class="table-column--metric">PS</th><th scope="col" class="table-column--metric">Saving</th></tr></thead>
+            <tbody><tr class="table-row--stacked"><td data-label="Ammunition" class="table-column--descriptor">Normal</td><td data-label="B" class="table-column--metric">3</td><td data-label="PS" class="table-column--metric">7</td><td data-label="Saving" class="table-column--metric">ARM</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">The responsive row stacks into labelled cells at 600px and below. Illustrative values only.</p>
       </section>
       <section class="detail-group rules-reference" aria-labelledby="gallery-definition-heading">
         <h2 id="gallery-definition-heading" class="detail-heading">Definition card</h2>

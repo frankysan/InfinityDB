@@ -1129,7 +1129,7 @@ function profileTableRows(profiles, generalByIdentity, anchorScope) {
     const generalProfile = generalByIdentity.get(profile.profile_identity);
     const generalStatsForProfile = generalProfile?.stats || null;
     const profileRow = [{ content: profileNameWithDivisionBadge(profile), header: true, colSpan: 2 }];
-    profileRow.className = "profile-summary";
+    profileRow.className = "profile-summary table-row--stacked";
     const rows = [profileRow, [
       { content: profileHelpLabel("Attributes", "attributes"), header: true, className: "data-label profile-attributes-label" },
       {
@@ -1201,7 +1201,7 @@ function loadoutTable(loadouts, anchorScope, anchoredPayloads) {
         loadout.name, loadout.symbol_descriptors || [],
       ));
       const loadoutRow = [{ content: loadoutName }, loadout.points, loadout.swc];
-      loadoutRow.className = index ? "profile-summary loadout-start" : "profile-summary";
+      loadoutRow.className = index ? "profile-summary table-row--stacked loadout-start" : "profile-summary table-row--stacked";
       const rows = [loadoutRow];
       for (const [label, property, fallbackLabel] of [
         ["Skills", "skills", "Skill"],
@@ -1298,7 +1298,7 @@ function compositeOptionTable(options, anchorScope) {
         option.points,
         option.swc,
       ]];
-      rows[0].className = index ? "profile-summary loadout-start" : "profile-summary";
+      rows[0].className = index ? "profile-summary table-row--stacked loadout-start" : "profile-summary table-row--stacked";
       if (option.minis != null) {
         rows.push([
           { value: "Miniatures", header: true, className: "data-label profile-item-label" },

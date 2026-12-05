@@ -17,6 +17,19 @@ entries.
 4. Mention new unresolved items during handoff. Never reuse an assigned ID:
    increment the next-ID marker when creating a new entry.
 
-**Next ID:** `AI-0027`
+**Next ID:** `AI-0028`
 
 ## Open improvements
+
+### AI-0027 — Exclude tooltip copy from Unit presentation verification
+
+- **Disposition:** proposed.
+- **Evidence:** the focused 320px Indigo Spec-Ops parity test
+  (`test_army_update_native_profiles_costs_and_ava_in_browser[army02-04-dark-320]`)
+  failed to match its PanOceania Army section. The unchanged
+  `availabilityBadges()` renderer appends tooltip content inside the summary,
+  while `DOM_SNAPSHOT` uses raw `textContent` for the expected Army name and
+  labels. Hidden tooltip copy is included in that value regardless of CSS.
+- **Next action:** verify the failure against the base checkout and make the
+  browser parity helpers compare the semantic visible names and labels without
+  tooltip copy. Keep independent tooltip accessibility checks.

@@ -3462,13 +3462,13 @@ def test_generated_tables_own_accessible_semantics_and_normal_wrapping(app: Call
     assert_css_rule(styles, ".army-tag", {"white-space": "nowrap"})
     assert_css_rule(
         styles,
-        ".unit-detail .profile-summary>*",
+        ".table-row--stacked > *",
         {"overflow-wrap": "break-word"},
     )
     assert_css_rule(
         styles,
-        ".weapon-profile tbody td",
-        {"overflow-wrap": "break-word"},
+        ".table-row--stacked > td::before",
+        {"content": "attr(data-label)"},
     )
 
 
@@ -5358,7 +5358,7 @@ def test_unit_details_frontend_renders_order_symbols_as_content(app: Callable) -
     assert b"function characteristicSymbolTypes(profiles)" not in body
     assert b"descriptor.symbol_path" in body
     assert b"descriptor.label" in body
-    assert b'"profile-summary loadout-start"' in body
+    assert b'"profile-summary table-row--stacked loadout-start"' in body
 
 
 def test_rules_badges_and_desktop_sidebar_use_consistent_presentation(app: Callable) -> None:

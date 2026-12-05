@@ -23,13 +23,14 @@ def main() -> int:
             "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
-            "component-gallery",
+            "component-gallery", "component-gallery-tables",
         ),
     )
     parser.add_argument(
         "--palette", action="append", choices=[item["value"] for item in palette_options()],
     )
     parser.add_argument("--tag-previews", action="store_true")
+    parser.add_argument("--width", action="append", type=int, choices=(320, 390, 600, 601, 1440))
     args = parser.parse_args()
     output = args.output.resolve()
     if not output.is_relative_to(ROOT / "local/validation"):
@@ -68,11 +69,14 @@ def main() -> int:
                          "ap-exp-cc-weapon")
         ]
         cases.append(("/component-gallery", "#gallery-tags", "component-gallery"))
+        cases.append((
+            "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
+        ))
         cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
         try:
-            for width in (1440, 390):
+            for width in (args.width or (1440, 390)):
                 page = browser.new_page(viewport={"width": width, "height": 900})
                 route_browser_page(page, app, ORIGIN)
                 errors: list[str] = []
@@ -83,7 +87,7 @@ def main() -> int:
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
-                    if name == "component-gallery":
+                    if name.startswith("component-gallery"):
                         page.locator("#developer-mode-toggle").evaluate(
                             """node => {
                               node.checked = true;

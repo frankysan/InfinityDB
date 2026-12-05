@@ -316,13 +316,14 @@ function specialWeaponProfile(profile) {
 
   const statTable = document.createElement("table");
   statTable.className =
-    "data-table--compact data-table--profile weapon-statline special-weapon-statline";
+    "data-table--compact data-table--profile weapon-statline special-weapon-statline data-table--stacked";
   const caption = document.createElement("caption");
   caption.className = "sr-only";
   caption.textContent = "Armed Turret profile attributes";
   const header = document.createElement("thead");
   const headerRow = document.createElement("tr");
   const valueRow = document.createElement("tr");
+  valueRow.className = "table-row--stacked";
   for (const [statLabel, value] of profile.stats) {
     const heading = document.createElement("th");
     heading.scope = "col";
@@ -581,6 +582,10 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       statTable.innerHTML = "<thead><tr><th class=\"table-column--descriptor\" scope=\"col\">Ammunition</th><th class=\"table-column--metric\" scope=\"col\">B</th><th class=\"table-column--metric\" scope=\"col\">PS</th><th class=\"table-column--metric\" scope=\"col\">Saving</th></tr></thead>";
       statTable.prepend(statCaption);
       const statRow = document.createElement("tr");
+      if (!presentation) {
+        statTable.classList.add("data-table--stacked");
+        statRow.classList.add("table-row--stacked");
+      }
       const ruleReferences = Array.isArray(profile.rule_references)
         ? profile.rule_references : [];
       const ammunitionRule = ruleReferences.find((reference) => (
