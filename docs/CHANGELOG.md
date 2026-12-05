@@ -51,6 +51,8 @@ are not retroactively relabeled.
 
 ### Added
 
+- **Web frontend:** Added a developer-mode Component gallery using existing
+  shared styles and rule renderers for visual review across theme palettes.
 - **Data processing + Web backend + Web frontend:** Projected current accepted
   catalog comparisons into the Rules database, requiring explicit applicability
   and unambiguous endpoints for semantic comparisons. The catalog detail APIs
@@ -70,6 +72,8 @@ are not retroactively relabeled.
 
 ### Changed
 
+- **Web frontend:** Consolidated shared reference reading widths, detail-stack
+  spacing, compact focus styling, fact/relation grouping and checkbox geometry.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

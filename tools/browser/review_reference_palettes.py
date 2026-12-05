@@ -23,6 +23,7 @@ def main() -> int:
             "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
+            "component-gallery",
         ),
     )
     parser.add_argument(
@@ -66,6 +67,7 @@ def main() -> int:
                          "k1-combi-rifle", "viral-tactical-bow", "plasma-carbine", "feuerbach",
                          "ap-exp-cc-weapon")
         ]
+        cases.append(("/component-gallery", "#gallery-tags", "component-gallery"))
         cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
@@ -81,6 +83,13 @@ def main() -> int:
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
+                    if name == "component-gallery":
+                        page.locator("#developer-mode-toggle").evaluate(
+                            """node => {
+                              node.checked = true;
+                              node.dispatchEvent(new Event('change'));
+                            }"""
+                        )
                     target = page.locator(selector).first
                     target.wait_for(state="visible", timeout=30000)
                     for palette in palettes:

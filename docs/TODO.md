@@ -69,6 +69,24 @@ Use these links to jump directly to a workstream:
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
 
+### Shared browser layout
+
+- [ ] **Web frontend:** Audit and consolidate CSS across domains using the
+  developer-only Component gallery and representative real-page captures.
+  Initial inventory: roughly 5,560 lines in `components.css` and 1,550 in
+  `page-overrides.css`. Consolidated shared reading widths, detail-stack
+  spacing, compact keyboard focus, fact/relation grouping and native checkbox
+  geometry.
+  - [ ] Review repeated responsive table-label styles and table geometry,
+    preserving actual table semantics and distinct breakpoint needs.
+  - [ ] Review route-specific surface, heading, control, metadata and source
+    styles; migrate repeated roles into shared components and remove obsolete
+    overrides. Extend the gallery with real reusable renderers as they become
+    available.
+  - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
+    comparison pages) across mobile/desktop and theme palettes. Do not remove
+    a selector solely because its declaration matches an unrelated component.
+
 ### Catalog comparisons
 
 - [ ] **Web frontend:** Establish a consistent detail-page presentation before

@@ -868,6 +868,50 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     )
 
 
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_component_gallery_respects_developer_mode(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(f"{origin}/component-gallery", wait_until="domcontentloaded")
+        gallery = page.locator("#component-gallery")
+        notice = page.locator("#gallery-disabled")
+        link = page.locator('nav a[href="/component-gallery"]')
+        assert not gallery.is_visible()
+        assert notice.is_visible()
+        assert not link.is_visible()
+        page.locator("#developer-mode-toggle").evaluate(
+            """node => { node.checked = true; node.dispatchEvent(new Event('change')); }"""
+        )
+        gallery.wait_for(state="visible")
+        assert not notice.is_visible()
+        assert gallery.locator(".skill-card.reference-card").count() == 1
+        fact_group = gallery.locator(".skill-card .detail-fact-group").first
+        assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
+        assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
+        checkbox = gallery.locator('.checkbox-control input[type="checkbox"]')
+        assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
+        checkbox.check()
+        assert checkbox.is_checked()
+        badge = gallery.locator(".rule-tag--weapon-property").first
+        badge.hover()
+        tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.inner_text().startswith("Weapon Property:")
+        page.mouse.move(0, 0)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        page.reload(wait_until="domcontentloaded")
+        gallery.wait_for(state="visible")
+        page.locator("#developer-mode-toggle").evaluate(
+            """node => { node.checked = false; node.dispatchEvent(new Event('change')); }"""
+        )
+        assert not gallery.is_visible()
+        assert notice.is_visible()
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", (1440, 900, 390, 320))
 def test_reference_description_spacing_matches_index(
     origin: str, chrome: Any, width: int,

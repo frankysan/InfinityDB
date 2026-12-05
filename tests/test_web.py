@@ -2537,7 +2537,7 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
         assert b'<select id="' + exact_filter + b'" disabled>' in body
     assert body.count(b'<option value="">Any</option>') >= 3
     assert b'id="extended-results" type="checkbox"' in body
-    assert b'</details><label class="extended-results-control">' in body
+    assert b'</details><label class="checkbox-control extended-results-control">' in body
     assert b"Include optional units in this view" not in body
     assert b'id="optional-unit-context" class="optional-unit-view-value"' in body
     assert b"View matches optional-unit Settings in the Settings menu." in body
@@ -2673,7 +2673,7 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
     )
     assert_css_rule(
         styles,
-        ".extended-results-control input, .feedback-page-control input",
+        'input[type="checkbox"]:not(.setting-switch)',
         {"width": "16px", "height": "16px", "min-height": "0"},
     )
 
@@ -3921,6 +3921,7 @@ def test_representative_pages_share_theme_runtime_contract(app: Callable) -> Non
         "/glossary",
         "/changes",
         "/snapshot-compare",
+        "/component-gallery",
         "/about",
     )
 
@@ -3965,6 +3966,7 @@ def test_browser_pages_require_external_same_origin_scripts(app: Callable) -> No
         "/fireteams",
         "/glossary",
         "/snapshot-compare",
+        "/component-gallery",
         "/about",
     )
     expected_csp = (
@@ -4737,7 +4739,7 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
     assert_css_rule(
         styles,
         ".unit-filtered-notice",
-        {"width": "min(760px, 100%)", "padding": "18px 20px"},
+        {"width": "min(var(--reference-reading-width), 100%)", "padding": "18px 20px"},
     )
 
 
@@ -5085,7 +5087,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert_css_rule(
         styles,
         ".usage-section-group",
-        {"width": "min(760px, 100%)"},
+        {"width": "min(var(--reference-reading-width), 100%)"},
     )
     assert b".usage-section-group table.data-table--compact" not in styles
 
@@ -5250,7 +5252,9 @@ def test_unit_frontend_presents_army_relationships_and_declared_membership_filte
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".army-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".army-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
 
 
 def test_unit_details_frontend_presents_source_attributed_notes(app: Callable) -> None:
@@ -5288,7 +5292,9 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".selection-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".selection-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
     assert_css_rule(
         styles,
         ".selection-source-parameters",
@@ -5314,7 +5320,9 @@ def test_unit_details_frontend_presents_peripheral_relationships(app: Callable) 
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".peripheral-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".peripheral-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
     assert_css_rule(styles, ".connected-unit-surface", {"padding": "14px 16px"})
 
 

@@ -39,6 +39,21 @@ cards retain their local section rhythm unless they are inside the reference
 page stack. Do not introduce a domain-specific title spacing or card shell
 when these shared components express the same role.
 
+### Component gallery and CSS consolidation
+
+Use the developer-mode **Component gallery** (`/component-gallery`) to compare
+shared typography, surfaces, cards, tags, controls, tables and rule definitions
+under the normal theme and palette settings. Keep examples clearly identified
+as illustrative, and use existing components and renderers rather than gallery
+copies of their CSS. Link to real pages for domain-specific layouts that need
+their complete rendering context. Developer mode is a presentation preference,
+not authentication; gallery examples must contain no private information.
+
+Shared reading widths and detail-stack spacing are defined by
+`--reference-reading-width`, `--detail-section-gap` and `--detail-end-space`.
+Avoid redefining these per route. Preserve distinct geometry only when the
+information requires it, for example native wide statistics tables and maps.
+
 ### Global search suggestions
 
 The navigation search offers a bounded list of live suggestions from the same

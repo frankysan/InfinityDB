@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="InfinityDB developer component gallery.">
+  <title>Component gallery · InfinityDB</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/component-gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to component gallery</a>
+  <!-- navigation -->
+  <main id="main" class="main" tabindex="-1">
+    <!-- page-header -->
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Developer tools</p>
+        <h1 id="page-title">Component gallery<span>.</span></h1>
+        <p class="intro-copy">Live examples of shared InfinityDB components. Change the theme or faction palette in Settings and resize the browser to compare their behavior.</p>
+      </div>
+    </section>
+    <p id="gallery-disabled" class="detail-copy">Enable Developer mode in Settings to view the component gallery.</p>
+    <div id="component-gallery" class="reference-detail-content developer-only" hidden>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-type-heading">
+        <h2 id="gallery-type-heading" class="detail-heading">Typography and section hierarchy</h2>
+        <div class="surface">
+          <div class="surface-body">
+            <h2 class="detail-heading">Section heading</h2>
+            <h3 class="detail-fact-heading">Fact heading</h3>
+            <div class="reference-description">
+              <p class="detail-copy" data-provenance="maintained-rule">Example of primary reference prose with an <a href="/skills/dodge">inline link</a>.</p>
+              <p class="detail-copy">Secondary description and context.</p>
+            </div>
+            <p class="detail-source">Source citation and metadata</p>
+            <span class="section-index">Technical identifier</span>
+            <code>--reference-reading-width</code>
+          </div>
+        </div>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-surface-heading">
+        <h2 id="gallery-surface-heading" class="detail-heading">Surfaces and cards</h2>
+        <div class="rule-comparison-grid">
+          <article class="surface"><header class="surface-titlebar surface-titlebar--subtle">Default surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--subtle"><header class="surface-titlebar surface-titlebar--subtle">Subtle surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle">Raised surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Shared definition outline and shadow</div></article>
+        </div>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-tag-heading">
+        <h2 id="gallery-tag-heading" class="detail-heading">Tags and reference previews</h2>
+        <p class="detail-copy">Hover or focus each tag to see its typed preview.</p>
+        <div class="surface"><div class="surface-body">
+          <h3 class="detail-fact-heading">Skill types</h3><div id="gallery-skill-types" class="detail-badges"></div>
+          <h3 class="detail-fact-heading">Semantic tags</h3><div id="gallery-tags" class="detail-badges"></div>
+        </div></div>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-controls-heading">
+        <h2 id="gallery-controls-heading" class="detail-heading">Controls and states</h2>
+        <div class="surface"><div class="surface-body">
+          <div class="field search-field"><label for="gallery-search">Search field</label><input id="gallery-search" type="search" placeholder="Search examples"></div>
+          <div class="field"><label for="gallery-select">Select field</label><select id="gallery-select"><option>First option</option><option>Second option</option></select></div>
+          <label class="checkbox-control"><input type="checkbox"> Checkbox</label>
+          <div class="detail-badges"><button type="button" class="button button-primary">Primary action</button><button type="button" class="button button-quiet">Quiet action</button><button type="button" class="button button-primary" disabled>Disabled</button></div>
+          <details><summary>Disclosure</summary><p class="detail-copy">Expanded content.</p></details>
+        </div></div>
+        <div class="state-panel"><h3>Empty state</h3><p>No matching entries.</p></div>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-table-heading">
+        <h2 id="gallery-table-heading" class="detail-heading">Listing table</h2>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table class="data-table--listing"><caption class="sr-only">Sample catalog entries</caption>
+            <thead><tr><th scope="col" class="table-column--primary">Name</th><th scope="col" class="table-column--descriptor">Type</th><th scope="col" class="table-column--metric">Uses</th></tr></thead>
+            <tbody><tr><th scope="row"><a href="/skills/dodge">Dodge</a></th><td>Skill</td><td>12</td></tr><tr><th scope="row"><a href="/weapons/plasma-carbine">Plasma Carbine</a></th><td>Weapon</td><td>8</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">Illustrative values only.</p>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-definition-heading">
+        <h2 id="gallery-definition-heading" class="detail-heading">Definition card</h2>
+        <p class="detail-copy">Synthetic content rendered by the production Skill renderer.</p>
+        <div id="gallery-definition"></div>
+      </section>
+      <section class="detail-group rules-reference" aria-labelledby="gallery-live-heading">
+        <h2 id="gallery-live-heading" class="detail-heading">Live reference pages</h2>
+        <p class="detail-copy">Use actual domain content for layout cases that require complete page renderers.</p>
+        <ul class="detail-list">
+          <li><a href="/skills/dodge">Skill definition — Dodge</a></li>
+          <li><a href="/skills/civevac">Contextual Skill — CivEvac</a></li>
+          <li><a href="/weapons/plasma-carbine">Multi-mode Weapon — Plasma Carbine</a></li>
+          <li><a href="/weapons/monofilament-mine">Object Weapon — Monofilament Mine</a></li>
+          <li><a href="/equipment/medikit">Typed Equipment — MediKit</a></li>
+          <li><a href="/weapons">Catalog listing</a> · <a href="/units">Unit explorer</a> · <a href="/armies">Armies</a> · <a href="/scenarios">Scenarios</a></li>
+        </ul>
+      </section>
+    </div>
+    <!-- page-footer -->
+  </main>
+</body>
+</html>

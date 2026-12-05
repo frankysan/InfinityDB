@@ -330,7 +330,7 @@ html:not([data-developer-mode="true"])
 }
 
 .army-relationships {
-  width: min(760px, 100%);
+  width: min(var(--reference-reading-width), 100%);
 }
 
 .army-relationship-intro,
@@ -696,7 +696,7 @@ html:not([data-developer-mode="true"])
 }
 
 .faq-rulings {
-  width: min(760px, 100%);
+  width: min(var(--reference-reading-width), 100%);
   margin-block: var(--space-3);
   gap: var(--space-2);
 }
@@ -874,7 +874,7 @@ html:not([data-developer-mode="true"])
   align-items: end;
   justify-content: space-between;
   gap: 24px;
-  width: min(760px, 100%);
+  width: min(var(--reference-reading-width), 100%);
   margin-bottom: 20px;
   padding: 18px 20px;
 }
