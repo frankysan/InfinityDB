@@ -248,16 +248,6 @@ html:not([data-developer-mode="true"])
   }
 }
 
-@media (max-width: 600px) {
-  .profile-help-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .profile-help-summary-hint {
-    display: none;
-  }
-}
-
 .changes-intro {
   max-width: 820px;
 }
@@ -856,12 +846,6 @@ svg.scenario-map .label {
   .comparison-table {
     min-width: 520px;
   }
-}
-
-/* Keep linked rule cards visible below the sticky navigation bar. */
-.rules-reference :is(.detail-section, .skill-reference-entry)[id],
-.scenario-rules .skill-reference-entry[id] {
-  scroll-margin-top: 6rem;
 }
 
 .snapshot-comparison .section-stack {

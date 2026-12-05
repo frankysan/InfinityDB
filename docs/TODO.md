@@ -69,50 +69,6 @@ Use these links to jump directly to a workstream:
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
 
-### Shared browser layout
-
-- [ ] **Web frontend:** Audit and consolidate CSS across domains using the
-  developer-only Component gallery and representative real-page captures.
-  Initial inventory: roughly 5,560 lines in `components.css` and 1,550 in
-  `page-overrides.css`. Consolidated shared reading widths, detail-stack
-  spacing, compact keyboard focus, fact/relation grouping and native checkbox
-  geometry.
-  - [ ] Review repeated responsive table-label styles and table geometry,
-    preserving actual table semantics and distinct breakpoint needs.
-    Shared mobile statistics rows and labels are consolidated; native Weapon
-    tables no longer require display-mode resets. Fireteam, Unit comparison and
-    Weapon family tables now share fixed-column layout, with semantic column
-    roles and intentional overflow. Catalog Unit usage shares one renderer.
-    Review remaining specialized table geometry during domain layout review.
-  - [ ] Review route-specific surface, heading, control, metadata and source
-    styles; migrate repeated roles into shared components and remove obsolete
-    overrides. Extend the gallery with real reusable renderers as they become
-    available.
-    Reading-width regions, section-level fact headings, paired comparison
-    sections, grouped source spacing and lazy catalog usage disclosures now
-    have shared components. Army and Scenario catalogs share peer card layout,
-    catalog width and list insets; paired comparison grids and form fields
-    share responsive controls. Disclosure toggles, supplementary surface
-    notes, secondary metadata and single-field filters now use shared styles.
-    Unit profile styles now belong to their components rather than the Unit
-    route; General, Army profile and loadout tables share narrow detail rows
-    and Army headings reuse the disclosure toggle. Army and Scenario catalogs
-    share grouped layout; Scenario uses shared detail flow, selection panels,
-    fact lists, clipping, compact surface bodies and panel disclosures.
-    Landing and deployed-object grids reuse the shared grid policies; search
-    and Glossary share divided collections and wrapping record headers. Plain
-    inputs no longer reserve icon space, and lone mobile fields span the filter
-    region. Comparison pages and Fireteam charts share section stacks;
-    Fireteam cards use reading widths and shared heading/table policies,
-    while snapshot report disclosures use the native shared toggle.
-    Orders and AROs and release history use bounded stacks; Restrictions and
-    FAQ use shared surface flow and responsive insets. Source discrepancies
-    and release notes reuse native disclosure styling. Continue with the
-    final ownership and obsolete-selector review.
-  - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
-    comparison pages) across mobile/desktop and theme palettes. Do not remove
-    a selector solely because its declaration matches an unrelated component.
-
 ### Catalog comparisons
 
 - [ ] **Web frontend:** Establish a consistent detail-page presentation before

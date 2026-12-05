@@ -6,6 +6,7 @@ class Node {
     this.tag = tag;
     this.children = [];
     this.className = "";
+    this.dataset = {};
     this.value = text;
   }
   append(...children) {

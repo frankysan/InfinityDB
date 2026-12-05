@@ -1542,10 +1542,6 @@ details[open] > .disclosure-toggle--ruled {
   font-family: var(--font-family-display);
 }
 
-.profile-help-entry p {
-  color: var(--color-text-secondary);
-}
-
 .profile-help-body {
   padding: 16px;
   border-top: 1px solid var(--color-border-default);
@@ -1555,6 +1551,16 @@ details[open] > .disclosure-toggle--ruled {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px 22px;
+}
+
+@media (max-width: 600px) {
+  .profile-help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-help-summary-hint {
+    display: none;
+  }
 }
 
 .profile-help-entry {
@@ -1570,6 +1576,7 @@ details[open] > .disclosure-toggle--ruled {
 }
 
 .profile-help-entry p {
+  color: var(--color-text-secondary);
   margin: 0;
   font-size: var(--font-size-sm);
   line-height: 1.6;
@@ -1664,6 +1671,12 @@ details[open] > .disclosure-toggle--ruled {
 
 .rules-reference {
   margin-bottom: var(--space-2);
+}
+
+/* Keep linked rule cards visible below the sticky navigation bar. */
+.rules-reference :is(.detail-section, .skill-reference-entry)[id],
+.scenario-rules .skill-reference-entry[id] {
+  scroll-margin-top: 6rem;
 }
 
 .reference-detail-content {
@@ -1785,11 +1798,6 @@ details[open] > .disclosure-toggle--ruled {
 .immunity-reviewed-cases > .detail-list {
   list-style: none;
   padding-inline-start: 0;
-}
-
-.immunity-reviewed-cases li > .detail-source {
-  font-family: var(--font-family-compact);
-  font-weight: 600;
 }
 
 [data-provenance="reviewed-explanation"] > .rules-provenance-caption {
@@ -1966,6 +1974,8 @@ details[open] > .disclosure-toggle--ruled {
 
 .immunity-reviewed-cases li > .detail-source {
   margin: var(--space-1) 0 0;
+  font-family: var(--font-family-compact);
+  font-weight: 600;
 }
 
 .ammunition-mechanics-list {
@@ -2612,10 +2622,6 @@ a.rule-tag:focus-visible {
   font-weight: 600;
   letter-spacing: .7px;
   text-transform: uppercase;
-}
-
-.general-profile .general-item-label {
-  padding-left: 46px;
 }
 
 .general-profile .general-item-list {
@@ -3613,36 +3619,6 @@ input::placeholder {
   background: var(--color-action-primary-hover);
 }
 
-.results-toolbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  padding: 13px 26px;
-  background: var(--color-surface-toolbar);
-  border-block: 1px solid var(--color-border-default);
-  min-height: 46px;
-}
-
-.results-toolbar p {
-  margin: 0;
-  font-size: var(--font-size-sm);
-  color: var(--color-text-detail);
-  font-variant-numeric: tabular-nums;
-}
-
-.sort-label {
-  color: var(--color-text-sort-label);
-  font-size: var(--font-size-xs);
-  white-space: nowrap;
-}
-
-.sort-label span {
-  margin-left: 10px;
-  font-size: var(--font-size-xs);
-  color: var(--color-text-sort-direction);
-}
-
 .results {
   min-height: 310px;
 }
@@ -3910,6 +3886,7 @@ table {
 
 .general-profile .general-item-label {
   width: 30%;
+  padding-left: 46px;
 }
 
 .general-profile .profile-title {
@@ -4547,23 +4524,12 @@ html[data-distance-unit="in"] .unit-extended-statline {
   font-size: var(--font-size-xs);
   color: var(--color-text-secondary);
   font-variant-numeric: tabular-nums;
-}
-
-.pagination>span {
   display: grid;
   gap: 2px;
 }
 
 .page-results-summary {
   color: var(--color-text-primary);
-}
-
-.results-toolbar #results-summary {
-  display: none;
-}
-
-.results-toolbar {
-  display: none;
 }
 
 .unit-sort-button {
@@ -5395,9 +5361,6 @@ html[data-distance-unit="in"] .unit-extended-statline {
 
   .filter-secondary-row .button-quiet {
     grid-column: 1 / -1;
-  }
-
-  .filter-secondary-row .button-quiet {
     justify-self: start;
   }
 
@@ -5405,13 +5368,6 @@ html[data-distance-unit="in"] .unit-extended-statline {
     font-size: var(--font-size-xs);
   }
 
-  .results-toolbar {
-    padding-inline: 17px;
-  }
-
-  .sort-label {
-    display: none;
-  }
 
   table {
     --table-heading-padding: 14px 17px;

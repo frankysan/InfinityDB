@@ -58,7 +58,7 @@ are not retroactively relabeled.
   peer catalog cards, responsive form controls, supplementary disclosures and
   reusable Unit profile layouts, grouped catalogs, configuration panels and
   technical fact lists, divided search/reference collections, panel stacks and
-  inset reference panels.
+  inset reference panels. Links to live pages cover specialized domain layouts.
 - **Data processing + Web backend + Web frontend:** Projected current accepted
   catalog comparisons into the Rules database, requiring explicit applicability
   and unambiguous endpoints for semantic comparisons. The catalog detail APIs
@@ -80,6 +80,9 @@ are not retroactively relabeled.
 
 - **Web frontend:** Consolidated shared reference reading widths, detail-stack
   spacing, compact focus styling, fact/relation grouping and checkbox geometry.
+  Shared responsive table roles, profile layouts, catalog groups, controls,
+  disclosures, configuration panels and reference stacks now replace repeated
+  page-local styling across the major browser domains.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.
@@ -100,6 +103,8 @@ are not retroactively relabeled.
 
 ### Fixed
 
+- **Web frontend:** Kept the Unit explorer result-count live status attached
+  to the document while removing the obsolete hidden results toolbar.
 - **Data processing + Web backend:** Consolidated reviewed ITS 16 Scenario Skill
   occurrences into existing Core/ITS canonical identities, retaining scoped
   routes, contextual rules and citations. Distinct actions remain separate.

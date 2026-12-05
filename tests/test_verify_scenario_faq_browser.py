@@ -1099,10 +1099,15 @@ def test_stealth_counter_reaction_permissions_normal_browser(
         visible = card.inner_text()
         for fragment in clauses:
             assert fragment in visible, (slug, width, fragment)
+        # Compare is editorial context, not part of the Skill's rule definition.
+        definition_parts = card.locator(
+            ":scope > :not(.rule-comparison-grid, .catalog-comparisons)"
+        )
+        definition = "\n".join(definition_parts.all_inner_texts())
         if slug == "combat-instinct":
-            assert "The user can respond to Attacks directed at them" not in visible
+            assert "The user can respond to Attacks directed at them" not in definition
         else:
-            assert "ignores Surprise Attack MODs" not in visible
+            assert "ignores Surprise Attack MODs" not in definition
         citations = page.locator(
             f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
@@ -1165,16 +1170,19 @@ def test_added_source_skills_normal_browser(
         page.wait_for_url(f"{ORIGIN}/skills/{slug}", timeout=30000)
         rule = page.locator(f"#rule-skill-{slug}")
         rule.wait_for(state="visible", timeout=30000)
-        visible = rule.inner_text()
+        sources = page.locator(f'[data-rule-source-for="rule-skill-{slug}"]')
+        visible = rule.inner_text() + "\n" + sources.inner_text()
         for phrase in expected:
             assert phrase in visible, (slug, width, phrase)
         if slug == "request-specball":
+            # Source discrepancies belong to the separate source section.
+            assert "English printing discrepancy" in sources.inner_text()
+            assert "Requesting a Speedball" in sources.inner_text()
+            assert "Request Speedball" in rule.inner_text()
             # ITS 18 TEAM-OPS restrictions are shown only after selecting
             # that season's explicit Extra context, never on this N5 Skill.
             assert "TEAM-OPS" not in visible
-        assert f"p. {source_page}" in page.locator(
-            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
-        ).inner_text()
+        assert f"p. {source_page}" in sources.locator(".rules-source-citations").inner_text()
         outbound = rule.locator(f'a[href="{outbound_path}"]').first
         outbound.wait_for(state="visible", timeout=10000)
         assert page.evaluate(
@@ -2632,7 +2640,11 @@ def test_remaining_conditional_crosswalk_cases_normal_browser(
         visible = card.inner_text()
         for fragment in clauses:
             assert fragment in visible, (route, width, fragment)
-        citations = card.locator(".rules-source-citations").inner_text()
+        sources = (
+            page.locator(f'[data-rule-source-for="rule-{record_id}"]')
+            if catalog == "skills" else card
+        )
+        citations = sources.locator(".rules-source-citations").inner_text()
         for number in page_numbers:
             assert f"p. {number}" in citations, (route, width, number)
         assert page.evaluate(
@@ -4020,10 +4032,12 @@ def test_esx04_ap_t2_cc_weapon_property_is_visible_in_browser(
         assert card.count() == 1
         text = card.inner_text()
         assert "ARM/2" in text
-        assert "Anti-materiel" in text
         assert card.locator('a[href="/ammunition/ap"]').count() >= 1
         assert card.locator('a[href="/ammunition/t2"]').count() >= 1
-        assert card.locator('a[href="/traits/anti-materiel"]').count() >= 1
+        family = page.locator(".weapon-card").filter(has=card)
+        trait = family.locator('.weapon-header-badges a[href="/traits/anti-materiel"]')
+        assert trait.is_visible()
+        assert trait.inner_text() == "Anti-materiel"
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
         ), width

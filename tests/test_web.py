@@ -671,7 +671,11 @@ def test_legacy_app_static_url_serves_unit_explorer(app: Callable) -> None:
     assert status == 200
     assert headers["cache-control"] == "public, max-age=31536000, immutable"
     assert f'from "./preferences.js?v={STATIC_ASSET_VERSION}"'.encode() in body
-    assert b'document.querySelector(".results-toolbar").remove()' in body
+    assert b'elements.sortButton.className = "unit-sort-button"' in body
+    assert b".results-toolbar" not in body
+    status, _, page = request(app, "/units")
+    assert status == 200
+    assert b'id="results-summary" class="sr-only" role="status"' in page
 
 
 def test_army_overview_page_uses_canonical_armies_and_unit_links(app: Callable) -> None:
@@ -1646,6 +1650,7 @@ def test_skill_detail_in_place_enrichment_matches_detached_reference() -> None:
         additional_records=api._season_rule_records,
     )
     expected["variant_usage_published"] = api.variant_usage is not None
+    expected["comparisons"] = []  # This low-level app has no comparison publication.
     for _ in range(2):
         status, _, body = request(application, "/api/skills/mimetism")
         assert status == 200
@@ -4329,6 +4334,24 @@ def test_assets_and_catalog_api_have_release_safe_cache_headers(app: Callable) -
     assert headers["cache-control"] == "public, max-age=300, stale-while-revalidate=600"
 
 
+def test_component_gallery_live_reference_pages_are_served() -> None:
+    app = create_app_from_database_set(Path(__file__).parents[1] / "data/generated")
+    status, _, page = request(app, "/component-gallery")
+    assert status == 200
+    live_section = page.split(b'id="gallery-live-heading"', 1)[1].split(b"</section>", 1)[0]
+    links = re.findall(rb'href="([^"]+)"', live_section)
+    assert len(links) >= 21
+    for link in links:
+        path = link.decode("utf-8")
+        assert path.startswith("/")
+        status, headers, body = request(app, path)
+        if status in (301, 302, 307, 308):
+            status, headers, body = request(app, headers["location"])
+        assert status == 200, path
+        assert headers["content-type"].startswith("text/html"), path
+        assert b"<main" in body, path
+
+
 def test_stylesheet_entrypoint_composes_owned_sources_in_order(app: Callable) -> None:
     parts = (
         "/static/foundation.css",
@@ -4361,6 +4384,11 @@ def test_stylesheet_entrypoint_composes_owned_sources_in_order(app: Callable) ->
     assert b".surface {" in sources["/static/components.css"]
     assert b".catalog-width {" in sources["/static/components.css"]
     assert b".catalog-card {" in sources["/static/components.css"]
+    assert b".profile-help-grid {" in sources["/static/components.css"]
+    assert b".profile-help-grid {" not in sources["/static/page-overrides.css"]
+    assert b".results-toolbar" not in sources["/static/components.css"]
+    assert b"--color-text-sort-label:" not in sources["/static/themes/light.css"]
+    assert b"--color-text-sort-label:" not in sources["/static/themes/dark.css"]
     assert b".army-overview-card {" in sources["/static/page-overrides.css"]
     assert b".fireteam-reference {" in sources["/static/page-overrides.css"]
     assert b".changes-list {" in sources["/static/page-overrides.css"]
@@ -4804,7 +4832,10 @@ def test_detail_views_reuse_shared_detail_style_primitives(app: Callable) -> Non
         status, _, body = request(app, path)
         assert status == 200
         assert b"detail-group" in body
-        assert b"surface-titlebar surface-titlebar--subtle" in body
+        if path == "/static/skill.js":
+            assert b"skillReferenceArticle" in body
+        else:
+            assert b"surface-titlebar surface-titlebar--subtle" in body
 
     assert b".data-surface-header" not in styles
     assert b".detail-section-title" not in styles
@@ -4897,7 +4928,7 @@ def test_catalog_detail_frontend_uses_backend_trait_references(
 
     assert status == 200
     assert b"profile.trait_references" in body
-    assert b"function weaponTraitLinks(traits, showStatePrefix = true)" in body
+    assert b"function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false)" in body
     assert b"trait.source_alias ? trait.name : trait.label" in body
     assert b"const canonicalSlugs = new Set(traits" in body
     assert b"duplicateAliases.get(trait.slug)" in body
@@ -5941,7 +5972,7 @@ def test_reference_catalog_pages_and_rules_backed_apis_are_served(
     assert status == 200
     assert b"maintainedTextFragment" in renderer
     assert b"label.description_tokens" in renderer
-    assert b'public_reference: { href: `/labels/${encodeURIComponent(label.id)}` }' in renderer
+    assert b'href: label.id ? `/labels/${encodeURIComponent(label.id)}` : null' in renderer
 
     status, _, detail_script = request(rules_app, "/static/reference-detail.js")
     assert status == 200
@@ -7416,6 +7447,7 @@ def test_skill_details_page_and_api_are_served(app: Callable) -> None:
         "wiki": None,
         "slug": "stealth",
         "variant_usage_published": False,
+        "comparisons": [],
         "categories": [
             {"id": "unclassified", "name": "Unclassified", "source": None, "page": None}
         ],
@@ -7593,7 +7625,12 @@ def test_trait_apis_compose_army_usage_with_curated_rules(app: Callable, tmp_pat
     assert status == 200
     profile = json.loads(body)["profiles"][0]
     assert profile["traits"] == ["Continous Damage", "Disposable (2)"]
-    assert profile["trait_references"] == [
+    references = profile["trait_references"]
+    assert all(reference["preview_tokens"] for reference in references)
+    assert [
+        {key: value for key, value in reference.items() if key != "preview_tokens"}
+        for reference in references
+    ] == [
         {
             "label": "Continous Damage",
             "name": "Continuous Damage",
@@ -7912,7 +7949,7 @@ def test_unit_explorer_intro_disables_desktop_break_at_tablet_widths(app: Callab
 
     assert status == 200
     tablet_media = styles.index(b"@media (max-width: 920px)")
-    mobile_media = styles.index(b"@media (max-width: 600px)")
+    mobile_media = styles.index(b"@media (max-width: 600px)", tablet_media)
     desktop_break = styles.index(b".desktop-break {", tablet_media, mobile_media)
     assert desktop_break > tablet_media
     assert b"display: none" in styles[desktop_break:mobile_media]
@@ -8085,7 +8122,7 @@ def test_immunity_skill_card_renders_only_reviewed_conditions(app: Callable) -> 
     status, _, renderer = request(app, "/static/rules-reference.js")
     assert status == 200
     assert b'from "./immunity-cases.js"' in renderer
-    assert b"appendImmunityCases(container, rule)" in renderer
+    assert b"appendImmunityCases(container, rule, headingTag)" in renderer
     status, _, helper = request(app, "/static/immunity-cases.js")
     assert status == 200
     assert b"export function immunityCaseRows(" in helper
@@ -8095,7 +8132,8 @@ def test_detail_frontends_share_curated_rules_reference_renderer(app: Callable) 
     for asset in ("skill.js", "catalog-detail.js"):
         status, _, body = request(app, f"/static/{asset}")
         assert status == 200
-        assert b"rulesReferenceSection" in body
+        renderer = b"skillReferenceSection" if asset == "skill.js" else b"rulesReferenceSection"
+        assert renderer in body
         assert b'from "./rules-reference.js"' in body
 
     status, _, body = request(app, "/static/rules-reference.js")
@@ -8108,27 +8146,30 @@ def test_detail_frontends_share_curated_rules_reference_renderer(app: Callable) 
     assert b"export function levelEffectsSection(rules)" in body
     assert b"fact_tokens?.levels?.[levelIndex]?.effects" in body
     assert b"level-effects-table" in body
-    assert b'appendRuleFactGroup(container, rule, "requirements", "Requirements")' in body
-    assert b'appendRuleFactGroup(container, rule, "effects", "Effects")' in body
-    assert b'appendRuleFactGroup(container, rule, "restrictions", "Restrictions")' in body
-    assert body.index(
-        b'appendRuleFactGroup(container, rule, "requirements", "Requirements")'
-    ) < body.index(b'appendRuleFactGroup(container, rule, "effects", "Effects")')
-    assert body.index(
-        b'appendRuleFactGroup(container, rule, "effects", "Effects")'
-    ) < body.index(b'appendRuleFactGroup(container, rule, "restrictions", "Restrictions")')
+    requirements = (
+        b'appendRuleFactGroup(definitionContainer, rule, "requirements", '
+        b'"Requirements", headingTag)'
+    )
+    effects = (
+        b'appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag)'
+    )
+    restrictions = (
+        b'appendRuleFactGroup(definitionContainer, rule, "restrictions", '
+        b'"Restrictions", headingTag)'
+    )
+    clarifications = (
+        b'appendRuleFactGroup(container, rule, "clarifications", '
+        b'"Clarifications and examples", headingTag)'
+    )
+    fact_calls = (requirements, effects, restrictions, clarifications)
+    assert all(fragment in body for fragment in fact_calls)
+    assert body.index(requirements) < body.index(effects) < body.index(restrictions)
     # Scenario Specialist Troops list qualifying Skills before restrictions.
-    assert body.index(b'heading.textContent = "Qualifying Skills"') < body.index(
-        b'appendRuleFactGroup(container, rule, "restrictions", "Restrictions")'
-    )
-    assert body.index(
-        b'heading.textContent = "Qualifying Skills"'
-    ) < body.index(
-        b'appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples")'
-    )
-    assert body.index(
-        b'appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples")'
-    ) < body.rindex(b'appendImmunityCases(container, rule)')
+    qualifying = b'heading.textContent = "Qualifying Skills"'
+    immunity = b'appendImmunityCases(container, rule, headingTag)'
+    assert body.index(qualifying) < body.index(restrictions)
+    assert body.index(qualifying) < body.index(clarifications)
+    assert body.index(clarifications) < body.rindex(immunity)
     assert body.index(
         b"appendMaintainedText(paragraph, paragraphTokens)"
     ) < body.index(b"const applicability = includeApplicability && !rule.citations?.length")
@@ -8233,7 +8274,9 @@ def test_072_detail_and_catalog_presentation_contract(app: Callable, tmp_path: P
     assert all("rem" in value for value in token_values)
     font_sizes = re.findall(r"(?m)^\s*font-size:\s*([^;]+);", stylesheet)
     assert font_sizes
-    assert [value for value in font_sizes if not value.startswith("var(")] == [
+    assert [
+        value for value in font_sizes if not value.startswith("var(") and value != "inherit"
+    ] == [
         "max(16px, var(--font-size-base))",  # mobile editable controls: prevent focus zoom
     ]
     font_shorthands = re.findall(r"(?m)^\s*font:\s*([^;]+);", stylesheet)
@@ -8690,8 +8733,9 @@ def test_mine_detail_profile_order_and_absent_ammunition_source_preservation(
     assert 'if (profile.ammunition === 0) {' in text
     assert 'cell.textContent = "--";' in text
     assert 'item.rules?.some((rule) => rule.id === "weapon:mines")' in text
-    assert '...(mineFamily && profiles ? [profiles] : [])' in text
-    assert '...(!mineFamily && profiles ? [profiles] : [])' in text
+    assert text.index('...(profiles ? [profiles] : [])') < text.index(
+        '...(modeSupplements ? [modeSupplements] : [])'
+    )
     assert 'Number(a.id === "weapon:mines") - Number(b.id === "weapon:mines")' in text
 
     root = Path(__file__).resolve().parents[1]

@@ -14,7 +14,6 @@
   --color-surface-highlight: var(--color-surface-accent);
   --color-surface-data-header: #fafbf8;
   --color-surface-interactive-hover: #f8f9f3;
-  --color-surface-toolbar: #f4f6ef;
   --color-surface-control-hover: #f1f6eb;
   --color-surface-inverse: #203b35;
   --color-text-primary: #203b35;
@@ -123,8 +122,6 @@
   --color-border-profile-divider: #dfe5dc;
   --color-text-on-caution: #263a38;
   --color-text-index: #62725e;
-  --color-text-sort-label: #64745c;
-  --color-text-sort-direction: #647455;
   --color-text-footer: #65715e;
   --color-text-footer-strong: #64725d;
   --color-state-symbol-surface: #edf1e6;

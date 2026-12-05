@@ -7,6 +7,7 @@ class Node {
     this.tag = tag;
     this.children = [];
     this.className = "";
+    this.dataset = {};
     this.href = "";
     this.value = value;
   }
@@ -21,6 +22,31 @@ class Node {
   get textContent() { return this.tag === "#text"
     ? this.value : this.children.map((child) => child.textContent).join(""); }
   setAttribute() {}
+  prepend(...items) {
+    this.children.unshift(...items);
+  }
+  get childElementCount() {
+    return this.children.filter((child) => !child.tag.startsWith("#")).length;
+  }
+  get classList() {
+    return {
+      add: (...names) => {
+        this.className = [...new Set([...this.className.split(/\s+/).filter(Boolean), ...names])].join(" ");
+      },
+    };
+  }
+  querySelectorAll(selector) {
+    return selector.split(",").flatMap((branch) => {
+      const [scope, ...classes] = branch.trim().split(/\s*>\s*/);
+      assert.equal(scope, ":scope");
+      return classes.reduce((nodes, name) => {
+        assert.match(name, /^\.[\w-]+$/);
+        return nodes.flatMap((node) => node.children.filter(
+          (child) => child.className.split(/\s+/).includes(name.slice(1))
+        ));
+      }, [this]);
+    });
+  }
   addEventListener() {}
 }
 

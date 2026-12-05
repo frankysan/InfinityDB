@@ -37,7 +37,7 @@ def main() -> int:
             "deployed-catalog", "component-gallery-lists",
             "component-gallery-stack", "fireteam-card", "snapshot-input",
             "component-gallery-inset", "orders-aros", "restrictions", "faq-warning",
-            "orders-aros-scenario",
+            "orders-aros-scenario", "unit-explorer",
         ),
     )
     parser.add_argument(
@@ -83,6 +83,7 @@ def main() -> int:
                          "ap-exp-cc-weapon")
         ]
         cases.append(("/component-gallery", "#gallery-tags", "component-gallery"))
+        cases.append(("/units", "#pagination-top:not([hidden])", "unit-explorer"))
         cases.append((
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
@@ -158,6 +159,32 @@ def main() -> int:
                     )
                     target = page.locator(selector).first
                     target.wait_for(state="visible", timeout=30000)
+                    if name == "unit-explorer":
+                        assert page.locator("#results-summary").get_attribute("role") == "status"
+                        assert " of " in page.locator("#results-summary").inner_text()
+                        assert page.locator(".results-toolbar").count() == 0
+                    if name == "unit-general-profile":
+                        label = page.locator(".general-profile .general-item-label").first
+                        padding = label.evaluate("(node) => getComputedStyle(node).paddingLeft")
+                        assert padding == ("16px" if width <= 400 else "46px"), (width, padding)
+                    if name == "profile-notation":
+                        target.locator("summary").click()
+                        grid = target.locator(".profile-help-grid")
+                        grid.wait_for(state="visible")
+                        columns = grid.evaluate(
+                            "(node) => getComputedStyle(node).gridTemplateColumns.split(' ').length"
+                        )
+                        assert columns == (1 if width <= 600 else 2), (width, columns)
+                        assert target.locator(".profile-help-summary-hint").is_visible() == (
+                            width > 600
+                        )
+                    if name in {"dodge", "medikit", "domination-skill"}:
+                        margin = target.evaluate(
+                            """(node) => getComputedStyle(
+                                node.closest(".skill-reference-entry") || node
+                            ).scrollMarginTop"""
+                        )
+                        assert float(margin.removesuffix("px")) > 0, (name, width, margin)
                     for palette in palettes:
                         for mode in ("light", "dark"):
                             page.evaluate(

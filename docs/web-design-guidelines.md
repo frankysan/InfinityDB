@@ -51,8 +51,12 @@ not authentication; gallery examples must contain no private information.
 
 Shared reading widths and detail-stack spacing are defined by
 `--reference-reading-width`, `--detail-section-gap` and `--detail-end-space`.
-Avoid redefining these per route. Preserve distinct geometry only when the
-information requires it, for example native wide statistics tables and maps.
+Avoid redefining these per route. Shared components also own responsive profile
+rows, configuration panels, native disclosures, fact lists, divided collections,
+section stacks and inset reference panels. Keep component breakpoints alongside
+their component rules. Preserve distinct geometry only when the information
+requires it, for example native wide statistics tables and maps. The gallery's
+live reference links cover specialized domain layouts that need real data.
 
 ### Global search suggestions
 
@@ -1053,8 +1057,10 @@ Each theme should therefore replace semantic token values, not duplicate compone
 
 CSS source ownership mirrors that contract. Foundational font/geometry/typography tokens live in
 `foundation.css`; each explicit theme owns one complete semantic palette in `themes/<theme>.css`;
-established reusable layout and component rules live in `components.css`; and late route-specific
-deltas that should not become shared primitives live in `page-overrides.css`. The browser continues
+`themes/army.css` supplies Army palette variations; established reusable layout and
+component rules live in `components.css`, including their responsive behavior;
+late route-specific deltas and explicitly supported compatibility geometry live in
+`page-overrides.css`. The browser continues
 to request the single `/static/styles.css` entry point, which composes those sources in order. A new
 theme should be added as a new palette file rather than appended to another theme's file. Do not
 bypass the stable entry point from templates, introduce a CSS build step merely to concatenate the
