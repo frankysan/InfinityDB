@@ -1,7 +1,7 @@
 import { DISTANCE_CENTIMETERS_PER_INCH } from "./distance.js";
 import { distanceUnit, optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
-import { appendMaintainedText, maintainedTextFragment } from "./maintained-text.js";
+import { appendMaintainedText, ruleTag } from "./maintained-text.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { renderUnitRows } from "./unit-list.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
@@ -128,26 +128,11 @@ function appendWeaponAmmunition(cell, profile, fallbackReference) {
 function weaponPropertyLinks(profile) {
   const badges = document.createDocumentFragment();
   for (const property of profile.weapon_properties || []) {
-    const href = ruleReferenceHref(property.public_reference);
-    if (href) {
-      const fragment = maintainedTextFragment([{
-        type: "reference",
-        target: property.id,
-        label: property.name,
-        public_reference: property.public_reference,
-        preview_tokens: [{ type: "text", text: property.summary }],
-      }]);
-      const link = fragment.querySelector(".maintained-reference");
-      if (link) {
-        link.classList.add("rule-tag", "rule-tag--weapon-property");
-        badges.append(fragment);
-        continue;
-      }
-    }
-    const badge = document.createElement("span");
-    badge.className = "rule-tag rule-tag--weapon-property";
-    badge.textContent = property.name;
-    badges.append(badge);
+    badges.append(ruleTag(property.name, "weapon-property", {
+      href: ruleReferenceHref(property.public_reference),
+      tokens: property.summary_tokens,
+      description: property.summary,
+    }));
   }
   return badges;
 }
@@ -262,21 +247,16 @@ function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false) {
           fragment.append(state.label);
         }
       }
+    } else if (href?.startsWith("/labels/") || href?.startsWith("/traits/") || asBadges) {
+      fragment.append(ruleTag(label, href?.startsWith("/labels/") ? "label" : "trait", {
+        href,
+        tokens: trait.preview_tokens,
+      }));
     } else if (href) {
       const link = document.createElement("a");
       link.href = href;
-      if (href.startsWith("/labels/")) {
-        link.className = "rule-tag rule-tag--label";
-      } else if (href.startsWith("/traits/")) {
-        link.className = "rule-tag rule-tag--trait";
-      }
       link.textContent = showStatePrefix ? label : label.replace(/^State:\s*/i, "");
       fragment.append(link);
-    } else if (asBadges) {
-      const badge = document.createElement("span");
-      badge.className = "rule-tag rule-tag--trait";
-      badge.textContent = label;
-      fragment.append(badge);
     } else {
       fragment.append(showStatePrefix ? label : label.replace(/^State:\s*/i, ""));
     }

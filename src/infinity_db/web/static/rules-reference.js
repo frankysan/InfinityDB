@@ -1,4 +1,4 @@
-import { appendMaintainedText, maintainedTextFragment } from "./maintained-text.js";
+import { appendMaintainedText, maintainedTextFragment, ruleTag } from "./maintained-text.js";
 import { ammunitionFactRows } from "./ammunition-facts.js";
 import { immunityCaseRows } from "./immunity-cases.js";
 import { skillCategoryBadge } from "./skill-categories.js";
@@ -167,26 +167,13 @@ function ruleBadgeRow(rule) {
   const badgeRow = document.createElement("p");
   badgeRow.className = "detail-badges";
   for (const label of labels) {
-    if (!label.id) {
-      const element = document.createElement("span");
-      element.className = "rule-tag rule-tag--label";
-      element.textContent = label.name;
-      badgeRow.append(element);
-      continue;
-    }
-
-    const previewTokens = Array.isArray(label.description_tokens)
-      ? label.description_tokens
-      : (label.description ? [{ type: "text", text: label.description }] : []);
-    const fragment = maintainedTextFragment([{
-      type: "reference",
-      target: `label:${label.id}`,
-      label: label.name,
-      public_reference: { href: `/labels/${encodeURIComponent(label.id)}` },
-      preview_tokens: previewTokens,
-    }]);
-    fragment.querySelector(".maintained-reference")?.classList.add("rule-tag", "rule-tag--label");
-    badgeRow.append(fragment);
+    badgeRow.append(ruleTag(label.name, "label", {
+      href: label.id ? `/labels/${encodeURIComponent(label.id)}` : null,
+      tokens: label.description_tokens,
+      description: label.description || (label.name === "Scenario"
+        ? "A qualifier identifying a Skill defined by the Scenario rules."
+        : ""),
+    }));
   }
   for (const category of categories) {
     badgeRow.append(

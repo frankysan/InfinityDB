@@ -1987,10 +1987,55 @@ h1>span {
   text-decoration: none;
 }
 
-.rule-tag--trait,
+.rule-tag--label {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-label);
+}
+
+.rule-tag--trait {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-trait);
+}
+
 .rule-tag--weapon-property {
-  background: var(--color-surface-subtle);
-  box-shadow: inset 0 0 0 1px var(--color-border-muted);
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-weapon-property);
+}
+
+.rule-tag-wrap {
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.rule-tag-wrap > :is(.rule-tag, .skill-category-badge) {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.rule-tag-wrap > .skill-category-badge:not(.fireteam-tag) {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-skill-type);
+}
+
+.rule-tag-wrap > .fireteam-tag {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-fireteam);
+}
+
+.rule-tag--provenance {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-provenance);
+}
+
+.rule-tag-wrap > .division-badge {
+  box-shadow: inset 0 0 0 1.5px var(--color-tag-division);
+}
+
+.rule-tag-wrap > .maintained-reference-tooltip {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.rule-tag-wrap > :is(.rule-tag, .skill-category-badge):focus-visible {
+  outline: 2px solid var(--color-border-strong);
+  outline-offset: 2px;
 }
 
 a.rule-tag:hover,

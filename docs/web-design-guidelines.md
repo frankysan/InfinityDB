@@ -146,10 +146,13 @@ Preserve source order; link Labels with canonical N5 definitions and display
 source-only qualifiers (such as ITS **Scenario**) as plain badges rather than
 inventing a Label route. Do not infer Labels from a Skill category or hide
 them because a Scenario action already has a Short Skill badge. Labels,
-Weapon Traits and Weapon Properties use a shared outlined tag treatment with
-the same geometry as Skill type badges, retaining their own reference links
-and source spelling. Use filled color coding for declaration types, not
-Labels, Traits or Weapon Properties.
+Weapon Traits and Weapon Properties use the same tag geometry, with distinct
+theme-aware border colors for each semantic kind. Preserve the filled colors
+for individual declaration types. Every rules tag has a hover, keyboard focus
+and touch preview beginning with a bold kind label (Skill type, Label, Trait or
+Weapon Property), followed by its existing canonical description where available.
+Unlinked source-only qualifiers retain their identity and provide contextual
+help without inventing a rules definition. Preserve existing reference routes.
 
 **Separate gameplay rules from editorial provenance.** Keep rules players act on
 at normal body size. Source-history, Army/PDF mismatches, and legacy terminology

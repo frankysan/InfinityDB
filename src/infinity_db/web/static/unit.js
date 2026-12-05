@@ -1,6 +1,6 @@
 import { getUnit, getUnitProfileHelp } from "./api.js";
 import { formatSkillDistanceExtra } from "./distance.js";
-import { maintainedTextFragment } from "./maintained-text.js";
+import { maintainedTextFragment, tagPreview } from "./maintained-text.js";
 import { rulesCitationList } from "./rules-reference.js";
 import { silhouetteValuePreview } from "./silhouette-diagrams.js";
 import { readShareState, shareStateHref, writeShareState } from "./share-state.js";
@@ -1177,7 +1177,8 @@ function profileNameWithDivisionBadge(profile) {
     const badge = document.createElement("span");
     badge.className = `badge division-badge division-badge-${division}`;
     badge.textContent = division === "surface" ? "Surface" : "Deepspace";
-    title.append(badge);
+    title.append(tagPreview(badge, "Division", null,
+      `This profile carries the ${badge.textContent} characteristic in the Army source.`));
   }
   return title;
 }
@@ -1258,7 +1259,8 @@ function availabilityBadges(items = []) {
     const badge = document.createElement("span");
     badge.className = `badge availability-badge availability-badge-${item.flag}`;
     badge.textContent = item.label;
-    badges.append(badge);
+    badges.append(tagPreview(badge, "Availability", null,
+      `This Army occurrence is classified as ${item.label} in the source.`));
   }
   return badges;
 }

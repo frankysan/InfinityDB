@@ -28,6 +28,7 @@ def main() -> int:
     parser.add_argument(
         "--palette", action="append", choices=[item["value"] for item in palette_options()],
     )
+    parser.add_argument("--tag-previews", action="store_true")
     args = parser.parse_args()
     output = args.output.resolve()
     if not output.is_relative_to(ROOT / "local/validation"):
@@ -129,6 +130,27 @@ def main() -> int:
                                     path=output / f"{name}-{width}-{palette}-{mode}-detail.jpg",
                                     type="jpeg", quality=65, animations="disabled",
                                 )
+                            if args.tag_previews:
+                                for kind, badge_selector in (
+                                    ("skill-type", ".skill-category-badge"),
+                                    ("label", ".rule-tag--label"),
+                                    ("trait", ".rule-tag--trait"),
+                                    ("weapon-property", ".rule-tag--weapon-property"),
+                                ):
+                                    badges = target.locator(badge_selector)
+                                    if not badges.count():
+                                        continue
+                                    badge = badges.first
+                                    badge.hover()
+                                    tooltip = page.locator(
+                                        "#" + badge.get_attribute("aria-describedby")
+                                    )
+                                    assert tooltip.is_visible(), (name, width, kind)
+                                    page.screenshot(
+                                        path=output / f"{name}-{width}-{palette}-{mode}-{kind}.jpg",
+                                        type="jpeg", quality=80, animations="disabled",
+                                    )
+                                    page.mouse.move(0, 0)
                     print(
                         f"{name}: {width}px, {len(palettes) * 2} palette/mode combinations PASS",
                         flush=True,

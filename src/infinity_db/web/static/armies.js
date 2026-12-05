@@ -1,4 +1,5 @@
 import { getArmies } from "./api.js";
+import { tagPreview } from "./maintained-text.js";
 import { optionalUnitFilters } from "./preferences.js";
 import { shareStateHref, UNIT_EXPLORER_DEFAULT_AND_FILTERS } from "./share-state.js";
 import { staticSymbolPath } from "./unit-symbols.js";
@@ -39,7 +40,12 @@ function statusBadge(label, modifier) {
   const badge = document.createElement("span");
   badge.className = `status-badge status-badge--${modifier}`;
   badge.textContent = label;
-  return badge;
+  const descriptions = {
+    "Out of catalog": "This Army is not part of the current Army catalog.",
+    Legacy: "A historical Army retained for reference.",
+    "Not playable in N5": "This Army is not available for play in N5.",
+  };
+  return tagPreview(badge, "Army status", null, descriptions[label]);
 }
 
 function armyStatuses(army) {

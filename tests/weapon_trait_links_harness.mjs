@@ -22,7 +22,14 @@ const document = {
 };
 const { render, groupProperties, renderAmmo } = vm.runInNewContext(
   `${code.slice(start, end)}\n({ render: weaponTraitLinks, groupProperties: groupWeaponProperties, renderAmmo: appendWeaponAmmunition })`,
-  { document, encodeURIComponent, text: (value) => value == null ? "—" : String(value), withoutWeaponFootnotes },
+  {
+    document, encodeURIComponent, text: (value) => value == null ? "—" : String(value),
+    withoutWeaponFootnotes,
+    ruleTag(label, kind, { href }) {
+      return { tag: href ? "a" : "span", textContent: label, href,
+        className: `rule-tag rule-tag--${kind}` };
+    },
+  },
 );
 const output = render([
   { label: "Comms. Attack", name: "Comms Attack", slug: null,

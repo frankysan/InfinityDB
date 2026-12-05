@@ -119,6 +119,11 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
             '[href="/glossary#weapon-property-breaker"]'
         ).first
         property_link.wait_for(state="visible", timeout=30000)
+        property_link.hover()
+        tooltip = page.locator("#" + property_link.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.locator("strong").first.inner_text() == "Weapon Property:"
+        assert len(tooltip.inner_text()) > len("Weapon Property:") + 10
         property_link.focus()
         property_link.press("Enter")
         page.wait_for_url(f"{origin}/glossary#weapon-property-breaker", timeout=30000)
@@ -648,6 +653,17 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
         traits = badges.locator(".rule-tag--trait").all_text_contents()
         assert "Anti-materiel" in traits
         assert any("Suppressive Fire" in trait for trait in traits) is suppressive, (slug, width)
+        trait = badges.locator(".rule-tag--trait").filter(has_text="Anti-materiel")
+        trait.hover()
+        tooltip = page.locator("#" + trait.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.locator("strong").first.inner_text() == "Trait:"
+        assert "no separate definition" not in tooltip.inner_text()
+        assert len(tooltip.inner_text()) > len("Trait:") + 10
+        colors = badges.locator(".rule-tag").evaluate_all(
+            "nodes => nodes.map(node => getComputedStyle(node).boxShadow)"
+        )
+        assert len(set(colors)) == 2, (slug, width, colors)
         assert not profile.locator(".rule-tag--trait, .rule-tag--weapon-property").count()
         assert badges.locator(
             'a.rule-tag--weapon-property[href="/glossary#weapon-property-k1"]'

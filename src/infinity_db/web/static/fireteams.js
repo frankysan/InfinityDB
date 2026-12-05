@@ -1,6 +1,6 @@
 import { getFireteamArmies, getFireteamChart } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { appendMaintainedText } from "./maintained-text.js";
+import { appendMaintainedText, tagPreview } from "./maintained-text.js";
 import { fireteamsIncludeWildcards } from "./preferences.js";
 import { readShareState, shareStateHref, writeShareState } from "./share-state.js";
 import { collectionLoadMessage, createPanelSwitcher, tableViewport } from "./view-components.js";
@@ -104,11 +104,16 @@ function normalizeSelection() {
   return value;
 }
 
-function badge(text, className = "skill-category-badge skill-category-badge--unclassified") {
+function badge(text, kind, description) {
   const element = document.createElement("span");
-  element.className = className;
+  element.className = "skill-category-badge skill-category-badge--unclassified fireteam-tag";
   element.textContent = text;
-  return element;
+  return tagPreview(element, kind, null, description);
+}
+
+function wildcardBadge() {
+  return badge("Wildcard", "Fireteam membership",
+    "A Wildcard entry in this Army's Fireteam chart; follow its membership restrictions.");
 }
 
 function memberRequirement(member) {
@@ -138,7 +143,10 @@ function appendMemberDetails(cell, member) {
   if (requirements.length) {
     const group = document.createElement("div");
     group.className = "detail-badges";
-    for (const requirement of requirements) group.append(badge(requirement));
+    for (const requirement of requirements) {
+      group.append(badge(requirement, "Fireteam membership",
+        `This chart specifies ${requirement.toLowerCase()} for this member entry.`));
+    }
     cell.append(group);
   }
   if (labels.length) {
@@ -158,7 +166,8 @@ function appendFtoDetails(cell, member) {
   }
   if (member.fto_marker) {
     const marker = member.fto_marker === "generic" ? "FTO" : `FTO-${member.fto_marker}`;
-    cell.append(badge(marker));
+    cell.append(badge(marker, "Fireteam option",
+      "Source FTO designation for this member; consult the listed eligible Loadouts."));
   }
   if (loadouts.length) {
     const list = document.createElement("ul");
@@ -195,8 +204,11 @@ function renderTeam(team) {
   title.textContent = team.name || `Fireteam ${team.id}`;
   const typeBadges = document.createElement("div");
   typeBadges.className = "detail-badges fireteam-card-types";
-  if (team.is_wildcard) typeBadges.append(badge("Wildcard"));
-  for (const type of team.types || []) typeBadges.append(badge(type));
+  if (team.is_wildcard) typeBadges.append(wildcardBadge());
+  for (const type of team.types || []) {
+    typeBadges.append(badge(type, "Fireteam type",
+      `${type} is a permitted formation for this Fireteam chart entry.`));
+  }
   header.append(title, typeBadges);
   article.append(header);
 
@@ -255,7 +267,7 @@ function renderTeam(team) {
       notice.textContent = `Needs verification: ${issue.message}`;
       name.append(notice);
     }
-    if (wildcard) name.append(badge("Wildcard"));
+    if (wildcard) name.append(wildcardBadge());
     if (!wildcard) appendVerifiedFtoSummary(name, member);
     const requirements = document.createElement("td");
     requirements.className = "table-column--descriptor fireteam-member-requirements";
@@ -286,7 +298,12 @@ function fireteamLimitBadge(limit, { showUnavailable = false } = {}) {
   if (kind === "unavailable") label = `${limit.type}: unavailable`;
   else if (kind === "unlimited") label = `${limit.type}: unlimited`;
   else label = `${limit.type}: max ${limit.max_count}`;
-  const element = badge(label);
+  const description = kind === "unavailable"
+    ? `${limit.type} is not available in this chart.`
+    : kind === "unlimited"
+      ? `This chart sets no numerical limit on ${limit.type} Fireteams.`
+      : `This chart permits at most ${limit.max_count} ${limit.type} Fireteams.`;
+  const element = badge(label, "Fireteam limit", description);
   if (kind === "unavailable" && !showUnavailable) element.classList.add("developer-only");
   return element;
 }
@@ -404,7 +421,8 @@ function renderReference(reference) {
   const typeBadges = document.createElement("div");
   typeBadges.className = "detail-badges fireteam-reference-types";
   for (const type of generalFacts.types || []) {
-    typeBadges.append(badge(`Formation ${fireteamTypeLabel(type)}`));
+    typeBadges.append(badge(`Formation ${fireteamTypeLabel(type)}`, "Fireteam formation",
+      `${type.type} is formed with ${type.min === type.max ? type.min : `${type.min}–${type.max}`} members.`));
   }
   fragment.append(typeBadges);
 
@@ -503,7 +521,8 @@ function renderReference(reference) {
       title.className = "fireteam-terminology-title";
       const name = document.createElement("strong");
       name.textContent = term.term;
-      title.append(name, badge(provenanceLabel(term.provenance)));
+      title.append(name, badge(provenanceLabel(term.provenance), "Terminology provenance",
+        "Identifies the source status of this term; the explanation below supplies its context."));
       const meaning = document.createElement("p");
       appendMaintainedText(
         meaning,

@@ -173,6 +173,23 @@ def test_dodge_skill_card_definition_and_reference_are_separate(
         label = card.locator('a.rule-tag--label[href="/labels/movement"]')
         assert label.count() == 1
         assert label.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
+        label.hover()
+        preview = page.locator("#" + label.get_attribute("aria-describedby"))
+        assert preview.is_visible()
+        assert preview.locator("strong").first.inner_text() == "Label:"
+        assert "no separate definition" not in preview.inner_text()
+        types = card.locator(".skill-category-badge")
+        for badge in types.all():
+            badge.focus()
+            tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            assert tooltip.locator("strong").first.inner_text() == "Skill type:"
+            assert len(tooltip.inner_text()) > len("Skill type:") + 10
+            assert badge.evaluate("node => getComputedStyle(node).boxShadow") != label.evaluate(
+                "node => getComputedStyle(node).boxShadow"
+            )
+        types.last.evaluate("node => node.blur()")
+        page.mouse.move(0, 0)
         assert card.evaluate("(node) => getComputedStyle(node).borderTopWidth") == "2px"
         assert card.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
         facts = card.locator(":scope > [data-rule-fact]")
@@ -235,6 +252,12 @@ def test_embedded_skill_cards(
             assert card.locator(":scope > header .detail-badges").count() == 1
             types = card.locator(".skill-category-badge").all_inner_texts()
             assert len(types) == len(set(types))
+            for badge in card.locator(".rule-tag, .skill-category-badge").all():
+                badge.focus()
+                tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+                assert tooltip.is_visible()
+                assert tooltip.inner_text().startswith(("Skill type:", "Label:"))
+                assert len(tooltip.inner_text()) > 20
             if path.startswith("/equipment/"):
                 assert types == ["Short Skill"]
             assert card.locator(":scope > [data-rule-fact='effects']").count() == 1

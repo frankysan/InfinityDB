@@ -1,6 +1,6 @@
 import { getScenario, getScenarios, getSeasonPolicies } from "./api.js";
 import { distanceUnit } from "./preferences.js";
-import { appendMaintainedText } from "./maintained-text.js";
+import { appendMaintainedText, tagPreview } from "./maintained-text.js";
 import { rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { readShareState, writeShareState } from "./share-state.js";
@@ -600,9 +600,11 @@ function issuesSection(item) {
     card.setAttribute("data-provenance", reviewed ? "reviewed-interpretation" : "source-uncertainty");
     title.textContent = reviewed ? "Reviewed interpretation" : "Needs verification";
     const badge = document.createElement("span");
-    badge.className = "detail-badge";
+    badge.className = "detail-badge rule-tag rule-tag--provenance";
     badge.textContent = reviewed ? "reviewed" : "uncertain";
-    heading.append(title, badge);
+    heading.append(title, tagPreview(badge, "Source status", null, reviewed
+      ? "An InfinityDB-reviewed interpretation of the cited publications."
+      : "The cited source information still requires verification."));
     const copy = document.createElement("p");
     copy.className = "detail-copy";
     appendMaintainedText(copy, issue.description_tokens, issue.description);

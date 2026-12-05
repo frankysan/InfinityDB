@@ -211,6 +211,13 @@
   --color-faction-o-12-secondary: #4a446f;
   --color-faction-jsa-primary: #dff1ef;
   --color-faction-jsa-secondary: #68bdb7;
+  --color-tag-label: #69bce2;
+  --color-tag-trait: #79c995;
+  --color-tag-weapon-property: #cf98e0;
+  --color-tag-skill-type: #f0c780;
+  --color-tag-fireteam: #ef9c80;
+  --color-tag-provenance: #aeb9d0;
+  --color-tag-division: #7bd4d0;
   --color-skill-category-automatic: #252a28;
   --color-skill-category-deployment: #6d2ba0;
   --color-skill-category-basic-short: #2f6da8;
