@@ -464,6 +464,7 @@ function appendRuleDetails(
     includeLocationDetails = false,
     summaryContainer = container,
     definitionContainer = container,
+    relationContainer = container,
     sourceContainer = container,
     citationLabel = "Sources: ",
     headingTag = "h4",
@@ -513,7 +514,7 @@ function appendRuleDetails(
   appendImmunityCases(container, rule, headingTag);
 
   container.append(...beforeRelations);
-  appendRuleRelations(container, rule, headingTag);
+  appendRuleRelations(relationContainer, rule, headingTag);
 
   for (const [index, note] of (rule.facts?.sourceNotes || []).entries()) {
     const paragraph = document.createElement("p");
@@ -743,6 +744,37 @@ function appendComparisons(container, comparisons, headingTag, currentName) {
   grid.className = "rule-comparison-grid";
   relations.replaceWith(grid);
   grid.append(section, relations);
+}
+
+// Split Weapon definitions into page-level sections without changing the
+// shared Skill or passive Equipment article renderers.
+export function weaponRuleParts(rule) {
+  const description = document.createElement("div");
+  description.className = "weapon-reference-description";
+  const details = document.createElement("article");
+  details.className = "weapon-reference-details detail-fact-group";
+  const relations = document.createElement("div");
+  relations.className = "weapon-reference-relations detail-fact-group";
+  const sources = document.createElement("section");
+  sources.className = "weapon-reference-sources detail-fact-group";
+  const options = {
+    includeBadges: true,
+    summaryContainer: description,
+    relationContainer: relations,
+    sourceContainer: sources,
+    citationLabel: "",
+    headingTag: "h3",
+  };
+  appendRuleDetails(details, rule, options);
+  for (const supplement of rule.supplements || []) {
+    const group = document.createElement("div");
+    group.className = "rules-supplement detail-fact-group";
+    appendRuleDetails(group, supplement, {
+      ...options, summaryContainer: group, definitionContainer: group,
+    });
+    if (group.childElementCount) details.append(group);
+  }
+  return { description, details, relations, sources };
 }
 
 // A Skill definition is a self-contained visual card. Keep the fragment

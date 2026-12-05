@@ -27,6 +27,8 @@ are not retroactively relabeled.
 - **Weapons:** Replaced repeated shared Ammunition rule sections with canonical
   previews on individual Ammunition statline links. Consolidated identical
   Weapon Chart citations across modes while preserving distinct source ownership.
+  Placed Weapon introductions above the family card, and separated additional
+  rules, related rules and source context into the page-level sections.
 - **Rules tags:** Distinguished Skill types, Labels, Traits and Weapon Properties
   with colored outlines and consistently labelled reference previews.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons

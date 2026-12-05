@@ -150,7 +150,7 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
         example.press("Enter")
         page.wait_for_url(f"{origin}/weapons/breaker-marksman-rifle", timeout=30000)
         citation = page.locator(
-            "#rule-weapon-breaker-marksman-rifle .rules-source-citations"
+            '[data-rule-source-for="rule-weapon-breaker-marksman-rifle"] .rules-source-citations'
         )
         citation.wait_for(state="visible", timeout=30000)
         source = citation.locator("a").filter(has_text="N5 Core Rules v5.3, p. 180")
@@ -424,9 +424,11 @@ def test_pinned_weapon_modes_rules_links_and_citations(
         article = page.locator(f'[id="rule-{rule_id.replace(":", "-")}"]')
         article.wait_for(state="visible", timeout=10000)
         assert article.count() == 1
-        visible_text = article.inner_text()
-        assert all(f"p. {number}" in visible_text for number in pages)
-        assert "[[" not in visible_text  # Maintained semantic links must render as UI.
+        identity = f"rule-{rule_id.replace(':', '-')}"
+        sources = page.locator(f'[data-rule-source-for="{identity}"]')
+        relations = page.locator(f'[data-rule-relation-for="{identity}"]')
+        assert all(f"p. {number}" in sources.inner_text() for number in pages)
+        assert "[[" not in page.locator("#item-content").inner_text()
         for relation in rule.get("display_relations", []):
             if not relation.get("presentation"):
                 continue
@@ -435,7 +437,7 @@ def test_pinned_weapon_modes_rules_links_and_citations(
             if not href and reference.get("catalog") and reference.get("id"):
                 href = f"/{reference['catalog']}/{reference['id']}"
             if href:
-                assert article.locator(".rules-relations a").evaluate_all(
+                assert relations.locator(".rules-relations a").evaluate_all(
                     "(links, href) => links.some(link => link.getAttribute('href') === href)",
                     href,
                 ), (slug, width, relation["record"]["id"], href)
@@ -541,8 +543,8 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
             assert forbidden not in text, (slug, width, name, forbidden)
         rule = page.locator(f'#rule-weapon-{slug}')
         rule.wait_for(state="visible", timeout=30000)
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -619,8 +621,8 @@ def test_blast_and_hit_weapon_modes_keep_effects_separate_in_browser(
                 ), (slug, mode)
         rule = page.locator(f"#rule-weapon-{slug}")
         rule.wait_for(state="visible", timeout=30000)
-        assert f"p. {page_number}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -709,8 +711,8 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
         summary = rule.inner_text()
         assert "not a separate K1 Ammunition" in summary, (slug, width)
         assert "ARM/2" in summary, (slug, width)
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -866,6 +868,19 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     )
 
 
+def _assert_weapon_page_hierarchy(page: Any, slug: str) -> None:
+    intro = page.locator("#item-content > .weapon-description")
+    assert intro.count() == 1, slug
+    assert intro.inner_text().strip(), slug
+    assert intro.evaluate("node => node === node.parentElement.firstElementChild"), slug
+    assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0, slug
+    sources = page.locator("#item-content > .weapon-sources")
+    if sources.count():
+        assert sources.evaluate("node => node === node.parentElement.lastElementChild"), slug
+    assert page.locator(".weapon-description .rules-source-citations").count() == 0, slug
+    assert page.locator(".weapon-description .rules-relations").count() == 0, slug
+
+
 def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
     origin: str, chrome: Any, multi_profile_weapons: list[dict[str, Any]],
 ) -> None:
@@ -890,6 +905,7 @@ def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
             ]
             page.goto(f"{origin}/weapons/{slug}", wait_until="domcontentloaded")
             page.locator("#item-content").wait_for(state="visible", timeout=15000)
+            _assert_weapon_page_hierarchy(page, slug)
             actual = page.locator(".weapon-variant .weapon-profile").evaluate_all(
                 """(cards) => cards.map((card) => {
                   const cell = (label) => card.querySelector(
@@ -1061,6 +1077,7 @@ def test_all_published_single_profile_weapon_cards_at_mobile_width(
             (profile,) = variant["profiles"]
             page.goto(f"{origin}/weapons/{slug}", wait_until="domcontentloaded")
             page.locator("#item-content").wait_for(state="visible", timeout=15000)
+            _assert_weapon_page_hierarchy(page, slug)
             cards = page.locator(".weapon-variant .weapon-profile")
             assert cards.count() == 1, slug
             card = cards.first
@@ -1171,13 +1188,13 @@ def test_pheroware_chart_citations_and_variant_scope_in_normal_browser(
         family = page.locator("#rule-weapon-pt")
         family.wait_for(state="visible", timeout=30000)
         assert page.locator("html").get_attribute("data-theme") == theme
-        variant_section = page.locator("section.rules-reference").filter(
-            has=page.get_by_role("heading", name="Variant rules", exact=True),
-        )
+        variant_section = page.locator(".weapon-supplements")
         assert variant_section.locator("#rule-weapon-pt-endgame").count() == 1
 
         for identity in ("weapon-pt", "weapon-pt-endgame"):
-            citations = page.locator(f"#rule-{identity} .rules-source-citations")
+            citations = page.locator(
+                f'[data-rule-source-for="rule-{identity}"] .rules-source-citations'
+            )
             citations.wait_for(state="visible", timeout=30000)
             assert "p. 182" in citations.inner_text()
             assert "p. 181" not in citations.inner_text()
@@ -1230,12 +1247,13 @@ def test_kobra_conflicting_sources_stay_visible_on_cc_mode_only(
         assert cc.locator('td[data-label="Saving"]').inner_text() == "ARM × 2"
         card = cc_supplement.locator('[id="rule-weapon-kobra-pistol-cc"]')
         card.wait_for(state="visible")
-        notes = card.locator(".rules-source-note").all_inner_texts()
+        sources = page.locator('[data-rule-source-for="rule-weapon-kobra-pistol-cc"]')
+        notes = sources.locator(".rules-source-note").all_inner_texts()
         assert len(notes) == 2
         assert "Saving Rolls" in notes[0]
         assert "publication conflict unresolved" in notes[1]
         assert "Anti-materiel" in notes[1]
-        assert "p. 182" in card.inner_text()
+        assert "p. 182" in sources.inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= window.innerWidth + 1"
         ), width
@@ -1306,7 +1324,9 @@ def test_mine_object_silhouette_sources_remain_disclosed(
                 f"content hidden={content_hidden}; API responses={api_responses!r}; "
                 f"page errors={errors!r}; failed requests={failed_requests!r}"
             ) from exc
-        note = rule.locator(".rules-source-note").first
+        note = page.locator(
+            '[data-rule-source-for="rule-weapon-mines"] .rules-source-note'
+        ).first
         assert note.is_visible()
         content = note.inner_text()
         assert "S0" in content and "S1" in content
@@ -1510,7 +1530,9 @@ def test_armed_turret_curated_object_profile_keeps_source_conflict_visible(
 
         rule = page.locator('[id="rule-weapon-armed-turret"]')
         rule.wait_for(state="visible", timeout=15000)
-        notes = rule.locator(".rules-source-note").all_inner_texts()
+        notes = page.locator(
+            '[data-rule-source-for="rule-weapon-armed-turret"] .rules-source-note'
+        ).all_inner_texts()
         assert len(notes) >= 2
         assert "S1" in notes[0] and "S2" in notes[0]
         assert "Unresolved Silhouette conflict" in notes[0]

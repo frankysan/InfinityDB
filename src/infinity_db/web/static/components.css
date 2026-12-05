@@ -1553,7 +1553,10 @@ h1>span {
 }
 
 .skill-reference-description,
-.skill-reference-sources {
+.skill-reference-sources,
+.weapon-description,
+.weapon-reference-description,
+.weapon-reference-sources {
   display: grid;
   gap: var(--space-1);
   min-width: 0;
@@ -2568,6 +2571,19 @@ a.rule-tag:focus-visible {
 .weapon-card .rule-tag {
   max-width: 100%;
   white-space: normal;
+}
+
+.weapon-description,
+.weapon-reference-details,
+.weapon-reference-sources,
+.weapon-reference-relations {
+  min-width: 0;
+  width: min(760px, 100%);
+  overflow-wrap: anywhere;
+}
+
+.weapon-sources .rules-source-citations {
+  overflow-wrap: anywhere;
 }
 
 .weapon-sources > .weapon-chart-source {

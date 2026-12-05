@@ -14,6 +14,7 @@ import {
   levelEffectsSection,
   rulesCitationList,
   rulesReferenceSection,
+  weaponRuleParts,
 } from "./rules-reference.js";
 
 const catalog = document.body.dataset.catalog;
@@ -376,6 +377,110 @@ function weaponPageSection(title, className, groups) {
   return section;
 }
 
+// Keep generated descriptions factual and limited to the exact published
+// profile data. Maintained rule summaries take precedence.
+function weaponProfileDescription(item) {
+  const profiles = item.profiles || [];
+  const descriptions = profiles.map((profile) => {
+    const ammunition = profile.ammunition_effects?.map((effect) => effect.name) || [];
+    const ammo = ammunition.length ? ammunition.join(" + ")
+      : profile.ammunition && !["-", "--"].includes(String(profile.ammunition))
+        ? String(profile.ammunition) + " Ammunition" : "";
+    const properties = [...new Set((profile.weapon_properties || []).map((property) => property.name))];
+    const groups = groupWeaponProperties(profile.trait_references || []);
+    const traits = [...new Set(groups.Traits.map((trait) => trait.name || trait.label).filter(Boolean))];
+    return { ammo, properties, traits, name: profile.mode || profile.name || item.name };
+  });
+  const paragraph = document.createElement("p");
+  paragraph.className = "detail-copy";
+  paragraph.dataset.provenance = "weapon-chart-description";
+  const list = (items) => new Intl.ListFormat("en").format(items);
+  const featureText = (values, kind) => values.length
+    ? `the ${list(values)} ${kind}${values.length === 1 ? "" : "s"}` : "";
+  if (descriptions.length === 1) {
+    const { ammo, properties, traits } = descriptions[0];
+    const features = [featureText(properties, "Weapon Property"), featureText(traits, "Trait")]
+      .filter(Boolean);
+    paragraph.textContent = ammo
+      ? `${item.name} uses ${ammo}${features.length ? `, with ${list(features)}` : ""}.`
+      : features.length ? `${item.name} has ${list(features)}.`
+        : `${item.name} has a published Weapon Chart profile; see the statistics below.`;
+  } else if (descriptions.length) {
+    const names = [...new Set(descriptions.map((profile) => profile.name))];
+    const allAmmo = [...new Set(descriptions.map((profile) => profile.ammo).filter(Boolean))];
+    const named = names.length > 1 && names.length <= 5 ? ` (${list(names)})` : "";
+    const shared = (key) => descriptions[0][key].filter((value) =>
+      descriptions.every((profile) => profile[key].includes(value)));
+    const features = [featureText(shared("properties"), "Weapon Property"),
+      featureText(shared("traits"), "Trait")].filter(Boolean);
+    const commonAmmo = allAmmo.length === 1 && descriptions.every((profile) => profile.ammo);
+    paragraph.textContent = `${item.name} has ${descriptions.length} profiles${named}.`
+      + (commonAmmo ? ` All use ${allAmmo[0]}.` : allAmmo.length
+        ? ` The profiles list ${list(allAmmo)}.` : "")
+      + (features.length ? ` They share ${list(features)}.` : "");
+  } else {
+    paragraph.textContent = `${item.name} has no standard Weapon Chart profile.`;
+  }
+  return paragraph;
+}
+
+function appendWeaponRule(rule, presentation, { primary = false, owner = rule.name, destination = null } = {}) {
+  const identity = rule.id ? `rule-${rule.id.replaceAll(":", "-")}` : null;
+  if (identity && presentation.ruleIds.has(identity)) return;
+  if (identity) presentation.ruleIds.add(identity);
+  const { description, details, relations, sources } = weaponRuleParts(rule);
+  // Only the first paragraph of the exact family definition introduces the
+  // Weapon. Shared definitions and mode/variant summaries stay scoped below it.
+  if (primary && description.firstElementChild) {
+    const intro = document.createElement("article");
+    intro.className = "weapon-description";
+    if (identity) intro.id = identity;
+    intro.append(description.firstElementChild);
+    presentation.description = intro;
+  }
+  details.prepend(...description.children);
+  const heading = (group) => {
+    const title = document.createElement("h3");
+    title.className = "detail-fact-heading";
+    title.textContent = owner;
+    group.prepend(title);
+  };
+  const identify = (group, attribute) => {
+    if (identity) group.dataset[attribute] = identity;
+  };
+  if (details.childElementCount) {
+    if (!destination && (!primary || owner !== presentation.name)) heading(details);
+    identify(details, "ruleDetailsFor");
+    if (identity && presentation.description?.id !== identity) {
+      details.id = identity;
+    }
+    if (destination) destination.append(details);
+    else presentation.supplements.push(details);
+  }
+  if (relations.childElementCount) {
+    for (const group of relations.children) group.firstElementChild?.remove();
+    identify(relations, "ruleRelationFor");
+    if (!primary) heading(relations);
+    presentation.relations.push(relations);
+  }
+  if (sources.childElementCount) {
+    identify(sources, "ruleSourceFor");
+    if (!primary) heading(sources);
+    presentation.sources.push(sources);
+  }
+  // Source-only records still need a visible, unique fragment target.
+  if (identity && !details.id && presentation.description?.id !== identity) {
+    if (relations.childElementCount) relations.id = identity;
+    else if (sources.childElementCount) sources.id = identity;
+    else {
+      heading(details);
+      details.id = identity;
+      if (destination) destination.append(details);
+      else presentation.supplements.push(details);
+    }
+  }
+}
+
 // Consolidate identical source locations without losing the exact owning profiles.
 function weaponChartSources(entries, profileCount) {
   const groups = new Map();
@@ -584,7 +689,13 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         if (footnotes) sources.append(footnotes);
       }
       if (profile.rules?.length) {
-        supplements.append(rulesReferenceSection(profile.rules, "Mode rules"));
+        if (presentation) {
+          for (const rule of profile.rules) {
+            appendWeaponRule(rule, presentation, { owner, destination: supplements });
+          }
+        } else {
+          supplements.append(rulesReferenceSection(profile.rules, "Mode rules"));
+        }
       }
       const sourceTraitSlugs = new Set(traitReferences.map((trait) => trait.slug));
       const relatedRules = ruleReferences.filter((reference) => (
@@ -763,12 +874,11 @@ function render(item) {
     includeSourceSummaries: catalog === "equipment",
   });
   const levelEffects = levelEffectsSection(item.rules);
-  const weaponPresentation = { name: item.name, supplements: [], sources: [], relations: [] };
+  const weaponPresentation = {
+    name: item.name, description: null, supplements: [], sources: [], relations: [], ruleIds: new Set(),
+  };
   const profiles = catalog === "weapons" && item.weapon_variants?.length
     ? weaponVariants(item.weapon_variants, item.profile_citations_available, item.rules || [], item.slug, weaponPresentation) : null;
-  const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
-  const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
-  const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
   // Named Mines need their specific Weapon Chart profile before the long
   // shared family reference. Chest Mine does not use that family rule.
   const mineFamily = catalog === "weapons"
@@ -776,22 +886,41 @@ function render(item) {
   const rules = mineFamily
     ? [...item.rules].sort((a, b) => Number(a.id === "weapon:mines") - Number(b.id === "weapon:mines"))
     : item.rules;
+  if (catalog === "weapons") {
+    const primary = (rules || []).find((rule) => rule.id === `weapon:${item.slug}`)
+      || (rules || []).find((rule) => rule.name === item.name);
+    if (primary) appendWeaponRule(primary, weaponPresentation, { primary: true });
+    if (!weaponPresentation.description) {
+      const description = document.createElement("div");
+      description.className = "weapon-description";
+      description.append(weaponProfileDescription(item));
+      weaponPresentation.description = description;
+    }
+    for (const rule of rules || []) {
+      if (rule !== primary) appendWeaponRule(rule, weaponPresentation);
+    }
+    for (const rule of variantRules) appendWeaponRule(rule, weaponPresentation);
+  }
+  const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
+  const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
+  const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
   const comparisons = comparisonSection(item.comparisons, "h2", item.name);
   const comparisonGrid = document.createElement("div");
   comparisonGrid.className = "rule-comparison-grid";
   if (comparisons) comparisonGrid.append(comparisons);
   if (modeRelations) comparisonGrid.append(modeRelations);
   content.replaceChildren(
+    ...(catalog === "weapons" ? [weaponPresentation.description] : []),
     ...(profiles ? [profiles] : []),
     ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
+    ...(catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
       pageTitle: catalog === "weapons" ? item.name : null,
     })] : []),
     ...(modeSupplements ? [modeSupplements] : []),
     ...(catalog === "weapons" && comparisonGrid.childElementCount ? [comparisonGrid] : comparisons ? [comparisons] : []),
     ...(context ? [context] : []),
     ...(levelEffects ? [levelEffects] : []),
-    ...(variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),
+    ...(catalog !== "weapons" && variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),
     ...(catalog === "equipment" && item.reference_only_variants?.length
       ? [referenceOnlyVariantsSection(item.reference_only_variants)] : []),
     ...(catalog === "traits" && item.description && !item.rules?.length

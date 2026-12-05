@@ -125,9 +125,12 @@ Use the heading Uses for a sole identically named Unit usage variant. With
 multiple usage variants, use a Uses section and label the identically named
 variant Base variant; retain distinct variant labels.
 Retain accessible profile identity and distinguish genuinely different modes
-and definitions. This is the initial Weapon presentation; rule-level source and
-relation consolidation, special profiles and passive Equipment remain follow-up
-work.
+and definitions. Place the exact family rule's first summary paragraph before
+the Weapon card; provide a factual profile-derived introduction if none exists.
+Place remaining rule text and facts under Additional rules, rule relations beside
+Compare, and citations and source context after Uses. Keep shared family,
+mode and variant rule anchors and source ownership intact. Special profiles
+and passive Equipment remain follow-up work.
 
 **Compare and Related rules:** Keep mechanical relationships distinct from
 editorial comparisons. On single-definition Skill pages, place both sections
