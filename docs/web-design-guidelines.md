@@ -827,7 +827,14 @@ usage sections; it owns the shared title, typed variant label, count and table.
 Use `catalog-width` for the shared wider catalog region, `card-grid` for peer
 cards that wrap according to available width, and `catalog-card` with
 `catalog-card-description` and `catalog-card-actions` for entries whose actions
-align at the bottom. Use `catalog-list-body` for responsive catalog insets.
+align at the bottom. Set `--card-grid-min-width` and `--card-grid-gap` when
+the content requires wider cards or a different gap. Use `catalog-list-body`
+for responsive catalog insets. Use `divided-list` and `divided-list-item`
+for border-separated reference records; `divided-list--tiles` allows compact
+search results to wrap into columns. Reuse `surface-titlebar--baseline` for
+record headings with adjacent metadata; the header wraps on narrow screens.
+Plain inputs use standard insets; only inputs in `search-input` reserve
+leading icon space. A lone field fills the mobile filter region.
 Use `paired-grid` for equal-width comparison regions that stack at 760px,
 `field` for both explicit and wrapping labels, and `field-action-row` for a
 field and its adjacent action. These patterns should not require page-specific

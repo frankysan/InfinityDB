@@ -447,9 +447,8 @@ html:not([data-developer-mode="true"])
 }
 
 .deployed-object-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
-  gap: var(--space-3);
+  --card-grid-min-width: 360px;
+  --card-grid-gap: var(--space-3);
 }
 
 .deployed-object-entry {
@@ -490,10 +489,6 @@ html:not([data-developer-mode="true"])
 .deployed-object-unit-uses {
   border-top: 1px solid var(--color-border-subtle);
   padding-top: var(--space-2);
-}
-
-.deployed-object-unit-uses > summary {
-  cursor: pointer;
 }
 
 .deployed-object-unit-uses > .detail-copy {

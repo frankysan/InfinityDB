@@ -57,7 +57,7 @@ are not retroactively relabeled.
   and shared Unit usage tables, plus a complete reference detail composition,
   peer catalog cards, responsive form controls, supplementary disclosures and
   reusable Unit profile layouts, grouped catalogs, configuration panels and
-  technical fact lists.
+  technical fact lists and divided search/reference collections.
 - **Data processing + Web backend + Web frontend:** Projected current accepted
   catalog comparisons into the Rules database, requiring explicit applicability
   and unambiguous endpoints for semantic comparisons. The catalog detail APIs

@@ -40,13 +40,13 @@ function matches(item, needle) {
 
 function entryNode(item) {
   const article = document.createElement("article");
-  article.className = "glossary-entry";
+  article.className = "divided-list-item glossary-entry";
   article.id = anchorId(item);
   article.tabIndex = -1;
   article.dataset.kind = item.kind;
 
   const header = document.createElement("header");
-  header.className = "glossary-entry-header";
+  header.className = "surface-titlebar surface-titlebar--baseline glossary-entry-header";
   const title = document.createElement("h3");
   if (item.embedded) {
     title.textContent = item.name;

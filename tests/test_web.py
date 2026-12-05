@@ -732,7 +732,9 @@ def test_army_overview_page_uses_canonical_armies_and_unit_links(app: Callable) 
         ".card-grid",
         {
             "display": "grid",
-            "grid-template-columns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            "grid-template-columns": (
+                "repeat(auto-fit, minmax(min(100%, var(--card-grid-min-width, 280px)), 1fr))"
+            ),
         },
     )
     assert_css_rule(

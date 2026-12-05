@@ -86,6 +86,54 @@ def chrome(weapon_app: Any, origin: str, pooled_chromium_browser: Any) -> Iterat
             browser.close()
 
 
+@pytest.mark.parametrize("width", (320, 390, 1440))
+def test_catalog_index_shared_layouts(origin: str, chrome: Any, width: int) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        for path, selector in (
+            ("/", ".landing-link-grid.paired-grid"),
+            ("/skills", "#catalog-table-container"),
+            ("/glossary?q=dodge", "#glossary-list.divided-list"),
+            ("/search?q=dodge", "#search-list.divided-list"),
+            ("/deployed-objects", "#deployed-list.card-grid"),
+        ):
+            page.goto(origin + path, wait_until="domcontentloaded")
+            layout = page.locator(selector)
+            layout.wait_for(state="visible", timeout=30000)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), path
+            if path == "/":
+                assert layout.evaluate(
+                    "node => getComputedStyle(node).gridTemplateColumns.split(' ').length"
+                ) == (2 if width > 760 else 1)
+            elif path == "/skills":
+                field = page.locator("#catalog-search")
+                assert field.evaluate("node => getComputedStyle(node).paddingInlineStart") == "12px"
+                if width <= 390:
+                    assert field.evaluate(
+                        "node => getComputedStyle(node.parentElement).gridColumn"
+                    ) == "1 / -1"
+            elif path.startswith("/search"):
+                assert page.locator("#search-query").evaluate(
+                    "node => getComputedStyle(node).paddingInlineStart"
+                ) == "37px"
+                assert layout.locator(".divided-list-item").count() > 0
+            elif path.startswith("/glossary"):
+                assert layout.locator(".divided-list-item").count() > 0
+            else:
+                assert layout.evaluate(
+                    "node => getComputedStyle(node)"
+                    ".getPropertyValue('--card-grid-min-width').trim()"
+                ) == "360px"
+                summary = layout.locator(".deployed-object-unit-uses summary").first
+                assert "▸" in summary.evaluate(
+                    "node => getComputedStyle(node, '::before').content"
+                )
+                summary.press("Enter")
+                assert summary.evaluate("node => node.parentElement.open")
+    finally:
+        page.close()
+
+
 CASES = (
     ("d-charges", "weapon:d-charges", {"CC Mode", "Demolition Mode"}, {70, 186}),
     ("disco-baller", "weapon:disco-baller", {None, "Disco Ball"}, {71, 186}),
@@ -919,6 +967,13 @@ def test_component_gallery_respects_developer_mode(
             assert abs(first_field["y"] - second_field["y"]) <= 1
         else:
             assert second_field["y"] >= first_field["y"] + first_field["height"]
+        divided = gallery.locator("#gallery-divided-list .divided-list").first
+        assert divided.evaluate("node => getComputedStyle(node).gap") == "1px"
+        tiles = gallery.locator("#gallery-result-tiles")
+        assert tiles.evaluate("node => node.scrollWidth <= node.clientWidth + 1")
+        assert tiles.locator(".divided-list-item").first.evaluate(
+            "node => getComputedStyle(node).flexWrap"
+        ) == "wrap"
         configuration = gallery.locator("#gallery-configuration")
         assert configuration.evaluate("node => getComputedStyle(node).flexDirection") == (
             "row" if width > 760 else "column"

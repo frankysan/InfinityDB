@@ -99,7 +99,10 @@ Use these links to jump directly to a workstream:
     and Army headings reuse the disclosure toggle. Army and Scenario catalogs
     share grouped layout; Scenario uses shared detail flow, selection panels,
     fact lists, clipping, compact surface bodies and panel disclosures.
-    Continue review with catalog/index and remaining comparison layouts.
+    Landing and deployed-object grids reuse the shared grid policies; search
+    and Glossary share divided collections and wrapping record headers. Plain
+    inputs no longer reserve icon space, and lone mobile fields span the filter
+    region. Continue with comparison and specialized reference layouts.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

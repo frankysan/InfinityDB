@@ -33,6 +33,8 @@ def main() -> int:
             "scenario-map-note", "fireteam-filter", "scenario-filter",
             "component-gallery-profiles", "unit-general-profile", "unit-army-heading",
             "component-gallery-facts", "scenario-setup", "its-catalog",
+            "landing-index", "skill-catalog", "glossary-list", "search-list",
+            "deployed-catalog", "component-gallery-lists",
         ),
     )
     parser.add_argument(
@@ -82,6 +84,12 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/", ".landing-link-grid", "landing-index"),
+            ("/skills", "#catalog-table-container", "skill-catalog"),
+            ("/glossary?q=dodge", "#glossary-list", "glossary-list"),
+            ("/search?q=dodge", "#search-list", "search-list"),
+            ("/deployed-objects", ".deployed-object-entry", "deployed-catalog"),
+            ("/component-gallery", "#gallery-divided-list", "component-gallery-lists"),
             ("/component-gallery", "#gallery-profile-layout", "component-gallery-profiles"),
             ("/component-gallery", "#gallery-fact-list", "component-gallery-facts"),
             ("/scenarios/domination?army_points=350", ".scenario-setup-card", "scenario-setup"),

@@ -138,6 +138,7 @@ function armyUsesSection(object) {
   const details = document.createElement("details");
   details.className = "deployed-object-unit-uses";
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   summary.textContent = `Unit uses (${uses.length} listed)`;
   details.append(summary);
   const description = document.createElement("p");
