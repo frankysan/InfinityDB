@@ -2,6 +2,7 @@ import { distanceUnit } from "./preferences.js";
 import { shareStateHref } from "./share-state.js";
 import { staticSymbolPath, unitSymbol } from "./unit-symbols.js";
 import { formatMovement, formatProfileItem } from "./unit-presentation.js";
+import { tableViewport } from "./view-components.js";
 
 function displayArmies(armies) {
   return [...armies].sort((left, right) => left.id - right.id);
@@ -244,6 +245,32 @@ function matchingContexts(unit) {
   }
   details.append(list);
   return details;
+}
+
+/** Render the shared, compact Unit usage table for reference pages. */
+export function unitUsageTable(units, captionText) {
+  const table = document.createElement("table");
+  table.className = "data-table--compact data-table--listing data-table--unit-list data-table--top-aligned data-table--interactive";
+  const caption = document.createElement("caption");
+  caption.className = "sr-only";
+  caption.textContent = captionText;
+  const head = document.createElement("thead");
+  const header = document.createElement("tr");
+  for (const [label, role, extra] of [
+    ["Unit", "primary", ""], ["Armies", "descriptor", ""], ["ID", "technical", "id-column"],
+  ]) {
+    const cell = document.createElement("th");
+    cell.scope = "col";
+    cell.className = `table-column--${role}`;
+    if (extra) cell.classList.add(extra);
+    cell.textContent = label;
+    header.append(cell);
+  }
+  head.append(header);
+  const body = document.createElement("tbody");
+  renderUnitRows(body, units);
+  table.append(caption, head, body);
+  return tableViewport(table);
 }
 
 /** Render catalog unit records with the shared Unit explorer presentation. */

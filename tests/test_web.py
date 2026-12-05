@@ -490,8 +490,11 @@ def test_browser_view_components_own_shared_presentation_primitives(app: Callabl
         "catalog-detail.js",
         "fireteams.js",
         "hacking-program-detail.js",
+        "orders-aros.js",
         "rules-reference.js",
         "skill.js",
+        "unit-compare.js",
+        "unit-list.js",
     )
     for asset in table_consumers:
         status, _, script = request(app, f"/static/{asset}")
@@ -932,7 +935,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert b'note.className = "developer-only table-column--descriptor";' in script
     assert b'if (!wildcard) appendVerifiedFtoSummary(name, member);' in script
     assert b'member.resolution !== "army"' in script
-    assert b'table.className = "data-table--reference";' in script
+    assert b'table.className = "data-table--reference data-table--fixed";' in script
     assert b'name.className = "table-column--primary";' in script
     assert (
         b'requirements.className = "table-column--descriptor fireteam-member-requirements";'
@@ -942,7 +945,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert b"const wildcardTeams = teams.filter((team) => team.is_wildcard);" in script
     assert b"if (wildcardTeams.length !== 1) return teams;" in script
     assert b".filter((team) => !team.is_wildcard)" in script
-    assert b'if (wildcard) name.append(badge("Wildcard"));' in script
+    assert b'if (wildcard) name.append(wildcardBadge());' in script
     assert b"appendMemberRow(member, { wildcard: true })" in script
     assert b'window.addEventListener("fireteamswildcardschange"' in script
     assert b"detail-badges fireteam-card-types" in script
@@ -992,7 +995,6 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     --table-cell-padding: 10px 8px;
     --table-heading-size: var(--font-size-xs);
     --table-cell-size: var(--font-size-sm);
-    width: 100%;
     min-width: 0;
   }"""
         in styles
@@ -1000,31 +1002,27 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert_css_rule(
         styles,
         ".fireteam-reference-table table",
-        {"min-width": "560px", "table-layout": "fixed"},
+        {"min-width": "560px"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table",
-        {"width": "min(720px, 100%)"},
+        {"--fireteam-level-width": "64px", "width": "min(720px, 100%)"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table .table-column--metric",
-        {"width": "64px", "text-align": "center"},
+        {"width": "var(--fireteam-level-width)", "text-align": "center"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table .table-column--descriptor",
-        {"width": "calc((100% - 64px) / 2)"},
+        {"width": "calc((100% - var(--fireteam-level-width)) / 2)"},
     )
     assert b'html[data-developer-mode="true"] .fireteam-card {' not in styles
-    assert_css_rule(styles, ".fireteam-member-table", {"border": "0"})
-    assert_css_rule(styles, ".fireteam-member-table table", {"min-width": "520px"})
-    assert_css_rule(
-        styles,
-        'html:not([data-developer-mode="true"]) .fireteam-member-table table',
-        {"width": "100%", "min-width": "0", "table-layout": "fixed"},
-    )
+    assert_css_rule(styles, ".data-table--fixed", {"table-layout": "fixed"})
+    assert script.count(b'data-table--reference data-table--fixed') == 2
+    assert b"    --fireteam-level-width: 52px;" in styles
     assert (
         b"""  .fireteam-member-table table {
     --table-heading-padding: 9px 10px;
@@ -1056,7 +1054,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert_css_rule(
         styles,
         'html[data-developer-mode="true"] .fireteam-member-table table',
-        {"min-width": "760px"},
+        {"min-width": "760px", "table-layout": "auto"},
     )
     assert_css_rule(
         styles,
@@ -3478,7 +3476,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     assert status == 200
     assert_css_rule(
         styles,
-        ".data-table--reference, .data-table--profile",
+        ".data-table--reference, .data-table--profile, .data-table--fixed",
         {"width": "100%"},
     )
     assert_css_rule(
@@ -3503,16 +3501,19 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     )
     assert_css_rule(
         styles,
-        ".data-table--unit-usage tbody th, .data-table--unit-usage tbody td",
+        ".data-table--top-aligned tbody th, .data-table--top-aligned tbody td",
         {"vertical-align": "top"},
     )
 
     status, _, skill = request(app, "/static/skill.js")
     assert status == 200
     assert b'data-table--compact data-table--reference' in skill
+    assert b'unitUsageTable(variant.units,' in skill
+    status, _, unit_list = request(app, "/static/unit-list.js")
+    assert status == 200
     assert (
         b'data-table--compact data-table--listing data-table--unit-list '
-        b'data-table--unit-usage data-table--interactive' in skill
+        b'data-table--top-aligned data-table--interactive' in unit_list
     )
     assert b'{ label: "Program", role: "primary" }' in skill
     assert b'{ label: "Attack MOD", role: "metric" }' in skill
@@ -3526,10 +3527,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     )
     assert b'tableViewport(' in catalog_detail
     assert b'data-table--compact data-table--profile weapon-statline' in catalog_detail
-    assert (
-        b'data-table--compact data-table--listing data-table--unit-list '
-        b'data-table--unit-usage data-table--interactive' in catalog_detail
-    )
+    assert b'unitUsageTable(variant.units,' in catalog_detail
     assert b'cell.className = "table-column--metric";' in catalog_detail
 
     status, _, hacking = request(app, "/static/hacking-program-detail.js")

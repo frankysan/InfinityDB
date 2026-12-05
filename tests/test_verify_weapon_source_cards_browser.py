@@ -903,6 +903,15 @@ def test_component_gallery_respects_developer_mode(
             "node => getComputedStyle(node, '::before').content"
         ) == ('"Ammunition"' if width <= 600 else "none")
         assert native.evaluate("node => node.parentElement.scrollWidth >= node.offsetWidth")
+        fixed = gallery.locator("#gallery-fixed-comparison")
+        assert fixed.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
+        assert fixed.locator("tbody td").first.evaluate(
+            "node => getComputedStyle(node).verticalAlign"
+        ) == "top"
+        usage = gallery.locator("#gallery-unit-usage .table-viewport table")
+        assert usage.locator("caption").text_content() == "Sample Unit usage"
+        assert usage.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
+        assert usage.locator("tbody th").inner_text() == "Zeros"
         checkbox = gallery.locator('.checkbox-control input[type="checkbox"]')
         assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
         checkbox.check()
@@ -921,6 +930,33 @@ def test_component_gallery_respects_developer_mode(
         )
         assert not gallery.is_visible()
         assert notice.is_visible()
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 320))
+def test_reference_pages_use_shared_unit_usage_table(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        for path, caption in (
+            ("/skills/dodge", "Units using this skill variant"),
+            ("/weapons/plasma-carbine", "Units using this variant"),
+        ):
+            page.goto(origin + path, wait_until="domcontentloaded")
+            section = page.locator(".usage-section-group details.army-profile").first
+            section.wait_for(state="visible")
+            section.evaluate("node => { node.open = true; }")
+            table = section.locator(".table-viewport > table")
+            table.wait_for(state="visible")
+            assert table.locator("caption").text_content() == caption
+            assert table.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
+            assert table.locator("tbody th.table-column--primary").count() > 0
+            assert table.locator("tbody td").first.evaluate(
+                "node => getComputedStyle(node).verticalAlign"
+            ) == "top"
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
     finally:
         page.close()
 

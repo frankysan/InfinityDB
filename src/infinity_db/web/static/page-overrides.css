@@ -173,21 +173,21 @@
 }
 
 .fireteam-reference-table {
+  --fireteam-level-width: 64px;
   width: min(720px, 100%);
 }
 
 .fireteam-reference-table table {
   min-width: 560px;
-  table-layout: fixed;
 }
 
 .fireteam-reference-table .table-column--metric {
-  width: 64px;
+  width: var(--fireteam-level-width);
   text-align: center;
 }
 
 .fireteam-reference-table .table-column--descriptor {
-  width: calc((100% - 64px) / 2);
+  width: calc((100% - var(--fireteam-level-width)) / 2);
 }
 
 .fireteam-reference-note {
@@ -260,22 +260,9 @@
   line-height: 1.5;
 }
 
-.fireteam-member-table {
-  border: 0;
-}
-
-.fireteam-member-table table {
-  min-width: 520px;
-}
-
-html:not([data-developer-mode="true"]) .fireteam-member-table table {
-  width: 100%;
-  min-width: 0;
-  table-layout: fixed;
-}
-
 html[data-developer-mode="true"] .fireteam-member-table table {
   min-width: 760px;
+  table-layout: auto;
 }
 
 .fireteam-member-table .table-column--primary {
@@ -390,7 +377,7 @@ html:not([data-developer-mode="true"])
   }
 
   .fireteam-reference-table {
-    margin-inline: 0;
+    --fireteam-level-width: 52px;
   }
 
   .fireteam-reference-table table {
@@ -398,21 +385,12 @@ html:not([data-developer-mode="true"])
     --table-cell-padding: 10px 8px;
     --table-heading-size: var(--font-size-xs);
     --table-cell-size: var(--font-size-sm);
-    width: 100%;
     min-width: 0;
   }
 
   .fireteam-reference-table th,
   .fireteam-reference-table td {
     white-space: normal;
-  }
-
-  .fireteam-reference-table .table-column--metric {
-    width: 52px;
-  }
-
-  .fireteam-reference-table .table-column--descriptor {
-    width: calc((100% - 52px) / 2);
   }
 }
 
@@ -1431,20 +1409,13 @@ svg.scenario-map .label {
   min-width: 0;
 }
 
-.comparison-table {
-  width: 100%;
-  table-layout: fixed;
-}
-
-.comparison-table th:first-child {
+.comparison-table .table-column--primary {
   width: 28%;
 }
 
 .comparison-table th,
 .comparison-table td {
-  vertical-align: top;
   overflow-wrap: anywhere;
-  white-space: normal;
 }
 
 .comparison-difference-label {

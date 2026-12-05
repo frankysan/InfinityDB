@@ -228,7 +228,7 @@ function renderTeam(team) {
   }
 
   const table = document.createElement("table");
-  table.className = "data-table--reference";
+  table.className = "data-table--reference data-table--fixed";
   const caption = document.createElement("caption");
   caption.className = "sr-only";
   caption.textContent = `${team.name || "Fireteam"} members`;
@@ -441,7 +441,7 @@ function renderReference(reference) {
   basis.className = "detail-copy";
   appendMaintainedText(basis, levels.fact_tokens?.basis, levelFacts.basis);
   const table = document.createElement("table");
-  table.className = "data-table--reference";
+  table.className = "data-table--reference data-table--fixed";
   const caption = document.createElement("caption");
   caption.className = "sr-only";
   caption.textContent = "Fireteam Level bonuses";

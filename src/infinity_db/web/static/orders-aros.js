@@ -1,6 +1,6 @@
 import { getOrdersAros } from "./api.js";
 import { writeHistoryUrl } from "./share-state.js";
-import { collectionLoadMessage } from "./view-components.js";
+import { collectionLoadMessage, tableViewport } from "./view-components.js";
 
 const state = document.getElementById("matrix-state");
 const target = document.getElementById("matrix-sections");
@@ -51,8 +51,6 @@ function renderSections(rows, destination, prefix, query) {
     number.textContent = String(visible.length);
     heading.append(title, number);
 
-    const viewport = document.createElement("div");
-    viewport.className = "table-viewport";
     const table = document.createElement("table");
     table.className = "data-table--listing";
     const caption = document.createElement("caption");
@@ -60,9 +58,14 @@ function renderSections(rows, destination, prefix, query) {
     caption.textContent = `${section.title} — N5.3 ${prefix ? "selected scenario" : "core"} reference`;
     const head = document.createElement("thead");
     const headers = document.createElement("tr");
-    for (const title of (prefix ? ["Action", "Source type", "Source"] : ["Action", "Source type"])) {
+    for (const [title, role] of [
+      ["Action", "primary"],
+      ["Source type", "descriptor"],
+      ...(prefix ? [["Source", "descriptor"]] : []),
+    ]) {
       const cell = document.createElement("th");
       cell.scope = "col";
+      cell.className = `table-column--${role}`;
       cell.textContent = title;
       headers.append(cell);
     }
@@ -92,8 +95,7 @@ function renderSections(rows, destination, prefix, query) {
       body.append(row);
     }
     table.append(caption, head, body);
-    viewport.append(table);
-    group.append(heading, viewport);
+    group.append(heading, tableViewport(table));
     fragment.append(group);
   }
   destination.replaceChildren(fragment);

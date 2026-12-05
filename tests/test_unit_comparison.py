@@ -64,7 +64,7 @@ def test_unit_comparison_browser() -> None:
                 pytest.skip(f"Chromium unavailable: {exc}")
             raise
         try:
-            for width in (1440, 390):
+            for width in (1440, 390, 320):
                 page = browser.new_page(viewport={"width": width, "height": 900})
                 route_browser_page(page, app, ORIGIN)
                 errors: list[str] = []
@@ -99,6 +99,17 @@ def test_unit_comparison_browser() -> None:
                 page.locator("#right-matches").select_option(index=1)
                 table = page.locator(".comparison-table")
                 table.wait_for(state="visible", timeout=30000)
+                assert table.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
+                assert table.locator("thead .table-column--primary").count() == 1
+                assert table.locator("thead .table-column--descriptor").count() == 2
+                assert table.locator("tbody td").first.evaluate(
+                    "node => getComputedStyle(node).verticalAlign"
+                ) == "top"
+                if width <= 760:
+                    assert table.evaluate("node => node.offsetWidth >= 520")
+                    assert table.evaluate(
+                        "node => node.parentElement.scrollWidth > node.parentElement.clientWidth"
+                    )
                 assert page.locator("#right-profile").input_value()
                 assert "Profile Skills" in table.inner_text()
                 assert "Loadout Weapons" in table.inner_text()

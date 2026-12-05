@@ -80,8 +80,10 @@ Use these links to jump directly to a workstream:
   - [ ] Review repeated responsive table-label styles and table geometry,
     preserving actual table semantics and distinct breakpoint needs.
     Shared mobile statistics rows and labels are consolidated; native Weapon
-    tables no longer require display-mode resets. Review remaining viewport
-    ownership and geometry, including Fireteam and comparison tables.
+    tables no longer require display-mode resets. Fireteam, Unit comparison and
+    Weapon family tables now share fixed-column layout, with semantic column
+    roles and intentional overflow. Catalog Unit usage shares one renderer.
+    Review remaining specialized table geometry during domain layout review.
   - [ ] Review route-specific surface, heading, control, metadata and source
     styles; migrate repeated roles into shared components and remove obsolete
     overrides. Extend the gallery with real reusable renderers as they become

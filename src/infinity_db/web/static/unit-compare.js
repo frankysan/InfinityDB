@@ -286,13 +286,16 @@ function render() {
     return;
   }
   status.textContent = "";
-  const table = node("table", null, "data-table--compact data-table--reference comparison-table");
+  const table = node("table", null,
+    "data-table--compact data-table--reference data-table--fixed data-table--top-aligned comparison-table");
   const caption = node("caption", "Current Army profile and loadout comparison", "sr-only");
   const head = node("thead");
   const header = node("tr");
-  for (const label of ["Attribute or capability", ...states.map((state, index) =>
-    `${index === 0 ? "A" : "B"} · ${state.unit.name}`)]) {
-    const th = node("th", label);
+  for (const [label, role] of [
+    ["Attribute or capability", "primary"],
+    ...states.map((state, index) => [`${index === 0 ? "A" : "B"} · ${state.unit.name}`, "descriptor"]),
+  ]) {
+    const th = node("th", label, `table-column--${role}`);
     th.scope = "col";
     header.append(th);
   }
@@ -304,12 +307,12 @@ function render() {
     if (differences.checked && !differs && !always) return;
     const tr = node("tr");
     if (differs) tr.className = "comparison-different";
-    const th = node("th", label);
+    const th = node("th", label, "table-column--primary");
     th.scope = "row";
     if (differs) th.append(node("span", " · differs", "comparison-difference-label"));
     tr.append(th);
     for (const value of values) {
-      const td = node("td");
+      const td = node("td", null, "table-column--descriptor");
       td.append(renderValue(value));
       tr.append(td);
     }

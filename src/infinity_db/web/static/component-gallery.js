@@ -2,6 +2,7 @@ import { developerModeEnabled } from "./preferences.js";
 import { ruleTag } from "./maintained-text.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { skillReferenceArticle } from "./rules-reference.js";
+import { unitUsageTable } from "./unit-list.js";
 
 const gallery = document.getElementById("component-gallery");
 const disabled = document.getElementById("gallery-disabled");
@@ -13,6 +14,10 @@ function syncVisibility() {
 }
 window.addEventListener("developermodechange", syncVisibility);
 syncVisibility();
+
+document.getElementById("gallery-unit-usage").append(unitUsageTable([
+  { id: 401, public_slug: "zeros", name: "Zeros", source_ids: [401], armies: [] },
+], "Sample Unit usage"));
 
 const categories = [
   ["automatic", "Automatic"],

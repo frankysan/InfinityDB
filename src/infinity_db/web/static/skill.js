@@ -2,7 +2,7 @@ import { formatSkillDistanceExtra } from "./distance.js";
 import { optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { renderUnitRows } from "./unit-list.js";
+import { unitUsageTable } from "./unit-list.js";
 import { comparisonSection, gameplayVariantRules, skillReferenceArticle, skillReferenceSection } from "./rules-reference.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
@@ -252,13 +252,7 @@ function variantSection(variant, parameterSemantics) {
   section.append(heading);
   section.addEventListener("toggle", () => {
     if (!section.open || section.dataset.loaded) return;
-    const table = document.createElement("table");
-    table.className = "data-table--compact data-table--listing data-table--unit-list data-table--unit-usage data-table--interactive";
-    table.innerHTML = "<caption class=\"sr-only\">Units using this skill variant</caption><thead><tr><th class=\"table-column--primary\" scope=\"col\">Unit</th><th class=\"table-column--descriptor\" scope=\"col\">Armies</th><th class=\"id-column table-column--technical\" scope=\"col\">ID</th></tr></thead>";
-    const body = document.createElement("tbody");
-    renderUnitRows(body, variant.units);
-    table.append(body);
-    section.append(tableViewport(table));
+    section.append(unitUsageTable(variant.units, "Units using this skill variant"));
     section.dataset.loaded = "true";
   });
   return section;

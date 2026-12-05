@@ -23,7 +23,9 @@ def main() -> int:
             "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
-            "component-gallery", "component-gallery-tables",
+            "component-gallery", "component-gallery-tables", "component-gallery-fixed-tables",
+            "fireteam-reference-table", "fireteam-member-table", "unit-comparison",
+            "fireteam-member-table-developer",
         ),
     )
     parser.add_argument(
@@ -72,6 +74,15 @@ def main() -> int:
         cases.append((
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
+        cases += [
+            ("/component-gallery", "#gallery-fixed-comparison", "component-gallery-fixed-tables"),
+            ("/fireteams", ".fireteam-reference-table", "fireteam-reference-table"),
+            ("/fireteams?army=military-orders", ".fireteam-member-table thead",
+             "fireteam-member-table"),
+            ("/fireteams?army=military-orders", ".fireteam-member-table thead",
+             "fireteam-member-table-developer"),
+            ("/unit-compare?left=198&right=300", ".comparison-table thead", "unit-comparison"),
+        ]
         cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
@@ -87,13 +98,15 @@ def main() -> int:
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
-                    if name.startswith("component-gallery"):
-                        page.locator("#developer-mode-toggle").evaluate(
-                            """node => {
-                              node.checked = true;
-                              node.dispatchEvent(new Event('change'));
-                            }"""
-                        )
+                    developer = name.startswith("component-gallery") or name.endswith("-developer")
+                    page.locator("#developer-mode-toggle").evaluate(
+                        """(node, enabled) => {
+                          if (node.checked !== enabled) {
+                            node.checked = enabled;
+                            node.dispatchEvent(new Event('change'));
+                          }
+                        }""", developer,
+                    )
                     target = page.locator(selector).first
                     target.wait_for(state="visible", timeout=30000)
                     for palette in palettes:

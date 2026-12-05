@@ -868,6 +868,20 @@ Compact tables may reduce padding or type size, but compact density must not imp
 
 Do not use a density modifier as a substitute for defining proper column behavior.
 
+Use `data-table--fixed` when the entire table fills its viewport and
+column geometry must not depend on the longest cell. Domain components
+retain their meaningful column proportions and minimum widths; in particular
+Fireteam member tables switch to automatic layout for the additional developer
+columns, and Unit comparison tables scroll when too narrow. Use
+`data-table--top-aligned` for multi-line comparative or usage rows that should
+align at the top. Assign semantic roles to headings as well as data cells.
+Use the shared `unitUsageTable()` renderer for catalog Unit usage tables
+rather than recreating the table header, body and viewport per domain.
+
+A surface body is a single-column grid with a shrinkable track
+(`minmax(0, 1fr)`), so nested table viewports remain within the surface
+rather than expanding the track to a table's minimum content width.
+
 ### The table viewport owns overflow
 
 Cells should not individually solve insufficient horizontal space through arbitrary clipping or emergency wrapping. The table viewport decides whether the table may overflow horizontally, and the table's responsive policy decides whether a structural transformation is warranted.

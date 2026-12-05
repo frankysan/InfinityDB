@@ -3,7 +3,7 @@ import { distanceUnit, optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { appendMaintainedText, ruleTag } from "./maintained-text.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { renderUnitRows } from "./unit-list.js";
+import { unitUsageTable } from "./unit-list.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
 import { exactVariantUsageSection, loadExactVariantUsage } from "./variant-usage.js";
@@ -579,10 +579,12 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const statCaption = document.createElement("caption");
       statCaption.className = "sr-only";
       statCaption.textContent = `${profileTitle} statistics`;
-      statTable.innerHTML = "<thead><tr><th class=\"table-column--descriptor\" scope=\"col\">Ammunition</th><th class=\"table-column--metric\" scope=\"col\">B</th><th class=\"table-column--metric\" scope=\"col\">PS</th><th class=\"table-column--metric\" scope=\"col\">Saving</th></tr></thead>";
+      statTable.innerHTML = "<thead><tr><th class=\"table-column--descriptor\" scope=\"col\">Ammunition</th><th class=\"table-column--metric\" scope=\"col\">B</th><th class=\"table-column--metric\" scope=\"col\">PS</th><th class=\"table-column--metric weapon-saving-column\" scope=\"col\">Saving</th></tr></thead>";
       statTable.prepend(statCaption);
       const statRow = document.createElement("tr");
-      if (!presentation) {
+      if (presentation) {
+        statTable.classList.add("data-table--fixed");
+      } else {
         statTable.classList.add("data-table--stacked");
         statRow.classList.add("table-row--stacked");
       }
@@ -600,6 +602,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       ]) {
         const cell = document.createElement("td");
         cell.className = `table-column--${role}`;
+        if (statLabel === "Saving") cell.classList.add("weapon-saving-column");
         cell.dataset.label = statLabel;
         if (statLabel === "Ammunition") {
           appendWeaponAmmunition(cell, profile, ammunitionRule?.public_reference);
@@ -634,6 +637,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       if (modifiers.some(Boolean)) {
         const rangeTable = document.createElement("table");
         rangeTable.className = "data-table--compact weapon-ranges";
+        if (presentation) rangeTable.classList.add("data-table--fixed");
         const rangeCaption = document.createElement("caption");
         rangeCaption.className = "sr-only";
         rangeCaption.textContent = `${profileTitle} range modifiers`;
@@ -766,13 +770,7 @@ function usageSections(item) {
       section.append(summary);
       section.addEventListener("toggle", () => {
         if (!section.open || section.dataset.loaded) return;
-        const table = document.createElement("table");
-        table.className = "data-table--compact data-table--listing data-table--unit-list data-table--unit-usage data-table--interactive";
-        table.innerHTML = "<caption class=\"sr-only\">Units using this variant</caption><thead><tr><th class=\"table-column--primary\" scope=\"col\">Unit</th><th class=\"table-column--descriptor\" scope=\"col\">Armies</th><th class=\"id-column table-column--technical\" scope=\"col\">ID</th></tr></thead>";
-        const body = document.createElement("tbody");
-        renderUnitRows(body, variant.units);
-        table.append(body);
-        section.append(tableViewport(table));
+        section.append(unitUsageTable(variant.units, "Units using this variant"));
         section.dataset.loaded = "true";
       });
       return section;
