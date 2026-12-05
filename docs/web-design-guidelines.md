@@ -835,6 +835,8 @@ search results to wrap into columns. Reuse `surface-titlebar--baseline` for
 record headings with adjacent metadata; the header wraps on narrow screens.
 Plain inputs use standard insets; only inputs in `search-input` reserve
 leading icon space. A lone field fills the mobile filter region.
+Use `filters--stacked` for multiple full-width mobile controls and
+`section-heading--stacked` where a long heading and count need separate rows.
 Use `paired-grid` for equal-width comparison regions that stack at 760px,
 `field` for both explicit and wrapping labels, and `field-action-row` for a
 field and its adjacent action. These patterns should not require page-specific
@@ -856,7 +858,12 @@ facts, with `fact-list--technical` for monospaced values,
 Use `surface-body--compact` for tight supplementary content panels,
 `surface-body--ruled` for a leading divider, and `surface-title` for a
 heading inside a surface. `disclosure-toggle--panel` supplies shared panel
-insets; `disclosure-toggle--ruled` adds an open-state divider.
+insets; `disclosure-toggle--ruled` adds an open-state divider. Use
+`surface-body--flow` for direct content without default paragraph margins,
+and `surface-body--inset` for a padded standalone reference surface. Override
+`--surface-body-gap`, `--surface-body-padding` or
+`--disclosure-panel-inset` locally when content requires distinct geometry.
+Source discrepancies retain provenance colors when using shared disclosures.
 
 Use `disclosure-toggle` on native summary elements for shared open/closed
 indicators and focus treatment, with `disclosure-title` and `disclosure-hint`

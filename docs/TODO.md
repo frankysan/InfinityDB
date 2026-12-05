@@ -105,7 +105,10 @@ Use these links to jump directly to a workstream:
     region. Comparison pages and Fireteam charts share section stacks;
     Fireteam cards use reading widths and shared heading/table policies,
     while snapshot report disclosures use the native shared toggle.
-    Continue with Orders and AROs, Restrictions, FAQ and release history.
+    Orders and AROs and release history use bounded stacks; Restrictions and
+    FAQ use shared surface flow and responsive insets. Source discrepancies
+    and release notes reuse native disclosure styling. Continue with the
+    final ownership and obsolete-selector review.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

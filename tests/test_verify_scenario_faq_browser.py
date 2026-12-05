@@ -1553,13 +1553,17 @@ def test_faq_single_source_line_and_card_separation(
         assert cards.count() >= minimum_cards
         for i in range(cards.count()):
             card = cards.nth(i)
+            assert card.evaluate("node => getComputedStyle(node).rowGap") == "12px"
+            assert card.locator("h3").evaluate(
+                "node => getComputedStyle(node).backgroundColor"
+            ) == "rgba(0, 0, 0, 0)"
             source = card.locator(".faq-publication-source")
             assert source.count() == 1
             assert source.locator(".rules-provenance-label").inner_text().strip() == "Sources:"
             assert source.locator("a").count() == 1
             assert "date anchor" not in source.inner_text()
             assert card.evaluate(
-                "(node) => parseFloat(getComputedStyle(node).paddingLeft) >= 16"
+                "(node) => parseFloat(getComputedStyle(node).paddingLeft) >= 18"
             )
             if i:
                 previous = cards.nth(i - 1).bounding_box()
@@ -4859,7 +4863,9 @@ def test_fireteam_faq_discloses_real_source_conflict_not_language_omission(
         assert summary.is_visible()
         assert "Source discrepancy" in summary.inner_text()
         assert not warning.evaluate("(node) => node.open")
-        summary.click()
+        assert "▸" in summary.evaluate("node => getComputedStyle(node, '::before').content")
+        summary.press("Enter")
+        assert "▾" in summary.evaluate("node => getComputedStyle(node, '::before').content")
         assert warning.evaluate("(node) => node.open")
         explanation = warning.locator(".detail-source")
         assert explanation.is_visible()

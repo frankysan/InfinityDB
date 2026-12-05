@@ -1002,6 +1002,14 @@ def test_component_gallery_respects_developer_mode(
         assert stack.locator(".surface-titlebar").evaluate(
             "node => getComputedStyle(node).flexDirection"
         ) == ("column" if width <= 600 else "row")
+        inset = gallery.locator("#gallery-inset-panel")
+        assert inset.evaluate("node => getComputedStyle(node).paddingLeft") == (
+            "24px" if width > 700 else "16px"
+        )
+        assert inset.evaluate("node => getComputedStyle(node).rowGap") == "16px"
+        assert inset.locator("p.detail-copy").evaluate(
+            "node => getComputedStyle(node).marginTop"
+        ) == "0px"
         note = gallery.locator("#gallery-supplementary")
         assert note.locator(".surface-note--before").evaluate(
             "node => getComputedStyle(node).borderBottomWidth"

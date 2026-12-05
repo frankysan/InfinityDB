@@ -97,8 +97,17 @@ def test_orders_aros_page_renders_and_filters_without_overflow(
         assert page.locator("#matrix-sections tbody tr").count() == 57
         assert page.locator("#matrix-state").inner_text() == ""
         reference = page.locator("#matrix-sections")
+        assert reference.evaluate("node => getComputedStyle(node).rowGap") == "24px"
+        assert reference.evaluate("node => node.offsetWidth <= 860")
         groups = reference.locator(":scope > .orders-aros-group")
         assert groups.count() == 4
+        if width <= 390:
+            search_box = page.locator("#matrix-search").bounding_box()
+            select_box = page.locator("#matrix-scenario").bounding_box()
+            assert search_box and select_box
+            assert search_box["width"] >= 220
+            assert abs(search_box["width"] - select_box["width"]) <= 1
+            assert search_box["y"] + search_box["height"] <= select_box["y"]
         group_box = groups.first.bounding_box()
         parent_box = reference.bounding_box()
         assert group_box and parent_box
@@ -223,6 +232,10 @@ def test_orders_aros_scenario_context_stays_separate_and_deep_links(
             timeout=15000,
         )
         assert scoped.is_visible()
+        if width <= 390:
+            heading = scoped.locator(":scope > .section-heading")
+            assert heading.evaluate("node => getComputedStyle(node).flexDirection") == "column"
+            assert heading.evaluate("node => node.scrollWidth <= node.clientWidth + 1")
         _assert_card_gap(page, ".orders-aros-controls", "#scenario-matrix")
         _assert_card_gap(page, "#scenario-matrix", "#matrix-sections > section:first-child")
         assert scenario.title() in page.locator("#scenario-matrix-title").inner_text()

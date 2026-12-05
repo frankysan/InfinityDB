@@ -36,6 +36,8 @@ def main() -> int:
             "landing-index", "skill-catalog", "glossary-list", "search-list",
             "deployed-catalog", "component-gallery-lists",
             "component-gallery-stack", "fireteam-card", "snapshot-input",
+            "component-gallery-inset", "orders-aros", "restrictions", "faq-warning",
+            "orders-aros-scenario",
         ),
     )
     parser.add_argument(
@@ -85,6 +87,11 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-inset-panel", "component-gallery-inset"),
+            ("/orders-aros?scenario=domination", ".orders-aros-controls", "orders-aros"),
+            ("/orders-aros?scenario=domination", "#scenario-matrix", "orders-aros-scenario"),
+            ("/rules/restrictions", "#restrictions", "restrictions"),
+            ("/fireteams", ".faq-source-discrepancy", "faq-warning"),
             ("/component-gallery", "#gallery-section-stack", "component-gallery-stack"),
             ("/fireteams?army=military-orders", ".fireteam-card", "fireteam-card"),
             ("/snapshot-compare", "#snapshot-report", "snapshot-input"),

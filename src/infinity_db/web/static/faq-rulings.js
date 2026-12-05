@@ -32,11 +32,11 @@ export function faqRulingsSection(items) {
 
   for (const ruling of items) {
     const card = document.createElement("article");
-    card.className = "surface surface--subtle detail-section faq-ruling faq-dated-clarification";
+    card.className = "surface surface--subtle surface-body surface-body--flow detail-section faq-ruling faq-dated-clarification";
     card.setAttribute("data-provenance", "source-faq");
 
     const question = document.createElement("h3");
-    question.className = "surface-titlebar surface-titlebar--subtle";
+    question.className = "surface-title surface-title--small";
     question.textContent = ruling.question;
     const answer = document.createElement("p");
     answer.className = "detail-copy";
@@ -55,6 +55,7 @@ export function faqRulingsSection(items) {
       discrepancy.className = "faq-source-discrepancy";
       discrepancy.setAttribute("data-provenance", "source-discrepancy");
       const label = document.createElement("summary");
+      label.className = "disclosure-toggle";
       label.textContent = "Source discrepancy — cited publications differ";
       const explanation = document.createElement("p");
       explanation.className = "detail-source";

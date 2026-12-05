@@ -63,7 +63,7 @@ export function restrictionsSection(data) {
   }
   const section = document.createElement("section");
   section.id = "restrictions";
-  section.className = "surface surface--clipped content-frame restrictions-reference";
+  section.className = "surface surface--clipped content-frame surface-body surface-body--inset surface-body--flow restrictions-reference";
   section.setAttribute("aria-labelledby", "restrictions-heading");
 
   const heading = document.createElement("div");
@@ -81,7 +81,7 @@ export function restrictionsSection(data) {
 
   for (const row of data.rows) {
     const article = document.createElement("article");
-    article.className = "detail-section restrictions-subject";
+    article.className = "detail-section section-stack restrictions-subject";
     article.id = `restriction-${row.id}`;
     const h3 = document.createElement("h3");
     h3.className = "detail-fact-heading";

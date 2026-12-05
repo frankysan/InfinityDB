@@ -263,14 +263,9 @@ html:not([data-developer-mode="true"])
 }
 
 .changes-list {
-  display: grid;
-  gap: var(--space-3);
-  width: min(980px, 100%);
-  margin-bottom: 48px;
-}
-
-.changes-release {
-  overflow: hidden;
+  --section-stack-gap: var(--space-3);
+  --reference-reading-width: 980px;
+  margin-bottom: var(--detail-end-space);
 }
 
 .changes-release--unreleased {
@@ -294,10 +289,6 @@ html:not([data-developer-mode="true"])
   font-size: var(--font-size-sm);
 }
 
-.changes-release-body {
-  padding: 0;
-}
-
 .changes-player-summary {
   padding: 20px 24px 22px;
 }
@@ -315,16 +306,12 @@ html:not([data-developer-mode="true"])
 }
 
 .changes-details {
+  --disclosure-panel-inset: 24px;
   border-top: 1px solid var(--color-border-default);
-}
-
-.changes-details > .disclosure-toggle {
-  padding: 14px 24px;
 }
 
 .changes-details-body {
   padding: 0 24px 10px;
-  border-top: 1px solid var(--color-border-subtle);
 }
 
 .changes-category {
@@ -382,8 +369,8 @@ html:not([data-developer-mode="true"])
     padding-inline: 18px;
   }
 
-  .changes-details > .disclosure-toggle {
-    padding-inline: 18px;
+  .changes-details {
+    --disclosure-panel-inset: 18px;
   }
 
   .changes-details-hint {
@@ -458,33 +445,15 @@ html:not([data-developer-mode="true"])
   margin-block: var(--space-2);
 }
 
-/* Orders and ARO tables should fill their reference region, not shrink to labels. */
-.orders-aros-controls,
-.orders-aros-scenario,
-#matrix-sections,
-#scenario-matrix-sections {
-  width: min(860px, 100%);
+/* Orders and ARO tables share a bounded reference stack. */
+.orders-aros-reference {
+  --reference-reading-width: 860px;
+  --section-stack-gap: var(--space-3);
 }
 
 .orders-aros-controls,
 .orders-aros-scenario {
-  margin-block-end: var(--space-3);
-}
-
-#matrix-sections,
-#scenario-matrix-sections {
-  display: grid;
-  gap: var(--space-3);
-}
-
-.orders-aros-group {
   width: 100%;
-  min-width: 0;
-}
-
-.orders-aros-intro {
-  margin: 0;
-  padding: var(--space-2) 26px 0;
 }
 
 .faq-rulings {
@@ -499,18 +468,12 @@ html:not([data-developer-mode="true"])
 
 /* Dated FAQ clarifications are source publications, not generic "new" rules. */
 .faq-dated-clarification {
-  display: grid;
-  gap: 12px;
-  padding: var(--space-2) 18px;
+  --surface-body-padding: var(--space-2) 18px;
 }
 
-.faq-dated-clarification > .surface-titlebar {
-  padding: 0;
-  background: transparent;
-}
-
-.faq-dated-clarification > p {
-  margin: 0;
+.faq-dated-clarification > .surface-title {
+  color: var(--color-text-heading);
+  font-weight: 600;
 }
 
 .exact-variant-usage {
@@ -524,9 +487,12 @@ html:not([data-developer-mode="true"])
 }
 
 .faq-source-discrepancy summary {
-  cursor: pointer;
   color: inherit;
   font-weight: 650;
+}
+
+.faq-source-discrepancy .disclosure-toggle::before {
+  color: inherit;
 }
 
 .faq-source-discrepancy .detail-source {
@@ -536,39 +502,28 @@ html:not([data-developer-mode="true"])
 
 /* The source-scoped Restrictions chart is a standalone General Rules page. */
 #restrictions-content {
-  width: min(960px, 100%);
+  --reference-reading-width: 960px;
 }
 
 .restrictions-reference {
-  display: grid;
   width: 100%;
-  gap: var(--space-2);
-  padding: var(--space-3);
 }
 
 .restrictions-reference > .section-heading {
   padding: 0;
 }
 
-.restrictions-reference > p,
+.restrictions-subject {
+  --section-stack-gap: var(--space-1);
+}
+
 .restrictions-subject > p,
 .restrictions-subject > .reference-usage-list {
   margin: 0;
 }
 
-.restrictions-subject {
-  display: grid;
-  gap: var(--space-1);
-}
-
 .restrictions-reference [id^="restriction-"] {
   scroll-margin-top: 6rem;
-}
-
-@media (max-width: 700px) {
-  .restrictions-reference {
-    padding: var(--space-2);
-  }
 }
 
 /* Scenario browser */

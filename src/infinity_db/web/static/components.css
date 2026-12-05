@@ -687,8 +687,8 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 .surface-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
-  padding: 12px 18px 16px;
+  gap: var(--surface-body-gap, 12px);
+  padding: var(--surface-body-padding, 12px 18px 16px);
 }
 
 /* Compact content panels own their spacing rather than child margins. */
@@ -697,8 +697,24 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: 12px 16px 16px;
 }
 
-.surface-body--compact > :is(h3, h4, p, ul, dl) {
+.surface-body.surface-body--flow {
+  padding: var(--surface-body-padding, 12px 18px 16px);
+}
+
+.surface-body--compact > :is(h3, h4, p, ul, dl),
+.surface-body--flow > :is(h3, h4, p, ul, dl) {
   margin: 0;
+}
+
+.surface-body--inset {
+  --surface-body-gap: var(--space-2);
+  --surface-body-padding: var(--space-3);
+}
+
+@media (max-width: 700px) {
+  .surface-body--inset {
+    --surface-body-padding: var(--space-2);
+  }
 }
 
 .surface-body--ruled {
@@ -1515,7 +1531,7 @@ details[open] > .disclosure-toggle::before {
 }
 
 .disclosure-toggle--panel {
-  padding: 14px 16px;
+  padding: 14px var(--disclosure-panel-inset, 16px);
 }
 
 details[open] > .disclosure-toggle--ruled {
@@ -5313,6 +5329,19 @@ html[data-distance-unit="in"] .unit-extended-statline {
     padding: 21px 17px 0;
   }
 
+  .section-heading--stacked {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: var(--space-1);
+  }
+
+  .section-heading--stacked > .section-index {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   .section-index {
     font-size: var(--font-size-xs);
     letter-spacing: .6px;
@@ -5323,6 +5352,15 @@ html[data-distance-unit="in"] .unit-extended-statline {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 16px 12px;
     padding: 21px 17px;
+  }
+
+  .filters--stacked {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filters--stacked > .field {
+    min-width: 0;
+    width: 100%;
   }
 
   .army-field,

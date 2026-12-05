@@ -231,7 +231,7 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
 
     rendered: list[str] = []
     for release in releases:
-        classes = "surface changes-release"
+        classes = "surface surface--clipped changes-release"
         heading = "Unreleased" if release.version is None else f"Version {release.version}"
         if release.released_on is None:
             classes += " changes-release--unreleased"
@@ -262,7 +262,8 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
         if detail_sections:
             details_markup = (
                 '<details class="changes-details">'
-                '<summary class="disclosure-toggle">'
+                '<summary class="disclosure-toggle disclosure-toggle--panel '
+                'disclosure-toggle--ruled">'
                 '<span class="disclosure-title changes-details-title">Detailed changes</span>'
                 '<span class="disclosure-hint changes-details-hint">Full release notes</span>'
                 "</summary>"
