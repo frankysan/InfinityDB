@@ -148,7 +148,7 @@ function rowCard(row) {
   const summary = node("summary");
   summary.append(node("strong", kindLabels[row.kind] + " · " + row.title),
     node("span", row.member + " · " + readable(row.category) + " · " + classificationLabels[row.classification],
-      "detail-copy snapshot-change-meta"));
+      "metadata-line snapshot-change-meta"));
   details.append(summary);
   // Build large before/after payloads only when a row is opened.
   details.addEventListener("toggle", () => {

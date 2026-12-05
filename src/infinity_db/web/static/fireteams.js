@@ -151,7 +151,7 @@ function appendMemberDetails(cell, member) {
   }
   if (labels.length) {
     const terms = document.createElement("span");
-    terms.className = "fireteam-member-note";
+    terms.className = "metadata-line fireteam-member-note";
     terms.textContent = `Chart terms: ${labels.join(", ")}`;
     cell.append(terms);
   }
@@ -188,7 +188,7 @@ function appendVerifiedFtoSummary(cell, member) {
       || !member.unit || !member.fto_marker || !(member.loadouts || []).length) return;
   const marker = member.fto_marker === "generic" ? "FTO" : `FTO-${member.fto_marker}`;
   const summary = document.createElement("span");
-  summary.className = "fireteam-member-fto-summary";
+  summary.className = "metadata-line fireteam-member-fto-summary";
   const names = member.loadouts.map((loadout) => loadout.name).filter(Boolean);
   if (!names.length) return;
   summary.textContent = `${marker} profile${names.length === 1 ? "" : "s"}: ${names.join("; ")}`;
@@ -214,7 +214,7 @@ function renderTeam(team) {
 
   if (team.observation) {
     const observation = document.createElement("p");
-    observation.className = "fireteam-observation";
+    observation.className = "surface-note surface-note--before fireteam-observation";
     observation.textContent = team.observation;
     article.append(observation);
   }
@@ -257,13 +257,13 @@ function renderTeam(team) {
     name.append(memberName(member));
     if (member.comment) {
       const annotation = document.createElement("span");
-      annotation.className = "fireteam-member-note fireteam-member-annotation";
+      annotation.className = "metadata-line fireteam-member-note fireteam-member-annotation";
       annotation.textContent = `Chart note: ${member.comment}`;
       name.append(annotation);
     }
     for (const issue of member.reference_issues || []) {
       const notice = document.createElement("span");
-      notice.className = "fireteam-member-note fireteam-member-verification";
+      notice.className = "metadata-line fireteam-member-note fireteam-member-verification";
       notice.textContent = `Needs verification: ${issue.message}`;
       name.append(notice);
     }
@@ -279,7 +279,7 @@ function renderTeam(team) {
     note.className = "developer-only table-column--descriptor";
     note.textContent = member.comment || "—";
     const developer = document.createElement("span");
-    developer.className = "developer-only fireteam-member-developer";
+    developer.className = "developer-only metadata-line fireteam-member-developer";
     developer.textContent = `Resolution: ${member.resolution}; source member #${member.source_member_id}`;
     note.append(developer);
     row.append(name, requirements, fto, note);

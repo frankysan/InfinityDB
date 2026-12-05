@@ -263,7 +263,7 @@ export function unitUsageDisclosure(variant, titleText, captionText, headingTag 
   const section = document.createElement("details");
   section.className = "surface surface--clipped content-frame army-profile";
   const summary = document.createElement("summary");
-  summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title usage-disclosure-title";
+  summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title disclosure-toggle usage-disclosure-title";
   const title = document.createElement(headingTag);
   title.textContent = titleText;
   const count = document.createElement("span");

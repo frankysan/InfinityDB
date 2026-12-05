@@ -1294,44 +1294,58 @@ h1>span {
   width: 100%;
 }
 
-.profile-notation-help>summary {
+.disclosure-toggle {
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-3);
-  padding: 14px 16px;
+  justify-content: flex-start;
+  gap: var(--space-1);
   cursor: pointer;
   list-style: none;
 }
 
-.profile-notation-help>summary::-webkit-details-marker {
+.disclosure-toggle::-webkit-details-marker {
   display: none;
 }
 
-.profile-notation-help>summary::before {
+.disclosure-toggle::before {
   content: "▸";
   flex: 0 0 auto;
   color: var(--color-action-primary);
 }
 
-.profile-notation-help[open]>summary::before {
+details[open] > .disclosure-toggle::before {
   content: "▾";
 }
 
-.profile-help-summary-title {
-  margin-right: auto;
+.disclosure-toggle:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: -2px;
+}
+
+.disclosure-title {
+  min-width: 0;
+  margin: 0;
+  margin-inline-end: auto;
   color: var(--color-text-primary);
-  font-family: var(--font-family-display);
   font-weight: 600;
 }
 
-.profile-help-summary-hint,
-.profile-help-entry p {
+.disclosure-hint {
+  margin-inline-start: auto;
   color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
 }
 
-.profile-help-summary-hint {
-  font-size: var(--font-size-sm);
+.profile-notation-help > .disclosure-toggle {
+  padding: 14px 16px;
+}
+
+.profile-help-summary-title {
+  font-family: var(--font-family-display);
+}
+
+.profile-help-entry p {
+  color: var(--color-text-secondary);
 }
 
 .profile-help-body {
@@ -2174,6 +2188,30 @@ a.rule-tag:focus-visible {
   font-size: var(--font-size-sm);
 }
 
+.metadata-line {
+  display: block;
+  margin-top: 5px;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+.surface-note {
+  margin: 0;
+  padding: 10px 16px 12px;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.surface-note--before {
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.surface-note--after {
+  border-top: 1px solid var(--color-border-subtle);
+}
+
 .unit-filtered-notice {
   padding: 18px 20px;
 }
@@ -2466,7 +2504,7 @@ a.rule-tag:focus-visible {
 }
 
 .usage-disclosure-title > :is(h2, h3, strong) {
-  flex: 1 1 220px;
+  flex: 1 1 140px;
   min-width: 0;
   margin: 0;
   font-size: var(--font-size-base);
@@ -2752,6 +2790,22 @@ h2 {
   align-items: end;
   gap: 18px;
   padding: 24px 26px 25px;
+}
+
+.filters--single {
+  display: block;
+  padding: 20px 24px;
+}
+
+.filters--single > .field {
+  width: min(420px, 100%);
+}
+
+@media (max-width: 700px) {
+  .filters.filters--single {
+    display: block;
+    padding: var(--space-2) 17px;
+  }
 }
 
 .unit-filters {

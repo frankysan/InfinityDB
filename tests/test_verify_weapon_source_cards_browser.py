@@ -919,6 +919,26 @@ def test_component_gallery_respects_developer_mode(
             assert abs(first_field["y"] - second_field["y"]) <= 1
         else:
             assert second_field["y"] >= first_field["y"] + first_field["height"]
+        disclosure_example = gallery.locator("#gallery-disclosure")
+        toggle = disclosure_example.locator("summary")
+        assert "▸" in toggle.evaluate("node => getComputedStyle(node, '::before').content")
+        toggle.focus()
+        assert toggle.evaluate("node => node.matches(':focus-visible')")
+        toggle.press("Enter")
+        assert disclosure_example.evaluate("node => node.open")
+        assert "▾" in toggle.evaluate("node => getComputedStyle(node, '::before').content")
+        toggle.press("Space")
+        assert not disclosure_example.evaluate("node => node.open")
+        note = gallery.locator("#gallery-supplementary")
+        assert note.locator(".surface-note--before").evaluate(
+            "node => getComputedStyle(node).borderBottomWidth"
+        ) == "1px"
+        assert note.locator(".surface-note--after").evaluate(
+            "node => getComputedStyle(node).borderTopWidth"
+        ) == "1px"
+        single = gallery.locator("#gallery-single-filter .field")
+        assert single.evaluate("node => node.offsetWidth <= 420")
+        assert single.evaluate("node => node.offsetWidth <= node.parentElement.clientWidth")
         native = gallery.locator("#gallery-native-statistics")
         stacked = gallery.locator("#gallery-stacked-statistics")
         assert native.locator("tbody tr").evaluate(

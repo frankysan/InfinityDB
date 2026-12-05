@@ -7906,7 +7906,7 @@ def test_catalog_usage_summaries_wrap_variant_context_on_narrow_layouts(
     assert_css_rule(
         styles,
         ".usage-disclosure-title > :is(h2, h3, strong)",
-        {"flex": "1 1 220px", "min-width": "0"},
+        {"flex": "1 1 140px", "min-width": "0"},
     )
     assert_css_rule(
         styles,

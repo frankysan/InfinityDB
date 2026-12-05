@@ -29,6 +29,8 @@ def main() -> int:
             "scenario-catalog", "scenario-config", "unit-comparison-controls",
             "fireteam-reference-table", "fireteam-member-table", "unit-comparison",
             "fireteam-member-table-developer",
+            "component-gallery-supplementary", "release-disclosure", "profile-notation",
+            "scenario-map-note", "fireteam-filter", "scenario-filter",
         ),
     )
     parser.add_argument(
@@ -78,6 +80,13 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-supplementary", "component-gallery-supplementary"),
+            ("/changes", ".changes-details", "release-disclosure"),
+            ("/units/401?army_id=503", "#profile-notation-help", "profile-notation"),
+            ("/scenarios/domination?army_points=350", ".scenario-map-placement-note",
+             "scenario-map-note"),
+            ("/fireteams", ".fireteam-filters", "fireteam-filter"),
+            ("/scenarios", ".scenario-collection-controls", "scenario-filter"),
             ("/component-gallery", "#gallery-catalog-cards", "component-gallery-cards"),
             ("/component-gallery", "#gallery-paired-fields", "component-gallery-controls"),
             ("/armies", ".army-overview-card", "army-catalog"),

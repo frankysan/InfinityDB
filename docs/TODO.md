@@ -92,8 +92,10 @@ Use these links to jump directly to a workstream:
     sections, grouped source spacing and lazy catalog usage disclosures now
     have shared components. Army and Scenario catalogs share peer card layout,
     catalog width and list insets; paired comparison grids and form fields
-    share responsive controls. Continue with remaining metadata, disclosure
-    and specialized surface composition.
+    share responsive controls. Disclosure toggles, supplementary surface
+    notes, secondary metadata and single-field filters now use shared styles.
+    Continue with individual domain layout review and remaining specialized
+    surface composition.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

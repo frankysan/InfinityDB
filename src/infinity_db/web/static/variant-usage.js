@@ -156,7 +156,7 @@ export function exactVariantUsageSection(payload, item) {
     const details = document.createElement("details");
     details.className = "surface surface--clipped content-frame army-profile exact-variant-group";
     const summary = document.createElement("summary");
-    summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title usage-disclosure-title";
+    summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title disclosure-toggle usage-disclosure-title";
     const label = document.createElement("strong");
     label.textContent = signatureLabel(group.variant?.effect);
     const count = document.createElement("span");

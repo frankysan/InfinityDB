@@ -79,7 +79,13 @@
           <div class="field-action-row"><label class="field">Unit name<input type="search" placeholder="Search Unit names…"></label><button type="button" class="button button-quiet">Find Units</button></div>
           <label class="checkbox-control"><input type="checkbox"> Checkbox</label>
           <div class="detail-badges"><button type="button" class="button button-primary">Primary action</button><button type="button" class="button button-quiet">Quiet action</button><button type="button" class="button button-primary" disabled>Disabled</button></div>
-          <details><summary>Disclosure</summary><p class="detail-copy">Expanded content.</p></details>
+          <div class="filters filters--single" id="gallery-single-filter"><label class="field">Single filter<select><option>Example selection</option></select></label></div>
+          <details id="gallery-disclosure"><summary class="disclosure-toggle"><span class="disclosure-title">Disclosure</span><span class="disclosure-hint">Supplementary detail</span></summary><p class="detail-copy">Expanded content.</p></details>
+          <div class="surface surface--clipped" id="gallery-supplementary">
+            <div class="surface-note surface-note--before">Supplementary note before content.</div>
+            <div class="surface-body">Primary information<span class="metadata-line">Secondary context or technical metadata</span></div>
+            <p class="surface-note surface-note--after">Supplementary note after content.</p>
+          </div>
         </div></div>
         <div class="state-panel"><h3>Empty state</h3><p>No matching entries.</p></div>
       </section>

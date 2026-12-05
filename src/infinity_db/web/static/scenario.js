@@ -159,7 +159,7 @@ function setupCard(item) {
     link.href = `#scenario-source-issue-${swcIssue.id}`;
     link.textContent = "Official sources disagree — see source note";
     const note = document.createElement("p");
-    note.className = "scenario-setup-note";
+    note.className = "surface-note surface-note--after scenario-setup-note";
     note.append(link);
     card.append(note);
   }
@@ -171,7 +171,7 @@ function setupCard(item) {
         facts.append(fact(`${side.name} · combined SWC`, String(deployment.combinedSwcCap)));
       }
       const note = document.createElement("p");
-      note.className = "scenario-setup-note";
+      note.className = "surface-note surface-note--after scenario-setup-note";
       const label = document.createElement("strong");
       label.textContent = `${side.name}: `;
       note.append(label);
@@ -206,7 +206,7 @@ function setupCard(item) {
       fact("HVTs", countLabel(requirements.hvts)),
     );
     const note = document.createElement("p");
-    note.className = "scenario-setup-note";
+    note.className = "surface-note surface-note--after scenario-setup-note";
     if (sharedPool) {
       note.textContent = "The shared pool is replenished during play; it is not a limit on completed objectives. Other counts are per player.";
     } else if (fixedShared) {
@@ -240,7 +240,7 @@ function setupCard(item) {
     } else {
       facts.append(fact("Reinforcements", "Source discrepancy"));
       const note = document.createElement("p");
-      note.className = "scenario-setup-note";
+      note.className = "surface-note surface-note--after scenario-setup-note";
       note.textContent = `Reinforcements: English — ${labels[suitability.en]}; Spanish — ${labels[suitability.es]}.`;
       card.append(note);
     }
@@ -280,7 +280,7 @@ function mapCard(item) {
   figure.append(heading, image);
   if (item.setup?.fixed_setup) {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     note.textContent = "Only the Slasher's starting position is fixed. Place the Extraction Zone, antennas and Spec-Boxes according to the scenario rules and source notes.";
     figure.append(note);
   }
@@ -289,7 +289,7 @@ function mapCard(item) {
   const template = item.placement?.circular_template;
   if (template) {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     const reference = document.createElement("a");
     reference.href = "/rules/template-weapons-and-equipment";
     reference.textContent = "Circular Template";
@@ -298,13 +298,13 @@ function mapCard(item) {
   }
   if (["critical-intervention", "last-launch"].includes(item.slug)) {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     note.textContent = "The central room has a Wide Gate on each side. Gate widths are schematic.";
     figure.append(note);
   }
   if (item.slug === "domination" && item.publication?.collection_id === "n5-core") {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     note.append("Dashed measurements locate each Console center from the nearest table edges. Shaded Quadrants are scoring areas, not marker footprints.");
     const citation = (item.citations || []).find((entry) => entry.page === 152);
     if (citation) {
@@ -840,7 +840,9 @@ function seasonRulesSection(item, controller) {
   disclosure.id = "scenario-season-rules";
   disclosure.className = "surface surface--subtle surface--clipped catalog-width scenario-section season-rules";
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   const title = document.createElement("h2");
+  title.className = "disclosure-title";
   title.textContent = "Season Rules";
   summary.append(title);
   disclosure.append(summary);
@@ -926,7 +928,7 @@ function decisionTree(title, nodes) {
   const panel = document.createElement("details");
   panel.className = "surface surface--subtle surface--clipped scenario-decision-tree";
   const heading = document.createElement("summary");
-  heading.className = "surface-titlebar surface-titlebar--subtle";
+  heading.className = "surface-titlebar surface-titlebar--subtle disclosure-toggle";
   heading.textContent = title;
   const body = document.createElement("div");
   body.className = "surface-body";

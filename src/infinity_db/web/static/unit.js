@@ -216,11 +216,12 @@ function renderProfileNotationHelp(items) {
   disclosure.className = "surface surface--subtle surface--clipped content-frame reading-width profile-notation-help";
 
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   const title = document.createElement("span");
-  title.className = "profile-help-summary-title";
+  title.className = "disclosure-title profile-help-summary-title";
   title.textContent = "Profile notation";
   const hint = document.createElement("span");
-  hint.className = "profile-help-summary-hint";
+  hint.className = "disclosure-hint profile-help-summary-hint";
   hint.textContent = "How to read Unit Profiles";
   summary.append(title, hint);
   disclosure.append(summary);

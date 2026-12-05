@@ -833,6 +833,13 @@ Use `paired-grid` for equal-width comparison regions that stack at 760px,
 field and its adjacent action. These patterns should not require page-specific
 control colors or geometry.
 
+Use `disclosure-toggle` on native summary elements for shared open/closed
+indicators and focus treatment, with `disclosure-title` and `disclosure-hint`
+for structured labels. Use `surface-note` and its before/after modifiers for
+supplementary text separated from the primary surface contents; use
+`metadata-line` for secondary record context. Single-field filter bars use
+`filters filters--single` with a bounded `field`.
+
 ## Table design contract
 
 Tables are a primary interaction surface in InfinityDB. Their behavior must be intentional and stable rather than an emergent result of browser auto-layout plus unrelated CSS overrides.

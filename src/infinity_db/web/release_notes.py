@@ -262,8 +262,9 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
         if detail_sections:
             details_markup = (
                 '<details class="changes-details">'
-                '<summary><span class="changes-details-title">Detailed changes</span>'
-                '<span class="changes-details-hint">Full release notes</span>'
+                '<summary class="disclosure-toggle">'
+                '<span class="disclosure-title changes-details-title">Detailed changes</span>'
+                '<span class="disclosure-hint changes-details-hint">Full release notes</span>'
                 "</summary>"
                 f'<div class="changes-details-body">{"".join(detail_sections)}</div>'
                 "</details>"

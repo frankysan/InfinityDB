@@ -83,14 +83,6 @@
 }
 
 /* Fireteam chart browser */
-.fireteam-filters {
-  margin-bottom: 18px;
-}
-
-.fireteam-filters .army-field {
-  width: min(420px, 100%);
-}
-
 .fireteam-landing,
 .fireteam-content,
 .fireteam-list {
@@ -196,8 +188,7 @@
 }
 
 .fireteam-chart-heading h3,
-.fireteam-card-titlebar h3,
-.fireteam-observation {
+.fireteam-card-titlebar h3 {
   margin: 0;
 }
 
@@ -247,16 +238,6 @@ html:not([data-developer-mode="true"])
 
 .fireteam-member-table td {
   vertical-align: top;
-}
-
-.fireteam-member-note,
-.fireteam-member-developer,
-.fireteam-member-fto-summary {
-  display: block;
-  margin-top: 5px;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-xs);
-  line-height: 1.4;
 }
 
 .fireteam-loadout-list {
@@ -404,38 +385,8 @@ html:not([data-developer-mode="true"])
   border-top: 1px solid var(--color-border-default);
 }
 
-.changes-details > summary {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
+.changes-details > .disclosure-toggle {
   padding: 14px 24px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.changes-details > summary::-webkit-details-marker {
-  display: none;
-}
-
-.changes-details > summary::before {
-  content: "▸";
-  flex: 0 0 auto;
-  color: var(--color-action-primary);
-}
-
-.changes-details[open] > summary::before {
-  content: "▾";
-}
-
-.changes-details-title {
-  color: var(--color-text-primary);
-  font-weight: 600;
-}
-
-.changes-details-hint {
-  margin-left: auto;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
 }
 
 .changes-details-body {
@@ -498,7 +449,7 @@ html:not([data-developer-mode="true"])
     padding-inline: 18px;
   }
 
-  .changes-details > summary {
+  .changes-details > .disclosure-toggle {
     padding-inline: 18px;
   }
 
@@ -694,11 +645,7 @@ html:not([data-developer-mode="true"])
 
 /* Scenario browser */
 .scenario-collection-controls {
-  padding: 20px 24px 0;
-}
-
-.scenario-collection-field {
-  width: min(100%, 400px);
+  padding-bottom: 0;
 }
 
 .scenario-catalog-group + .scenario-catalog-group {
@@ -768,14 +715,11 @@ html:not([data-developer-mode="true"])
   padding-bottom: 40px;
 }
 
-.season-rules>summary {
-  cursor: pointer;
+.season-rules > .disclosure-toggle {
   padding: 14px 16px;
-  color: var(--color-text-primary);
 }
 
-.season-rules>summary>h2 {
-  display: inline;
+.season-rules > summary > h2 {
   font-size: var(--font-size-md);
 }
 
@@ -812,10 +756,6 @@ html:not([data-developer-mode="true"])
 
 .scenario-decision-tree {
   min-width: 0;
-}
-
-.scenario-decision-tree > summary {
-  cursor: pointer;
 }
 
 .scenario-decision-scroll-hint {
@@ -1005,16 +945,6 @@ html:not([data-developer-mode="true"])
 
 .scenario-map-card {
   margin: 0;
-}
-
-.scenario-setup-note,
-.scenario-map-placement-note {
-  margin: 0;
-  padding: 10px 16px 12px;
-  border-top: 1px solid var(--color-border-subtle);
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
-  line-height: 1.5;
 }
 
 .scenario-marker-dimensions {
@@ -1288,11 +1218,6 @@ svg.scenario-map .label {
 .snapshot-change summary,
 .snapshot-comparison details summary {
   cursor: pointer;
-}
-
-.snapshot-change-meta {
-  display: block;
-  margin-top: 4px;
 }
 
 .snapshot-comparison pre {
