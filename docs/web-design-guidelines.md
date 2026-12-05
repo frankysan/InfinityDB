@@ -28,6 +28,17 @@ Recurring UI behavior should be represented by shared primitives with explicit s
 
 Page-specific CSS and markup remain appropriate for genuinely unique content, but they should not redefine common concepts such as surfaces, table geometry, badges, headers, controls, spacing, responsive behavior, or developer-only presentation.
 
+**Reference page layout:** Index and detail title blocks share the responsive
+`--intro-copy-gap`. Use `intro--reference-detail` when the description is in
+the following reference content stack instead of the title block. Use
+`reference-detail-content` for the page-level section rhythm and
+`reference-description` for the introductory prose group. Use
+`reference-card` for the strong outline, shadow and titlebar geometry;
+domain classes own only the differing card contents. Embedded definition
+cards retain their local section rhythm unless they are inside the reference
+page stack. Do not introduce a domain-specific title spacing or card shell
+when these shared components express the same role.
+
 ### Global search suggestions
 
 The navigation search offers a bounded list of live suggestions from the same
@@ -94,7 +105,7 @@ source notes, citations and additional contextual material remain outside the
 card and retain their semantic markup and fragment navigation. On Skill detail
 pages, place one Sources section last, after Unit usage, grouping evidence by
 exact definition and context where necessary. Omit empty
-groups. Use a stronger two-pixel outline and the dedicated theme-aware Skill
+groups. Use a stronger two-pixel outline and the shared theme-aware reference
 card shadow to distinguish the definition from surrounding reference material.
 Use the same renderer for embedded Skill definitions on Scenario and other
 reference pages, and Equipment definitions with an explicit Skill type. Place

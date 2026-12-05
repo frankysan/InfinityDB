@@ -797,9 +797,9 @@ export function skillReferenceArticle(rule, {
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
 
   const description = document.createElement("div");
-  description.className = "skill-reference-description";
+  description.className = "reference-description skill-reference-description";
   const card = document.createElement("div");
-  card.className = "surface surface--subtle skill-card";
+  card.className = "surface surface--subtle reference-card skill-card";
   card.append(ruleTitlebar(rule, titleTag));
 
   const sources = document.createElement("section");

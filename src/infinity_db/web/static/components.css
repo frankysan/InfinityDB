@@ -817,9 +817,9 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: 54px 0 45px;
 }
 
-/* Weapon descriptions start in the following content grid rather than in
-   the intro itself. Give them the same title gap as the index copy. */
-body[data-catalog="weapons"] .main-detail > .intro {
+/* Reference descriptions can belong to a definition article outside the
+   title block. Reuse the index title-to-copy gap for that layout. */
+.intro--reference-detail:has(+ .reference-detail-content:not([hidden])) {
   padding-bottom: var(--intro-copy-gap);
 }
 
@@ -1369,8 +1369,9 @@ h1>span {
 }
 
 .reference-detail-content {
+  --reference-section-gap: 20px;
   display: grid;
-  gap: 20px;
+  gap: var(--reference-section-gap);
   padding-bottom: 40px;
 }
 
@@ -1523,7 +1524,7 @@ h1>span {
 
 .skill-reference-entry {
   display: grid;
-  gap: var(--space-2);
+  gap: var(--reference-section-gap, var(--space-2));
   min-width: 0;
 }
 
@@ -1559,14 +1560,16 @@ h1>span {
   display: none;
 }
 
-.skill-reference-description,
+.reference-description,
 .skill-reference-sources,
-.weapon-description,
-.weapon-reference-description,
 .weapon-reference-sources {
   display: grid;
   gap: var(--space-1);
   min-width: 0;
+}
+
+.reference-description > .detail-copy {
+  margin: 0;
 }
 
 .rule-comparison-grid {
@@ -1612,23 +1615,26 @@ h1>span {
   color: var(--color-data-group-emphasis);
 }
 
-.skill-card {
+.reference-card {
   min-width: 0;
   border: 2px solid var(--color-border-strong);
-  box-shadow: var(--shadow-skill-card);
+  box-shadow: var(--shadow-reference-card);
   overflow-wrap: anywhere;
-  --color-skill-requirements: var(--color-status-warning-indicator);
-  --color-skill-effects: var(--color-status-history-addition);
-  --color-skill-restrictions: var(--color-status-history-removal);
 }
 
-.skill-card > .rules-card-titlebar {
+.reference-card > .rules-card-titlebar {
   padding: 12px 16px;
 }
 
-.skill-card > .rules-card-titlebar :is(h2, h3) {
+.reference-card > .rules-card-titlebar :is(h2, h3) {
   margin: 0;
   font-size: var(--font-size-lg);
+}
+
+.skill-card {
+  --color-skill-requirements: var(--color-status-warning-indicator);
+  --color-skill-effects: var(--color-status-history-addition);
+  --color-skill-restrictions: var(--color-status-history-removal);
 }
 
 .skill-card > .detail-fact-group {
@@ -2482,19 +2488,6 @@ a.rule-tag:focus-visible {
 .weapon-card.weapon-variants {
   gap: 0;
   margin-bottom: 0;
-  border: 2px solid var(--color-border-strong);
-  box-shadow: var(--shadow-skill-card);
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.weapon-card > .rules-card-titlebar {
-  padding: 12px 16px;
-}
-
-.weapon-card > .rules-card-titlebar h2 {
-  margin: 0;
-  font-size: var(--font-size-lg);
 }
 
 .weapon-card > .weapon-variant {
@@ -2587,10 +2580,6 @@ a.rule-tag:focus-visible {
   min-width: 0;
   width: min(760px, 100%);
   overflow-wrap: anywhere;
-}
-
-.weapon-description > .detail-copy {
-  margin-top: 0;
 }
 
 .weapon-sources .rules-source-citations {

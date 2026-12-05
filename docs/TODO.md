@@ -76,7 +76,12 @@ Use these links to jump directly to a workstream:
   - [ ] Review current desktop/mobile layouts for Dodge, Immunity, Martial
     Arts, MULTI Rifle, Hacking Device Plus and MediKit; identify redundant
     wrappers, inconsistent typography, spacing and section ordering.
-    Dodge and Immunity reviewed in the Skill pilot; four pages remain.
+    Dodge and Immunity reviewed in the Skill pilot. Shared Skill/Weapon title,
+    description, section rhythm and card shell consolidated. Review other
+    reference, Unit, Army, Scenario and listing layouts for shared primitives
+    before adding more route-specific CSS. Consolidate common widths, section
+    wrappers, sources/relations presentation and title/metadata markup where
+    their roles agree; preserve genuinely different domain content.
   - [x] Extract a reusable, visually identifiable Skill card containing only
     the existing title row (name, labels and Skill types), Requirements,
     Effects and Restrictions. Give the three fact headings distinct,

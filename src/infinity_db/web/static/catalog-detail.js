@@ -433,7 +433,7 @@ function appendWeaponRule(rule, presentation, { primary = false, owner = rule.na
   // Weapon. Shared definitions and mode/variant summaries stay scoped below it.
   if (primary && description.firstElementChild) {
     const intro = document.createElement("article");
-    intro.className = "weapon-description";
+    intro.className = "reference-description weapon-description";
     if (identity) intro.id = identity;
     intro.append(description.firstElementChild);
     presentation.description = intro;
@@ -506,7 +506,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
   const section = document.createElement("section");
   section.className = "weapon-variants";
   if (presentation) {
-    section.classList.add("surface", "surface--subtle", "weapon-card");
+    section.classList.add("surface", "surface--subtle", "reference-card", "weapon-card");
     const header = document.createElement("header");
     header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
     const title = document.createElement("h2");
@@ -892,7 +892,7 @@ function render(item) {
     if (primary) appendWeaponRule(primary, weaponPresentation, { primary: true });
     if (!weaponPresentation.description) {
       const description = document.createElement("div");
-      description.className = "weapon-description";
+      description.className = "reference-description weapon-description";
       description.append(weaponProfileDescription(item));
       weaponPresentation.description = description;
     }
