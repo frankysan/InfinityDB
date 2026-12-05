@@ -665,6 +665,7 @@ export function rulesReferenceArticle(
     beforeRelations = [],
     includeApplicability = true,
     includeLocationDetails = false,
+    pageTitle = null,
   } = {},
 ) {
   // Use the definition's declared type, not the page it happens to appear on.
@@ -680,6 +681,11 @@ export function rulesReferenceArticle(
   article.className = "surface surface--subtle detail-section";
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
   const header = ruleTitlebar(rule, "h3", headerContent);
+  if (rule.name === pageTitle) {
+    // Keep the definition's accessible title and any distinct header badges.
+    if (header.childElementCount === 1) header.className = "sr-only";
+    else header.firstElementChild.className = "sr-only";
+  }
   article.append(header, ...leadingContent);
   appendRuleDetails(article, rule, {
     includeBadges: false,
@@ -693,7 +699,7 @@ export function rulesReferenceArticle(
 }
 
 export function rulesReferenceSection(
-  rules, headingText = "Rules reference", { includeLocationDetails = false } = {},
+  rules, headingText = "Rules reference", { includeLocationDetails = false, pageTitle = null } = {},
 ) {
   const section = document.createElement("section");
   section.className = "detail-group rules-reference";
@@ -701,7 +707,7 @@ export function rulesReferenceSection(
   heading.className = "detail-heading";
   heading.textContent = headingText;
   section.append(heading, ...rules.map((rule) => rulesReferenceArticle(
-    rule, { includeLocationDetails },
+    rule, { includeLocationDetails, pageTitle },
   )));
   return section;
 }

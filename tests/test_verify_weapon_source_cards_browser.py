@@ -476,6 +476,7 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
         family = page.locator(".weapon-card")
         assert family.count() == 1
         assert family.locator(".weapon-mode").count() == len(modes)
+        assert family.locator(".weapon-mode > h4:not(.sr-only)").count() == len(modes)
         assert family.locator(".weapon-ammunition-effects, .rules-source-citations").count() == 0
         assert family.evaluate(
             """card => [...card.querySelectorAll('.table-viewport')].every(
@@ -621,6 +622,15 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
         profile = page.locator(".weapon-variant .weapon-profile")
         profile.wait_for(state="visible", timeout=30000)
         assert profile.count() == 1, (slug, width)
+        assert profile.locator("h4.sr-only").count() == 1
+        card_title = page.locator(".weapon-card > header h2").inner_text()
+        repeated_headings = page.locator("#item-content :is(h2,h3,h4)").evaluate_all(
+            """(headings, title) => headings.filter(heading =>
+                heading.textContent === title && !heading.closest('.sr-only')
+            ).map(heading => heading.outerHTML + " in " + heading.parentElement.className)""",
+            card_title,
+        )
+        assert len(repeated_headings) == 1, (slug, width, repeated_headings)
         statline = profile.locator(".weapon-statline tbody tr").first
         expected = {
             "Ammunition": "N",

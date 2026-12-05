@@ -2486,7 +2486,11 @@ a.rule-tag:focus-visible {
   padding: 0 12px 12px;
 }
 
-.weapon-card .weapon-mode > h4 {
+.weapon-card .weapon-mode--unnamed {
+  padding-top: 12px;
+}
+
+.weapon-card .weapon-mode > h4:not(.sr-only) {
   margin: 0 -12px 10px;
   padding: 8px 12px;
   border-top: 1px solid var(--color-border-default);

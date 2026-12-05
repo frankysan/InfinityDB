@@ -109,9 +109,16 @@ with aligned statistics and range bands alongside one another when space allows
 and stacked otherwise. Preserve native table semantics and narrow-width readability.
 Keep Properties, Labels, Traits, States and object statistics scoped to their
 exact mode. Group supplementary Ammunition and mode rules, chart citations and
-footnotes outside the card under explicit owning profile names. This is the
-initial Weapon presentation; rule-level source and relation consolidation,
-special profiles and passive Equipment remain follow-up work.
+footnotes outside the card under explicit owning profile names where needed.
+Do not repeat the card title as a mode heading for an identically named single
+profile, or repeat the page title in its supplementary rule or source headings.
+Use the heading Uses for a sole identically named Unit usage variant. With
+multiple usage variants, use a Uses section and label the identically named
+variant Base variant; retain distinct variant labels.
+Retain accessible profile identity and distinguish genuinely different modes
+and definitions. This is the initial Weapon presentation; rule-level source and
+relation consolidation, special profiles and passive Equipment remain follow-up
+work.
 
 **Compare and Related rules:** Keep mechanical relationships distinct from
 editorial comparisons. On single-definition Skill pages, place both sections

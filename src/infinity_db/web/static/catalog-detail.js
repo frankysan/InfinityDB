@@ -411,12 +411,12 @@ function specialWeaponProfile(profile) {
   return card;
 }
 
-function weaponProfileGroup(profileKey, title, className) {
+function weaponProfileGroup(profileKey, title, className, showOwner = true) {
   const section = document.createElement("section");
   section.className = `detail-fact-group ${className}`;
   section.dataset.weaponProfile = profileKey;
   const heading = document.createElement("h3");
-  heading.className = "detail-fact-heading";
+  heading.className = showOwner ? "detail-fact-heading" : "sr-only";
   heading.textContent = title;
   section.append(heading);
   return section;
@@ -446,6 +446,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
     section.append(header);
   }
   let profileIndex = 0;
+  const singleProfile = variants.reduce((count, variant) => count + variant.profiles.length, 0) === 1;
   const rangeBands = canonicalWeaponRangeBands;
 
   for (const variant of variants) {
@@ -458,20 +459,23 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const profileTitle = profile.mode || profile.name || variant.name;
       const profileKey = String(profileIndex++);
       const owner = profileTitle === variant.name ? profileTitle : `${variant.name} — ${profileTitle}`;
+      // The card and page already identify an unambiguous single profile.
+      const showOwner = !presentation || !singleProfile || owner !== presentation.name;
       const supplements = presentation
-        ? weaponProfileGroup(profileKey, owner, "weapon-mode-supplement") : card;
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-supplement", showOwner) : card;
       const sources = presentation
-        ? weaponProfileGroup(profileKey, owner, "weapon-mode-sources") : card;
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-sources", showOwner) : card;
       const relations = presentation
-        ? weaponProfileGroup(profileKey, owner, "weapon-mode-relations") : card;
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-relations", showOwner) : card;
       if (presentation) {
         card.className = "weapon-profile weapon-mode";
         card.dataset.weaponProfile = profileKey;
       }
       const title = document.createElement("h4");
-      title.className = "surface-titlebar surface-titlebar--subtle";
+      title.className = showOwner ? "surface-titlebar surface-titlebar--subtle" : "sr-only";
       title.textContent = profileTitle;
       card.append(title);
+      if (!showOwner) card.classList.add("weapon-mode--unnamed");
       const tables = presentation ? document.createElement("div") : card;
       if (presentation) {
         tables.className = "weapon-mode-tables";
@@ -644,7 +648,9 @@ function usageSections(item) {
       const summary = document.createElement("summary");
       summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
       const title = document.createElement("h2");
-      title.textContent = label(item, variant);
+      const variantTitle = label(item, variant);
+      title.textContent = catalog === "weapons" && variantTitle === item.name
+        ? (item.variants.length === 1 ? "Uses" : "Base variant") : variantTitle;
       const count = document.createElement("span");
       count.className = "section-index";
       const semanticLabel = sourceVariantLabel(variant);
@@ -671,6 +677,12 @@ function usageSections(item) {
 function usageSectionGroup(sections) {
   const group = document.createElement("section");
   group.className = "detail-group usage-section-group";
+  if (catalog === "weapons" && sections.length > 1) {
+    const heading = document.createElement("h2");
+    heading.className = "detail-heading";
+    heading.textContent = "Uses";
+    group.append(heading);
+  }
   group.append(...sections);
   return group;
 }
@@ -783,7 +795,9 @@ function render(item) {
   content.replaceChildren(
     ...(profiles ? [profiles] : []),
     ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(rules?.length ? [rulesReferenceSection(rules)] : []),
+    ...(rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
+      pageTitle: catalog === "weapons" ? item.name : null,
+    })] : []),
     ...(modeSupplements ? [modeSupplements] : []),
     ...(catalog === "weapons" && comparisonGrid.childElementCount ? [comparisonGrid] : comparisons ? [comparisons] : []),
     ...(context ? [context] : []),

@@ -21,6 +21,7 @@ are not retroactively relabeled.
 - **Weapons:** Grouped Weapon Chart profiles into a recognizable family card,
   with aligned statistics and range modifiers, all modes visible, and
   mode-specific supplementary rules and chart references outside the card.
+  Omitted redundant name headings for unambiguous single-profile Weapons.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons
   and Equipment, with links in both directions. Skill pages display Compare
   before Related rules, side by side where space permits.
