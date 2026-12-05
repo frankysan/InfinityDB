@@ -1,7 +1,7 @@
 import { DISTANCE_CENTIMETERS_PER_INCH } from "./distance.js";
 import { distanceUnit, optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
-import { appendMaintainedText } from "./maintained-text.js";
+import { appendMaintainedText, maintainedTextFragment } from "./maintained-text.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { renderUnitRows } from "./unit-list.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
@@ -126,31 +126,30 @@ function appendWeaponAmmunition(cell, profile, fallbackReference) {
 }
 
 function weaponPropertyLinks(profile) {
-  if (!profile.weapon_properties?.length) return null;
-  const row = document.createElement("div");
-  row.className = "weapon-data-row";
-  const heading = document.createElement("h5");
-  heading.className = "weapon-data-heading";
-  heading.textContent = "Weapon Properties";
-  const value = document.createElement("p");
-  value.className = "weapon-data-value";
-  for (const [index, property] of profile.weapon_properties.entries()) {
-    if (index) value.append(" · ");
+  const badges = document.createDocumentFragment();
+  for (const property of profile.weapon_properties || []) {
     const href = ruleReferenceHref(property.public_reference);
     if (href) {
-      appendMaintainedText(value, [{
+      const fragment = maintainedTextFragment([{
         type: "reference",
         target: property.id,
         label: property.name,
         public_reference: property.public_reference,
         preview_tokens: [{ type: "text", text: property.summary }],
       }]);
-    } else {
-      value.append(property.name);
+      const link = fragment.querySelector(".maintained-reference");
+      if (link) {
+        link.classList.add("rule-tag", "rule-tag--weapon-property");
+        badges.append(fragment);
+        continue;
+      }
     }
+    const badge = document.createElement("span");
+    badge.className = "rule-tag rule-tag--weapon-property";
+    badge.textContent = property.name;
+    badges.append(badge);
   }
-  row.append(heading, value);
-  return row;
+  return badges;
 }
 
 function weaponAmmunitionEffects(profile) {
@@ -227,7 +226,7 @@ function groupWeaponProperties(references) {
   return groups;
 }
 
-function weaponTraitLinks(traits, showStatePrefix = true) {
+function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false) {
   const fragment = document.createDocumentFragment();
   const canonicalSlugs = new Set(traits
     .filter((trait) => trait.slug && !trait.source_alias)
@@ -243,7 +242,7 @@ function weaponTraitLinks(traits, showStatePrefix = true) {
     trait.source_alias && canonicalSlugs.has(trait.slug)
   ));
   for (const [index, trait] of visibleTraits.entries()) {
-    if (index) fragment.append(" · ");
+    if (index && !asBadges) fragment.append(" · ");
     const label = (trait.source_alias ? trait.name : trait.label) || trait.name || "";
     let href = ruleReferenceHref(trait.public_reference);
     if (!href && trait.slug && !label.startsWith("State:")) {
@@ -273,6 +272,11 @@ function weaponTraitLinks(traits, showStatePrefix = true) {
       }
       link.textContent = showStatePrefix ? label : label.replace(/^State:\s*/i, "");
       fragment.append(link);
+    } else if (asBadges) {
+      const badge = document.createElement("span");
+      badge.className = "rule-tag rule-tag--trait";
+      badge.textContent = label;
+      fragment.append(badge);
     } else {
       fragment.append(showStatePrefix ? label : label.replace(/^State:\s*/i, ""));
     }
@@ -474,7 +478,28 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const title = document.createElement("h4");
       title.className = showOwner ? "surface-titlebar surface-titlebar--subtle" : "sr-only";
       title.textContent = profileTitle;
-      card.append(title);
+      const traitReferences = Array.isArray(profile.trait_references)
+        ? profile.trait_references : [];
+      const propertyGroups = groupWeaponProperties(traitReferences);
+      if (presentation && showOwner) {
+        const modeHeader = document.createElement("header");
+        modeHeader.className = "surface-titlebar surface-titlebar--subtle rules-card-titlebar weapon-mode-header";
+        title.className = "";
+        modeHeader.append(title);
+        card.append(modeHeader);
+      } else {
+        card.append(title);
+      }
+      if (presentation) {
+        const badges = document.createElement("div");
+        badges.className = "detail-badges weapon-header-badges";
+        badges.dataset.weaponProfile = profileKey;
+        badges.append(weaponPropertyLinks(profile), weaponTraitLinks(propertyGroups.Traits, true, true));
+        if (badges.childElementCount) {
+          const header = singleProfile ? section.firstElementChild : card.firstElementChild;
+          header.append(badges);
+        }
+      }
       if (!showOwner) card.classList.add("weapon-mode--unnamed");
       const tables = presentation ? document.createElement("div") : card;
       if (presentation) {
@@ -559,11 +584,6 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         tables.append(tableViewport(rangeTable));
       }
 
-      if (catalog === "weapons") {
-        const properties = weaponPropertyLinks(profile);
-        if (properties) card.append(properties);
-      }
-
       if (profile.profile) {
         const profileRow = document.createElement("div");
         profileRow.className = "weapon-data-row";
@@ -577,11 +597,8 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         card.append(profileRow);
       }
 
-      const traitReferences = Array.isArray(profile.trait_references)
-        ? profile.trait_references
-        : [];
-      for (const [heading, properties] of Object.entries(groupWeaponProperties(traitReferences))) {
-        if (!properties.length) continue;
+      for (const [heading, properties] of Object.entries(propertyGroups)) {
+        if (!properties.length || (presentation && heading === "Traits")) continue;
         const propertiesRow = document.createElement("div");
         propertiesRow.className = "weapon-data-row";
         const propertiesHeading = document.createElement("h5");

@@ -22,6 +22,7 @@ def main() -> int:
             "dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros",
             "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
+            "viral-tactical-bow",
         ),
     )
     parser.add_argument(
@@ -59,9 +60,9 @@ def main() -> int:
             ("/equipment/medikit", "#rule-equipment-medikit .skill-card", "medikit"),
         ]
         cases += [
-            (f"/weapons/{slug}", ".weapon-profile", slug)
+            (f"/weapons/{slug}", ".weapon-card", slug)
             for slug in ("multi-rifle", "monofilament-mine", "plasma-sniper-rifle",
-                         "k1-combi-rifle")
+                         "k1-combi-rifle", "viral-tactical-bow")
         ]
         cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:

@@ -107,9 +107,14 @@ prose or apply the Skill card to passive Equipment or other rule kinds.
 with the Skill card's theme-aware outline and shadow. Render separate mode blocks,
 with aligned statistics and range bands alongside one another when space allows
 and stacked otherwise. Preserve native table semantics and narrow-width readability.
-Keep Properties, Labels, Traits, States and object statistics scoped to their
-exact mode. Group supplementary Ammunition and mode rules, chart citations and
-footnotes outside the card under explicit owning profile names where needed.
+Keep Weapon Properties and Traits in a shared outlined badge row in the family
+header for a single profile, or the corresponding mode header for multiple
+profiles. Keep Labels, States, unresolved Army properties and object statistics
+in the exact mode body. Preserve semantic reference links and previews, wrap
+badges on narrow screens, and do not duplicate them in the body. Use the same
+detail-page section spacing as Skill pages. Group supplementary Ammunition and
+mode rules, chart citations and footnotes outside the card under explicit
+owning profile names where needed.
 Do not repeat the card title as a mode heading for an identically named single
 profile, or repeat the page title in its supplementary rule or source headings.
 Use the heading Uses for a sole identically named Unit usage variant. With
@@ -140,10 +145,11 @@ cards use the same badge row for declaration types and applicable Labels.
 Preserve source order; link Labels with canonical N5 definitions and display
 source-only qualifiers (such as ITS **Scenario**) as plain badges rather than
 inventing a Label route. Do not infer Labels from a Skill category or hide
-them because a Scenario action already has a Short Skill badge. Labels and
-Weapon Traits use a shared outlined tag treatment with the same geometry as
-Skill type badges, retaining their own reference links and source spelling.
-Use filled color coding for declaration types, not Labels or Traits.
+them because a Scenario action already has a Short Skill badge. Labels,
+Weapon Traits and Weapon Properties use a shared outlined tag treatment with
+the same geometry as Skill type badges, retaining their own reference links
+and source spelling. Use filled color coding for declaration types, not
+Labels, Traits or Weapon Properties.
 
 **Separate gameplay rules from editorial provenance.** Keep rules players act on
 at normal body size. Source-history, Army/PDF mismatches, and legacy terminology
@@ -174,9 +180,10 @@ Resolve each through its canonical domain (`/traits`, `/labels`, `/states`),
 without inventing a Trait route for a Label. A property naming multiple States
 should link each resolved State individually. Preserve source spelling in the
 API and, when it differs from canonical wording, in Developer Mode. Unknown
-references must remain unlinked rather than opening an unrelated rule. For Weapon profiles, group the resolved properties
-under their actual rules-domain headings (**Traits**, **Labels**, and **States**)
-rather than presenting every Army property as a Trait. Keep unknown properties
+references must remain unlinked rather than opening an unrelated rule. For
+Weapon profiles, show resolved Traits in the exact profile's card header and
+group the other resolved properties under their actual rules-domain headings
+(**Labels** and **States**) rather than presenting every Army property as a Trait. Keep unknown properties
 visible under **Properties** without assigning an unverified domain. Preserve
 source order within each heading and avoid duplicating a `State:` prefix under a
 States heading.

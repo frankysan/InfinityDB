@@ -115,7 +115,8 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
     try:
         page.goto(f"{origin}/weapons/breaker-marksman-rifle", wait_until="domcontentloaded")
         property_link = page.locator(
-            '.weapon-profile a[href="/glossary#weapon-property-breaker"]'
+            '.weapon-card header a.rule-tag--weapon-property'
+            '[href="/glossary#weapon-property-breaker"]'
         ).first
         property_link.wait_for(state="visible", timeout=30000)
         property_link.focus()
@@ -155,7 +156,8 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
 
         page.goto(f"{origin}/weapons/ap-t2-cc-weapon", wait_until="domcontentloaded")
         property_link = page.locator(
-            '.weapon-profile a[href="/glossary#weapon-property-ap-t2"]'
+            '.weapon-card header a.rule-tag--weapon-property'
+            '[href="/glossary#weapon-property-ap-t2"]'
         ).first
         property_link.wait_for(state="visible", timeout=30000)
         property_link.focus()
@@ -476,7 +478,7 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
         family = page.locator(".weapon-card")
         assert family.count() == 1
         assert family.locator(".weapon-mode").count() == len(modes)
-        assert family.locator(".weapon-mode > h4:not(.sr-only)").count() == len(modes)
+        assert family.locator(".weapon-mode-header > h4").count() == len(modes)
         assert family.locator(".weapon-ammunition-effects, .rules-source-citations").count() == 0
         assert family.evaluate(
             """card => [...card.querySelectorAll('.table-viewport')].every(
@@ -495,9 +497,9 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
             if required is not None:
                 assert required in text, (slug, width, name, required)
             else:
-                assert not card.locator(".weapon-data-heading").filter(
-                    has_text="Traits"
-                ).count(), (slug, width, name)
+                assert not card.locator(".weapon-mode-header .rule-tag--trait").count(), (
+                    slug, width, name
+                )
             assert forbidden not in text, (slug, width, name, forbidden)
         rule = page.locator(f'#rule-weapon-{slug}')
         rule.wait_for(state="visible", timeout=30000)
@@ -642,12 +644,17 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
             assert statline.locator(
                 f'td[data-label="{label}"]'
             ).inner_text() == value, (slug, width, label)
-        traits = profile.locator(".weapon-data-row").filter(
-            has=page.locator(".weapon-data-heading", has_text="Traits")
-        )
-        assert "Anti-materiel" in profile.inner_text()
-        assert ("Suppressive Fire" in traits.inner_text()
-                if traits.count() else False) is suppressive, (slug, width)
+        badges = page.locator(".weapon-card > header .weapon-header-badges")
+        traits = badges.locator(".rule-tag--trait").all_text_contents()
+        assert "Anti-materiel" in traits
+        assert any("Suppressive Fire" in trait for trait in traits) is suppressive, (slug, width)
+        assert not profile.locator(".rule-tag--trait, .rule-tag--weapon-property").count()
+        assert badges.locator(
+            'a.rule-tag--weapon-property[href="/glossary#weapon-property-k1"]'
+        ).count() == 1
+        assert page.locator("#item-content").evaluate(
+            "node => parseFloat(getComputedStyle(node).rowGap) >= 20"
+        ), (slug, width)
         rule = page.locator(f"#rule-weapon-{slug}")
         rule.wait_for(state="visible", timeout=30000)
         summary = rule.inner_text()
@@ -784,9 +791,9 @@ def _expected_weapon_trait_groups(profile: dict[str, Any]) -> dict[str, str]:
 
 def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     return card.evaluate(
-        """card => Object.fromEntries(
-          [...card.querySelectorAll('.weapon-data-row')]
-            .flatMap(row => {
+        """card => {
+          const groups = Object.fromEntries(
+            [...card.querySelectorAll('.weapon-data-row')].flatMap(row => {
               const heading = row.querySelector('.weapon-data-heading')?.textContent ?? '';
               if (!['Traits', 'Labels', 'States', 'Properties'].includes(heading)) {
                 return [];
@@ -796,7 +803,16 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
                 row.querySelector('.weapon-data-value')?.innerText.trim() ?? ''
               ]];
             })
-        )"""
+          );
+          const family = card.closest('.weapon-card');
+          const header = family?.querySelector(
+            '.weapon-header-badges[data-weapon-profile="' + card.dataset.weaponProfile + '"]'
+          );
+          const traits = [...(header?.querySelectorAll('.rule-tag--trait') ?? [])]
+            .map(badge => badge.textContent);
+          if (traits.length) groups.Traits = traits.join(' · ');
+          return groups;
+        }"""
     )
 
 
