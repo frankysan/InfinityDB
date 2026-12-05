@@ -809,11 +809,18 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 }
 
 .intro {
+  --intro-copy-gap: 18px;
   display: flex;
   justify-content: space-between;
   align-items: end;
   gap: 30px;
   padding: 54px 0 45px;
+}
+
+/* Weapon descriptions start in the following content grid rather than in
+   the intro itself. Give them the same title gap as the index copy. */
+body[data-catalog="weapons"] .main-detail > .intro {
+  padding-bottom: var(--intro-copy-gap);
 }
 
 .eyebrow {
@@ -851,7 +858,7 @@ h1>span {
   font-size: var(--font-size-base);
   line-height: 1.8;
   color: var(--color-text-secondary);
-  margin: 18px 0 0;
+  margin: var(--intro-copy-gap, 18px) 0 0;
 }
 
 .about-intro {
@@ -2580,6 +2587,10 @@ a.rule-tag:focus-visible {
   min-width: 0;
   width: min(760px, 100%);
   overflow-wrap: anywhere;
+}
+
+.weapon-description > .detail-copy {
+  margin-top: 0;
 }
 
 .weapon-sources .rules-source-citations {
@@ -4917,6 +4928,7 @@ html[data-distance-unit="in"] .unit-extended-statline {
   }
 
   .intro {
+    --intro-copy-gap: 13px;
     display: block;
     padding-block: 30px;
   }
@@ -4977,7 +4989,7 @@ html[data-distance-unit="in"] .unit-extended-statline {
 
   .intro-copy {
     font-size: var(--font-size-base);
-    margin-top: 13px;
+    margin-top: var(--intro-copy-gap, 13px);
   }
 
   .about-intro .intro-copy {

@@ -868,6 +868,30 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     )
 
 
+@pytest.mark.parametrize("width", (1440, 900, 390, 320))
+def test_weapon_description_spacing_matches_index(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(f"{origin}/weapons", wait_until="domcontentloaded")
+        index_gap = page.locator(".intro-copy").first.evaluate(
+            "node => node.getBoundingClientRect().top "
+            "- document.querySelector('#page-title').getBoundingClientRect().bottom"
+        )
+        for slug in ("plasma-carbine", "ap-exp-cc-weapon"):
+            page.goto(f"{origin}/weapons/{slug}", wait_until="domcontentloaded")
+            description = page.locator(".weapon-description > .detail-copy").first
+            description.wait_for(state="visible")
+            detail_gap = description.evaluate(
+                "node => node.getBoundingClientRect().top "
+                "- document.querySelector('#item-name').getBoundingClientRect().bottom"
+            )
+            assert abs(detail_gap - index_gap) <= 1, (width, slug, index_gap, detail_gap)
+    finally:
+        page.close()
+
+
 def _assert_weapon_page_hierarchy(page: Any, slug: str) -> None:
     intro = page.locator("#item-content > .weapon-description")
     assert intro.count() == 1, slug
