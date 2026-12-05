@@ -2456,6 +2456,93 @@ a.rule-tag:focus-visible {
   gap: 8px;
 }
 
+.weapon-card.weapon-variants {
+  gap: 0;
+  margin-bottom: 0;
+  border: 2px solid var(--color-border-strong);
+  box-shadow: var(--shadow-skill-card);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.weapon-card > .rules-card-titlebar {
+  padding: 12px 16px;
+}
+
+.weapon-card > .rules-card-titlebar h2 {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.weapon-card > .weapon-variant {
+  width: 100%;
+  min-width: 0;
+  gap: 0;
+}
+
+.weapon-card .weapon-mode {
+  width: 100%;
+  min-width: 0;
+  padding: 0 12px 12px;
+}
+
+.weapon-card .weapon-mode > h4 {
+  margin: 0 -12px 10px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--color-border-default);
+}
+
+.weapon-mode-tables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  align-items: start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.weapon-card .weapon-profile .weapon-statline,
+.weapon-card .weapon-profile .weapon-ranges {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.weapon-card .weapon-statline th,
+.weapon-card .weapon-statline td {
+  width: 16%;
+  white-space: normal;
+}
+
+.weapon-card .weapon-statline :is(th, td):is(:first-child, :last-child) {
+  width: 34%;
+}
+
+.weapon-card .weapon-ranges :is(th, td) {
+  width: auto;
+  white-space: normal;
+}
+
+.weapon-card .weapon-mode-tables th,
+.weapon-card .weapon-mode-tables td {
+  padding-inline: 3px;
+  overflow-wrap: anywhere;
+}
+
+.weapon-card .weapon-data-heading,
+.weapon-card .weapon-data-value {
+  padding: 8px 10px;
+}
+
+.weapon-card .rule-tag {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.weapon-mode-sources,
+.weapon-mode-supplement,
+.weapon-mode-relations {
+  min-width: 0;
+}
+
 .weapon-profile>.surface-titlebar--subtle {
   border-bottom: 1px solid var(--color-border-default);
 }
@@ -5270,6 +5357,32 @@ html[data-distance-unit="in"] .unit-extended-statline {
   }
 
   .weapon-profile .weapon-ranges td::before {
+    display: none;
+  }
+
+  .weapon-card .weapon-statline {
+    display: table;
+  }
+
+  .weapon-card .weapon-statline thead {
+    display: table-header-group;
+  }
+
+  .weapon-card .weapon-statline tbody {
+    display: table-row-group;
+  }
+
+  .weapon-card .weapon-statline tr {
+    display: table-row;
+  }
+
+  .weapon-card .weapon-statline :is(th, td) {
+    display: table-cell;
+    padding: 8px 3px;
+    font-size: var(--font-size-xs);
+  }
+
+  .weapon-card .weapon-statline td::before {
     display: none;
   }
 

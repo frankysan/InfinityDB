@@ -191,7 +191,10 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
             "Blast Mode", "Hit Mode",
         }
         for card in cards.all():
-            citation = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+            key = card.get_attribute("data-weapon-profile")
+            owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
+            assert card.locator(".rules-source-citations").count() == 0
+            citation = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
             assert citation.count() == 1
             assert "N5 Core Rules v5.3, p. 188" in citation.inner_text()
             link = citation.locator("a")
@@ -204,9 +207,14 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         page.goto(f"{origin}/weapons/rifle", wait_until="domcontentloaded")
         card = page.locator(".weapon-variant .weapon-profile").first
         card.wait_for(state="visible", timeout=30000)
-        chart = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+        key = card.get_attribute("data-weapon-profile")
+        owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
+        chart = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
         assert "N5 Core Rules v5.3, p. 183" in chart.inner_text()
-        ammunition = card.locator(".weapon-ammunition-effects")
+        ammunition = page.locator(
+            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
+        )
+        assert card.locator(".weapon-ammunition-effects").count() == 0
         ammunition.locator("summary").click()
         assert ammunition.locator(".weapon-ammunition-effect .detail-source a").count() > 0
         assert "Weapon Chart:" not in ammunition.inner_text()
@@ -236,7 +244,10 @@ def test_missing_weapon_chart_publication_is_visible_in_browser(
             page.goto(f"{origin}/weapons/rifle", wait_until="domcontentloaded")
             card = page.locator(".weapon-variant .weapon-profile").first
             card.wait_for(state="visible", timeout=30000)
-            citation = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+            key = card.get_attribute("data-weapon-profile")
+            owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
+            assert card.locator(".rules-source-citations").count() == 0
+            citation = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
             assert citation.inner_text() == "Weapon Chart: Unavailable."
             assert citation.locator("a").count() == 0
         finally:
@@ -462,6 +473,15 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
         cards = page.locator(".weapon-variant .weapon-profile")
         cards.first.wait_for(state="visible", timeout=30000)
         assert cards.count() == len(modes), (slug, width)
+        family = page.locator(".weapon-card")
+        assert family.count() == 1
+        assert family.locator(".weapon-mode").count() == len(modes)
+        assert family.locator(".weapon-ammunition-effects, .rules-source-citations").count() == 0
+        assert family.evaluate(
+            """card => [...card.querySelectorAll('.table-viewport')].every(
+                table => table.scrollWidth <= table.clientWidth + 1
+            )"""
+        ), (slug, width)
         for card, (name, ammo, burst, ps, saving, required, forbidden) in zip(
             cards.all(), modes, strict=True,
         ):
@@ -1125,10 +1145,14 @@ def test_kobra_conflicting_sources_stay_visible_on_cc_mode_only(
             has=page.get_by_role("heading", name="CC Mode", exact=True)
         )
         assert bs.count() == cc.count() == 1
-        assert bs.locator('[id="rule-weapon-kobra-pistol-cc"]').count() == 0
+        bs_key = bs.get_attribute("data-weapon-profile")
+        cc_key = cc.get_attribute("data-weapon-profile")
+        bs_supplement = page.locator(f'.weapon-mode-supplement[data-weapon-profile="{bs_key}"]')
+        cc_supplement = page.locator(f'.weapon-mode-supplement[data-weapon-profile="{cc_key}"]')
+        assert bs_supplement.locator('[id="rule-weapon-kobra-pistol-cc"]').count() == 0
         assert bs.locator('td[data-label="Ammunition"]').inner_text() == "Shock"
         assert cc.locator('td[data-label="Saving"]').inner_text() == "ARM × 2"
-        card = cc.locator('[id="rule-weapon-kobra-pistol-cc"]')
+        card = cc_supplement.locator('[id="rule-weapon-kobra-pistol-cc"]')
         card.wait_for(state="visible")
         notes = card.locator(".rules-source-note").all_inner_texts()
         assert len(notes) == 2

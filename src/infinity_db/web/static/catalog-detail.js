@@ -411,9 +411,41 @@ function specialWeaponProfile(profile) {
   return card;
 }
 
-function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null) {
+function weaponProfileGroup(profileKey, title, className) {
+  const section = document.createElement("section");
+  section.className = `detail-fact-group ${className}`;
+  section.dataset.weaponProfile = profileKey;
+  const heading = document.createElement("h3");
+  heading.className = "detail-fact-heading";
+  heading.textContent = title;
+  section.append(heading);
+  return section;
+}
+
+function weaponPageSection(title, className, groups) {
+  if (!groups.length) return null;
+  const section = document.createElement("section");
+  section.className = `detail-group ${className}`;
+  const heading = document.createElement("h2");
+  heading.className = "detail-heading";
+  heading.textContent = title;
+  section.append(heading, ...groups);
+  return section;
+}
+
+function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null, presentation = null) {
   const section = document.createElement("section");
   section.className = "weapon-variants";
+  if (presentation) {
+    section.classList.add("surface", "surface--subtle", "weapon-card");
+    const header = document.createElement("header");
+    header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
+    const title = document.createElement("h2");
+    title.textContent = presentation.name;
+    header.append(title);
+    section.append(header);
+  }
+  let profileIndex = 0;
   const rangeBands = canonicalWeaponRangeBands;
 
   for (const variant of variants) {
@@ -424,10 +456,27 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const card = document.createElement("section");
       card.className = "surface surface--clipped content-frame weapon-profile";
       const profileTitle = profile.mode || profile.name || variant.name;
+      const profileKey = String(profileIndex++);
+      const owner = profileTitle === variant.name ? profileTitle : `${variant.name} — ${profileTitle}`;
+      const supplements = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-supplement") : card;
+      const sources = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-sources") : card;
+      const relations = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-relations") : card;
+      if (presentation) {
+        card.className = "weapon-profile weapon-mode";
+        card.dataset.weaponProfile = profileKey;
+      }
       const title = document.createElement("h4");
       title.className = "surface-titlebar surface-titlebar--subtle";
       title.textContent = profileTitle;
       card.append(title);
+      const tables = presentation ? document.createElement("div") : card;
+      if (presentation) {
+        tables.className = "weapon-mode-tables";
+        card.append(tables);
+      }
 
       const statTable = document.createElement("table");
       statTable.className = "data-table--compact data-table--profile weapon-statline";
@@ -462,17 +511,15 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const statBody = document.createElement("tbody");
       statBody.append(statRow);
       statTable.append(statBody);
-      card.append(tableViewport(statTable));
+      tables.append(tableViewport(statTable));
       if (catalog === "weapons") {
         if (profile.profile_citations?.length || profileCitationsAvailable === false) {
-          card.append(rulesCitationList(profile.profile_citations || [], {
+          sources.append(rulesCitationList(profile.profile_citations || [], {
             label: "Weapon Chart: ",
           }));
         }
-        const properties = weaponPropertyLinks(profile);
-        if (properties) card.append(properties);
         const sharedEffects = weaponAmmunitionEffects(profile);
-        if (sharedEffects) card.append(sharedEffects);
+        if (sharedEffects) supplements.append(sharedEffects);
       }
 
       const modifiers = rangeBands.map((maximum) => rangeModifier(profile.ranges, maximum));
@@ -505,7 +552,12 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         }
         rangeBody.append(rangeRow);
         rangeTable.append(rangeCaption, rangeHeader, rangeBody);
-        card.append(tableViewport(rangeTable));
+        tables.append(tableViewport(rangeTable));
+      }
+
+      if (catalog === "weapons") {
+        const properties = weaponPropertyLinks(profile);
+        if (properties) card.append(properties);
       }
 
       if (profile.profile) {
@@ -539,10 +591,10 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       }
       if (catalog === "weapons" || catalog === "equipment") {
         const footnotes = weaponFootnoteRow(profile, weaponRules, weaponSlug);
-        if (footnotes) card.append(footnotes);
+        if (footnotes) sources.append(footnotes);
       }
       if (profile.rules?.length) {
-        card.append(rulesReferenceSection(profile.rules, "Mode rules"));
+        supplements.append(rulesReferenceSection(profile.rules, "Mode rules"));
       }
       const sourceTraitSlugs = new Set(traitReferences.map((trait) => trait.slug));
       const relatedRules = ruleReferences.filter((reference) => (
@@ -565,7 +617,16 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
           links.append(link);
         }
         row.append(heading, links);
-        card.append(row);
+        relations.append(row);
+      }
+      if (presentation) {
+        for (const [group, destination] of [
+          [supplements, presentation.supplements],
+          [sources, presentation.sources],
+          [relations, presentation.relations],
+        ]) {
+          if (group.childElementCount > 1) destination.push(group);
+        }
       }
       variantSection.append(card);
     }
@@ -701,8 +762,12 @@ function render(item) {
     includeSourceSummaries: catalog === "equipment",
   });
   const levelEffects = levelEffectsSection(item.rules);
+  const weaponPresentation = { name: item.name, supplements: [], sources: [], relations: [] };
   const profiles = catalog === "weapons" && item.weapon_variants?.length
-    ? weaponVariants(item.weapon_variants, item.profile_citations_available, item.rules || [], item.slug) : null;
+    ? weaponVariants(item.weapon_variants, item.profile_citations_available, item.rules || [], item.slug, weaponPresentation) : null;
+  const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
+  const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
+  const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
   // Named Mines need their specific Weapon Chart profile before the long
   // shared family reference. Chest Mine does not use that family rule.
   const mineFamily = catalog === "weapons"
@@ -711,10 +776,16 @@ function render(item) {
     ? [...item.rules].sort((a, b) => Number(a.id === "weapon:mines") - Number(b.id === "weapon:mines"))
     : item.rules;
   const comparisons = comparisonSection(item.comparisons, "h2", item.name);
+  const comparisonGrid = document.createElement("div");
+  comparisonGrid.className = "rule-comparison-grid";
+  if (comparisons) comparisonGrid.append(comparisons);
+  if (modeRelations) comparisonGrid.append(modeRelations);
   content.replaceChildren(
-    ...(mineFamily && profiles ? [profiles] : []),
+    ...(profiles ? [profiles] : []),
+    ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
     ...(rules?.length ? [rulesReferenceSection(rules)] : []),
-    ...(comparisons ? [comparisons] : []),
+    ...(modeSupplements ? [modeSupplements] : []),
+    ...(catalog === "weapons" && comparisonGrid.childElementCount ? [comparisonGrid] : comparisons ? [comparisons] : []),
     ...(context ? [context] : []),
     ...(levelEffects ? [levelEffects] : []),
     ...(variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),
@@ -722,16 +793,16 @@ function render(item) {
       ? [referenceOnlyVariantsSection(item.reference_only_variants)] : []),
     ...(catalog === "traits" && item.description && !item.rules?.length
       ? [traitDescription(item.description)] : []),
-    ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(!mineFamily && profiles ? [profiles] : []),
     ...(catalog === "equipment" && item.profiles?.length
       ? [weaponVariants([{ id: item.id, name: item.name, profiles: item.profiles }], null, item.rules || [], item.slug)] : []),
     ...(catalog === "equipment" && item.hacking_programs?.length
       ? [hackingProgramsSection(item.hacking_programs)] : []),
     ...(catalog === "equipment" && exactUsage
       ? [exactVariantUsageSection(exactUsage, currentItem || item)].filter(Boolean) : []),
+    ...(catalog === "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
     ...(sections.length ? [catalog === "traits" ? traitUsageSectionGroup(item) : usageSectionGroup(sections)] : []),
-    ...(faqItems.length ? [faqRulingsSection(faqItems)] : []),
+    ...(catalog !== "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
+    ...(modeSources ? [modeSources] : []),
   );
   content.hidden = false;
   status.hidden = true;

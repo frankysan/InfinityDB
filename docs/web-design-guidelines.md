@@ -103,6 +103,16 @@ supplemental material outside the card, and label embedded source sections
 with the owning definition's name (Sources — Name). Do not infer a Skill type from
 prose or apply the Skill card to passive Equipment or other rule kinds.
 
+**Weapon family cards:** Keep all chart modes visible within one distinct card
+with the Skill card's theme-aware outline and shadow. Render separate mode blocks,
+with aligned statistics and range bands alongside one another when space allows
+and stacked otherwise. Preserve native table semantics and narrow-width readability.
+Keep Properties, Labels, Traits, States and object statistics scoped to their
+exact mode. Group supplementary Ammunition and mode rules, chart citations and
+footnotes outside the card under explicit owning profile names. This is the
+initial Weapon presentation; rule-level source and relation consolidation,
+special profiles and passive Equipment remain follow-up work.
+
 **Compare and Related rules:** Keep mechanical relationships distinct from
 editorial comparisons. On single-definition Skill pages, place both sections
 in a responsive grid, using two equal columns when each has at least 320px

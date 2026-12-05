@@ -265,7 +265,11 @@ def test_reviewed_base_ammunition_is_linked_without_rewriting_weapon_rolls(
         assert card.locator(
             ".weapon-statline td[data-label='Saving']"
         ).inner_text() == displayed_saving
-        detail = card.locator(".weapon-ammunition-effects")
+        key = card.get_attribute("data-weapon-profile")
+        detail = page.locator(
+            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
+        )
+        assert card.locator(".weapon-ammunition-effects").count() == 0
         assert detail.count() == 1
         detail.evaluate("(element) => element.open = true")
         effect = detail.locator(".weapon-ammunition-effect")
@@ -392,7 +396,11 @@ def test_reviewed_components_and_shared_rules_render_from_published_api(
         assert card.locator(".weapon-statline td[data-label='Saving']").inner_text() == (
             f"{saving} × {rolls}"
         )
-        details = card.locator(".weapon-ammunition-effects")
+        key = card.get_attribute("data-weapon-profile")
+        details = page.locator(
+            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
+        )
+        assert card.locator(".weapon-ammunition-effects").count() == 0
         assert details.count() == 1
         assert details.locator("summary").inner_text() == "Ammunition effects (shared rules)"
         details.evaluate("(element) => element.open = true")

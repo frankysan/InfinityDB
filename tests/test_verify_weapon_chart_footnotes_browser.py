@@ -96,9 +96,13 @@ def test_reviewed_weapon_footnotes_are_accessible_and_routable(
                 bs = page.locator(".weapon-profile").filter(
                     has=page.locator("h4", has_text="BS Mode")
                 )
-                assert cc.locator(".weapon-source-footnotes").count() == 1
-                assert bs.locator(".weapon-source-footnotes a").count() == 0
-                bs_note = bs.locator(".weapon-source-footnotes").inner_text()
+                cc_key = cc.get_attribute("data-weapon-profile")
+                bs_key = bs.get_attribute("data-weapon-profile")
+                cc_source = page.locator(f'.weapon-mode-sources[data-weapon-profile="{cc_key}"]')
+                bs_source = page.locator(f'.weapon-mode-sources[data-weapon-profile="{bs_key}"]')
+                assert cc_source.locator(".weapon-source-footnotes").count() == 1
+                assert bs_source.locator(".weapon-source-footnotes a").count() == 0
+                bs_note = bs_source.locator(".weapon-source-footnotes").inner_text()
                 assert "Army and N5.3 chart p. 181: [*]" in bs_note
                 assert "exact target not verified" not in bs_note
             for width in (1440, 390, 320):

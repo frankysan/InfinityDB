@@ -98,6 +98,11 @@ Use these links to jump directly to a workstream:
     Typed Equipment definitions also use the shared card.
   - [ ] Establish recognizable Weapon and Equipment card presentations using
     the same surrounding detail-page conventions and appropriate profile tables.
+    The initial Weapon family-card pilot groups visible modes, aligns statistics
+    and range bands, and separates mode-specific supplementary rules and chart
+    sources. Review the pilot with the maintainer; complete description placement,
+    consolidated rule-level Sources and Related rules, and special/profileless
+    Weapon layouts before extending the design to passive Equipment.
   - [ ] Validate the representative pages at desktop/mobile widths, in light
     and dark themes and representative faction palettes; inspect card
     recognition, readability, alignment, overflow and navigation.

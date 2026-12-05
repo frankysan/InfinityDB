@@ -18,6 +18,9 @@ are not retroactively relabeled.
   and ITS Skills display exact definitions through a context selector instead
   of partial overview cards; comparisons follow the definitions. The same Skill
   cards appear within Scenario and Skill-typed Equipment references.
+- **Weapons:** Grouped Weapon Chart profiles into a recognizable family card,
+  with aligned statistics and range modifiers, all modes visible, and
+  mode-specific supplementary rules and chart references outside the card.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons
   and Equipment, with links in both directions. Skill pages display Compare
   before Related rules, side by side where space permits.
