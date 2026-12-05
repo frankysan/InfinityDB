@@ -376,6 +376,27 @@ function weaponPageSection(title, className, groups) {
   return section;
 }
 
+// Consolidate identical source locations without losing the exact owning profiles.
+function weaponChartSources(entries, profileCount) {
+  const groups = new Map();
+  for (const { citation, key, owner } of entries) {
+    const identity = citation ? JSON.stringify(
+      Object.entries(citation).sort(([a], [b]) => a.localeCompare(b))
+    ) : null;
+    if (!groups.has(identity)) groups.set(identity, { citation, owners: new Map() });
+    groups.get(identity).owners.set(key, owner);
+  }
+  return [...groups.values()].map(({ citation, owners }) => {
+    const shared = owners.size === profileCount;
+    const label = shared ? "Weapon Chart: "
+      : `Weapon Chart (${[...owners.values()].join("; ")}): `;
+    const row = rulesCitationList(citation ? [citation] : [], { label });
+    row.classList.add("weapon-chart-source");
+    row.dataset.weaponProfiles = [...owners.keys()].join(" ");
+    return row;
+  });
+}
+
 function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null, presentation = null) {
   const section = document.createElement("section");
   section.className = "weapon-variants";
@@ -389,6 +410,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
     section.append(header);
   }
   let profileIndex = 0;
+  const chartEntries = [];
   const singleProfile = variants.reduce((count, variant) => count + variant.profiles.length, 0) === 1;
   const rangeBands = canonicalWeaponRangeBands;
 
@@ -482,9 +504,19 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       tables.append(tableViewport(statTable));
       if (catalog === "weapons") {
         if (profile.profile_citations?.length || profileCitationsAvailable === false) {
-          sources.append(rulesCitationList(profile.profile_citations || [], {
-            label: "Weapon Chart: ",
-          }));
+          const citations = profile.profile_citations?.length ? profile.profile_citations : [null];
+          if (presentation) {
+            for (const citation of citations) {
+              chartEntries.push({
+                citation, key: profileKey,
+                owner: variant.name === presentation.name ? profileTitle : owner,
+              });
+            }
+          } else {
+            sources.append(rulesCitationList(profile.profile_citations || [], {
+              label: "Weapon Chart: ",
+            }));
+          }
         }
       }
 
@@ -589,6 +621,9 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       variantSection.append(card);
     }
     section.append(variantSection);
+  }
+  if (presentation) {
+    presentation.sources.unshift(...weaponChartSources(chartEntries, profileIndex));
   }
   return section;
 }

@@ -197,26 +197,26 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         assert {card.locator("h4").inner_text() for card in cards.all()} == {
             "Blast Mode", "Hit Mode",
         }
-        for card in cards.all():
-            key = card.get_attribute("data-weapon-profile")
-            owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
-            assert card.locator(".rules-source-citations").count() == 0
-            citation = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
-            assert citation.count() == 1
-            assert "N5 Core Rules v5.3, p. 188" in citation.inner_text()
-            link = citation.locator("a")
-            assert link.get_attribute("href") == (
-                "https://experience.corvusbelli.com/en/infinity/resources"
-            )
-            assert link.get_attribute("target") == "_blank"
-            assert link.get_attribute("rel") == "noopener noreferrer"
+        assert cards.locator(".rules-source-citations").count() == 0
+        citation = page.locator(".weapon-sources > .weapon-chart-source")
+        assert citation.count() == 1
+        assert citation.get_attribute("data-weapon-profiles").split() == [
+            card.get_attribute("data-weapon-profile") for card in cards.all()
+        ]
+        assert citation.inner_text() == "Weapon Chart: N5 Core Rules v5.3, p. 188"
+        assert page.locator(".weapon-sources h3:visible").count() == 0
+        link = citation.locator("a")
+        assert link.get_attribute("href") == (
+            "https://experience.corvusbelli.com/en/infinity/resources"
+        )
+        assert link.get_attribute("target") == "_blank"
+        assert link.get_attribute("rel") == "noopener noreferrer"
 
         page.goto(f"{origin}/weapons/rifle", wait_until="domcontentloaded")
         card = page.locator(".weapon-variant .weapon-profile").first
         card.wait_for(state="visible", timeout=30000)
         key = card.get_attribute("data-weapon-profile")
-        owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
-        chart = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+        chart = page.locator(f'.weapon-chart-source[data-weapon-profiles="{key}"]')
         assert "N5 Core Rules v5.3, p. 183" in chart.inner_text()
         assert page.locator(".weapon-ammunition-effects").count() == 0
         ammunition = card.locator('td[data-label="Ammunition"] a')
@@ -243,6 +243,39 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         page.close()
 
 
+def test_distinct_weapon_chart_sources_preserve_profile_ownership(
+    origin: str, chrome: Any, weapon_app: Any,
+) -> None:
+    # Simulate one different published location without modifying the database.
+    citations = weapon_app.api.weapon_profile_citations
+    keys = [key for key in citations if key[2] == "Blast Mode"]
+    assert keys
+    revised = dict(citations)
+    for key in keys:
+        revised[key] = {**revised[key], "page": 999}
+    with patch.object(weapon_app.api, "weapon_profile_citations", revised):
+        page = chrome.new_page(viewport={"width": 320, "height": 900})
+        try:
+            page.goto(f"{origin}/weapons/uragan-mrl", wait_until="domcontentloaded")
+            rows = page.locator(".weapon-chart-source")
+            rows.first.wait_for()
+            assert rows.count() == 2
+            blast = rows.filter(has_text="Blast Mode")
+            hit = rows.filter(has_text="Hit Mode")
+            assert "p. 999" in blast.inner_text()
+            assert "p. 188" in hit.inner_text()
+            for mode, row in [("Blast Mode", blast), ("Hit Mode", hit)]:
+                card = page.locator(".weapon-profile").filter(
+                    has=page.locator("h4", has_text=mode)
+                )
+                assert row.get_attribute("data-weapon-profiles") == card.get_attribute(
+                    "data-weapon-profile"
+                )
+            assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")
+        finally:
+            page.close()
+
+
 def test_missing_weapon_chart_publication_is_visible_in_browser(
     origin: str, chrome: Any, weapon_app: Any,
 ) -> None:
@@ -253,9 +286,8 @@ def test_missing_weapon_chart_publication_is_visible_in_browser(
             card = page.locator(".weapon-variant .weapon-profile").first
             card.wait_for(state="visible", timeout=30000)
             key = card.get_attribute("data-weapon-profile")
-            owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
             assert card.locator(".rules-source-citations").count() == 0
-            citation = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+            citation = page.locator(f'.weapon-chart-source[data-weapon-profiles="{key}"]')
             assert citation.inner_text() == "Weapon Chart: Unavailable."
             assert citation.locator("a").count() == 0
         finally:

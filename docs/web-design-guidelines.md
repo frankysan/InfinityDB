@@ -114,8 +114,11 @@ in the exact mode body. Preserve semantic reference links and previews, wrap
 badges on narrow screens, and do not duplicate them in the body. Use the same
 detail-page section spacing as Skill pages. Show shared Ammunition summaries
 as typed previews on the statline links rather than duplicate supplementary
-sections. Group mode rules, chart citations and footnotes outside the card
-under explicit owning profile names where needed.
+sections. Group mode rules and footnotes outside the card under explicit owning
+profile names where needed. Consolidate identical Weapon Chart citations into
+one Sources entry; omit mode names when the citation covers every profile,
+and identify the exact owning profiles when only a subset shares a source.
+Keep mode-specific footnotes separate.
 Do not repeat the card title as a mode heading for an identically named single
 profile, or repeat the page title in its supplementary rule or source headings.
 Use the heading Uses for a sole identically named Unit usage variant. With

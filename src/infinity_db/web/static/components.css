@@ -2570,6 +2570,12 @@ a.rule-tag:focus-visible {
   white-space: normal;
 }
 
+.weapon-sources > .weapon-chart-source {
+  margin: 0;
+  border-top: 0;
+  padding-top: 0;
+}
+
 .weapon-mode-sources,
 .weapon-mode-supplement,
 .weapon-mode-relations {
