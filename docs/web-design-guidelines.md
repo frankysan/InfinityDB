@@ -815,6 +815,15 @@ Surface titlebars should contain information that applies to the whole surface. 
 
 Equivalent catalog/detail pages should place equivalent concepts consistently. A user moving from Skills to Hacking Programs or Equipment should not have to relearn where identity, classification, related rules, usage, or technical metadata appear unless the data genuinely differs.
 
+Use `reading-width` on readable detail sections and bounded prose, independently
+of surface styling. Use `detail-group` and the shared `--detail-group-gap` for
+subsection flow, and `detail-fact-heading--section` for a fact heading that
+introduces a peer reference section rather than a fact inside a definition.
+`referenceComparisonGroup()` composes Compare before Related rules, only using a
+two-column grid when both exist and space allows. `reference-source-group` owns
+the spacing of grouped evidence. Use `unitUsageDisclosure()` for lazy catalog
+usage sections; it owns the shared title, typed variant label, count and table.
+
 ## Table design contract
 
 Tables are a primary interaction surface in InfinityDB. Their behavior must be intentional and stable rather than an emergent result of browser auto-layout plus unrelated CSS overrides.

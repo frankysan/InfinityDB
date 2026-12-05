@@ -24,6 +24,7 @@ def main() -> int:
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
             "component-gallery", "component-gallery-tables", "component-gallery-fixed-tables",
+            "component-gallery-definition", "weapon-sections",
             "fireteam-reference-table", "fireteam-member-table", "unit-comparison",
             "fireteam-member-table-developer",
         ),
@@ -75,6 +76,9 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-definition .rule-comparison-grid",
+             "component-gallery-definition"),
+            ("/weapons/plasma-carbine", ".weapon-sources", "weapon-sections"),
             ("/component-gallery", "#gallery-fixed-comparison", "component-gallery-fixed-tables"),
             ("/fireteams", ".fireteam-reference-table", "fireteam-reference-table"),
             ("/fireteams?army=military-orders", ".fireteam-member-table thead",

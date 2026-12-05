@@ -1203,15 +1203,16 @@ h1>span {
   display: grid;
   width: fit-content;
   max-width: 100%;
-  gap: 10px;
+  gap: var(--detail-group-gap);
+}
+
+.reading-width {
+  width: min(var(--reference-reading-width), 100%);
+  min-width: 0;
 }
 
 .detail-group>.content-frame {
   width: 100%;
-}
-
-.profile-notation-help {
-  width: min(var(--reference-reading-width), 100%);
 }
 
 .profile-notation-help>summary {
@@ -1304,18 +1305,6 @@ h1>span {
   text-decoration: none;
 }
 
-.usage-section-group {
-  width: min(var(--reference-reading-width), 100%);
-}
-
-.peripheral-relationships {
-  width: min(var(--reference-reading-width), 100%);
-}
-
-.selection-relationships {
-  width: min(var(--reference-reading-width), 100%);
-}
-
 .connected-unit-surface {
   padding: 14px 16px;
 }
@@ -1353,9 +1342,20 @@ h1>span {
   scroll-margin-top: 20px;
 }
 
-.detail-heading {
+.detail-fact-heading {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 650;
+}
+
+.detail-heading,
+.detail-fact-heading--section {
   margin: 0;
   color: var(--color-data-group-emphasis);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  letter-spacing: -.2px;
 }
 
 .detail-heading--rule {
@@ -1372,7 +1372,6 @@ h1>span {
 }
 
 .rules-reference {
-  width: min(var(--reference-reading-width), 100%);
   margin-bottom: var(--space-2);
 }
 
@@ -1382,9 +1381,8 @@ h1>span {
 
 .reference-detail-section {
   display: grid;
-  width: min(var(--reference-reading-width), 100%);
-  gap: 10px;
-  padding: 16px;
+  gap: var(--detail-group-gap);
+  padding: var(--space-2);
 }
 
 .reference-usage-group {
@@ -1403,8 +1401,8 @@ h1>span {
 .rules-reference>.detail-section,
 .rules-card-stack>.detail-section {
   display: grid;
-  gap: 10px;
-  padding: 16px;
+  gap: var(--detail-group-gap);
+  padding: var(--space-2);
 }
 
 .hacking-program-profile-table {
@@ -1510,8 +1508,10 @@ h1>span {
 }
 
 .rules-source-citations {
+  margin: 0;
   border-top: 1px solid var(--color-border-subtle);
   padding-top: var(--space-2);
+  overflow-wrap: anywhere;
 }
 
 .rules-card-titlebar {
@@ -1543,11 +1543,6 @@ h1>span {
   font-size: var(--font-size-sm);
 }
 
-.scenario-skill-variants {
-  width: min(var(--reference-reading-width), 100%);
-  min-width: 0;
-}
-
 .skill-context-choice {
   display: grid;
   gap: var(--space-1);
@@ -1565,9 +1560,7 @@ h1>span {
   display: none;
 }
 
-.reference-description,
-.skill-reference-sources,
-.weapon-reference-sources {
+.reference-description {
   display: grid;
   gap: var(--space-1);
   min-width: 0;
@@ -1584,13 +1577,12 @@ h1>span {
   gap: var(--space-3);
 }
 
-.rule-comparison-grid > *,
-.catalog-comparisons {
+.rule-comparison-grid > * {
   min-width: 0;
+  width: 100%;
 }
 
 .catalog-comparisons {
-  width: min(var(--reference-reading-width), 100%);
   gap: var(--space-1);
 }
 
@@ -1610,14 +1602,6 @@ h1>span {
 
 .comparison-entry-list > li > a {
   font-weight: 600;
-}
-
-.skill-reference-entry > .detail-fact-group > .detail-fact-heading,
-.rule-comparison-grid > .detail-fact-group > .detail-fact-heading,
-.catalog-comparisons > .detail-fact-heading,
-.skill-reference-sources > .detail-fact-heading {
-  font-size: var(--font-size-base);
-  color: var(--color-data-group-emphasis);
 }
 
 .reference-card {
@@ -1704,10 +1688,10 @@ h1>span {
   margin: 0;
 }
 
-.detail-fact-heading {
-  color: var(--color-text-primary);
-  font-size: var(--font-size-sm);
-  font-weight: 650;
+.reference-source-group {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
 }
 
 .detail-copy {
@@ -2111,12 +2095,7 @@ a.rule-tag:focus-visible {
   font-size: var(--font-size-sm);
 }
 
-.unit-detail .general-profile-group {
-  gap: 10px;
-}
-
 .unit-filtered-notice {
-  width: min(var(--reference-reading-width), 100%);
   padding: 18px 20px;
 }
 
@@ -2403,16 +2382,19 @@ a.rule-tag:focus-visible {
   transition: transform .15s ease;
 }
 
-.usage-section-group .army-profile-title {
+.usage-disclosure-title {
   flex-wrap: wrap;
 }
 
-.usage-section-group .army-profile-title>h2 {
+.usage-disclosure-title > :is(h2, h3, strong) {
   flex: 1 1 220px;
   min-width: 0;
+  margin: 0;
+  font-size: var(--font-size-base);
+  font-weight: 600;
 }
 
-.usage-section-group .army-profile-title>.section-index {
+.usage-disclosure-title > .section-index {
   margin-left: auto;
   text-align: right;
 }
@@ -2571,12 +2553,6 @@ a.rule-tag:focus-visible {
 .weapon-reference-details,
 .weapon-reference-sources,
 .weapon-reference-relations {
-  min-width: 0;
-  width: min(var(--reference-reading-width), 100%);
-  overflow-wrap: anywhere;
-}
-
-.weapon-sources .rules-source-citations {
   overflow-wrap: anywhere;
 }
 

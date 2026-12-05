@@ -213,7 +213,7 @@ function renderProfileNotationHelp(items) {
   if (!items.length) return null;
   const disclosure = document.createElement("details");
   disclosure.id = "profile-notation-help";
-  disclosure.className = "surface surface--subtle surface--clipped content-frame profile-notation-help";
+  disclosure.className = "surface surface--subtle surface--clipped content-frame reading-width profile-notation-help";
 
   const summary = document.createElement("summary");
   const title = document.createElement("span");
@@ -824,7 +824,7 @@ function renderArmyRelationships(unit, armies) {
   if (!reinforcementRelations.length && !declaredFactions.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group army-relationships developer-only";
+  section.className = "detail-group reading-width army-relationships developer-only";
   const title = heading(
     reinforcementRelations.length ? "Reinforcement relationships" : "Army relationships",
   );
@@ -918,7 +918,7 @@ function renderSelectionRelationships(unit, armies) {
   if (!constraints.length && !dependencies.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group selection-relationships developer-only";
+  section.className = "detail-group reading-width selection-relationships developer-only";
   const title = heading("Selection relationships");
   title.className = "detail-heading detail-heading--rule";
   section.append(title);
@@ -1013,7 +1013,7 @@ function renderPeripheralRelationships(unit) {
   if (!types.length && !controllers.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group peripheral-relationships";
+  section.className = "detail-group reading-width peripheral-relationships";
   const title = heading("Peripheral relationships");
   title.className = "detail-heading detail-heading--rule";
   section.append(title);
@@ -1529,7 +1529,7 @@ function renderArmyProfile(army, generalByIdentity, expanded) {
 
 function filteredProfilesNotice() {
   const notice = document.createElement("section");
-  notice.className = "surface surface--subtle content-frame unit-filtered-notice";
+  notice.className = "surface surface--subtle content-frame reading-width unit-filtered-notice";
   notice.setAttribute("role", "status");
   const title = document.createElement("h2");
   title.textContent = "Profiles filtered out";

@@ -88,6 +88,10 @@ Use these links to jump directly to a workstream:
     styles; migrate repeated roles into shared components and remove obsolete
     overrides. Extend the gallery with real reusable renderers as they become
     available.
+    Reading-width regions, section-level fact headings, paired comparison
+    sections, grouped source spacing and lazy catalog usage disclosures now
+    have shared components. Continue with route-specific surface composition,
+    controls and metadata.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

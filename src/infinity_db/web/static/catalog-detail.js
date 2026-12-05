@@ -3,13 +3,14 @@ import { distanceUnit, optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { appendMaintainedText, ruleTag } from "./maintained-text.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { unitUsageTable } from "./unit-list.js";
+import { unitUsageDisclosure } from "./unit-list.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
 import { exactVariantUsageSection, loadExactVariantUsage } from "./variant-usage.js";
 import { weaponFootnotesForProfile, withoutWeaponFootnotes } from "./weapon-footnotes.js";
 import {
   comparisonSection,
+  referenceComparisonGroup,
   gameplayVariantRules,
   levelEffectsSection,
   rulesCitationList,
@@ -59,17 +60,6 @@ function label(item, variant) {
   return variant.extras.length
     ? `${variantName} (${variant.extras.map((extra) => extra.name).join(", ")})`
     : variantName;
-}
-
-function sourceVariantLabel(variant) {
-  const semantics = variant.source_variant;
-  if (!semantics) return null;
-  if (semantics.kind === "level") return `Level ${semantics.value}`;
-  if (semantics.kind === "named") return semantics.label;
-  if (semantics.kind === "attribute-replacement") {
-    return `${semantics.attribute} = ${semantics.value}`;
-  }
-  return null;
 }
 
 function text(value) {
@@ -370,7 +360,7 @@ function weaponProfileGroup(profileKey, title, className, showOwner = true) {
 function weaponPageSection(title, className, groups) {
   if (!groups.length) return null;
   const section = document.createElement("section");
-  section.className = `detail-group ${className}`;
+  section.className = `detail-group reading-width ${className}`;
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = title;
@@ -434,7 +424,7 @@ function appendWeaponRule(rule, presentation, { primary = false, owner = rule.na
   // Weapon. Shared definitions and mode/variant summaries stay scoped below it.
   if (primary && description.firstElementChild) {
     const intro = document.createElement("article");
-    intro.className = "reference-description weapon-description";
+    intro.className = "reference-description reading-width weapon-description";
     if (identity) intro.id = identity;
     intro.append(description.firstElementChild);
     presentation.description = intro;
@@ -752,34 +742,16 @@ function usageSections(item) {
   return [...(item.variants || [])]
     .sort((a, b) => label(item, a).localeCompare(label(item, b), undefined, { numeric: true }))
     .map((variant) => {
-      const section = document.createElement("details");
-      section.className = "surface surface--clipped content-frame army-profile";
-      const summary = document.createElement("summary");
-      summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
-      const title = document.createElement("h2");
       const variantTitle = label(item, variant);
-      title.textContent = catalog === "weapons" && variantTitle === item.name
+      const title = catalog === "weapons" && variantTitle === item.name
         ? (item.variants.length === 1 ? "Uses" : "Base variant") : variantTitle;
-      const count = document.createElement("span");
-      count.className = "section-index";
-      const semanticLabel = sourceVariantLabel(variant);
-      const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
-      const summaryParts = [semanticLabel, unitCount].filter(Boolean);
-      count.textContent = summaryParts.join(" · ");
-      summary.append(title, count);
-      section.append(summary);
-      section.addEventListener("toggle", () => {
-        if (!section.open || section.dataset.loaded) return;
-        section.append(unitUsageTable(variant.units, "Units using this variant"));
-        section.dataset.loaded = "true";
-      });
-      return section;
+      return unitUsageDisclosure(variant, title, "Units using this variant", "h2");
     });
 }
 
 function usageSectionGroup(sections) {
   const group = document.createElement("section");
-  group.className = "detail-group usage-section-group";
+  group.className = "detail-group reading-width usage-section-group";
   if (catalog === "weapons" && sections.length > 1) {
     const heading = document.createElement("h2");
     heading.className = "detail-heading";
@@ -792,7 +764,7 @@ function usageSectionGroup(sections) {
 
 function traitUsageSectionGroup(item) {
   const group = document.createElement("section");
-  group.className = "detail-group usage-section-group";
+  group.className = "detail-group reading-width usage-section-group";
   const groups = new Map();
   for (const variant of item.variants) {
     const catalogName = variant.catalog || "other";
@@ -895,7 +867,7 @@ function render(item) {
     if (primary) appendWeaponRule(primary, weaponPresentation, { primary: true });
     if (!weaponPresentation.description) {
       const description = document.createElement("div");
-      description.className = "reference-description weapon-description";
+      description.className = "reference-description reading-width weapon-description";
       description.append(weaponProfileDescription(item));
       weaponPresentation.description = description;
     }
@@ -908,10 +880,7 @@ function render(item) {
   const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
   const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
   const comparisons = comparisonSection(item.comparisons, "h2", item.name);
-  const comparisonGrid = document.createElement("div");
-  comparisonGrid.className = "rule-comparison-grid";
-  if (comparisons) comparisonGrid.append(comparisons);
-  if (modeRelations) comparisonGrid.append(modeRelations);
+  const comparisonGrid = referenceComparisonGroup(comparisons, modeRelations);
   content.replaceChildren(
     ...(catalog === "weapons" ? [weaponPresentation.description] : []),
     ...(profiles ? [profiles] : []),
@@ -920,7 +889,7 @@ function render(item) {
       pageTitle: catalog === "weapons" ? item.name : null,
     })] : []),
     ...(modeSupplements ? [modeSupplements] : []),
-    ...(catalog === "weapons" && comparisonGrid.childElementCount ? [comparisonGrid] : comparisons ? [comparisons] : []),
+    ...(catalog === "weapons" && comparisonGrid ? [comparisonGrid] : comparisons ? [comparisons] : []),
     ...(context ? [context] : []),
     ...(levelEffects ? [levelEffects] : []),
     ...(catalog !== "weapons" && variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),

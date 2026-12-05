@@ -316,10 +316,6 @@ html:not([data-developer-mode="true"])
   font-size: var(--font-size-md);
 }
 
-.army-relationships {
-  width: min(var(--reference-reading-width), 100%);
-}
-
 .army-relationship-intro,
 .army-relationship-note {
   margin: 0;
@@ -669,7 +665,6 @@ html:not([data-developer-mode="true"])
 }
 
 .faq-rulings {
-  width: min(var(--reference-reading-width), 100%);
   margin-block: var(--space-3);
   gap: var(--space-2);
 }
@@ -697,11 +692,6 @@ html:not([data-developer-mode="true"])
 
 .exact-variant-usage {
   margin-block: var(--space-3);
-}
-
-.faq-publication-source {
-  border-top: 1px solid var(--color-border-subtle);
-  padding-top: var(--space-2);
 }
 
 .faq-source-discrepancy {
@@ -847,7 +837,6 @@ html:not([data-developer-mode="true"])
   align-items: end;
   justify-content: space-between;
   gap: 24px;
-  width: min(var(--reference-reading-width), 100%);
   margin-bottom: 20px;
   padding: 18px 20px;
 }

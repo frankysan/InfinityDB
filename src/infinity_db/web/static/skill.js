@@ -2,7 +2,7 @@ import { formatSkillDistanceExtra } from "./distance.js";
 import { optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { unitUsageTable } from "./unit-list.js";
+import { unitUsageDisclosure } from "./unit-list.js";
 import { comparisonSection, gameplayVariantRules, skillReferenceArticle, skillReferenceSection } from "./rules-reference.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
@@ -48,17 +48,6 @@ function formatVariantName(variant, parameterSemantics = null) {
     return formatSkillDistanceExtra(extra.name, parameterSemantics);
   });
   return extras.length ? `${variant.skill_name} (${extras.join(", ")})` : variant.skill_name;
-}
-
-function sourceVariantLabel(variant) {
-  const semantics = variant.source_variant;
-  if (!semantics) return null;
-  if (semantics.kind === "level") return `Level ${semantics.value}`;
-  if (semantics.kind === "named") return semantics.label;
-  if (semantics.kind === "attribute-replacement") {
-    return `${semantics.attribute} = ${semantics.value}`;
-  }
-  return null;
 }
 
 function referenceCell(value, role) {
@@ -236,26 +225,9 @@ function structuredReferenceSection(reference) {
 }
 
 function variantSection(variant, parameterSemantics) {
-  const section = document.createElement("details");
-  section.className = "surface surface--clipped content-frame army-profile";
-  const heading = document.createElement("summary");
-  heading.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
-  const title = document.createElement("h3");
-  title.textContent = formatVariantName(variant, parameterSemantics);
-  const count = document.createElement("span");
-  count.className = "section-index";
-  const semanticLabel = sourceVariantLabel(variant);
-  const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
-  const summaryParts = [semanticLabel, unitCount].filter(Boolean);
-  count.textContent = summaryParts.join(" · ");
-  heading.append(title, count);
-  section.append(heading);
-  section.addEventListener("toggle", () => {
-    if (!section.open || section.dataset.loaded) return;
-    section.append(unitUsageTable(variant.units, "Units using this skill variant"));
-    section.dataset.loaded = "true";
-  });
-  return section;
+  return unitUsageDisclosure(
+    variant, formatVariantName(variant, parameterSemantics), "Units using this skill variant", "h3",
+  );
 }
 
 function collectionLabel(collection) {
@@ -300,7 +272,7 @@ function applicableContexts(skill) {
 function contextualSkillRules(skill) {
   if (!skill.context_variants?.length) return null;
   const section = document.createElement("section");
-  section.className = "detail-group scenario-skill-variants";
+  section.className = "detail-group reading-width scenario-skill-variants";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = "Season and scenario definitions";
@@ -369,7 +341,7 @@ function moveSourcesToEnd() {
   const sources = [...content.querySelectorAll(".skill-reference-entry > .skill-reference-sources")];
   if (!sources.length) return;
   const section = document.createElement("section");
-  section.className = "detail-group rules-reference skill-sources-section";
+  section.className = "detail-group reading-width rules-reference skill-sources-section";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = "Sources";
@@ -416,7 +388,7 @@ function render(skill) {
     )
   ));
   const sections = document.createElement("section");
-  sections.className = "detail-group usage-section-group";
+  sections.className = "detail-group reading-width usage-section-group";
   const children = [];
   if (skill.scenario) {
     const context = document.createElement("p");
@@ -437,7 +409,7 @@ function render(skill) {
   const contextualRules = contextualSkillRules(skill);
   if (contextualRules) {
     const overview = document.createElement("section");
-    overview.className = "detail-group rules-reference skill-reference";
+    overview.className = "detail-group reading-width rules-reference skill-reference";
     const exactCitations = new Set(skill.context_variants.flatMap((variant) =>
       variant.rules.flatMap((entry) => entry.citations || []))
       .map((citation) => JSON.stringify(citation)));

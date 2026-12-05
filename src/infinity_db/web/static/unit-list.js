@@ -247,6 +247,41 @@ function matchingContexts(unit) {
   return details;
 }
 
+function sourceVariantLabel(variant) {
+  const semantics = variant.source_variant;
+  if (!semantics) return null;
+  if (semantics.kind === "level") return `Level ${semantics.value}`;
+  if (semantics.kind === "named") return semantics.label;
+  if (semantics.kind === "attribute-replacement") {
+    return `${semantics.attribute} = ${semantics.value}`;
+  }
+  return null;
+}
+
+/** Render a lazy catalog usage disclosure with a consistent heading and count. */
+export function unitUsageDisclosure(variant, titleText, captionText, headingTag = "h3") {
+  const section = document.createElement("details");
+  section.className = "surface surface--clipped content-frame army-profile";
+  const summary = document.createElement("summary");
+  summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title usage-disclosure-title";
+  const title = document.createElement(headingTag);
+  title.textContent = titleText;
+  const count = document.createElement("span");
+  count.className = "section-index";
+  const semanticLabel = sourceVariantLabel(variant);
+  const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
+  const summaryParts = [semanticLabel, unitCount].filter(Boolean);
+  count.textContent = summaryParts.join(" · ");
+  summary.append(title, count);
+  section.append(summary);
+  section.addEventListener("toggle", () => {
+    if (!section.open || section.dataset.loaded) return;
+    section.append(unitUsageTable(variant.units, captionText));
+    section.dataset.loaded = "true";
+  });
+  return section;
+}
+
 /** Render the shared, compact Unit usage table for reference pages. */
 export function unitUsageTable(units, captionText) {
   const table = document.createElement("table");

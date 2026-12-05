@@ -2843,15 +2843,16 @@ def test_player_unit_tooltips_and_filter_context_use_game_language(app: Callable
     army_block = unit_script.split(b"function renderArmyRelationships(", 1)[1].split(
         b"\nfunction ", 1
     )[0]
-    assert b'section.className = "detail-group army-relationships developer-only"' in (
-        army_block
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'army-relationships developer-only"' in army_block
     )
     assert b'diagnostic.className = "developer-only"' in army_block
     assert b"This source relationship" in army_block
     selection_block = unit_script.split(b"function renderSelectionRelationships(", 1)[1].split(
         b"\nfunction ", 1
     )[0]
-    assert b'detail-group selection-relationships developer-only' in selection_block
+    assert b'detail-group reading-width selection-relationships developer-only' in selection_block
     assert b"source-defined relationships" in selection_block
 
     status, _, units_script = request(app, "/static/units.js")
@@ -3508,7 +3509,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     status, _, skill = request(app, "/static/skill.js")
     assert status == 200
     assert b'data-table--compact data-table--reference' in skill
-    assert b'unitUsageTable(variant.units,' in skill
+    assert b'unitUsageDisclosure(' in skill
     status, _, unit_list = request(app, "/static/unit-list.js")
     assert status == 200
     assert (
@@ -3527,7 +3528,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     )
     assert b'tableViewport(' in catalog_detail
     assert b'data-table--compact data-table--profile weapon-statline' in catalog_detail
-    assert b'unitUsageTable(variant.units,' in catalog_detail
+    assert b'unitUsageDisclosure(variant,' in catalog_detail
     assert b'cell.className = "table-column--metric";' in catalog_detail
 
     status, _, hacking = request(app, "/static/hacking-program-detail.js")
@@ -4727,6 +4728,7 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
     assert status == 200
     assert b'army.presentation_visible === false' in body
     assert b'"Profiles filtered out"' in body
+    assert b"reading-width unit-filtered-notice" in body
     assert (
         b'"This Unit has profile details, but all of them are hidden by your current '
         b'optional-unit settings.' in body
@@ -4737,7 +4739,7 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
     assert_css_rule(
         styles,
         ".unit-filtered-notice",
-        {"width": "min(var(--reference-reading-width), 100%)", "padding": "18px 20px"},
+        {"padding": "18px 20px"},
     )
 
 
@@ -5084,7 +5086,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
 
     assert_css_rule(
         styles,
-        ".usage-section-group",
+        ".reading-width",
         {"width": "min(var(--reference-reading-width), 100%)"},
     )
     assert b".usage-section-group table.data-table--compact" not in styles
@@ -5226,7 +5228,10 @@ def test_unit_frontend_presents_army_relationships_and_declared_membership_filte
     assert status == 200
     assert b"function renderArmyRelationships(unit, armies)" in unit_js
     assert b'"Reinforcement relationships" : "Army relationships"' in unit_js
-    assert b'section.className = "detail-group army-relationships developer-only";' in unit_js
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'army-relationships developer-only";' in unit_js
+    )
     assert b'diagnostic.className = "developer-only";' in unit_js
     assert b'link.href = shareStateHref("/units", "units", { army_id: identifier });' in unit_js
     assert (
@@ -5251,7 +5256,7 @@ def test_unit_frontend_presents_army_relationships_and_declared_membership_filte
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
     assert_css_rule(
-        styles, ".army-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
     )
 
 
@@ -5275,7 +5280,10 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
     assert status == 200
     assert b"function renderSelectionRelationships(unit, armies)" in unit_js
     assert b'heading("Selection relationships")' in unit_js
-    assert b'section.className = "detail-group selection-relationships developer-only";' in unit_js
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'selection-relationships developer-only";' in unit_js
+    )
     assert b'if (relation.family === "same-logical-cross-context-exclusive")' in unit_js
     assert b'else if (relation.family === "cross-logical-shared-cardinality")' in unit_js
     assert b'else if (relation.family === "single-logical-cardinality")' in unit_js
@@ -5291,7 +5299,7 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
     assert_css_rule(
-        styles, ".selection-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
     )
     assert_css_rule(
         styles,
@@ -5319,7 +5327,7 @@ def test_unit_details_frontend_presents_peripheral_relationships(app: Callable) 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
     assert_css_rule(
-        styles, ".peripheral-relationships", {"width": "min(var(--reference-reading-width), 100%)"}
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
     )
     assert_css_rule(styles, ".connected-unit-surface", {"padding": "14px 16px"})
 
@@ -5970,7 +5978,7 @@ def test_hacking_program_pages_and_empty_api_are_served(app: Callable) -> None:
 
     status, _, script = request(app, "/static/hacking-program-detail.js")
     assert status == 200
-    assert b'detail-group rules-reference hacking-program-profile' in script
+    assert b'detail-group reading-width rules-reference hacking-program-profile' in script
     assert b'from "./rules-reference.js"' in script
     assert (
         b"rulesReferenceArticle(rule, { leadingContent, headerContent, beforeRelations })"
@@ -7834,15 +7842,18 @@ def test_catalog_detail_frontend_renders_typed_source_variant_labels(
     status, _, body = request(app, "/static/catalog-detail.js")
 
     assert status == 200
-    assert b"function sourceVariantLabel(variant)" in body
-    assert b'if (semantics.kind === "named") return semantics.label;' in body
-    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in body
+    assert b"unitUsageDisclosure(variant," in body
+    status, _, shared = request(app, "/static/unit-list.js")
+    assert status == 200
+    assert b"function sourceVariantLabel(variant)" in shared
+    assert b'if (semantics.kind === "named") return semantics.label;' in shared
+    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in shared
     assert b"gameplayVariantRules(item.variants, {" in body
     assert b'includeSourceSummaries: catalog === "equipment"' in body
     assert b"levelEffectsSection(item.rules)" in body
     assert b'rulesReferenceSection(variantRules, "Variant rules")' in body
     assert b"section.append(rulesReferenceSection(variant.rules" not in body
-    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in body
+    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in shared
 
 
 def test_skill_detail_frontend_flags_exact_variant_rules_before_expansion(
@@ -7853,10 +7864,9 @@ def test_skill_detail_frontend_flags_exact_variant_rules_before_expansion(
     assert status == 200
     assert b'from "./rules-reference.js"' in body
     assert b"gameplayVariantRules(variants)" in body
-    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in body
+    assert b"unitUsageDisclosure(" in body
     assert b"deferredRules" not in body
-    assert b'rulesReferenceSection(variantRules, "Variant rules")' in body
-    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in body
+    assert b'skillReferenceSection(variantRules, "Variant rules")' in body
 
 
 def test_skill_detail_frontend_renders_structured_reference_tables(
@@ -7883,17 +7893,17 @@ def test_catalog_usage_summaries_wrap_variant_context_on_narrow_layouts(
     assert status == 200
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title",
+        ".usage-disclosure-title",
         {"flex-wrap": "wrap"},
     )
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title>h2",
+        ".usage-disclosure-title > :is(h2, h3, strong)",
         {"flex": "1 1 220px", "min-width": "0"},
     )
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title>.section-index",
+        ".usage-disclosure-title > .section-index",
         {"margin-left": "auto", "text-align": "right"},
     )
 

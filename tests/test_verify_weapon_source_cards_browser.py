@@ -912,6 +912,37 @@ def test_component_gallery_respects_developer_mode(
         assert usage.locator("caption").text_content() == "Sample Unit usage"
         assert usage.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
         assert usage.locator("tbody th").inner_text() == "Zeros"
+        definition = gallery.locator("#gallery-definition")
+        compare = definition.locator(".catalog-comparisons")
+        relations = definition.locator(".rules-relations")
+        left, right = compare.bounding_box(), relations.bounding_box()
+        assert left is not None and right is not None
+        if width == 1440:
+            assert abs(left["y"] - right["y"]) <= 1
+            assert right["x"] >= left["x"] + left["width"]
+        else:
+            assert right["y"] >= left["y"] + left["height"]
+        assert compare.locator(".detail-fact-heading--section").count() == 1
+        assert relations.locator(".detail-fact-heading--section").count() == 1
+        headings = definition.locator(
+            ".catalog-comparisons > .detail-fact-heading, "
+            ".rules-relations > .detail-fact-heading, "
+            ".usage-section-group > .detail-heading, "
+            ".reference-source-group > .detail-fact-heading"
+        )
+        assert headings.count() == 4
+        assert len(set(headings.evaluate_all(
+            "nodes => nodes.map(node => getComputedStyle(node).fontSize)"
+        ))) == 1
+        disclosure = definition.locator(".usage-section-group details")
+        assert "Illustrative variant · 1 unit" in disclosure.locator("summary").inner_text()
+        assert disclosure.locator("table").count() == 0
+        disclosure.locator("summary").click()
+        disclosure.locator("table").wait_for(state="visible")
+        assert disclosure.locator("caption").text_content() == "Sample usage disclosure"
+        assert definition.locator(".reference-source-group").inner_text().endswith(
+            "Illustrative rulebook, p. 12"
+        )
         checkbox = gallery.locator('.checkbox-control input[type="checkbox"]')
         assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
         checkbox.check()
@@ -947,6 +978,11 @@ def test_reference_pages_use_shared_unit_usage_table(
             page.goto(origin + path, wait_until="domcontentloaded")
             section = page.locator(".usage-section-group details.army-profile").first
             section.wait_for(state="visible")
+            assert section.locator(".usage-disclosure-title").count() == 1
+            assert section.locator("table").count() == 0
+            assert section.evaluate(
+                "node => node.parentElement.classList.contains('reading-width')"
+            )
             section.evaluate("node => { node.open = true; }")
             table = section.locator(".table-viewport > table")
             table.wait_for(state="visible")

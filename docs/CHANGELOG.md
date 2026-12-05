@@ -54,7 +54,7 @@ are not retroactively relabeled.
 - **Web frontend:** Added a developer-mode Component gallery using existing
   shared styles and rule renderers for visual review across theme palettes.
   Includes compact native and responsive statistics, fixed-column comparisons
-  and the shared Unit usage table renderer.
+  and shared Unit usage tables, plus a complete reference detail composition.
 - **Data processing + Web backend + Web frontend:** Projected current accepted
   catalog comparisons into the Rules database, requiring explicit applicability
   and unambiguous endpoints for semantic comparisons. The catalog detail APIs

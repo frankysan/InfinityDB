@@ -22,7 +22,7 @@ export function fetchReviewedFaqRulings(
 export function faqRulingsSection(items) {
   if (!items?.length) return null;
   const group = document.createElement("section");
-  group.className = "detail-group faq-rulings";
+  group.className = "detail-group reading-width faq-rulings";
   group.setAttribute("aria-label", "FAQ clarifications");
 
   const heading = document.createElement("h2");

@@ -690,7 +690,7 @@ export function rulesReferenceSection(
   rules, headingText = "Rules reference", { includeLocationDetails = false, pageTitle = null } = {},
 ) {
   const section = document.createElement("section");
-  section.className = "detail-group rules-reference";
+  section.className = "detail-group reading-width rules-reference";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = headingText;
@@ -703,9 +703,9 @@ export function rulesReferenceSection(
 export function comparisonSection(comparisons, headingTag = "h2", currentName = "") {
   if (!comparisons?.length) return null;
   const section = document.createElement("section");
-  section.className = "detail-fact-group catalog-comparisons";
+  section.className = "detail-fact-group reading-width catalog-comparisons";
   const heading = document.createElement(headingTag);
-  heading.className = "detail-fact-heading";
+  heading.className = "detail-fact-heading detail-fact-heading--section";
   heading.textContent = "Compare";
   const list = document.createElement("ul");
   list.className = "comparison-entry-list";
@@ -732,18 +732,20 @@ export function comparisonSection(comparisons, headingTag = "h2", currentName = 
 }
 
 // Keep functional comparisons distinct from mechanical rule relations.
+export function referenceComparisonGroup(comparison, relations) {
+  if (!comparison || !relations) return comparison || relations || null;
+  const grid = document.createElement("div");
+  grid.className = "rule-comparison-grid reading-width";
+  grid.append(comparison, relations);
+  return grid;
+}
+
 function appendComparisons(container, comparisons, headingTag, currentName) {
   const section = comparisonSection(comparisons, headingTag, currentName);
   if (!section) return;
   const relations = container.querySelector(":scope > .rules-relations");
-  if (!relations) {
-    container.append(section);
-    return;
-  }
-  const grid = document.createElement("div");
-  grid.className = "rule-comparison-grid";
-  relations.replaceWith(grid);
-  grid.append(section, relations);
+  const next = relations?.nextSibling || null;
+  container.insertBefore(referenceComparisonGroup(section, relations), next);
 }
 
 // Split Weapon definitions into page-level sections without changing the
@@ -752,11 +754,11 @@ export function weaponRuleParts(rule) {
   const description = document.createElement("div");
   description.className = "weapon-reference-description";
   const details = document.createElement("article");
-  details.className = "weapon-reference-details detail-fact-group";
+  details.className = "weapon-reference-details detail-fact-group reading-width";
   const relations = document.createElement("div");
-  relations.className = "weapon-reference-relations detail-fact-group";
+  relations.className = "weapon-reference-relations detail-fact-group reading-width";
   const sources = document.createElement("section");
-  sources.className = "weapon-reference-sources detail-fact-group";
+  sources.className = "weapon-reference-sources reference-source-group detail-fact-group reading-width";
   const options = {
     includeBadges: true,
     summaryContainer: description,
@@ -803,7 +805,7 @@ export function skillReferenceArticle(rule, {
   card.append(ruleTitlebar(rule, titleTag));
 
   const sources = document.createElement("section");
-  sources.className = "skill-reference-sources";
+  sources.className = "skill-reference-sources reference-source-group";
   const headingTag = titleTag === "h2" ? "h3" : "h4";
   if (showDefinition) article.append(card);
   article.append(...leadingContent);
@@ -827,9 +829,14 @@ export function skillReferenceArticle(rule, {
   if (description.childElementCount) article.prepend(description);
   appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, headingTag });
   appendComparisons(article, comparisons, headingTag, currentName);
+  for (const heading of article.querySelectorAll(
+    ":scope > .detail-fact-group > .detail-fact-heading, :scope > .rule-comparison-grid > .detail-fact-group > .detail-fact-heading"
+  )) {
+    heading.classList.add("detail-fact-heading--section");
+  }
   if (sources.childElementCount) {
     const heading = document.createElement(headingTag);
-    heading.className = "detail-fact-heading";
+    heading.className = "detail-fact-heading detail-fact-heading--section";
     heading.textContent = sourceHeading;
     sources.prepend(heading);
     article.append(sources);
@@ -839,7 +846,7 @@ export function skillReferenceArticle(rule, {
 
 export function skillReferenceSection(rules, headingText = "", comparisons = [], currentName = "") {
   const section = document.createElement("section");
-  section.className = "detail-group rules-reference skill-reference";
+  section.className = "detail-group reading-width rules-reference skill-reference";
   if (headingText) {
     const heading = document.createElement("h2");
     heading.className = "detail-heading";
