@@ -1231,7 +1231,7 @@ function loadoutTable(loadouts, anchorScope, anchoredPayloads) {
       appendPeripheralRows(rows, loadout, anchorScope, 2);
       return rows;
     }),
-    "data-table--compact loadout-table",
+    "data-table--compact data-table--profile-detail loadout-table",
     "Loadouts",
   );
 }
@@ -1448,10 +1448,10 @@ function historyBody(changes, general) {
 function renderArmyProfile(army, generalByIdentity, expanded) {
   const section = document.createElement("details");
   const anchorScope = [army.id, ...(army.availability_flags || [])].join("-");
-  section.className = "surface surface--clipped content-frame army-profile";
+  section.className = "surface surface--clipped content-frame army-profile unit-army-profile";
   section.open = expanded;
   const armyHeading = document.createElement("summary");
-  armyHeading.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
+  armyHeading.className = "surface-titlebar surface-titlebar--subtle disclosure-toggle army-profile-title";
   armyHeading.textContent = army.name;
   const symbol = staticSymbolPath(army.symbol_path);
   if (symbol) {
@@ -1509,7 +1509,7 @@ function renderArmyProfile(army, generalByIdentity, expanded) {
       section.append(table(
         [],
         profileTableRows(group.profiles, generalByIdentity, anchorScope),
-        "data-table--compact profile-details-table",
+        "data-table--compact data-table--profile-detail profile-details-table",
         "Profiles",
       ));
     }
@@ -1605,7 +1605,7 @@ function render(unit, helpItems = [], attributeItems = []) {
     generalProfile.append(profileTitle(profile, profileSymbols), table(
       [],
       generalProfileTableRows([profile]),
-      "statline",
+      "data-table--profile-detail statline",
       `${profile.display_name || "Unit"} general profile`,
     ));
     if (Array.isArray(profile.history)) generalProfile.append(historyDisclosure(profile.history, true));

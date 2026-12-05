@@ -31,6 +31,7 @@ def main() -> int:
             "fireteam-member-table-developer",
             "component-gallery-supplementary", "release-disclosure", "profile-notation",
             "scenario-map-note", "fireteam-filter", "scenario-filter",
+            "component-gallery-profiles", "unit-general-profile", "unit-army-heading",
         ),
     )
     parser.add_argument(
@@ -80,6 +81,9 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-profile-layout", "component-gallery-profiles"),
+            ("/units/401?army_id=503", ".general-profile", "unit-general-profile"),
+            ("/units/401?army_id=503", ".unit-army-profile[open] > summary", "unit-army-heading"),
             ("/component-gallery", "#gallery-supplementary", "component-gallery-supplementary"),
             ("/changes", ".changes-details", "release-disclosure"),
             ("/units/401?army_id=503", "#profile-notation-help", "profile-notation"),

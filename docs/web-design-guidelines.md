@@ -840,6 +840,13 @@ supplementary text separated from the primary surface contents; use
 `metadata-line` for secondary record context. Single-field filter bars use
 `filters filters--single` with a bounded `field`.
 
+Unit profile cards retain distinct faction emphasis and cost/attribute geometry.
+Use `unit-army-profile` for actual Army profile disclosures (not reverse Unit
+usage) and `data-table--profile-detail` for General, Army profile and loadout
+tables that stack detail label/value rows at 400px. The profile component owns
+its styling independently of the containing Unit route; preserve the loadout
+cost summary grid and General profile insets.
+
 ## Table design contract
 
 Tables are a primary interaction surface in InfinityDB. Their behavior must be intentional and stable rather than an emergent result of browser auto-layout plus unrelated CSS overrides.

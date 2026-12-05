@@ -183,7 +183,11 @@ DOM_SNAPSHOT = """() => {
   return {
     general: [...document.querySelectorAll('.general-profile')].map(rows),
     armies: [...document.querySelectorAll('.army-profile')].map((section) => ({
-      name: section.querySelector('summary')?.textContent?.trim() || '',
+      name: (() => {
+        const heading = section.querySelector('summary')?.cloneNode(true);
+        heading?.querySelectorAll('[role="tooltip"]').forEach(item => item.remove());
+        return heading?.textContent?.trim() || '';
+      })(),
       profiles: segments(section, '.profile-details-table'),
       loadouts: segments(section, '.loadout-table'),
       composite: segments(section, '.composite-option-table'),

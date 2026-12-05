@@ -939,6 +939,29 @@ def test_component_gallery_respects_developer_mode(
         single = gallery.locator("#gallery-single-filter .field")
         assert single.evaluate("node => node.offsetWidth <= 420")
         assert single.evaluate("node => node.offsetWidth <= node.parentElement.clientWidth")
+        profile_layout = gallery.locator("#gallery-profile-layout")
+        assert profile_layout.locator(".unit-army-profile").evaluate(
+            "node => node.closest('.unit-detail') === null"
+        )
+        profile_tables = profile_layout.locator(".data-table--profile-detail")
+        assert profile_tables.count() == 2
+        for profile_table in profile_tables.all():
+            detail_row = profile_table.locator("tbody tr:not(.profile-summary)").first
+            if width > 600 or width <= 400:
+                assert detail_row.evaluate("node => getComputedStyle(node).display") == (
+                    "grid" if width <= 400 else "table-row"
+                )
+            if width <= 400:
+                label = detail_row.locator("th").bounding_box()
+                value = detail_row.locator("td").bounding_box()
+                assert label is not None and value is not None
+                assert value["y"] >= label["y"] + label["height"] - 1
+        army_summary = profile_layout.locator(".unit-army-profile > summary")
+        assert "▾" in army_summary.evaluate("node => getComputedStyle(node, '::before').content")
+        army_summary.press("Enter")
+        assert not profile_layout.locator(".unit-army-profile").evaluate("node => node.open")
+        army_summary.press("Enter")
+        assert profile_layout.locator(".unit-army-profile").evaluate("node => node.open")
         native = gallery.locator("#gallery-native-statistics")
         stacked = gallery.locator("#gallery-stacked-statistics")
         assert native.locator("tbody tr").evaluate(
@@ -1070,6 +1093,48 @@ def test_responsive_statistics_use_explicit_layout_policy(
                 json.dumps(label) if expected == "grid" else "none"
             )
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 601, 600, 400, 390, 320))
+def test_unit_profile_detail_rows_and_movement_geometry(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(origin + "/units/401?army_id=503", wait_until="domcontentloaded")
+        general = page.locator(".general-profile .data-table--profile-detail").first
+        general.wait_for(state="visible")
+        opened = page.locator(".unit-army-profile[open]").first
+        opened.wait_for(state="visible")
+        army_index = opened.evaluate(
+            "node => [...document.querySelectorAll('.unit-army-profile')].indexOf(node)"
+        )
+        army = page.locator(".unit-army-profile").nth(army_index)
+        for table in (general, army.locator(".profile-details-table").first,
+                      army.locator(".loadout-table").first):
+            assert table.evaluate("node => node.classList.contains('data-table--profile-detail')")
+            row = table.locator("tbody tr:not(.profile-summary)").first
+            if width <= 400:
+                assert row.evaluate("node => getComputedStyle(node).display") == "grid"
+                assert row.evaluate("""node => {
+                  const cells = node.children;
+                  return cells[1].getBoundingClientRect().top
+                    >= cells[0].getBoundingClientRect().bottom - 1;
+                }""")
+        summary = army.locator(":scope > summary")
+        assert "▾" in summary.evaluate("node => getComputedStyle(node, '::before').content")
+        summary.press("Space")
+        assert not army.evaluate("node => node.open")
+        summary.press("Space")
+        assert army.evaluate("node => node.open")
+        for distance in ("cm", "in"):
+            page.evaluate("unit => document.documentElement.dataset.distanceUnit = unit", distance)
+            assert general.locator(".attribute-statline").evaluate(
+                "node => getComputedStyle(node).gridTemplateColumns.split(' ')[0]"
+            ) == ("76px" if distance == "cm" else "56px")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
     finally:
         page.close()
 

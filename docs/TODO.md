@@ -94,8 +94,10 @@ Use these links to jump directly to a workstream:
     catalog width and list insets; paired comparison grids and form fields
     share responsive controls. Disclosure toggles, supplementary surface
     notes, secondary metadata and single-field filters now use shared styles.
-    Continue with individual domain layout review and remaining specialized
-    surface composition.
+    Unit profile styles now belong to their components rather than the Unit
+    route; General, Army profile and loadout tables share narrow detail rows
+    and Army headings reuse the disclosure toggle. Continue individual domain
+    layout review with Army, Scenario and catalog/index pages.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

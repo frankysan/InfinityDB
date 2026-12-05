@@ -3855,18 +3855,19 @@ def test_army_update_native_profiles_costs_and_ava_in_browser(
             page.goto(f"{ORIGIN}/units/{slug}", wait_until="domcontentloaded")
             page.locator(".army-profile").first.wait_for(state="visible", timeout=30000)
             assert page.locator("html").get_attribute("data-theme") == theme
-            assert_unit_dom(unit, page.evaluate(DOM_SNAPSHOT), slug, "cm")
+            dom = page.evaluate(DOM_SNAPSHOT)
+            assert_unit_dom(unit, dom, slug, "cm")
             assert page.locator(".army-profile").count() == len(unit["armies"])
             for army in unit["armies"]:
                 expected_heading = army["name"] + "".join(
                     badge["label"] for badge in army.get("availability_badges") or []
                 )
-                section = page.locator(".army-profile").filter(
-                    has=page.locator("summary.army-profile-title").filter(
-                        has_text=re.compile(f"^{re.escape(expected_heading)}$"),
-                    ),
-                )
-                assert section.count() == 1, (slug, army["name"])
+                indices = [
+                    index for index, value in enumerate(dom["armies"])
+                    if value["name"] == expected_heading
+                ]
+                assert len(indices) == 1, (slug, army["name"])
+                section = page.locator(".army-profile").nth(indices[0])
                 if section.get_attribute("open") is None:
                     section.locator(":scope > summary").focus()
                     section.locator(":scope > summary").press("Enter")

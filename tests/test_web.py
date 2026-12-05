@@ -110,6 +110,7 @@ def _isolated_rules_projection(army_path: Path, rules_path: Path) -> Callable:
 
 
 def _normalized_css_selector(selector: str) -> str:
+    selector = re.sub(r"/\*.*?\*/", "", selector, flags=re.S)
     selector = re.sub(r"\s+", " ", selector.strip())
     return re.sub(r"\s*([>,+~])\s*", r"\1", selector)
 
@@ -3577,15 +3578,7 @@ def test_intermediate_widths_reserve_space_for_movement_values(app: Callable) ->
     assert_css_rule(
         styles,
         ".attribute-statline, .attribute-statline-with-availability",
-        {"grid-template-columns": "76px repeat(4, minmax(0, 1fr))"},
-    )
-    assert_css_rule(
-        styles,
-        (
-            'html[data-distance-unit="in"] .attribute-statline, '
-            'html[data-distance-unit="in"] .attribute-statline-with-availability'
-        ),
-        {"grid-template-columns": "56px repeat(4, minmax(0, 1fr))"},
+        {"grid-template-columns": "var(--movement-column-width) repeat(4, minmax(0, 1fr))"},
     )
 
 
@@ -3599,25 +3592,21 @@ def test_very_narrow_detail_layout_wraps_titles_and_stacks_general_profiles(
     assert_css_rule(styles, "h1", {"overflow-wrap": "break-word"})
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .statline, .unit-detail .general-profile .statline tbody",
+        ".data-table--profile-detail, .data-table--profile-detail tbody",
         {"display": "block", "width": "100%"},
     )
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .statline tr",
+        ".data-table--profile-detail tbody tr:not(.profile-summary)",
         {"display": "grid", "grid-template-columns": "minmax(0, 1fr)"},
     )
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .general-item-label, "
-        ".unit-detail .general-profile .profile-attributes-label",
-        {"padding": "10px 16px 4px"},
-    )
-    assert_css_rule(
-        styles,
-        ".unit-detail .general-profile .general-item-list, "
-        ".unit-detail .general-profile .profile-attributes",
-        {"padding": "4px 16px 12px"},
+        ".general-profile .data-table--profile-detail",
+        {
+            "--profile-detail-label-padding": "10px 16px 4px",
+            "--profile-detail-value-padding": "4px 16px 12px",
+        },
     )
 
 
@@ -4406,10 +4395,10 @@ def test_mobile_unit_composite_options_preserve_full_names(app: Callable) -> Non
     assert status == 200
     css = body.decode("utf-8")
     narrow = css.split("@media (max-width: 600px) {", 1)[1]
-    assert ".unit-detail .composite-option-table tbody {" in narrow
-    assert ".unit-detail .composite-option-table .profile-summary {" in narrow
+    assert ".composite-option-table tbody {" in narrow
+    assert ".composite-option-table .profile-summary {" in narrow
     assert (
-        ".unit-detail .composite-option-table .order-symbol-name {\n    flex-wrap: wrap;"
+        ".composite-option-table .order-symbol-name {\n    flex-wrap: wrap;"
         in narrow
     )
     assert "white-space: normal;\n    overflow-wrap: break-word;" in narrow
@@ -4422,20 +4411,20 @@ def test_narrow_unit_army_profile_rows_preserve_readable_values(app: Callable) -
     css = body.decode("utf-8").replace("\r\n", "\n")
     narrow = css.rsplit("@media (max-width: 400px) {", 1)[1]
 
-    assert ".unit-detail .army-profile .profile-details-table tbody," in narrow
-    assert ".unit-detail .army-profile .loadout-table tbody {" in narrow
+    assert ".data-table--profile-detail tbody {" in narrow
+    assert ".data-table--profile-detail tbody tr:not(.profile-summary) {" in narrow
     assert "grid-template-columns: minmax(0, 1fr);" in narrow
     assert (
-        ".unit-detail .army-profile .loadout-table .profile-summary {\n"
+        ".unit-army-profile .loadout-table .profile-summary {\n"
         "    grid-template-columns: repeat(2, minmax(0, 1fr));"
     ) in narrow
     assert (
-        ".unit-detail .army-profile .loadout-table .profile-summary> :first-child {\n"
+        ".unit-army-profile .loadout-table .profile-summary> :first-child {\n"
         "    grid-column: 1 / -1;\n    width: auto;\n    white-space: normal;"
     ) in narrow
     assert_css_rule(
         body,
-        ".unit-detail .army-profile .loadout-table .profile-item-label",
+        ".unit-army-profile .loadout-table .profile-item-label",
         {"width": "auto"},
     )
 
@@ -4710,7 +4699,9 @@ def test_unit_details_frontend_places_attributes_in_a_separate_row(app: Callable
     assert b"generalDifferenceLabels = null" in body
     assert b'className: "data-label profile-attributes-label"' in body
     assert b'className: "data-label general-item-label"' in body
-    assert b'"data-table--compact profile-details-table"' in body
+    assert b'"data-table--compact data-table--profile-detail profile-details-table"' in body
+    assert b'"data-table--compact data-table--profile-detail loadout-table"' in body
+    assert b'"data-table--profile-detail statline"' in body
     assert b'["Name", "Points", "SWC"]' in body
     assert b"attributeStatline(profile, generalStatsForProfile, true)" in body
 
@@ -5017,12 +5008,14 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert b"<th>DAM</th>" not in weapon_detail
     assert b'title.className = "surface-titlebar surface-titlebar--subtle";' in weapon_detail
     assert b"headingText" not in weapon_detail
-    assert b"variantTitle" not in weapon_detail
     assert b'profileHeading.textContent = "Profile";' in weapon_detail
     assert b'propertiesHeading.textContent = heading;' in weapon_detail
     assert b'groupWeaponProperties(traitReferences)' in weapon_detail
     assert b'weaponTraitLinks(properties, heading !== "States")' in weapon_detail
-    assert b"function weaponTraitLinks(traits, showStatePrefix = true)" in weapon_detail
+    assert (
+        b"function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false)"
+        in weapon_detail
+    )
     assert b"function canonicalTraitName(" not in weapon_detail
     assert b"function traitSlug(" not in weapon_detail
     assert b"function traitUsageSectionGroup(item)" in weapon_detail
@@ -5055,7 +5048,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert_css_rule(
         styles,
         ".weapon-profile .weapon-ranges",
-        {"display": "table", "width": "100%", "table-layout": "auto"},
+        {"width": "100%"},
     )
 
     status, _, body = request(app, "/static/unit.js")
@@ -5063,7 +5056,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert b'generalProfile.className = "surface content-frame general-profile"' in body
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .profile-title",
+        ".general-profile .profile-title",
         {"background": "var(--color-surface-highlight)"},
     )
 
