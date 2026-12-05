@@ -80,7 +80,7 @@ function populatePoints(item) {
 
 function section(title, ...children) {
   const wrapper = document.createElement("section");
-  wrapper.className = "detail-group scenario-section";
+  wrapper.className = "detail-group catalog-width scenario-section";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = title;
@@ -454,7 +454,7 @@ function objectivesSection(item) {
   if (!objectives.length && !selection) return null;
   if (!selection) {
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...objectives.map(objectiveCard));
     return section("Objectives", grid);
   }
@@ -469,7 +469,7 @@ function objectivesSection(item) {
   wrapper.append(explanation);
 
   const label = document.createElement("label");
-  label.className = "scenario-objective-choice";
+  label.className = "field scenario-objective-choice";
   label.textContent = "View Main Objective ";
   const select = document.createElement("select");
   select.id = "scenario-main-objective-set";
@@ -499,7 +499,7 @@ function objectivesSection(item) {
     const heading = document.createElement("h3");
     heading.textContent = group.name;
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...group.objectiveIds.map((id) => objectiveCard(byId.get(id))));
     region.append(heading, grid);
     mainGroups.append(region);
@@ -520,7 +520,7 @@ function objectivesSection(item) {
     heading.className = "scenario-secondary-heading";
     heading.textContent = "Secondary and Classified Objectives";
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...other.map(objectiveCard));
     wrapper.append(heading, grid);
   }
@@ -838,7 +838,7 @@ function seasonRulesSection(item, controller) {
   if (!publication?.collection_id?.startsWith("its-")) return null;
   const disclosure = document.createElement("details");
   disclosure.id = "scenario-season-rules";
-  disclosure.className = "surface surface--subtle surface--clipped scenario-section season-rules";
+  disclosure.className = "surface surface--subtle surface--clipped catalog-width scenario-section season-rules";
   const summary = document.createElement("summary");
   const title = document.createElement("h2");
   title.textContent = "Season Rules";

@@ -40,7 +40,7 @@ function supportedPointsLabel(points) {
 
 function renderScenario(item, headingTag = "h3") {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle surface--raised scenario-card";
+  article.className = "surface surface--subtle surface--raised catalog-card scenario-card";
 
   const header = document.createElement("header");
   header.className = "scenario-card-header";
@@ -57,7 +57,7 @@ function renderScenario(item, headingTag = "h3") {
   header.append(identity, revision);
 
   const description = document.createElement("p");
-  description.className = "detail-copy scenario-card-description";
+  description.className = "detail-copy catalog-card-description scenario-card-description";
   appendMaintainedText(description, item.description_tokens, item.description);
 
   const sizes = document.createElement("div");
@@ -71,7 +71,7 @@ function renderScenario(item, headingTag = "h3") {
   sizes.append(sizesLabel, sizesValue);
 
   const footer = document.createElement("footer");
-  footer.className = "scenario-card-footer";
+  footer.className = "catalog-card-actions scenario-card-footer";
   const source = document.createElement("span");
   source.className = "detail-source";
   source.textContent = item.publication?.source_title || "Current rules";
@@ -91,7 +91,7 @@ function renderScenario(item, headingTag = "h3") {
 
 function scenarioGrid(items, headingTag = "h3") {
   const grid = document.createElement("div");
-  grid.className = "scenario-grid";
+  grid.className = "card-grid scenario-grid";
   grid.append(...items.map((item) => renderScenario(item, headingTag)));
   return grid;
 }

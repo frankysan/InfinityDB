@@ -890,6 +890,35 @@ def test_component_gallery_respects_developer_mode(
         fact_group = gallery.locator(".skill-card .detail-fact-group").first
         assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
         assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
+        cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
+        assert cards.count() == 2
+        first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()
+        assert first is not None and second is not None
+        actions = gallery.locator("#gallery-catalog-cards .catalog-card-actions")
+        if width == 1440:
+            assert abs(first["y"] - second["y"]) <= 1
+            assert second["x"] >= first["x"] + first["width"]
+            assert actions.evaluate_all(
+                "nodes => Math.abs(nodes[0].getBoundingClientRect().bottom - "
+                "nodes[1].getBoundingClientRect().bottom) <= 1"
+            )
+        else:
+            assert second["y"] >= first["y"] + first["height"]
+            assert actions.first.evaluate(
+                "node => getComputedStyle(node).flexDirection"
+            ) == "column"
+        fields = gallery.locator("#gallery-paired-fields > .field")
+        assert fields.count() == 2
+        labels = gallery.locator("#gallery-paired-fields label")
+        assert labels.evaluate_all(
+            "nodes => getComputedStyle(nodes[0]).fontSize === getComputedStyle(nodes[1]).fontSize"
+        )
+        first_field, second_field = fields.nth(0).bounding_box(), fields.nth(1).bounding_box()
+        assert first_field is not None and second_field is not None
+        if width == 1440:
+            assert abs(first_field["y"] - second_field["y"]) <= 1
+        else:
+            assert second_field["y"] >= first_field["y"] + first_field["height"]
         native = gallery.locator("#gallery-native-statistics")
         stacked = gallery.locator("#gallery-stacked-statistics")
         assert native.locator("tbody tr").evaluate(

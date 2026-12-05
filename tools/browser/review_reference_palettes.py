@@ -25,6 +25,8 @@ def main() -> int:
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
             "component-gallery", "component-gallery-tables", "component-gallery-fixed-tables",
             "component-gallery-definition", "weapon-sections",
+            "component-gallery-cards", "component-gallery-controls", "army-catalog",
+            "scenario-catalog", "scenario-config", "unit-comparison-controls",
             "fireteam-reference-table", "fireteam-member-table", "unit-comparison",
             "fireteam-member-table-developer",
         ),
@@ -76,6 +78,13 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-catalog-cards", "component-gallery-cards"),
+            ("/component-gallery", "#gallery-paired-fields", "component-gallery-controls"),
+            ("/armies", ".army-overview-card", "army-catalog"),
+            ("/scenarios", ".scenario-card", "scenario-catalog"),
+            ("/scenarios/domination?army_points=350", "#scenario-config", "scenario-config"),
+            ("/unit-compare?left=198&right=300", "#comparison-selectors",
+             "unit-comparison-controls"),
             ("/component-gallery", "#gallery-definition .rule-comparison-grid",
              "component-gallery-definition"),
             ("/weapons/plasma-carbine", ".weapon-sources", "weapon-sections"),

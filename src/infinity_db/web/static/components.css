@@ -676,6 +676,80 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: 12px 18px 16px;
 }
 
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
+}
+
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px 18px;
+}
+
+.catalog-card .eyebrow {
+  margin-bottom: 4px;
+}
+
+.catalog-card-description {
+  flex: 1 1 auto;
+  margin: 14px 0 16px;
+}
+
+.catalog-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.catalog-card-actions .button {
+  margin: 0;
+}
+
+.catalog-list-body {
+  padding: 20px 24px 28px;
+}
+
+.paired-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.paired-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .paired-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .catalog-list-body {
+    padding-inline: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-list-body {
+    padding: var(--space-2);
+  }
+
+  .catalog-card-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .catalog-card-actions .button {
+    justify-content: center;
+  }
+}
+
 .landing-link {
   display: flex;
   align-items: center;
@@ -1208,6 +1282,11 @@ h1>span {
 
 .reading-width {
   width: min(var(--reference-reading-width), 100%);
+  min-width: 0;
+}
+
+.catalog-width {
+  width: min(var(--catalog-content-width), 100%);
   min-width: 0;
 }
 
@@ -3152,13 +3231,29 @@ h2 {
 .field {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--space-1);
+  min-width: 0;
 }
 
-.field label {
+.field label,
+label.field {
   font-size: var(--font-size-sm);
   font-weight: 550;
   color: var(--color-text-label);
+}
+
+.field :is(select, input:not([type="checkbox"]):not([type="radio"])) {
+  min-width: 0;
+}
+
+.field-action-row {
+  display: flex;
+  align-items: end;
+  gap: var(--space-1);
+}
+
+.field-action-row > .field {
+  flex: 1;
 }
 
 .optional-unit-view-field {

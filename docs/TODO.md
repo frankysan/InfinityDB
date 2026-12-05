@@ -90,8 +90,10 @@ Use these links to jump directly to a workstream:
     available.
     Reading-width regions, section-level fact headings, paired comparison
     sections, grouped source spacing and lazy catalog usage disclosures now
-    have shared components. Continue with route-specific surface composition,
-    controls and metadata.
+    have shared components. Army and Scenario catalogs share peer card layout,
+    catalog width and list insets; paired comparison grids and form fields
+    share responsive controls. Continue with remaining metadata, disclosure
+    and specialized surface composition.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.

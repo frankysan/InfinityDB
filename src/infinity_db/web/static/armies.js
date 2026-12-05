@@ -63,7 +63,7 @@ function armyStatuses(army) {
 
 function renderArmy(army) {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle surface--raised army-overview-card";
+  article.className = "surface surface--subtle surface--raised catalog-card army-overview-card";
   article.dataset.armyKind = army.legacy ? "legacy" : army.out_of_catalog
     ? "out-of-catalog" : army.role === "reinforcement" ? "reinforcement" : "default";
   article.id = `army-${armyValue(army)}`;
@@ -91,11 +91,11 @@ function renderArmy(army) {
   heading.append(identity);
 
   const description = document.createElement("p");
-  description.className = "detail-copy army-overview-description";
+  description.className = "detail-copy catalog-card-description army-overview-description";
   description.textContent = army.overview_description || "Browse this Army in Unit Explorer.";
 
   const footer = document.createElement("div");
-  footer.className = "army-overview-card-footer";
+  footer.className = "catalog-card-actions army-overview-card-footer";
   if (army.playable === false) {
     const note = document.createElement("span");
     note.className = "detail-source";
@@ -152,7 +152,7 @@ function render(items) {
     heading.className = "detail-heading";
     heading.textContent = group.name;
     const grid = document.createElement("div");
-    grid.className = "army-overview-grid";
+    grid.className = "card-grid army-overview-grid";
     grid.replaceChildren(...group.armies.map((army) => renderArmy(army)));
     section.append(heading, grid);
     fragment.append(section);

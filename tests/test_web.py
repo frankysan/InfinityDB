@@ -723,11 +723,16 @@ def test_army_overview_page_uses_canonical_armies_and_unit_links(app: Callable) 
     for kind in ("reinforcement", "out-of-catalog", "legacy"):
         assert f'.army-overview-card[data-army-kind="{kind}"]'.encode() in styles
 
-    assert_css_rule(styles, ".army-overview", {"width": "min(1040px, 100%)"})
+    assert_css_rule(styles, ".catalog-width", {"width": "min(var(--catalog-content-width), 100%)"})
+    assert b"catalog-card army-overview-card" in script
+    assert b"card-grid army-overview-grid" in script
     assert_css_rule(
         styles,
-        ".army-overview-grid",
-        {"display": "grid", "grid-template-columns": "repeat(auto-fit, minmax(280px, 1fr))"},
+        ".card-grid",
+        {
+            "display": "grid",
+            "grid-template-columns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+        },
     )
     assert_css_rule(
         styles,
@@ -4370,8 +4375,10 @@ def test_stylesheet_entrypoint_composes_owned_sources_in_order(app: Callable) ->
     assert b"--color-surface-page:" in sources["/static/themes/dark.css"]
     assert b'[data-theme-palette="nomads"]' in sources["/static/themes/army.css"]
     assert b".surface {" in sources["/static/components.css"]
-    assert b".army-overview {" in sources["/static/page-overrides.css"]
-    assert b".fireteam-explorer {" in sources["/static/page-overrides.css"]
+    assert b".catalog-width {" in sources["/static/components.css"]
+    assert b".catalog-card {" in sources["/static/components.css"]
+    assert b".army-overview-card {" in sources["/static/page-overrides.css"]
+    assert b".fireteam-reference {" in sources["/static/page-overrides.css"]
     assert b".changes-list {" in sources["/static/page-overrides.css"]
 
     status, headers, body = request(app, "/static/styles.css")

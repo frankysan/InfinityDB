@@ -48,6 +48,18 @@
           <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle">Raised surface</header><div class="surface-body">Shared body inset</div></article>
           <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Shared definition outline and shadow</div></article>
         </div>
+        <div class="card-grid" id="gallery-catalog-cards">
+          <article class="surface surface--subtle surface--raised catalog-card">
+            <p class="eyebrow">Catalog card</p><h3 class="detail-heading">Short description</h3>
+            <p class="detail-copy catalog-card-description">A brief example.</p>
+            <footer class="catalog-card-actions"><span class="detail-badge">1 item</span><button type="button" class="button button-primary">Open entry</button></footer>
+          </article>
+          <article class="surface surface--subtle surface--raised catalog-card">
+            <p class="eyebrow">Catalog card</p><h3 class="detail-heading">Longer description</h3>
+            <p class="detail-copy catalog-card-description">A longer example of a catalog entry with more context and metadata. The action footer stays aligned with its peers at wider viewports.</p>
+            <footer class="catalog-card-actions"><span class="detail-source">Illustrative source</span><button type="button" class="button button-primary">Open entry</button></footer>
+          </article>
+        </div>
       </section>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-tag-heading">
         <h2 id="gallery-tag-heading" class="detail-heading">Tags and reference previews</h2>
@@ -60,8 +72,11 @@
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-controls-heading">
         <h2 id="gallery-controls-heading" class="detail-heading">Controls and states</h2>
         <div class="surface"><div class="surface-body">
-          <div class="field search-field"><label for="gallery-search">Search field</label><input id="gallery-search" type="search" placeholder="Search examples"></div>
-          <div class="field"><label for="gallery-select">Select field</label><select id="gallery-select"><option>First option</option><option>Second option</option></select></div>
+          <div class="paired-grid" id="gallery-paired-fields">
+            <div class="field search-field"><label for="gallery-search">Search field</label><input id="gallery-search" type="search" placeholder="Search examples"></div>
+            <label class="field" for="gallery-select">Select field<select id="gallery-select"><option>First option</option><option>Second option</option></select></label>
+          </div>
+          <div class="field-action-row"><label class="field">Unit name<input type="search" placeholder="Search Unit names…"></label><button type="button" class="button button-quiet">Find Units</button></div>
           <label class="checkbox-control"><input type="checkbox"> Checkbox</label>
           <div class="detail-badges"><button type="button" class="button button-primary">Primary action</button><button type="button" class="button button-quiet">Quiet action</button><button type="button" class="button button-primary" disabled>Disabled</button></div>
           <details><summary>Disclosure</summary><p class="detail-copy">Expanded content.</p></details>

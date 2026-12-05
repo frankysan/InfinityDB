@@ -71,7 +71,7 @@ function slot(side, title) {
   const card = node("section", null, "surface surface--clipped comparison-selector");
   const heading = node("h2", title, "surface-titlebar surface-titlebar--ruled");
   const body = node("div", null, "surface-body");
-  const form = node("form");
+  const form = node("form", null, "field-action-row");
   const search = node("input");
   search.type = "search";
   search.maxLength = 200;

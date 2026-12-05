@@ -1,7 +1,3 @@
-.army-overview {
-  width: min(1040px, 100%);
-}
-
 .army-overview-guide {
   padding: 0 24px 20px;
 }
@@ -18,7 +14,6 @@
 .army-overview-groups {
   display: grid;
   gap: 28px;
-  padding: 20px 24px 28px;
 }
 
 .army-overview-group {
@@ -29,17 +24,7 @@
   margin: 0 0 12px;
 }
 
-.army-overview-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 14px;
-}
-
 .army-overview-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 16px 18px;
   scroll-margin-block: var(--space-4);
 }
 
@@ -79,10 +64,6 @@
   min-width: 0;
 }
 
-.army-overview-card-heading .eyebrow {
-  margin-bottom: 4px;
-}
-
 .army-overview-statuses {
   margin-top: 8px;
 }
@@ -101,27 +82,7 @@
   object-fit: contain;
 }
 
-.army-overview-description {
-  flex: 1 1 auto;
-  margin: 14px 0 16px;
-}
-
-.army-overview-card-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.army-overview-card-footer .button {
-  margin: 0;
-}
-
 /* Fireteam chart browser */
-.fireteam-explorer {
-  width: min(1040px, 100%);
-}
-
 .fireteam-filters {
   margin-bottom: 18px;
 }
@@ -326,23 +287,6 @@ html:not([data-developer-mode="true"])
 @media (max-width: 600px) {
   .army-overview-guide {
     padding: 0 16px 16px;
-  }
-
-  .army-overview-groups {
-    padding: 16px;
-  }
-
-  .army-overview-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .army-overview-card-footer {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .army-overview-card-footer .button {
-    justify-content: center;
   }
 
   .fireteam-member-table table {
@@ -749,20 +693,12 @@ html:not([data-developer-mode="true"])
 }
 
 /* Scenario browser */
-.scenario-catalog {
-  width: min(1040px, 100%);
-}
-
 .scenario-collection-controls {
   padding: 20px 24px 0;
 }
 
 .scenario-collection-field {
   width: min(100%, 400px);
-}
-
-.scenario-list {
-  padding: 20px 24px 28px;
 }
 
 .scenario-catalog-group + .scenario-catalog-group {
@@ -773,21 +709,7 @@ html:not([data-developer-mode="true"])
   margin: 0 0 14px;
 }
 
-.scenario-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 14px;
-}
-
-.scenario-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 16px 18px;
-}
-
-.scenario-card-header,
-.scenario-card-footer {
+.scenario-card-header {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -798,15 +720,6 @@ html:not([data-developer-mode="true"])
   margin: 0;
   color: var(--color-text-primary);
   font-size: var(--font-size-lg);
-}
-
-.scenario-card-header .eyebrow {
-  margin-bottom: 4px;
-}
-
-.scenario-card-description {
-  flex: 1 1 auto;
-  margin: 14px 0;
 }
 
 .scenario-card-sizes {
@@ -821,15 +734,6 @@ html:not([data-developer-mode="true"])
   font-family: var(--font-family-mono);
   font-size: var(--font-size-sm);
   font-weight: 500;
-}
-
-.scenario-card-footer {
-  align-items: center;
-  margin-top: auto;
-}
-
-.scenario-card-footer .button {
-  margin: 0;
 }
 
 .scenario-config {
@@ -854,38 +758,14 @@ html:not([data-developer-mode="true"])
 }
 
 .scenario-points-field {
-  display: grid;
   flex: 0 0 auto;
-  gap: 6px;
-  min-width: 190px;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-xs);
-  font-weight: 600;
-}
-
-.scenario-points-field select {
-  min-height: 40px;
-  padding: 8px 34px 8px 10px;
-  border: 1px solid var(--color-border-default);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface-default);
-  color: var(--color-text-primary);
-  font: inherit;
-  font-size: var(--font-size-sm);
-}
-
-.scenario-state {
-  width: min(1040px, 100%);
+  min-width: min(190px, 100%);
 }
 
 .scenario-detail {
   display: grid;
   gap: 24px;
   padding-bottom: 40px;
-}
-
-.scenario-section {
-  width: min(1040px, 100%);
 }
 
 .season-rules>summary {
@@ -1234,34 +1114,14 @@ svg.scenario-map .label {
   font-weight: 600;
 }
 
-.scenario-objective-grid,
 .scenario-rules {
   display: grid;
   gap: 12px;
 }
 
-.scenario-objective-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-}
-
 .scenario-objective-choice {
-  display: grid;
-  justify-items: start;
-  gap: 6px;
-  margin: 12px 0 20px;
-  font-size: var(--font-size-sm);
-  font-weight: 600;
-}
-
-.scenario-objective-choice select {
   width: min(100%, 320px);
-  min-height: 40px;
-  padding: 8px 12px;
-  border: 1px solid var(--color-border-default);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface-default);
-  color: var(--color-text-primary);
-  font: inherit;
+  margin: 12px 0 20px;
 }
 
 .scenario-objective-sets {
@@ -1342,10 +1202,6 @@ svg.scenario-map .label {
 }
 
 @media (max-width: 760px) {
-  .scenario-list {
-    padding-inline: 18px;
-  }
-
   .scenario-config {
     align-items: stretch;
     flex-direction: column;
@@ -1366,36 +1222,7 @@ svg.scenario-map .label {
 }
 
 .comparison-selectors {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
-.comparison-selector {
-  min-width: 0;
-}
-
-.comparison-selector .surface-body {
-  display: grid;
-  gap: 12px;
-}
-
-.comparison-selector form {
-  display: flex;
-  align-items: end;
-  gap: 8px;
-}
-
-.comparison-selector form .field {
-  flex: 1;
-  min-width: 0;
-}
-
-.comparison-selector select,
-.comparison-selector input {
-  width: 100%;
-  min-width: 0;
+  margin-bottom: var(--detail-section-gap);
 }
 
 .comparison-table .table-column--primary {
@@ -1423,10 +1250,6 @@ svg.scenario-map .label {
 }
 
 @media (max-width: 760px) {
-  .comparison-selectors {
-    grid-template-columns: 1fr;
-  }
-
   .comparison-table {
     min-width: 520px;
   }
@@ -1442,26 +1265,10 @@ svg.scenario-map .label {
   margin-bottom: 16px;
 }
 
-.snapshot-pair,
-.snapshot-filters {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.snapshot-pair > div,
-.snapshot-filters > label {
-  min-width: 0;
+.snapshot-pair > div {
   overflow-wrap: anywhere;
 }
 
-.snapshot-filters > label {
-  display: grid;
-  gap: 6px;
-}
-
-.snapshot-filters input,
-.snapshot-filters select,
 #snapshot-report {
   max-width: 100%;
   min-width: 0;
@@ -1501,11 +1308,4 @@ svg.scenario-map .label {
   display: flex;
   gap: 8px;
   margin-top: 16px;
-}
-
-@media (max-width: 760px) {
-  .snapshot-pair,
-  .snapshot-filters {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }

@@ -154,7 +154,7 @@ function rowCard(row) {
   details.addEventListener("toggle", () => {
     if (!details.open || details.children.length > 1) return;
     if (row.pair) {
-      const pair = node("div", undefined, "snapshot-pair");
+      const pair = node("div", undefined, "paired-grid snapshot-pair");
       for (const [label, value] of [["Before", row.detail.before], ["After", row.detail.after]]) {
         const side = node("div");
         side.append(node("h4", label), recordedBlock(value));
@@ -171,7 +171,7 @@ function rowCard(row) {
       } else if (row.detail.category === "effectiveOccurrenceEquivalent") {
         details.append(node("p", "Effective occurrences equivalent in this compared context. Catalog definition changes are separate."));
       } else {
-        const pair = node("div", undefined, "snapshot-pair");
+        const pair = node("div", undefined, "paired-grid snapshot-pair");
         for (const [label, values] of [["Lost occurrences", row.detail.lost], ["Gained occurrences", row.detail.gained]]) {
           const side = node("div");
           side.append(node("h4", label + " (" + values.length + ")"));

@@ -824,6 +824,15 @@ two-column grid when both exist and space allows. `reference-source-group` owns
 the spacing of grouped evidence. Use `unitUsageDisclosure()` for lazy catalog
 usage sections; it owns the shared title, typed variant label, count and table.
 
+Use `catalog-width` for the shared wider catalog region, `card-grid` for peer
+cards that wrap according to available width, and `catalog-card` with
+`catalog-card-description` and `catalog-card-actions` for entries whose actions
+align at the bottom. Use `catalog-list-body` for responsive catalog insets.
+Use `paired-grid` for equal-width comparison regions that stack at 760px,
+`field` for both explicit and wrapping labels, and `field-action-row` for a
+field and its adjacent action. These patterns should not require page-specific
+control colors or geometry.
+
 ## Table design contract
 
 Tables are a primary interaction surface in InfinityDB. Their behavior must be intentional and stable rather than an emergent result of browser auto-layout plus unrelated CSS overrides.
