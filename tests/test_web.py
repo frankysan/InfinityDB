@@ -974,29 +974,22 @@ def test_fireteam_chart_page_and_api_use_application_projection(
 
     status, _, styles = request(fireteam_app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".fireteam-card", {"width": "min(640px, 100%)"})
     assert_css_rule(
         styles,
-        ".fireteam-chart-summary",
-        {
-            "grid-template-columns": "minmax(0, 1fr)",
-            "width": "min(640px, 100%)",
-            "min-width": "0",
-        },
+        ".fireteam-chart-summary, .fireteam-card",
+        {"--reference-reading-width": "640px"},
+    )
+    assert_css_rule(styles, ".fireteam-reference", {"--reference-reading-width": "820px"})
+    assert_css_rule(
+        styles, ".section-stack", {"grid-template-columns": "minmax(0, 1fr)", "min-width": "0"},
     )
     assert_css_rule(
-        styles,
-        ".fireteam-landing,\n.fireteam-content,\n.fireteam-list",
-        {"grid-template-columns": "minmax(0, 1fr)", "min-width": "0"},
+        styles, ".surface-titlebar--stacked",
+        {"flex-direction": "column", "align-items": "stretch"},
     )
-    assert_css_rule(styles, ".fireteam-reference", {"min-width": "0"})
-    assert_css_rule(styles, "#fireteam-reference-content", {"min-width": "0"})
-    assert b".fireteam-card-types {\n    width: 100%;\n    min-width: 0;" in styles
-    assert (
-        b".fireteam-card-titlebar {\n    flex-direction: column;\n"
-        b"    align-items: stretch;"
-        in styles
-    )
+    assert b'class="section-stack fireteam-list"' in page
+    assert b"reading-width fireteam-reference" in page
+    assert b"reading-width section-stack fireteam-chart-summary" in page
     assert (
         b"""  .fireteam-reference-table table {
     --table-heading-padding: 9px 8px;
@@ -5064,13 +5057,17 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
 
     status, _, fireteams = request(app, "/fireteams")
     assert status == 200
-    assert b"surface surface--subtle surface--raised fireteam-reference" in fireteams
-    assert b"surface surface--subtle surface--raised fireteam-chart-summary" in fireteams
+    assert b"surface surface--subtle surface--raised reading-width fireteam-reference" in fireteams
+    assert (
+        b"surface surface--subtle surface--raised reading-width "
+        b"section-stack fireteam-chart-summary" in fireteams
+    )
 
     status, _, fireteam_js = request(app, "/static/fireteams.js")
     assert status == 200
     assert (
-        b'article.className = "surface surface--subtle surface--raised fireteam-card";'
+        b'article.className = "surface surface--subtle surface--raised '
+        b'reading-width fireteam-card";'
         in fireteam_js
     )
 

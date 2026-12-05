@@ -130,7 +130,7 @@ function recordedBlock(value) {
 }
 function detailBlock(label, value) {
   const details = node("details");
-  details.append(node("summary", label), jsonBlock(value));
+  details.append(node("summary", label, "disclosure-toggle"), jsonBlock(value));
   return details;
 }
 function endpointCard(label, endpoint) {
@@ -145,10 +145,12 @@ function endpointCard(label, endpoint) {
 }
 function rowCard(row) {
   const details = node("details", undefined, "snapshot-change");
-  const summary = node("summary");
-  summary.append(node("strong", kindLabels[row.kind] + " · " + row.title),
+  const summary = node("summary", undefined, "disclosure-toggle");
+  const heading = node("span", undefined, "disclosure-title");
+  heading.append(node("strong", kindLabels[row.kind] + " · " + row.title),
     node("span", row.member + " · " + readable(row.category) + " · " + classificationLabels[row.classification],
       "metadata-line snapshot-change-meta"));
+  summary.append(heading);
   details.append(summary);
   // Build large before/after payloads only when a row is opened.
   details.addEventListener("toggle", () => {

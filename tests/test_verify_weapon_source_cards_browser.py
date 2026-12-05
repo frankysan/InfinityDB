@@ -997,6 +997,11 @@ def test_component_gallery_respects_developer_mode(
         assert "▾" in toggle.evaluate("node => getComputedStyle(node, '::before').content")
         toggle.press("Space")
         assert not disclosure_example.evaluate("node => node.open")
+        stack = gallery.locator("#gallery-section-stack")
+        assert stack.evaluate("node => getComputedStyle(node).rowGap") == "20px"
+        assert stack.locator(".surface-titlebar").evaluate(
+            "node => getComputedStyle(node).flexDirection"
+        ) == ("column" if width <= 600 else "row")
         note = gallery.locator("#gallery-supplementary")
         assert note.locator(".surface-note--before").evaluate(
             "node => getComputedStyle(node).borderBottomWidth"

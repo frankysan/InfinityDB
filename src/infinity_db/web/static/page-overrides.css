@@ -57,18 +57,12 @@
 }
 
 /* Fireteam chart browser */
-.fireteam-landing,
-.fireteam-content,
-.fireteam-list {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  min-width: 0;
-  gap: 18px;
+.fireteam-results {
+  --section-stack-gap: 18px;
 }
 
 .fireteam-reference {
-  width: min(820px, 100%);
-  min-width: 0;
+  --reference-reading-width: 820px;
   padding: 16px 18px;
 }
 
@@ -82,9 +76,7 @@
 }
 
 #fireteam-reference-content {
-  display: grid;
-  min-width: 0;
-  gap: 12px;
+  --section-stack-gap: 12px;
 }
 
 .fireteam-reference-types {
@@ -146,12 +138,13 @@
   line-height: 1.5;
 }
 
+.fireteam-chart-summary,
+.fireteam-card {
+  --reference-reading-width: 640px;
+}
+
 .fireteam-chart-summary {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  width: min(640px, 100%);
-  min-width: 0;
-  gap: 10px;
+  --section-stack-gap: 10px;
   padding: 16px 18px;
 }
 
@@ -166,24 +159,8 @@
   margin: 0;
 }
 
-.fireteam-card {
-  width: min(640px, 100%);
-}
-
 .fireteam-card-titlebar {
   padding: 14px 16px;
-}
-
-.fireteam-card-titlebar h3 {
-  color: var(--color-text-primary);
-  font-size: var(--font-size-base);
-}
-
-.fireteam-observation {
-  padding: 10px 16px;
-  border-bottom: 1px solid var(--color-border-default);
-  color: var(--color-text-secondary);
-  line-height: 1.5;
 }
 
 html[data-developer-mode="true"] .fireteam-member-table table {
@@ -208,10 +185,6 @@ html:not([data-developer-mode="true"])
 .fireteam-member-table .table-column--primary .skill-category-badge {
   margin-left: 8px;
   vertical-align: middle;
-}
-
-.fireteam-member-table td {
-  vertical-align: top;
 }
 
 .fireteam-loadout-list {
@@ -251,16 +224,6 @@ html:not([data-developer-mode="true"])
   .fireteam-member-table td {
     min-width: 0;
     white-space: normal;
-  }
-
-  .fireteam-card-titlebar {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .fireteam-card-types {
-    width: 100%;
-    min-width: 0;
   }
 
   .fireteam-reference {
@@ -910,10 +873,6 @@ svg.scenario-map .label {
   }
 }
 
-.comparison-selectors {
-  margin-bottom: var(--detail-section-gap);
-}
-
 .comparison-table .table-column--primary {
   width: 28%;
 }
@@ -950,8 +909,8 @@ svg.scenario-map .label {
   scroll-margin-top: 6rem;
 }
 
-.snapshot-comparison .content-frame {
-  margin-bottom: 16px;
+.snapshot-comparison .section-stack {
+  --section-stack-gap: 16px;
 }
 
 .snapshot-pair > div {
@@ -961,9 +920,6 @@ svg.scenario-map .label {
 #snapshot-report {
   max-width: 100%;
   min-width: 0;
-}
-
-#snapshot-report {
   display: block;
   margin-block: 8px;
 }
@@ -972,11 +928,6 @@ svg.scenario-map .label {
   padding: 12px 0;
   border-bottom: 1px solid var(--color-border-default);
   overflow-wrap: anywhere;
-}
-
-.snapshot-change summary,
-.snapshot-comparison details summary {
-  cursor: pointer;
 }
 
 .snapshot-comparison pre {

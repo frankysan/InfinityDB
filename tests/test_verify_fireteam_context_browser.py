@@ -131,6 +131,11 @@ def test_fireteam_tables_preserve_width_policy(
         page.goto(f"{ORIGIN}/fireteams", wait_until="domcontentloaded")
         reference = page.locator(".fireteam-reference-table table")
         reference.wait_for(state="visible")
+        panel = page.locator("#fireteam-reference.reading-width")
+        assert panel.evaluate("node => node.offsetWidth <= 820")
+        assert page.locator("#fireteam-reference-content").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "12px"
         assert reference.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
         assert reference.evaluate("node => getComputedStyle(node).minWidth") == (
             "0px" if width <= 600 else "560px"
@@ -145,6 +150,17 @@ def test_fireteam_tables_preserve_width_policy(
         )
         members = page.locator(".fireteam-member-table table").first
         members.wait_for(state="visible")
+        card = page.locator(".fireteam-card.reading-width").first
+        assert card.evaluate("node => node.offsetWidth <= 640")
+        assert page.locator("#fireteam-list").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "18px"
+        assert card.locator(".fireteam-card-titlebar").evaluate(
+            "node => getComputedStyle(node).flexDirection"
+        ) == ("column" if width <= 600 else "row")
+        assert members.locator("tbody td").first.evaluate(
+            "node => getComputedStyle(node).verticalAlign"
+        ) == "top"
         for developer in (False, True):
             page.locator("#developer-mode-toggle").evaluate(
                 """(node, enabled) => {

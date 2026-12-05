@@ -99,6 +99,9 @@ def test_unit_comparison_browser() -> None:
                 page.locator("#right-matches").select_option(index=1)
                 table = page.locator(".comparison-table")
                 table.wait_for(state="visible", timeout=30000)
+                assert page.locator("#comparison-selectors").evaluate(
+                    "node => getComputedStyle(node.parentElement).rowGap"
+                ) == "20px"
                 assert table.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
                 assert table.locator("thead .table-column--primary").count() == 1
                 assert table.locator("thead .table-column--descriptor").count() == 2

@@ -197,10 +197,11 @@ function appendVerifiedFtoSummary(cell, member) {
 
 function renderTeam(team) {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle surface--raised fireteam-card";
+  article.className = "surface surface--subtle surface--raised reading-width fireteam-card";
   const header = document.createElement("header");
-  header.className = "surface-titlebar surface-titlebar--ruled fireteam-card-titlebar";
+  header.className = "surface-titlebar surface-titlebar--ruled surface-titlebar--stacked fireteam-card-titlebar";
   const title = document.createElement("h3");
+  title.className = "surface-title";
   title.textContent = team.name || `Fireteam ${team.id}`;
   const typeBadges = document.createElement("div");
   typeBadges.className = "detail-badges fireteam-card-types";
@@ -228,7 +229,7 @@ function renderTeam(team) {
   }
 
   const table = document.createElement("table");
-  table.className = "data-table--reference data-table--fixed";
+  table.className = "data-table--reference data-table--fixed data-table--top-aligned";
   const caption = document.createElement("caption");
   caption.className = "sr-only";
   caption.textContent = `${team.name || "Fireteam"} members`;

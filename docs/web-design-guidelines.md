@@ -842,7 +842,12 @@ control colors or geometry. `catalog-groups` and `catalog-group` own grouped
 catalog rhythm; `catalog-list-intro` aligns introductory content to the list.
 Use `configuration-panel` with a `configuration-copy` and a shared `field`
 for described selections that stack at 760px. Scenario detail flow uses the
-shared `reference-detail-content` section spacing.
+shared `reference-detail-content` section spacing. Use `section-stack` for
+a shrinkable single-column layout of peer panels, with a default detail
+section gap or a locally scoped `--section-stack-gap`. Use
+`surface-titlebar--stacked` where a panel heading and adjacent metadata
+should stack at 600px. Fireteam cards retain their intentionally bounded
+reading widths and specialized table column proportions.
 
 Use `fact-list` and `fact-row` for semantic definition lists of label/value
 facts, with `fact-list--technical` for monospaced values,

@@ -21,41 +21,43 @@
         <p class="intro-copy">Review observed differences between two selected Army snapshots, not a confirmed gameplay changelog.</p>
       </div>
     </section>
-    <section class="surface content-frame" aria-labelledby="snapshot-input-heading">
-      <div class="section-heading"><h2 id="snapshot-input-heading">Comparison report</h2></div>
-      <div class="surface-body">
-        <label for="snapshot-report">Open a generated Army snapshot diff JSON file</label>
-        <input id="snapshot-report" type="file" accept=".json,application/json">
-        <p class="detail-copy">Generate the report offline using <code>python -m tools.data.compare_army_snapshots</code> with both ZIPs and their matching manifests. The selected file stays in this browser and is not uploaded. Its recorded provenance is displayed, not independently verified here.</p>
-        <p id="snapshot-status" role="status" aria-live="polite">No report selected.</p>
+    <div class="section-stack">
+      <section class="surface content-frame" aria-labelledby="snapshot-input-heading">
+        <div class="section-heading"><h2 id="snapshot-input-heading">Comparison report</h2></div>
+        <div class="surface-body">
+          <label for="snapshot-report">Open a generated Army snapshot diff JSON file</label>
+          <input id="snapshot-report" type="file" accept=".json,application/json">
+          <p class="detail-copy">Generate the report offline using <code>python -m tools.data.compare_army_snapshots</code> with both ZIPs and their matching manifests. The selected file stays in this browser and is not uploaded. Its recorded provenance is displayed, not independently verified here.</p>
+          <p id="snapshot-status" role="status" aria-live="polite">No report selected.</p>
+        </div>
+      </section>
+      <div id="snapshot-review" class="section-stack" hidden>
+        <section class="surface content-frame" aria-labelledby="snapshot-endpoints-heading">
+          <div class="section-heading"><h2 id="snapshot-endpoints-heading">Selected endpoints</h2></div>
+          <div class="surface-body">
+            <div id="snapshot-endpoints" class="paired-grid snapshot-pair"></div>
+            <p id="snapshot-summary"></p>
+            <details><summary class="disclosure-toggle">Scope and limitations</summary><ul id="snapshot-limitations"></ul></details>
+          </div>
+        </section>
+        <section class="surface content-frame" aria-labelledby="snapshot-results-heading">
+          <div class="section-heading"><h2 id="snapshot-results-heading">Observed differences</h2></div>
+          <div class="surface-body">
+            <div class="paired-grid snapshot-filters">
+              <label class="field">Source <select id="snapshot-member"></select></label>
+              <label class="field">Change <select id="snapshot-kind"></select></label>
+              <label class="field">Classification <select id="snapshot-classification"></select></label>
+              <label class="field">Search source coordinates <input id="snapshot-search" type="search" placeholder="e.g. points, skills, 101"></label>
+            </div>
+            <p id="snapshot-count" role="status" aria-live="polite"></p>
+            <div id="snapshot-results"></div>
+            <div class="snapshot-pagination">
+              <button id="snapshot-previous" class="button button-quiet" type="button">Previous</button>
+              <button id="snapshot-next" class="button button-quiet" type="button">Next</button>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
-    <div id="snapshot-review" hidden>
-      <section class="surface content-frame" aria-labelledby="snapshot-endpoints-heading">
-        <div class="section-heading"><h2 id="snapshot-endpoints-heading">Selected endpoints</h2></div>
-        <div class="surface-body">
-          <div id="snapshot-endpoints" class="paired-grid snapshot-pair"></div>
-          <p id="snapshot-summary"></p>
-          <details><summary>Scope and limitations</summary><ul id="snapshot-limitations"></ul></details>
-        </div>
-      </section>
-      <section class="surface content-frame" aria-labelledby="snapshot-results-heading">
-        <div class="section-heading"><h2 id="snapshot-results-heading">Observed differences</h2></div>
-        <div class="surface-body">
-          <div class="paired-grid snapshot-filters">
-            <label class="field">Source <select id="snapshot-member"></select></label>
-            <label class="field">Change <select id="snapshot-kind"></select></label>
-            <label class="field">Classification <select id="snapshot-classification"></select></label>
-            <label class="field">Search source coordinates <input id="snapshot-search" type="search" placeholder="e.g. points, skills, 101"></label>
-          </div>
-          <p id="snapshot-count" role="status" aria-live="polite"></p>
-          <div id="snapshot-results"></div>
-          <div class="snapshot-pagination">
-            <button id="snapshot-previous" class="button button-quiet" type="button">Previous</button>
-            <button id="snapshot-next" class="button button-quiet" type="button">Next</button>
-          </div>
-        </div>
-      </section>
     </div>
     <!-- page-footer -->
     <noscript><p class="noscript">Enable JavaScript to inspect a local comparison report.</p></noscript>

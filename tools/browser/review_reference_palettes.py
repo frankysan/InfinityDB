@@ -35,6 +35,7 @@ def main() -> int:
             "component-gallery-facts", "scenario-setup", "its-catalog",
             "landing-index", "skill-catalog", "glossary-list", "search-list",
             "deployed-catalog", "component-gallery-lists",
+            "component-gallery-stack", "fireteam-card", "snapshot-input",
         ),
     )
     parser.add_argument(
@@ -84,6 +85,9 @@ def main() -> int:
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
         ))
         cases += [
+            ("/component-gallery", "#gallery-section-stack", "component-gallery-stack"),
+            ("/fireteams?army=military-orders", ".fireteam-card", "fireteam-card"),
+            ("/snapshot-compare", "#snapshot-report", "snapshot-input"),
             ("/", ".landing-link-grid", "landing-index"),
             ("/skills", "#catalog-table-container", "skill-catalog"),
             ("/glossary?q=dodge", "#glossary-list", "glossary-list"),

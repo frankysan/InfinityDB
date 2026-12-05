@@ -650,6 +650,17 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   gap: 10px 16px;
 }
 
+@media (max-width: 600px) {
+  .surface-titlebar--stacked {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .surface-titlebar--stacked > * {
+    min-width: 0;
+  }
+}
+
 .surface-titlebar--baseline {
   align-items: baseline;
 }
@@ -1433,6 +1444,13 @@ h1>span {
   padding-bottom: var(--detail-end-space);
 }
 
+.section-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: var(--section-stack-gap, var(--detail-section-gap));
+}
+
 .detail-group {
   display: grid;
   width: fit-content;
@@ -1960,6 +1978,10 @@ details[open] > .disclosure-toggle--ruled {
 .detail-copy {
   color: var(--color-text-secondary);
   line-height: 1.55;
+}
+
+.detail-copy code {
+  overflow-wrap: anywhere;
 }
 
 .maintained-reference-wrap {
