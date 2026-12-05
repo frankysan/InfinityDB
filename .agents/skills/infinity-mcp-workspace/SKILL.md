@@ -21,9 +21,18 @@ successful execution. Use `ping` if connectivity is uncertain.
 
 - Discover repositories with `list_workspace`; inspect branch, HEAD, status
   and applicable instructions. Use scoped file reads, search and Git diffs.
-- Use `apply_workspace_patch` with the inspected HEAD and optional file
-  hashes for coherent changes. Review the actual diff; receipts are not
-  acceptance evidence by themselves.
+- Prefer `read_workspace_file(output_format="exact")` for unprefixed source
+  anchors and current-byte SHA-256 pins, then `edit_workspace_files` for
+  coherent coordinated replacements when discovered. Supply the inspected
+  HEAD and current file hashes; anchors must occur exactly once in the
+  original snapshot and must not overlap. Use a hash-pinned dry run for
+  complex or uncertain batches, then apply the same request if still current.
+  Review the actual Git diff and receipt; neither replaces focused tests.
+  Use `replace_workspace_text` for an isolated change and reserve
+  `apply_workspace_patch` for Git-generated diffs, new/deleted files or other
+  unsupported operations. Do not hand-author unified diffs for routine edits.
+  On refusal inspect the reported file/replacement coordinates, re-read only
+  affected anchors and re-evaluate changed hashes before retrying.
 - Run non-test canonical checks through `run_checks` or
   `run_checks_workspace`. For compatible focused local tests, prefer one
   `start_test_job(targets=[...])` invocation for 2–8 distinct tracked whole

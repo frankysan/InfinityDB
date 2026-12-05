@@ -174,7 +174,7 @@ focused test files into one runner invocation when they do not require
 independent processes or different options. The connected MCP workspace
 supports local whole-file batches and structured terminal outcomes; follow the
 [MCP workspace skill](../.agents/skills/infinity-mcp-workspace/SKILL.md#development-and-validation)
-for current discovery, batching and output recovery. Keep remote validation
+for current discovery, structured editing, batching and output recovery. Keep remote validation
 commit-pinned as described below. Invoke pytest directly for `-k`, `-q` and
 other pytest-specific arguments. Use
 `--source-occupancy-gate` with the rules stage when the applicable source
