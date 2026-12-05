@@ -110,6 +110,7 @@ def _isolated_rules_projection(army_path: Path, rules_path: Path) -> Callable:
 
 
 def _normalized_css_selector(selector: str) -> str:
+    selector = re.sub(r"/\*.*?\*/", "", selector, flags=re.S)
     selector = re.sub(r"\s+", " ", selector.strip())
     return re.sub(r"\s*([>,+~])\s*", r"\1", selector)
 
@@ -490,8 +491,11 @@ def test_browser_view_components_own_shared_presentation_primitives(app: Callabl
         "catalog-detail.js",
         "fireteams.js",
         "hacking-program-detail.js",
+        "orders-aros.js",
         "rules-reference.js",
         "skill.js",
+        "unit-compare.js",
+        "unit-list.js",
     )
     for asset in table_consumers:
         status, _, script = request(app, f"/static/{asset}")
@@ -720,11 +724,16 @@ def test_army_overview_page_uses_canonical_armies_and_unit_links(app: Callable) 
     for kind in ("reinforcement", "out-of-catalog", "legacy"):
         assert f'.army-overview-card[data-army-kind="{kind}"]'.encode() in styles
 
-    assert_css_rule(styles, ".army-overview", {"width": "min(1040px, 100%)"})
+    assert_css_rule(styles, ".catalog-width", {"width": "min(var(--catalog-content-width), 100%)"})
+    assert b"catalog-card army-overview-card" in script
+    assert b"card-grid army-overview-grid" in script
     assert_css_rule(
         styles,
-        ".army-overview-grid",
-        {"display": "grid", "grid-template-columns": "repeat(auto-fit, minmax(280px, 1fr))"},
+        ".card-grid",
+        {
+            "display": "grid",
+            "grid-template-columns": "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+        },
     )
     assert_css_rule(
         styles,
@@ -932,7 +941,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert b'note.className = "developer-only table-column--descriptor";' in script
     assert b'if (!wildcard) appendVerifiedFtoSummary(name, member);' in script
     assert b'member.resolution !== "army"' in script
-    assert b'table.className = "data-table--reference";' in script
+    assert b'table.className = "data-table--reference data-table--fixed";' in script
     assert b'name.className = "table-column--primary";' in script
     assert (
         b'requirements.className = "table-column--descriptor fireteam-member-requirements";'
@@ -942,7 +951,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert b"const wildcardTeams = teams.filter((team) => team.is_wildcard);" in script
     assert b"if (wildcardTeams.length !== 1) return teams;" in script
     assert b".filter((team) => !team.is_wildcard)" in script
-    assert b'if (wildcard) name.append(badge("Wildcard"));' in script
+    assert b'if (wildcard) name.append(wildcardBadge());' in script
     assert b"appendMemberRow(member, { wildcard: true })" in script
     assert b'window.addEventListener("fireteamswildcardschange"' in script
     assert b"detail-badges fireteam-card-types" in script
@@ -992,7 +1001,6 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     --table-cell-padding: 10px 8px;
     --table-heading-size: var(--font-size-xs);
     --table-cell-size: var(--font-size-sm);
-    width: 100%;
     min-width: 0;
   }"""
         in styles
@@ -1000,31 +1008,27 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert_css_rule(
         styles,
         ".fireteam-reference-table table",
-        {"min-width": "560px", "table-layout": "fixed"},
+        {"min-width": "560px"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table",
-        {"width": "min(720px, 100%)"},
+        {"--fireteam-level-width": "64px", "width": "min(720px, 100%)"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table .table-column--metric",
-        {"width": "64px", "text-align": "center"},
+        {"width": "var(--fireteam-level-width)", "text-align": "center"},
     )
     assert_css_rule(
         styles,
         ".fireteam-reference-table .table-column--descriptor",
-        {"width": "calc((100% - 64px) / 2)"},
+        {"width": "calc((100% - var(--fireteam-level-width)) / 2)"},
     )
     assert b'html[data-developer-mode="true"] .fireteam-card {' not in styles
-    assert_css_rule(styles, ".fireteam-member-table", {"border": "0"})
-    assert_css_rule(styles, ".fireteam-member-table table", {"min-width": "520px"})
-    assert_css_rule(
-        styles,
-        'html:not([data-developer-mode="true"]) .fireteam-member-table table',
-        {"width": "100%", "min-width": "0", "table-layout": "fixed"},
-    )
+    assert_css_rule(styles, ".data-table--fixed", {"table-layout": "fixed"})
+    assert script.count(b'data-table--reference data-table--fixed') == 2
+    assert b"    --fireteam-level-width: 52px;" in styles
     assert (
         b"""  .fireteam-member-table table {
     --table-heading-padding: 9px 10px;
@@ -1056,7 +1060,7 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     assert_css_rule(
         styles,
         'html[data-developer-mode="true"] .fireteam-member-table table',
-        {"min-width": "760px"},
+        {"min-width": "760px", "table-layout": "auto"},
     )
     assert_css_rule(
         styles,
@@ -2537,7 +2541,7 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
         assert b'<select id="' + exact_filter + b'" disabled>' in body
     assert body.count(b'<option value="">Any</option>') >= 3
     assert b'id="extended-results" type="checkbox"' in body
-    assert b'</details><label class="extended-results-control">' in body
+    assert b'</details><label class="checkbox-control extended-results-control">' in body
     assert b"Include optional units in this view" not in body
     assert b'id="optional-unit-context" class="optional-unit-view-value"' in body
     assert b"View matches optional-unit Settings in the Settings menu." in body
@@ -2673,7 +2677,7 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
     )
     assert_css_rule(
         styles,
-        ".extended-results-control input, .feedback-page-control input",
+        'input[type="checkbox"]:not(.setting-switch)',
         {"width": "16px", "height": "16px", "min-height": "0"},
     )
 
@@ -2845,15 +2849,16 @@ def test_player_unit_tooltips_and_filter_context_use_game_language(app: Callable
     army_block = unit_script.split(b"function renderArmyRelationships(", 1)[1].split(
         b"\nfunction ", 1
     )[0]
-    assert b'section.className = "detail-group army-relationships developer-only"' in (
-        army_block
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'army-relationships developer-only"' in army_block
     )
     assert b'diagnostic.className = "developer-only"' in army_block
     assert b"This source relationship" in army_block
     selection_block = unit_script.split(b"function renderSelectionRelationships(", 1)[1].split(
         b"\nfunction ", 1
     )[0]
-    assert b'detail-group selection-relationships developer-only' in selection_block
+    assert b'detail-group reading-width selection-relationships developer-only' in selection_block
     assert b"source-defined relationships" in selection_block
 
     status, _, units_script = request(app, "/static/units.js")
@@ -3462,13 +3467,13 @@ def test_generated_tables_own_accessible_semantics_and_normal_wrapping(app: Call
     assert_css_rule(styles, ".army-tag", {"white-space": "nowrap"})
     assert_css_rule(
         styles,
-        ".unit-detail .profile-summary>*",
+        ".table-row--stacked > *",
         {"overflow-wrap": "break-word"},
     )
     assert_css_rule(
         styles,
-        ".weapon-profile tbody td",
-        {"overflow-wrap": "break-word"},
+        ".table-row--stacked > td::before",
+        {"content": "attr(data-label)"},
     )
 
 
@@ -3478,7 +3483,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     assert status == 200
     assert_css_rule(
         styles,
-        ".data-table--reference, .data-table--profile",
+        ".data-table--reference, .data-table--profile, .data-table--fixed",
         {"width": "100%"},
     )
     assert_css_rule(
@@ -3503,16 +3508,19 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     )
     assert_css_rule(
         styles,
-        ".data-table--unit-usage tbody th, .data-table--unit-usage tbody td",
+        ".data-table--top-aligned tbody th, .data-table--top-aligned tbody td",
         {"vertical-align": "top"},
     )
 
     status, _, skill = request(app, "/static/skill.js")
     assert status == 200
     assert b'data-table--compact data-table--reference' in skill
+    assert b'unitUsageDisclosure(' in skill
+    status, _, unit_list = request(app, "/static/unit-list.js")
+    assert status == 200
     assert (
         b'data-table--compact data-table--listing data-table--unit-list '
-        b'data-table--unit-usage data-table--interactive' in skill
+        b'data-table--top-aligned data-table--interactive' in unit_list
     )
     assert b'{ label: "Program", role: "primary" }' in skill
     assert b'{ label: "Attack MOD", role: "metric" }' in skill
@@ -3526,10 +3534,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     )
     assert b'tableViewport(' in catalog_detail
     assert b'data-table--compact data-table--profile weapon-statline' in catalog_detail
-    assert (
-        b'data-table--compact data-table--listing data-table--unit-list '
-        b'data-table--unit-usage data-table--interactive' in catalog_detail
-    )
+    assert b'unitUsageDisclosure(variant,' in catalog_detail
     assert b'cell.className = "table-column--metric";' in catalog_detail
 
     status, _, hacking = request(app, "/static/hacking-program-detail.js")
@@ -3573,15 +3578,7 @@ def test_intermediate_widths_reserve_space_for_movement_values(app: Callable) ->
     assert_css_rule(
         styles,
         ".attribute-statline, .attribute-statline-with-availability",
-        {"grid-template-columns": "76px repeat(4, minmax(0, 1fr))"},
-    )
-    assert_css_rule(
-        styles,
-        (
-            'html[data-distance-unit="in"] .attribute-statline, '
-            'html[data-distance-unit="in"] .attribute-statline-with-availability'
-        ),
-        {"grid-template-columns": "56px repeat(4, minmax(0, 1fr))"},
+        {"grid-template-columns": "var(--movement-column-width) repeat(4, minmax(0, 1fr))"},
     )
 
 
@@ -3595,25 +3592,21 @@ def test_very_narrow_detail_layout_wraps_titles_and_stacks_general_profiles(
     assert_css_rule(styles, "h1", {"overflow-wrap": "break-word"})
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .statline, .unit-detail .general-profile .statline tbody",
+        ".data-table--profile-detail, .data-table--profile-detail tbody",
         {"display": "block", "width": "100%"},
     )
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .statline tr",
+        ".data-table--profile-detail tbody tr:not(.profile-summary)",
         {"display": "grid", "grid-template-columns": "minmax(0, 1fr)"},
     )
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .general-item-label, "
-        ".unit-detail .general-profile .profile-attributes-label",
-        {"padding": "10px 16px 4px"},
-    )
-    assert_css_rule(
-        styles,
-        ".unit-detail .general-profile .general-item-list, "
-        ".unit-detail .general-profile .profile-attributes",
-        {"padding": "4px 16px 12px"},
+        ".general-profile .data-table--profile-detail",
+        {
+            "--profile-detail-label-padding": "10px 16px 4px",
+            "--profile-detail-value-padding": "4px 16px 12px",
+        },
     )
 
 
@@ -3921,6 +3914,7 @@ def test_representative_pages_share_theme_runtime_contract(app: Callable) -> Non
         "/glossary",
         "/changes",
         "/snapshot-compare",
+        "/component-gallery",
         "/about",
     )
 
@@ -3965,6 +3959,7 @@ def test_browser_pages_require_external_same_origin_scripts(app: Callable) -> No
         "/fireteams",
         "/glossary",
         "/snapshot-compare",
+        "/component-gallery",
         "/about",
     )
     expected_csp = (
@@ -4369,8 +4364,10 @@ def test_stylesheet_entrypoint_composes_owned_sources_in_order(app: Callable) ->
     assert b"--color-surface-page:" in sources["/static/themes/dark.css"]
     assert b'[data-theme-palette="nomads"]' in sources["/static/themes/army.css"]
     assert b".surface {" in sources["/static/components.css"]
-    assert b".army-overview {" in sources["/static/page-overrides.css"]
-    assert b".fireteam-explorer {" in sources["/static/page-overrides.css"]
+    assert b".catalog-width {" in sources["/static/components.css"]
+    assert b".catalog-card {" in sources["/static/components.css"]
+    assert b".army-overview-card {" in sources["/static/page-overrides.css"]
+    assert b".fireteam-reference {" in sources["/static/page-overrides.css"]
     assert b".changes-list {" in sources["/static/page-overrides.css"]
 
     status, headers, body = request(app, "/static/styles.css")
@@ -4398,10 +4395,10 @@ def test_mobile_unit_composite_options_preserve_full_names(app: Callable) -> Non
     assert status == 200
     css = body.decode("utf-8")
     narrow = css.split("@media (max-width: 600px) {", 1)[1]
-    assert ".unit-detail .composite-option-table tbody {" in narrow
-    assert ".unit-detail .composite-option-table .profile-summary {" in narrow
+    assert ".composite-option-table tbody {" in narrow
+    assert ".composite-option-table .profile-summary {" in narrow
     assert (
-        ".unit-detail .composite-option-table .order-symbol-name {\n    flex-wrap: wrap;"
+        ".composite-option-table .order-symbol-name {\n    flex-wrap: wrap;"
         in narrow
     )
     assert "white-space: normal;\n    overflow-wrap: break-word;" in narrow
@@ -4414,20 +4411,20 @@ def test_narrow_unit_army_profile_rows_preserve_readable_values(app: Callable) -
     css = body.decode("utf-8").replace("\r\n", "\n")
     narrow = css.rsplit("@media (max-width: 400px) {", 1)[1]
 
-    assert ".unit-detail .army-profile .profile-details-table tbody," in narrow
-    assert ".unit-detail .army-profile .loadout-table tbody {" in narrow
+    assert ".data-table--profile-detail tbody {" in narrow
+    assert ".data-table--profile-detail tbody tr:not(.profile-summary) {" in narrow
     assert "grid-template-columns: minmax(0, 1fr);" in narrow
     assert (
-        ".unit-detail .army-profile .loadout-table .profile-summary {\n"
+        ".unit-army-profile .loadout-table .profile-summary {\n"
         "    grid-template-columns: repeat(2, minmax(0, 1fr));"
     ) in narrow
     assert (
-        ".unit-detail .army-profile .loadout-table .profile-summary> :first-child {\n"
+        ".unit-army-profile .loadout-table .profile-summary> :first-child {\n"
         "    grid-column: 1 / -1;\n    width: auto;\n    white-space: normal;"
     ) in narrow
     assert_css_rule(
         body,
-        ".unit-detail .army-profile .loadout-table .profile-item-label",
+        ".unit-army-profile .loadout-table .profile-item-label",
         {"width": "auto"},
     )
 
@@ -4702,7 +4699,9 @@ def test_unit_details_frontend_places_attributes_in_a_separate_row(app: Callable
     assert b"generalDifferenceLabels = null" in body
     assert b'className: "data-label profile-attributes-label"' in body
     assert b'className: "data-label general-item-label"' in body
-    assert b'"data-table--compact profile-details-table"' in body
+    assert b'"data-table--compact data-table--profile-detail profile-details-table"' in body
+    assert b'"data-table--compact data-table--profile-detail loadout-table"' in body
+    assert b'"data-table--profile-detail statline"' in body
     assert b'["Name", "Points", "SWC"]' in body
     assert b"attributeStatline(profile, generalStatsForProfile, true)" in body
 
@@ -4727,6 +4726,7 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
     assert status == 200
     assert b'army.presentation_visible === false' in body
     assert b'"Profiles filtered out"' in body
+    assert b"reading-width unit-filtered-notice" in body
     assert (
         b'"This Unit has profile details, but all of them are hidden by your current '
         b'optional-unit settings.' in body
@@ -4737,7 +4737,7 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
     assert_css_rule(
         styles,
         ".unit-filtered-notice",
-        {"width": "min(760px, 100%)", "padding": "18px 20px"},
+        {"padding": "18px 20px"},
     )
 
 
@@ -5008,12 +5008,14 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert b"<th>DAM</th>" not in weapon_detail
     assert b'title.className = "surface-titlebar surface-titlebar--subtle";' in weapon_detail
     assert b"headingText" not in weapon_detail
-    assert b"variantTitle" not in weapon_detail
     assert b'profileHeading.textContent = "Profile";' in weapon_detail
     assert b'propertiesHeading.textContent = heading;' in weapon_detail
     assert b'groupWeaponProperties(traitReferences)' in weapon_detail
     assert b'weaponTraitLinks(properties, heading !== "States")' in weapon_detail
-    assert b"function weaponTraitLinks(traits, showStatePrefix = true)" in weapon_detail
+    assert (
+        b"function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false)"
+        in weapon_detail
+    )
     assert b"function canonicalTraitName(" not in weapon_detail
     assert b"function traitSlug(" not in weapon_detail
     assert b"function traitUsageSectionGroup(item)" in weapon_detail
@@ -5046,7 +5048,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert_css_rule(
         styles,
         ".weapon-profile .weapon-ranges",
-        {"display": "table", "width": "100%", "table-layout": "auto"},
+        {"width": "100%"},
     )
 
     status, _, body = request(app, "/static/unit.js")
@@ -5054,7 +5056,7 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert b'generalProfile.className = "surface content-frame general-profile"' in body
     assert_css_rule(
         styles,
-        ".unit-detail .general-profile .profile-title",
+        ".general-profile .profile-title",
         {"background": "var(--color-surface-highlight)"},
     )
 
@@ -5084,8 +5086,8 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
 
     assert_css_rule(
         styles,
-        ".usage-section-group",
-        {"width": "min(760px, 100%)"},
+        ".reading-width",
+        {"width": "min(var(--reference-reading-width), 100%)"},
     )
     assert b".usage-section-group table.data-table--compact" not in styles
 
@@ -5226,7 +5228,10 @@ def test_unit_frontend_presents_army_relationships_and_declared_membership_filte
     assert status == 200
     assert b"function renderArmyRelationships(unit, armies)" in unit_js
     assert b'"Reinforcement relationships" : "Army relationships"' in unit_js
-    assert b'section.className = "detail-group army-relationships developer-only";' in unit_js
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'army-relationships developer-only";' in unit_js
+    )
     assert b'diagnostic.className = "developer-only";' in unit_js
     assert b'link.href = shareStateHref("/units", "units", { army_id: identifier });' in unit_js
     assert (
@@ -5250,7 +5255,9 @@ def test_unit_frontend_presents_army_relationships_and_declared_membership_filte
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".army-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
 
 
 def test_unit_details_frontend_presents_source_attributed_notes(app: Callable) -> None:
@@ -5273,7 +5280,10 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
     assert status == 200
     assert b"function renderSelectionRelationships(unit, armies)" in unit_js
     assert b'heading("Selection relationships")' in unit_js
-    assert b'section.className = "detail-group selection-relationships developer-only";' in unit_js
+    assert (
+        b'section.className = "detail-group reading-width '
+        b'selection-relationships developer-only";' in unit_js
+    )
     assert b'if (relation.family === "same-logical-cross-context-exclusive")' in unit_js
     assert b'else if (relation.family === "cross-logical-shared-cardinality")' in unit_js
     assert b'else if (relation.family === "single-logical-cardinality")' in unit_js
@@ -5288,7 +5298,9 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".selection-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
     assert_css_rule(
         styles,
         ".selection-source-parameters",
@@ -5314,7 +5326,9 @@ def test_unit_details_frontend_presents_peripheral_relationships(app: Callable) 
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(styles, ".peripheral-relationships", {"width": "min(760px, 100%)"})
+    assert_css_rule(
+        styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
+    )
     assert_css_rule(styles, ".connected-unit-surface", {"padding": "14px 16px"})
 
 
@@ -5350,7 +5364,7 @@ def test_unit_details_frontend_renders_order_symbols_as_content(app: Callable) -
     assert b"function characteristicSymbolTypes(profiles)" not in body
     assert b"descriptor.symbol_path" in body
     assert b"descriptor.label" in body
-    assert b'"profile-summary loadout-start"' in body
+    assert b'"profile-summary table-row--stacked loadout-start"' in body
 
 
 def test_rules_badges_and_desktop_sidebar_use_consistent_presentation(app: Callable) -> None:
@@ -5964,7 +5978,7 @@ def test_hacking_program_pages_and_empty_api_are_served(app: Callable) -> None:
 
     status, _, script = request(app, "/static/hacking-program-detail.js")
     assert status == 200
-    assert b'detail-group rules-reference hacking-program-profile' in script
+    assert b'detail-group reading-width rules-reference hacking-program-profile' in script
     assert b'from "./rules-reference.js"' in script
     assert (
         b"rulesReferenceArticle(rule, { leadingContent, headerContent, beforeRelations })"
@@ -7828,15 +7842,18 @@ def test_catalog_detail_frontend_renders_typed_source_variant_labels(
     status, _, body = request(app, "/static/catalog-detail.js")
 
     assert status == 200
-    assert b"function sourceVariantLabel(variant)" in body
-    assert b'if (semantics.kind === "named") return semantics.label;' in body
-    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in body
+    assert b"unitUsageDisclosure(variant," in body
+    status, _, shared = request(app, "/static/unit-list.js")
+    assert status == 200
+    assert b"function sourceVariantLabel(variant)" in shared
+    assert b'if (semantics.kind === "named") return semantics.label;' in shared
+    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in shared
     assert b"gameplayVariantRules(item.variants, {" in body
     assert b'includeSourceSummaries: catalog === "equipment"' in body
     assert b"levelEffectsSection(item.rules)" in body
     assert b'rulesReferenceSection(variantRules, "Variant rules")' in body
     assert b"section.append(rulesReferenceSection(variant.rules" not in body
-    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in body
+    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in shared
 
 
 def test_skill_detail_frontend_flags_exact_variant_rules_before_expansion(
@@ -7847,10 +7864,9 @@ def test_skill_detail_frontend_flags_exact_variant_rules_before_expansion(
     assert status == 200
     assert b'from "./rules-reference.js"' in body
     assert b"gameplayVariantRules(variants)" in body
-    assert b'const summaryParts = [semanticLabel, unitCount].filter(Boolean);' in body
+    assert b"unitUsageDisclosure(" in body
     assert b"deferredRules" not in body
-    assert b'rulesReferenceSection(variantRules, "Variant rules")' in body
-    assert b'count.textContent = summaryParts.join(" \xc2\xb7 ");' in body
+    assert b'skillReferenceSection(variantRules, "Variant rules")' in body
 
 
 def test_skill_detail_frontend_renders_structured_reference_tables(
@@ -7877,17 +7893,17 @@ def test_catalog_usage_summaries_wrap_variant_context_on_narrow_layouts(
     assert status == 200
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title",
+        ".usage-disclosure-title",
         {"flex-wrap": "wrap"},
     )
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title>h2",
-        {"flex": "1 1 220px", "min-width": "0"},
+        ".usage-disclosure-title > :is(h2, h3, strong)",
+        {"flex": "1 1 140px", "min-width": "0"},
     )
     assert_css_rule(
         styles,
-        ".usage-section-group .army-profile-title>.section-index",
+        ".usage-disclosure-title > .section-index",
         {"margin-left": "auto", "text-align": "right"},
     )
 

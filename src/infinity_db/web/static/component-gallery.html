@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="InfinityDB developer component gallery.">
+  <title>Component gallery · InfinityDB</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/component-gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to component gallery</a>
+  <!-- navigation -->
+  <main id="main" class="main" tabindex="-1">
+    <!-- page-header -->
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Developer tools</p>
+        <h1 id="page-title">Component gallery<span>.</span></h1>
+        <p class="intro-copy">Live examples of shared InfinityDB components. Change the theme or faction palette in Settings and resize the browser to compare their behavior.</p>
+      </div>
+    </section>
+    <p id="gallery-disabled" class="detail-copy">Enable Developer mode in Settings to view the component gallery.</p>
+    <div id="component-gallery" class="reference-detail-content developer-only" hidden>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-type-heading">
+        <h2 id="gallery-type-heading" class="detail-heading">Typography and section hierarchy</h2>
+        <div class="surface">
+          <div class="surface-body">
+            <h2 class="detail-heading">Section heading</h2>
+            <h3 class="detail-fact-heading">Fact heading</h3>
+            <div class="reference-description">
+              <p class="detail-copy" data-provenance="maintained-rule">Example of primary reference prose with an <a href="/skills/dodge">inline link</a>.</p>
+              <p class="detail-copy">Secondary description and context.</p>
+            </div>
+            <p class="detail-source">Source citation and metadata</p>
+            <span class="section-index">Technical identifier</span>
+            <code>--reference-reading-width</code>
+          </div>
+        </div>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-surface-heading">
+        <h2 id="gallery-surface-heading" class="detail-heading">Surfaces and cards</h2>
+        <div class="rule-comparison-grid">
+          <article class="surface"><header class="surface-titlebar surface-titlebar--subtle">Default surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--subtle"><header class="surface-titlebar surface-titlebar--subtle">Subtle surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle">Raised surface</header><div class="surface-body">Shared body inset</div></article>
+          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Shared definition outline and shadow</div></article>
+        </div>
+        <div class="card-grid" id="gallery-catalog-cards">
+          <article class="surface surface--subtle surface--raised catalog-card">
+            <p class="eyebrow">Catalog card</p><h3 class="detail-heading">Short description</h3>
+            <p class="detail-copy catalog-card-description">A brief example.</p>
+            <footer class="catalog-card-actions"><span class="detail-badge">1 item</span><button type="button" class="button button-primary">Open entry</button></footer>
+          </article>
+          <article class="surface surface--subtle surface--raised catalog-card">
+            <p class="eyebrow">Catalog card</p><h3 class="detail-heading">Longer description</h3>
+            <p class="detail-copy catalog-card-description">A longer example of a catalog entry with more context and metadata. The action footer stays aligned with its peers at wider viewports.</p>
+            <footer class="catalog-card-actions"><span class="detail-source">Illustrative source</span><button type="button" class="button button-primary">Open entry</button></footer>
+          </article>
+        </div>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-tag-heading">
+        <h2 id="gallery-tag-heading" class="detail-heading">Tags and reference previews</h2>
+        <p class="detail-copy">Hover or focus each tag to see its typed preview.</p>
+        <div class="surface"><div class="surface-body">
+          <h3 class="detail-fact-heading">Skill types</h3><div id="gallery-skill-types" class="detail-badges"></div>
+          <h3 class="detail-fact-heading">Semantic tags</h3><div id="gallery-tags" class="detail-badges"></div>
+        </div></div>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-controls-heading">
+        <h2 id="gallery-controls-heading" class="detail-heading">Controls and states</h2>
+        <div class="surface"><div class="surface-body">
+          <div class="paired-grid" id="gallery-paired-fields">
+            <div class="field search-field"><label for="gallery-search">Search field</label><input id="gallery-search" type="search" placeholder="Search examples"></div>
+            <label class="field" for="gallery-select">Select field<select id="gallery-select"><option>First option</option><option>Second option</option></select></label>
+          </div>
+          <div class="field-action-row"><label class="field">Unit name<input type="search" placeholder="Search Unit names…"></label><button type="button" class="button button-quiet">Find Units</button></div>
+          <label class="checkbox-control"><input type="checkbox"> Checkbox</label>
+          <div class="detail-badges"><button type="button" class="button button-primary">Primary action</button><button type="button" class="button button-quiet">Quiet action</button><button type="button" class="button button-primary" disabled>Disabled</button></div>
+          <div class="filters filters--single" id="gallery-single-filter"><label class="field">Single filter<select><option>Example selection</option></select></label></div>
+          <details id="gallery-disclosure"><summary class="disclosure-toggle"><span class="disclosure-title">Disclosure</span><span class="disclosure-hint">Supplementary detail</span></summary><p class="detail-copy">Expanded content.</p></details>
+          <div class="surface surface--clipped" id="gallery-supplementary">
+            <div class="surface-note surface-note--before">Supplementary note before content.</div>
+            <div class="surface-body">Primary information<span class="metadata-line">Secondary context or technical metadata</span></div>
+            <p class="surface-note surface-note--after">Supplementary note after content.</p>
+          </div>
+        </div></div>
+        <div class="state-panel"><h3>Empty state</h3><p>No matching entries.</p></div>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-table-heading">
+        <h2 id="gallery-table-heading" class="detail-heading">Tables and responsive layout</h2>
+        <h3 class="detail-fact-heading">Full-width listing</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table class="data-table--listing"><caption class="sr-only">Sample catalog entries</caption>
+            <thead><tr><th scope="col" class="table-column--primary">Name</th><th scope="col" class="table-column--descriptor">Type</th><th scope="col" class="table-column--metric">Uses</th></tr></thead>
+            <tbody><tr><th scope="row"><a href="/skills/dodge">Dodge</a></th><td class="table-column--descriptor">Skill</td><td class="table-column--metric">12</td></tr><tr><th scope="row"><a href="/weapons/plasma-carbine">Plasma Carbine</a></th><td class="table-column--descriptor">Weapon</td><td class="table-column--metric">8</td></tr></tbody>
+          </table>
+        </div></div>
+        <h3 class="detail-fact-heading">Compact native statistics</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table id="gallery-native-statistics" class="data-table--compact data-table--profile">
+            <caption class="sr-only">Sample native statistics</caption>
+            <thead><tr><th scope="col" class="table-column--metric">MOV</th><th scope="col" class="table-column--metric">CC</th><th scope="col" class="table-column--metric">BS</th><th scope="col" class="table-column--metric">PH</th><th scope="col" class="table-column--metric">WIP</th><th scope="col" class="table-column--metric">ARM</th><th scope="col" class="table-column--metric">BTS</th></tr></thead>
+            <tbody><tr><td class="table-column--metric">10-10 cm</td><td class="table-column--metric">15</td><td class="table-column--metric">12</td><td class="table-column--metric">11</td><td class="table-column--metric">13</td><td class="table-column--metric">2</td><td class="table-column--metric">0</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">Native columns remain intact; the table viewport scrolls when necessary.</p>
+        <h3 class="detail-fact-heading">Responsive statistics</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table id="gallery-stacked-statistics" class="data-table--compact data-table--profile data-table--stacked">
+            <caption class="sr-only">Sample responsive statistics</caption>
+            <thead><tr><th scope="col" class="table-column--descriptor">Ammunition</th><th scope="col" class="table-column--metric">B</th><th scope="col" class="table-column--metric">PS</th><th scope="col" class="table-column--metric">Saving</th></tr></thead>
+            <tbody><tr class="table-row--stacked"><td data-label="Ammunition" class="table-column--descriptor">Normal</td><td data-label="B" class="table-column--metric">3</td><td data-label="PS" class="table-column--metric">7</td><td data-label="Saving" class="table-column--metric">ARM</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">The responsive row stacks into labelled cells at 600px and below. Illustrative values only.</p>
+        <h3 class="detail-fact-heading">Fixed-column comparison</h3>
+        <div class="surface surface--clipped"><div class="table-viewport">
+          <table id="gallery-fixed-comparison" class="data-table--compact data-table--fixed data-table--top-aligned">
+            <caption class="sr-only">Sample fixed-column comparison</caption>
+            <thead><tr><th scope="col" class="table-column--primary">Capability</th><th scope="col" class="table-column--descriptor">A</th><th scope="col" class="table-column--descriptor">B</th></tr></thead>
+            <tbody><tr><th scope="row" class="table-column--primary">Skills</th><td class="table-column--descriptor">Example Skill</td><td class="table-column--descriptor">Example Skill with a longer descriptive label</td></tr></tbody>
+          </table>
+        </div></div>
+        <p class="detail-copy">Fixed columns keep comparable content aligned despite differences in length.</p>
+        <h3 class="detail-fact-heading">Unit usage</h3>
+        <div class="surface surface--clipped" id="gallery-unit-usage"></div>
+        <p class="detail-copy">The same compact renderer used by Skill and other catalog detail pages, with illustrative data.</p>
+      </section>
+      <section class="detail-group reading-width" aria-labelledby="gallery-profile-heading">
+        <h2 id="gallery-profile-heading" class="detail-heading">Unit profile composition</h2>
+        <div class="detail-group general-profile-group" id="gallery-profile-layout">
+          <section class="surface content-frame general-profile">
+            <h3 class="profile-title"><span class="profile-title-name">Example General profile</span></h3>
+            <table class="data-table--profile-detail statline">
+              <caption class="sr-only">Illustrative General profile</caption>
+              <tbody><tr><th scope="row" class="data-label general-item-label">Type</th><td class="general-item-list">Skirmisher</td></tr>
+              <tr><th scope="row" class="data-label general-item-label">Skills</th><td class="general-item-list"><a href="/skills/dodge">Dodge</a>, Example Skill</td></tr></tbody>
+            </table>
+          </section>
+          <details class="surface surface--clipped content-frame army-profile unit-army-profile" open>
+            <summary class="surface-titlebar surface-titlebar--subtle disclosure-toggle army-profile-title">Example Army</summary>
+            <h4>Loadouts</h4>
+            <table class="data-table--compact data-table--profile-detail loadout-table">
+              <caption class="sr-only">Illustrative Army loadouts</caption>
+              <thead><tr><th scope="col">Name</th><th scope="col">Points</th><th scope="col">SWC</th></tr></thead>
+              <tbody><tr class="profile-summary table-row--stacked"><td data-label="Name">Example loadout with a longer name</td><td data-label="Points">20</td><td data-label="SWC">0</td></tr>
+              <tr><th scope="row" class="data-label profile-item-label">Weapons</th><td colspan="2" class="profile-item-list">Combi Rifle, Example Equipment</td></tr></tbody>
+            </table>
+          </details>
+        </div>
+        <p class="detail-copy">Illustrative content using the same profile components and responsive layout as Unit detail pages.</p>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-definition-heading">
+        <h2 id="gallery-definition-heading" class="detail-heading">Reference detail composition</h2>
+        <p class="detail-copy">Illustrative definition, Compare, Related rules, Uses and Sources using the production renderers.</p>
+        <div id="gallery-definition"></div>
+      </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-live-heading">
+        <h2 id="gallery-live-heading" class="detail-heading">Live reference pages</h2>
+        <p class="detail-copy">Use actual domain content for layout cases that require complete page renderers.</p>
+        <ul class="detail-list">
+          <li><a href="/skills/dodge">Skill definition — Dodge</a></li>
+          <li><a href="/skills/civevac">Contextual Skill — CivEvac</a></li>
+          <li><a href="/weapons/plasma-carbine">Multi-mode Weapon — Plasma Carbine</a></li>
+          <li><a href="/weapons/monofilament-mine">Object Weapon — Monofilament Mine</a></li>
+          <li><a href="/equipment/medikit">Typed Equipment — MediKit</a></li>
+          <li><a href="/weapons">Catalog listing</a> · <a href="/units">Unit explorer</a> · <a href="/armies">Armies</a> · <a href="/scenarios">Scenarios</a></li>
+        </ul>
+      </section>
+    </div>
+    <!-- page-footer -->
+  </main>
+</body>
+</html>

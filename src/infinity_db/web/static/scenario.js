@@ -1,6 +1,6 @@
 import { getScenario, getScenarios, getSeasonPolicies } from "./api.js";
 import { distanceUnit } from "./preferences.js";
-import { appendMaintainedText } from "./maintained-text.js";
+import { appendMaintainedText, tagPreview } from "./maintained-text.js";
 import { rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { readShareState, writeShareState } from "./share-state.js";
@@ -80,7 +80,7 @@ function populatePoints(item) {
 
 function section(title, ...children) {
   const wrapper = document.createElement("section");
-  wrapper.className = "detail-group scenario-section";
+  wrapper.className = "detail-group catalog-width scenario-section";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = title;
@@ -116,6 +116,11 @@ function refreshScenarioDistances() {
     const size = JSON.parse(li.dataset.resilienceSize);
     li.textContent = `${size.armyPoints} Army Points / ${size.swc} SWC: ${scenarioDistance(size.tableWidthIn)} × ${scenarioDistance(size.tableHeightIn)}; Deployment Zone depth ${scenarioDistance(size.deploymentDepthIn)}.`;
   }
+  for (const value of elements.content.querySelectorAll("[data-profile-movement]")) {
+    const movement = JSON.parse(value.dataset.profileMovement);
+    const unit = distanceUnit();
+    value.textContent = `${movement[unit === "cm" ? "cm" : "in"].join("-")}${unit === "cm" ? " cm" : "″"}`;
+  }
   const image = elements.content.querySelector("img.scenario-map");
   if (!image) return;
   const url = new URL(image.src);
@@ -130,6 +135,7 @@ function refreshScenarioDistances() {
 function setupCard(item) {
   const card = document.createElement("section");
   card.className = "surface surface--subtle scenario-setup-card";
+  if (item.setup?.fixed_setup) card.classList.add("scenario-setup-card--fixed");
   const heading = document.createElement("h3");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Forces and table";
@@ -153,15 +159,32 @@ function setupCard(item) {
     link.href = `#scenario-source-issue-${swcIssue.id}`;
     link.textContent = "Official sources disagree — see source note";
     const note = document.createElement("p");
-    note.className = "scenario-setup-note";
+    note.className = "surface-note surface-note--after scenario-setup-note";
     note.append(link);
     card.append(note);
   }
-  facts.append(
-    fact("Army Points", String(item.selected_army_points)),
-    swcFact,
-    tableFact,
-  );
+  if (item.setup?.fixed_setup) {
+    facts.append(tableFact);
+    for (const deployment of item.setup.fixed_setup.deployments) {
+      const side = item.setup.sides.find((entry) => entry.id === deployment.sideId);
+      if (deployment.combinedSwcCap != null) {
+        facts.append(fact(`${side.name} · combined SWC`, String(deployment.combinedSwcCap)));
+      }
+      const note = document.createElement("p");
+      note.className = "surface-note surface-note--after scenario-setup-note";
+      const label = document.createElement("strong");
+      label.textContent = `${side.name}: `;
+      note.append(label);
+      appendMaintainedText(note, deployment.description_tokens, deployment.description);
+      card.append(note);
+    }
+  } else {
+    facts.append(
+      fact("Army Points", String(item.selected_army_points)),
+      swcFact,
+      tableFact,
+    );
+  }
   if (gameSize.minimumVictoryPoints != null) {
     facts.append(fact("Minimum Victory Points", String(gameSize.minimumVictoryPoints)));
   }
@@ -169,17 +192,30 @@ function setupCard(item) {
   if (requirements) {
     const countLabel = (count) => count === 0 ? "Not used" : String(count);
     const shared = requirements.sharedClassifiedObjectivesPerRound;
-    facts.append(fact("Classified Objectives", countLabel(requirements.classifiedObjectives)));
+    const fixedShared = requirements.sharedClassifiedObjectives;
+    const sharedPool = requirements.sharedClassifiedObjectivesPool;
+    const personalLabel = fixedShared || sharedPool
+      ? "Personal Classified Objectives"
+      : "Classified Objectives";
+    facts.append(fact(personalLabel, countLabel(requirements.classifiedObjectives)));
     if (shared) facts.append(fact("Shared per round", String(shared)));
+    if (fixedShared) facts.append(fact("Shared Main Classified Objectives", String(fixedShared)));
+    if (sharedPool) facts.append(fact("Shared Current Mission Objectives", String(sharedPool)));
     facts.append(
       fact("Tactical Objectives", countLabel(requirements.tacticalObjectives)),
       fact("HVTs", countLabel(requirements.hvts)),
     );
     const note = document.createElement("p");
-    note.className = "scenario-setup-note";
-    note.textContent = shared
-      ? "Counts are per player unless marked shared. Shared counts are the starting amount per round."
-      : "Objective and HVT counts are per player.";
+    note.className = "surface-note surface-note--after scenario-setup-note";
+    if (sharedPool) {
+      note.textContent = "The shared pool is replenished during play; it is not a limit on completed objectives. Other counts are per player.";
+    } else if (fixedShared) {
+      note.textContent = "Main Classified Objectives are shared by both players. Other counts are per player.";
+    } else {
+      note.textContent = shared
+        ? "Counts are per player unless marked shared. Shared counts are the starting amount per round."
+        : "Objective and HVT counts are per player.";
+    }
     card.append(note);
   }
   const event = item.setup?.event_context;
@@ -204,7 +240,7 @@ function setupCard(item) {
     } else {
       facts.append(fact("Reinforcements", "Source discrepancy"));
       const note = document.createElement("p");
-      note.className = "scenario-setup-note";
+      note.className = "surface-note surface-note--after scenario-setup-note";
       note.textContent = `Reinforcements: English — ${labels[suitability.en]}; Spanish — ${labels[suitability.es]}.`;
       card.append(note);
     }
@@ -228,23 +264,32 @@ function mapCard(item) {
   heading.textContent = "Deployment and scenario map";
   const image = document.createElement("img");
   image.className = "scenario-map";
-  image.alt = `${item.name} deployment and scenario map for ${item.selected_army_points} Army Points`;
+  image.alt = item.selected_army_points == null
+    ? `${item.name} deployment and scenario map`
+    : `${item.name} deployment and scenario map for ${item.selected_army_points} Army Points`;
   const params = new URLSearchParams({
-    army_points: String(item.selected_army_points), distance_unit: distanceUnit(),
+    distance_unit: distanceUnit(),
     theme: document.documentElement.dataset.theme === "dark" ? "dark" : "light",
   });
+  if (item.selected_army_points != null) params.set("army_points", String(item.selected_army_points));
   const palette = document.documentElement.dataset.themePalette;
   if (palette && palette !== "infinitydb") params.set("palette", palette);
   if (selectedPublication.collection) params.set("collection", selectedPublication.collection);
   if (selectedPublication.revision) params.set("revision", selectedPublication.revision);
   image.src = `/api/scenarios/${encodeURIComponent(item.slug)}/map.svg?${params}`;
   figure.append(heading, image);
+  if (item.setup?.fixed_setup) {
+    const note = document.createElement("p");
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
+    note.textContent = "Only the Slasher's starting position is fixed. Place the Extraction Zone, antennas and Spec-Boxes according to the scenario rules and source notes.";
+    figure.append(note);
+  }
   // The current ITS influence circles represent fixed Circular Template areas.
   // Player-placed templates have no map footprint and state their size in the rules.
   const template = item.placement?.circular_template;
   if (template) {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     const reference = document.createElement("a");
     reference.href = "/rules/template-weapons-and-equipment";
     reference.textContent = "Circular Template";
@@ -253,13 +298,13 @@ function mapCard(item) {
   }
   if (["critical-intervention", "last-launch"].includes(item.slug)) {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     note.textContent = "The central room has a Wide Gate on each side. Gate widths are schematic.";
     figure.append(note);
   }
   if (item.slug === "domination" && item.publication?.collection_id === "n5-core") {
     const note = document.createElement("p");
-    note.className = "scenario-map-placement-note";
+    note.className = "surface-note surface-note--after scenario-map-placement-note";
     note.append("Dashed measurements locate each Console center from the nearest table edges. Shaded Quadrants are scoring areas, not marker footprints.");
     const citation = (item.citations || []).find((entry) => entry.page === 152);
     if (citation) {
@@ -406,9 +451,10 @@ function objectiveCard(objective) {
 function objectivesSection(item) {
   const objectives = item.objectives || [];
   const selection = item.objective_selection;
+  if (!objectives.length && !selection) return null;
   if (!selection) {
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...objectives.map(objectiveCard));
     return section("Objectives", grid);
   }
@@ -423,7 +469,7 @@ function objectivesSection(item) {
   wrapper.append(explanation);
 
   const label = document.createElement("label");
-  label.className = "scenario-objective-choice";
+  label.className = "field scenario-objective-choice";
   label.textContent = "View Main Objective ";
   const select = document.createElement("select");
   select.id = "scenario-main-objective-set";
@@ -453,7 +499,7 @@ function objectivesSection(item) {
     const heading = document.createElement("h3");
     heading.textContent = group.name;
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...group.objectiveIds.map((id) => objectiveCard(byId.get(id))));
     region.append(heading, grid);
     mainGroups.append(region);
@@ -474,7 +520,7 @@ function objectivesSection(item) {
     heading.className = "scenario-secondary-heading";
     heading.textContent = "Secondary and Classified Objectives";
     const grid = document.createElement("div");
-    grid.className = "scenario-objective-grid";
+    grid.className = "card-grid scenario-objective-grid";
     grid.append(...other.map(objectiveCard));
     wrapper.append(heading, grid);
   }
@@ -554,9 +600,11 @@ function issuesSection(item) {
     card.setAttribute("data-provenance", reviewed ? "reviewed-interpretation" : "source-uncertainty");
     title.textContent = reviewed ? "Reviewed interpretation" : "Needs verification";
     const badge = document.createElement("span");
-    badge.className = "detail-badge";
+    badge.className = "detail-badge rule-tag rule-tag--provenance";
     badge.textContent = reviewed ? "reviewed" : "uncertain";
-    heading.append(title, badge);
+    heading.append(title, tagPreview(badge, "Source status", null, reviewed
+      ? "An InfinityDB-reviewed interpretation of the cited publications."
+      : "The cited source information still requires verification."));
     const copy = document.createElement("p");
     copy.className = "detail-copy";
     appendMaintainedText(copy, issue.description_tokens, issue.description);
@@ -790,9 +838,11 @@ function seasonRulesSection(item, controller) {
   if (!publication?.collection_id?.startsWith("its-")) return null;
   const disclosure = document.createElement("details");
   disclosure.id = "scenario-season-rules";
-  disclosure.className = "surface surface--subtle surface--clipped scenario-section season-rules";
+  disclosure.className = "surface surface--subtle surface--clipped catalog-width scenario-section season-rules";
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   const title = document.createElement("h2");
+  title.className = "disclosure-title";
   title.textContent = "Season Rules";
   summary.append(title);
   disclosure.append(summary);
@@ -838,6 +888,295 @@ function seasonRulesSection(item, controller) {
   return disclosure;
 }
 
+function victorySection(item) {
+  if (!item.victory_conditions?.length) return null;
+  const sides = new Map((item.setup.sides || []).map((side) => [side.id, side.name]));
+  const timing = {
+    immediate: "Immediately",
+    "end-of-player-turn": "End of Player Turn",
+    "end-of-round": "End of Game Round",
+    "end-of-game": "End of game",
+  };
+  const group = document.createElement("div");
+  group.className = "rules-card-stack";
+  for (const [id, name] of sides) {
+    const card = document.createElement("article");
+    card.className = "surface surface--subtle surface--clipped";
+    const heading = document.createElement("h3");
+    heading.className = "surface-titlebar surface-titlebar--subtle";
+    heading.textContent = name;
+    const body = document.createElement("div");
+    body.className = "surface-body rules-card-stack";
+    for (const entry of item.victory_conditions.filter((condition) => condition.sideId === id)) {
+      const row = document.createElement("p");
+      row.className = "detail-copy";
+      const label = document.createElement("strong");
+      label.textContent = (timing[entry.checkAt] || entry.checkAt)
+        + (entry.round != null ? ` ${entry.round}` : "");
+      row.append(label, " — ", conditionNode(entry.condition));
+      body.append(row);
+    }
+    card.append(heading, body);
+    group.append(card);
+  }
+  return section("Victory conditions", group);
+}
+
+let nextDecisionGraphId = 0;
+
+function decisionTree(title, nodes) {
+  const panel = document.createElement("details");
+  panel.className = "surface surface--subtle surface--clipped scenario-decision-tree";
+  const heading = document.createElement("summary");
+  heading.className = "surface-titlebar surface-titlebar--subtle disclosure-toggle";
+  heading.textContent = title;
+  const body = document.createElement("div");
+  body.className = "surface-body";
+  const hint = document.createElement("p");
+  hint.className = "scenario-decision-scroll-hint";
+  hint.textContent = "Scroll horizontally to see the full graph.";
+  hint.hidden = true;
+  const viewport = document.createElement("div");
+  viewport.className = "scenario-decision-viewport";
+  viewport.setAttribute("role", "region");
+  viewport.setAttribute("aria-label", title);
+  const graph = document.createElement("div");
+  graph.className = "scenario-decision-graph";
+  const namespace = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(namespace, "svg");
+  svg.classList.add("scenario-decision-connectors");
+  svg.setAttribute("aria-hidden", "true");
+  const markerId = `scenario-decision-arrow-${++nextDecisionGraphId}`;
+  const defs = document.createElementNS(namespace, "defs");
+  const marker = document.createElementNS(namespace, "marker");
+  for (const [key, value] of Object.entries({
+    id: markerId, viewBox: "0 0 10 10", refX: "9", refY: "5",
+    markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse",
+  })) marker.setAttribute(key, value);
+  const arrow = document.createElementNS(namespace, "path");
+  arrow.setAttribute("d", "M 0 0 L 10 5 L 0 10 z");
+  arrow.classList.add("scenario-decision-arrow");
+  marker.append(arrow);
+  defs.append(marker);
+  svg.append(defs);
+  graph.append(svg);
+
+  // The validated source order is topological. Longest-path ranks ensure
+  // every destination is below all of its predecessors, including joins.
+  const ranks = new Map(nodes.map((node) => [node.id, 0]));
+  for (const node of nodes) {
+    for (const edge of node.edges) {
+      ranks.set(edge.target, Math.max(ranks.get(edge.target), ranks.get(node.id) + 1));
+    }
+  }
+  const layers = Array.from({ length: 2 * Math.max(...ranks.values()) + 1 }, () => []);
+  const vertices = new Map();
+  function vertex(element, layer) {
+    const value = { element, incoming: [], position: 0 };
+    layers[layer].push(value);
+    return value;
+  }
+  for (const node of nodes) {
+    const box = document.createElement("div");
+    box.className = `scenario-decision-node scenario-decision-node--${node.kind}`;
+    box.dataset.nodeId = node.id;
+    const copy = document.createElement("p");
+    copy.className = "detail-copy";
+    appendMaintainedText(copy, node.text_tokens, node.text);
+    box.append(copy);
+    if (node.spanishReading) {
+      const note = document.createElement("p");
+      note.className = "scenario-decision-variant";
+      const label = document.createElement("strong");
+      label.textContent = "Spanish source: ";
+      note.append(label);
+      appendMaintainedText(note, node.spanishReading_tokens, node.spanishReading);
+      box.append(note);
+    }
+    vertices.set(node.id, vertex(box, 2 * ranks.get(node.id)));
+  }
+
+  const links = [];
+  for (const node of nodes) {
+    for (const edge of node.edges) {
+      const path = document.createElementNS(namespace, "path");
+      path.classList.add("scenario-decision-edge");
+      path.dataset.source = node.id;
+      path.dataset.target = edge.target;
+      path.setAttribute("marker-end", `url(#${markerId})`);
+      svg.append(path);
+      const label = document.createElement("span");
+      label.className = "scenario-decision-edge-label";
+      label.textContent = edge.label;
+      label.setAttribute("role", "group");
+      label.setAttribute("aria-label",
+        `From ${vertices.get(node.id).element.firstChild.textContent}: ${edge.label}; to ${vertices.get(edge.target).element.firstChild.textContent}`);
+      const chain = [
+        vertices.get(node.id),
+        vertex(label, 2 * ranks.get(node.id) + 1),
+      ];
+      // Route skipped ranks through reserved empty lanes instead of through
+      // intervening nodes. Only authored nodes get visible boxes.
+      for (let rank = 2 * ranks.get(node.id) + 2; rank < 2 * ranks.get(edge.target); rank++) {
+        const lane = document.createElement("span");
+        lane.className = "scenario-decision-lane";
+        lane.setAttribute("aria-hidden", "true");
+        chain.push(vertex(lane, rank));
+      }
+      chain.push(vertices.get(edge.target));
+      for (let i = 1; i < chain.length; i++) chain[i].incoming.push(chain[i - 1]);
+      links.push({ path, chain });
+    }
+  }
+  for (const layer of layers) {
+    const center = (value) => value.incoming.length
+      ? value.incoming.reduce((sum, parent) => sum + parent.position, 0) / value.incoming.length
+      : 0;
+    // Stable ordering retains the source's branch order for a common parent.
+    layer.sort((a, b) => center(a) - center(b));
+    const row = document.createElement("div");
+    row.className = "scenario-decision-layer";
+    layer.forEach((value, index) => {
+      value.position = index - (layer.length - 1) / 2;
+      row.append(value.element);
+    });
+    graph.append(row);
+  }
+  viewport.append(graph);
+  body.append(hint, viewport);
+  panel.append(heading, body);
+
+  function draw() {
+    if (!panel.open || !graph.clientWidth) return;
+    const bounds = graph.getBoundingClientRect();
+    svg.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
+    const point = (value, bottom) => {
+      const rect = value.element.getBoundingClientRect();
+      return [
+        rect.left + rect.width / 2 - bounds.left,
+        (bottom ? rect.bottom : rect.top) - bounds.top,
+      ];
+    };
+    for (const { path, chain } of links) {
+      const [x, y] = point(chain[0], true);
+      const segments = [`M ${x} ${y}`];
+      for (let i = 1; i < chain.length; i++) {
+        const previous = chain[i - 1];
+        const next = chain[i];
+        const [x1] = point(previous, true);
+        const [x2, y2] = point(next, false);
+        // Horizontal movement stays between rows, even when nodes in a
+        // row differ in height. Opaque labels mask the continuous path.
+        const exit = previous.element.parentElement.getBoundingClientRect().bottom - bounds.top;
+        const entry = next.element.parentElement.getBoundingClientRect().top - bounds.top;
+        const middle = (exit + entry) / 2;
+        segments.push(`L ${x1} ${exit} C ${x1} ${middle}, ${x2} ${middle}, ${x2} ${entry} L ${x2} ${y2}`);
+        if (i < chain.length - 1) {
+          const [, bottom] = point(next, true);
+          segments.push(`L ${x2} ${bottom}`);
+        }
+      }
+      path.setAttribute("d", segments.join(" "));
+    }
+    const overflow = viewport.scrollWidth > viewport.clientWidth + 1;
+    hint.hidden = !overflow;
+    viewport.tabIndex = overflow ? 0 : -1;
+  }
+  // Measure actual HTML text, including semantic links and live distance
+  // preferences. Reflow on font, content or viewport changes without scaling text.
+  const observer = new ResizeObserver(draw);
+  let opened = false;
+  panel.addEventListener("toggle", () => {
+    observer.disconnect();
+    if (panel.open) {
+      observer.observe(viewport);
+      observer.observe(graph);
+      for (const layer of layers) {
+        for (const value of layer) observer.observe(value.element);
+      }
+      draw();
+      if (!opened) {
+        const root = vertices.get(nodes[0].id).element.getBoundingClientRect();
+        const visible = viewport.getBoundingClientRect();
+        viewport.scrollLeft += root.left + root.width / 2 - visible.left - visible.width / 2;
+        opened = true;
+      }
+    }
+  });
+  return panel;
+}
+
+function localProfilesSection(item) {
+  if (!item.local_profiles?.length) return null;
+  const group = document.createElement("div");
+  group.className = "rules-card-stack";
+  for (const profile of item.local_profiles) {
+    const card = document.createElement("article");
+    card.className = "surface surface--subtle surface--clipped scenario-local-profile";
+    card.id = `scenario-profile-${profile.id}`;
+    const heading = document.createElement("h3");
+    heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
+    heading.textContent = profile.name;
+    const body = document.createElement("div");
+    body.className = "surface-body rules-card-stack";
+    const stats = document.createElement("dl");
+    stats.className = "scenario-profile-stats";
+    const movement = fact("MOV", "");
+    const movementValue = movement.querySelector("dd");
+    movementValue.dataset.profileMovement = JSON.stringify({
+      in: profile.movementInches, cm: profile.movementCm,
+    });
+    stats.append(movement);
+    for (const key of ["CC", "BS", "PH", "WIP", "ARM", "BTS", "health", "AVA", "S"]) {
+      const label = key !== "health" ? key : profile.healthLabels.en === profile.healthLabels.es
+        ? profile.healthLabels.en : `${profile.healthLabels.en} / ${profile.healthLabels.es}`;
+      stats.append(fact(label, String(profile.attributes[key])));
+    }
+    body.append(stats);
+    for (const [field, title] of [
+      ["characteristics", "Characteristics"], ["skills", "Skills"],
+      ["weapons", "Weapons and equipment"], ["notes", "Source notes"],
+    ]) {
+      if (!profile[field].length) continue;
+      const block = document.createElement("div");
+      block.className = "detail-fact-group";
+      const label = document.createElement("h4");
+      label.className = "detail-fact-heading";
+      label.textContent = title;
+      const list = document.createElement("ul");
+      list.className = "detail-list";
+      for (const [index, value] of profile[field].entries()) {
+        const li = document.createElement("li");
+        appendMaintainedText(li, profile[`${field}_tokens`]?.[index], value);
+        list.append(li);
+      }
+      block.append(label, list);
+      body.append(block);
+    }
+    const trees = document.createElement("div");
+    trees.className = "scenario-decision-trees";
+    trees.append(
+      decisionTree("Active Turn decision tree", profile.activeTree),
+      decisionTree("ARO decision tree", profile.reactiveTree),
+    );
+    body.append(trees);
+    const sources = document.createElement("p");
+    sources.className = "detail-source";
+    for (const pin of profile.citations) {
+      const citation = item.citations.find((entry) => (
+        entry.source_id === pin.sourceId && entry.page === pin.page
+      ));
+      if (!citation) continue;
+      if (sources.childNodes.length) sources.append(" · ");
+      sources.append(rulesCitationNode(citation));
+    }
+    body.append(sources);
+    card.append(heading, body);
+    group.append(card);
+  }
+  return section("Slasher profiles", group);
+}
+
 function render(item, faqItems, controller) {
   updateDocumentIdentity(item);
   const placement = document.createElement("div");
@@ -847,7 +1186,9 @@ function render(item, faqItems, controller) {
     section("Setup", placement),
     tacticalSupportSection(item),
     objectivesSection(item),
+    victorySection(item),
     rulesSection(item),
+    localProfilesSection(item),
     seasonRulesSection(item, controller),
     faqRulingsSection(faqItems),
     endSection(item),
@@ -864,12 +1205,16 @@ async function loadDetail(points) {
   detailController?.abort();
   const controller = new AbortController();
   detailController = controller;
-  elements.status.textContent = `Loading ${points} Army Point setup.`;
+  elements.status.textContent = points == null
+    ? "Loading fixed scenario setup."
+    : `Loading ${points} Army Point setup.`;
   show(elements.status);
   try {
     const [item, faq] = await Promise.all([
       getScenario(slug, points, controller.signal, selectedPublication),
-      fetchReviewedFaqRulings(`scenario:${slug}`, {
+      selectedPublication.collection === "casual-scenarios"
+        ? Promise.resolve({ items: [] })
+        : fetchReviewedFaqRulings(`scenario:${slug}`, {
         scenarioId: `scenario:${slug}`,
         seasonId: selectedPublication.collection === "n5-core" ? "" : selectedPublication.collection,
         seasonRevision: selectedPublication.collection === "n5-core" ? "" : selectedPublication.revision,
@@ -926,8 +1271,19 @@ async function initialize() {
       selectedPublication.revision = summary.publication?.revision || "";
     }
     updateDocumentIdentity(summary);
-    populatePoints(summary);
     const { points: requested, source } = selectedArmyPointsFromUrl();
+    if (!summary.supported_army_points.length) {
+      elements.config.hidden = true;
+      if (requested != null) {
+        elements.errorMessage.textContent = "This fixed scenario does not use Army Points.";
+        show(elements.error);
+        return;
+      }
+      if (source !== "token") setSelectedArmyPoints(null);
+      await loadDetail(null);
+      return;
+    }
+    populatePoints(summary);
     if (requested != null && summary.supported_army_points.includes(requested)) {
       elements.points.value = String(requested);
       if (source !== "token") setSelectedArmyPoints(requested);

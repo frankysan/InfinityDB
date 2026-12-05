@@ -52,6 +52,7 @@
   --color-range-selection-muted: #cbd4c8;
   --color-focus-ring: #438e71;
   --shadow-card: 0 3px 12px rgb(32 59 53 / 4%);
+  --shadow-reference-card: 0 2px 4px rgb(0 0 0 / 12%), 0 7px 16px rgb(0 0 0 / 16%);
   --shadow-surface: 0 3px 6px #203b3503;
   --shadow-logo-hero: 0 14px 22px rgb(27 63 47 / 18%);
   --shadow-logo-about: 0 12px 18px rgb(27 63 47 / 16%);
@@ -259,6 +260,13 @@
   --appearance-jsa-surface: #839e9f;
   --appearance-jsa-chrome: #577579;
   /* Skill category colors used by infinitythewiki.com. */
+  --color-tag-label: #176f96;
+  --color-tag-trait: #297c47;
+  --color-tag-weapon-property: #9253a1;
+  --color-tag-skill-type: #88591b;
+  --color-tag-fireteam: #a64b34;
+  --color-tag-provenance: #61728b;
+  --color-tag-division: #107f7b;
   --color-skill-category-automatic: #000000;
   --color-skill-category-deployment: #4b0082;
   --color-skill-category-basic-short: #3278bd;

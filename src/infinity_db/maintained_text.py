@@ -273,7 +273,35 @@ def maintained_text_fields(document: dict[str, Any]) -> Iterator[tuple[str, str]
                 yield f"records[{index}].facts.sourceNotes[{note_index}]", note
         mission = facts.get("mission") if record.get("kind") == "scenario" else None
         if isinstance(mission, dict):
-            for key in ("sides", "objectives", "rules", "endConditions", "sourceIssues"):
+            fixed_setup = mission.get("fixedSetup")
+            if isinstance(fixed_setup, dict):
+                for dep_index, deployment in enumerate(fixed_setup.get("deployments", [])):
+                    if isinstance(deployment, dict) and isinstance(
+                        deployment.get("description"), str
+                    ):
+                        yield (
+                            f"records[{index}].facts.mission.fixedSetup.deployments"
+                            f"[{dep_index}].description",
+                            deployment["description"],
+                        )
+            for profile_index, profile in enumerate(mission.get("localProfiles", [])):
+                if not isinstance(profile, dict):
+                    continue
+                base = f"records[{index}].facts.mission.localProfiles[{profile_index}]"
+                for field in ("skills", "weapons", "characteristics", "notes"):
+                    for text_index, text in enumerate(profile.get(field, [])):
+                        if isinstance(text, str):
+                            yield f"{base}.{field}[{text_index}]", text
+                for field in ("activeTree", "reactiveTree"):
+                    for node_index, node in enumerate(profile.get(field, [])):
+                        if isinstance(node, dict):
+                            for key in ("text", "spanishReading"):
+                                if isinstance(node.get(key), str):
+                                    yield f"{base}.{field}[{node_index}].{key}", node[key]
+            for key in (
+                "sides", "objectives", "rules", "endConditions", "sourceIssues",
+                "victoryConditions",
+            ):
                 components = mission.get(key)
                 if not isinstance(components, list):
                     continue

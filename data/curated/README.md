@@ -39,6 +39,8 @@ labels, independently of their physical `local/data/pdf/` layout.
 - `rules-interactions/` contains the long-lived outgoing-interaction review policy used to
   track current-release progress and known deferred/future relation candidates without
   becoming runtime game semantics.
+- `catalog-comparisons/` contains the maintained editorial comparison review policy;
+  see [incremental catalog comparison review](#incremental-catalog-comparison-review).
 
 These curated categories have separate schemas and loaders; no loader treats arbitrary JSON
 from another curated category as valid input. Curated identifiers are stable project/domain
@@ -55,6 +57,72 @@ source Army `properties` (Traits). Each explicitly associated source Weapon
 profile is signature-matched, and its Property names their canonical rule
 owners/source sections; see `docs/data-model.md` for the current projection
 contract. Do not duplicate those source rules as new Property mechanics.
+
+### Incremental catalog comparison review
+
+`catalog-comparisons/reviews.json` is the maintained editorial comparison
+policy. Its candidates, pair decisions, item coverage decisions and catalog
+applicability decisions are separate from mechanical interactions and runtime
+publication. Historical research is recorded in the
+[comparison audit](../../docs/catalog-comparison-audit.md).
+
+Whenever a selected publication adds, removes or changes catalog identities,
+run `python -m tools.data.audit_catalog_comparisons --output` with a fresh
+path under `local/research/catalog-comparisons/` after rebuilding the affected
+database set. Compare the result against the last accepted inventory; retain
+the source and policy identities. A successful command alone is not acceptance.
+
+1. Classify new and removed identities, materially changed endpoint evidence,
+   changed candidate sets and changed catalog applicability. Keep distinct
+   edition, revision, scenario and profile identities. Resolve removals and
+   missing endpoints explicitly rather than deleting historical decisions blindly.
+2. Search from each new or materially changed item against the relevant existing
+   inventory, including previously reviewed items and no-comparison decisions.
+   Use names, families and functional facets as discovery hints, not proof.
+   Include the nearest meaningful alternatives and version counterparts;
+   do not repeat exhaustive all-pairs research.
+3. Review both endpoints of each selected candidate against their applicable
+   pinned sources. Retain accepted/rejected/blocked decisions, exact source
+   locators, material similarities, differences and uncertainty. Reuse unchanged
+   source evidence where verified. Review affected catalog applicability separately.
+4. Regenerate the ledger to obtain actual pair and item fingerprints. Refresh
+   item decisions only after all affected pair and applicability decisions are
+   reconciled, including previously reviewed endpoints of newly added pairs.
+5. Re-run the complete inventory audit, report coverage and any remaining
+   pending, blocked, stale, missing or orphan decisions, and commit only the
+   validated batch. Do not equate research acceptance with publication.
+
+Complete database-set builds project current accepted comparisons into the
+Rules database after final catalog and search projection. The initial public
+scope is Skills, Weapons and Equipment: both endpoints must be current,
+directly identified catalog items or uniquely resolved through explicit
+applicability decisions. Stale, unsupported and ambiguous pairs are omitted.
+The audit command reports eligible pairs and pages and whether the embedded
+publication matches the current review. Rebuild after review changes; serving
+never reads the curated comparison policy.
+
+**Freshness contract:** endpoint-specific semantic facts, resolved source pins
+and relevant contextual dependencies should determine freshness. A database
+rebuild or unrelated collection addition must not by itself reopen an unchanged
+review. Whole-publication hashes remain useful for report provenance and as a
+conservative fallback where granular evidence cannot be established. Relevant
+FAQ, source, mapping or semantic changes must still reopen affected decisions.
+
+Scenario fingerprints use resolved mission configurations and cited source
+versions; Army fingerprints use validated source identities and published
+content or individual Unit and Fireteam details. Core-rule and FAQ dependencies
+and unresolved source pins retain conservative fallbacks. Candidate discovery
+remains an explicit research step.
+
+The migration from the 1,699-item baseline restored all prior decisions using
+verified normalized Army evidence, reconstruction of unchanged endpoint
+fingerprints and targeted review of changed Scenario Skill families.
+Never bulk replace fingerprints based only on equal identities or a successful
+rebuild. Preserve unresolved reviews if equivalence cannot be established.
+See the [active backlog](../../docs/TODO.md).
+
+Use the [incremental comparison review skill](../../.agents/skills/infinity-comparison-review/SKILL.md)
+for bounded maintenance batches.
 
 The sections below document the implemented `curated/rules/` contract.
 

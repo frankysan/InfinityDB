@@ -21,19 +21,19 @@
           <p id="scenario-description" class="intro-copy"></p>
         </div>
       </section>
-      <section id="scenario-config" class="surface surface--subtle content-frame scenario-config" aria-labelledby="scenario-config-heading" hidden>
+      <section id="scenario-config" class="surface surface--subtle content-frame reading-width scenario-config" aria-labelledby="scenario-config-heading" hidden>
         <div>
           <h2 id="scenario-config-heading">Game size</h2>
           <p>Choose the Army Points value for the game. Scenario setup and scoring can differ by game size.</p>
         </div>
-        <label class="scenario-points-field" for="scenario-army-points">
+        <label class="field scenario-points-field" for="scenario-army-points">
           <span>Army Points</span>
           <select id="scenario-army-points">
             <option value="">Choose Army Points</option>
           </select>
         </label>
       </section>
-      <div id="scenario-state" class="scenario-state" aria-busy="true">
+      <div id="scenario-state" class="catalog-width scenario-state" aria-busy="true">
         <p id="scenario-status" class="state-panel" role="status">Loading scenario.</p>
         <div id="scenario-error" class="state-panel" role="alert" hidden><span class="state-symbol" aria-hidden="true">!</span><h3>Scenario could not be loaded</h3><p id="scenario-error-message">Please try again.</p></div>
         <div id="scenario-choice" class="state-panel" hidden><span class="state-symbol" aria-hidden="true">↕</span><h3>Choose a game size</h3><p>Select Army Points above to load the matching setup, scoring, and map.</p></div>

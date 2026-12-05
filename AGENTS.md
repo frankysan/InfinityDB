@@ -264,3 +264,7 @@ PDFs/Wiki archives are not implicitly Army pipeline inputs; consult
 [data lifecycle ownership](data/README.md). Do not bulk-reproduce
 copyrighted text or artwork or silently promote an inferred interpretation
 into a verified rule.
+
+When selected publications add, remove or materially change catalog identities,
+follow the [incremental comparison review skill](.agents/skills/infinity-comparison-review/SKILL.md)
+to reconcile new and affected existing comparison decisions.

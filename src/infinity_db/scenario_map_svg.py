@@ -39,6 +39,11 @@ _RENDERABLE_ELEMENT_STYLES = frozenset(
         "influence",
         "sector",
         "sector-center",
+        "wide-gate-room",
+        "narrow-gate-room",
+        "plague-round-1",
+        "plague-round-2",
+        "plague-round-3",
         "objective",
         "guide",
         "measurement",
@@ -143,6 +148,24 @@ _DEFENSIVE_TURRET_CSS = """\
 .objective[data-marker-type="defensive-turret"]{fill:#718096;stroke:#334155}
 svg[data-theme="dark"] .objective[data-marker-type="defensive-turret"]{fill:#64748b;stroke:#cbd5e1}
 """
+_NARROW_GATE_CSS = """.label#armory-label{font-size:1.05px}
+.narrow-gate-bar{stroke:#168047;stroke-width:.35}
+svg[data-theme="dark"] .narrow-gate-bar{stroke:#80dc9b}
+.narrow-gate-label{fill:var(--color-scenario-map-text,#203b35);
+font-family:sans-serif;font-size:1.15px;font-weight:600;
+paint-order:stroke;stroke:var(--color-scenario-map-text-halo,#fffefa);
+stroke-width:.065;stroke-linejoin:round}
+"""
+_PLAGUE_CSS = """.label#panic-room-label{font-size:1.05px}
+.plague-round-1{fill:#4c9850;fill-opacity:.52;stroke:#326c39;stroke-width:.07}
+.plague-round-2{fill:#83b77c;fill-opacity:.48;stroke:#53864d;stroke-width:.07}
+.plague-round-3{fill:#bed9aa;fill-opacity:.50;stroke:#759b65;stroke-width:.07}
+svg[data-theme="dark"] .plague-round-1{fill:#276c35;stroke:#75b17d}
+svg[data-theme="dark"] .plague-round-2{fill:#4e8c50;stroke:#93c88d}
+svg[data-theme="dark"] .plague-round-3{fill:#80ac6c;stroke:#b7d7a4}
+"""
+_HEATING_UNIT_CSS = """.objective[data-marker-type="heating-unit"]{fill:#ffe24a;stroke:#ba302b}
+"""
 _RULER_CSS = """.placement-ruler{stroke-width:.11}
 .placement-ruler line{stroke-width:.11;stroke-dasharray:none}
 """
@@ -215,6 +238,37 @@ def _render_wide_gate_room(
     )
 
 
+def _render_narrow_gate_room(
+    room_id: str, x1: float, y1: float, x2: float, y2: float,
+) -> str:
+    """Render four closed, schematic gates along the room perimeter."""
+    mid_x, mid_y = (x1 + x2) / 2, (y1 + y2) / 2
+    half = .5
+    gates = (
+        ("top", mid_x - half, y1, mid_x + half, y1, mid_x, y1 - .45, ""),
+        ("right", x2, mid_y - half, x2, mid_y + half, x2 + 1.2, mid_y,
+         f' transform="rotate(-90 {_number(x2 + 1.2)} {_number(mid_y)})"'),
+        ("bottom", mid_x - half, y2, mid_x + half, y2, mid_x, y2 + 1.15, ""),
+        ("left", x1, mid_y - half, x1, mid_y + half, x1 - .55, mid_y,
+         f' transform="rotate(-90 {_number(x1 - .55)} {_number(mid_y)})"'),
+    )
+    markup = "\n".join(
+        f'<g id="{room_id}-gate-{side}" class="narrow-gate" data-gate="narrow" '
+        f'data-side="{side}" data-open="false" data-width-status="unspecified">'
+        f'<title>Narrow Gate (closed; width unspecified)</title>'
+        f'<line class="narrow-gate-bar" x1="{_number(gx1)}" y1="{_number(gy1)}" '
+        f'x2="{_number(gx2)}" y2="{_number(gy2)}"/>'
+        f'<text class="narrow-gate-label" x="{_number(lx)}" y="{_number(ly)}" '
+        f'text-anchor="middle"{rotation}>Narrow Gate</text></g>'
+        for side, gx1, gy1, gx2, gy2, lx, ly, rotation in gates
+    )
+    return (
+        f'<rect id="{room_id}" class="sector-center" x="{_number(x1)}" '
+        f'y="{_number(y1)}" width="{_number(x2 - x1)}" '
+        f'height="{_number(y2 - y1)}"/>\n{markup}'
+    )
+
+
 def _render_element(geometry: ScenarioGeometry, element: ScenarioElement) -> str:
     element_id = escape(element.id, quote=True)
     style = escape(element.style, quote=True)
@@ -224,6 +278,10 @@ def _render_element(geometry: ScenarioGeometry, element: ScenarioElement) -> str
         y1 = _resolved(geometry, element.y1, "y")
         x2 = _resolved(geometry, element.x2, "x")
         y2 = _resolved(geometry, element.y2, "y")
+        if element.style == "wide-gate-room":
+            return _render_wide_gate_room(element_id, "no-deploy", x1, y1, x2, y2)
+        if element.style == "narrow-gate-room":
+            return _render_narrow_gate_room(element_id, x1, y1, x2, y2)
         if (
             element.id in {"server-room", "launching-tower"}
             and element.style == "no-deploy"
@@ -341,6 +399,47 @@ def _rectangle_bounds(
     )
 
 
+def _rectangle_outline(bounds: tuple[float, float, float, float]) -> str:
+    a, b, c, d = map(_number, bounds)
+    return f"M{a} {b}H{c}V{d}H{a}Z"
+
+
+def _plague_ring_markup(geometry: ScenarioGeometry) -> dict[str, str]:
+    """Join exact rectangular plague bands without changing maintained geometry."""
+    result: dict[str, str] = {}
+    for round_no in range(1, 4):
+        style = f"plague-round-{round_no}"
+        parts = {
+            element.id: _rectangle_bounds(geometry, element)
+            for element in geometry.elements
+            if isinstance(element, RectangleElement) and element.style == style
+        }
+        ids = [f"{style}-{side}" for side in ("top", "bottom", "left", "right")]
+        if set(parts) != set(ids):
+            continue
+        top, bottom, left, right = (parts[part_id] for part_id in ids)
+        x1, y1, x2, inner_y1 = top
+        _, inner_y2, _, y2 = bottom
+        inner_x1 = left[2]
+        inner_x2 = right[0]
+        if (
+            bottom != (x1, inner_y2, x2, y2)
+            or left != (x1, inner_y1, inner_x1, inner_y2)
+            or right != (inner_x2, inner_y1, x2, inner_y2)
+            or not x1 < inner_x1 < inner_x2 < x2
+            or not y1 < inner_y1 < inner_y2 < y2
+        ):
+            continue
+        outer = _rectangle_outline((x1, y1, x2, y2))
+        inner = _rectangle_outline((inner_x1, inner_y1, inner_x2, inner_y2))
+        result.update(dict.fromkeys(ids, ""))
+        result[ids[0]] = (
+            f'<path id="{style}" class="{style}" fill-rule="evenodd" '
+            f'd="{outer} {inner}"/>'
+        )
+    return result
+
+
 def _measurement_text(value: float, distance_unit: Literal["in", "cm"]) -> str:
     if distance_unit == "cm":
         # Infinity's published distances use 2.5 cm per inch; physical marker
@@ -445,6 +544,9 @@ def _render_annotation(
             target_y = (y1 + y2) / 2.0
             line_y = target_y + annotation.offset
             measure_x1, measure_x2 = sorted((target_x, edge_x))
+            label_x = (measure_x1 + measure_x2) / 2.0
+            if abs(distance) < 0.000001:
+                label_x += (1.6 if edge == "left" else -1.6) * text_scale
             label_y = (
                 line_y - 0.4 * text_scale
                 if annotation.offset <= 0
@@ -457,7 +559,7 @@ def _render_annotation(
                 f'x2="{_number(measure_x2)}" y2="{_number(line_y)}"/>'
                 f'{_render_endcap(measure_x1, line_y - tick, measure_x1, line_y + tick)}'
                 f'{_render_endcap(measure_x2, line_y - tick, measure_x2, line_y + tick)}'
-                f'<text class="dimension-label" x="{_number((measure_x1 + measure_x2) / 2.0)}" '
+                f'<text class="dimension-label" x="{_number(label_x)}" '
                 f'y="{_number(label_y)}" text-anchor="middle" '
                 f'data-distance-inches="{_number(distance)}">'
                 f'{_measurement_text(distance, distance_unit)}</text></g>'
@@ -647,13 +749,17 @@ def render_scenario_map_svg(
     # Validate all four symmetric quadrants, but display placement distances
     # for only their upper-left representative Console.
     center_consoles = _domination_console_centers(geometry)
+    plague_rings = _plague_ring_markup(geometry)
     elements = "\n".join(
         (
             _render_console_center_guides(
                 geometry, center_consoles[element.id], text_scale, distance_unit
             ) + "\n"
             if element.id == "console-q1" and element.id in center_consoles else ""
-        ) + _render_element(geometry, element)
+        ) + (
+            plague_rings[element.id] if element.id in plague_rings
+            else _render_element(geometry, element)
+        )
         for element in geometry.elements
     )
     if elements:
@@ -671,13 +777,18 @@ def render_scenario_map_svg(
         annotations += "\n"
     styles = {element.style for element in geometry.elements}
     has_exclusion = "exclusion" in styles
-    has_wide_gate_room = any(
+    has_wide_gate_room = "wide-gate-room" in styles or any(
         isinstance(element, RectangleElement)
         and element.id in {"server-room", "launching-tower"}
         and element.style == "no-deploy"
         for element in geometry.elements
     )
-    has_special_zones = bool(styles & {"influence", "sector", "sector-center"})
+    has_special_zones = bool(styles & {"influence", "sector", "sector-center", "narrow-gate-room"})
+    has_plague = bool(styles & {"plague-round-1", "plague-round-2", "plague-round-3"})
+    has_heating_units = any(
+        isinstance(element, MarkerElement) and element.marker_type == "heating-unit"
+        for element in geometry.elements
+    )
     has_rulers = any(isinstance(a, RulerAnnotation) for a in geometry.annotations)
     has_tracking_beacon = any(
         isinstance(element, MarkerElement) and element.marker_type == "tracking-beacon"
@@ -710,7 +821,7 @@ def render_scenario_map_svg(
         for element in geometry.elements
     )
     extra_style = (
-        (_NO_DEPLOY_CSS if "no-deploy" in styles else "")
+        (_NO_DEPLOY_CSS if styles & {"no-deploy", "wide-gate-room"} else "")
         + (_WIDE_GATE_CSS if has_wide_gate_room else "")
         + (_EXCLUSION_CSS if has_exclusion else "")
         + (_SPECIAL_ZONE_CSS if has_special_zones else "")
@@ -721,6 +832,14 @@ def render_scenario_map_svg(
         + (_PROTOTYPE_PANOPLY_CSS if has_prototype_panoply else "")
         + (_DEFENSIVE_TURRET_CSS if has_defensive_turret else "")
         + (_RULER_CSS if has_rulers else "")
+        + (_NARROW_GATE_CSS if "narrow-gate-room" in styles else "")
+        + (_PLAGUE_CSS if has_plague else "")
+        + (_HEATING_UNIT_CSS if has_heating_units else "")
+        + (
+            f'.label[id^="server-a-"],.label[id^="server-b-"]'
+            f'{{font-size:{_number(.95 * text_scale)}px}}\n'
+            if any(element.id == "server-a-a-label" for element in geometry.elements) else ""
+        )
     )
     defs = _EXCLUSION_DEFS if has_exclusion else ""
     # Resolve CSS variables before serialization: standalone SVG renderers may

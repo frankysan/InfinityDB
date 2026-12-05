@@ -1,6 +1,6 @@
 import { getUnit, getUnitProfileHelp } from "./api.js";
 import { formatSkillDistanceExtra } from "./distance.js";
-import { maintainedTextFragment } from "./maintained-text.js";
+import { maintainedTextFragment, tagPreview } from "./maintained-text.js";
 import { rulesCitationList } from "./rules-reference.js";
 import { silhouetteValuePreview } from "./silhouette-diagrams.js";
 import { readShareState, shareStateHref, writeShareState } from "./share-state.js";
@@ -213,14 +213,15 @@ function renderProfileNotationHelp(items) {
   if (!items.length) return null;
   const disclosure = document.createElement("details");
   disclosure.id = "profile-notation-help";
-  disclosure.className = "surface surface--subtle surface--clipped content-frame profile-notation-help";
+  disclosure.className = "surface surface--subtle surface--clipped content-frame reading-width profile-notation-help";
 
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   const title = document.createElement("span");
-  title.className = "profile-help-summary-title";
+  title.className = "disclosure-title profile-help-summary-title";
   title.textContent = "Profile notation";
   const hint = document.createElement("span");
-  hint.className = "profile-help-summary-hint";
+  hint.className = "disclosure-hint profile-help-summary-hint";
   hint.textContent = "How to read Unit Profiles";
   summary.append(title, hint);
   disclosure.append(summary);
@@ -824,7 +825,7 @@ function renderArmyRelationships(unit, armies) {
   if (!reinforcementRelations.length && !declaredFactions.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group army-relationships developer-only";
+  section.className = "detail-group reading-width army-relationships developer-only";
   const title = heading(
     reinforcementRelations.length ? "Reinforcement relationships" : "Army relationships",
   );
@@ -918,7 +919,7 @@ function renderSelectionRelationships(unit, armies) {
   if (!constraints.length && !dependencies.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group selection-relationships developer-only";
+  section.className = "detail-group reading-width selection-relationships developer-only";
   const title = heading("Selection relationships");
   title.className = "detail-heading detail-heading--rule";
   section.append(title);
@@ -1013,7 +1014,7 @@ function renderPeripheralRelationships(unit) {
   if (!types.length && !controllers.length) return null;
 
   const section = document.createElement("section");
-  section.className = "detail-group peripheral-relationships";
+  section.className = "detail-group reading-width peripheral-relationships";
   const title = heading("Peripheral relationships");
   title.className = "detail-heading detail-heading--rule";
   section.append(title);
@@ -1129,7 +1130,7 @@ function profileTableRows(profiles, generalByIdentity, anchorScope) {
     const generalProfile = generalByIdentity.get(profile.profile_identity);
     const generalStatsForProfile = generalProfile?.stats || null;
     const profileRow = [{ content: profileNameWithDivisionBadge(profile), header: true, colSpan: 2 }];
-    profileRow.className = "profile-summary";
+    profileRow.className = "profile-summary table-row--stacked";
     const rows = [profileRow, [
       { content: profileHelpLabel("Attributes", "attributes"), header: true, className: "data-label profile-attributes-label" },
       {
@@ -1177,7 +1178,8 @@ function profileNameWithDivisionBadge(profile) {
     const badge = document.createElement("span");
     badge.className = `badge division-badge division-badge-${division}`;
     badge.textContent = division === "surface" ? "Surface" : "Deepspace";
-    title.append(badge);
+    title.append(tagPreview(badge, "Division", null,
+      `This profile carries the ${badge.textContent} characteristic in the Army source.`));
   }
   return title;
 }
@@ -1200,7 +1202,7 @@ function loadoutTable(loadouts, anchorScope, anchoredPayloads) {
         loadout.name, loadout.symbol_descriptors || [],
       ));
       const loadoutRow = [{ content: loadoutName }, loadout.points, loadout.swc];
-      loadoutRow.className = index ? "profile-summary loadout-start" : "profile-summary";
+      loadoutRow.className = index ? "profile-summary table-row--stacked loadout-start" : "profile-summary table-row--stacked";
       const rows = [loadoutRow];
       for (const [label, property, fallbackLabel] of [
         ["Skills", "skills", "Skill"],
@@ -1229,7 +1231,7 @@ function loadoutTable(loadouts, anchorScope, anchoredPayloads) {
       appendPeripheralRows(rows, loadout, anchorScope, 2);
       return rows;
     }),
-    "data-table--compact loadout-table",
+    "data-table--compact data-table--profile-detail loadout-table",
     "Loadouts",
   );
 }
@@ -1258,7 +1260,8 @@ function availabilityBadges(items = []) {
     const badge = document.createElement("span");
     badge.className = `badge availability-badge availability-badge-${item.flag}`;
     badge.textContent = item.label;
-    badges.append(badge);
+    badges.append(tagPreview(badge, "Availability", null,
+      `This Army occurrence is classified as ${item.label} in the source.`));
   }
   return badges;
 }
@@ -1296,7 +1299,7 @@ function compositeOptionTable(options, anchorScope) {
         option.points,
         option.swc,
       ]];
-      rows[0].className = index ? "profile-summary loadout-start" : "profile-summary";
+      rows[0].className = index ? "profile-summary table-row--stacked loadout-start" : "profile-summary table-row--stacked";
       if (option.minis != null) {
         rows.push([
           { value: "Miniatures", header: true, className: "data-label profile-item-label" },
@@ -1445,10 +1448,10 @@ function historyBody(changes, general) {
 function renderArmyProfile(army, generalByIdentity, expanded) {
   const section = document.createElement("details");
   const anchorScope = [army.id, ...(army.availability_flags || [])].join("-");
-  section.className = "surface surface--clipped content-frame army-profile";
+  section.className = "surface surface--clipped content-frame army-profile unit-army-profile";
   section.open = expanded;
   const armyHeading = document.createElement("summary");
-  armyHeading.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
+  armyHeading.className = "surface-titlebar surface-titlebar--subtle disclosure-toggle army-profile-title";
   armyHeading.textContent = army.name;
   const symbol = staticSymbolPath(army.symbol_path);
   if (symbol) {
@@ -1506,7 +1509,7 @@ function renderArmyProfile(army, generalByIdentity, expanded) {
       section.append(table(
         [],
         profileTableRows(group.profiles, generalByIdentity, anchorScope),
-        "data-table--compact profile-details-table",
+        "data-table--compact data-table--profile-detail profile-details-table",
         "Profiles",
       ));
     }
@@ -1527,7 +1530,7 @@ function renderArmyProfile(army, generalByIdentity, expanded) {
 
 function filteredProfilesNotice() {
   const notice = document.createElement("section");
-  notice.className = "surface surface--subtle content-frame unit-filtered-notice";
+  notice.className = "surface surface--subtle content-frame reading-width unit-filtered-notice";
   notice.setAttribute("role", "status");
   const title = document.createElement("h2");
   title.textContent = "Profiles filtered out";
@@ -1602,7 +1605,7 @@ function render(unit, helpItems = [], attributeItems = []) {
     generalProfile.append(profileTitle(profile, profileSymbols), table(
       [],
       generalProfileTableRows([profile]),
-      "statline",
+      "data-table--profile-detail statline",
       `${profile.display_name || "Unit"} general profile`,
     ));
     if (Array.isArray(profile.history)) generalProfile.append(historyDisclosure(profile.history, true));

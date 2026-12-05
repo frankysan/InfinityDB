@@ -92,8 +92,13 @@ def test_season_rules_use_exact_selected_publication():
         assert all(citation["source_id"].startswith(f"its-season-{season[4:]}-")
                    for record in cards.values() for citation in record["citations"])
         assert cards["skill:civevac"]["skill_types"][0]["id"] == (
-            "basic-short-skill" if season == "its-18" else "short-movement-skill"
+            "basic-short-skill" if season == "its-18" else "short-skill"
         )
+        assert cards["skill:casevac"]["skill_types"][0]["id"] == "short-skill"
+        for slug in ("civevac", "casevac"):
+            assert ("movement" in {
+                label.get("id") for label in cards[f"skill:{slug}"]["labels"]
+            }) == (season == "its-17")
         state = cards["state:casevac"]
         assert state["facts"]["applicability"]["context"] == "season"
         assert any(token.get("public_reference", {}).get("href") == "#rule-skill-casevac"
@@ -283,11 +288,13 @@ def test_its17_source_labels_are_visible_on_skill_cards(its17_app):
     assert [label["name"] for label in beacon["skill"]["labels"]] == [
         "Attack", "Scenario",
     ]
-    for slug, expected in (("civevac", ["Optional", "Scenario"]),
-                           ("casevac", ["Optional"])):
+    for slug, expected in (("civevac", ["Movement", "Optional", "Scenario"]),
+                           ("casevac", ["Movement", "Optional"])):
         status, skill = _get(its17_app, f"/api/skills/{slug}")
         assert status == 200
         assert [label["name"] for label in skill["rules"][0]["labels"]] == expected
+        assert skill["rules"][0]["skill_types"][0]["id"] == "short-skill"
+        assert skill["rules"][0]["labels"][0]["id"] == "movement"
 
 
 def test_its18_source_labels_are_visible_on_every_skill_card(app):

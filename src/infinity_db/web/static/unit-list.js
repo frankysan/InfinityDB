@@ -2,6 +2,7 @@ import { distanceUnit } from "./preferences.js";
 import { shareStateHref } from "./share-state.js";
 import { staticSymbolPath, unitSymbol } from "./unit-symbols.js";
 import { formatMovement, formatProfileItem } from "./unit-presentation.js";
+import { tableViewport } from "./view-components.js";
 
 function displayArmies(armies) {
   return [...armies].sort((left, right) => left.id - right.id);
@@ -244,6 +245,67 @@ function matchingContexts(unit) {
   }
   details.append(list);
   return details;
+}
+
+function sourceVariantLabel(variant) {
+  const semantics = variant.source_variant;
+  if (!semantics) return null;
+  if (semantics.kind === "level") return `Level ${semantics.value}`;
+  if (semantics.kind === "named") return semantics.label;
+  if (semantics.kind === "attribute-replacement") {
+    return `${semantics.attribute} = ${semantics.value}`;
+  }
+  return null;
+}
+
+/** Render a lazy catalog usage disclosure with a consistent heading and count. */
+export function unitUsageDisclosure(variant, titleText, captionText, headingTag = "h3") {
+  const section = document.createElement("details");
+  section.className = "surface surface--clipped content-frame army-profile";
+  const summary = document.createElement("summary");
+  summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title disclosure-toggle usage-disclosure-title";
+  const title = document.createElement(headingTag);
+  title.textContent = titleText;
+  const count = document.createElement("span");
+  count.className = "section-index";
+  const semanticLabel = sourceVariantLabel(variant);
+  const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
+  const summaryParts = [semanticLabel, unitCount].filter(Boolean);
+  count.textContent = summaryParts.join(" · ");
+  summary.append(title, count);
+  section.append(summary);
+  section.addEventListener("toggle", () => {
+    if (!section.open || section.dataset.loaded) return;
+    section.append(unitUsageTable(variant.units, captionText));
+    section.dataset.loaded = "true";
+  });
+  return section;
+}
+
+/** Render the shared, compact Unit usage table for reference pages. */
+export function unitUsageTable(units, captionText) {
+  const table = document.createElement("table");
+  table.className = "data-table--compact data-table--listing data-table--unit-list data-table--top-aligned data-table--interactive";
+  const caption = document.createElement("caption");
+  caption.className = "sr-only";
+  caption.textContent = captionText;
+  const head = document.createElement("thead");
+  const header = document.createElement("tr");
+  for (const [label, role, extra] of [
+    ["Unit", "primary", ""], ["Armies", "descriptor", ""], ["ID", "technical", "id-column"],
+  ]) {
+    const cell = document.createElement("th");
+    cell.scope = "col";
+    cell.className = `table-column--${role}`;
+    if (extra) cell.classList.add(extra);
+    cell.textContent = label;
+    header.append(cell);
+  }
+  head.append(header);
+  const body = document.createElement("tbody");
+  renderUnitRows(body, units);
+  table.append(caption, head, body);
+  return tableViewport(table);
 }
 
 /** Render catalog unit records with the shared Unit explorer presentation. */

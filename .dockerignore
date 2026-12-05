@@ -34,6 +34,8 @@ data/generated/*
 !data/generated/rules_n5.db
 !data/generated/its_18.db
 !data/generated/its_17.db
+!data/generated/its_16.db
+!data/generated/casual_scenarios.db
 data/runtime/
 data/manifests/*
 !data/manifests/symbol-publication.json

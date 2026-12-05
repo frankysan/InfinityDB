@@ -12,6 +12,7 @@ from time import perf_counter
 from typing import Any
 
 from infinity_db import __display_version__, __version__
+from infinity_db.catalog_comparison_publication import load_catalog_comparisons
 from infinity_db.catalog_projection import CatalogProjection
 from infinity_db.database import Database
 from infinity_db.publication_registry import PublicationRegistry
@@ -173,6 +174,7 @@ class Application:
             weapon_profile_citations=self.weapon_profile_citations,
             publication_registry=self.publication_registry,
             search_index=search_index,
+            catalog_comparisons=load_catalog_comparisons(rules_path, fingerprints),
             catalog_projection=catalog_projection,
             unit_histories=unit_histories,
         )

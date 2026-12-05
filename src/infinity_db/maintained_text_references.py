@@ -346,8 +346,46 @@ def enrich_maintained_text_references(
         additional_records=additional_records,
     )
 
+    label_descriptions: dict[str, str] | None = None
+
+    def enrich_tag_previews(node: dict[str, Any]) -> None:
+        nonlocal label_descriptions
+        for reference in node.get("trait_references", []):
+            public = reference.get("public_reference") or {}
+            if public.get("catalog") == "labels":
+                if label_descriptions is None:
+                    label_descriptions = {
+                        label["id"]: label["description"]
+                        for label in rules_database.current_labels()
+                    }
+                description = label_descriptions.get(public["id"])
+                if description:
+                    reference["preview_tokens"] = resolver.tokens(
+                        description, include_preview=False,
+                    )
+            elif slug := reference.get("slug"):
+                target = f"trait:{slug}"
+                prepared = (
+                    resolver.reference_targets["records"].get(target, {}).get("")
+                    if resolver.reference_targets is not None else None
+                )
+                if prepared is not None:
+                    reference["preview_tokens"] = resolver._resolve_tokens(
+                        prepared["summary_tokens"], include_preview=False,
+                    )
+                else:
+                    if target not in resolver.records:
+                        resolver.records[target] = rules_database.composed_record(target)
+                    record = resolver.records[target]
+                    if record is not None and record["summary"]:
+                        reference["preview_tokens"] = resolver.tokens(
+                            record["summary"], include_preview=False,
+                        )
+
     def walk(node: Any) -> None:
         if isinstance(node, dict):
+            if "trait_references" in node:
+                enrich_tag_previews(node)
             if isinstance(node.get("id"), str) and isinstance(node.get("summary"), str):
                 _enrich_rule_record(node, resolver)
             elif (

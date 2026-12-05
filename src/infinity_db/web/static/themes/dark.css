@@ -47,6 +47,7 @@
   --color-focus-ring: #79c49e;
   --filter-monochrome-artwork: invert(1);
   --shadow-card: 0 3px 12px rgb(0 0 0 / 22%);
+  --shadow-reference-card: 0 2px 4px rgb(0 0 0 / 40%), 0 7px 16px rgb(0 0 0 / 50%);
   --shadow-surface: 0 3px 8px rgb(0 0 0 / 18%);
   --shadow-logo-hero: 0 14px 22px rgb(0 0 0 / 35%);
   --shadow-logo-about: 0 12px 18px rgb(0 0 0 / 30%);
@@ -210,6 +211,13 @@
   --color-faction-o-12-secondary: #4a446f;
   --color-faction-jsa-primary: #dff1ef;
   --color-faction-jsa-secondary: #68bdb7;
+  --color-tag-label: #69bce2;
+  --color-tag-trait: #79c995;
+  --color-tag-weapon-property: #cf98e0;
+  --color-tag-skill-type: #f0c780;
+  --color-tag-fireteam: #ef9c80;
+  --color-tag-provenance: #aeb9d0;
+  --color-tag-division: #7bd4d0;
   --color-skill-category-automatic: #252a28;
   --color-skill-category-deployment: #6d2ba0;
   --color-skill-category-basic-short: #2f6da8;

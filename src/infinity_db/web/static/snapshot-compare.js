@@ -148,13 +148,13 @@ function rowCard(row) {
   const summary = node("summary");
   summary.append(node("strong", kindLabels[row.kind] + " · " + row.title),
     node("span", row.member + " · " + readable(row.category) + " · " + classificationLabels[row.classification],
-      "detail-copy snapshot-change-meta"));
+      "metadata-line snapshot-change-meta"));
   details.append(summary);
   // Build large before/after payloads only when a row is opened.
   details.addEventListener("toggle", () => {
     if (!details.open || details.children.length > 1) return;
     if (row.pair) {
-      const pair = node("div", undefined, "snapshot-pair");
+      const pair = node("div", undefined, "paired-grid snapshot-pair");
       for (const [label, value] of [["Before", row.detail.before], ["After", row.detail.after]]) {
         const side = node("div");
         side.append(node("h4", label), recordedBlock(value));
@@ -171,7 +171,7 @@ function rowCard(row) {
       } else if (row.detail.category === "effectiveOccurrenceEquivalent") {
         details.append(node("p", "Effective occurrences equivalent in this compared context. Catalog definition changes are separate."));
       } else {
-        const pair = node("div", undefined, "snapshot-pair");
+        const pair = node("div", undefined, "paired-grid snapshot-pair");
         for (const [label, values] of [["Lost occurrences", row.detail.lost], ["Gained occurrences", row.detail.gained]]) {
           const side = node("div");
           side.append(node("h4", label + " (" + values.length + ")"));

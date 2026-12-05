@@ -128,7 +128,7 @@ function fallbackProfileArticle(program, leadingContent, headerContent, beforeRe
 
 function profileSection(program) {
   const section = document.createElement("section");
-  section.className = "detail-group rules-reference hacking-program-profile";
+  section.className = "detail-group reading-width rules-reference hacking-program-profile";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = "Program profile";

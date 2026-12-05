@@ -3930,13 +3930,22 @@ def load_curated_document(
                     raise ValueError(f"Unknown Specialist Skill {skill_id!r}")
     if "scenarioComponents" in document:
         for component in document["scenarioComponents"]["definitions"]:
-            for citation in component["citations"]:
-                source_id = citation.get("sourceId")
-                if source_id not in source_by_id:
-                    raise ValueError(f"Unknown component citation source {source_id!r}")
-                _validate_reference(
-                    citation, source_by_id[source_id], "scenario component citation"
-                )
+            citation_groups = [
+                component["citations"], *component.get("scenarioCitations", {}).values(),
+            ]
+            for citations in citation_groups:
+                for citation in citations:
+                    source_id = citation.get("sourceId")
+                    if source_id not in source_by_id:
+                        raise ValueError(f"Unknown component citation source {source_id!r}")
+                    source = source_by_id[source_id]
+                    _validate_reference(citation, source, "scenario component citation")
+                    if (
+                        component["kind"] in {"objective", "end-condition"}
+                        and "origin" in component and source["kind"] == "pdf"
+                        and citation["page"] > source["pageCount"]
+                    ):
+                        raise ValueError("Standalone component citation exceeds PDF page count")
 
     validate_maintained_text_syntax(document)
 

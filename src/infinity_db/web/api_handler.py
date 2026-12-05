@@ -7,7 +7,7 @@ import re
 import sqlite3
 from http import HTTPStatus
 from typing import Any, Literal
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, quote
 
 from infinity_db import __version__
 from infinity_db.application_domains import public_rule_record_domain
@@ -198,7 +198,24 @@ def _enrich_scenario_api_item(
             for side in sides:
                 if isinstance(side, dict):
                     enrich_component(side)
-    for key in ("objectives", "special_rules", "end_conditions", "source_issues"):
+    if isinstance(setup, dict):
+        for deployment in setup.get("fixed_setup", {}).get("deployments", []):
+            enrich_component(deployment)
+    for profile in result.get("local_profiles", []):
+        for field in ("skills", "weapons", "characteristics", "notes"):
+            profile[f"{field}_tokens"] = [
+                _scenario_text_tokens(database, rules_database, text, scenario_id=scenario_id)
+                for text in profile[field]
+            ]
+        for field in ("activeTree", "reactiveTree"):
+            for node in profile[field]:
+                for key in ("text", "spanishReading"):
+                    if key in node:
+                        node[f"{key}_tokens"] = _scenario_text_tokens(
+                            database, rules_database, node[key], scenario_id=scenario_id,
+                        )
+    for key in ("objectives", "special_rules", "end_conditions", "source_issues",
+                "victory_conditions"):
         components = result.get(key)
         if isinstance(components, list):
             for component in components:
@@ -222,19 +239,20 @@ def _scenario_selection(params: dict[str, list[str]]) -> tuple[str | None, str |
 
 def _scenario_army_points(
     query_string: str,
-) -> tuple[int, str | None, str | None]:
+) -> tuple[int | None, str | None, str | None]:
     params = _validated_query_params(
         query_string, {"army_points", "collection", "revision", "cache_bust"}
     )
     army_points = _integer(params, "army_points", None, 1, 10000)
-    if army_points is None:
+    collection, revision = _scenario_selection(params)
+    if army_points is None and collection != "casual-scenarios":
         raise ValueError("Provide army_points exactly once")
-    return army_points, *_scenario_selection(params)
+    return army_points, collection, revision
 
 
 def _scenario_map_options(
     query_string: str,
-) -> tuple[int, Literal["in", "cm"], Literal["light", "dark"], str, str | None, str | None]:
+) -> tuple[int | None, Literal["in", "cm"], Literal["light", "dark"], str, str | None, str | None]:
     params = _validated_query_params(
         query_string,
         {
@@ -243,7 +261,8 @@ def _scenario_map_options(
         },
     )
     army_points = _integer(params, "army_points", None, 1, 10000)
-    if army_points is None:
+    collection, revision = _scenario_selection(params)
+    if army_points is None and collection != "casual-scenarios":
         raise ValueError("Provide army_points exactly once")
     distance_unit = params.get("distance_unit", ["in"])[0]
     if distance_unit == "in":
@@ -262,7 +281,7 @@ def _scenario_map_options(
     palette = params.get("palette", [DEFAULT_PALETTE])[0]
     if palette not in PALETTE_IDS:
         raise ValueError("unknown theme palette")
-    return army_points, unit, theme, palette, *_scenario_selection(params)
+    return army_points, unit, theme, palette, collection, revision
 
 
 def _scenario_summary(
@@ -569,6 +588,7 @@ class ApiHandler:
         weapon_profile_citations: ProfileCitations | None = None,
         publication_registry: PublicationRegistry | None = None,
         search_index: PublishedSearchIndex | None = None,
+        catalog_comparisons: dict[str, list[dict[str, Any]]] | None = None,
         catalog_projection: CatalogProjection | None = None,
         unit_histories: dict[str, Any] | None = None,
     ) -> None:
@@ -580,6 +600,7 @@ class ApiHandler:
         self.deployed_objects = deployed_objects
         self.variant_usage = variant_usage
         self.variant_usage_revision = variant_usage_revision
+        self.catalog_comparisons = catalog_comparisons or {}
         self.weapon_profile_citations = weapon_profile_citations
         self._deployed_by_id = (
             {obj["id"]: obj for obj in deployed_objects["objects"]}
@@ -1263,6 +1284,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     payload["variant_usage_published"] = self.variant_usage is not None
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/skills/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read skill")
                 status = HTTPStatus.SERVICE_UNAVAILABLE
@@ -1299,6 +1323,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     payload["variant_usage_published"] = self.variant_usage is not None
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/equipment/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read reference item")
                 status = HTTPStatus.SERVICE_UNAVAILABLE
@@ -1335,6 +1362,9 @@ class ApiHandler:
                     if self._presented_catalog_usage is not None:
                         self._presented_catalog_usage.present_usage(payload)
                     attach_weapon_profile_citations(payload, self.weapon_profile_citations)
+                    payload["comparisons"] = self.catalog_comparisons.get(
+                        f"/weapons/{quote(str(payload.get('slug') or identifier), safe='')}", [],
+                    )
             except (OSError, ValueError, sqlite3.Error):
                 LOGGER.exception("Could not read reference item")
                 status = HTTPStatus.SERVICE_UNAVAILABLE
@@ -1545,7 +1575,16 @@ class ApiHandler:
                         status=HTTPStatus.NOT_FOUND,
                         cache_control=cache_control,
                     )
-                if army_points not in summary["supported_army_points"]:
+                if not summary["supported_army_points"] and army_points is not None:
+                    return WebResponse.json(
+                        {"error": "Fixed scenario does not accept Army Points"},
+                        status=HTTPStatus.BAD_REQUEST,
+                        cache_control=cache_control,
+                    )
+                if (
+                    summary["supported_army_points"]
+                    and army_points not in summary["supported_army_points"]
+                ):
                     supported = ", ".join(
                         str(value) for value in summary["supported_army_points"]
                     )
@@ -1606,7 +1645,13 @@ class ApiHandler:
                 if summary is None:
                     status = HTTPStatus.NOT_FOUND
                     payload = {"error": "Scenario not found"}
-                elif army_points not in summary["supported_army_points"]:
+                elif not summary["supported_army_points"] and army_points is not None:
+                    status = HTTPStatus.BAD_REQUEST
+                    payload = {"error": "Fixed scenario does not accept Army Points"}
+                elif (
+                    summary["supported_army_points"]
+                    and army_points not in summary["supported_army_points"]
+                ):
                     status = HTTPStatus.BAD_REQUEST
                     supported = ", ".join(
                         str(value) for value in summary["supported_army_points"]

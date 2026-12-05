@@ -118,11 +118,12 @@ read-only application/API and validated database models:
 - **Directly from a checkout (local or self-hosted).** Run
   `infinity-db build --compact`, then `infinity-db serve` from the repository
   root. One offline build produces the complete `data/generated/army.db`,
-  `rules_n5.db`, `its_17.db` and `its_18.db` set. Serving selects explicit `--db-dir`, then
+  `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and `casual_scenarios.db`
+  set. Serving selects explicit `--db-dir`, then
   `INFINITY_DB_DB_DIR`, then the working-directory-relative default. Production
   WSGI requires that single environment setting. An invalid selected set fails
   closed. Stop the service before rebuilding its selected directory.
-- **Docker for public internet serving.** The image copies those same four
+- **Docker for public internet serving.** The image copies those same six
   tracked databases directly into `/app/data/`, configured with
   `INFINITY_DB_DB_DIR=/app/data`. No host promotion directory, raw archive,
   curation or JSON publication is a serving dependency. Source/release checks
@@ -160,8 +161,9 @@ InfinityDB deliberately separates four kinds of repository data:
 - `data/curated/` contains human-reviewed source-derived knowledge and rules-reference content.
 - `data/manifests/` contains publication/provenance state; the tracked symbol publication manifest
   is a release contract, while acquisition/build manifests are normally local generated evidence.
-- `data/generated/` contains the four tracked runtime databases: `army.db`,
-  `rules_n5.db`, `its_17.db` and `its_18.db`. Structured reference facts and symbol mappings are embedded.
+- `data/generated/` contains the six tracked runtime databases: `army.db`,
+  `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and `casual_scenarios.db`.
+  Structured reference facts and symbol mappings are embedded.
   SVG/CSS/JS remain ordinary static files. Development intermediates and raw
   exports belong under ignored `local/work/build/`.
 
@@ -385,9 +387,10 @@ copies/overlays, not mutate authoritative source publications or `rules_n5.db`.
 Its serialization follows the stateless-sharing direction below and its custom
 rule semantics follow `docs/data-model.md`.
 The implemented deterministic SVG projection covers all four N5.3 Core
-scenarios and the published ITS Season 17/18 missions. See the
+scenarios, ITS Seasons 16–18 and the fixed Survival Horror mission. See the
 [ITS database](its-season-database.md#release-diagram-acceptance) for reviewed
-season geometry and acceptance.
+season geometry and acceptance, and the [scenario data model](data-model-scenarios.md)
+for the casual publication's fixed battlefield and decision graphs.
 Point markers retain semantic marker identity;
 known marker types resolve through canonical marker metadata, including physical diameter where that
 affects the represented game object. N5.3 Domination requires a Console A Marker or same-diameter
@@ -504,13 +507,15 @@ The detailed snapshot/archive contract is owned by `data/README.md`.
 
 ## Generated database boundary
 
-InfinityDB serves four tracked runtime databases:
+InfinityDB serves six tracked runtime databases:
 
 - `data/generated/army.db` — canonical application data derived from Army snapshots and reviewed
   source relationships;
 - `data/generated/rules_n5.db` — curated N5 rules/reference semantics;
-- `data/generated/its_17.db` and `data/generated/its_18.db` — independently selected
-  ITS scenario publications and scoped policies.
+- `data/generated/its_16.db`, `data/generated/its_17.db` and
+  `data/generated/its_18.db` — independently selected ITS scenario
+  publications and scoped policies;
+- `data/generated/casual_scenarios.db` — independently owned casual missions.
 
 `army.raw.db` remains an optional **legacy paired-export** research format
 for programmatic parity and release-audit consumers only. The installed CLI
@@ -529,13 +534,13 @@ model, so generated databases remain replaceable release artifacts.
 
 Complete embedded-set application composition now has one explicit factory,
 `infinity_db.web.create_app_from_database_set`. It uses the shared database-set
-validator's complete mode before opening the selected four-file set.
+validator's complete mode before opening the selected six-file set.
 Current Army/Rules projections, matched recorded provenance and ITS season/core
 source identity are required; incomplete or internally mismatched sets fail before
 application creation. Exact working-tree build-input freshness is a separate
 [release/deployment check](data-model.md#shared-runtime-build-input-provenance).
 The CLI server and production WSGI use this path. The default
-tracked Army/Rules/ITS set is shared with Docker, with explicit `--db-dir`
+tracked Army/Rules/scenario set is shared with Docker, with explicit `--db-dir`
 or `INFINITY_DB_DB_DIR` selection.
 Low-level `create_app` retains explicit database injection for source-semantic
 fixtures, not an alternative operator-facing serving contract.

@@ -28,6 +28,15 @@ Use these links to jump directly to a workstream:
 
 ## Active development
 
+### Packaging
+
+- [ ] **Project infrastructure + Deployment:** Complete
+  [GitHub issue #38](https://github.com/frankysan/InfinityDB/issues/38) acceptance.
+  The PEP 639 migration, exact license-file checks, source distribution and
+  installed-wheel smoke passed locally. Verify the disposable application
+  container build and installed license metadata/bytes before closing the issue.
+  See [deferred validation](validation-queue.md#pending-deferred-execution).
+
 ### Search and Glossary coverage
 
 - [ ] **Data processing + Web backend + Web frontend:** Expand vocabulary
@@ -59,6 +68,114 @@ Use these links to jump directly to a workstream:
     Safari and Android Chrome/Firefox with the
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
+
+### Shared browser layout
+
+- [ ] **Web frontend:** Audit and consolidate CSS across domains using the
+  developer-only Component gallery and representative real-page captures.
+  Initial inventory: roughly 5,560 lines in `components.css` and 1,550 in
+  `page-overrides.css`. Consolidated shared reading widths, detail-stack
+  spacing, compact keyboard focus, fact/relation grouping and native checkbox
+  geometry.
+  - [ ] Review repeated responsive table-label styles and table geometry,
+    preserving actual table semantics and distinct breakpoint needs.
+    Shared mobile statistics rows and labels are consolidated; native Weapon
+    tables no longer require display-mode resets. Fireteam, Unit comparison and
+    Weapon family tables now share fixed-column layout, with semantic column
+    roles and intentional overflow. Catalog Unit usage shares one renderer.
+    Review remaining specialized table geometry during domain layout review.
+  - [ ] Review route-specific surface, heading, control, metadata and source
+    styles; migrate repeated roles into shared components and remove obsolete
+    overrides. Extend the gallery with real reusable renderers as they become
+    available.
+    Reading-width regions, section-level fact headings, paired comparison
+    sections, grouped source spacing and lazy catalog usage disclosures now
+    have shared components. Army and Scenario catalogs share peer card layout,
+    catalog width and list insets; paired comparison grids and form fields
+    share responsive controls. Disclosure toggles, supplementary surface
+    notes, secondary metadata and single-field filters now use shared styles.
+    Unit profile styles now belong to their components rather than the Unit
+    route; General, Army profile and loadout tables share narrow detail rows
+    and Army headings reuse the disclosure toggle. Continue individual domain
+    layout review with Army, Scenario and catalog/index pages.
+  - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
+    comparison pages) across mobile/desktop and theme palettes. Do not remove
+    a selector solely because its declaration matches an unrelated component.
+
+### Catalog comparisons
+
+- [ ] **Web frontend:** Establish a consistent detail-page presentation before
+  publishing catalog comparisons. Use Dodge as the first Skill card pilot.
+  - [ ] Review current desktop/mobile layouts for Dodge, Immunity, Martial
+    Arts, MULTI Rifle, Hacking Device Plus and MediKit; identify redundant
+    wrappers, inconsistent typography, spacing and section ordering.
+    Dodge and Immunity reviewed in the Skill pilot. Shared Skill/Weapon title,
+    description, section rhythm and card shell consolidated. Review other
+    reference, Unit, Army, Scenario and listing layouts for shared primitives
+    before adding more route-specific CSS. Consolidate common widths, section
+    wrappers, sources/relations presentation and title/metadata markup where
+    their roles agree; preserve genuinely different domain content.
+  - [x] Extract a reusable, visually identifiable Skill card containing only
+    the existing title row (name, labels and Skill types), Requirements,
+    Effects and Restrictions. Give the three fact headings distinct,
+    theme-aware amber, green and red treatments inspired by the official Wiki.
+    Preserve heading text and contrast in light/dark mode and faction palettes.
+    Place the Skill description above the card without a redundant Rules
+    reference heading. The maintainer accepted the basic Skill layout after
+    the Compare/Related rules ordering and final Sources placement refinements.
+  - [ ] Render clarifications/examples, reviewed interactions, FAQ, Related
+    rules, sources/source discrepancies and Unit usage outside the card.
+    Skill detail pages now separate these from the definition card, with
+    Sources after Unit usage.
+    Extend consistent hierarchy and ordering to Weapon and Equipment pages;
+    keep provenance, uncertainty, contextual links and developer-only boundaries.
+    Preserve the distinct Compare section for editorial comparisons.
+    Contextual Skill pages have an accepted exact-definition selector.
+  - [x] Reuse the same Skill card on Scenario pages and other applicable
+    references, preserving exact contextual definitions and existing links.
+    Typed Equipment definitions also use the shared card.
+  - [ ] Establish recognizable Weapon and Equipment card presentations using
+    the same surrounding detail-page conventions and appropriate profile tables.
+    The initial Weapon family-card pilot groups visible modes, aligns statistics
+    and range bands, and separates mode-specific supplementary rules and chart
+    sources. Description placement and rule-level Sources and Related rules
+    have been implemented; review the new layout and replace profile-derived
+    introductions with individually reviewed prose where useful. Refine special/
+    profileless Weapon layouts before extending the design to passive Equipment.
+  - [ ] Validate the representative pages at desktop/mobile widths, in light
+    and dark themes and representative faction palettes; inspect card
+    recognition, readability, alignment, overflow and navigation.
+
+- [ ] **Data processing + Web backend + Web frontend:** Audit related and
+  functionally similar catalog items and publish short comparative descriptions.
+  See the [catalog comparison audit](catalog-comparison-audit.md).
+  - [x] Generate the current canonical catalog inventory and comparison-review
+    coverage ledger; classify functional facets and cross-domain candidates.
+  - [x] Review the 24 new Scenarios and five newly distinct Scenario Skills
+    against relevant counterparts, refreshing affected prior endpoints and
+    discovering meaningful new comparisons for the expanded Skill families.
+    The pre-publication audit verified 1,728 item reviews, 1,008 pair
+    dispositions and 329 applicability decisions. Maintain them using the
+    [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
+  - [x] Review candidate groups against pinned sources and applicable FAQ;
+    record accepted, rejected, no-comparison and blocked dispositions, including
+    exact variant, weapon-profile and publication scope.
+  - [ ] After the detail-page redesign pilot, prioritize publication on Skills,
+    Weapons and Equipment, including comparisons between these domains.
+    Preserve exact family/profile and variant applicability; defer other
+    catalog domains until the initial presentation is accepted.
+  - [x] Select the validated comparison data model and implement shared
+    database/API projections and concise bidirectional detail-page presentation.
+    Initial publication accepts exact, current, uniquely mapped pairs; ambiguous
+    or unsupported mappings remain unpublished. The pilot publishes 153 pairs
+    on 181 pages, with the responsive Related rules / Compare grid on Skills.
+  - [ ] Investigate rebuild-induced comparison review freshness changes. The
+    publication rebuild reopened 177 item and 114 pair reviews; all 329
+    applicability decisions remain current. Verify the changed endpoint
+    evidence before refreshing fingerprints; stale comparisons are withheld.
+  - [ ] Validate source and endpoint integrity, review freshness, deterministic
+    reverse projection and desktop/mobile behavior; reconcile coverage and
+    retire bounded audit evidence when dispositioned.
 
 ### External source clarifications
 
@@ -265,7 +382,9 @@ diagram and focused browser acceptance. All 36 season-mission definitions
 (216 setups) have been reviewed; known source discrepancies remain disclosed.
 See [release browser acceptance](its-season-database.md#release-browser-acceptance).
 Final-candidate acceptance is governed by [the release checklist](releasing.md).
-Season 16 Part II remains later scope.
+ITS 16 Part II and Survival Horror are implemented and registered in the
+development build; outstanding acceptance and source-scope work is below.
+The pinned source inventory is in the [data lifecycle](../data/README.md).
 
 - [ ] Extend the versioned ITS reference library to remaining archived seasons
   and historical revision browsing as appropriate. ITS 17 V0.2 and ITS 18
@@ -285,12 +404,22 @@ Season 16 Part II remains later scope.
     bilingual discrepancies, optional Extras and reusable components as
     justified by further publication or historical replay. All six original
     PDFs are pinned; do not infer cross-revision or cross-season equivalence.
-  - [ ] Add ITS Season 16 Part II (N5-compatible revision), keeping original
-    N4-era Season 16 distinct. Curate cited scoring, objectives, setup,
-    geometry, token sizes, classified and tactical support options, scenario
-    rules and applicable season references. Reuse the existing component
-    and renderer contracts; consider season-wide rules and FAQ coverage
-    after the scenario baseline.
+  - [ ] Complete ITS 16 Part II V0.2 source and diagram acceptance.
+    All 23 missions, six Army Points choices, independent registration and
+    comparison inventory are implemented. Establish historical N5 compatibility
+    without implying N5.3 equivalence, keeping the original N4-era Season 16
+    distinct. Finish reviewing season-wide rules and event scope, including
+    Resilience Operations as a tournament format and Stealth Operations as
+    a mid-season event rule, not additional missions. Retain the bilingual
+    discrepancies and remaining diagram checks identified in the
+    [ITS 16 integration evidence](its-season-database.md#initial-its-16-part-ii-cross-season-comparison).
+  - [ ] Complete Survival Horror visual and source-aware acceptance against the
+    pinned bilingual PDFs. Its independent casual publication, fixed setup,
+    victory conditions, scenario-local profiles, decision graphs, scoped Skills
+    and comparison inventory are implemented. Preserve unresolved source
+    discrepancies and verify the final presentation, including labelled
+    decision branches, without treating player-selected placements as fixed
+    official coordinates. See the [scenario data model](data-model-scenarios.md#fixed-battlefield-reference-contract-implemented-validation).
 
 - [ ] **Data processing + Web frontend:** Extend the shared scenario geometry
   model and SVG renderer only when later seasonal content or the scenario

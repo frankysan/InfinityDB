@@ -19,7 +19,7 @@ let reinforcementArmies = null;
 
 function definitionSection(item) {
   const section = document.createElement("section");
-  section.className = "surface surface--subtle detail-section reference-detail-section";
+  section.className = "surface surface--subtle detail-section reading-width reference-detail-section";
   const heading = document.createElement("h2");
   heading.className = "surface-titlebar surface-titlebar--ruled";
   heading.textContent = summaryHeading || "Definition";
@@ -50,7 +50,7 @@ function usedBySection(items) {
   if (!Array.isArray(items) || !items.length) return null;
 
   const section = document.createElement("section");
-  section.className = "surface surface--subtle detail-section reference-detail-section";
+  section.className = "surface surface--subtle detail-section reading-width reference-detail-section";
   const heading = document.createElement("h2");
   heading.className = "surface-titlebar surface-titlebar--ruled";
   heading.textContent = "Used by";
@@ -101,7 +101,7 @@ function categoryPeersSection(items) {
   if (!Array.isArray(items) || !items.length) return null;
 
   const section = document.createElement("section");
-  section.className = "surface surface--subtle detail-section reference-detail-section";
+  section.className = "surface surface--subtle detail-section reading-width reference-detail-section";
   const heading = document.createElement("h2");
   heading.className = "surface-titlebar surface-titlebar--ruled";
   heading.textContent = "Same category";
@@ -123,7 +123,7 @@ function relatedCategorySection(items) {
   if (!Array.isArray(items) || !items.length) return null;
 
   const section = document.createElement("section");
-  section.className = "surface surface--subtle detail-section reference-detail-section";
+  section.className = "surface surface--subtle detail-section reading-width reference-detail-section";
   const heading = document.createElement("h2");
   heading.className = "surface-titlebar surface-titlebar--ruled";
   heading.textContent = "Related";
@@ -154,7 +154,7 @@ function reinforcementSectionsSection(armies) {
   if (!sections.length) return null;
 
   const section = document.createElement("section");
-  section.className = "surface surface--subtle detail-section reference-detail-section";
+  section.className = "surface surface--subtle detail-section reading-width reference-detail-section";
   section.id = "reinforcement-section-navigation";
   const heading = document.createElement("h2");
   heading.className = "surface-titlebar surface-titlebar--ruled";

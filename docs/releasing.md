@@ -289,7 +289,7 @@ v1.0.0 entry in `docs/CHANGELOG.md` is the style example for future entries.
   Retain canonical project-domain labels, but keep implementation mechanics
   out of the player-facing explanation.
 - Begin with a concise `Player summary` containing only player-visible or
-  player-useful outcomes (use `No player-facing changes.` for operator-only
+  player-useful outcomes (use `- No player-facing changes.` for operator-only
   releases). Follow with `Added`, `Changed` and `Fixed` as applicable, then
   `Upgrade notes` for operator requirements. Keep the summary brief without
   imposing that brevity on the detailed entries.

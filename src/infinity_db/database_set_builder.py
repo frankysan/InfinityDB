@@ -19,12 +19,14 @@ from .army_snapshot_source import verify_pinned_army_build_source
 from .build_provenance import (
     FAMILIES,
     MANIFEST_FORMAT,
+    MANIFEST_VERSION,
     build_input_fingerprints,
     build_record,
     build_set_id,
     canonical_bytes,
     file_sha256,
 )
+from .catalog_comparison_publication import publish_catalog_comparisons
 from .curated import load_curated_directory
 from .database.normalized_source import attest_normalized_source, verified_normalized_generation
 from .database_set import (
@@ -73,7 +75,7 @@ def collect_build_manifest(
     code_digests = {name: digest for name, digest in inputs.items()
                     if name.startswith("src/") and name.endswith(".py")}
     manifest = {
-        "format": MANIFEST_FORMAT, "formatVersion": 1, "families": list(FAMILIES),
+        "format": MANIFEST_FORMAT, "formatVersion": MANIFEST_VERSION, "families": list(FAMILIES),
         "builderRevision": hashlib.sha256(canonical_bytes(code_digests)).hexdigest(),
         "source": {
             "archiveName": source.name, "archiveSha256": file_sha256(source),
@@ -271,6 +273,10 @@ def build_database_set(
             {season: stage / filename for season, (filename, _) in SEASON_DATABASE_SOURCES.items()},
         )
         result = validate_database_set(stage, require_complete=True)
+        comparison_policy = root / "data/curated/catalog-comparisons/reviews.json"
+        if comparison_policy.is_file():
+            publish_catalog_comparisons(stage, result, comparison_policy)
+            result = validate_database_set(stage, require_complete=True)
         if result["buildProvenance"].get("buildSetId") != build_set_id(manifest):
             raise ValueError("Built runtime set does not match the selected build inputs")
         if (

@@ -19,11 +19,12 @@ class ScenarioDefinitionError(ValueError):
 
 @dataclass(frozen=True, slots=True)
 class ScenarioConfiguration:
-    """One geometry-bearing scenario configuration selected by Army Points."""
+    """One geometry-bearing configuration selected by Army Points or fixed setup."""
 
     id: str
     army_points: tuple[int, ...]
     geometry: ScenarioGeometry
+    fixed: bool = False
 
 
 @dataclass(frozen=True, slots=True)
@@ -70,9 +71,15 @@ def parse_scenario_definition_record(
     root = _object(record, "scenario record")
     if isinstance(root.get("facts"), dict) and root["facts"].get("definitionVersion") == 1 and (
         definitions is not None
-        and any(
-            "skillDefinition" in rule
-            for rule in root["facts"].get("mission", {}).get("rules", [])
+        and (
+            any("skillDefinition" in rule
+                for rule in root["facts"].get("mission", {}).get("rules", []))
+            or any(
+                isinstance(item, dict) and "ref" in item
+                for field in ("objectives", "endConditions")
+                if isinstance(root["facts"].get("mission", {}).get(field), list)
+                for item in root["facts"]["mission"][field]
+            )
         )
     ):
         try:
@@ -125,7 +132,11 @@ def parse_scenario_definition_record(
         _only_keys(
             requirements,
             {"classifiedObjectives", "tacticalObjectives", "hvts"},
-            {"sharedClassifiedObjectivesPerRound"},
+            {
+                "sharedClassifiedObjectivesPerRound",
+                "sharedClassifiedObjectives",
+                "sharedClassifiedObjectivesPool",
+            },
             context,
         )
         for key, count in requirements.items():
@@ -158,7 +169,14 @@ def parse_scenario_definition_record(
     for index, value in enumerate(raw_configurations):
         context = f"scenario record.facts.configurations[{index}]"
         raw = _object(value, context)
-        _only_keys(raw, {"id", "armyPoints", "geometry"}, set(), context)
+        _only_keys(raw, {"id", "geometry"}, {"armyPoints", "selection"}, context)
+        fixed = raw.get("selection") == "fixed"
+        if "selection" in raw and not fixed:
+            raise ScenarioDefinitionError(f"{context}.selection must be 'fixed'")
+        if fixed and ("armyPoints" in raw or len(raw_configurations) != 1):
+            raise ScenarioDefinitionError(
+                f"{context}: a fixed configuration must stand alone without Army Points"
+            )
 
         try:
             config_id = require_domain_slug(raw.get("id"), context=f"{context}.id")
@@ -168,8 +186,8 @@ def parse_scenario_definition_record(
             raise ScenarioDefinitionError(f"{context}.id duplicates {config_id!r}")
         seen_ids.add(config_id)
 
-        raw_points = raw.get("armyPoints")
-        if not isinstance(raw_points, list) or not raw_points:
+        raw_points = [] if fixed else raw.get("armyPoints")
+        if not isinstance(raw_points, list) or (not fixed and not raw_points):
             raise ScenarioDefinitionError(f"{context}.armyPoints must be a non-empty array")
         army_points = tuple(
             _positive_int(point, f"{context}.armyPoints[{point_index}]")
@@ -198,6 +216,7 @@ def parse_scenario_definition_record(
                 id=config_id,
                 army_points=army_points,
                 geometry=geometry,
+                fixed=fixed,
             )
         )
 
@@ -205,6 +224,17 @@ def parse_scenario_definition_record(
     if "mission" in facts:
         try:
             mission = parse_scenario_mission(facts["mission"], tuple(configurations))
+            if mission.local_profiles:
+                pins = {
+                    (citation.get("sourceId"), citation.get("page"))
+                    for citation in root.get("citations", [])
+                    if isinstance(citation, dict)
+                }
+                for profile in mission.local_profiles:
+                    if not set(profile.citations).issubset(pins):
+                        raise ScenarioDefinitionError(
+                            f"Scenario profile {profile.id!r} cites outside its mission source"
+                        )
         except ValueError as exc:
             raise ScenarioDefinitionError(str(exc)) from exc
 
@@ -241,9 +271,15 @@ def scenario_definition_from_curated_document(
     return parse_scenario_definition_record(matches[0], definitions=root)
 
 
-def select_scenario_geometry(definition: ScenarioDefinition, army_points: int) -> ScenarioGeometry:
-    """Select the maintained geometry applicable to one Army Points value."""
+def select_scenario_geometry(
+    definition: ScenarioDefinition, army_points: int | None = None,
+) -> ScenarioGeometry:
+    """Select the fixed geometry or the geometry for an exact Army Points value."""
 
+    if len(definition.configurations) == 1 and definition.configurations[0].fixed:
+        if army_points is not None:
+            raise ScenarioDefinitionError("Fixed scenario does not accept Army Points")
+        return definition.configurations[0].geometry
     _positive_int(army_points, "army_points")
     for configuration in definition.configurations:
         if army_points in configuration.army_points:

@@ -16,6 +16,29 @@ ROOT = Path(__file__).resolve().parents[2]
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--case", action="append",
+        choices=(
+            "dodge", "dodge-comparisons", "immunity", "fireteams", "domination", "zeros",
+            "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
+            "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
+            "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
+            "component-gallery", "component-gallery-tables", "component-gallery-fixed-tables",
+            "component-gallery-definition", "weapon-sections",
+            "component-gallery-cards", "component-gallery-controls", "army-catalog",
+            "scenario-catalog", "scenario-config", "unit-comparison-controls",
+            "fireteam-reference-table", "fireteam-member-table", "unit-comparison",
+            "fireteam-member-table-developer",
+            "component-gallery-supplementary", "release-disclosure", "profile-notation",
+            "scenario-map-note", "fireteam-filter", "scenario-filter",
+            "component-gallery-profiles", "unit-general-profile", "unit-army-heading",
+        ),
+    )
+    parser.add_argument(
+        "--palette", action="append", choices=[item["value"] for item in palette_options()],
+    )
+    parser.add_argument("--tag-previews", action="store_true")
+    parser.add_argument("--width", action="append", type=int, choices=(320, 390, 600, 601, 1440))
     args = parser.parse_args()
     output = args.output.resolve()
     if not output.is_relative_to(ROOT / "local/validation"):
@@ -24,27 +47,92 @@ def main() -> int:
     app = create_app_from_database_set(ROOT / "data/generated")
     sync_playwright = importlib.import_module("playwright.sync_api").sync_playwright
 
-    palettes = [item["value"] for item in palette_options()]
+    palettes = args.palette or [item["value"] for item in palette_options()]
     cases = [
+        ("/skills/dodge", "#rule-skill-dodge", "dodge"),
+        ("/skills/dodge", ".rule-comparison-grid", "dodge-comparisons"),
         ("/skills/immunity", '[data-provenance="reviewed-explanation"]', "immunity"),
         ("/fireteams", '[data-provenance="source-discrepancy"]', "fireteams"),
         ("/scenarios/domination?army_points=350", '[data-provenance="source-uncertainty"]',
          "domination"),
         ("/units/401?army_id=503", ".army-profile[open]", "zeros"),
     ]
+    if args.case:
+        cases += [
+            (f"/skills/{slug}", ".scenario-skill-variants", name)
+            for slug, name in (
+                ("casevac", "casevac"), ("civevac", "civevac"),
+                ("scenario-activate-antenna", "activate-antenna"),
+            )
+        ]
+        cases += [
+            ("/scenarios/domination?army_points=350", ".scenario-rules .skill-card",
+             "domination-skill"),
+            ("/equipment/medikit", "#rule-equipment-medikit .skill-card", "medikit"),
+        ]
+        cases += [
+            (f"/weapons/{slug}", ".weapon-card", slug)
+            for slug in ("multi-rifle", "monofilament-mine", "plasma-sniper-rifle",
+                         "k1-combi-rifle", "viral-tactical-bow", "plasma-carbine", "feuerbach",
+                         "ap-exp-cc-weapon")
+        ]
+        cases.append(("/component-gallery", "#gallery-tags", "component-gallery"))
+        cases.append((
+            "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",
+        ))
+        cases += [
+            ("/component-gallery", "#gallery-profile-layout", "component-gallery-profiles"),
+            ("/units/401?army_id=503", ".general-profile", "unit-general-profile"),
+            ("/units/401?army_id=503", ".unit-army-profile[open] > summary", "unit-army-heading"),
+            ("/component-gallery", "#gallery-supplementary", "component-gallery-supplementary"),
+            ("/changes", ".changes-details", "release-disclosure"),
+            ("/units/401?army_id=503", "#profile-notation-help", "profile-notation"),
+            ("/scenarios/domination?army_points=350", ".scenario-map-placement-note",
+             "scenario-map-note"),
+            ("/fireteams", ".fireteam-filters", "fireteam-filter"),
+            ("/scenarios", ".scenario-collection-controls", "scenario-filter"),
+            ("/component-gallery", "#gallery-catalog-cards", "component-gallery-cards"),
+            ("/component-gallery", "#gallery-paired-fields", "component-gallery-controls"),
+            ("/armies", ".army-overview-card", "army-catalog"),
+            ("/scenarios", ".scenario-card", "scenario-catalog"),
+            ("/scenarios/domination?army_points=350", "#scenario-config", "scenario-config"),
+            ("/unit-compare?left=198&right=300", "#comparison-selectors",
+             "unit-comparison-controls"),
+            ("/component-gallery", "#gallery-definition .rule-comparison-grid",
+             "component-gallery-definition"),
+            ("/weapons/plasma-carbine", ".weapon-sources", "weapon-sections"),
+            ("/component-gallery", "#gallery-fixed-comparison", "component-gallery-fixed-tables"),
+            ("/fireteams", ".fireteam-reference-table", "fireteam-reference-table"),
+            ("/fireteams?army=military-orders", ".fireteam-member-table thead",
+             "fireteam-member-table"),
+            ("/fireteams?army=military-orders", ".fireteam-member-table thead",
+             "fireteam-member-table-developer"),
+            ("/unit-compare?left=198&right=300", ".comparison-table thead", "unit-comparison"),
+        ]
+        cases = [case for case in cases if case[2] in args.case]
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
         try:
-            for width in (1440, 390):
+            for width in (args.width or (1440, 390)):
                 page = browser.new_page(viewport={"width": width, "height": 900})
                 route_browser_page(page, app, ORIGIN)
                 errors: list[str] = []
                 page.on("pageerror", lambda error, errors=errors: errors.append(str(error)))
                 page.add_init_script(
-                    "sessionStorage.setItem('infinitydb-accuracy-notice-collapsed','true');"
+                    "localStorage.setItem('infinitydb-accuracy-notice-collapsed-until',"
+                    "String(Date.now() + 3600000));"
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
+                    developer = name.startswith("component-gallery") or name.endswith("-developer")
+                    page.locator("#developer-mode-toggle").evaluate(
+                        """(node, enabled) => {
+                          if (node.checked !== enabled) {
+                            node.checked = enabled;
+                            node.dispatchEvent(new Event('change'));
+                          }
+                        }""", developer,
+                    )
                     target = page.locator(selector).first
                     target.wait_for(state="visible", timeout=30000)
                     for palette in palettes:
@@ -76,7 +164,7 @@ def main() -> int:
                                     }""",
                                     arg=[palette, mode],
                                 )
-                            if name != "immunity" and palette not in {
+                            if not args.palette and name != "immunity" and palette not in {
                                 "infinitydb", "panoceania", "yu-jing", "combined-army",
                                 "tohaa", "jsa",
                             }:
@@ -86,13 +174,41 @@ def main() -> int:
                                 path=output / f"{name}-{width}-{palette}-{mode}.jpg",
                                 type="jpeg", quality=65, animations="disabled",
                             )
-                            if name != "immunity" or palette in {"infinitydb", "tohaa", "jsa"}:
+                            if (
+                                args.palette or name != "immunity"
+                                or palette in {"infinitydb", "tohaa", "jsa"}
+                            ):
                                 target.scroll_into_view_if_needed()
                                 page.screenshot(
                                     path=output / f"{name}-{width}-{palette}-{mode}-detail.jpg",
                                     type="jpeg", quality=65, animations="disabled",
                                 )
-                    print(f"{name}: {width}px, 24 palette/mode combinations PASS", flush=True)
+                            if args.tag_previews:
+                                for kind, badge_selector in (
+                                    ("skill-type", ".skill-category-badge"),
+                                    ("label", ".rule-tag--label"),
+                                    ("trait", ".rule-tag--trait"),
+                                    ("weapon-property", ".rule-tag--weapon-property"),
+                                    ("ammunition", 'td[data-label="Ammunition"] a'),
+                                ):
+                                    badges = target.locator(badge_selector)
+                                    if not badges.count():
+                                        continue
+                                    badge = badges.first
+                                    badge.hover()
+                                    tooltip = page.locator(
+                                        "#" + badge.get_attribute("aria-describedby")
+                                    )
+                                    assert tooltip.is_visible(), (name, width, kind)
+                                    page.screenshot(
+                                        path=output / f"{name}-{width}-{palette}-{mode}-{kind}.jpg",
+                                        type="jpeg", quality=80, animations="disabled",
+                                    )
+                                    page.mouse.move(0, 0)
+                    print(
+                        f"{name}: {width}px, {len(palettes) * 2} palette/mode combinations PASS",
+                        flush=True,
+                    )
                 assert not errors, errors
                 page.close()
         finally:

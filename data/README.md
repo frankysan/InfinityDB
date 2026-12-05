@@ -340,6 +340,30 @@ the retired source roots.
   `tools/research/acquire_its_pdf.py`; current ITS 18 PDFs remain under
   `its/`. Do not infer a document revision from the historical ITS 17
   download URL suffix `v1.0.2` (it contains the document labelled V0.2).
+  The following additional unpublished research inputs were measured
+  locally on 2026-12-04 (SHA-256, byte count and file page count):
+  - `its/its-rules-season-16-part-2-v0.2-en.pdf`:
+    `2f0139a2df8deb6cced950fd67148016389ed6c6fb1f7751c69c7252d72df7fb`,
+    30,209,851 bytes, 77 pages. The document labels itself V0.2 on
+    page 2; standard missions begin on p. 18, Direct Action on p. 61,
+    Resilience Operations on p. 71 and Stealth Operations on p. 75.
+  - `its/its-rules-season-16-part-2-v0.2-es.pdf`:
+    `25708e6fd8abb9960d997a8f7213bc03314b04ab00fa27ae1dec62b93832e7e0`,
+    30,194,465 bytes, 76 pages. Page 2 confirms V0.2; standard missions
+    begin on p. 18, Direct Action on p. 60, Resilience Operations on p. 70
+    and Stealth Operations on p. 74. The Spanish changelog identifies B-Pong
+    specifically for the map-layout correction; English refers more generally
+    to some scenario maps. Both original files are now locally hash-pinned.
+  - `scenarios/infinity-survival-horror-halloween-en.pdf`:
+    `61219740cbdb1906161395e688b6f791976fd3dbc3362123ac53867193e56561`,
+    17,229,581 bytes, 12 pages.
+  - `scenarios/infinity-survival-horror-halloween-es.pdf`:
+    `c20216fab148f391e833c265374e5182ca2e2eb32e00b42024ae8537e0f984d5`,
+    17,248,907 bytes, 12 pages.
+    Both Halloween PDFs are associated with the publisher's
+    [Survival Horror announcement](https://infinityuniverse.com/en/news/survival-horror)
+    of 2026-10-29 in the local source index. These are source identities,
+    not completed bilingual audits or runtime publication declarations.
 - The independent Wiki acquisition checkout keeps incomplete crawl work
   under its own `local/work/wiki/`.
 - `local/archive/symbols/` retains historical in-tree symbol work, reports,
@@ -395,9 +419,10 @@ the retired source roots.
 - `curated/snapshot-notes/` — source-controlled, human-authored descriptions,
   comparison targets, and notable-change notes bound to immutable snapshots by
   SHA-256. Acquisition tools never modify this subtree.
-- `generated/` — four tracked runtime databases: `army.db`
+- `generated/` — six tracked runtime databases: `army.db`
   (Army v35/compatibility 44), `rules_n5.db` (Rules v24/compatibility 26),
-  `its_17.db` (16 missions, V0.2) and `its_18.db` (20 missions, 2026.09.11).
+  `its_16.db` (23 missions, V0.2), `its_17.db` (16 missions, V0.2),
+  `its_18.db` (20 missions, 2026.09.11) and `casual_scenarios.db` (Survival Horror).
   Exact variants, reviewed Weapon citations, deployed objects, Restrictions,
   symbol mappings, General profiles and Unit history remain embedded in Army/Rules. The ITS databases
   publish season-specific missions and applicable tournament/Extra policies.
@@ -474,7 +499,7 @@ final Rules publications bind the resulting Army bytes. The standalone CLI
 exports application-only SQLite; legacy paired inspection remains a research
 interface with explicit inputs.
 The builder validates all
-four runtime databases, cross-domain references and source/build provenance,
+six runtime databases, cross-domain references and source/build provenance,
 checks that its inputs remain unchanged, then replaces the selected set and
 discards intermediates.
 Generation/validation failure before replacement preserves destination bytes.
@@ -486,7 +511,7 @@ Normal serving opens only that completed directory. Precedence is explicit
 to the working directory. WSGI requires the environment setting. The retired
 individual-database variables are rejected. There is no automatic checkout
 bundle selection or older-file fallback. Docker copies the same tracked
-four-file set into its image. The cache revision hashes sorted active filenames and
+six-file set into its image. The cache revision hashes sorted active filenames and
 their exact file hashes.
 
 `infinity-army build --output-dir PATH` retains the source JSON pipeline;
@@ -497,7 +522,9 @@ Their work outputs are not complete serving sets.
 Research tools receive an explicit raw archive path; normal serving never opens it.
 
 Source/release verification compares the recorded build-input hashes against
-maintained files and validates SVG bytes before image creation. Runtime startup
+maintained inputs using the recorded manifest version (including the
+[semantic package-configuration digest](../docs/data-model.md#shared-runtime-build-input-provenance))
+and validates SVG bytes before image creation. Runtime startup
 validates embedded provenance, schemas and contents without re-reading build
 JSON, raw sources or working-tree policy. Installed build resources may still
 exist for independent development commands; they are not serving dependencies.
@@ -505,7 +532,8 @@ exist for independent development commands; they are not serving dependencies.
 **Selected runtime health:** `infinity-db database-health --db-dir PATH`
 validates exactly the selected directory through the shared
 `infinity_db.database_set` validator. Startup and directory health require
-`army.db`, `rules_n5.db`, `its_17.db` and `its_18.db`,
+`army.db`, `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and
+`casual_scenarios.db`,
 Army v34/v35 / Rules v24 / ITS v2, with matched provenance
 and compatible source and core revisions.
 Low-level fixture APIs retain explicit older-model injection for semantic tests;
@@ -548,10 +576,10 @@ all apply this complete-set contract. The low-level validator can inspect
 transitional fixtures when explicitly requested by development code.
 
 `infinity_db.web.create_app_from_database_set(PATH)` validates and opens exactly
-the selected four-database set, without selecting environment paths or discovering
+the selected six-database set, without selecting environment paths or discovering
 another directory. The semantic-baseline tool's `--db-dir` exercises this factory.
 
-The current four-file runtime layout embeds Army Equipment presentation
+The current six-file runtime layout embeds Army Equipment presentation
 encodings, reviewed Skill source classifications, Unit filter semantics,
 Army overview text, legacy identities, symbol mappings/hashes, General profiles,
 Unit history, and the Rules projections described above. See the
@@ -607,7 +635,7 @@ Raw inputs, generated acquisition/build provenance, and intermediate outputs sta
 source control so machine-local snapshot state does not obscure code changes.
 For the private Linux worker, [Syncthing-staged development assets](../docs/syncthing-assets.md)
 defines the separate source staging and explicit, verified checkout activation procedure.
-The tracked `army.db`, `rules_n5.db`, `its_17.db` and `its_18.db` are release artifacts:
+The six tracked runtime databases are release artifacts:
 a tagged checkout includes exactly what production serves. Their embedded
 projections bind reviewed source relationships and common build provenance;
 runtime JSON sidecars are not release inputs. Rebuild the complete set when inputs in the
@@ -622,7 +650,7 @@ validates the entire normalized source and its relational staging database,
 publishes only a temporary application database, and uses the deterministic
 `export_pair_sha256` generation fingerprint to bind source-only rows and
 shared metadata to its subsequent Army overlays and Rules publication.
-It creates no `army.raw.db`. Only the four selected runtime databases are
+It creates no `army.raw.db`. Only the six selected runtime databases are
 installed into the target directory, after complete-set validation.
 
 The standalone `infinity-db export` command publishes **application-only**

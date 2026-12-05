@@ -22,7 +22,23 @@ const document = {
 };
 const { render, groupProperties, renderAmmo } = vm.runInNewContext(
   `${code.slice(start, end)}\n({ render: weaponTraitLinks, groupProperties: groupWeaponProperties, renderAmmo: appendWeaponAmmunition })`,
-  { document, encodeURIComponent, text: (value) => value == null ? "—" : String(value), withoutWeaponFootnotes },
+  {
+    document, encodeURIComponent, text: (value) => value == null ? "—" : String(value),
+    withoutWeaponFootnotes,
+    appendMaintainedText(cell, tokens) {
+      for (const token of tokens) {
+        cell.append({
+          tag: "a", textContent: token.label,
+          href: `/${token.public_reference.catalog}/${token.public_reference.id}`,
+          tokens: token.preview_tokens,
+        });
+      }
+    },
+    ruleTag(label, kind, { href }) {
+      return { tag: href ? "a" : "span", textContent: label, href,
+        className: `rule-tag rule-tag--${kind}` };
+    },
+  },
 );
 const output = render([
   { label: "Comms. Attack", name: "Comms Attack", slug: null,
@@ -45,6 +61,9 @@ assert.deepEqual(links.map((item) => [item.textContent, item.href]), [
   ["CC Attack (+3)", "/labels/cc-attack"],
   ["Stunned", "/states/stunned"],
   ["Immobilized-B", "/states/immobilized-b"],
+]);
+assert.deepEqual(links.map((item) => item.className), [
+  ...Array(3).fill("rule-tag rule-tag--label"), "", "",
 ]);
 const aliases = output.children.filter((item) => item?.className === "developer-only weapon-trait-source-alias");
 assert.equal(aliases.length, 2);
@@ -72,6 +91,10 @@ assert.equal(grouped.States.length, 3);
 assert.equal(grouped.Properties.length, 1);
 assert.deepEqual(grouped.States.map((item) => item.label).join("|"),
   "State: Sepsitorized|State: Stunned / Immbolized-B|State: Unknown / Stunned");
+const traitOutput = render(grouped.Traits);
+assert(traitOutput.children.some((item) => item.tag === "a"
+  && item.href === "/traits/disposable-x"
+  && item.className === "rule-tag rule-tag--trait"));
 const stateOutput = render(grouped.States, false);
 assert(!stateOutput.children.includes("State: "));
 assert(stateOutput.children.some((item) => item.tag === "a"
@@ -82,6 +105,12 @@ assert(stateOutput.children.includes("Unknown / Stunned"));
 const ammoCell = fragment();
 renderAmmo(ammoCell, {
   ammunition: "AP+DA",
+  ammunition_effects: [
+    { name: "Armor Piercing", summary: "AP effect",
+      public_reference: { catalog: "ammunition", id: "ap" } },
+    { name: "Double Action", summary: "DA effect",
+      public_reference: { catalog: "ammunition", id: "da" } },
+  ],
   ammunition_parts: [
     { text: "AP", public_reference: { catalog: "ammunition", id: "ap" } },
     { text: "+" },
@@ -92,6 +121,9 @@ assert.deepEqual(ammoCell.children.map((item) =>
   typeof item === "string" ? item : [item.textContent, item.href]), [
   ["AP", "/ammunition/ap"], "+", ["DA", "/ammunition/da"],
 ]);
+assert.equal(ammoCell.children[0].tokens[0].text, "**Ammunition:** Armor Piercing — ");
+assert.equal(ammoCell.children[0].tokens[1].text, "AP effect");
+assert.equal(ammoCell.children[2].tokens[1].text, "DA effect");
 const unknownAmmo = fragment();
 renderAmmo(unknownAmmo, { ammunition: "AP/DA" }, null);
 assert.equal(unknownAmmo.textContent, "AP/DA");

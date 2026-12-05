@@ -18,6 +18,7 @@ from typing import Any
 
 from .domain_slugs import require_domain_slug, validate_typed_domain_id
 from .its_season_database import (
+    CASUAL_SCENARIO_DOMAIN,
     _read_validated_its_scenario,
     inspect_its_database,
     select_its_policies,
@@ -44,7 +45,7 @@ class PublicationReference:
         if self.domain == "rules-n5":
             if self.revision is not None:
                 raise ValueError("Core N5 references do not take season revisions")
-        elif self.domain.startswith("its-"):
+        elif self.domain.startswith("its-") or self.domain == CASUAL_SCENARIO_DOMAIN:
             if kind != "scenario":
                 raise ValueError("ITS references must identify a Scenario")
             if (
@@ -77,8 +78,8 @@ class PublicationRegistry:
         for registered, path in season_databases.items():
             season_id, separator, pinned_revision = registered.partition("@")
             require_domain_slug(season_id, context="registered ITS season")
-            if not season_id.startswith("its-"):
-                raise ValueError(f"Not an ITS publication domain: {season_id}")
+            if not season_id.startswith("its-") and season_id != CASUAL_SCENARIO_DOMAIN:
+                raise ValueError(f"Not an independent scenario publication domain: {season_id}")
             resolved = Path(path).resolve()
             report = inspect_its_database(resolved, core_revision=self.core_revision)
             identity = report["inputIdentity"]

@@ -347,3 +347,58 @@ def test_missing_or_wrong_database_fails_without_creating_outputs(tmp_path: Path
     with pytest.raises(ValueError, match="core rules revision"):
         build_its_database(SOURCE, tmp_path / "bad.db", core_revision=" ")
     assert not (tmp_path / "bad.db").exists()
+
+
+CASUAL_SOURCE = ROOT / "data/curated/scenarios/survival-horror-2026.json"
+
+
+def test_casual_publication_build_and_exact_selection(tmp_path: Path) -> None:
+    first, second = tmp_path / "casual.db", tmp_path / "repeated.db"
+    report = build_its_database(CASUAL_SOURCE, first)
+    assert report == build_its_database(CASUAL_SOURCE, second)
+    assert first.read_bytes() == second.read_bytes()
+    assert report == inspect_its_database(
+        first, source=CASUAL_SOURCE, core_revision="5.3", require_current_builder=True,
+    )
+    assert report["inputIdentity"]["seasonId"] == "casual-scenarios"
+    assert report["inputIdentity"]["seasonRevision"] == "2026.10.29"
+    assert report["policies"] == report["skills"] == report["states"] == []
+    scenario, = report["scenarios"]
+    assert scenario["id"] == "scenario:survival-horror"
+    assert scenario["configurationCount"] == 1
+    selected = select_its_scenario(
+        first, season_id="casual-scenarios", revision="2026.10.29",
+        scenario_id="scenario:survival-horror",
+    )
+    assert selected is not None
+    facts = selected["record"]["facts"]
+    config, = facts["configurations"]
+    assert config["selection"] == "fixed"
+    assert "armyPoints" not in config
+    assert len(facts["mission"]["localProfiles"]) == 3
+    assert select_its_scenario(
+        first, season_id="its-18", revision="2026.10.29",
+        scenario_id="scenario:survival-horror",
+    ) is None
+    assert select_its_scenario(
+        first, season_id="casual-scenarios", revision="2026.10.30",
+        scenario_id="scenario:survival-horror",
+    ) is None
+    with closing(sqlite3.connect(first)) as db:
+        assert db.execute("SELECT domain FROM collections").fetchone() == ("casual-scenarios",)
+        assert db.execute("SELECT army_points_json FROM scenario_configurations").fetchone() == (
+            "[]",
+        )
+        with db:
+            db.execute("UPDATE collections SET domain='its'")
+    with pytest.raises(ValueError, match="ownership"):
+        inspect_its_database(first)
+
+
+def test_casual_publication_rejects_tournament_policies(tmp_path: Path) -> None:
+    document = load_curated_document(CASUAL_SOURCE)
+    document["seasonPolicies"] = [{"id": "not-allowed"}]
+    source = tmp_path / "invalid.json"
+    source.write_text(json.dumps(document), encoding="utf-8")
+    with pytest.raises(ValueError, match="Casual scenarios cannot publish ITS tournament policies"):
+        build_its_database(source, tmp_path / "invalid.db")

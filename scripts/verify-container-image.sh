@@ -47,6 +47,23 @@ if __version__ != expected or __display_version__ != expected or baked != expect
     ;;
 esac
 
+# Verify the installed package carries the complete legal notices.
+docker run --rm --entrypoint python "$image" -c '
+from importlib.metadata import distribution
+from pathlib import Path
+
+package = distribution("infinity-db")
+expected = {"LICENSE", "THIRD_PARTY_NOTICES.md"}
+if package.metadata.get("License-Expression") != "MIT":
+    raise SystemExit("Incorrect installed license expression")
+if set(package.metadata.get_all("License-File", [])) != expected:
+    raise SystemExit("Incorrect installed license-file metadata")
+for name in expected:
+    matches = [p for p in package.files or [] if str(p).endswith(".dist-info/licenses/" + name)]
+    if len(matches) != 1 or matches[0].locate().read_bytes() != (Path("/app") / name).read_bytes():
+        raise SystemExit(f"Installed license file missing or changed: {name}")
+'
+
 # Validate the immutable runtime-data contract without starting the service.
 docker run --rm --entrypoint python "$image" -c '
 import os

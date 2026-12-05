@@ -34,7 +34,7 @@
       <section class="surface content-frame" aria-labelledby="snapshot-endpoints-heading">
         <div class="section-heading"><h2 id="snapshot-endpoints-heading">Selected endpoints</h2></div>
         <div class="surface-body">
-          <div id="snapshot-endpoints" class="snapshot-pair"></div>
+          <div id="snapshot-endpoints" class="paired-grid snapshot-pair"></div>
           <p id="snapshot-summary"></p>
           <details><summary>Scope and limitations</summary><ul id="snapshot-limitations"></ul></details>
         </div>
@@ -42,11 +42,11 @@
       <section class="surface content-frame" aria-labelledby="snapshot-results-heading">
         <div class="section-heading"><h2 id="snapshot-results-heading">Observed differences</h2></div>
         <div class="surface-body">
-          <div class="snapshot-filters">
-            <label>Source <select id="snapshot-member"></select></label>
-            <label>Change <select id="snapshot-kind"></select></label>
-            <label>Classification <select id="snapshot-classification"></select></label>
-            <label>Search source coordinates <input id="snapshot-search" type="search" placeholder="e.g. points, skills, 101"></label>
+          <div class="paired-grid snapshot-filters">
+            <label class="field">Source <select id="snapshot-member"></select></label>
+            <label class="field">Change <select id="snapshot-kind"></select></label>
+            <label class="field">Classification <select id="snapshot-classification"></select></label>
+            <label class="field">Search source coordinates <input id="snapshot-search" type="search" placeholder="e.g. points, skills, 101"></label>
           </div>
           <p id="snapshot-count" role="status" aria-live="polite"></p>
           <div id="snapshot-results"></div>

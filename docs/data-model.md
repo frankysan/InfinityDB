@@ -67,14 +67,15 @@ registered ITS source compiles into its own database; see
 
 ## Current runtime schemas
 
-The tracked runtime uses four matched files:
+The tracked runtime uses six matched files:
 
 - `army.db`: Army schema **35**, compatibility **44**, with Unit history.
   The supported history-free development option produces schema 34,
   compatibility 43 (`--no-unit-history`).
 - `rules_n5.db`: Rules schema **24**, compatibility **26**.
-- `its_17.db` and `its_18.db`: ITS schema **2**, independently selected
-  current season publications.
+- `its_16.db`, `its_17.db` and `its_18.db`: ITS schema **2**, independently
+  selected current season publications.
+- `casual_scenarios.db`: independent casual scenario publication using schema **2**.
 
 `src/infinity_db/database_set.py` owns complete-set selection.
 Normal checkout/Docker serving requires every registered file, current
@@ -143,8 +144,11 @@ and registered shared-library identities, validated against the matched
 build manifest.
 
 `buildSetId` is SHA-256 of the domain prefix `InfinityDB database-set build v1`
+for manifest version 1 or `InfinityDB database-set build v2` for manifest version 2,
 followed by a null byte and the canonical UTF-8 JSON input manifest (sorted
 object keys, no whitespace, preserved Unicode, no non-finite numbers).
+New builds use manifest version 2; the outer metadata record remains version 1.
+Existing version-1 manifests retain their original identity and validation rules.
 The manifest declares its format/version, selected families, `builderRevision`,
 Army archive and API-metadata basenames/exact SHA-256 values, and repository-relative
 input file digests. `builderRevision` hashes the sorted source-code path/digest
@@ -162,13 +166,30 @@ rendering tools but do not publish stored data; geometry validation and shared
 catalog/model code remain pinned. Generated palette CSS remains covered by
 the static asset revision, and runtime map ETags include rendered SVG bytes.
 Adding a publication dependency on either excluded module requires revisiting
-the exclusion. Existing recorded sets remain internally valid, but require one
-rebuild to pass the exact checkout-input freshness gate under the new envelope;
-the manifest format and set-integrity checks are unchanged.
+the exclusion. Existing recorded sets remain internally valid, but require a
+rebuild after a build-envelope or builder-code change to satisfy checkout freshness.
+Set-integrity checks are unchanged.
+
+For manifest version 2, the `pyproject.toml` input digest is SHA-256 of
+`InfinityDB pyproject build inputs v1`, a null byte and the canonical JSON
+representation of parsed TOML, excluding only the reviewed descriptive fields
+`project.description`, `readme`, `license`, `license-files`, `authors`,
+`maintainers`, `keywords`, `classifiers`, `urls` and legacy
+`tool.setuptools.license-files`. Empty enclosing tables left by this exclusion
+are omitted. Comments, formatting and ordering of table keys do not affect the
+digest. All other settings remain pinned, including the package name/version,
+Python requirements, dependencies, build backend and its requirements, packaged
+resource mappings and unrecognized fields. Invalid TOML or values that cannot be
+canonically encoded fail closed. Version-1 manifests continue to hash the
+normalized whole file; they are not retroactively reinterpreted. The transition
+requires one rebuild using the recorded Army source, after which descriptive
+metadata-only edits do not invalidate database freshness. Package metadata and
+license-file correctness remain independently covered by the packaging checks.
 History-enabled builds also pin the accepted historical archive/database hashes
 and the history projection's
-research Python sources. All maintained text input digests normalize CRLF
-to LF; upstream Army ZIP and supplementary metadata pins remain byte-exact.
+research Python sources. Maintained text input digests normalize CRLF to LF;
+`pyproject.toml` uses the versioned projection described above. Upstream Army ZIP
+and supplementary metadata pins remain byte-exact.
 This is a conservative content envelope, not a claim that every file is
 used by every projector. Paths are repository-relative; absolute paths,
 Git state, wall-clock dates, scratch names and final output hashes are excluded.

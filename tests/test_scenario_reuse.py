@@ -633,3 +633,542 @@ def test_shared_component_versions_and_reference_cycles_are_checked() -> None:
     }
     with pytest.raises(ValueError, match="Unknown"):
         ScenarioComponents(document)
+
+
+ITS16 = ROOT / "data/curated/its/n5-its-season-16.json"
+CROSS_SEASON = ROOT / "data/curated/its/shared/its-cross-season-components-v1.json"
+ITS17 = ROOT / "data/curated/its/n5-its-season-17.json"
+ITS17_LIBRARY = ROOT / "data/curated/its/shared/its17-scenarios-v1.json"
+
+
+def test_its16_annihilation_pilot_reuses_reviewed_components(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    built = build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    assert built["inputIdentity"]["seasonId"] == "its-16"
+    assert built["inputIdentity"]["requiredCoreRulesRevision"] == "5.1"
+    assert [item["id"] for item in built["scenarios"]] == [
+        "scenario:frontline", "scenario:supremacy", "scenario:annihilation",
+        "scenario:battleground", "scenario:superiority",
+        "scenario:acquisition", "scenario:uplink-center",
+        "scenario:cutthroat", "scenario:decapitation", "scenario:b-pong", "scenario:evacuation",
+        "scenario:last-launch", "scenario:panic-room",
+        "scenario:biotechvore", "scenario:frostbyte",
+        "scenario:firefight", "scenario:the-armory",
+        "scenario:supplies", "scenario:capture-and-protect",
+        "scenario:highly-classified", "scenario:countermeasures",
+        "scenario:mindwipe", "scenario:unmasking",
+    ]
+    selected = select_its_scenario(
+        output, season_id="its-16", revision="0.2", scenario_id="scenario:annihilation",
+    )
+    assert selected is not None
+    facts = selected["record"]["facts"]
+    old = load_curated_document(ITS17, shared_scenario_library=ITS17_LIBRARY)
+    later = load_curated_document(ITS18)
+    for doc in (old, later):
+        comparison = next(r for r in doc["records"] if r["id"] == "scenario:annihilation")
+        for field in ("objectives", "endConditions", "gameSizes", "rules"):
+            assert facts["mission"][field] == comparison["facts"]["mission"][field]
+    assert facts["eventContext"] == {
+        "reinforcements": {"en": "not-declared", "es": "not-declared"},
+        "tacticalSupportOptions": 0,
+    }
+    assert len(facts["componentSources"]) == 4
+    for component in facts["componentSources"]:
+        assert {c["sourceId"] for c in component["citations"]} == {
+            "its-season-16-v0.2-en-pdf", "its-season-16-v0.2-es-pdf",
+        }
+    issues = facts["mission"]["sourceIssues"]
+    assert {issue["objectiveId"] for issue in issues} == {"destroy-forces", "preserve-forces"}
+    assert all(issue["armyPoints"] == [350] and "275" in issue["description"] for issue in issues)
+    assert [size["armyPoints"] for size in facts["mission"]["gameSizes"]] == [
+        150, 200, 250, 300, 350, 400,
+    ]
+
+
+def test_its16_sector_missions_retain_distinct_awards_and_shared_citations(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    missions = {}
+    for slug in ("frontline", "battleground"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        missions[slug] = selected["record"]["facts"]
+    front, battle = missions["frontline"], missions["battleground"]
+    for facts, central, far, classified, hvts in (
+        (front, 2, 3, 4, 1), (battle, 3, 4, 0, 0),
+    ):
+        objectives = {obj["id"]: obj for obj in facts["mission"]["objectives"]}
+        assert objectives["near-sector-a"]["maximumPoints"] == 1
+        assert objectives["near-sector-b"]["maximumPoints"] == 1
+        assert objectives["central-sector"]["maximumPoints"] == central
+        assert objectives["far-sector-a"]["maximumPoints"] == far
+        assert objectives["far-sector-b"]["maximumPoints"] == far
+        assert facts["playRequirements"]["classifiedObjectives"] == classified
+        assert facts["playRequirements"]["hvts"] == hvts
+        assert facts["mission"]["endConditions"][0]["condition"]["rounds"] == 3
+    assert {rule["id"] for rule in front["mission"]["rules"]} >= {
+        "intelcom", "quantum-anomaly-zones",
+    }
+    assert {rule["id"] for rule in battle["mission"]["rules"]} >= {
+        "key-ops", "threaten-key-ops",
+    }
+    for facts, pages in ((front, {37, 45}), (battle, {63, 62})):
+        pins = next(
+            c["citations"] for c in facts["componentSources"]
+            if c["id"] == "objective:battleground-near-sector-a"
+        )
+        assert {c["page"] for c in pins} == pages
+    old = load_curated_document(ITS17, shared_scenario_library=ITS17_LIBRARY)
+    baseline = next(r for r in old["records"] if r["id"] == "scenario:battleground")
+    assert battle["mission"]["objectives"] == baseline["facts"]["mission"]["objectives"]
+
+
+def test_its16_quadrant_missions_preserve_distinct_scoring(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("superiority", "supremacy"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    superiority, supremacy = records["superiority"], records["supremacy"]
+    for facts, classified, hvts in ((superiority, 0, 0), (supremacy, 1, 1)):
+        mission = facts["mission"]
+        objectives = {obj["id"]: obj for obj in mission["objectives"]}
+        assert objectives["hack-consoles"]["maximumPoints"] == 3
+        assert objectives["dominate-more-quadrants"]["maximumPointsPerRound"] == 2
+        assert facts["playRequirements"]["classifiedObjectives"] == classified
+        assert facts["playRequirements"]["hvts"] == hvts
+        assert [end["id"] for end in mission["endConditions"]] == ["round-limit", "retreat"]
+        assert "hacker-bonus" in {rule["id"] for rule in mission["rules"]}
+        assert "operational-learning" not in {rule["id"] for rule in mission["rules"]}
+    assert supremacy["mission"]["objectives"][0]["awards"][1]["condition"]["minimum"] == 1
+    assert supremacy["mission"]["objectives"][0]["awards"][1]["condition"]["comparison"] == "equal"
+    assert supremacy["mission"]["objectives"][0]["aggregation"] == "exclusive"
+    assert len(superiority["mission"]["objectives"][0]["awards"]) == 1
+    assert {obj["id"] for obj in supremacy["mission"]["objectives"]} == {
+        "dominate-more-quadrants", "hack-consoles", "classified-objective", "intelcom-provisions",
+    }
+    assert {rule["id"] for rule in supremacy["mission"]["rules"]} >= {
+        "qaz-creatures", "intelcom-provisions",
+    }
+    for facts, pages in ((superiority, {67, 66}), (supremacy, {53})):
+        citations = next(
+            c["citations"] for c in facts["componentSources"]
+            if c["id"] == "objective:superiority-hack-consoles"
+        )
+        assert {c["page"] for c in citations} == pages
+
+
+def test_its16_antenna_missions_preserve_distinct_requirements(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    report = build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    assert [rule["id"] for rule in report["seasonRules"]] == ["rule:tactical-support"]
+    records = {}
+    for slug in ("acquisition", "uplink-center"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    acquisition, uplink = records["acquisition"], records["uplink-center"]
+    assert acquisition["mission"]["objectives"][:3] == uplink["mission"]["objectives"][:3]
+    assert [obj["maximumPoints"] for obj in uplink["mission"]["objectives"]] == [4, 2, 3, 1]
+    assert acquisition["mission"]["objectives"][-1]["id"] == "classified-objective"
+    assert uplink["mission"]["objectives"][-1]["id"] == "active-lieutenant"
+    for facts, tactical, classified, hvts, pages in (
+        (acquisition, 1, 1, 1, {18}), (uplink, 0, 0, 0, {68, 69}),
+    ):
+        assert facts["eventContext"]["tacticalSupportOptions"] == tactical
+        assert facts["playRequirements"]["classifiedObjectives"] == classified
+        assert facts["playRequirements"]["hvts"] == hvts
+        geometry = facts["configurations"][0]["geometry"]
+        markers = {element["id"]: element for element in geometry["elements"]}
+        assert markers["antenna-left"]["x"] == 4
+        assert markers["antenna-right"]["x"] == 20
+        assert markers["tech-coffin"]["x"] == 12
+        assert [end["id"] for end in facts["mission"]["endConditions"]] == [
+            "round-limit", "retreat",
+        ]
+        pins = next(
+            c["citations"] for c in facts["componentSources"]
+            if c["id"] == "objective:uplink-center-activate-communication-antennas"
+        )
+        assert {c["page"] for c in pins} == pages
+        rules = {rule["id"] for rule in facts["mission"]["rules"]}
+        assert "engineer-hacker-bonus" in rules
+        assert "operational-learning" not in rules
+        assert ("qaz-creatures" in rules) == bool(tactical)
+
+
+def test_its16_lieutenant_missions_preserve_distinct_elimination_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("cutthroat", "decapitation"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    cut, dec = records["cutthroat"], records["decapitation"]
+    for facts, hvts in ((cut, 0), (dec, 2)):
+        mission = facts["mission"]
+        assert [obj["maximumPoints"] for obj in mission["objectives"][:3]] == [3, 2, 3]
+        assert facts["playRequirements"]["hvts"] == hvts
+        assert facts["playRequirements"]["classifiedObjectives"] == 0
+        assert facts["eventContext"]["reinforcements"] == {"en": "suitable", "es": "suitable"}
+        assert mission["endConditions"][0]["condition"]["rounds"] == 3
+        assert len(mission["endConditions"]) == 1
+        assert {"no-quarter", "reinforced-tactical-link"} <= {
+            rule["id"] for rule in mission["rules"]
+        }
+    assert [obj["id"] for obj in cut["mission"]["objectives"][-2:]] == [
+        "kill-enemy-key-ops", "kill-more-with-key-ops",
+    ]
+    assert dec["mission"]["objectives"][-1]["maximumPoints"] == 4
+    assert dec["mission"]["objectives"][-1]["id"] == "kill-designated-targets"
+    assert dec["mission"]["sourceIssues"][0]["id"] == (
+        "its16-decapitation-lieutenant-elimination-timing"
+    )
+    assert {"hazmat-ops", "quantum-anomaly-zones", "mission-ending-source-note"} <= {
+        rule["id"] for rule in dec["mission"]["rules"]
+    }
+    assert {c["id"] for c in dec["componentSources"]} == {
+        "objective:cutthroat-kill-more-army-points",
+    }
+    assert len(cut["componentSources"]) == 6
+
+
+def test_its16_beacon_and_evacuation_retain_original_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("b-pong", "evacuation"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    beacon, evac = records["b-pong"], records["evacuation"]
+    for facts, hvts in ((beacon, 1), (evac, 2)):
+        assert facts["eventContext"]["tacticalSupportOptions"] == 2
+        assert facts["playRequirements"]["hvts"] == hvts
+        assert facts["playRequirements"]["classifiedObjectives"] == 2
+        assert facts["mission"]["objectives"][-1]["maximumPoints"] == 2
+        assert facts["mission"]["objectives"][-1]["awards"][0]["objectivePoints"] == 1
+    assert [obj["maximumPoints"] for obj in beacon["mission"]["objectives"]] == [2, 3, 3, 2]
+    assert [obj["maximumPoints"] for obj in evac["mission"]["objectives"]] == [4, 4, 2]
+    assert evac["mission"]["objectives"][1]["awards"][0]["objectivePoints"] == 2
+    assert len(beacon["mission"]["endConditions"]) == 1
+    assert len(evac["mission"]["endConditions"]) == 2
+    relocate = next(r for r in beacon["mission"]["rules"] if r["id"] == "relocate-tracking-beacon")
+    assert "declaring the Skill" in relocate["skillFacts"]["effects"][0]
+    assert len(beacon["mission"]["sourceIssues"]) == 5
+    assert evac["mission"]["sourceIssues"] == []
+    rules = {r["id"]: r for r in evac["mission"]["rules"]}
+    assert "forward-observer-bonus" in rules and "operational-learning" not in rules
+    assert "Basic Short Skill" in rules["civevac-season-16"]["paragraphs"][0]
+    assert rules["activate-extraction-console"]["skillFacts"]["restrictions"] == [
+        "This Skill cannot be declared during the first Game Round.",
+    ]
+    for facts, pages in ((beacon, {20, 22}), (evac, {30, 40})):
+        citations = next(
+            c["citations"] for c in facts["componentSources"]
+            if c["id"] == "objective:b-pong-classified-objectives"
+        )
+        assert {c["page"] for c in citations} == pages
+
+
+def test_its16_room_missions_preserve_distinct_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("last-launch", "panic-room"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    launch, panic = records["last-launch"], records["panic-room"]
+    assert [obj["maximumPoints"] for obj in launch["mission"]["objectives"]] == [2, 2, 2, 1, 3]
+    assert [obj["maximumPoints"] for obj in panic["mission"]["objectives"]] == [3, 3, 3, 1]
+    assert [obj["timing"] for obj in panic["mission"]["objectives"][:2]] == [
+        "end-of-round", "end-of-round",
+    ]
+    assert len(launch["componentSources"]) == 6
+    assert len(launch["mission"]["sourceIssues"]) == 3
+    assert launch["eventContext"]["tacticalSupportOptions"] == 2
+    assert panic["eventContext"]["tacticalSupportOptions"] == 0
+    assert panic["playRequirements"]["hvts"] == 0
+    assert panic["playRequirements"]["classifiedObjectives"] == 1
+    rules = {rule["id"]: rule for rule in panic["mission"]["rules"]}
+    assert {"biotechvore-plague", "biotechvore-antennas", "essential-personnel",
+            "confused-deployment", "evo-hacker-bonus", "joint-command"} <= rules.keys()
+    for facts, room_id, depths in (
+        (launch, "launching-tower", [8, 12, 12]),
+        (panic, "panic-room", [4, 8, 8]),
+    ):
+        for config, depth in zip(facts["configurations"], depths, strict=True):
+            elements = {el["id"]: el for el in config["geometry"]["elements"]}
+            room = elements[room_id]
+            assert room["x2"] - room["x1"] == room["y2"] - room["y1"] == 8
+            assert elements["deployment-a"]["y2"] == depth
+            if facts is panic:
+                antennas = [el for el in elements.values() if el.get("markerType") == "antenna"]
+                assert len(antennas) == 4
+                assert {el["y"] for el in antennas} == {
+                    depth, config["geometry"]["table"]["height"] - depth,
+                }
+        assert len(facts["mission"]["endConditions"]) == 1
+
+
+def test_its16_environmental_missions_preserve_distinct_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("biotechvore", "frostbyte"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    bio, frost = records["biotechvore"], records["frostbyte"]
+    assert [obj["maximumPoints"] for obj in bio["mission"]["objectives"]] == [2, 2, 3, 3]
+    assert [obj["maximumPoints"] for obj in frost["mission"]["objectives"]] == [2, 3, 3, 2]
+    survival = bio["mission"]["objectives"][2]["awards"]
+    bands = [
+        (a["objectivePoints"], a["condition"]["minimum"], a["condition"]["maximum"])
+        for a in survival if a["armyPoints"] == [350]
+    ]
+    assert bands == [(1, 85, 175), (2, 176, 274), (3, 276, None)]
+    assert len(bio["mission"]["sourceIssues"]) == 1
+    assert len(frost["mission"]["sourceIssues"]) == 3
+    assert bio["eventContext"]["tacticalSupportOptions"] == 0
+    assert frost["eventContext"]["tacticalSupportOptions"] == 1
+    assert bio["playRequirements"]["classifiedObjectives"] == 3
+    assert frost["playRequirements"]["classifiedObjectives"] == 2
+    assert bio["playRequirements"]["hvts"] == frost["playRequirements"]["hvts"] == 1
+    assert len(bio["componentSources"]) == 1
+    assert len(frost["componentSources"]) == 2
+    rules = {rule["id"]: rule for rule in frost["mission"]["rules"]}
+    assert {"killer-cold", "heating-units", "automated-defense-system",
+            "damage-and-destroy", "connect-console", "hazmat-ops",
+            "hazmat-ops-special-order"} <= rules.keys()
+    assert rules["connect-console"]["skillTypeIds"] == ["short-skill"]
+    for config, depth in zip(bio["configurations"], [8, 16, 16], strict=True):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        assert elements["plague-a"]["y2"] == depth
+        assert elements["deployment-a"]["y2"] == depth / 2
+    for config, depth in zip(frost["configurations"], [8, 16, 16], strict=True):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        exclusion = elements["exclusion-zone"]
+        assert exclusion["y2"] - exclusion["y1"] == depth
+        assert sum(el.get("markerType") == "heating-unit" for el in elements.values()) == 4
+        assert sum(el.get("markerType") == "console" for el in elements.values()) == 3
+    for facts in records.values():
+        assert len(facts["mission"]["endConditions"]) == 1
+
+
+def test_its16_panoply_missions_preserve_distinct_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("firefight", "the-armory"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    fire, armory = records["firefight"], records["the-armory"]
+    assert [obj["maximumPoints"] for obj in fire["mission"]["objectives"]] == [2, 2, 2, 1, 3]
+    assert [obj["maximumPoints"] for obj in armory["mission"]["objectives"]] == [6, 1, 2, 1]
+    assert armory["mission"]["objectives"][0]["maximumPointsPerRound"] == 2
+    assert armory["mission"]["objectives"][0]["timing"] == "end-of-round"
+    assert fire["eventContext"]["reinforcements"] == {"en": "suitable", "es": "suitable"}
+    assert len(fire["mission"]["endConditions"]) == 1
+    assert len(armory["mission"]["endConditions"]) == 2
+    assert len(fire["mission"]["sourceIssues"]) == 1
+    assert len(armory["mission"]["sourceIssues"]) == 3
+    assert len(fire["componentSources"]) == len(armory["componentSources"]) == 2
+    fire_rules = {rule["id"]: rule for rule in fire["mission"]["rules"]}
+    armory_rules = {rule["id"]: rule for rule in armory["mission"]["rules"]}
+    assert fire_rules["use-panoply"]["skillFacts"] == armory_rules["use-panoply"]["skillFacts"]
+    assert fire_rules["panoply-chart"] == armory_rules["panoply-chart"]
+    assert {"designated-landing-area", "quantum-anomaly-zones", "no-quarter"} <= fire_rules.keys()
+    assert {"open-armory-gates", "intelcom", "evo-hacker-bonus"} <= armory_rules.keys()
+    for facts, marker_count, depths in ((fire, 3, [12, 16, 16]), (armory, 2, [8, 12, 12])):
+        for config, depth in zip(facts["configurations"], depths, strict=True):
+            elements = {el["id"]: el for el in config["geometry"]["elements"]}
+            assert elements["deployment-a"]["y2"] == depth
+            panoplies = [el for el in elements.values() if el.get("markerType") == "panoply"]
+            assert len(panoplies) == marker_count
+            if facts is armory:
+                room = elements["armory"]
+                assert room["x2"] - room["x1"] == room["y2"] - room["y1"] == 8
+
+
+def test_its16_recoverable_objective_missions_preserve_distinct_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("supplies", "capture-and-protect"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    supplies, capture = records["supplies"], records["capture-and-protect"]
+    assert [obj["maximumPoints"] for obj in supplies["mission"]["objectives"]] == [6, 1, 1, 2]
+    assert [obj["maximumPoints"] for obj in capture["mission"]["objectives"]] == [6, 2, 1, 1, 1]
+    assert capture["mission"]["objectives"][0]["maximumPointsPerRound"] == 2
+    assert capture["mission"]["objectives"][0]["timing"] == "end-of-round"
+    assert supplies["eventContext"]["reinforcements"] == {"en": "suitable", "es": "suitable"}
+    assert supplies["eventContext"]["tacticalSupportOptions"] == 1
+    assert capture["eventContext"]["tacticalSupportOptions"] == 0
+    assert supplies["playRequirements"]["hvts"] == 1
+    assert capture["playRequirements"]["hvts"] == 0
+    assert len(supplies["componentSources"]) == 3
+    assert len(capture["componentSources"]) == 2
+    assert len(supplies["mission"]["sourceIssues"]) == 3
+    assert len(capture["mission"]["sourceIssues"]) == 2
+    supply_rules = {rule["id"]: rule for rule in supplies["mission"]["rules"]}
+    capture_rules = {rule["id"]: rule for rule in capture["mission"]["rules"]}
+    assert {"extract-supply-boxes", "pickup-supply-boxes", "doctor-paramedic-bonus",
+            "qaz-creatures", "intelcom-counterespionage"} <= supply_rules.keys()
+    assert {"pickup-beacon", "captured-enemy-beacon", "hazmat-ops",
+            "hvt-not-used", "intelcom-provisions"} <= capture_rules.keys()
+    assert "hazmat-ops-special-order" not in capture_rules
+    for facts in records.values():
+        assert len(facts["mission"]["endConditions"]) == 2
+    for config, offset in zip(supplies["configurations"], [6, 8, 12], strict=True):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        assert elements["tech-coffin-left"]["x"] == offset
+        assert elements["tech-coffin-right"]["x"] == config["geometry"]["table"]["width"] - offset
+        assert sum(el.get("markerType") == "tech-coffin" for el in elements.values()) == 3
+    for config in capture["configurations"]:
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        assert elements["beacon-a"]["y"] == elements["deployment-a"]["y2"]
+        assert elements["beacon-b"]["y"] == elements["deployment-b"]["y1"]
+        assert sum(el.get("markerType") == "beacon" for el in elements.values()) == 2
+
+
+def test_its16_classified_missions_preserve_distinct_setup_and_scoring(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("highly-classified", "countermeasures"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    highly, counter = records["highly-classified"], records["countermeasures"]
+    assert highly["playRequirements"] == {
+        "classifiedObjectives": 1, "tacticalObjectives": 0, "hvts": 1,
+        "sharedClassifiedObjectives": 4,
+    }
+    assert counter["playRequirements"] == {
+        "classifiedObjectives": 0, "tacticalObjectives": 0, "hvts": 3,
+        "sharedClassifiedObjectivesPool": 3,
+    }
+    assert [obj["maximumPoints"] for obj in highly["mission"]["objectives"]] == [3, 4, 3]
+    assert [obj["maximumPoints"] for obj in counter["mission"]["objectives"]] == [2, 8]
+    for facts, awards in ((highly, [3, 2]), (counter, [2, 1])):
+        assert [a["objectivePoints"] for a in facts["mission"]["objectives"][0]["awards"]] == awards
+        assert facts["eventContext"]["reinforcements"] == {"en": "suitable", "es": "suitable"}
+        assert facts["eventContext"]["tacticalSupportOptions"] == 0
+        assert len(facts["mission"]["endConditions"]) == 2
+        assert len(facts["componentSources"]) == 2
+    highly_rules = {rule["id"] for rule in highly["mission"]["rules"]}
+    counter_rules = {rule["id"] for rule in counter["mission"]["rules"]}
+    assert {"main-classified-objectives", "secondary-classified-objective",
+            "secure-hvt", "high-difficulty-mode", "hazmat-ops", "joint-command"} <= highly_rules
+    assert {"classified-objectives", "multiple-hvts", "secure-hvt-not-used",
+            "qaz-creatures", "evo-hacker-bonus"} <= counter_rules
+    assert len(counter["mission"]["sourceIssues"]) == 2
+    for config, depth in zip(counter["configurations"], [8, 16, 16], strict=True):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        zone = elements["exclusion-zone"]
+        assert zone["y2"] - zone["y1"] == depth
+    for config in highly["configurations"]:
+        assert not any(el["id"] == "exclusion-zone" for el in config["geometry"]["elements"])
+
+
+def test_its16_target_identification_missions_preserve_distinct_rules(tmp_path: Path) -> None:
+    output = tmp_path / "its16.db"
+    build_its_database(ITS16, output, core_revision="5.1", shared_library=CROSS_SEASON)
+    records = {}
+    for slug in ("mindwipe", "unmasking"):
+        selected = select_its_scenario(
+            output, season_id="its-16", revision="0.2", scenario_id=f"scenario:{slug}",
+        )
+        assert selected is not None
+        records[slug] = selected["record"]["facts"]
+    mind, unmask = records["mindwipe"], records["unmasking"]
+    assert [obj["maximumPoints"] for obj in mind["mission"]["objectives"]] == [3, 2, 2, 1, 1, 1]
+    assert [obj["maximumPoints"] for obj in unmask["mission"]["objectives"]] == [3, 2, 1, 2, 2]
+    assert mind["playRequirements"] == {
+        "classifiedObjectives": 1, "tacticalObjectives": 0, "hvts": 1,
+    }
+    assert unmask["playRequirements"] == {
+        "classifiedObjectives": 0, "tacticalObjectives": 0, "hvts": 3,
+    }
+    assert mind["eventContext"]["tacticalSupportOptions"] == 1
+    assert unmask["eventContext"]["tacticalSupportOptions"] == 0
+    for facts in records.values():
+        assert facts["eventContext"]["reinforcements"] == {"en": "suitable", "es": "suitable"}
+        assert len(facts["mission"]["endConditions"]) == 2
+        assert len(facts["componentSources"]) == 2
+    mind_rules = {rule["id"]: rule for rule in mind["mission"]["rules"]}
+    unmask_rules = {rule["id"]: rule for rule in unmask["mission"]["rules"]}
+    assert {"destroy-servers", "data-pack", "data-erasure",
+            "uberhacker-special-order", "hacker-bonus"} <= mind_rules.keys()
+    assert {"subterfuge", "designated-target", "classified-deck-not-used"} <= unmask_rules.keys()
+    assert (mind_rules["activate-console"]["skillFacts"]
+            != unmask_rules["activate-console"]["skillFacts"])
+    assert mind_rules["data-erasure"]["sourceLabels"] == ["Attack"]
+    assert len(mind["mission"]["sourceIssues"]) == 2
+    for config, offsets in zip(
+        mind["configurations"], [[4, 12, 20], [6, 16, 26], [12, 24, 36]], strict=True,
+    ):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        assert [elements[f"server-a-{letter}"]["x"] for letter in "abc"] == offsets[::-1]
+        assert [elements[f"server-b-{letter}"]["x"] for letter in "abc"] == offsets
+        assert sum(el.get("markerType") == "tech-coffin" for el in elements.values()) == 6
+        assert sum(el.get("markerType") == "console" for el in elements.values()) == 2
+    for config, offset in zip(unmask["configurations"], [8, 12, 12], strict=True):
+        elements = {el["id"]: el for el in config["geometry"]["elements"]}
+        assert elements["console-center"]["x"] - elements["console-left"]["x"] == offset
+        assert elements["console-right"]["x"] - elements["console-center"]["x"] == offset
+
+
+@pytest.mark.parametrize("defect", ["version", "source", "scope", "unused", "missing", "page"])
+def test_standalone_component_binding_fails_closed(tmp_path: Path, defect: str) -> None:
+    source = json.loads(ITS16.read_text(encoding="utf-8"))
+    binding = source["sharedComponentBindings"][0]
+    annihilation = next(r for r in source["records"] if r["id"] == "scenario:annihilation")
+    pins = binding["scenarioCitations"]["scenario:annihilation"]
+    if defect == "version":
+        binding["version"] = "unknown"
+    elif defect == "source":
+        pins[0]["sourceId"] = "its-season-17-v0.2-en-pdf"
+    elif defect == "scope":
+        binding["scenarioCitations"] = {"scenario:other": pins}
+    elif defect == "unused":
+        library = json.loads(CROSS_SEASON.read_text(encoding="utf-8"))
+        annihilation["facts"]["mission"]["objectives"][0] = (
+            library["standaloneComponents"][0]["payload"]
+        )
+    elif defect == "missing":
+        source["sharedComponentBindings"].pop(0)
+    elif defect == "page":
+        pins[0]["page"] = 9999
+    path = _write(tmp_path / "invalid.json", source)
+    with pytest.raises(ValueError):
+        load_curated_document(path, shared_scenario_library=CROSS_SEASON)

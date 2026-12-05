@@ -987,12 +987,14 @@ def test_vulkan_and_t2_shotgun_traits_remain_distinct_from_ammunition(
     vulkan = _weapon_detail(weaponry_app, "vulkan-shotgun")["profiles"][0]
     t2 = _weapon_detail(weaponry_app, "t2-boarding-shotgun")["profiles"][0]
     assert vulkan["traits"] == ["Continous Damage"]
-    assert vulkan["trait_references"] == [{
+    (reference,) = vulkan["trait_references"]
+    assert {key: value for key, value in reference.items() if key != "preview_tokens"} == {
         "label": "Continous Damage",
         "name": "Continuous Damage",
         "slug": "continuous-damage",
         "source_alias": True,
-    }]
+    }
+    assert reference["preview_tokens"]
     assert vulkan["ammunition_effects"][0]["record_id"] == "ammunition:ap"
     assert t2["trait_references"][0]["slug"] == "anti-materiel"
     assert t2["ammunition_effects"][0]["record_id"] == "ammunition:t2"

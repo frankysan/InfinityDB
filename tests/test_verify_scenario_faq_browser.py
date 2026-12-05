@@ -13,7 +13,8 @@ from xml.etree import ElementTree
 import pytest
 
 from infinity_db.curated import load_curated_directory
-from infinity_db.web import create_app_from_database_set
+from infinity_db.its_season_database import build_its_database
+from infinity_db.web import create_app, create_app_from_database_set
 from tools.browser.verify_unit_skill_presentation_browser import (
     DOM_SNAPSHOT,
     _settings_script,
@@ -119,14 +120,18 @@ def test_known_source_disclosures_normal_browser(
         page.wait_for_url(f"{ORIGIN}/{domain}/{slug}", timeout=30000)
         card = page.locator(f"#rule-{kind}-{slug}")
         card.wait_for(state="visible", timeout=30000)
-        note = card.locator(".rules-source-note").filter(has_text=issue)
+        sources = (
+            page.locator(f'[data-rule-source-for="rule-{kind}-{slug}"]')
+            if kind == "skill" else card
+        )
+        note = sources.locator(".rules-source-note").filter(has_text=issue)
         assert note.count() == 1
         assert note.is_visible()
         content = note.inner_text()
         assert "Source context:" in content
         assert all(limit in content for limit in limits), content
         assert "[[" not in content
-        assert card.locator(".rules-source-citations").inner_text().strip()
+        assert sources.locator(".rules-source-citations").inner_text().strip()
         assert any(url.endswith(f"/api/{domain}/{slug}") and status == 200
                    for url, status in responses), responses
         assert not any(status >= 400 for _, status in responses), responses
@@ -135,6 +140,720 @@ def test_known_source_disclosures_normal_browser(
         ), (kind, slug, width, theme)
         assert not errors, errors
         assert not failures, failures
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("theme", ("light", "dark"))
+def test_dodge_skill_card_definition_and_reference_are_separate(
+    release_scenario_app: Callable[..., Any], chrome: Any,
+    width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    page.add_init_script(
+        f"sessionStorage.setItem('infinity-db-theme', '{theme}');"
+    )
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        response = page.goto(f"{ORIGIN}/skills/dodge#rule-skill-dodge")
+        assert response is not None and response.status == 200
+        reference = page.locator("#rule-skill-dodge")
+        card = reference.locator(":scope > .skill-card")
+        card.wait_for(state="visible", timeout=30000)
+        assert reference.count() == 1
+        assert reference.locator(":scope > .skill-reference-description + .skill-card").count() == 1
+        assert "evading applicable Attacks" in reference.locator(
+            ".skill-reference-description"
+        ).inner_text()
+        assert card.locator(":scope > header").get_by_role("heading", name="Dodge").count() == 1
+        assert "movement" in card.locator(".detail-badges").inner_text().casefold()
+        label = card.locator('a.rule-tag--label[href="/labels/movement"]')
+        assert label.count() == 1
+        assert label.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
+        label.hover()
+        preview = page.locator("#" + label.get_attribute("aria-describedby"))
+        assert preview.is_visible()
+        assert preview.locator("strong").first.inner_text() == "Label:"
+        assert "no separate definition" not in preview.inner_text()
+        types = card.locator(".skill-category-badge")
+        for badge in types.all():
+            badge.focus()
+            tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            assert tooltip.locator("strong").first.inner_text() == "Skill type:"
+            assert len(tooltip.inner_text()) > len("Skill type:") + 10
+            assert badge.evaluate("node => getComputedStyle(node).boxShadow") != label.evaluate(
+                "node => getComputedStyle(node).boxShadow"
+            )
+        types.last.evaluate("node => node.blur()")
+        page.mouse.move(0, 0)
+        assert card.evaluate("(node) => getComputedStyle(node).borderTopWidth") == "2px"
+        assert card.evaluate("(node) => getComputedStyle(node).boxShadow !== 'none'")
+        facts = card.locator(":scope > [data-rule-fact]")
+        assert facts.evaluate_all("(nodes) => nodes.map(node => node.dataset.ruleFact)") == [
+            "requirements", "effects", "restrictions",
+        ]
+        headings = facts.locator(".detail-fact-heading")
+        assert headings.all_inner_texts() == ["Requirements", "Effects", "Restrictions"]
+        assert len(set(headings.evaluate_all(
+            "(nodes) => nodes.map(node => getComputedStyle(node).backgroundColor)"
+        ))) == 3
+        assert card.locator(":scope > *").count() == 4
+        assert card.locator('a[href="/skills/reset"]').count() >= 1
+        assert card.locator(
+            ".detail-copy, .rules-relations, .rules-source-note, .rules-source-citations"
+        ).count() == 0
+        assert reference.locator(':scope > [data-rule-fact="clarifications"]').is_visible()
+        assert reference.locator(".rules-relations").is_visible()
+        sources = page.locator("#skill-content > .skill-sources-section")
+        assert sources.locator(".rules-source-note").count() >= 1
+        assert reference.locator(".skill-reference-sources").count() == 0
+        assert sources.evaluate("node => node === node.parentElement.lastElementChild")
+        assert sources.locator('[data-rule-source-for="rule-skill-dodge"]').count() == 1
+        assert page.get_by_role("heading", name="Sources", exact=True).count() == 1
+        assert sources.locator(
+            ".skill-reference-sources .rules-source-citations .rules-provenance-label"
+        ).count() == 0
+        assert sources.locator(".skill-reference-sources .rules-source-citations a").count() >= 1
+        assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
+        assert page.get_by_role("heading", name="Unit usage", exact=True).is_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("path", (
+    "/scenarios/domination?army_points=350",
+    "/scenarios/survival-horror?collection=casual-scenarios",
+    "/equipment/medikit",
+))
+def test_embedded_skill_cards(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, path: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(ORIGIN + path, wait_until="domcontentloaded")
+        if path.startswith("/equipment/"):
+            references = page.locator("#rule-equipment-medikit")
+        else:
+            references = page.locator(".scenario-rules > .skill-reference-entry")
+        references.first.wait_for(state="visible", timeout=30000)
+        for reference in references.all():
+            card = reference.locator(":scope > .skill-card")
+            assert card.count() == 1
+            assert card.locator(":scope > header .detail-badges").count() == 1
+            types = card.locator(".skill-category-badge").all_inner_texts()
+            assert len(types) == len(set(types))
+            for badge in card.locator(".rule-tag, .skill-category-badge").all():
+                badge.focus()
+                tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+                assert tooltip.is_visible()
+                assert tooltip.inner_text().startswith(("Skill type:", "Label:"))
+                assert len(tooltip.inner_text()) > 20
+            if path.startswith("/equipment/"):
+                assert types == ["Short Skill"]
+            assert card.locator(":scope > [data-rule-fact='effects']").count() == 1
+            assert card.locator(
+                ".rules-source-citations, .rules-source-note, .rules-relations, "
+                "[data-rule-fact='clarifications']"
+            ).count() == 0
+            assert card.evaluate("node => getComputedStyle(node).borderTopWidth") == "2px"
+            assert card.evaluate("node => getComputedStyle(node).boxShadow !== 'none'")
+            assert reference.locator(".rules-source-citations a").count() >= 1
+            name = reference.get_attribute("data-rule-name")
+            assert reference.get_by_role(
+                "heading", name=f"Sources — {name}", exact=True
+            ).count() == 1
+            if path.startswith("/scenarios/survival-horror"):
+                footer = card.locator(":scope > footer.skill-reference-links")
+                link = footer.get_by_role("link", name="Skill details", exact=True)
+                assert link.count() == 1
+                assert link.get_attribute("href") == "/skills/" + reference.get_attribute("id")[11:]
+                assert footer.evaluate("node => node === node.parentElement.lastElementChild")
+                bounds, link_bounds = footer.bounding_box(), link.bounding_box()
+                assert bounds is not None and link_bounds is not None
+                right_gap = bounds["x"] + bounds["width"] - link_bounds["x"] - link_bounds["width"]
+                assert 0 <= right_gap <= 20
+        if path.startswith("/scenarios/"):
+            assert page.locator(".scenario-rules > .detail-section").count() >= 1
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+@pytest.mark.parametrize("slug", ("casevac", "civevac", "scenario-activate-antenna"))
+def test_contextual_skill_layout(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, slug: str,
+) -> None:
+    status, _, body = wsgi_response(release_scenario_app, f"/api/skills/{slug}")
+    assert status == 200
+    skill = json.loads(body)
+    variants = skill["context_variants"]
+    assert len(variants) > 1
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(f"{ORIGIN}/skills/{slug}", wait_until="domcontentloaded")
+        select = page.get_by_label("Rule context")
+        select.wait_for(state="visible", timeout=30000)
+        content = page.locator("#skill-content")
+        cards = content.locator(".skill-card")
+        groups = content.locator("[data-skill-context]")
+        assert groups.count() == len(variants)
+        assert cards.count() == len(variants)
+        assert cards.locator("[data-rule-fact='effects']").count() == len(variants)
+        assert cards.filter(visible=True).count() == 1
+        assert content.get_by_role("heading", name="Common mechanics").count() == 0
+        assert select.locator("option").count() == len(variants) + 1
+        for index, variant in enumerate(variants):
+            select.select_option(str(index))
+            group = groups.nth(index)
+            assert group.is_visible()
+            assert cards.filter(visible=True).count() == 1
+            assert variant["rules"][0]["name"] in group.locator(".skill-card").inner_text()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        select.select_option("all")
+        assert cards.filter(visible=True).count() == len(variants)
+        assert content.locator(".skill-sources-section").evaluate(
+            "node => node === node.parentElement.lastElementChild"
+        )
+        assert content.locator(".skill-reference-sources").count() >= len(variants)
+        if skill["comparisons"]:
+            assert content.locator(".scenario-skill-variants").evaluate(
+                "node => node.compareDocumentPosition("
+                "document.querySelector('.catalog-comparisons')) & Node.DOCUMENT_POSITION_FOLLOWING"
+            )
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_dodge_comparison_layout(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    status, _, body = wsgi_response(release_scenario_app, "/api/skills/dodge")
+    assert status == 200
+    comparisons = json.loads(body)["comparisons"]
+    reset = next(row for row in comparisons if row["href"] == "/skills/reset")
+    status, _, body = wsgi_response(release_scenario_app, "/api/skills/reset")
+    assert status == 200
+    reverse = next(row for row in json.loads(body)["comparisons"] if row["id"] == reset["id"])
+    assert reverse["href"] == "/skills/dodge"
+    assert reverse["description"] == reset["description"]
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(f"{ORIGIN}/skills/dodge", wait_until="domcontentloaded")
+        grid = page.locator("#rule-skill-dodge .rule-comparison-grid")
+        grid.wait_for(state="visible", timeout=30000)
+        related = grid.locator(".rules-relations")
+        compare = grid.locator(".catalog-comparisons")
+        assert compare.get_by_role("heading", name="Compare", exact=True).count() == 1
+        link = compare.locator('a[href="/skills/reset"]')
+        assert link.count() == 1
+        assert reset["description"] in compare.inner_text()
+        left, right = compare.bounding_box(), related.bounding_box()
+        assert left is not None and right is not None
+        if width == 1440:
+            assert abs(left["y"] - right["y"]) <= 1
+            assert right["x"] >= left["x"] + left["width"]
+        else:
+            assert abs(left["x"] - right["x"]) <= 1
+            assert right["y"] >= left["y"] + left["height"]
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        link.focus()
+        link.press("Enter")
+        page.wait_for_url(f"{ORIGIN}/skills/reset")
+        page.locator('.catalog-comparisons a[href="/skills/dodge"]').wait_for(state="visible")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_survival_horror_runtime(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    app = release_scenario_app
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    errors: list[str] = []
+    failures: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("response", lambda response: failures.append(response.url)
+            if response.status >= 400 else None)
+    try:
+        page.goto(f"{ORIGIN}/scenarios?collection=casual-scenarios")
+        link = page.locator(
+            '#scenario-grid a[href="/scenarios/survival-horror?collection=casual-scenarios"]'
+        )
+        link.wait_for(state="visible", timeout=30000)
+        assert page.locator(".scenario-card").count() == 1
+        assert "Fixed battlefield" in page.locator(".scenario-card-sizes").inner_text()
+        link.click()
+        page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+        assert not page.locator("#scenario-army-points").is_visible()
+        assert "army_points" not in page.url
+        assert "combined SWC" in page.locator(".scenario-setup-card").inner_text()
+        assert "48″ × 48″" in page.locator(".scenario-table-size").inner_text()
+        assert "army_points" not in page.locator("img.scenario-map").get_attribute("src")
+        assert _rendered_scenario_image(page).get("viewBox") == "0 0 48 48"
+        assert page.get_by_role("heading", name="Victory conditions", exact=True).is_visible()
+        assert not page.get_by_role("heading", name="Objectives", exact=True).count()
+        assert page.locator(".scenario-local-profile").count() == 3
+        assert page.locator(".scenario-decision-tree").count() == 6
+        status, _, body = wsgi_response(
+            app, "/api/scenarios/survival-horror?collection=casual-scenarios",
+        )
+        assert status == 200
+        for profile in json.loads(body)["local_profiles"]:
+            card = page.locator("#scenario-profile-" + profile["id"])
+            for index, field in enumerate(("activeTree", "reactiveTree")):
+                tree = card.locator(".scenario-decision-tree").nth(index)
+                tree.locator("summary").click()
+                tree.locator(".scenario-decision-edge[d]").first.wait_for()
+                expected = profile[field]
+                actual = tree.locator(".scenario-decision-node").evaluate_all(
+                    "nodes => nodes.map(node => node.dataset.nodeId)"
+                )
+                assert len(actual) == len(set(actual)) == len(expected)
+                assert set(actual) == {node["id"] for node in expected}
+                edges = tree.locator(".scenario-decision-edge").evaluate_all(
+                    "paths => paths.map(path => [path.dataset.source, path.dataset.target])"
+                )
+                assert sorted(edges) == sorted(
+                    [node["id"], edge["target"]]
+                    for node in expected for edge in node["edges"]
+                )
+                assert tree.locator(".scenario-decision-edge-label").count() == len(edges)
+                assert tree.locator(".scenario-decision-graph").evaluate(
+                    """graph => {
+                        const bounds = graph.getBoundingClientRect();
+                        const nodes = [...graph.querySelectorAll(".scenario-decision-node")];
+                        const byId = new Map(nodes.map(node => [node.dataset.nodeId, node]));
+                        const paths = [...graph.querySelectorAll(".scenario-decision-edge")];
+                        return paths.every(path => {
+                            const a = byId.get(path.dataset.source).getBoundingClientRect();
+                            const b = byId.get(path.dataset.target).getBoundingClientRect();
+                            const start = path.getPointAtLength(0);
+                            const end = path.getPointAtLength(path.getTotalLength());
+                            return b.top > a.bottom
+                                && Math.abs(start.x - (a.left + a.width / 2 - bounds.left)) < 1
+                                && Math.abs(start.y - (a.bottom - bounds.top)) < 1
+                                && Math.abs(end.x - (b.left + b.width / 2 - bounds.left)) < 1
+                                && Math.abs(end.y - (b.top - bounds.top)) < 1
+                                && path.getAttribute("marker-end").startsWith("url(#")
+                                && getComputedStyle(path).stroke !== "none";
+                        }) && nodes.every((node, i) => {
+                            const a = node.getBoundingClientRect();
+                            return nodes.slice(i + 1).every(other => {
+                                const b = other.getBoundingClientRect();
+                                return a.right <= b.left || b.right <= a.left
+                                    || a.bottom <= b.top || b.bottom <= a.top;
+                            });
+                        });
+                    }"""
+                )
+        trip = page.locator("#scenario-profile-terrifying-triphammer")
+        viewport = trip.locator(".scenario-decision-viewport").first
+        if width < 400:
+            assert viewport.evaluate("el => el.scrollWidth > el.clientWidth")
+            assert viewport.get_attribute("tabindex") == "0"
+            assert viewport.evaluate("el => el.scrollLeft > 0")
+        assert trip.get_by_text("Spanish source:", exact=True).first.is_visible()
+        assert trip.get_by_text("17–20 · Heavy Flamethrower (+1B)", exact=True).is_visible()
+        assert trip.get_by_text("Trinity", exact=True).is_visible()
+        assert page.locator(".scenario-source-issue").count() == 12
+        assert page.locator("#scenario-content").inner_text().find("[[") == -1
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+        assert not failures, failures
+    finally:
+        page.close()
+
+
+def test_its16_annihilation_preview(tmp_path: Path, chrome: Any) -> None:
+    """Exercise the unregistered pilot with the existing N5.3 preview core."""
+    curated = ROOT / "data/curated/its"
+    release = ROOT / "data/generated"
+    pilot = tmp_path / "its_16_preview.db"
+    build_its_database(
+        curated / "n5-its-season-16.json", pilot,
+        shared_library=curated / "shared/its-cross-season-components-v1.json",
+        core_revision="5.3",
+    )
+    app = create_app(
+        release / "army.db", release / "rules_n5.db",
+        season_databases={
+            "its-16": pilot, "its-17": release / "its_17.db",
+            "its-18": release / "its_18.db",
+        },
+    )
+    status, _, body = wsgi_response(app, "/api/scenarios?collection=its-16")
+    assert status == 200
+    assert {row["slug"] for row in json.loads(body)["items"]} == {
+        "annihilation", "battleground", "frontline", "superiority", "supremacy",
+        "acquisition", "uplink-center", "cutthroat", "decapitation", "b-pong", "evacuation",
+        "last-launch", "panic-room",
+        "biotechvore", "frostbyte",
+        "firefight", "the-armory",
+        "supplies", "capture-and-protect",
+        "highly-classified", "countermeasures",
+        "mindwipe", "unmasking",
+    }
+    page = chrome.new_page(viewport={"width": 1440, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        page.goto(f"{ORIGIN}/scenarios?collection=its-16", wait_until="domcontentloaded")
+        link = page.locator('#scenario-grid a[href="/scenarios/annihilation?collection=its-16"]')
+        link.wait_for(state="visible", timeout=30000)
+        assert page.locator(".scenario-card").count() == 23
+        direct = page.locator('section[aria-labelledby="scenario-group-direct-action"]')
+        assert direct.locator(".scenario-card").count() == 5
+        assert {
+            href.split("?")[0].rsplit("/", 1)[-1]
+            for href in direct.locator("a[href*='/scenarios/']").evaluate_all(
+                "links => links.map(link => link.getAttribute('href'))"
+            )
+        } == {"annihilation", "battleground", "cutthroat", "superiority", "uplink-center"}
+        assert page.locator(
+            'section[aria-labelledby="scenario-group-standard"] .scenario-card'
+        ).count() == 18
+        link.click()
+        page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+        assert "ITS Season 16, Part II: Uncharted Horizons" in page.locator(
+            "#scenario-description"
+        ).inner_text()
+        select = page.locator("#scenario-army-points")
+        for points, view_box in (
+            (150, "0 0 24 32"), (200, "0 0 32 48"), (250, "0 0 32 48"),
+            (300, "0 0 48 48"), (350, "0 0 48 48"), (400, "0 0 48 48"),
+        ):
+            query = f"collection=its-16&army_points={points}"
+            status, _, body = wsgi_response(app, f"/api/scenarios/annihilation?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            assert detail["publication"]["collection_id"] == "its-16"
+            assert detail["publication"]["revision"] == "0.2"
+            assert len(detail["source_issues"]) == (2 if points == 350 else 0)
+            select.select_option(str(points))
+            page.wait_for_function(
+                """points => document.querySelector('#scenario-content')?.hidden === false
+                   && document.querySelector('.scenario-setup-card .scenario-facts dd')
+                     ?.textContent?.trim() === points""",
+                arg=str(points), timeout=30000,
+            )
+            assert _rendered_scenario_image(page).attrib["viewBox"] == view_box
+            assert page.locator(".scenario-source-issue").count() == (2 if points == 350 else 0)
+        for slug, central, far in (("battleground", 3, 4), ("frontline", 2, 3)):
+            page.goto(
+                f"{ORIGIN}/scenarios/{slug}?collection=its-16&army_points=300",
+                wait_until="domcontentloaded",
+            )
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            svg = _rendered_scenario_image(page)
+            assert svg.attrib["viewBox"] == "0 0 48 48"
+            text = " ".join(svg.itertext())
+            assert f"Central Sector · {central} OP" in text
+            assert f"A: 1 OP · B: {far} OP" in text
+            assert page.locator(".scenario-source-issue").count() == 1
+            if slug == "frontline":
+                assert "Quantum Anomaly Zones" in page.locator("#scenario-content").inner_text()
+            else:
+                assert "Key Ops" in page.locator("#scenario-content").inner_text()
+        for slug, special in (("superiority", "Dominant Key Ops"), ("supremacy", "QAZ Creatures")):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            assert detail["publication"]["collection_id"] == "its-16"
+            markers = detail["placement"]["marker_dimensions"]
+            assert len(markers) == 1
+            assert markers[0]["marker_type"] == "console"
+            assert markers[0]["count"] == 4 and markers[0]["diameter_mm"] == 40
+            assert markers[0]["citation"]["source_id"] == "its-season-16-v0.2-en-pdf"
+            assert markers[0]["citation"]["page"] == 9
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            assert special in content
+            assert "Hacker Bonus" in content
+            assert "Operational Learning" not in content
+        for slug in ("acquisition", "uplink-center"):
+            query = "collection=its-16&army_points=150"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            assert detail["publication"]["collection_id"] == "its-16"
+            markers = detail["placement"]["marker_dimensions"]
+            assert {m["marker_type"]: m["count"] for m in markers} == {
+                "antenna": 2, "tech-coffin": 1,
+            }
+            assert all(m["diameter_mm"] == 40 and m["citation"]["page"] == 9 for m in markers)
+            assert all(m["citation"]["source_id"] == "its-season-16-v0.2-en-pdf" for m in markers)
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 24 32"
+            content = page.locator("#scenario-content").inner_text()
+            assert "Engineer and Hacker Bonus" in content
+            assert "Operational Learning" not in content
+            if slug == "acquisition":
+                assert "QAZ Creatures" in content
+                assert len(detail["tactical_support"]["options"]) == 12
+                assert page.locator("#scenario-tactical-support").is_visible()
+            else:
+                assert "Active Lieutenant" in content
+                assert "tactical_support" not in detail
+                assert page.locator("#scenario-tactical-support").count() == 0
+        for slug, special in (("cutthroat", "Key Ops"), ("decapitation", "Hazmat Ops")):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            assert detail["publication"]["collection_id"] == "its-16"
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            assert special in content
+            assert "Reinforced Tactical Link" in content
+            if slug == "decapitation":
+                assert "Designated Targets" in content
+                assert "Mission ending source note" in content
+                assert page.locator(".scenario-source-issue").count() == 1
+            else:
+                assert page.locator(".scenario-source-issue").count() == 0
+        for slug in ("b-pong", "evacuation"):
+            query = "collection=its-16&army_points=200"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            assert detail["publication"]["collection_id"] == "its-16"
+            markers = detail["placement"]["marker_dimensions"]
+            expected = {"console": 2, "tracking-beacon": 1} if slug == "b-pong" else {
+                "console": 2, "civilian": 4,
+            }
+            assert {m["marker_type"]: m["count"] for m in markers} == expected
+            assert all(m["citation"]["source_id"] == "its-season-16-v0.2-en-pdf" for m in markers)
+            assert len(detail["tactical_support"]["options"]) == 12
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 32 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "b-pong":
+                assert "Relocate the Tracking Beacon" in content
+                assert page.locator(".scenario-source-issue").count() == 5
+            else:
+                assert "Forward Observer Bonus" in content
+                assert "CivEvac (ITS 16)" in content
+                assert page.locator(".scenario-source-issue").count() == 0
+            assert page.locator("#scenario-tactical-support").is_visible()
+        for slug in ("last-launch", "panic-room"):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            detail = json.loads(body)
+            markers = detail["placement"]["marker_dimensions"]
+            expected = {"tech-coffin": 2, "console": 1} if slug == "last-launch" else {"antenna": 4}
+            assert {m["marker_type"]: m["count"] for m in markers} == expected
+            assert all(m["citation"]["source_id"] == "its-season-16-v0.2-en-pdf" for m in markers)
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "last-launch":
+                assert "Extract Identified Trooper" in content
+                assert page.locator(".scenario-source-issue").count() == 3
+                assert page.locator("#scenario-tactical-support").is_visible()
+            else:
+                assert "Biotechvore Plague Area" in content
+                assert "Essential Personnel" in content
+                assert page.locator(".scenario-source-issue").count() == 1
+                assert page.locator("#scenario-tactical-support").count() == 0
+        for slug in ("biotechvore", "frostbyte"):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            markers = json.loads(body)["placement"]["marker_dimensions"]
+            expected = {} if slug == "biotechvore" else {"heating-unit": 4, "console": 3}
+            assert {m["marker_type"]: m["count"] for m in markers} == expected
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "biotechvore":
+                assert "Biotechvore Plague Area" in content
+                assert page.locator("#scenario-tactical-support").count() == 0
+            else:
+                assert "Hazmat Ops" in content
+                assert "Heating Units" in content
+                assert page.locator("#scenario-tactical-support").is_visible()
+        for slug, count in (("firefight", 3), ("the-armory", 2)):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            markers = json.loads(body)["placement"]["marker_dimensions"]
+            assert {m["marker_type"]: m["count"] for m in markers} == {"panoply": count}
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            assert "Panoply Chart" in content
+            if slug == "firefight":
+                assert "Designated Landing Area" in content
+            else:
+                assert "Open the Armory Gates" in content
+                assert "INTELCOM" in content
+        for slug in ("supplies", "capture-and-protect"):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            markers = json.loads(body)["placement"]["marker_dimensions"]
+            expected = {"tech-coffin": 3} if slug == "supplies" else {"beacon": 2}
+            assert {m["marker_type"]: m["count"] for m in markers} == expected
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "supplies":
+                assert "Extract Supply Boxes" in content
+                assert "QAZ Creatures" in content
+                assert "Counterespionage" in content
+            else:
+                assert "Pick Up Beacon" in content
+                assert "Hazmat Ops" in content
+                assert "Provisions" in content
+        for slug in ("highly-classified", "countermeasures"):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            requirements = json.loads(body)["setup"]["play_requirements"]
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "highly-classified":
+                assert requirements["sharedClassifiedObjectives"] == 4
+                assert requirements["classifiedObjectives"] == 1
+                assert "Shared Main Classified Objectives" in content
+                assert "High Difficulty Mode" in content
+            else:
+                assert requirements["sharedClassifiedObjectivesPool"] == 3
+                assert requirements["hvts"] == 3
+                assert "Shared Current Mission Objectives" in content
+                assert "The shared pool is replenished during play" in content
+                assert "Multiple HVTs" in content
+        for slug in ("mindwipe", "unmasking"):
+            query = "collection=its-16&army_points=300"
+            status, _, body = wsgi_response(app, f"/api/scenarios/{slug}?{query}")
+            assert status == 200
+            payload = json.loads(body)
+            markers = payload["placement"]["marker_dimensions"]
+            expected = {"console": 2, "tech-coffin": 6} if slug == "mindwipe" else {"console": 3}
+            assert {m["marker_type"]: m["count"] for m in markers} == expected
+            page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+            page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+            assert _rendered_scenario_image(page).attrib["viewBox"] == "0 0 48 48"
+            content = page.locator("#scenario-content").inner_text()
+            if slug == "mindwipe":
+                assert "Data Erasure" in content
+                assert "Überhacker Special Order" in content
+                assert "Rogue AI" in content
+                assert page.locator("#scenario-tactical-support").is_visible()
+            else:
+                assert "Subterfuge" in content
+                assert "Target Decoys" in content
+                assert payload["setup"]["play_requirements"]["hvts"] == 3
+                assert page.locator("#scenario-tactical-support").count() == 0
+        refined = {
+            "biotechvore": ("plague-area-depth",),
+            "countermeasures": ("exclusion-zone-half-depth",),
+            "firefight": ("outer-panoply-offset",),
+            "frostbyte": ("heating-unit-deployment-offset", "heating-unit-dead-offset",
+                          "outer-console-offset", "exclusion-zone-half-depth"),
+            "mindwipe": ("console-side-offset", "server-side-offset",
+                         "server-center-offset", "server-deployment-edge-offset"),
+            "panic-room": ("antenna-side-offset", "plague-round-1-depth",
+                           "plague-round-2-depth", "plague-round-3-depth"),
+            "supplies": ("outer-tech-coffin-offset",),
+            "the-armory": ("exclusion-zone-half-depth",),
+            "unmasking": ("outer-console-offset", "exclusion-zone-half-depth"),
+        }
+        for slug, rulers in refined.items():
+            for points, view_box in ((150, "0 0 24 32"), (200, "0 0 32 48"),
+                                     (300, "0 0 48 48")):
+                query = f"collection=its-16&army_points={points}"
+                page.goto(f"{ORIGIN}/scenarios/{slug}?{query}", wait_until="domcontentloaded")
+                page.locator("#scenario-content").wait_for(state="visible", timeout=30000)
+                svg = _rendered_scenario_image(page)
+                assert svg.attrib["viewBox"] == view_box
+                by_id = {node.get("id"): node for node in svg.iter()}
+                assert all(ruler in by_id for ruler in rulers), (slug, points)
+                if slug in {"panic-room", "the-armory"}:
+                    gate = "wide" if slug == "panic-room" else "narrow"
+                    gates = [node for node in svg.iter() if node.get("data-gate") == gate]
+                    assert {node.get("data-side") for node in gates} == {
+                        "top", "bottom", "left", "right",
+                    }
+                    assert all(node.get("data-open") == str(gate == "wide").lower()
+                               for node in gates)
+                if slug == "firefight":
+                    ruler = by_id["outer-panoply-offset"]
+                    assert any(node.get("data-distance-inches") == str(
+                        {150: 0, 200: 4, 300: 8}[points]
+                    ) for node in ruler.iter())
+                if slug == "frostbyte":
+                    assert sum(node.get("data-marker-type") == "heating-unit"
+                               for node in svg.iter()) == 4
+                    for ruler_id, marker_id, distance in (
+                        ("heating-unit-deployment-offset", "heating-unit-b-deployment", 4),
+                        ("heating-unit-dead-offset", "heating-unit-a-dead",
+                         10 if points == 150 else 14),
+                    ):
+                        ruler = by_id[ruler_id]
+                        assert float(ruler.attrib["data-distance-inches"]) == distance
+                        assert abs(float(ruler[0].attrib["x1"]) - float(
+                            by_id[marker_id].attrib["cx"]
+                        )) == pytest.approx(1.8)
+                if slug == "mindwipe":
+                    ruler = by_id["server-deployment-edge-offset"]
+                    assert float(ruler.attrib["data-distance-inches"]) == (
+                        4 if points == 150 else 6
+                    )
+                    assert abs(float(ruler[0].attrib["x1"]) - float(
+                        by_id["server-a-c"].attrib["cx"]
+                    )) == pytest.approx(1.8)
+                if slug == "unmasking":
+                    ruler = by_id["exclusion-zone-half-depth"]
+                    assert float(ruler.attrib["data-distance-inches"]) == (
+                        4 if points == 150 else 8
+                    )
+                    assert float(ruler[0].attrib["y1"]) == (16 if points == 150 else 24)
+                if slug == "panic-room":
+                    for round_no in range(1, 4):
+                        ring = by_id[f"plague-round-{round_no}"]
+                        assert ring.tag.endswith("}path")
+                        assert ring.get("fill-rule") == "evenodd"
+                        assert ring.attrib["d"].count("M") == 2
+        assert not errors, errors
     finally:
         page.close()
 
@@ -302,8 +1021,8 @@ def test_reactive_burst_skill_permissions_normal_browser(
         for phrase in required:
             assert phrase in visible, (slug, width, phrase)
         assert excluded not in visible, (slug, width, excluded)
-        assert f"p. {page_number}" in card.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         link = card.locator('a[href="/skills/bs-attack"]').first
         link.wait_for(state="visible", timeout=10000)
@@ -377,7 +1096,9 @@ def test_stealth_counter_reaction_permissions_normal_browser(
             assert "The user can respond to Attacks directed at them" not in visible
         else:
             assert "ignores Surprise Attack MODs" not in visible
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
+        ).inner_text()
         for number in pages:
             assert f"p. {number}" in citations, (slug, width, number)
         assert page.evaluate(
@@ -444,8 +1165,8 @@ def test_added_source_skills_normal_browser(
             # ITS 18 TEAM-OPS restrictions are shown only after selecting
             # that season's explicit Extra context, never on this N5 Skill.
             assert "TEAM-OPS" not in visible
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         outbound = rule.locator(f'a[href="{outbound_path}"]').first
         outbound.wait_for(state="visible", timeout=10000)
@@ -1988,8 +2709,8 @@ def test_selected_conditional_skills_normal_browser(
         visible = card.inner_text()
         for fragment in clauses:
             assert fragment in visible, (slug, width, fragment)
-        assert f"p. {page_number}" in card.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-skill-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -2037,7 +2758,11 @@ def test_conditional_reaction_source_slices_visible_in_normal_browser(
         visible = card.inner_text()
         for fragment in expected:
             assert fragment in visible, (path, fragment)
-        assert card.locator(".rules-source-citations").count() == 1
+        sources = (
+            page.locator(f'[data-rule-source-for="{card_id[1:]}"]')
+            if path.startswith("/skills/") else card
+        )
+        assert sources.locator(".rules-source-citations").count() == 1
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
         ), width
@@ -2923,7 +3648,7 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             assert svg.attrib["viewBox"] == f"0 0 {table_width} {table_height}"
             assert len(svg.findall("{http://www.w3.org/2000/svg}rect[@class='table']")) == 1
             assert page.locator(".scenario-objective").count() == objective_count
-            assert page.locator(".scenario-rules .detail-section").count() == rule_count
+            assert page.locator(".scenario-rules > article").count() == rule_count
             assert page.locator(".scenario-citations a").count() >= 1
             assert f"p. {source_page}" in page.locator(
                 ".scenario-citations"
@@ -3130,18 +3855,19 @@ def test_army_update_native_profiles_costs_and_ava_in_browser(
             page.goto(f"{ORIGIN}/units/{slug}", wait_until="domcontentloaded")
             page.locator(".army-profile").first.wait_for(state="visible", timeout=30000)
             assert page.locator("html").get_attribute("data-theme") == theme
-            assert_unit_dom(unit, page.evaluate(DOM_SNAPSHOT), slug, "cm")
+            dom = page.evaluate(DOM_SNAPSHOT)
+            assert_unit_dom(unit, dom, slug, "cm")
             assert page.locator(".army-profile").count() == len(unit["armies"])
             for army in unit["armies"]:
                 expected_heading = army["name"] + "".join(
                     badge["label"] for badge in army.get("availability_badges") or []
                 )
-                section = page.locator(".army-profile").filter(
-                    has=page.locator("summary.army-profile-title").filter(
-                        has_text=re.compile(f"^{re.escape(expected_heading)}$"),
-                    ),
-                )
-                assert section.count() == 1, (slug, army["name"])
+                indices = [
+                    index for index, value in enumerate(dom["armies"])
+                    if value["name"] == expected_heading
+                ]
+                assert len(indices) == 1, (slug, army["name"])
+                section = page.locator(".army-profile").nth(indices[0])
                 if section.get_attribute("open") is None:
                     section.locator(":scope > summary").focus()
                     section.locator(":scope > summary").press("Enter")
@@ -3352,11 +4078,12 @@ def test_esx02_jet_propulsion_variant_scope_is_visible_in_browser(
         assert "does not add Jump distance or remove the once-per-Order limit" in body
         assert "first MOV value plus 4" in body
         assert "Short Skill Jump adds that distance" in body
-        assert "complete path to be declared in advance" in body
-        source_note = card.locator(".rules-source-note")
+        sources = page.locator('[data-rule-source-for="rule-skill-super-jump"]')
+        source_note = sources.locator(".rules-source-note")
         assert source_note.count() == 1
+        assert "complete path to be declared in advance" in source_note.inner_text()
         assert "Spanish N5.3 p. 116" in source_note.inner_text()
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = sources.locator(".rules-source-citations").inner_text()
         assert "p. 113" in citations and "p. 116" in citations
         assert card.locator('a[href="/skills/jump"]').count() >= 1
         assert page.evaluate(
@@ -3390,7 +4117,9 @@ def test_esx01_stealth_contact_reaction_choices_are_published_in_browser(
         for slug in ("cc-attack", "dodge", "reset"):
             assert card.locator(f'a[href="/skills/{slug}"]').count() >= 1
         assert card.locator('a[href="/states/engaged"]').count() >= 1
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = page.locator(
+            '[data-rule-source-for="rule-skill-stealth"] .rules-source-citations'
+        ).inner_text()
         assert "p. 112" in citations and "p. 114" in citations
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"

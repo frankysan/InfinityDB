@@ -22,6 +22,8 @@ OVERRIDE_FIELDS = frozenset({
     "facts.playRequirements.tacticalObjectives",
     "facts.playRequirements.hvts",
     "facts.playRequirements.sharedClassifiedObjectivesPerRound",
+    "facts.playRequirements.sharedClassifiedObjectives",
+    "facts.playRequirements.sharedClassifiedObjectivesPool",
 })
 SKILL_OVERRIDE_FIELDS = frozenset({
     "skillFacts.requirements", "skillFacts.effects", "skillFacts.restrictions",
@@ -152,8 +154,10 @@ def materialize_shared_scenarios(
     """Expand explicit memberships before normal curated and scenario validation."""
     declaration = document.get("sharedScenarioLibrary")
     if declaration is None:
-        if "sharedSkillBindings" in document or "sharedSeasonSkillBindings" in document:
-            raise ValueError("Shared Skill bindings require a pinned shared scenario library")
+        if any(key in document for key in (
+            "sharedSkillBindings", "sharedSeasonSkillBindings", "sharedComponentBindings",
+        )):
+            raise ValueError("Shared bindings require a pinned shared scenario library")
         if library_path is not None:
             raise ValueError("Unreferenced shared scenario library supplied")
         return document
@@ -172,6 +176,7 @@ def materialize_shared_scenarios(
     if (not isinstance(library, dict)
             or set(library) - {
                 "format", "formatVersion", "id", "definitions", "components", "skills",
+                "standaloneComponents",
             }
             or {"format", "formatVersion", "id", "definitions"} - set(library)):
         raise ValueError("Shared scenario library has unsupported fields")
@@ -353,6 +358,70 @@ def materialize_shared_scenarios(
         result["records"].append(record)
         member.clear()
         member["scenarioId"] = identity
+
+    # Independent components allow locally authored seasonal variants to retain
+    # their own mission rules and source issues without importing a whole scenario.
+    standalone: dict[tuple[str, str], dict[str, Any]] = {}
+    entries = library.get("standaloneComponents", [])
+    if not isinstance(entries, list):
+        raise ValueError("Standalone shared components must be an array")
+    for entry in entries:
+        _exact(entry, {"id", "kind", "version", "origin", "payload", "citations", "review"},
+               "standalone shared component")
+        kind = entry["kind"]
+        if kind not in {"objective", "end-condition"}:
+            raise ValueError("Unsupported standalone shared component kind")
+        identity = validate_typed_domain_id(
+            entry["id"], expected_domain=kind, context="standalone shared component",
+        )
+        key = (identity, _text(entry["version"], "standalone component version"))
+        if key in standalone or key in component_definitions:
+            raise ValueError("Duplicate standalone shared component")
+        origin = _origin(entry["origin"], "standalone component origin")
+        _citations(entry["citations"], set(origin["sourceIds"]), "standalone component origin")
+        _reviewed(entry["review"], "Standalone component origin")
+        if not isinstance(entry["payload"], dict):
+            raise ValueError("Standalone component payload must be an object")
+        standalone[key] = entry
+
+    bindings = result.pop("sharedComponentBindings", [])
+    if not isinstance(bindings, list):
+        raise ValueError("Shared component bindings must be an array")
+    scenarios = {
+        record["id"]: record for record in result["records"] if record["kind"] == "scenario"
+    }
+    for binding in bindings:
+        _exact(binding, {"id", "version", "scenarioCitations", "review"},
+               "standalone component binding")
+        identity = _text(binding["id"], "standalone component ID")
+        version = _text(binding["version"], "standalone component version")
+        entry = standalone.get((identity, version))
+        if entry is None or identity in component_ids:
+            raise ValueError("Unknown or conflicting standalone component binding")
+        _reviewed(binding["review"], "Standalone component binding")
+        by_scenario = binding["scenarioCitations"]
+        if not isinstance(by_scenario, dict) or not by_scenario:
+            raise ValueError("Standalone component requires scenario citations")
+        scenario_pins: dict[str, list[dict[str, Any]]] = {}
+        field = "objectives" if entry["kind"] == "objective" else "endConditions"
+        for scenario_id, citations in by_scenario.items():
+            scenario = scenarios.get(scenario_id)
+            if scenario is None or not any(
+                ref == {"ref": identity, "version": version}
+                for ref in scenario["facts"]["mission"][field]
+            ):
+                raise ValueError("Standalone component binding requires an exact scenario use")
+            scenario_pins[scenario_id] = _citations(
+                citations, sources, "standalone component membership",
+            )
+        component_ids.add(identity)
+        components["definitions"].append({
+            "id": identity, "kind": entry["kind"], "version": version,
+            "payload": deepcopy(entry["payload"]), "scenarios": list(scenario_pins),
+            "citations": deepcopy(next(iter(scenario_pins.values()))),
+            "scenarioCitations": scenario_pins,
+            "origin": deepcopy(entry["origin"]), "review": deepcopy(binding["review"]),
+        })
 
     # Skills are independent reusable components. Season-specific bindings own
     # applicability, review, and citations; library origin is only provenance.

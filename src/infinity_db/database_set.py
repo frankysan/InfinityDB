@@ -1,7 +1,7 @@
 """Validate the selected SQLite runtime set without loose JSON fallbacks.
 
 Current serving requires Army v34/v35, Rules v24, and the independently
-published ITS Season 17 and 18 databases. Earlier two-file embedded schemas remain
+published ITS Season 16–18 and Casual Scenarios databases. Earlier two-file embedded schemas remain
 inspectable for explicit development/research fixtures; v10/v11 layouts
 requiring JSON publications are unsupported.
 This module never rebuilds inputs or checks working-tree curation freshness.
@@ -60,11 +60,16 @@ EMBEDDED_WEAPON_RUNTIME_FILES = frozenset({ARMY_DATABASE_FILENAME, RULES_DATABAS
 SEASON_DATABASE_SOURCES = {
     "its-18": ("its_18.db", "data/curated/its/n5-its-season-18.json"),
     "its-17": ("its_17.db", "data/curated/its/n5-its-season-17.json"),
+    "its-16": ("its_16.db", "data/curated/its/n5-its-season-16.json"),
+    "casual-scenarios": (
+        "casual_scenarios.db", "data/curated/scenarios/survival-horror-2026.json",
+    ),
 }
 # Only explicitly registered seasons can consume a shared authoring library.
 # The library is a build input, not a runtime database dependency.
 SEASON_SHARED_LIBRARY_SOURCES: dict[str, str] = {
     "its-17": "data/curated/its/shared/its17-scenarios-v1.json",
+    "its-16": "data/curated/its/shared/its-cross-season-components-v1.json",
 }
 
 
@@ -174,9 +179,12 @@ def validate_database_set(directory: Path, *, require_complete: bool = False) ->
     if require_complete:
         with closing(sqlite3.connect(rules_path.as_uri() + "?mode=ro", uri=True)) as db:
             if db.execute(
-                "SELECT 1 FROM collections WHERE domain='its' LIMIT 1"
+                "SELECT 1 FROM collections WHERE domain IN ('its', 'casual-scenarios') LIMIT 1"
             ).fetchone() is not None:
-                raise ValueError("Complete N5 Rules database contains an ITS-owned collection")
+                raise ValueError(
+                    "Complete N5 Rules database contains an ITS-owned collection "
+                    "or a casual-scenario collection"
+                )
     season_manifest: dict[str, dict[str, Any]] = {}
     if registered_seasons:
         registry = PublicationRegistry(rules, registered_seasons)
@@ -252,8 +260,7 @@ def validate_database_set(directory: Path, *, require_complete: bool = False) ->
         raise ValueError("Global search publication does not match selected database set")
     return {
         "layout": (
-            f"v{schema_version}-four-file" if require_complete and len(registered_seasons) == 2
-            else f"v{schema_version}-three-file" if require_complete and registered_seasons
+            f"v{schema_version}-six-file" if require_complete
             else f"v{schema_version}-two-file"
         ),
         "integrityCheck": "full",

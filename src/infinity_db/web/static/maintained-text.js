@@ -189,6 +189,43 @@ function distanceNode(token) {
   return node;
 }
 
+// Share the maintained-reference popover lifecycle with semantic badges.
+export function tagPreview(badge, type, tokens, fallback) {
+  const wrapper = document.createElement("span");
+  wrapper.className = "maintained-reference-wrap rule-tag-wrap";
+  if (!badge.href) badge.tabIndex = 0;
+  const tooltip = document.createElement("span");
+  tooltip.id = `maintained-reference-tooltip-${++tooltipSequence}`;
+  tooltip.className = "maintained-reference-tooltip";
+  tooltip.role = "tooltip";
+  tooltip.setAttribute("popover", "manual");
+  const prefix = document.createElement("strong");
+  prefix.textContent = `${type}:`;
+  tooltip.append(prefix, " ", maintainedTextFragment(
+    tokens?.length ? tokens : null, fallback, { interactive: false },
+  ));
+  wrapper.append(badge, tooltip);
+  attachReferencePreview(badge, tooltip);
+  return wrapper;
+}
+
+export function ruleTag(label, kind, { href = null, tokens = null, description = "" } = {}) {
+  const types = {
+    label: "Label",
+    trait: "Trait",
+    "weapon-property": "Weapon Property",
+  };
+  const badge = document.createElement(href ? "a" : "span");
+  badge.className = `rule-tag rule-tag--${kind}`;
+  badge.textContent = label;
+  if (href) {
+    badge.href = href;
+    badge.classList.add("maintained-reference");
+  }
+  return tagPreview(badge, types[kind], tokens, description ||
+    `${label} is listed in the source; no separate definition is available.`);
+}
+
 function referenceNode(token, { interactive = true } = {}) {
   const href = referenceHref(token);
   if (!interactive || !href || !token.label) {
