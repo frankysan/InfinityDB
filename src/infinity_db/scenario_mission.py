@@ -525,8 +525,9 @@ def _local_profiles(
         if len(set(pins)) != len(pins):
             raise ScenarioMissionError(f"{ctx} has duplicate citations")
         result.append(ScenarioLocalProfile(
-            identifier, _text(raw["name"], f"{ctx}.name"), side_id, *movements,
-            attributes, health_labels, *groups,
+            identifier, _text(raw["name"], f"{ctx}.name"), side_id,
+            movements[0], movements[1], attributes, health_labels,
+            groups[0], groups[1], groups[2], groups[3],
             _decision_tree(raw["activeTree"], f"{ctx}.activeTree"),
             _decision_tree(raw["reactiveTree"], f"{ctx}.reactiveTree"), tuple(pins),
         ))
