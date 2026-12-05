@@ -919,6 +919,19 @@ def test_component_gallery_respects_developer_mode(
             assert abs(first_field["y"] - second_field["y"]) <= 1
         else:
             assert second_field["y"] >= first_field["y"] + first_field["height"]
+        configuration = gallery.locator("#gallery-configuration")
+        assert configuration.evaluate("node => getComputedStyle(node).flexDirection") == (
+            "row" if width > 760 else "column"
+        )
+        facts = gallery.locator("#gallery-fact-list")
+        assert facts.locator(".fact-list--compact .fact-row").count() == 2
+        assert facts.locator(".fact-list--statistics .fact-row").count() == 4
+        assert facts.locator(".fact-list--statistics dd").first.evaluate(
+            "node => getComputedStyle(node).textAlign"
+        ) == "center"
+        assert facts.locator(".surface-body--ruled").evaluate(
+            "node => getComputedStyle(node).borderTopWidth"
+        ) == "1px"
         disclosure_example = gallery.locator("#gallery-disclosure")
         toggle = disclosure_example.locator("summary")
         assert "▸" in toggle.evaluate("node => getComputedStyle(node, '::before').content")

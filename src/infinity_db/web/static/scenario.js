@@ -90,7 +90,7 @@ function section(title, ...children) {
 
 function fact(label, value) {
   const item = document.createElement("div");
-  item.className = "scenario-fact";
+  item.className = "fact-row scenario-fact";
   const term = document.createElement("dt");
   term.textContent = label;
   const detail = document.createElement("dd");
@@ -134,13 +134,14 @@ function refreshScenarioDistances() {
 
 function setupCard(item) {
   const card = document.createElement("section");
-  card.className = "surface surface--subtle scenario-setup-card";
+  card.className = "surface surface--subtle surface--clipped scenario-setup-card";
   if (item.setup?.fixed_setup) card.classList.add("scenario-setup-card--fixed");
   const heading = document.createElement("h3");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Forces and table";
   const facts = document.createElement("dl");
-  facts.className = "scenario-facts";
+  facts.className = "fact-list fact-list--technical fact-list--compact scenario-facts";
+  if (item.setup?.fixed_setup) facts.classList.add("fact-list--wrap-label");
   const gameSize = item.setup?.game_size || {};
   const geometry = item.placement?.geometry || {};
   const table = geometry.table || {};
@@ -258,7 +259,7 @@ function setupCard(item) {
 
 function mapCard(item) {
   const figure = document.createElement("figure");
-  figure.className = "surface surface--subtle scenario-map-card";
+  figure.className = "surface surface--subtle surface--clipped scenario-map-card";
   const heading = document.createElement("figcaption");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Deployment and scenario map";
@@ -316,8 +317,9 @@ function mapCard(item) {
   const markers = item.placement?.marker_dimensions || [];
   if (markers.length) {
     const dimensions = document.createElement("div");
-    dimensions.className = "scenario-marker-dimensions";
+    dimensions.className = "surface-body surface-body--compact surface-body--ruled scenario-marker-dimensions";
     const title = document.createElement("h3");
+    title.className = "surface-title surface-title--small";
     const schematic = markers.some((marker) => marker.diameter_mm == null);
     title.textContent = schematic ? "Objective markers" : "Physical marker sizes";
     const list = document.createElement("ul");
@@ -420,10 +422,11 @@ function conditionNode(condition) {
 
 function objectiveCard(objective) {
   const card = document.createElement("article");
-  card.className = "surface surface--subtle scenario-objective";
+  card.className = "surface surface--subtle surface--clipped scenario-objective";
   const header = document.createElement("header");
   header.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   const title = document.createElement("h3");
+  title.className = "surface-title";
   appendMaintainedText(title, objective.name_tokens, objective.name);
   const cap = document.createElement("span");
   cap.className = "detail-badge";
@@ -591,13 +594,14 @@ function issuesSection(item) {
   if (!(item.source_issues || []).length) return null;
   const cards = item.source_issues.map((issue) => {
     const card = document.createElement("article");
-    card.className = "surface surface--subtle scenario-source-issue";
+    card.className = "surface surface--subtle surface--clipped surface-body surface-body--compact scenario-source-issue";
     card.id = `scenario-source-issue-${issue.id}`;
     const heading = document.createElement("div");
-    heading.className = "scenario-source-issue-heading";
+    heading.className = "surface-titlebar scenario-source-issue-heading";
     const title = document.createElement("h3");
     const reviewed = issue.status === "reviewed-resolution";
     card.setAttribute("data-provenance", reviewed ? "reviewed-interpretation" : "source-uncertainty");
+    title.className = "surface-title";
     title.textContent = reviewed ? "Reviewed interpretation" : "Needs verification";
     const badge = document.createElement("span");
     badge.className = "detail-badge rule-tag rule-tag--provenance";
@@ -628,12 +632,12 @@ function sourcesSection(item) {
 function provenanceSection(item) {
   const publication = item.publication || {};
   const card = document.createElement("section");
-  card.className = "surface surface--subtle scenario-provenance developer-only";
+  card.className = "surface surface--subtle surface--clipped scenario-provenance developer-only";
   const heading = document.createElement("h3");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Publication";
   const facts = document.createElement("dl");
-  facts.className = "scenario-facts";
+  facts.className = "fact-list fact-list--technical scenario-facts";
   facts.append(
     fact("Collection", publication.collection_title || publication.collection_id || "—"),
     fact("Revision", publication.revision || "—"),
@@ -656,7 +660,7 @@ function tacticalSupportSection(item) {
   title.className = "surface-titlebar surface-titlebar--subtle";
   title.textContent = support.name;
   const body = document.createElement("div");
-  body.className = "surface-body";
+  body.className = "surface-body surface-body--compact";
   for (const paragraph of [...support.effects, ...support.restrictions]) {
     const text = document.createElement("p");
     text.className = "detail-copy";
@@ -840,9 +844,9 @@ function seasonRulesSection(item, controller) {
   disclosure.id = "scenario-season-rules";
   disclosure.className = "surface surface--subtle surface--clipped catalog-width scenario-section season-rules";
   const summary = document.createElement("summary");
-  summary.className = "disclosure-toggle";
+  summary.className = "disclosure-toggle disclosure-toggle--panel disclosure-toggle--ruled";
   const title = document.createElement("h2");
-  title.className = "disclosure-title";
+  title.className = "disclosure-title surface-title";
   title.textContent = "Season Rules";
   summary.append(title);
   disclosure.append(summary);
@@ -1120,7 +1124,7 @@ function localProfilesSection(item) {
     const body = document.createElement("div");
     body.className = "surface-body rules-card-stack";
     const stats = document.createElement("dl");
-    stats.className = "scenario-profile-stats";
+    stats.className = "fact-list fact-list--technical fact-list--statistics scenario-profile-stats";
     const movement = fact("MOV", "");
     const movementValue = movement.querySelector("dd");
     movementValue.dataset.profileMovement = JSON.stringify({

@@ -1,29 +1,3 @@
-.army-overview-guide {
-  padding: 0 24px 20px;
-}
-
-.army-overview-guide h3 {
-  margin: 0 0 6px;
-}
-
-.army-overview-guide p {
-  margin: 0;
-  max-width: 76ch;
-}
-
-.army-overview-groups {
-  display: grid;
-  gap: 28px;
-}
-
-.army-overview-group {
-  min-width: 0;
-}
-
-.army-overview-group > .detail-heading {
-  margin: 0 0 12px;
-}
-
 .army-overview-card {
   scroll-margin-block: var(--space-4);
 }
@@ -266,10 +240,6 @@ html:not([data-developer-mode="true"])
 }
 
 @media (max-width: 600px) {
-  .army-overview-guide {
-    padding: 0 16px 16px;
-  }
-
   .fireteam-member-table table {
     --table-heading-padding: 9px 10px;
     --table-cell-padding: 12px 10px;
@@ -648,14 +618,6 @@ html:not([data-developer-mode="true"])
   padding-bottom: 0;
 }
 
-.scenario-catalog-group + .scenario-catalog-group {
-  margin-top: 28px;
-}
-
-.scenario-catalog-group > .detail-heading {
-  margin: 0 0 14px;
-}
-
 .scenario-card-header {
   display: flex;
   align-items: flex-start;
@@ -681,71 +643,6 @@ html:not([data-developer-mode="true"])
   font-family: var(--font-family-mono);
   font-size: var(--font-size-sm);
   font-weight: 500;
-}
-
-.scenario-config {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 20px;
-  padding: 18px 20px;
-}
-
-.scenario-config h2,
-.scenario-config p {
-  margin: 0;
-}
-
-.scenario-config p {
-  max-width: 58ch;
-  margin-top: 5px;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
-}
-
-.scenario-points-field {
-  flex: 0 0 auto;
-  min-width: min(190px, 100%);
-}
-
-.scenario-detail {
-  display: grid;
-  gap: 24px;
-  padding-bottom: 40px;
-}
-
-.season-rules > .disclosure-toggle {
-  padding: 14px 16px;
-}
-
-.season-rules > summary > h2 {
-  font-size: var(--font-size-md);
-}
-
-.season-rules[open]>summary {
-  border-bottom: 1px solid var(--color-border-subtle);
-}
-
-.scenario-profile-stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
-  margin: 0;
-  border: 1px solid var(--color-border-subtle);
-  border-radius: var(--radius-sm);
-}
-
-.scenario-profile-stats .scenario-fact {
-  grid-template-columns: 1fr;
-  gap: var(--space-1);
-  padding: var(--space-2);
-  border: 0;
-  text-align: center;
-}
-
-.scenario-profile-stats .scenario-fact dd {
-  text-align: center;
-  font-weight: 600;
 }
 
 .scenario-decision-trees {
@@ -859,63 +756,6 @@ html:not([data-developer-mode="true"])
   align-items: start;
 }
 
-.scenario-setup-card,
-.scenario-map-card,
-.scenario-objective,
-.scenario-source-issue,
-.scenario-provenance {
-  overflow: hidden;
-}
-
-.scenario-facts {
-  display: grid;
-  margin: 0;
-}
-
-.scenario-fact {
-  display: grid;
-  grid-template-columns: minmax(140px, 1fr) auto;
-  gap: 20px;
-  padding: 11px 16px;
-  border-top: 1px solid var(--color-border-subtle);
-}
-
-.scenario-setup-card .scenario-fact {
-  grid-template-columns: minmax(max-content, 1fr) max-content;
-  gap: 12px;
-}
-
-.scenario-setup-card .scenario-fact dd {
-  white-space: nowrap;
-}
-
-.scenario-setup-card--fixed .scenario-fact {
-  grid-template-columns: minmax(0, 1fr) max-content;
-}
-
-.scenario-fact:first-child {
-  border-top: 0;
-}
-
-.scenario-fact dt,
-.scenario-fact dd {
-  margin: 0;
-}
-
-.scenario-fact dt {
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
-}
-
-.scenario-fact dd {
-  max-width: 38ch;
-  color: var(--color-text-primary);
-  font-family: var(--font-family-mono);
-  font-size: var(--font-size-sm);
-  text-align: right;
-  overflow-wrap: anywhere;
-}
-
 .scenario-fact--source-conflict {
   box-shadow: inset 3px 0 var(--color-status-warning-indicator);
 }
@@ -931,44 +771,8 @@ html:not([data-developer-mode="true"])
   scroll-margin-top: 100px;
 }
 
-#scenario-tactical-support .surface-body {
-  gap: var(--space-2);
-}
-
-#scenario-tactical-support .surface-body > :is(p, ul) {
-  margin-block: 0;
-}
-
-#scenario-tactical-support .rules-source-note {
-  margin-block-start: var(--space-1);
-}
-
 .scenario-map-card {
   margin: 0;
-}
-
-.scenario-marker-dimensions {
-  display: grid;
-  gap: 8px;
-  padding: 10px 16px 16px;
-  border-top: 1px solid var(--color-border-subtle);
-}
-
-.scenario-marker-dimensions h3 {
-  margin: 0;
-  color: var(--color-text-primary);
-  font-size: var(--font-size-sm);
-}
-
-.scenario-marker-dimensions .detail-list {
-  margin: 0;
-  padding-inline-start: 22px;
-  font-size: var(--font-size-sm);
-}
-
-.scenario-marker-dimensions .detail-source {
-  margin: 0;
-  line-height: 1.5;
 }
 
 .scenario-map {
@@ -1044,11 +848,6 @@ svg.scenario-map .label {
   font-weight: 600;
 }
 
-.scenario-rules {
-  display: grid;
-  gap: 12px;
-}
-
 .scenario-objective-choice {
   width: min(100%, 320px);
   margin: 12px 0 20px;
@@ -1071,11 +870,6 @@ svg.scenario-map .label {
 
 .scenario-secondary-heading {
   margin-top: 24px;
-}
-
-.scenario-objective > .surface-titlebar h3 {
-  margin: 0;
-  font-size: var(--font-size-base);
 }
 
 .scenario-objective-timing {
@@ -1105,42 +899,12 @@ svg.scenario-map .label {
   padding: 16px 20px 16px 40px;
 }
 
-.scenario-source-issue {
-  padding: 16px 18px;
-}
-
-.scenario-source-issue h3,
-.scenario-source-issue .detail-copy {
-  margin: 0;
-}
-
-.scenario-source-issue-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-
-.scenario-source-issue h3 {
-  font-size: var(--font-size-base);
-}
-
 .scenario-citations {
   margin: 0;
   padding: 14px 16px;
 }
 
 @media (max-width: 760px) {
-  .scenario-config {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .scenario-points-field {
-    width: 100%;
-  }
-
   .scenario-setup-grid {
     grid-template-columns: 1fr;
   }

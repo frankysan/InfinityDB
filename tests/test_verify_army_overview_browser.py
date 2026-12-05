@@ -130,6 +130,12 @@ def test_pinned_army_overview_cards_and_fragment_navigation(
         assert response is not None and response.status == 200
         page.locator("#army-overview-groups").wait_for(state="visible", timeout=60000)
         assert page.locator(".army-overview-card").count() == len(visible)
+        groups = page.locator("#army-overview-groups")
+        assert groups.evaluate("node => getComputedStyle(node).rowGap") == "28px"
+        assert groups.locator(":scope > .catalog-group").count() > 0
+        assert groups.locator(":scope > .catalog-group").first.evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "12px"
         for army in visible.values():
             card = page.locator(f'[id="army-{_slug(army)}"]')
             assert card.count() == 1, (width, army["name"])

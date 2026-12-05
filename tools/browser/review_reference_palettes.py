@@ -32,6 +32,7 @@ def main() -> int:
             "component-gallery-supplementary", "release-disclosure", "profile-notation",
             "scenario-map-note", "fireteam-filter", "scenario-filter",
             "component-gallery-profiles", "unit-general-profile", "unit-army-heading",
+            "component-gallery-facts", "scenario-setup", "its-catalog",
         ),
     )
     parser.add_argument(
@@ -82,6 +83,9 @@ def main() -> int:
         ))
         cases += [
             ("/component-gallery", "#gallery-profile-layout", "component-gallery-profiles"),
+            ("/component-gallery", "#gallery-fact-list", "component-gallery-facts"),
+            ("/scenarios/domination?army_points=350", ".scenario-setup-card", "scenario-setup"),
+            ("/scenarios?collection=its-18", ".scenario-catalog-group", "its-catalog"),
             ("/units/401?army_id=503", ".general-profile", "unit-general-profile"),
             ("/units/401?army_id=503", ".unit-army-profile[open] > summary", "unit-army-heading"),
             ("/component-gallery", "#gallery-supplementary", "component-gallery-supplementary"),

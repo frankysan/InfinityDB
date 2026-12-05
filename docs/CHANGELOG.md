@@ -56,7 +56,8 @@ are not retroactively relabeled.
   Includes compact native and responsive statistics, fixed-column comparisons
   and shared Unit usage tables, plus a complete reference detail composition,
   peer catalog cards, responsive form controls, supplementary disclosures and
-  reusable Unit profile layouts.
+  reusable Unit profile layouts, grouped catalogs, configuration panels and
+  technical fact lists.
 - **Data processing + Web backend + Web frontend:** Projected current accepted
   catalog comparisons into the Rules database, requiring explicit applicability
   and unambiguous endpoints for semantic comparisons. The catalog detail APIs

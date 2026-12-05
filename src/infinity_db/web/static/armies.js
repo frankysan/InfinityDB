@@ -147,7 +147,7 @@ function render(items) {
   const fragment = document.createDocumentFragment();
   for (const group of groups.values()) {
     const section = document.createElement("section");
-    section.className = "army-overview-group";
+    section.className = "catalog-group army-overview-group";
     const heading = document.createElement("h3");
     heading.className = "detail-heading";
     heading.textContent = group.name;

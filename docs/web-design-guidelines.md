@@ -831,7 +831,20 @@ align at the bottom. Use `catalog-list-body` for responsive catalog insets.
 Use `paired-grid` for equal-width comparison regions that stack at 760px,
 `field` for both explicit and wrapping labels, and `field-action-row` for a
 field and its adjacent action. These patterns should not require page-specific
-control colors or geometry.
+control colors or geometry. `catalog-groups` and `catalog-group` own grouped
+catalog rhythm; `catalog-list-intro` aligns introductory content to the list.
+Use `configuration-panel` with a `configuration-copy` and a shared `field`
+for described selections that stack at 760px. Scenario detail flow uses the
+shared `reference-detail-content` section spacing.
+
+Use `fact-list` and `fact-row` for semantic definition lists of label/value
+facts, with `fact-list--technical` for monospaced values,
+`fact-list--compact` for short fixed-size metrics and
+`fact-list--statistics` for a wrapping grid of centered attributes.
+Use `surface-body--compact` for tight supplementary content panels,
+`surface-body--ruled` for a leading divider, and `surface-title` for a
+heading inside a surface. `disclosure-toggle--panel` supplies shared panel
+insets; `disclosure-toggle--ruled` adds an open-state divider.
 
 Use `disclosure-toggle` on native summary elements for shared open/closed
 indicators and focus treatment, with `disclosure-title` and `disclosure-hint`

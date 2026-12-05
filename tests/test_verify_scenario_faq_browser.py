@@ -416,6 +416,13 @@ def test_survival_horror_runtime(
         assert page.get_by_role("heading", name="Victory conditions", exact=True).is_visible()
         assert not page.get_by_role("heading", name="Objectives", exact=True).count()
         assert page.locator(".scenario-local-profile").count() == 3
+        assert page.locator(".scenario-setup-card .fact-list--wrap-label").count() == 1
+        stats = page.locator(".scenario-local-profile .fact-list--statistics")
+        assert stats.count() == 3
+        assert stats.first.locator(".fact-row").count() == 10
+        assert stats.first.locator("dd").first.evaluate(
+            "node => getComputedStyle(node).textAlign"
+        ) == "center"
         assert page.locator(".scenario-decision-tree").count() == 6
         status, _, body = wsgi_response(
             app, "/api/scenarios/survival-horror?collection=casual-scenarios",
@@ -3342,6 +3349,14 @@ def test_domination_rapid_size_changes_leave_only_final_configuration(
             timeout=30000,
         )
         assert page.locator("#scenario-army-points").input_value() == "350"
+        config = page.locator("#scenario-config.configuration-panel")
+        assert config.evaluate("node => getComputedStyle(node).flexDirection") == (
+            "row" if width > 760 else "column"
+        )
+        assert page.locator(".scenario-setup-card .fact-list--compact").count() == 1
+        assert page.locator("#scenario-content").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "20px"
         assert page.locator(".scenario-setup-card .scenario-fact").nth(
             1
         ).locator("dd").inner_text().splitlines()[0] == "6"
@@ -3416,7 +3431,9 @@ def test_its_scenario_catalog_groups_standard_and_direct_action(
         assert catalog.locator(".scenario-catalog-group > h3").all_text_contents() == [
             "Standard scenarios", "Direct Action scenarios",
         ]
-        groups = catalog.locator(".scenario-catalog-group")
+        groups = catalog.locator(".scenario-catalog-group.catalog-group")
+        assert catalog.evaluate("node => getComputedStyle(node).rowGap") == "28px"
+        assert groups.first.evaluate("node => getComputedStyle(node).rowGap") == "12px"
         standard = groups.nth(0).locator(".scenario-card h4").all_text_contents()
         direct = groups.nth(1).locator(".scenario-card h4").all_text_contents()
         assert len(standard) == standard_count
@@ -4601,6 +4618,8 @@ def test_scenario_season_rules_disclosure(
             disclosure = page.locator("#scenario-season-rules")
             disclosure.wait_for(state="visible", timeout=30000)
             assert not disclosure.evaluate("node => node.open")
+            summary = disclosure.locator("summary.disclosure-toggle--panel")
+            assert summary.evaluate("node => getComputedStyle(node).borderBottomWidth") == "0px"
             skill = disclosure.locator("#rule-skill-civevac")
             assert not skill.is_visible()
             assert not policy_requests

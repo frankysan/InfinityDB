@@ -109,7 +109,7 @@ function scenarioSections(items) {
   ];
   return groups.filter(([, , members]) => members.length).map(([id, title, members]) => {
     const section = document.createElement("section");
-    section.className = "scenario-catalog-group";
+    section.className = "catalog-group scenario-catalog-group";
     const heading = document.createElement("h3");
     heading.id = `scenario-group-${id}`;
     heading.className = "detail-heading";

@@ -96,8 +96,10 @@ Use these links to jump directly to a workstream:
     notes, secondary metadata and single-field filters now use shared styles.
     Unit profile styles now belong to their components rather than the Unit
     route; General, Army profile and loadout tables share narrow detail rows
-    and Army headings reuse the disclosure toggle. Continue individual domain
-    layout review with Army, Scenario and catalog/index pages.
+    and Army headings reuse the disclosure toggle. Army and Scenario catalogs
+    share grouped layout; Scenario uses shared detail flow, selection panels,
+    fact lists, clipping, compact surface bodies and panel disclosures.
+    Continue review with catalog/index and remaining comparison layouts.
   - [ ] Verify remaining distinct layouts (Unit, Army, Scenario, index and
     comparison pages) across mobile/desktop and theme palettes. Do not remove
     a selector solely because its declaration matches an unrelated component.
