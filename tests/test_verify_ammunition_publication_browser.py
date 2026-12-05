@@ -265,35 +265,21 @@ def test_reviewed_base_ammunition_is_linked_without_rewriting_weapon_rolls(
         assert card.locator(
             ".weapon-statline td[data-label='Saving']"
         ).inner_text() == displayed_saving
-        key = card.get_attribute("data-weapon-profile")
-        detail = page.locator(
-            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
-        )
-        assert card.locator(".weapon-ammunition-effects").count() == 0
-        assert detail.count() == 1
-        detail.evaluate("(element) => element.open = true")
-        effect = detail.locator(".weapon-ammunition-effect")
-        assert effect.count() == 1
-        assert effect.locator("h5 a").get_attribute("href") == f"/ammunition/{name}"
-        assert effect.locator("h5").inner_text().strip() == effects[0]["name"]
-        summary_tokens = effects[0]["summary_tokens"]
-        assert effect.locator("p.detail-copy").inner_text().strip() == (
-            _display_summary(effects[0]["summary"], summary_tokens)
-        )
-        for token in summary_tokens:
-            if token["type"] != "reference":
-                continue
-            reference = token["public_reference"]
-            href = reference.get("href") or (
-                f"/{reference['catalog']}/{reference['id']}"
-            )
-            assert effect.locator(
-                f'p.detail-copy a[href="{href}"]'
-            ).filter(has_text=token["label"]).count() >= 1
-        assert effect.locator(".detail-source a").count() == len(
-            effects[0]["citations"]
-        )
-        assert "Follow the printed Weapon profile" in detail.inner_text()
+        assert page.locator(".weapon-ammunition-effects").count() == 0
+        link = ammo_cell.locator("a")
+        link.hover()
+        tooltip = page.locator("#" + link.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.locator("strong").first.inner_text() == "Ammunition:"
+        effect = effects[0]
+        expected = _display_summary(effect["summary"], effect["summary_tokens"])
+        assert tooltip.inner_text().strip() == f"Ammunition: {effect['name']} — {expected}"
+        assert tooltip.locator("a").count() == 0
+        page.mouse.move(0, 0)
+        link.focus()
+        assert tooltip.is_visible()
+        link.press("Enter")
+        page.wait_for_url(f"{ORIGIN}/ammunition/{name}")
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= window.innerWidth + 1"
         )
@@ -376,16 +362,18 @@ def test_reviewed_components_and_shared_rules_render_from_published_api(
             "'.weapon-profile .weapon-statline tbody tr') !== null",
             timeout=20000,
         )
-        cards = page.locator(".weapon-profile").filter(
-            has=page.locator(".weapon-statline td[data-label='Ammunition']")
-            .filter(has_text=api_profile["ammunition"])
-        )
+        candidates = page.locator(".weapon-profile")
         if api_profile.get("mode"):
-            cards = cards.filter(
+            candidates = candidates.filter(
                 has=page.locator("h4").filter(has_text=api_profile["mode"])
             )
-        assert cards.count() == 1, (slug, source_id, api_profile.get("mode"))
-        card = cards.first
+        cards = [
+            card for card in candidates.all()
+            if card.locator(".weapon-statline td[data-label='Ammunition']").inner_text()
+            == api_profile["ammunition"]
+        ]
+        assert len(cards) == 1, (slug, source_id, api_profile.get("mode"))
+        card = cards[0]
         ammo_cell = card.locator(".weapon-statline td[data-label='Ammunition']")
         assert ammo_cell.inner_text().replace(" ", "") == api_profile[
             "ammunition"
@@ -396,27 +384,16 @@ def test_reviewed_components_and_shared_rules_render_from_published_api(
         assert card.locator(".weapon-statline td[data-label='Saving']").inner_text() == (
             f"{saving} × {rolls}"
         )
-        key = card.get_attribute("data-weapon-profile")
-        details = page.locator(
-            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
-        )
-        assert card.locator(".weapon-ammunition-effects").count() == 0
-        assert details.count() == 1
-        assert details.locator("summary").inner_text() == "Ammunition effects (shared rules)"
-        details.evaluate("(element) => element.open = true")
-        effects = details.locator(".weapon-ammunition-effect")
-        assert effects.count() == len(components)
+        assert page.locator(".weapon-ammunition-effects").count() == 0
         for index, effect in enumerate(api_profile["ammunition_effects"]):
-            item = effects.nth(index)
-            assert item.locator("h5 a").get_attribute("href") == expected_links[index]
-            assert item.locator("p.detail-copy").inner_text().strip() == (
-                _display_summary(effect["summary"])
-            )
-            assert item.locator(".detail-source").inner_text().strip()
-            assert item.locator(".detail-source a").count() == len(effect["citations"])
-            assert item.locator("h5").inner_text().strip() == effect["name"]
-        assert "Shared components only" in details.inner_text()
-        assert "Follow the printed Weapon profile" in details.inner_text()
+            link = ammo_cell.locator("a").nth(index)
+            link.hover()
+            tooltip = page.locator("#" + link.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            expected = _display_summary(effect["summary"], effect["summary_tokens"])
+            assert tooltip.inner_text().strip() == f"Ammunition: {effect['name']} — {expected}"
+            assert tooltip.locator("a").count() == 0
+        page.mouse.move(0, 0)
         assert "immunity" not in card.get_attribute("class").lower()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= window.innerWidth + 1"
@@ -427,10 +404,11 @@ def test_reviewed_components_and_shared_rules_render_from_published_api(
 
 
 @pytest.mark.parametrize("width,height", [(1440, 900), (390, 844), (320, 640)])
+@pytest.mark.parametrize("slug", ["plasma-rifle", "plasma-carbine"])
 def test_plasma_saving_attribute_pair_is_not_displayed_as_combined_ammunition(
-    app: Any, browser: Any, width: int, height: int,
+    app: Any, browser: Any, width: int, height: int, slug: str,
 ) -> None:
-    payload = _api(app, "/api/weapons/plasma-rifle")
+    payload = _api(app, f"/api/weapons/{slug}")
     profiles = payload["profiles"] + [
         p for variant in payload.get("weapon_variants", [])
         for p in variant.get("profiles", [])
@@ -441,7 +419,7 @@ def test_plasma_saving_attribute_pair_is_not_displayed_as_combined_ammunition(
     page = browser.new_page(viewport={"width": width, "height": height})
     route_browser_page(page, app, ORIGIN)
     try:
-        page.goto(f"{ORIGIN}/weapons/plasma-rifle", wait_until="domcontentloaded")
+        page.goto(f"{ORIGIN}/weapons/{slug}", wait_until="domcontentloaded")
         page.wait_for_function(
             "() => document.querySelector("
             "'.weapon-profile .weapon-statline tbody tr') !== null",
@@ -451,7 +429,16 @@ def test_plasma_saving_attribute_pair_is_not_displayed_as_combined_ammunition(
         assert cells.count() > 0
         for i in range(cells.count()):
             assert cells.nth(i).inner_text().strip() == "N"
-            assert cells.nth(i).locator('a[href="/ammunition/normal"]').count() == 1
+            link = cells.nth(i).locator('a[href="/ammunition/normal"]')
+            assert link.count() == 1
+            link.hover()
+            tooltip = page.locator("#" + link.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            assert tooltip.inner_text().startswith("Ammunition: Normal")
+            page.mouse.move(0, 0)
+        assert page.locator(".weapon-ammunition-effects").count() == 0
+        if slug == "plasma-carbine":
+            assert page.locator(".weapon-supplements").count() == 0
         saving_cells = page.locator(
             ".weapon-profile .weapon-statline td[data-label='Saving']"
         )

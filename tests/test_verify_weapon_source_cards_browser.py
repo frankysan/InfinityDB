@@ -218,13 +218,14 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         owner = page.locator(f'.weapon-mode-sources[data-weapon-profile="{key}"]')
         chart = owner.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
         assert "N5 Core Rules v5.3, p. 183" in chart.inner_text()
-        ammunition = page.locator(
-            f'.weapon-mode-supplement[data-weapon-profile="{key}"] .weapon-ammunition-effects'
-        )
-        assert card.locator(".weapon-ammunition-effects").count() == 0
-        ammunition.locator("summary").click()
-        assert ammunition.locator(".weapon-ammunition-effect .detail-source a").count() > 0
-        assert "Weapon Chart:" not in ammunition.inner_text()
+        assert page.locator(".weapon-ammunition-effects").count() == 0
+        ammunition = card.locator('td[data-label="Ammunition"] a')
+        ammunition.hover()
+        tooltip = page.locator("#" + ammunition.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.inner_text().startswith("Ammunition: Normal")
+        assert "Weapon Chart:" not in tooltip.inner_text()
+        page.mouse.move(0, 0)
         assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")
         link = chart.locator("a")
         link.focus()
@@ -816,7 +817,8 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
               }
               return [[
                 heading,
-                row.querySelector('.weapon-data-value')?.innerText.trim() ?? ''
+                row.querySelector('.weapon-data-value')?.innerText
+                  .trim().replace(/\\s+/g, ' ') ?? ''
               ]];
             })
           );
@@ -860,7 +862,7 @@ def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
                 """(cards) => cards.map((card) => {
                   const cell = (label) => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
-                  )?.textContent ?? '';
+                  )?.innerText ?? '';
                   const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
                     row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
                   );
@@ -1034,7 +1036,7 @@ def test_all_published_single_profile_weapon_cards_at_mobile_width(
                 """(card) => {
                   const cell = label => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
-                  )?.textContent ?? '';
+                  )?.innerText ?? '';
                   const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
                     row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
                   );

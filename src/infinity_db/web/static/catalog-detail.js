@@ -13,7 +13,6 @@ import {
   gameplayVariantRules,
   levelEffectsSection,
   rulesCitationList,
-  rulesCitationNode,
   rulesReferenceSection,
 } from "./rules-reference.js";
 
@@ -99,27 +98,37 @@ function appendWeaponAmmunition(cell, profile, fallbackReference) {
     cell.textContent = "--";
     return;
   }
+  function appendPart(label, reference) {
+    const href = ruleReferenceHref(reference);
+    if (!href) {
+      cell.append(label);
+      return;
+    }
+    const effect = (profile.ammunition_effects || []).find((item) =>
+      ruleReferenceHref(item.public_reference) === href
+    );
+    const previewTokens = effect ? [
+      { type: "text", text: `**Ammunition:** ${effect.name} — ` },
+      ...(effect.summary_tokens?.length ? effect.summary_tokens
+        : [{ type: "text", text: effect.summary }]),
+    ] : [{ type: "text", text: "**Ammunition:** See the linked reference for its rules." }];
+    appendMaintainedText(cell, [{
+      type: "reference",
+      target: effect?.record_id,
+      label,
+      public_reference: reference,
+      preview_tokens: previewTokens,
+    }]);
+  }
   if (Array.isArray(profile.ammunition_parts)) {
     // All parts come from reviewed metadata IDs, never parsed from display notation.
     for (const part of profile.ammunition_parts) {
-      const href = ruleReferenceHref(part.public_reference);
-      if (href) {
-        const link = document.createElement("a");
-        link.href = href;
-        link.textContent = part.text;
-        cell.append(link);
-      } else {
-        cell.append(part.text);
-      }
+      appendPart(part.text, part.public_reference);
     }
     return;
   }
-  const href = ruleReferenceHref(fallbackReference);
-  if (href) {
-    const link = document.createElement("a");
-    link.href = href;
-    link.textContent = text(profile.ammunition);
-    cell.append(link);
+  if (ruleReferenceHref(fallbackReference)) {
+    appendPart(text(profile.ammunition), fallbackReference);
   } else {
     cell.textContent = text(profile.ammunition);
   }
@@ -135,56 +144,6 @@ function weaponPropertyLinks(profile) {
     }));
   }
   return badges;
-}
-
-function weaponAmmunitionEffects(profile) {
-  const effects = profile.ammunition_effects;
-  if (!Array.isArray(effects) || !effects.length) return null;
-  // These descriptions and citations are copied from canonical Ammunition
-  // records by the API. Do not interpret combined rolls or target effects here.
-  const details = document.createElement("details");
-  details.className = "detail-fact-group weapon-ammunition-effects";
-  const heading = document.createElement("summary");
-  heading.textContent = "Ammunition effects (shared rules)";
-  const list = document.createElement("div");
-  list.className = "weapon-ammunition-effect-list";
-  for (const effect of effects) {
-    const item = document.createElement("div");
-    item.className = "weapon-ammunition-effect";
-    const title = document.createElement("h5");
-    const href = ruleReferenceHref(effect.public_reference);
-    if (href) {
-      // Use the standard reference preview/touch navigation contract.
-      appendMaintainedText(title, [{
-        type: "reference",
-        target: effect.record_id,
-        label: effect.name,
-        public_reference: effect.public_reference,
-        preview_tokens: effect.summary_tokens || [{ type: "text", text: effect.summary }],
-      }]);
-    } else {
-      title.textContent = effect.name;
-    }
-    const description = document.createElement("p");
-    description.className = "detail-copy";
-    appendMaintainedText(description, effect.summary_tokens, effect.summary);
-    item.append(title, description);
-    if (effect.citations?.length) {
-      const citations = document.createElement("p");
-      citations.className = "detail-source";
-      for (const [index, citation] of effect.citations.entries()) {
-        if (index) citations.append(" · ");
-        citations.append(rulesCitationNode(citation));
-      }
-      item.append(citations);
-    }
-    list.append(item);
-  }
-  const caveat = document.createElement("p");
-  caveat.className = "detail-source";
-  caveat.textContent = "Shared components only. Follow the printed Weapon profile and any specific rules for modes, Saving Rolls, target conditions, and exceptions.";
-  details.append(heading, list, caveat);
-  return details;
 }
 
 function groupWeaponProperties(references) {
@@ -527,8 +486,6 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
             label: "Weapon Chart: ",
           }));
         }
-        const sharedEffects = weaponAmmunitionEffects(profile);
-        if (sharedEffects) supplements.append(sharedEffects);
       }
 
       const modifiers = rangeBands.map((maximum) => rangeModifier(profile.ranges, maximum));

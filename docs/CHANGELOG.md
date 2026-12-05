@@ -24,6 +24,8 @@ are not retroactively relabeled.
   Omitted redundant name headings for unambiguous single-profile Weapons.
   Moved Weapon Properties and Traits into their owning card or mode header
   as linked badges, and improved spacing between detail sections.
+- **Weapons:** Replaced repeated shared Ammunition rule sections with canonical
+  previews on individual Ammunition statline links.
 - **Rules tags:** Distinguished Skill types, Labels, Traits and Weapon Properties
   with colored outlines and consistently labelled reference previews.
 - **Catalog references:** Added reviewed comparisons between Skills, Weapons

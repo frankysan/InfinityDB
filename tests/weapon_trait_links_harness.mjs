@@ -25,6 +25,15 @@ const { render, groupProperties, renderAmmo } = vm.runInNewContext(
   {
     document, encodeURIComponent, text: (value) => value == null ? "—" : String(value),
     withoutWeaponFootnotes,
+    appendMaintainedText(cell, tokens) {
+      for (const token of tokens) {
+        cell.append({
+          tag: "a", textContent: token.label,
+          href: `/${token.public_reference.catalog}/${token.public_reference.id}`,
+          tokens: token.preview_tokens,
+        });
+      }
+    },
     ruleTag(label, kind, { href }) {
       return { tag: href ? "a" : "span", textContent: label, href,
         className: `rule-tag rule-tag--${kind}` };
@@ -96,6 +105,12 @@ assert(stateOutput.children.includes("Unknown / Stunned"));
 const ammoCell = fragment();
 renderAmmo(ammoCell, {
   ammunition: "AP+DA",
+  ammunition_effects: [
+    { name: "Armor Piercing", summary: "AP effect",
+      public_reference: { catalog: "ammunition", id: "ap" } },
+    { name: "Double Action", summary: "DA effect",
+      public_reference: { catalog: "ammunition", id: "da" } },
+  ],
   ammunition_parts: [
     { text: "AP", public_reference: { catalog: "ammunition", id: "ap" } },
     { text: "+" },
@@ -106,6 +121,9 @@ assert.deepEqual(ammoCell.children.map((item) =>
   typeof item === "string" ? item : [item.textContent, item.href]), [
   ["AP", "/ammunition/ap"], "+", ["DA", "/ammunition/da"],
 ]);
+assert.equal(ammoCell.children[0].tokens[0].text, "**Ammunition:** Armor Piercing — ");
+assert.equal(ammoCell.children[0].tokens[1].text, "AP effect");
+assert.equal(ammoCell.children[2].tokens[1].text, "DA effect");
 const unknownAmmo = fragment();
 renderAmmo(unknownAmmo, { ammunition: "AP/DA" }, null);
 assert.equal(unknownAmmo.textContent, "AP/DA");

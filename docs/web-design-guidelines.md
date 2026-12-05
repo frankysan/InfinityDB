@@ -112,9 +112,10 @@ header for a single profile, or the corresponding mode header for multiple
 profiles. Keep Labels, States, unresolved Army properties and object statistics
 in the exact mode body. Preserve semantic reference links and previews, wrap
 badges on narrow screens, and do not duplicate them in the body. Use the same
-detail-page section spacing as Skill pages. Group supplementary Ammunition and
-mode rules, chart citations and footnotes outside the card under explicit
-owning profile names where needed.
+detail-page section spacing as Skill pages. Show shared Ammunition summaries
+as typed previews on the statline links rather than duplicate supplementary
+sections. Group mode rules, chart citations and footnotes outside the card
+under explicit owning profile names where needed.
 Do not repeat the card title as a mode heading for an identically named single
 profile, or repeat the page title in its supplementary rule or source headings.
 Use the heading Uses for a sole identically named Unit usage variant. With
@@ -377,7 +378,11 @@ metadata; keep operators such as `+` as literal text. Do not split names in
 JavaScript, treat a `/` as a generic composition operator, or infer Ammunition
 components from Saving Roll notation such as `ARM/2 × 2`. If the server has no
 reviewed component reference, leave the source name readable without fabricating
-a destination. The Ammunition detail page remains the canonical semantic owner.
+a destination. Each linked component previews its canonical name and summary
+under a bold Ammunition prefix, using the existing hover, focus and touch
+contract. The Ammunition detail page remains the canonical semantic owner,
+including its complete rules and citations. Do not duplicate these descriptions
+as shared-effects sections on Weapon pages.
 
 ### Weapon Properties and their rules origins
 
