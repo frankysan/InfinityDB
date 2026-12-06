@@ -96,6 +96,8 @@ are not retroactively relabeled.
   Omitted redundant Effects headings from ordinary mission rule prose.
   Integrated the game-size selector into the Setup heading and grouped physical
   marker requirements with table-preparation facts rather than map notes.
+  Simplified fixed objective awards and shared scoring timing; corrected the
+  displayed timing of immediately scored objectives.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

@@ -44,7 +44,7 @@ const context = vm.createContext({
 vm.runInContext(fs.readFileSync(source, "utf8").replace(/^import .*;$/gm, ""), context);
 
 const objective = (id, name) => ({
-  id, name, maximumPoints: 2, timing: "end-of-game",
+  id, name, maximumPoints: 2, timing: "end-of-game", aggregation: "exclusive",
   awards: [{ objectivePoints: 2, condition: { kind: "reviewed-prose", text: name } }],
 });
 context.item = {
@@ -84,4 +84,27 @@ assert.equal(secondary.children.length, 1, "Secondary scoring must remain visibl
 context.item = { objectives: [objective("alone", "Standard objective")] };
 const ordinary = vm.runInContext("objectivesSection(item)", context);
 assert.equal(ordinary.children.length, 2, "Ordinary scenarios use the unchanged objective layout");
+const simple = ordinary.children[1].children[0];
+assert.equal(simple.children[0].children[1].textContent, "2 OP");
+assert.equal(simple.children[1].children[1].children[0].children.length, 1);
+const immediate = context.objectiveCard({ ...objective("now", "Score now"), timing: "immediate" });
+assert.equal(immediate.children[1].children[0].textContent, "Scored immediately");
+const round = context.objectiveCard({
+  ...objective("round", "Score per round"), timing: "end-of-round",
+  maximumPoints: 6, maximumPointsPerRound: 2,
+});
+assert.equal(round.children[0].children[1].textContent, "6 OP max");
+assert.equal(round.children[1].children[0].textContent, "End of each Game Round · 2 OP max per round");
+const cumulative = context.objectiveCard({ ...objective("each", "Score each"), aggregation: "cumulative" });
+assert.equal(cumulative.children[0].children[1].textContent, "2 OP max");
+assert.equal(cumulative.children[1].children[1].children[0].children[0].textContent, "2 OP");
+context.item = { objectives: [objective("one", "First"), objective("two", "Second")] };
+const shared = vm.runInContext("objectivesSection(item)", context);
+assert.equal(shared.children[1].textContent, "Scoring: End of game.");
+assert.equal(shared.children[2].children[0].children[1].children.length, 1);
+context.item.objectives[1].timing = "immediate";
+const mixed = vm.runInContext("objectivesSection(item)", context);
+assert.equal(mixed.children.length, 2);
+assert.equal(mixed.children[1].children[0].children[1].children[0].textContent, "End of game");
+assert.equal(mixed.children[1].children[1].children[1].children[0].textContent, "Scored immediately");
 fs.writeSync(1, "scenario Main Objective selection: passed\n");

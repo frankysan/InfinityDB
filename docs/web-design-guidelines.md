@@ -881,9 +881,12 @@ the setup results during loading and group physical marker requirements with
 forces and table facts, leaving map-specific notes with the battlefield. Keep setup maps, objective
 card grids and local profiles with decision graphs at catalog width; use reading
 width for ordinary mission prose, end conditions, season rules and citations.
-Present scoring with shared `reference-card` headers and compact surface bodies,
-and place end conditions after objectives or victory conditions, before the
-mission rule definitions. Separate Scenario rules from Scenario Skills. Use
+Present scoring with shared `reference-card` headers and compact surface bodies.
+Display identical scoring timing once per objective grid; retain separate timing
+for mixed grids. A single exclusive award equal to its total cap can show its
+score once in the header, except for recurring round scoring. Keep cumulative,
+tiered and per-round scoring limits explicit. Place end conditions after
+objectives or victory conditions, before the mission rule definitions. Separate Scenario rules from Scenario Skills. Use
 shared prose headings for general mission rules and definition cards for typed
 catalog items. In prose, omit the Effects heading when neither Requirements nor
 Restrictions needs a separate gameplay fact heading; keep the effects themselves

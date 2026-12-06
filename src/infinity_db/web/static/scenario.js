@@ -425,7 +425,13 @@ function conditionNode(condition) {
   return node;
 }
 
-function objectiveCard(objective) {
+const objectiveTimingLabels = {
+  immediate: "Scored immediately",
+  "end-of-round": "End of each Game Round",
+  "end-of-game": "End of game",
+};
+
+function objectiveCard(objective, sharedTiming = null) {
   const card = document.createElement("article");
   card.className = "surface surface--subtle surface--clipped reference-card scenario-objective";
   const header = document.createElement("header");
@@ -434,28 +440,57 @@ function objectiveCard(objective) {
   appendMaintainedText(title, objective.name_tokens, objective.name);
   const cap = document.createElement("span");
   cap.className = "detail-badge";
-  cap.textContent = `${objective.maximumPoints} OP max`;
+  const awards = objective.awards || [];
+  const singleAward = objective.aggregation === "exclusive"
+    && objective.timing !== "end-of-round"
+    && awards.length === 1 && awards[0].objectivePoints === objective.maximumPoints;
+  cap.textContent = `${objective.maximumPoints} OP${singleAward ? "" : " max"}`;
   header.append(title, cap);
   const timing = document.createElement("p");
   timing.className = "detail-source scenario-objective-timing";
-  const timingLabel = objective.timing === "end-of-round" ? "End of each Game Round" : "End of game";
-  timing.textContent = objective.maximumPointsPerRound
-    ? `${timingLabel} · ${objective.maximumPointsPerRound} OP max per round`
-    : timingLabel;
+  const timingParts = [];
+  if (objective.timing !== sharedTiming) {
+    timingParts.push(objectiveTimingLabels[objective.timing]);
+  }
+  if (objective.maximumPointsPerRound != null) {
+    timingParts.push(`${objective.maximumPointsPerRound} OP max per round`);
+  }
+  timing.textContent = timingParts.join(" · ");
   const list = document.createElement("ul");
   list.className = "scenario-awards detail-list";
-  for (const award of objective.awards || []) {
+  for (const award of awards) {
     const row = document.createElement("li");
-    const points = document.createElement("strong");
-    points.textContent = `${award.objectivePoints} OP`;
-    row.append(points, document.createTextNode(" — "), conditionNode(award.condition));
+    if (!singleAward) {
+      const points = document.createElement("strong");
+      points.textContent = `${award.objectivePoints} OP`;
+      row.append(points, document.createTextNode(" — "));
+    }
+    row.append(conditionNode(award.condition));
     list.append(row);
   }
   const body = document.createElement("div");
   body.className = "surface-body surface-body--compact";
-  body.append(timing, list);
+  if (timingParts.length) body.append(timing);
+  body.append(list);
   card.append(header, body);
   return card;
+}
+
+function appendObjectiveGrid(container, objectives) {
+  const commonTiming = objectives.length > 1
+    && objectives.every((objective) => objective.timing === objectives[0].timing)
+    ? objectives[0].timing : null;
+  if (commonTiming) {
+    const note = document.createElement("p");
+    note.className = "detail-copy";
+    note.textContent = commonTiming === "immediate"
+      ? "Scored immediately." : `Scoring: ${objectiveTimingLabels[commonTiming]}.`;
+    container.append(note);
+  }
+  const grid = document.createElement("div");
+  grid.className = "card-grid scenario-objective-grid";
+  grid.append(...objectives.map((objective) => objectiveCard(objective, commonTiming)));
+  container.append(grid);
 }
 
 function objectivesSection(item) {
@@ -465,10 +500,7 @@ function objectivesSection(item) {
   const wrapper = section("Objectives");
   wrapper.classList.replace("reading-width", "catalog-width");
   if (!selection) {
-    const grid = document.createElement("div");
-    grid.className = "card-grid scenario-objective-grid";
-    grid.append(...objectives.map(objectiveCard));
-    wrapper.append(grid);
+    appendObjectiveGrid(wrapper, objectives);
     return wrapper;
   }
   const explanation = document.createElement("p");
@@ -510,10 +542,8 @@ function objectivesSection(item) {
     const heading = document.createElement("h3");
     heading.className = "detail-fact-heading";
     heading.textContent = group.name;
-    const grid = document.createElement("div");
-    grid.className = "card-grid scenario-objective-grid";
-    grid.append(...group.objectiveIds.map((id) => objectiveCard(byId.get(id))));
-    region.append(heading, grid);
+    region.append(heading);
+    appendObjectiveGrid(region, group.objectiveIds.map((id) => byId.get(id)));
     mainGroups.append(region);
   }
   const updateGroups = () => {
@@ -531,10 +561,8 @@ function objectivesSection(item) {
     const heading = document.createElement("h3");
     heading.className = "detail-fact-heading";
     heading.textContent = "Secondary and Classified Objectives";
-    const grid = document.createElement("div");
-    grid.className = "card-grid scenario-objective-grid";
-    grid.append(...other.map(objectiveCard));
-    wrapper.append(heading, grid);
+    wrapper.append(heading);
+    appendObjectiveGrid(wrapper, other);
   }
   return wrapper;
 }
