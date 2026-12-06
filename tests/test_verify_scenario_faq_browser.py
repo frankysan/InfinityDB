@@ -3378,6 +3378,8 @@ def test_domination_rapid_size_changes_leave_only_final_configuration(
         assert config.evaluate("node => getComputedStyle(node).flexDirection") == (
             "row" if width > 760 else "column"
         )
+        assert page.get_by_role("heading", name="Setup", exact=True).count() == 1
+        assert config.evaluate("node => getComputedStyle(node).padding") == "0px"
         assert page.locator(".scenario-setup-card .fact-list--compact").count() == 1
         assert page.locator("#scenario-content").evaluate(
             "node => getComputedStyle(node).rowGap"
@@ -4429,6 +4431,8 @@ def test_core_scenario_marker_sizes_are_visible_and_physically_fixed(
                 assert marker.count() == 0
                 continue
             assert marker.count() == 1
+            assert page.locator(".scenario-map-card .scenario-marker-dimensions").count() == 0
+            assert marker.locator("..").locator(".scenario-setup-card").count() == 1
             for unit in ("in", "cm"):
                 page.evaluate(
                     """async (unit) => {

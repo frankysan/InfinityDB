@@ -808,6 +808,13 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   margin-bottom: var(--detail-section-gap);
 }
 
+/* A section heading with its persistent selection control, without a panel. */
+.configuration-panel--inline {
+  align-items: end;
+  padding: 0;
+  margin-bottom: var(--detail-group-gap);
+}
+
 .configuration-copy > :is(h2, h3, p) {
   margin: 0;
 }

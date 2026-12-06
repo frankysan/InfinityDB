@@ -94,6 +94,8 @@ are not retroactively relabeled.
   prose from Skill cards, shortened the standard Specialist Troops reference,
   and linked to Skill detail pages instead of repeating their citations.
   Omitted redundant Effects headings from ordinary mission rule prose.
+  Integrated the game-size selector into the Setup heading and grouped physical
+  marker requirements with table-preparation facts rather than map notes.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

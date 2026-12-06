@@ -873,8 +873,12 @@ field and its adjacent action. These patterns should not require page-specific
 control colors or geometry. `catalog-groups` and `catalog-group` own grouped
 catalog rhythm; `catalog-list-intro` aligns introductory content to the list.
 Use `configuration-panel` with a `configuration-copy` and a shared `field`
-for described selections that stack at 760px. Scenario detail flow uses the
-shared `reference-detail-content` section spacing. Keep setup maps, objective
+for described selections that stack at 760px. Use `configuration-panel--inline`
+for a persistent selection alongside a section heading without a surrounding
+card or repeated introduction. Scenario detail flow uses the shared
+`reference-detail-content` section spacing. Keep the game-size selector above
+the setup results during loading and group physical marker requirements with
+forces and table facts, leaving map-specific notes with the battlefield. Keep setup maps, objective
 card grids and local profiles with decision graphs at catalog width; use reading
 width for ordinary mission prose, end conditions, season rules and citations.
 Present scoring with shared `reference-card` headers and compact surface bodies,

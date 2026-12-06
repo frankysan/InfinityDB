@@ -141,7 +141,7 @@ function setupCard(item) {
   heading.textContent = "Forces and table";
   const facts = document.createElement("dl");
   facts.className = "fact-list fact-list--technical fact-list--compact scenario-facts";
-  if (item.setup?.fixed_setup) facts.classList.add("fact-list--wrap-label");
+  facts.classList.add("fact-list--wrap-label");
   const gameSize = item.setup?.game_size || {};
   const geometry = item.placement?.geometry || {};
   const table = geometry.table || {};
@@ -314,41 +314,46 @@ function mapCard(item) {
     }
     figure.append(note);
   }
-  const markers = item.placement?.marker_dimensions || [];
-  if (markers.length) {
-    const dimensions = document.createElement("div");
-    dimensions.className = "surface-body surface-body--compact surface-body--ruled scenario-marker-dimensions";
-    const title = document.createElement("h3");
-    title.className = "surface-title surface-title--small";
-    const schematic = markers.some((marker) => marker.diameter_mm == null);
-    title.textContent = schematic ? "Objective markers" : "Physical marker sizes";
-    const list = document.createElement("ul");
-    list.className = "detail-list";
-    for (const marker of markers) {
-      const row = document.createElement("li");
-      row.textContent = marker.diameter_mm == null
-        ? `${marker.count} × ${marker.name} — ${marker.size_status === "source-conflict"
-          ? "conflicting physical sizes in official sources" : "physical size not specified"}`
-        : `${marker.count} × ${marker.name} — ${marker.diameter_mm} mm ${marker.size_status === "token-or-model"
-          ? "token diameter (S2 Model alternative)"
-          : marker.size_status === "token-or-civilian-model"
-            ? "token diameter (Civilian Model alternative)" : "diameter"}`;
-      list.append(row);
-    }
-    const note = document.createElement("p");
-    note.className = "detail-source";
-    const measured = markers.find((marker) => marker.diameter_mm != null);
-    if (measured?.citation) {
-      note.append("Token diameters, not scoring area sizes · ");
-      note.append(rulesCitationNode(measured.citation));
-    }
-    if (schematic) {
-      note.append(" Markers with an unspecified or disputed diameter show placement only. See the mission rules and source notes.");
-    }
-    dimensions.append(title, list, note);
-    figure.append(dimensions);
-  }
   return figure;
+}
+
+function markerCard(item) {
+  const markers = item.placement?.marker_dimensions || [];
+  if (!markers.length) return null;
+  const card = document.createElement("section");
+  card.className = "surface surface--subtle surface--clipped scenario-marker-dimensions";
+  const dimensions = document.createElement("div");
+  dimensions.className = "surface-body surface-body--compact";
+  const title = document.createElement("h3");
+  title.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
+  const schematic = markers.some((marker) => marker.diameter_mm == null);
+  title.textContent = schematic ? "Objective markers" : "Physical marker sizes";
+  const list = document.createElement("ul");
+  list.className = "detail-list";
+  for (const marker of markers) {
+    const row = document.createElement("li");
+    row.textContent = marker.diameter_mm == null
+      ? `${marker.count} × ${marker.name} — ${marker.size_status === "source-conflict"
+        ? "conflicting physical sizes in official sources" : "physical size not specified"}`
+      : `${marker.count} × ${marker.name} — ${marker.diameter_mm} mm ${marker.size_status === "token-or-model"
+        ? "token diameter (S2 Model alternative)"
+        : marker.size_status === "token-or-civilian-model"
+          ? "token diameter (Civilian Model alternative)" : "diameter"}`;
+    list.append(row);
+  }
+  const note = document.createElement("p");
+  note.className = "detail-source";
+  const measured = markers.find((marker) => marker.diameter_mm != null);
+  if (measured?.citation) {
+    note.append("Token diameters, not scoring area sizes · ");
+    note.append(rulesCitationNode(measured.citation));
+  }
+  if (schematic) {
+    note.append(" Markers with an unspecified or disputed diameter show placement only. See the mission rules and source notes.");
+  }
+  dimensions.append(list, note);
+  card.append(title, dimensions);
+  return card;
 }
 
 const metricLabels = {
@@ -1224,9 +1229,19 @@ function render(item, faqItems, controller) {
   updateDocumentIdentity(item);
   const placement = document.createElement("div");
   placement.className = "scenario-setup-grid";
-  placement.append(setupCard(item), mapCard(item));
-  const setup = section("Setup", placement);
-  setup.classList.replace("reading-width", "catalog-width");
+  const preparation = document.createElement("div");
+  preparation.className = "section-stack";
+  preparation.append(setupCard(item));
+  const markers = markerCard(item);
+  if (markers) preparation.append(markers);
+  placement.append(preparation, mapCard(item));
+  const setup = item.selected_army_points == null
+    ? section("Setup", placement) : document.createElement("section");
+  setup.className = "detail-group catalog-width scenario-section";
+  if (item.selected_army_points != null) {
+    setup.setAttribute("aria-labelledby", "scenario-config-heading");
+    setup.append(placement);
+  }
   const sections = [
     setup,
     objectivesSection(item),
