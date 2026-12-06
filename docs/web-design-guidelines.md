@@ -874,7 +874,13 @@ control colors or geometry. `catalog-groups` and `catalog-group` own grouped
 catalog rhythm; `catalog-list-intro` aligns introductory content to the list.
 Use `configuration-panel` with a `configuration-copy` and a shared `field`
 for described selections that stack at 760px. Scenario detail flow uses the
-shared `reference-detail-content` section spacing. Use `section-stack` for
+shared `reference-detail-content` section spacing. Keep setup maps, objective
+card grids and local profiles with decision graphs at catalog width; use reading
+width for ordinary mission prose, end conditions, season rules and citations.
+Present scoring with shared `reference-card` headers and compact surface bodies,
+and place end conditions after objectives or victory conditions, before the
+mission rule definitions. Retain the distinct battlefield and decision graph
+geometry. Use `section-stack` for
 a shrinkable single-column layout of peer panels, with a default detail
 section gap or a locally scoped `--section-stack-gap`. Use
 `surface-titlebar--stacked` where a panel heading and adjacent metadata

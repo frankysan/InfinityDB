@@ -756,55 +756,12 @@ svg.scenario-map .label {
   margin: 12px 0 20px;
 }
 
-.scenario-objective-sets {
-  display: grid;
-  gap: 20px;
-}
-
-.scenario-objective-set[hidden] {
-  display: none;
-}
-
-.scenario-objective-set > h3,
-.scenario-secondary-heading {
-  margin: 0 0 10px;
-  font-size: var(--font-size-base);
-}
-
-.scenario-secondary-heading {
-  margin-top: 24px;
-}
-
-.scenario-objective-timing {
-  margin: 0;
-  padding: 12px 16px 0;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-xs);
-  text-transform: uppercase;
-  letter-spacing: .06em;
-}
-
-.scenario-awards {
-  margin: 0;
-  padding: 12px 18px 16px 36px;
-}
-
 .scenario-awards strong {
   color: var(--color-text-primary);
 }
 
 .scenario-rules .detail-section {
   width: 100%;
-}
-
-.scenario-end-list {
-  margin: 0;
-  padding: 16px 20px 16px 40px;
-}
-
-.scenario-citations {
-  margin: 0;
-  padding: 14px 16px;
 }
 
 @media (max-width: 760px) {

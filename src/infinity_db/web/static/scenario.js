@@ -80,7 +80,7 @@ function populatePoints(item) {
 
 function section(title, ...children) {
   const wrapper = document.createElement("section");
-  wrapper.className = "detail-group catalog-width scenario-section";
+  wrapper.className = "detail-group reading-width scenario-section";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = title;
@@ -422,18 +422,17 @@ function conditionNode(condition) {
 
 function objectiveCard(objective) {
   const card = document.createElement("article");
-  card.className = "surface surface--subtle surface--clipped scenario-objective";
+  card.className = "surface surface--subtle surface--clipped reference-card scenario-objective";
   const header = document.createElement("header");
-  header.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
+  header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
   const title = document.createElement("h3");
-  title.className = "surface-title";
   appendMaintainedText(title, objective.name_tokens, objective.name);
   const cap = document.createElement("span");
   cap.className = "detail-badge";
   cap.textContent = `${objective.maximumPoints} OP max`;
   header.append(title, cap);
   const timing = document.createElement("p");
-  timing.className = "scenario-objective-timing";
+  timing.className = "detail-source scenario-objective-timing";
   const timingLabel = objective.timing === "end-of-round" ? "End of each Game Round" : "End of game";
   timing.textContent = objective.maximumPointsPerRound
     ? `${timingLabel} · ${objective.maximumPointsPerRound} OP max per round`
@@ -447,7 +446,10 @@ function objectiveCard(objective) {
     row.append(points, document.createTextNode(" — "), conditionNode(award.condition));
     list.append(row);
   }
-  card.append(header, timing, list);
+  const body = document.createElement("div");
+  body.className = "surface-body surface-body--compact";
+  body.append(timing, list);
+  card.append(header, body);
   return card;
 }
 
@@ -455,14 +457,15 @@ function objectivesSection(item) {
   const objectives = item.objectives || [];
   const selection = item.objective_selection;
   if (!objectives.length && !selection) return null;
+  const wrapper = section("Objectives");
+  wrapper.classList.replace("reading-width", "catalog-width");
   if (!selection) {
     const grid = document.createElement("div");
     grid.className = "card-grid scenario-objective-grid";
     grid.append(...objectives.map(objectiveCard));
-    return section("Objectives", grid);
+    wrapper.append(grid);
+    return wrapper;
   }
-
-  const wrapper = section("Objectives");
   const explanation = document.createElement("p");
   explanation.className = "detail-copy";
   explanation.textContent = "Each player chooses a different Main Objective. "
@@ -494,12 +497,13 @@ function objectivesSection(item) {
   const byId = new Map(objectives.map((objective) => [objective.id, objective]));
   const selectedIds = new Set(selection.sets.flatMap((group) => group.objectiveIds));
   const mainGroups = document.createElement("div");
-  mainGroups.className = "scenario-objective-sets";
+  mainGroups.className = "section-stack scenario-objective-sets";
   for (const group of selection.sets) {
     const region = document.createElement("section");
-    region.className = "scenario-objective-set";
+    region.className = "detail-group catalog-width scenario-objective-set";
     region.dataset.objectiveSet = group.id;
     const heading = document.createElement("h3");
+    heading.className = "detail-fact-heading";
     heading.textContent = group.name;
     const grid = document.createElement("div");
     grid.className = "card-grid scenario-objective-grid";
@@ -520,7 +524,7 @@ function objectivesSection(item) {
   const other = objectives.filter((objective) => !selectedIds.has(objective.id));
   if (other.length) {
     const heading = document.createElement("h3");
-    heading.className = "scenario-secondary-heading";
+    heading.className = "detail-fact-heading";
     heading.textContent = "Secondary and Classified Objectives";
     const grid = document.createElement("div");
     grid.className = "card-grid scenario-objective-grid";
@@ -580,14 +584,17 @@ function endConditionText(entry) {
 
 function endSection(item) {
   const list = document.createElement("ul");
-  list.className = "surface surface--subtle scenario-end-list detail-list";
+  list.className = "scenario-end-list detail-list";
   for (const entry of item.end_conditions || []) {
     const row = document.createElement("li");
     if (entry.condition?.text) appendMaintainedText(row, entry.condition.text_tokens, entry.condition.text);
     else row.textContent = endConditionText(entry);
     list.append(row);
   }
-  return section("End of the scenario", list);
+  const panel = document.createElement("div");
+  panel.className = "surface surface--subtle surface-body surface-body--compact";
+  panel.append(list);
+  return section("End of the scenario", panel);
 }
 
 function issuesSection(item) {
@@ -621,7 +628,7 @@ function issuesSection(item) {
 function sourcesSection(item) {
   if (!(item.citations || []).length) return null;
   const citations = document.createElement("p");
-  citations.className = "surface surface--subtle scenario-citations detail-source";
+  citations.className = "scenario-citations detail-source rules-source-citations";
   for (const [index, citation] of item.citations.entries()) {
     if (index) citations.append(" · ");
     citations.append(rulesCitationNode(citation));
@@ -842,7 +849,7 @@ function seasonRulesSection(item, controller) {
   if (!publication?.collection_id?.startsWith("its-")) return null;
   const disclosure = document.createElement("details");
   disclosure.id = "scenario-season-rules";
-  disclosure.className = "surface surface--subtle surface--clipped catalog-width scenario-section season-rules";
+  disclosure.className = "surface surface--subtle surface--clipped reading-width scenario-section season-rules";
   const summary = document.createElement("summary");
   summary.className = "disclosure-toggle disclosure-toggle--panel disclosure-toggle--ruled";
   const title = document.createElement("h2");
@@ -1178,7 +1185,9 @@ function localProfilesSection(item) {
     card.append(heading, body);
     group.append(card);
   }
-  return section("Slasher profiles", group);
+  const wrapper = section("Slasher profiles", group);
+  wrapper.classList.replace("reading-width", "catalog-width");
+  return wrapper;
 }
 
 function render(item, faqItems, controller) {
@@ -1186,16 +1195,18 @@ function render(item, faqItems, controller) {
   const placement = document.createElement("div");
   placement.className = "scenario-setup-grid";
   placement.append(setupCard(item), mapCard(item));
+  const setup = section("Setup", placement);
+  setup.classList.replace("reading-width", "catalog-width");
   const sections = [
-    section("Setup", placement),
-    tacticalSupportSection(item),
+    setup,
     objectivesSection(item),
     victorySection(item),
+    endSection(item),
     rulesSection(item),
+    tacticalSupportSection(item),
     localProfilesSection(item),
     seasonRulesSection(item, controller),
     faqRulingsSection(faqItems),
-    endSection(item),
     issuesSection(item),
     sourcesSection(item),
     provenanceSection(item),

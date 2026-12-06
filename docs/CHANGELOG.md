@@ -88,6 +88,9 @@ are not retroactively relabeled.
   surface shadows while preserving the stronger reference-card treatment.
 - **Web frontend:** Moved the Orders and AROs declaration matrix and its
   navigation links into Developer mode.
+- **Web frontend:** Refined Scenario detail hierarchy with shared scoring
+  cards, reading-width rule sections and end conditions alongside scoring;
+  retained wider maps and local profile decision graphs.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

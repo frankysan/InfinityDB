@@ -3680,8 +3680,20 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             svg = _rendered_scenario_image(page)
             assert svg.attrib["viewBox"] == f"0 0 {table_width} {table_height}"
             assert len(svg.findall("{http://www.w3.org/2000/svg}rect[@class='table']")) == 1
-            assert page.locator(".scenario-objective").count() == objective_count
+            objectives = page.locator(".scenario-objective.reference-card")
+            assert objectives.count() == objective_count
+            assert objectives.locator(":scope > .surface-body > .scenario-awards").count() == (
+                objective_count
+            )
             assert page.locator(".scenario-rules > article").count() == rule_count
+            assert page.locator(".scenario-rules").locator("..").evaluate(
+                "node => node.classList.contains('reading-width')"
+            )
+            headings = page.locator("#scenario-content > section > h2").all_inner_texts()
+            assert headings.index("Objectives") < headings.index("End of the scenario")
+            assert headings.index("End of the scenario") < headings.index(
+                "Scenario rules and Skills"
+            )
             assert page.locator(".scenario-citations a").count() >= 1
             assert f"p. {source_page}" in page.locator(
                 ".scenario-citations"
