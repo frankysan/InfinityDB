@@ -9095,42 +9095,42 @@
     },
     "scenario:casual-scenarios@2026.10.29:survival-horror": {
       "status": "reviewed-no-comparison",
-      "fingerprint": "68adefc11479bbef0be6ed264259c0486fe47ffc108269a940f4acc6fc08d96d",
+      "fingerprint": "f468e55af92e43219568b0c8c1b07214f051b8135feb3edaed99d2b5eb3019b9",
       "reason": "Reviewed bilingual roles, deployment and placement, cooperative victory, ten-round limit, repair and gear progression, respawn, Slasher profiles and autonomous decision-tree evidence. Retain the source discrepancies documented in the scenario data model; rejected Panic Room thematic comparison because the underlying mission procedures differ. No meaningful scenario-level alternative established."
     },
     "scenario:its-16@0.2:supremacy": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9e354367b028e71d617c83f6a58b3956fde579709313c99f5a39050e4a40c462",
+      "fingerprint": "f61ef432559824ca58e7e5668b8e6fe5ced82fd3c9d81f0df2198d867b1a4dbf",
       "reason": "Reviewed bilingual round-end Quadrant scoring, positive ties, independent Console credit, fixed Hacker Bonus and Spanish Move-only discrepancy, QAZ Creatures, INTELCOM Provisions and diagram geometry. Accepted comparisons with all three Superiority versions and Core Domination."
     },
     "scenario:its-16@0.2:the-armory": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8c5e3f5dc7a9fb932efa06313061508f8e3b90d33616e862087e53243aa1f00c",
+      "fingerprint": "a1c8af74e724426f3e4c7ba59491d926e266373ff24f64bb0f062f0f6df74e3b",
       "reason": "Reviewed bilingual central-room domination, closed Narrow Gates and Specialist opening, Panoply acquisition and reward chart, deployment restrictions, EVO Hacker Bonus, INTELCOM Support and Control timing and wording differences, and maps. Accepted Panic Room, Firefight and both Corporate Appropriation comparisons."
     },
     "scenario:its-16@0.2:unmasking": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3d29422342d750d0e24a22d233c24bac2bddbaca545a2aff2aab1b49aa6ab459",
+      "fingerprint": "01beffb2be50b920f6e8d969ed51f7290bcb8b24eb1a0c19bd05f3adbaacc5bb",
       "reason": "Reviewed bilingual private target designation, decoy revelation, hostile HVT profile transition, reversible Console activation and repeat restriction, scoring, fixed Hacker Bonus, no Classified Deck and map geometry. Accepted Decapitation, Mindwipe and Uplink Center comparisons."
     },
     "scenario:its-16@0.2:mindwipe": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "57460ea33debf53a4079c31eceff0064340dc8d1ea613b62bb33fd9e33dea343",
+      "fingerprint": "91405d6b007fc5123c3e1d23d95628d1139a0a8fa014322e2383eaaf84dfed10",
       "reason": "Reviewed bilingual Server destruction and preservation, Console activation and Rogue AI determination, Data Pack and Data Erasure, Hacker Bonus, and source diagram geometry. Accepted comparisons with Double Bind and both Critical Intervention versions. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:panic-room": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "1f741c90f47a8aadeff98bff9e9f650b1de9b286c9b46f0b89f39d5b796f25ce",
+      "fingerprint": "b5fb024ea174537a6d765517bd8633ff5f545b03cce3951f7ca56de823c38dac",
       "reason": "Reviewed bilingual room domination, Essential Personnel, survival scoring, Confused Deployment, progressive plague, destructible protective Antennas, EVO and Joint Command, and original diagrams. Retained Biotechvore comparison and accepted all three Last Launch comparisons. Accepted ITS 16 The Armory functional comparison. Rejected Survival Horror thematic comparison; cooperative survival and extraction differ from competitive plague and room scoring."
     },
     "scenario:its-16@0.2:supplies": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6b2965e5d260d441e2d21d399e43113aa14b210af64fae2fcc7ebe5af08b271e",
+      "fingerprint": "8df49e6849e7b1e36b181c7c26dd3e081f321c868b225590c90b8c24255a371c",
       "reason": "Reviewed bilingual extraction, pickup, carrying and control, fixed Doctor/Paramedic Bonus, QAZ Creatures, INTELCOM Counterespionage, scoring and diagram geometry. Accepted both Provisioning comparisons and Core Supplies comparison."
     },
     "scenario:its-16@0.2:firefight": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "54e6a2031ef76b77c252c0ccd7a073827e12aa410c85a81cffde3abefb885c45",
+      "fingerprint": "66c0f7f384d9a159ca82f3c80a96a5c869fb79ef5818d63c4cfb6c8202a543ab",
       "reason": "Reviewed bilingual elimination and Panoply scoring, former-Lieutenant Killing, Designated Landing Area, QAZ, reward chart, and deployment diagram evidence including edge-touching 150-point Panoplies. Accepted comparisons with Core Firefight, all three Cutthroat versions, and both Corporate Appropriation versions. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-16@0.2:frontline": {
@@ -9140,62 +9140,62 @@
     },
     "scenario:its-16@0.2:frostbyte": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "edbad60d35412dd392a3115e3f0867b6efa78e4f60c9bede875a31b9951b5988",
+      "fingerprint": "e0f3098cf3eb7d758b36c5e9cdf2d59b3a5661c4bf59fae5304a4b56480f75b1",
       "reason": "Reviewed bilingual Killer Cold, Heating Unit activation and destruction, Hazmat Ops, Dead and Exclusion Zones, domination, and diagram-confirmed placement. Accepted functional comparisons with both Crossing Lines versions; retained existing geometry reconciliation."
     },
     "scenario:its-16@0.2:countermeasures": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d056b8c191972dc5ba2343c911638f1f497da0c58a82a24e81ca1794e814ab9c",
+      "fingerprint": "4884252788921bd7ca532166f23198bb7dd1308b968b5d859848f35177c266de",
       "reason": "Reviewed bilingual Current Mission Objective pool, replacement and completion timing, comparative awards, single-use HVTs, exclusion geometry, QAZ Creatures and EVO Hacker Bonus. Accepted functional comparisons with Highly Classified and both later Akial Interference versions."
     },
     "scenario:its-16@0.2:decapitation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "7999ab072bc336a5f8e31e94b031c71e641e2c52ab99eaa1e2452a65a20e49a0",
+      "fingerprint": "59c5008648a5aa63eb1f90475c61a8be702bfa21877df24133e3183d36155e64",
       "reason": "Reviewed bilingual Army Points and Lieutenant elimination scoring, Reinforced Tactical Link timing ambiguity, hostile Designated Targets, QAZ, Hazmat Ops, deployment diagrams and English ending omission. Accepted functional comparisons with all three Cutthroat versions. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:highly-classified": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "bfa19d4142851362f5f90862af35c82e88c32725db690db4881b3d32c1c8713e",
+      "fingerprint": "0f703e365c0188bb5c0ec6a167e55c7c6e284846ff9463711b595e23221785cc",
       "reason": "Reviewed bilingual four distinct shared Main objectives, private Secondary selection and scoring, Secure HVT restriction, High Difficulty Mode, Hazmat Ops, Joint Command, and deployment diagrams. Accepted functional comparisons with Countermeasures and both later Akial Interference versions."
     },
     "scenario:its-16@0.2:acquisition": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b85d18000279f475542b45f7e7a8c259e2bfe9f8e95a9cbd4b5fa6d0ab1c2044",
+      "fingerprint": "64d57fc362fab6b8b221ceba2971ec6317139c3a3bed7dc5d024a25562020458",
       "reason": "Reviewed bilingual activation and control scoring, fixed Engineer/Hacker bonus, QAZ Creatures, Classified Objective and source-confirmed Antenna geometry. Accepted functional comparisons with ITS 16, ITS 17 and ITS 18 Uplink Center."
     },
     "scenario:its-16@0.2:biotechvore": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "042eaadf106a8f4ad36f91a95c24bf510d0f87abb4f85840bfac29238eeab05f",
+      "fingerprint": "2bec6c2cea730f8bd409c646e87af644a3365734d2eb76de472153377ef9716f",
       "reason": "Reviewed bilingual survival bands, comparative kills and Classified scoring, Confused Deployment, fixed plague mechanics, EVO bonus, and diagram-confirmed deployment and Plague Area dimensions. Accepted functional comparisons with ITS 16 Annihilation and Panic Room."
     },
     "scenario:its-16@0.2:capture-and-protect": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f96ca76e56a91fd147a9c86886bfe87f56ff130cae9e90c757fa895fdd2d3497",
+      "fingerprint": "41b70d758ed9974199f07e903477fd41c99167819d661913f54ec8f9b85dde68",
       "reason": "Reviewed bilingual Beacon capture and return scoring, pickup, transfer and contact restrictions, QAZ, Hazmat Ops, INTELCOM and battlefield geometry. Accepted functional comparisons with ITS 17 and ITS 18 Hardlock and Corporate Appropriation."
     },
     "scenario:its-16@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "115efffe5438c66357fb1f4a74d66462bbf55899752aa9336dfbfb4eaecabcd7",
+      "fingerprint": "56dc706d515099cd7bcf62e0f60c66dafea0ff3e7b16145510802f61980f785a",
       "reason": "Reviewed bilingual Beacon relocation, path wording, activation restrictions, declaration/retry discrepancy, scoring and deployment tables/maps. Both maps show 8/12/12-inch-equivalent rear zones rather than the English force table's 12/16/16 inches. Accepted ITS 17 and ITS 18 comparisons."
     },
     "scenario:its-16@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "affd1ccd7818d440b4bc64cd39a93b10c7bb38a7e102d7a84ca346b1f665ba00",
+      "fingerprint": "6fdbb50b117473d381048ee4f583f13b51a00b4a42ca5c660182bd0fe8902b82",
       "reason": "Reviewed bilingual extraction scoring, first-round restriction, fixed Forward Observer Bonus, CivEvacing requirement, civilian and Console placement and endings. Accepted ITS 17 and ITS 18 comparisons."
     },
     "scenario:its-16@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "c6761b7e95b3fecbc0d66ac0fe3c9703332a92073e0b4a8defa15db6e7cf2ab0",
+      "fingerprint": "138f43f4dc613239ad6fdca9c56f16220db98b4339b43169e3106118aee18bf6",
       "reason": "Reviewed bilingual ID acquisition/transfer/extraction, Peripheral point wording, scoring, Baggage, Tower and gates, deployment table/map discrepancies and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-16@0.2:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "31eafad0864e3d7ecc3c530860a817eeba268a06281b1e9828c02856e55db0ce",
+      "fingerprint": "34e7248f79671d845c55d64b91c89c1c7fbde56230a6b10bdd6beb653efcd74d",
       "reason": "Reviewed bilingual Quadrant and Console scoring, independent hacking credit, fixed Hacker Bonus, Dominant Key Ops, Baggage, Shasvastii wording, endings and all three source map sizes. Accepted ITS 17, ITS 18 and Core Domination comparisons. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-16@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "297a6adaebe99ddbcfc37e05a87b06d5e97d6552f342611a801226891f658b16",
+      "fingerprint": "8b6583c2cb3cf75d4ebff608044bd69b4b179f1d61140b483d3b67bac5fa75b7",
       "reason": "Reviewed bilingual activation, control, Active Lieutenant, fixed Engineer/Hacker Bonus, deployment restriction, endings and three diagram sizes. Both maps confirm 4-inch/10 cm Antenna placement at 150 points, versus 6 inches in later seasons. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Acquisition functional comparison. Accepted ITS 16 Unmasking functional comparison."
     },
     "scenario:its-16@0.2:annihilation": {
@@ -9210,122 +9210,122 @@
     },
     "scenario:its-16@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f28d421f4b9f43a5ed0857e3630c2a42473f75fb7d82685551e2a5cc5383a0b2",
+      "fingerprint": "37cca74a6f6a497bd9151ece2c76417ae2f732619e119d7f5c24f3d7bfc730bf",
       "reason": "Reviewed bilingual Key Ops scoring and kill attribution, Lieutenant history, Reinforced Tactical Link, deployment tables, No Quarter and three-round ending. Accepted ITS 17 and ITS 18 comparisons. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-18@2026.09.11:data-harvest": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "59eb596f1de9cb07656f9017ee51444faf3e8ce3c59953d95eca2389d3f5b378",
+      "fingerprint": "77c1580ad76c11403fafc641b16e08d6b105ed19e76bc16c353b502144ac0d04",
       "reason": "Reviewed six extractable Harvesters, inactive carriage and active placement, Baggage, enemy-half Designated Zones, round and game-end scoring, Engineer/Hacker/Deactivator neutralization, bilingual contact differences, geometry and endings. Accepted Provisioning comparison."
     },
     "scenario:its-18@2026.09.11:double-bind": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "b4ac13d0389395fecd5033c7ce710ebf933520f89d9b896d8602d6ec27cf4ab8",
+      "fingerprint": "fcd7694756a3fee38a3b7514f5d06fcb30fa4d3902d7adba8e730848f9546e35",
       "reason": "Reviewed three mutually exclusive objective sets and selection order, Sabotage-only targeting, ADS, destruction cap, intact and destroyed Antenna activation, Zones of Influence, Baggage, bilingual Shasvastii wording, secondary and Classified scoring and endings. Accepted Corporate Appropriation comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-18@2026.09.11:neutralization": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a90eb43688feff8053ac90bf5fe73722a5e62f4d6b584edaa50c142f1efc3e93",
+      "fingerprint": "03534aab2389d0b177b140486a3380dfddcba0aa499c1ca35a4d1a462ad12313",
       "reason": "Reviewed two Tech Boxes with unspecified contents count, extraction, Stun on pickup, carriage, Baggage, bilingual contact and Marker-state differences, automatic neutralization at Order/ARO end, Antenna control, geometry and endings. Accepted The Dig comparison."
     },
     "scenario:its-18@2026.09.11:the-dig": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "cbf8acde4c331e60e749f30662ce92b9103361588b3e7873166c6a44a17a6a6a",
+      "fingerprint": "51874965e232154f9ecd110de9a3179328281985100fe15cf4c5c8f77cbd576b",
       "reason": "Reviewed six player-placed Techs, corner deployments and separation distances, Console analysis and opponent selection restriction, no-roll neutralization, round and Console scoring, bilingual Classified award wording, Operational Learning and endings. Accepted Neutralization comparison."
     },
     "scenario:n5-core@5.3:domination": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "3a05945754cecd31d5aa2dc081700cc6e1b9cb82ae108b6d2f3ef6e91a4ec89a",
+      "fingerprint": "d5df54f64089de045de3949dd1f04ed480dfbb70d850346b7d28374d3f4c82a5",
       "reason": "Reviewed Quadrant domination including positive ties, exclusive Console credit and Hacker WIP+3, Shasvastii wording, 350-point bilingual SWC discrepancy, placement and minimum-VP ending. Accepted ITS 18 Superiority comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:n5-core@5.3:firefight": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f2a43d7af9db9bd45ec70ca439a95dc7c4945c1288a7e76c2ac3836ce9f51717",
+      "fingerprint": "faaf26179d41813e860950d4ac14fa59dd82d1aaa90b41467eee01443de9e868",
       "reason": "Reviewed comparative Specialist survival and kills, Lieutenant and Army Point objectives, Reinforced Tactical Link including bilingual initial deployment difference, Designated Landing Area and all-Null ending. Accepted ITS 18 Cutthroat comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:n5-core@5.3:supplies": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "8cc7081e33ebb157d6f0580bd55efedc39b479ce94ba453e7f07757acf0df9c1",
+      "fingerprint": "5d19c29867fe381e2acf48fa4851bd3061e8971dfe791734babd4bd79a206ccb",
       "reason": "Reviewed three accessible boxes, control awards, Specialist pickup and one-box limit, contested carriage, reconciled marker geometry and minimum-VP ending. Accepted ITS 18 Provisioning comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-17@0.2:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "2a6d0c669ed1580dc83b165092bf6b5b585dd431e8d6b3a98c3e1fb4dd3df198",
+      "fingerprint": "02ef0f29daa0fbc2c541981f2b8c4f094b0548ba2563221f8436f207b692f392",
       "reason": "Reviewed fixed Civilian and HVT extraction, Specialist Console activation, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning, historical Tactical Support, geometry and endings. Accepted ITS 18 comparison. Reconciled the ITS 17 CivEvac declaration classification with the source-specific ITS 18 counterpart; existing mission scoring and extraction comparison retained. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:evacuation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "81087dba03ac8f6338f858ecf081975bcc3218dad4869ad399ddcb6a71c41456",
+      "fingerprint": "f33e08a19d4350529cc80d024ae55808d071769b85f52da2c5d1b207e3fe9ef2",
       "reason": "Reviewed matching extraction scoring and geometry, Specialist Console interaction, bilingual Classified scoring, first-round restriction and reactivation wording, Operational Learning and endings. Accepted ITS 17 comparison. Reconciled the ITS 17 CivEvac declaration classification against ITS 18 and retained the existing mission extraction comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ce065d1ad0dda37d0caf5f7e419ee53b9a36fbe1aef50fbc50c67ba7592d5e97",
+      "fingerprint": "b5bf22a46e6a60205dac364c9536c098fc4b63ae37196a431e25189424fcb081",
       "reason": "Reviewed capture/destruction scoring, ownership, Prototype Profile and ADS, collateral and CC MOD restrictions, carrying, Panoply acquisition, historical bilingual Reinforcements and capture wording, endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "98c19878f3b51f1f089464043fb391ea4320ecc2adcaa131ce829a76db839a26",
+      "fingerprint": "1bcfd0d0644de432a4f7229de7d6d002f280c7e549eac04e335d027747527f3f",
       "reason": "Reviewed matching scoring and geometry, Prototype Profile, bilingual collateral targeting, ADS MODs and capture contact differences, carrying and Panoply acquisition. Accepted ITS 17 comparison. Also reviewed Double Bind's selected objectives, destructible Antennas, ADS, activation and destruction restrictions. Accepted functional comparison. Accepted ITS 16 Capture and Protect functional comparison. Accepted ITS 16 Firefight functional comparison. Accepted ITS 16 The Armory functional comparison."
     },
     "scenario:its-17@0.2:critical-intervention": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "9225239159162bf73c24fe85cada83f5c9b33190e8c6809707868f10247a1a3f",
+      "fingerprint": "917caab517ce5ea3c55762cd0ae732a380ee95fcb886e93866d8aba1419e01b3",
       "reason": "Reviewed role-specific scoring and six thresholds, printed award sum, Defender Command Token choices, enemy Model reactions, STR 1 in both languages, Data Pack and Inhibitor, room geometry, INTELCOM and endings. Accepted ITS 18 comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-18@2026.09.11:critical-intervention": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "88a9752752337ab1ef8dcb683b57021ea2aa9c372cafa9f35af23a23bd92fc17",
+      "fingerprint": "85c71343ffadeb5682dddd108b24fd5605f013b698118c1853462d8e9c1cc051",
       "reason": "Reviewed matching asymmetric objectives, deployment and defense options, Attacker Model reaction wording, Spanish STR omission, extraction and Inhibitor, bilingual room, Shasvastii and INTELCOM differences and endings. Accepted ITS 17 comparison. Accepted ITS 16 Mindwipe functional comparison."
     },
     "scenario:its-17@0.2:akial-interference": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e42fa16a081bfb789104069a7ad4ad2857d86e3d523a886f1ee1f353c5f6dd17",
+      "fingerprint": "fdfeabd75ca5548cdcc61cd40b6bc565d66098c72e9b6572be92584dd5913ab9",
       "reason": "Reviewed Common and Private scoring, round card selection, redundancy, four single-use HVTs, Secure HVT/Treasure exclusion, Emit and Filter and retry ambiguity, historical Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Countermeasures and Highly Classified functional comparisons."
     },
     "scenario:its-18@2026.09.11:akial-interference": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "f739c93fac407483e32ad7a3177e0e8b8c21220bfdbce9a26500f7e794989355",
+      "fingerprint": "4acb82091194b95d22b577c7684525d5c01ebc9c5b7ebc0ec61025f16ebc8bf3",
       "reason": "Reviewed matching scoring, public and private card mechanics, redundancy, four single-use HVTs, Secure HVT exclusion, Emit and Filter and retry ambiguity, geometry and endings. Accepted ITS 17 comparison. Accepted ITS 16 Countermeasures and Highly Classified functional comparisons."
     },
     "scenario:its-17@0.2:b-pong": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "30d7aca5fbdc063c2a9afbf916ec7b0f12d1cf3db3f713b6bb8912c8da3a71fd",
+      "fingerprint": "f31be5960964388c53f4b2fb3701820e0f8c1b18f94229c6cad78b8017104930",
       "reason": "Reviewed round-end control and enemy-half scoring, previous-position relocation, Console activation restrictions, chart-backed footprints, Magnetize and terminology differences, historical Tactical Support and No Quarter. Accepted ITS 18 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-18@2026.09.11:b-pong": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "acb44e1e825674ff52f6ae02ec1b8e08a3d4172c0b71bc25bf75a9134a0b5d1a",
+      "fingerprint": "51a484a6fa5f9c1ff1789793d3782bb97d9276b2aa12ff1c8906b3b07d1ad583",
       "reason": "Reviewed matching scoring and geometry, bilingual relocation origin, Beacon diameter, control timing, Console activation restrictions and Magnetize differences, and No Quarter. Accepted ITS 17 comparison. Accepted ITS 16 comparison."
     },
     "scenario:its-17@0.2:crossing-lines": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "fc461c82c69250afcbc160f134d4509f40e917de3343a0f76342c4d88aac57a0",
+      "fingerprint": "1fea67db9eef531ea7d0a86d406494bd7afd53844e0dff60bb1aeecbbbfb9c49",
       "reason": "Reviewed split deployment and central cap, Dead Zone scoring, Antenna activation, historical table-width and representation discrepancies, compulsory HVT deployment, Shasvastii and endings. Accepted ITS 18 comparison. Accepted ITS 16 Frostbyte functional comparison."
     },
     "scenario:its-18@2026.09.11:crossing-lines": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "37d1ab9865b5c53e8852dc5b64db7421c6960d822a74873ac52cc5b9ea696d37",
+      "fingerprint": "5cea51df0fd564b7820996f63c9d83a2f35201743ebec752d38ee3fa4ed1b368",
       "reason": "Reviewed matching split deployments, Dead Zone and Antenna scoring, explicit HVT and Classified exclusion, Shasvastii discrepancy, Superior Deployment restriction and endings. Accepted ITS 17 comparison. Accepted ITS 16 Frostbyte functional comparison."
     },
     "scenario:its-17@0.2:hardlock": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e2897798b994a4879fc4773260a8ec461d99f0163755ab7cf0ce68a3ad7484b6",
+      "fingerprint": "24746814861d4a44dcd3c82843fefa87f1f133176dca93588cf3502163d69644",
       "reason": "Reviewed owner-specific Beacon positions, pickup and physical control, reversible Console activation, scoring, bilingual Normal State and terminology differences, Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-18@2026.09.11:hardlock": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e7b4882969aad3cc29d10b37a58c6bb339838073c7f64b3082ca91827d78b244",
+      "fingerprint": "eb4a1899b12fb7c0a8ec08fc9a3c911c0f1fc50dfa696514341e459465b62ab1",
       "reason": "Reviewed matching Beacon and Console scoring, pickup, activation, geometry, bilingual carrier-state and terminology differences, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 Capture and Protect functional comparison."
     },
     "scenario:its-17@0.2:area-of-interest": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ac17572083a4d406dbff200cc50aa71f561013dc6720720d1a687d0040bc9742",
+      "fingerprint": "5d26ae160ff5e7d19367d8e52fed26accab88f38ab985f58b04518be9e044dd8",
       "reason": "Reviewed three player-placed Areas, round-end Special Area and Antenna scoring, contested activation, INTELCOM, bilingual Reinforcements, Hacker ARO, Shasvastii and timing differences. Accepted ITS 18 comparison."
     },
     "scenario:its-18@2026.09.11:area-of-interest": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "6eef04d45f11ec506181826d206d2465492ab2e4e54cfb3d48e469bac612db22",
+      "fingerprint": "8d5c4058f8d7fbaf85409950f01a13c367471eb4a9bb14b8c74190e7ae1bacbe",
       "reason": "Reviewed matching scoring and placement, contested Antenna activation, INTELCOM, bilingual ARO obligation, Shasvastii, timing and Antenna dimension wording. Accepted ITS 17 comparison."
     },
     "scenario:its-17@0.2:outbreak": {
@@ -9340,12 +9340,12 @@
     },
     "scenario:its-17@0.2:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "ae4fdac88453f48f9abcddde0417479f6b2635e24454dbddfd031b8bbd7c2ab2",
+      "fingerprint": "a7eca5c93f91188be85191b1d37b9555e3ba701aa9f3909b897bc8ce7bfcd378",
       "reason": "Reviewed extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, historical Tactical Support and ending. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-18@2026.09.11:last-launch": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "7817b5d62add9caa4a82c7cf6729e560563ee795cae41dcbeac55348c8c20d89",
+      "fingerprint": "a409f8d9996bf653141679ad4748754bc234a71f5cf2f5bf1f700102feb7630b",
       "reason": "Reviewed matching extraction and Specialist scoring, ID actions, Tower geometry and domination, bilingual gate, size, Shasvastii and Peripheral point wording, Baggage, Loss of Lieutenant and ending. Accepted ITS 17 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Panic Room functional comparison."
     },
     "scenario:its-17@0.2:battleground": {
@@ -9360,42 +9360,42 @@
     },
     "scenario:its-17@0.2:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "e59c197b54c01c52d69e0f49f5bc84d8513ef59c0f72180be3d5eaf9637c8924",
+      "fingerprint": "222d28378aeb7392fe349d256d736aba573eef50fc0d1847bfa474d345f39256",
       "reason": "Reviewed comparative Army Point and Lieutenant scoring, Key Ops designation and kill attribution, bilingual VH eligibility and Lieutenant-kill definition differences, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 18 comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-18@2026.09.11:cutthroat": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "4f0f409c8acc222b280c2bc700aa42a0ccb111725db2fc55e2f26d122218fbad",
+      "fingerprint": "1b0bc9a0b5dc967563d12a3ad9efb1eb247c255f6fd9b22d7026be3f5f87522f",
       "reason": "Reviewed comparative Army Point and Lieutenant scoring, 4 OP for Lieutenant-led kills replacing Key Ops objectives, residual Key Ops source wording, Reinforced Tactical Link, No Quarter and three-round ending. Accepted ITS 17 comparison. Also reviewed Core Firefight's Specialist incentives, airborne deployment overlay and all-Null ending. Accepted Core comparison. Accepted ITS 16 counterpart comparison. Accepted ITS 16 Decapitation functional comparison. Accepted ITS 16 Firefight functional comparison."
     },
     "scenario:its-17@0.2:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "a762087955bb7f4a61a6e32f8ed0d9773751940257551174e8379f5b06c34ad6",
+      "fingerprint": "036466042fa9ff5c3090ee44fad8923384422a0db4d233d6a4e08380718b3393",
       "reason": "Reviewed four Supply Boxes, Safe Area scoring and placement, extraction contact discrepancy, explicit enemy Safe Area pickup and full-inside deposition, empty Coffin marking, Specialist and Baggage rules, Tactical Support and endings. Accepted ITS 18 comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-18@2026.09.11:provisioning": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "5c9445ee413088fe1c1a7fcf13e4d7c242c918fa679ebf17242768efec13716e",
+      "fingerprint": "a7fb1c9cba79a4d38a3841e70abddec5069cb8f249976a1e42ae46d86ff73fbc",
       "reason": "Reviewed matching scoring and geometry, bilingual differences in extraction contact, empty Coffin handling, Safe Area pickup scope, deposition and Reinforcements, and Specialist, Baggage and ending rules. Accepted ITS 17 comparison. Also reviewed Core Supplies' direct Specialist pickup, carriage-only scoring and minimum-VP ending. Accepted Core comparison. Also reviewed Data-Harvest's extraction, activation in enemy territory and specialized neutralization. Accepted functional comparison. Accepted ITS 16 Supplies functional comparison."
     },
     "scenario:its-17@0.2:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "7fccc7373113df10401c8a5d42ca7ca7a12fd0c24c7fa8f4c6b8b014369c3887",
+      "fingerprint": "f1f1fb2d11d3514ee8acdc04bf79c60bd8746a7d3a4ee379d1405020a9135b51",
       "reason": "Reviewed round-end Quadrants, three-point Console cap, Dominant Key Ops bonus, eligibility and Shasvastii discrepancies, bilateral Console hacking, Specialist rules and endings. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-18@2026.09.11:superiority": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "56e3893a1847bd5913a428c130a002b8e8ae2d8bb83013360e77ff8da63bcea4",
+      "fingerprint": "b841105fee6be4d072b099114a68d658e1124d6d04e577b4f7562a5f31afb08f",
       "reason": "Reviewed round-end Quadrants, four-point Console maximum replacing Key Ops scoring, bilateral Console hacking, Shasvastii discrepancy, Specialist rules and endings. Accepted ITS 17 comparison. Also reviewed Core Domination's positive ties, exclusive Console credit, Hacker WIP+3 and minimum-VP ending. Accepted Core comparison. Accepted ITS 16 comparison. Accepted ITS 16 Supremacy functional comparison."
     },
     "scenario:its-17@0.2:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "139c7cb674aa6a0c68a6593f0fa55725b67e2456a760aac8a7aad1dcd55088a8",
+      "fingerprint": "7283bc78ec26c41c267edac2d6f68b2f650d8c66c44c55ab0e0e7bb9c4cfb987",
       "reason": "Reviewed separate Antenna activation and control, Tech-Coffin control, Active Lieutenant, deployment contact restriction, Specialist rules and endings, historical Tactical Support and Spanish placement omission. Accepted ITS 18 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Acquisition functional comparison."
     },
     "scenario:its-18@2026.09.11:uplink-center": {
       "status": "reviewed-with-comparisons",
-      "fingerprint": "d19ddc1a1a39cf5042a4eec18c439c3b3c9185e23e1e6682d66b575622b85f2e",
+      "fingerprint": "ba4e5333a7cc84b6bffae3f634d00d8fc3a054e0d5618e315af151417002cfea",
       "reason": "Reviewed matching Antenna activation and control, Tech-Coffin control, Active Lieutenant, diagram-backed placement, deployment contact restriction, Specialist rules and endings. Accepted ITS 17 comparison. Accepted ITS 16 comparison. Accepted ITS 16 Acquisition functional comparison."
     },
     "scenario:its-17@0.2:annihilation": {
@@ -18145,7 +18145,7 @@
     },
     "scenario:casual-scenarios@2026.10.29:survival-horror|scenario:its-16@0.2:panic-room": {
       "status": "rejected",
-      "fingerprint": "846612c01941cc2651a822203913b7e4a57ac438fd15b6bbb8e1500d1261590a",
+      "fingerprint": "d04361746ea3a1090e0ac1c45226300e5afd07a20d2b122b9b9c1b620e2294ce",
       "reason": "The survival theme does not establish a meaningful shared mission procedure. Panic Room is a competitive three-round OP mission with progressive environmental plague, protected Antenna contact, room domination and Essential Personnel scoring. Survival Horror is a separate cooperative ten-round binary-victory mission for individual Spec-Ops against an optional autonomous Slasher, with four cumulatively repaired extraction Antennas, player-positioned extraction, gear progression and respawn. It does not use competing room domination, Army Point lists or the ITS initiative/command structure. Thematic resemblance alone is insufficient.",
       "evidence": [
         {
@@ -18197,7 +18197,7 @@
     },
     "scenario:its-16@0.2:superiority|scenario:its-16@0.2:supremacy": {
       "status": "accepted",
-      "fingerprint": "64d4b475513820fbf83528ea112049dedc6c1487eb1651b174e770daa48ec21c",
+      "fingerprint": "ee54734e0b9d234dfe4e1767e4ca20dddd1284a97d1ffed946c40c8a00e6d6f7",
       "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
       "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. Superiority instead caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops. Both have a fixed Hacker WIP+3 and two-roll bonus. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
       "evidence": [
@@ -18237,7 +18237,7 @@
     },
     "scenario:its-16@0.2:supremacy|scenario:its-17@0.2:superiority": {
       "status": "accepted",
-      "fingerprint": "e3be5b119b6eb310904de354db61789d542abb2bacc22e24c7ec07b22aa211ea",
+      "fingerprint": "4a03f2a40444bac18d709872c2d50a501b87756c0b2e40ea6135bac551d63e04",
       "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
       "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. Superiority instead caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops. Supremacy has a fixed Hacker WIP+3 and two-roll bonus instead of Operational Learning. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
       "evidence": [
@@ -18282,7 +18282,7 @@
     },
     "scenario:its-16@0.2:supremacy|scenario:its-18@2026.09.11:superiority": {
       "status": "accepted",
-      "fingerprint": "e637551a1f737928a2da66342246a52135d8b31a6f11a8d03f74aa237809df99",
+      "fingerprint": "85a6f40f3f1264842a36cdbb45d3a92b7d7e36ea46c806f2eaf4c272bfb3a438",
       "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
       "description": "Both award 2 OP per round for dominating more of four Quadrants and credit both players independently for hacking each central Console. Supremacy also awards 1 OP for a positive Quadrant tie, caps Console scoring at 3 OP and adds one Classified Objective with INTELCOM Provisions and QAZ Creatures. ITS 18 Superiority instead permits four Console OP and has no Classified or Key Ops award. Supremacy has a fixed Hacker WIP+3 and two-roll bonus instead of Operational Learning. Supremacy Spanish adds a conflicting Move-only sentence to that bonus. Both share Quadrant geometry, Baggage (+20 VP) and three-round/Retreat! endings.",
       "evidence": [
@@ -18326,7 +18326,7 @@
     },
     "scenario:its-16@0.2:supremacy|scenario:n5-core@5.3:domination": {
       "status": "accepted",
-      "fingerprint": "945932934dda1d01b0ef9cfff58da47ca2265f27b99be7dc2591815db507b975",
+      "fingerprint": "d9d77150250410a8b162d9311e2d31a0f6fce312f116cb84f6f955e4ac6e549f",
       "reason": "Shared Quadrant and Console scoring mechanics with distinct tie awards and mission overlays.",
       "description": "Both award 2 OP per round for greater Quadrant domination and 1 OP for a positive tie, with four Consoles at Quadrant centers and Hacker WIP+3. Supremacy credits both players independently for a hacked Console, caps Console scoring at 3 OP, permits two WIP rolls per Hacker attempt and adds one Classified Objective, INTELCOM Provisions, QAZ Creatures and Baggage (+20 VP). Core Domination credits only the last player to hack each Console and allows four Console OP. Supremacy Spanish adds a conflicting Move-only restriction to the Hacker Bonus. Supremacy ends on Retreat! rather than Core's minimum surviving VP threshold.",
       "evidence": [
@@ -18366,7 +18366,7 @@
     },
     "scenario:its-16@0.2:panic-room|scenario:its-16@0.2:the-armory": {
       "status": "accepted",
-      "fingerprint": "513fc0f1e32484f952a4120527c60a17677e325a7d6519d0ba9bbdd85378cf8c",
+      "fingerprint": "60903e0b86e5678d8fce99edb2555a4385577a54fca28275826bd7a3d732cb4d",
       "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
       "description": "Both use a central 8-inch-equivalent room, infinite-height walls, four gates, Victory Point domination, the half-base test, Baggage (+20 VP), and an EVO Hacker Bonus. The Armory has initially closed Narrow Gates opened together by a successful Specialist WIP Roll, two internal Panoplies, a central deployment-skill Exclusion Zone and 8/12-inch rear zones. It scores 2 OP for domination each round, 1 for final domination, 2 for more Panoply acquisitions and one Classified OP. Panic Room instead has open Wide Gates, no deployment inside the room, shallower rear zones, Essential Personnel, expanding plague and comparative survival scoring. The Armory adds INTELCOM Support and Control and ends on Retreat!, whereas Panic Room uses No Quarter.",
       "evidence": [
@@ -18410,7 +18410,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:its-16@0.2:the-armory": {
       "status": "accepted",
-      "fingerprint": "d65bd1be3b609b027bff2539ae235201d1c8d75da33dbcc91b8c6801a7eba864",
+      "fingerprint": "afd5048b90fc22ec34ed1e2d990f53de8809880823942fe20e01c58785249757",
       "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
       "description": "Both use the same bilingual Panoply reward chart, WIP acquisition in Silhouette contact, Booty bypass, duplicate rerolls, one success per Trooper per Panoply and Unloaded cancellation. The Armory places two Panoplies inside a central room behind initially closed Narrow Gates and awards 2 OP for more acquisitions, plus round-end and final room domination and one Classified Objective. Firefight uses three centerline Panoplies, awards 1 OP for more acquisitions and emphasizes comparative elimination, three Classified Objectives, Designated Landing Area and QAZ. The Armory adds EVO Hacker Bonus and INTELCOM Support and Control, with Retreat! rather than Firefight's No Quarter.",
       "evidence": [
@@ -18452,7 +18452,7 @@
     },
     "scenario:its-16@0.2:the-armory|scenario:its-17@0.2:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "ac8286fd9253cbb3cffcb564937b5b87dc67f7857185a801d4c41117bfcffe09",
+      "fingerprint": "8f988620a5fbebdf48afa1f6901d46e3f372813bfda7c3c10fb63baaeeb9a893",
       "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
       "description": "Both use two Panoplies with contact-based WIP acquisition, Booty bypass, duplicate rerolls and Unloaded cancellation. The Armory places them in opposite corners of a central room behind initially closed Narrow Gates, rewards more acquisitions with 2 OP and scores room domination each round and at game end. Corporate Appropriation instead awards 1 OP for more acquisitions and scores Prototype capture, return, destruction or preservation. The Armory has one Classified Objective and optional INTELCOM Support and Control, an EVO Hacker Bonus and a distinct reward chart without the direct D-Charges acquisition option. Both have an Exclusion Zone and three-round/Retreat! endings.",
       "evidence": [
@@ -18501,7 +18501,7 @@
     },
     "scenario:its-16@0.2:the-armory|scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "594fcc1edfb3cedd03668d3698c2c8970dbf7ada3b0c497fde0e13243f581d97",
+      "fingerprint": "653c90a9c16c1ec61393a9bbe217255c38d46219bf36f64546212ee5bbc88972",
       "reason": "Shared room domination or Panoply mechanics, with distinct access, scoring and mission overlays.",
       "description": "Both use two Panoplies with contact-based WIP acquisition, Booty bypass, duplicate rerolls and Unloaded cancellation. The Armory places them in opposite corners of a central room behind initially closed Narrow Gates, rewards more acquisitions with 2 OP and scores room domination each round and at game end. Corporate Appropriation instead awards 1 OP for more acquisitions and scores Prototype capture, return, destruction or preservation. The Armory has one Classified Objective and optional INTELCOM Support and Control, an EVO Hacker Bonus and a distinct reward chart without the direct D-Charges acquisition option. Both have an Exclusion Zone and three-round/Retreat! endings.",
       "evidence": [
@@ -18551,7 +18551,7 @@
     },
     "scenario:its-16@0.2:decapitation|scenario:its-16@0.2:unmasking": {
       "status": "accepted",
-      "fingerprint": "39243c2f7e80731b29eb6896dbef1e647aa71dd8b5013b96660ddaaba5d418bd",
+      "fingerprint": "00e519f1b1fd88e85adef589b74a83e1ab0c4a804f18282ff28a7bdd9f21449e",
       "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
       "description": "Both use hostile Designated Targets, Killing and no Classified Deck. Unmasking starts with three Neutral HVTs per player, one privately designated and two decoys. Specialist Console activation reveals a chosen HVT, changing its Profile and hostility at Order end; unrevealed HVTs cannot be killed. It scores revealed target and decoy kills, comparative decoy kills, comparative Console activation and survival of one's own Designated Target. Decapitation instead starts with two hostile Designated Targets per player and scores their elimination alongside comparative Army Points and Lieutenant kills. Unmasking uses a central Exclusion Zone, fixed Hacker Bonus and Retreat! ending; Decapitation adds QAZ, Hazmat Ops, Reinforced Tactical Link and No Quarter.",
       "evidence": [
@@ -18592,7 +18592,7 @@
     },
     "scenario:its-16@0.2:mindwipe|scenario:its-16@0.2:unmasking": {
       "status": "accepted",
-      "fingerprint": "28d12c35809dc6f6a34f1dc45d1cefc4cd988f1bd2ae89527d04023f1d1175b5",
+      "fingerprint": "b5710dacae2b515c587d8cecbe0cab4a712eacb82a21231adb012ad3505d9d46",
       "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
       "description": "Both use Specialist Console activation to identify a previously unknown enemy objective and provide a fixed Hacker WIP+3 and two-roll bonus. Unmasking uses three reversible Consoles and three HVTs per player, with a privately chosen Designated Target and two decoys revealed individually by selection. Mindwipe uses two irreversible Consoles and six destructible Servers, determining the Rogue AI Server by a die roll and unlocking Server attacks from round two. Unmasking scores revealed hostile HVT kills, target survival and comparative Console activation; Mindwipe scores Server destruction and preservation, Console activation and one Classified Objective. Unmasking has no Classified Deck or Data Erasure program. Both end after three rounds or on Retreat!.",
       "evidence": [
@@ -18635,7 +18635,7 @@
     },
     "scenario:its-16@0.2:unmasking|scenario:its-16@0.2:uplink-center": {
       "status": "accepted",
-      "fingerprint": "23dae248f669151c58ea991c03474facdaeeef63beb9836affe56ab34433dc20",
+      "fingerprint": "b15d06f60ebd929a4fe3b6ee9286929c9a560514e4bd0c6a1a7de82c56cf7c2f",
       "reason": "Shared activation or hostile-target mechanics, with distinct revelation and scoring procedures.",
       "description": "Both use reversible Specialist WIP Console or Antenna activation in Silhouette contact, a fixed Hacker WIP+3 and two-roll bonus, no Classified Deck and three-round/Retreat! endings. Unmasking uses three centerline Consoles; activation reveals a selected enemy HVT and transfers Console credit from the opponent. Its English text prohibits repeated activation by the same player to reveal another HVT, whereas Spanish states a general repeat restriction before allowing opponent reactivation. It scores comparative Console activation and revealed hostile HVT elimination and preservation. Uplink Center uses two Antennas, separate physical control, central Tech-Coffin control and Active Lieutenant scoring, with Engineers also receiving the fixed bonus and no HVTs.",
       "evidence": [
@@ -18676,7 +18676,7 @@
     },
     "scenario:its-16@0.2:mindwipe|scenario:its-18@2026.09.11:double-bind": {
       "status": "accepted",
-      "fingerprint": "d8b50c4569a3be5ecce36aaf2f4906151cd4cab4cd5c5e78a980ff4db9aea071",
+      "fingerprint": "d3e2e3a4dd518cce41bb50573eeca86415710d596513b418c15df034379dff84",
       "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
       "description": "Both combine Specialist activation with destructible scenario objects and Anti-materiel CC or D-Charges damage. Mindwipe has six owner-specific Servers (ARM 4, BTS 6, STR 2) and two one-use Consoles; activation identifies the enemy Rogue AI Server and unlocks attacks from round two. It scores Rogue AI destruction and preservation, comparative Server destruction and Console activation. Double Bind instead uses three Antennas (ARM/BTS 5, STR 3), competing Encryption, Sabotage or Secure Vector objectives, and fixed-roll automated CC defense. Mindwipe Servers cannot be repaired, unlike Double Bind Antennas, and can be attacked using the designated Hacker's Data Erasure program. Both have three-round/Retreat! endings.",
       "evidence": [
@@ -18726,7 +18726,7 @@
     },
     "scenario:its-16@0.2:mindwipe|scenario:its-17@0.2:critical-intervention": {
       "status": "accepted",
-      "fingerprint": "f5f805299363848ce3ad66efda09f0556935d1e1c7cfde23405ac0d9d4cfe353",
+      "fingerprint": "d1c99863855f4b8a7a0e72f572864d719f7285936c3175cf7c7dfaed42e41015",
       "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
       "description": "Both use server-themed objectives and Specialist interaction, but Mindwipe is a symmetric destruction mission with three Servers in each rear Deployment Zone. One-use Console activation identifies the Rogue AI Server by a die roll, unlocks attacks from round two and permits a designated Hacker's Data Erasure attacks. Critical Intervention assigns asymmetric Attacker/Defender roles, with a central Server Room, Data Pack extraction, Inhibitor unlocking, defense-system control and Turrets. Mindwipe scores comparative Server destruction and preservation rather than extraction and room control. Its Hacker Bonus is a fixed WIP+3 and two-roll activation allowance. Both include Classified scoring and three-round/Retreat! endings.",
       "evidence": [
@@ -18777,7 +18777,7 @@
     },
     "scenario:its-16@0.2:mindwipe|scenario:its-18@2026.09.11:critical-intervention": {
       "status": "accepted",
-      "fingerprint": "563eb13de478b6a83054a26a9ce89c26fda1f68181655125bae9fc72dd6005c2",
+      "fingerprint": "f59db403bd20b784252a87a13a005d6c340b81fc7f56c20273ae38b31b6e3eef",
       "reason": "Shared activation and destructible or server-related objectives support comparison, with distinct mission procedures and scoring.",
       "description": "Both use server-themed objectives and Specialist interaction, but Mindwipe is a symmetric destruction mission with three Servers in each rear Deployment Zone. One-use Console activation identifies the Rogue AI Server by a die roll, unlocks attacks from round two and permits a designated Hacker's Data Erasure attacks. Critical Intervention assigns asymmetric Attacker/Defender roles, with a central Server Room, Data Pack extraction, Inhibitor unlocking, defense-system control and Turrets. Mindwipe scores comparative Server destruction and preservation rather than extraction and room control. Its Hacker Bonus is a fixed WIP+3 and two-roll activation allowance. Both include Classified scoring and three-round/Retreat! endings.",
       "evidence": [
@@ -18831,7 +18831,7 @@
     },
     "scenario:its-16@0.2:last-launch|scenario:its-16@0.2:panic-room": {
       "status": "accepted",
-      "fingerprint": "58438ac9c6ab127dcd05bef5e913f36f4bb3a2616f77a5284ac64c7cba904f7d",
+      "fingerprint": "867435bd9530d0b9d9957219f967075a0ca3a32360e768fafc9c027f4451d279",
       "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
       "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
       "evidence": [
@@ -18875,7 +18875,7 @@
     },
     "scenario:its-16@0.2:panic-room|scenario:its-17@0.2:last-launch": {
       "status": "accepted",
-      "fingerprint": "861dccd9aa917536b35c73bdf7f8bb59067f29975414341eba3e6d3df287f852",
+      "fingerprint": "a8b320e9a52e4276198eb2bdc6bad28828b753e6edd80cffe048bd5df056aa12",
       "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
       "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
       "evidence": [
@@ -18924,7 +18924,7 @@
     },
     "scenario:its-16@0.2:panic-room|scenario:its-18@2026.09.11:last-launch": {
       "status": "accepted",
-      "fingerprint": "b10017568144cbe090438ce5ee3a6ac67f01cca5c72daa355d794031c85780e2",
+      "fingerprint": "eb1429d1fd3bdbfae70faa26d34956d7c59ddb2384f0e56fed20681bb1eddd1c",
       "reason": "Shared central-room geometry and domination mechanics, with distinct environmental survival and extraction objectives.",
       "description": "Both have a central 8-inch-equivalent no-deployment room with four initially open Wide Gates, Victory Point domination, the half-base test, Baggage (+20 VP), No Quarter and three rounds. Panic Room scores room domination and Essential Personnel presence at each round end, greater surviving Victory Points and one Classified Objective. Its Confused Deployment, 4/8-inch rear zones, progressive Biotechvore Plague Areas, protective destructible Antennas, EVO Hacker Bonus and Joint Command create distinct survival pressures. Last Launch instead uses ID download, transfer and extraction, Specialist elimination, final Tower domination and three Classified Objectives. Extracted Troopers retain Victory Points; Panic Room does not provide an extraction mechanism.",
       "evidence": [
@@ -18974,7 +18974,7 @@
     },
     "scenario:its-16@0.2:supplies|scenario:its-17@0.2:provisioning": {
       "status": "accepted",
-      "fingerprint": "dd23f50af4d63659301849a0479fc3ef575e2c65b9be9326bd8d6f7457fc6733",
+      "fingerprint": "98e5a6f5f94cf902aca03201e3d565e0862ceaad7d8241e2ed0736507bf01b79",
       "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
       "description": "Both require Specialist WIP extraction from Tech-Coffins, permit accessible Box pickup by ordinary Troopers, Model-only carrying and two Boxes with Baggage, and exclude contested or Null carriers from control. ITS 16 Supplies places three single-Box Coffins on the centerline, awards 2 OP per controlled Box, 1 for controlling more, 1 for denying any enemy control and two Classified OP. Provisioning instead has four Boxes in three diagonal Coffins, opposed corner deployments, Safe Area deposition and recovery, and 1 OP per controlled Box plus Safe Area objectives. Supplies uses the fixed Doctor/Paramedic WIP+3 and two-roll bonus, QAZ Creatures and INTELCOM Counterespionage rather than Operational Learning. Both end after three rounds or on Retreat!. ITS 16 removes an emptied Coffin Token or marks retained scenery; ITS 17 explicitly marks emptied Coffins.",
       "evidence": [
@@ -19022,7 +19022,7 @@
     },
     "scenario:its-16@0.2:supplies|scenario:its-18@2026.09.11:provisioning": {
       "status": "accepted",
-      "fingerprint": "0b39c682956e6d2182b958a19bf59a8f2edacdc2aff7f7b6dbbd71211e0a1d16",
+      "fingerprint": "64c37b6ddcddbc2baf3d7e1cc4ee0bebafe93be44bd6a696fb9d0f7ffaf8515d",
       "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
       "description": "Both require Specialist WIP extraction from Tech-Coffins, permit accessible Box pickup by ordinary Troopers, Model-only carrying and two Boxes with Baggage, and exclude contested or Null carriers from control. ITS 16 Supplies places three single-Box Coffins on the centerline, awards 2 OP per controlled Box, 1 for controlling more, 1 for denying any enemy control and two Classified OP. Provisioning instead has four Boxes in three diagonal Coffins, opposed corner deployments, Safe Area deposition and recovery, and 1 OP per controlled Box plus Safe Area objectives. Supplies uses the fixed Doctor/Paramedic WIP+3 and two-roll bonus, QAZ Creatures and INTELCOM Counterespionage rather than Operational Learning. Both end after three rounds or on Retreat!. ITS 16 removes emptied Coffin Tokens or marks retained scenery; ITS 18 English likewise removes emptied Tokens.",
       "evidence": [
@@ -19071,7 +19071,7 @@
     },
     "scenario:its-16@0.2:supplies|scenario:n5-core@5.3:supplies": {
       "status": "accepted",
-      "fingerprint": "ea1976d16ab03cafb0d27790559c50277e004f348fb91dcb7f85b9adc6c0d291",
+      "fingerprint": "ab5c30cda0b9017144b0e0e83a51b01f891d8b94d59d974a41f035e1039c2215",
       "reason": "Shared Supply Box acquisition, carrying and control mechanics, with distinct extraction, scoring and setup.",
       "description": "Both use three centerline Supply Boxes, opposing rear Deployment Zones, Model-only carriage, and uncontested non-Null carrier control. ITS 16 starts with Boxes inside Tech-Coffins and requires Specialist WIP extraction, after which any Trooper may pick up an accessible Box without a Roll; Baggage permits two Boxes. Core N5.3 starts with accessible Boxes, limits pickup to Specialists and carrying to one. ITS 16 awards 2 OP per controlled Box, 1 for more, 1 for denying enemy control and two Classified OP; Core awards 2 per Box, 2 for more and 2 for all. ITS 16 adds Doctor/Paramedic Bonus, QAZ Creatures and INTELCOM Counterespionage. ITS 16 uses the Retreat! ending rather than Core's minimum surviving VP threshold.",
       "evidence": [
@@ -19113,7 +19113,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:n5-core@5.3:firefight": {
       "status": "accepted",
-      "fingerprint": "38393c4ae33761bf6a6bf711e13be245f6471b557a0f65611f017a381c5b8210",
+      "fingerprint": "cc5d08a85e63e7922a0d8ca7da367d692115a6afa205eecd9ec3db382d9ffa21",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both reward comparative Army Points, Lieutenant and Specialist elimination and provide a whole-table Designated Landing Area with Combat Jump PH+3 and enemy-zone Airborne Deployment permission. ITS 16 awards 2 OP each for the three kill comparisons, 1 for more Panoply acquisitions and up to 3 Classified OP; Core N5.3 instead awards 4/3/1 OP for Army Points/Lieutenant/Specialist kills and 2 for more surviving Specialists. ITS adds three Panoplies, QAZ and No Quarter, while Core uses public Lieutenant identity and replacement rules and an all-Null early ending. ITS 16 counts former Lieutenants in Killing; its bilingual maps confirm 12/16-inch rear zones and edge-touching 150-point Panoplies.",
       "evidence": [
@@ -19153,7 +19153,7 @@
     },
     "scenario:its-16@0.2:cutthroat|scenario:its-16@0.2:firefight": {
       "status": "accepted",
-      "fingerprint": "d2fc4fa4058c6c9ff9dbee21dd2b81c24a50bb8eeca392bae8d88c76a63af20d",
+      "fingerprint": "015dd01f7852c610b77c02c0197f1688df256e4952ef4386eb695ae035632dd7",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and additional Key Ops elimination and kill-attribution awards. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants.",
       "evidence": [
@@ -19193,7 +19193,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:its-17@0.2:cutthroat": {
       "status": "accepted",
-      "fingerprint": "72993209cae836c122eb746415a94fb490928f8cfd3df7cdabfc52c1616391a9",
+      "fingerprint": "822f14f389568cd90b267adbf65182c8d734dc7b6180641a8c65a0b13adb27b6",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and additional Key Ops elimination and kill-attribution awards. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants, a definition omitted by ITS 17 Cutthroat Spanish.",
       "evidence": [
@@ -19235,7 +19235,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:its-18@2026.09.11:cutthroat": {
       "status": "accepted",
-      "fingerprint": "1298f1257c10b7cc952014fae2b8b6d79ffaa04405feb8d86c960cf0a90d21b2",
+      "fingerprint": "7ca2634f67af524382dc506b45d307b58ea89e4f5cad96dd8d09519332595cd3",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both score more enemy Army Points and Lieutenant kills, use No Quarter and three rounds, and have 12/16-inch rear Deployment Zones. Firefight gives 2 OP each for comparative Army Points, Lieutenant and Specialist kills, 1 for more Panoply acquisitions and three Classified OP. Cutthroat gives 3 OP for more Army Points, 2/3 for equal positive/more Lieutenant kills and 4 for more kills by one's Lieutenants. Cutthroat uses Reinforced Tactical Link and excludes the Classified Deck and HVTs; Firefight instead uses Designated Landing Area, three Panoplies and QAZ. Firefight's Killing rule includes former Lieutenants.",
       "evidence": [
@@ -19277,7 +19277,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:its-17@0.2:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "25c603c59a0ee6780c15f9a807a4ce11015c124ad7aeb8b7688efe9606c76124",
+      "fingerprint": "ab5e7a03711192fb92568f083ceeec0902901238cbba1f5f664cd7da47dc3964",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both award 1 OP for more acquired weapons or equipment from Panoplies and up to 3 Classified OP. Both use a contact-based WIP acquisition action, a Booty bypass, duplicate reward rerolls and cancellation of Unloaded State. Firefight uses three centerline Panoplies, including edge-touching outer Panoplies at 150 points, and scores three comparative elimination objectives. Corporate Appropriation instead uses two Panoplies and enemy/own Prototype capture, return, destruction or preservation scoring. Firefight retains its own reward chart and does not provide the direct D-Charges acquisition option of Corporate Appropriation. Firefight adds Designated Landing Area, QAZ and No Quarter.",
       "evidence": [
@@ -19324,7 +19324,7 @@
     },
     "scenario:its-16@0.2:frostbyte|scenario:its-17@0.2:crossing-lines": {
       "status": "accepted",
-      "fingerprint": "a588363291aa08b70b9b4476958d29899f2508f194f2fee91fe748eebf4849d5",
+      "fingerprint": "7386012fb6f2a3a6ebe831766cbd20ea42022a3f5e472ccf29f4293297f9fe51",
       "reason": "Shared Dead Zone and domination concepts, with distinct deployment, objective interaction and environmental rules.",
       "description": "Both define Dead Zones and use Victory Point domination, the half-base test, Baggage (+20 VP) and Specialist console/antenna interaction. Frostbyte has rear Deployment Zones, a central 4/8-inch exclusion half-width, intervening Dead Zones and four destructible Heating Units. Its scoring combines comparative kills, end-game Exclusion Zone domination, comparative active Heating Units and two Classified Objectives. Crossing Lines instead uses exchanged central deployment strips, round-end and final Dead Zone domination, and reversible centerline Antenna activation. Frostbyte's one-use Consoles activate Heating Units; Killer Cold eliminates vulnerable Troopers at round three unless protected, with Hazmat Ops and specified Troop Type exemptions. Frostbyte uses No Quarter, unlike Crossing Lines' Retreat! ending. Both retain bilingual Shasvastii wording differences.",
       "evidence": [
@@ -19386,7 +19386,7 @@
     },
     "scenario:its-16@0.2:firefight|scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "fdef961c85595c27929522fba0d003148dbff7018327ba9a523bbffc7392617d",
+      "fingerprint": "ff574570924e2fa97f728d36fbf059b352437f0c80c52e4caf42e99c790592e0",
       "reason": "Shared elimination or Panoply mechanics support comparison, with distinct scoring and mission overlays.",
       "description": "Both award 1 OP for more acquired weapons or equipment from Panoplies and up to 3 Classified OP. Both use a contact-based WIP acquisition action, a Booty bypass, duplicate reward rerolls and cancellation of Unloaded State. Firefight uses three centerline Panoplies, including edge-touching outer Panoplies at 150 points, and scores three comparative elimination objectives. Corporate Appropriation instead uses two Panoplies and enemy/own Prototype capture, return, destruction or preservation scoring. Firefight retains its own reward chart and does not provide the direct D-Charges acquisition option of Corporate Appropriation. Firefight adds Designated Landing Area, QAZ and No Quarter.",
       "evidence": [
@@ -19434,7 +19434,7 @@
     },
     "scenario:its-16@0.2:frostbyte|scenario:its-18@2026.09.11:crossing-lines": {
       "status": "accepted",
-      "fingerprint": "c04a7006d96bdb4658c875e3eb8fdc2dfe06ddee99b02a5423fbc2f52af8cfaa",
+      "fingerprint": "3f05168f0d6a0c3f19739ac1d45afcf5301e4b97f5811340224c44117f1e8109",
       "reason": "Shared Dead Zone and domination concepts, with distinct deployment, objective interaction and environmental rules.",
       "description": "Both define Dead Zones and use Victory Point domination, the half-base test, Baggage (+20 VP) and Specialist console/antenna interaction. Frostbyte has rear Deployment Zones, a central 4/8-inch exclusion half-width, intervening Dead Zones and four destructible Heating Units. Its scoring combines comparative kills, end-game Exclusion Zone domination, comparative active Heating Units and two Classified Objectives. Crossing Lines instead uses exchanged central deployment strips, round-end and final Dead Zone domination, and reversible centerline Antenna activation. Frostbyte's one-use Consoles activate Heating Units; Killer Cold eliminates vulnerable Troopers at round three unless protected, with Hazmat Ops and specified Troop Type exemptions. Frostbyte uses No Quarter, unlike Crossing Lines' Retreat! ending. Both retain bilingual Shasvastii wording differences.",
       "evidence": [
@@ -19644,7 +19644,7 @@
     },
     "scenario:its-16@0.2:countermeasures|scenario:its-17@0.2:akial-interference": {
       "status": "accepted",
-      "fingerprint": "3167cb3a1d16646637ab2e4ad3d15e4d00c45cffc0cbf4bfb65b4ae40c6c3db7",
+      "fingerprint": "7b9af4d64deca1be12f749dae7871ac3ab3a4373997dd91aba9c833336acf359",
       "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
       "description": "Both use public Classified Objectives, comparative completion scoring and single-use HVTs. Countermeasures maintains a shared three-card pool with optional Tactical Phase replacement and turn-end replenishment; completed cards are retained, and simultaneous completion can credit both players. It awards up to 8 completion OP and 2/1 OP for more/equal positive completions. Akial Interference instead uses two public cards per round, up to 6 Common OP, a 1 OP comparison, a 1 OP all-round completion award and a 2 OP Private objective, plus central Antenna Emit/Filter actions that cancel or replace Common cards. Countermeasures has three HVTs per player rather than four, no private objective or Antenna, a central Exclusion Zone, QAZ Creatures and EVO Hacker Bonus. ITS 17 also explicitly excludes Secure Treasure. Both use three-round/Retreat! endings.",
       "evidence": [
@@ -19690,7 +19690,7 @@
     },
     "scenario:its-16@0.2:countermeasures|scenario:its-18@2026.09.11:akial-interference": {
       "status": "accepted",
-      "fingerprint": "b1da980dc893e9ef48d37dba592feb0a12db4e45a53249cbe7adee0f0aa7f539",
+      "fingerprint": "ff9ffb5ff66613f534a757e794762239ef154c131ec18979628b87613e0c9649",
       "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
       "description": "Both use public Classified Objectives, comparative completion scoring and single-use HVTs. Countermeasures maintains a shared three-card pool with optional Tactical Phase replacement and turn-end replenishment; completed cards are retained, and simultaneous completion can credit both players. It awards up to 8 completion OP and 2/1 OP for more/equal positive completions. Akial Interference instead uses two public cards per round, up to 6 Common OP, a 1 OP comparison, a 1 OP all-round completion award and a 2 OP Private objective, plus central Antenna Emit/Filter actions that cancel or replace Common cards. Countermeasures has three HVTs per player rather than four, no private objective or Antenna, a central Exclusion Zone, QAZ Creatures and EVO Hacker Bonus. Both exclude Secure HVT. Both use three-round/Retreat! endings.",
       "evidence": [
@@ -19736,7 +19736,7 @@
     },
     "scenario:its-16@0.2:highly-classified|scenario:its-17@0.2:akial-interference": {
       "status": "accepted",
-      "fingerprint": "cc223906edc5d53d2eb329650dff48557e7713b0a84d0e9a4e6e7c0e2531ae71",
+      "fingerprint": "295b65e2f7ae149dc6ad182dba99fb9e1b76489d08010786573e4f7bb2b4902a",
       "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
       "description": "Both combine public and private Classified Objectives with comparative completion scoring. Highly Classified uses four distinct Main cards shared by both players throughout the mission, awards 1 OP per Main and 3/2 OP for more/equal positive Main completions, plus 3 OP for a private Secondary selected from two non-Main cards (one draw in High Difficulty Mode). Akial Interference instead uses two Common cards per round, up to 6 Common OP, a 1 OP comparison, 1 OP for completing at least one per round and a 2 OP Private objective. Its central Antenna cancels completed Common cards or replaces current ones; Highly Classified has no such interference. Highly Classified permits Secure HVT only as a Secondary replacement, adds Hazmat Ops and Joint Command; Akial Interference uses four single-use HVTs per player and excludes Secure HVT and Secure Treasure. Both end after three rounds or on Retreat!.",
       "evidence": [
@@ -19782,7 +19782,7 @@
     },
     "scenario:its-16@0.2:highly-classified|scenario:its-18@2026.09.11:akial-interference": {
       "status": "accepted",
-      "fingerprint": "584d74dae00a83a1f20fa028df9baeab686bfff70241dc2d15d31a9751f2b382",
+      "fingerprint": "7648f35d0cbf4d83624fcda38c0a34cd903239f0cf6dcb40e145e2b950407b3e",
       "reason": "Shared Classified Objective scoring and selection mechanics, with distinct public/private objectives, timing and replacement procedures.",
       "description": "Both combine public and private Classified Objectives with comparative completion scoring. Highly Classified uses four distinct Main cards shared by both players throughout the mission, awards 1 OP per Main and 3/2 OP for more/equal positive Main completions, plus 3 OP for a private Secondary selected from two non-Main cards (one draw in High Difficulty Mode). Akial Interference instead uses two Common cards per round, up to 6 Common OP, a 1 OP comparison, 1 OP for completing at least one per round and a 2 OP Private objective. Its central Antenna cancels completed Common cards or replaces current ones; Highly Classified has no such interference. Highly Classified permits Secure HVT only as a Secondary replacement, adds Hazmat Ops and Joint Command; Akial Interference uses four single-use HVTs per player and excludes Secure HVT. Both end after three rounds or on Retreat!.",
       "evidence": [
@@ -19952,7 +19952,7 @@
     },
     "scenario:its-16@0.2:acquisition|scenario:its-16@0.2:uplink-center": {
       "status": "accepted",
-      "fingerprint": "d608968771adac3493358a779c025a25ce53861f54b3537ecaf01f768ee88581",
+      "fingerprint": "26fb3890a3f5797cba52c13cc24fd37d94e706dba9113b4e10158cd161ae3300",
       "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
       "description": "Both award 2 OP per activated Antenna, 1 per controlled Antenna and 3 for controlling the central Tech-Coffin. Acquisition adds a Classified Objective instead of Uplink Center's Active Lieutenant award, one Tactical Support option instead of zero, and two player-placed QAZ Creatures. Both use reversible Specialist WIP activation, separate physical control, a fixed Engineer/Hacker WIP+3 and two-roll bonus, identical 12/16-inch deployment depths and 4/8/12-inch Antenna offsets, and three-round/Retreat! endings. Uplink Center excludes HVTs and the Classified Deck.",
       "evidence": [
@@ -19992,7 +19992,7 @@
     },
     "scenario:its-16@0.2:acquisition|scenario:its-17@0.2:uplink-center": {
       "status": "accepted",
-      "fingerprint": "9315ff9cba56cc6cd84c6b1c330f7b3f3f2c3cc0091815c0ad851522b630fd48",
+      "fingerprint": "3be7b73173a7aa35ca32f84583f4d325785248dc9b4b525eb0730a5fe1d62204",
       "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
       "description": "Both use identical Antenna activation and physical control awards and central Tech-Coffin control. Acquisition adds a Classified Objective and QAZ Creatures rather than Uplink Center's Active Lieutenant award, and specifies one instead of zero Tactical Support options. ITS 16 Acquisition has a fixed Engineer/Hacker WIP+3 and two-roll bonus rather than ITS 17 Operational Learning, and its bilingual 150-point maps confirm 4-inch Antenna offsets versus 6 inches in ITS 17 V0.2. Larger layouts and three-round/Retreat! endings match.",
       "evidence": [
@@ -20036,7 +20036,7 @@
     },
     "scenario:its-16@0.2:acquisition|scenario:its-18@2026.09.11:uplink-center": {
       "status": "accepted",
-      "fingerprint": "d0e21afd20fc22e2b5a7cd00302c336cb97ecb41745700d8e39d598bfc088982",
+      "fingerprint": "1241a75289a349ac9a96be4f41a0504346abd886d4a81b3b623c90cc041015a0",
       "reason": "Shared Antenna and Tech-Coffin interaction and scoring, with distinct mission objectives, bonuses and source context.",
       "description": "Both score reversible Antenna activation (2 OP each), separate control (1 each) and central Tech-Coffin control (3). Acquisition replaces the Active Lieutenant objective with one Classified Objective and adds player-placed QAZ Creatures. It uses a fixed Engineer/Hacker WIP+3 and two-roll bonus instead of Operational Learning. At 150 points both ITS 16 maps confirm 4-inch/10 cm Antenna offsets versus 6 inches in ITS 18; the larger layouts and three-round/Retreat! endings match.",
       "evidence": [
@@ -20120,7 +20120,7 @@
     },
     "scenario:its-16@0.2:biotechvore|scenario:its-16@0.2:panic-room": {
       "status": "accepted",
-      "fingerprint": "b4a8fdea9a2ef7d0b6d5fffefffa7ff4ae71426d0a7e43d3e71df63ea029625f",
+      "fingerprint": "9f935734f61c1c41a73af590db10da031448b0b0634dc00c661442f6a99e6ee3",
       "reason": "Shared survival or plague mechanics provide a functional comparison, with materially different scoring and battlefield rules.",
       "description": "Both use Confused Deployment, 4/8-inch rear zones, EVO Hacker Bonus, No Quarter and a Biotechvore plague that forces active-turn-end BTS PS 6 Saving Rolls (two for STR Troopers) and automatically kills exposed Troopers at the end of round three. Biotechvore has fixed 8/16-inch-deep rear Plague Areas; Panic Room expands the plague from all four edges each round and provides protective destructible Antennas. Biotechvore scores survival bands, comparative kills and Classified Objectives, while Panic Room scores round-end room domination and Essential Personnel, greater surviving points and one Classified Objective.",
       "evidence": [
@@ -20162,7 +20162,7 @@
     },
     "scenario:its-16@0.2:capture-and-protect|scenario:its-17@0.2:hardlock": {
       "status": "accepted",
-      "fingerprint": "4928e5d1d68bd7897a8fb87eaaed1a595f2472c350c49813717f92fd829a9312",
+      "fingerprint": "ce01dd78955fb075a14f1e909ec6354df333eccdedd29cacb161c542160ad5eb",
       "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
       "description": "Both use two owner-specific Beacons at the front deployment edges, roll-free pickup, Model-only carrying, Baggage capacity of two, and uncontested non-Null Model contact for enemy Beacon scoring. Capture and Protect awards 2 OP per round for enemy Beacon capture and 2 for bringing it into the friendly Deployment Zone, plus 1 for denying enemy capture of the friendly Beacon and 1 Classified OP. Hardlock instead awards 1 OP per round for control and replaces the return objective with Console activation scoring; pickup requires an activated Console. Capture and Protect adds QAZ, Hazmat Ops and INTELCOM Provisions, without HVTs. Both preserve the English Normal State transfer requirement absent from Spanish and three-round/Retreat! endings.",
       "evidence": [
@@ -20206,7 +20206,7 @@
     },
     "scenario:its-16@0.2:capture-and-protect|scenario:its-17@0.2:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "dae31b17c7a275915a97a4fdb60529a70b112aebfa67e4a4f2ed66d5ff2fb351",
+      "fingerprint": "4efea81d18f886cde8bc32a6f728c222309292965f2c7f597787aba6e57e4532",
       "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
       "description": "Both reward capture of an enemy-owned objective and returning it to the friendly Deployment Zone, with roll-free pickup and contact-based restrictions. Capture and Protect uses owner-specific Beacons, round-end 2 OP capture awards, 2 OP for returning the enemy Beacon and 1 OP for denying capture of one's own. Corporate Appropriation instead uses destructible Prototypes with end-game capture and return awards, own-Prototype destruction or preservation scoring and Panoply acquisitions. Capture and Protect has no Prototype defense or damage procedure; it adds QAZ, Hazmat Ops and one Classified Objective with INTELCOM Provisions rather than Corporate Appropriation's three Classified Objectives.",
       "evidence": [
@@ -20253,7 +20253,7 @@
     },
     "scenario:its-16@0.2:capture-and-protect|scenario:its-18@2026.09.11:hardlock": {
       "status": "accepted",
-      "fingerprint": "f7b98cbe5eb059214c00fab4986df9330817eec192cf7af010713ac7bf709de3",
+      "fingerprint": "4b30e934736b6963cb81baa45d165123f0193e0682aade7fc45c5e5501ee416b",
       "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
       "description": "Both use two owner-specific Beacons at the front deployment edges, roll-free pickup, Model-only carrying, Baggage capacity of two, and uncontested non-Null Model contact for enemy Beacon scoring. Capture and Protect awards 2 OP per round for enemy Beacon capture and 2 for bringing it into the friendly Deployment Zone, plus 1 for denying enemy capture of the friendly Beacon and 1 Classified OP. Hardlock instead awards 1 OP per round for control and replaces the return objective with Console activation scoring; pickup requires an activated Console. Capture and Protect adds QAZ, Hazmat Ops and INTELCOM Provisions, without HVTs. Both preserve the English Normal State transfer requirement absent from Spanish and three-round/Retreat! endings.",
       "evidence": [
@@ -20297,7 +20297,7 @@
     },
     "scenario:its-16@0.2:capture-and-protect|scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "a8dc386de9cdfe4c20ec51d9dc352063f868e6eced3af2cb014daaa60be7880e",
+      "fingerprint": "2863373a563e1f1fc28805d610aa6781a39721b6ab13843a64bec3b1eeef6c7b",
       "reason": "Shared enemy-objective capture and control mechanics, with distinct scoring, pickup requirements and mission-specific rules.",
       "description": "Both reward capture of an enemy-owned objective and returning it to the friendly Deployment Zone, with roll-free pickup and contact-based restrictions. Capture and Protect uses owner-specific Beacons, round-end 2 OP capture awards, 2 OP for returning the enemy Beacon and 1 OP for denying capture of one's own. Corporate Appropriation instead uses destructible Prototypes with end-game capture and return awards, own-Prototype destruction or preservation scoring and Panoply acquisitions. Capture and Protect has no Prototype defense or damage procedure; it adds QAZ, Hazmat Ops and one Classified Objective with INTELCOM Provisions rather than Corporate Appropriation's three Classified Objectives.",
       "evidence": [
@@ -20345,7 +20345,7 @@
     },
     "scenario:its-16@0.2:b-pong|scenario:its-17@0.2:b-pong": {
       "status": "accepted",
-      "fingerprint": "50519717c9b01925c1d68fbe0f2d62853745351f196ebc95210e517789e25a75",
+      "fingerprint": "ac48a741b0bffdb2c7e490e17998473d20c1dc78624ec341baa72afea672f74d",
       "reason": "Shared Beacon relocation and control scoring, with distinct source-specific movement, activation and geometry rules.",
       "description": "Both score enemy-half Beacon placement, round-end Beacon and Console control, and two Classified Objectives. ITS 16 Relocate measures 4 inches/10 cm from the declaring Trooper rather than the Beacon's previous position in ITS 17; its English and Spanish path wording also differs. ITS 16's once-per-round declaration limit conflicts with repeat-on-failure wording for Console activation; both preserve opposing-player activation and no Beacon contact restrictions. Both ITS 16 maps show 8/12/12-inch-equivalent deployment depths, conflicting with its English 12/16/16-inch force table but matching its Spanish table's available rows. ITS 17 uses 12/16/16 inches. The ITS 16 150-point maps also mark a 4-inch/10 cm Exclusion Zone half-width instead of the 2-inch/5 cm prose.",
       "evidence": [
@@ -20403,7 +20403,7 @@
     },
     "scenario:its-16@0.2:b-pong|scenario:its-18@2026.09.11:b-pong": {
       "status": "accepted",
-      "fingerprint": "728cce7622a0335de5cdc6465f0fa293e85ff5687027fcbb5d7124f18d99042d",
+      "fingerprint": "baf9b48533713435a2b25a1cda0d3ad0de1b0ec99870586ae9b910c56be853f9",
       "reason": "Shared Beacon relocation and control scoring, with distinct source-specific movement, activation and geometry rules.",
       "description": "Both score enemy-half Beacon placement, round-end Beacon and Console control, and two Classified Objectives. ITS 16 relocates relative to the declaring Trooper in both languages, matching ITS 18 Spanish but not ITS 18 English's previous-Beacon reference. ITS 16 retains no Beacon contact, opposing-player activation and once-per-round declaration restrictions, whereas ITS 18 Spanish omits contact and per-Specialist activation restrictions. ITS 16 maps show 8/12/12-inch-equivalent deployment depths despite the English force table's 12/16/16 inches; ITS 18 uses 12/16/16 inches. The ITS 16 150-point maps also disagree with the prose's 2-inch/5 cm Exclusion Zone half-width. Both disable Retreat!.",
       "evidence": [
@@ -20448,7 +20448,7 @@
     },
     "scenario:its-16@0.2:evacuation|scenario:its-17@0.2:evacuation": {
       "status": "accepted",
-      "fingerprint": "64b9d47b1d499c5b8ae6b55ea4012cddd23ea55d06ecd8d6c2a971b19382c121",
+      "fingerprint": "6862b9ac41a72bbb64274c58baabd6df247dc390cea67d533015fe14159ac59d",
       "reason": "Shared Civilian and HVT extraction mechanics, with different scoring, Specialist bonuses and first-round source wording.",
       "description": "Both use four Civilians, two HVTs per player and two centerline Extraction Consoles. ITS 16 awards 2 OP per extracted enemy HVT and 1 per Classified Objective, versus ITS 17's 1 per HVT and English 2 per Classified Objective. ITS 16 grants Forward Observers WIP+3 and two rolls per activation rather than Operational Learning. Both require a CivEvacing Specialist in contact with the Console; ITS 16 explicitly forbids extraction in the first Game Round in both languages, while ITS 17 Spanish says first Game Turn. The layouts and three-round/Retreat! endings match.",
       "evidence": [
@@ -20508,7 +20508,7 @@
     },
     "scenario:its-16@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
       "status": "accepted",
-      "fingerprint": "8451b2e644c6ff5dc3795b1c281e27cc3e504293993793aff363adb4b1e7e903",
+      "fingerprint": "d4bcf7447c293246d5d71e0f96fd5fa6cabdeb6d6c874891e9f79ad4a4d4a0c1",
       "reason": "Shared Civilian and HVT extraction mechanics, with different scoring, Specialist bonuses and first-round source wording.",
       "description": "Both extract Civilians or enemy HVTs through a Specialist's WIP Roll at an Extraction Console and use the same battlefield layout. ITS 16 awards 2 OP per enemy HVT and 1 per Classified Objective, versus ITS 18's 1 per HVT and English 2 per Classified Objective. ITS 16 grants Forward Observers WIP+3 and two rolls rather than Operational Learning. Both ITS 16 languages prohibit first-round extraction; ITS 18 Spanish instead says first Game Turn and includes an opponent-reactivation clause. Both retain three-round/Retreat! endings.",
       "evidence": [
@@ -20568,7 +20568,7 @@
     },
     "scenario:its-16@0.2:last-launch|scenario:its-17@0.2:last-launch": {
       "status": "accepted",
-      "fingerprint": "9a6af5a5d37d5cfdb174585e8faa19044c2defb8ba2721f91da3450172feaed4",
+      "fingerprint": "ec0c02f88f08020c9a5cfeb5a3d171773403caa33128e0f3ec2caeae04fcae02",
       "reason": "Shared ID-based extraction and Tower scoring structure, with distinct historical setup and bilingual source discrepancies.",
       "description": "Both score comparative extracted Army Points and Specialists, Specialist kills, Tower domination and three Classified Objectives. The ID download, allied transfer and roll-free identified extraction sequence, Baggage bonus, No Quarter and three-round ending match. ITS 16 English uses plural removed-Trooper points while Spanish uses singular wording, preserving uncertainty about Peripheral scoring. ITS 16 English maps and force table match ITS 17's 8/12/12-inch deployment depths; Spanish prints 30/40/40 cm in the force table and 30 cm in all three diagram labels, while the drawn zones match the English proportions. Both have an eight-inch-equivalent central Tower and four open Wide Gates.",
       "evidence": [
@@ -20617,7 +20617,7 @@
     },
     "scenario:its-16@0.2:last-launch|scenario:its-18@2026.09.11:last-launch": {
       "status": "accepted",
-      "fingerprint": "6e6b516a641f614106f52a03462071964e91d2f0475ce09f23730d87fb9e9719",
+      "fingerprint": "cf1cc64ee72e3923a07cb19fd3415e0aed52abea4cb56db2b4b21f8b39794c8f",
       "reason": "Shared ID-based extraction and Tower scoring structure, with distinct historical setup and bilingual source discrepancies.",
       "description": "Both use identical extraction, Specialist elimination, Tower domination and Classified scoring, with ID download, transfer and extraction actions. Extracted Troopers retain Victory Points, Baggage adds 20 extracted points and extracting the Lieutenant triggers Loss of Lieutenant. ITS 16 specifies two Tactical Support options and leaves Peripheral extracted-point wording bilingual and ambiguous. Its English 8/12/12-inch deployment geometry matches ITS 18; the ITS 16 Spanish force table and map labels disagree with it. Both use a central no-deployment Tower, four open Wide Gates, No Quarter and three rounds.",
       "evidence": [
@@ -20667,7 +20667,7 @@
     },
     "scenario:its-16@0.2:superiority|scenario:its-17@0.2:superiority": {
       "status": "accepted",
-      "fingerprint": "907ef18ef084e3efd406b977aad629ae63bfa8ada6c215b49e0894ed92ea6e24",
+      "fingerprint": "99e9d30722eababfcc931c184b97fdcb99f0bd94ff62c152c83022193a01fb1a",
       "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
       "description": "Both versions award 2 OP per round for dominating more Quadrants, 1 OP per independently hacked Console (maximum 3), and 1 OP for a Dominant Key Ops. ITS 16 grants Hackers WIP+3 and two rolls per Short Skill instead of ITS 17 Operational Learning. Both share four central Quadrants, Baggage (+20 VP) and three-round/Retreat! endings. ITS 16 excludes REM and VH Key Ops in both languages and has different English Shasvastii wording.",
       "evidence": [
@@ -20712,7 +20712,7 @@
     },
     "scenario:its-16@0.2:superiority|scenario:its-18@2026.09.11:superiority": {
       "status": "accepted",
-      "fingerprint": "253c74064af0ec958eb2d7fa5ed141b3d41e41bd48e7b700ed2f8166133fe8c8",
+      "fingerprint": "351f535643728f83ba5c16affce4b5a70110eb9d18cd537b500199673f99c767",
       "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
       "description": "Both reward dominating more Quadrants each round and allow both players to credit the same Console. ITS 16 caps Console scoring at 3 OP and adds 1 OP for a Dominant Key Ops; ITS 18 removes Key Ops and permits 4 Console OP. ITS 16 grants Hackers WIP+3 and two rolls per Short Skill rather than Operational Learning. Both use four central Quadrants, Baggage (+20 VP) and three-round/Retreat! endings.",
       "evidence": [
@@ -20756,7 +20756,7 @@
     },
     "scenario:its-16@0.2:superiority|scenario:n5-core@5.3:domination": {
       "status": "accepted",
-      "fingerprint": "6511c1b87b5cac60996c063cc4d35ab8d5b8cfb34406291a26d78d4fd80b567e",
+      "fingerprint": "25c7021659ddd1d3cebbc603938dee568959b2f5d24ee0002e49020b92a257ec",
       "reason": "Shared quadrant and Console objectives, with distinct scoring, Specialist incentives and control rules.",
       "description": "Both use four Quadrants with centered Consoles, award 2 OP per round for dominating more Quadrants and give Hackers WIP+3. Core Domination also rewards positive ties and credits only the last player to hack a Console; ITS 16 Superiority credits both players independently, caps Console scoring at 3 OP, adds a Dominant Key Ops award and allows Hackers two rolls per Short Skill. ITS adds Baggage (+20 VP) and a Retreat! ending rather than Core's minimum surviving VP threshold.",
       "evidence": [
@@ -20796,7 +20796,7 @@
     },
     "scenario:its-16@0.2:uplink-center|scenario:its-17@0.2:uplink-center": {
       "status": "accepted",
-      "fingerprint": "e9a1b95d5a223d1782c608edeb6830f94119ec94df7672c323b1b7c35518c10b",
+      "fingerprint": "2a38a8700a91a1aa6d8e501ef580bbd037ed1c29d4299e0cf653c0503396e591",
       "reason": "Shared activation and control objectives, with distinct Specialist bonuses and verified 150-point placement.",
       "description": "Both score Antenna activation (2 OP each), physical control (1 each), central Tech-Coffin control (3) and an Active Lieutenant (1), with reversible activation and separate control. ITS 16 gives Engineers and Hackers WIP+3 and two rolls per activation instead of Operational Learning. Both ITS 16 maps and prose place the 150-point Antennas 4 inches/10 cm from the edges, versus 6 inches/15 cm in ITS 17 V0.2. Larger layouts and three-round/Retreat! endings match.",
       "evidence": [
@@ -20840,7 +20840,7 @@
     },
     "scenario:its-16@0.2:uplink-center|scenario:its-18@2026.09.11:uplink-center": {
       "status": "accepted",
-      "fingerprint": "4cab1ab19e16e4aa5482b98d87cb8984d0d8ee3ae209eccfb0fa8eba89d7f637",
+      "fingerprint": "f9b664ab85dabf549905ab7a6bd1ad3b521058555e571900beb49c7edf7295db",
       "reason": "Shared activation and control objectives, with distinct Specialist bonuses and verified 150-point placement.",
       "description": "Both use reversible Antenna activation, separate physical control, central Tech-Coffin control and Active Lieutenant scoring, with identical awards. ITS 16 provides a fixed Engineer/Hacker WIP+3 and two-roll bonus rather than Operational Learning. Its 150-point Antennas are 4 inches/10 cm from the lateral edges in both languages and maps, versus 6 inches in ITS 18; the larger layouts and three-round/Retreat! endings match. ITS 16 explicitly specifies zero Tactical Support options.",
       "evidence": [
@@ -21176,7 +21176,7 @@
     },
     "scenario:its-18@2026.09.11:data-harvest|scenario:its-18@2026.09.11:provisioning": {
       "status": "accepted",
-      "fingerprint": "e413183c4d824f9e12b96fcc470fe6c9de80ab6ece536534d2f4ecbfe238eb72",
+      "fingerprint": "6297410c48af173ce08ef55e00712736c8c91a69f3087e5c31ca0787fdaf331e",
       "reason": "Shared Tech-Coffin extraction, Model-only carriage, Baggage capacity and player-placed delivery zones, with distinct placement and denial mechanics.",
       "description": "Data-Harvest extracts six inactive Data-Harvesters from three Tech-Coffins; Provisioning extracts four Supply Boxes from three. Both use Specialist WIP extraction, no-roll ordinary pickup of available objects, one-object Model carriage (two with Baggage), and no-roll placement in player-designated circular areas. Data-Harvest requires two own Designated Zones in enemy territory, one within the enemy Deployment Zone, and scores activation at round or game end plus denial of enemy activation; Engineers, Hackers or Deactivators can remove active Harvesters with a WIP Roll. Provisioning has one own Safe Area outside Deployment Zones, permits carrying or depositing for control and Specialist WIP-3 enemy Safe Area recovery, and scores individual boxes and Safe Area comparisons. Data-Harvest has two Classified OP; Provisioning one and Operational Learning. Both end after three rounds or Retreat!, but use different deployment geometry. Both have bilingual extraction-contact differences; Data-Harvest also has a neutralization-contact discrepancy.",
       "evidence": [
@@ -21229,7 +21229,7 @@
     },
     "scenario:its-18@2026.09.11:corporate-appropriation|scenario:its-18@2026.09.11:double-bind": {
       "status": "accepted",
-      "fingerprint": "7ac2b179a95aaae3f5cd60054ee4552acb13331c8d98978053678d041b63dec4",
+      "fingerprint": "8376b9b398e6cc5d2e4aac48140086dbdc987b438bedeab978e7f353e0b7982d",
       "reason": "Shared destructible scenario objects, automated CC defense, restricted damage and repair, with different objective eligibility and scoring.",
       "description": "Corporate Appropriation has two owner-specific Prototypes (ARM/BTS 6, STR 3), rewards capture of the enemy object and destruction of one's own, and restricts attacks in the first round. Double Bind has three Antennas (ARM/BTS 5, STR 3) and competing selected main-objective sets: Encryption rewards activation, Sabotage destruction and Secure Vector domination. Only the Sabotage player can target Antennas and may destroy at most one per turn. Both use fixed CC Roll 8 automated defenses, Stun hits, Anti-materiel CC or D-Charges damage, and Engineer/GizmoKit repair. Double Bind prohibits positive CC MODs; Corporate Appropriation's English prohibits all attacker CC MODs while Spanish prohibits positive ones. Double Bind retains activation on destroyed Antennas and provides Hacker WIP-3 activation inside their Zones of Influence; intact activation is reversible. Corporate Appropriation instead supports physical capture and Panoply acquisition. Double Bind includes shared comparative kills and one 2-OP Classified; Corporate Appropriation has three 1-OP Classifieds. Both have a central Exclusion Zone and three-round/Retreat! endings.",
       "evidence": [
@@ -21285,7 +21285,7 @@
     },
     "scenario:its-18@2026.09.11:neutralization|scenario:its-18@2026.09.11:the-dig": {
       "status": "accepted",
-      "fingerprint": "d957212ce717f5292f2c7476cf4bbc6b03b13311bf1a5202a85db1964420be1d",
+      "fingerprint": "36dd2865a2bb053a7df56436e780cf121cc97b2f3ab04e062997f2eb575e190d",
       "reason": "Shared Hyperthermal Tech neutralization objective with fundamentally different prerequisite, transport and interaction rules.",
       "description": "Neutralization extracts Hyperthermal Tech from two fixed boxes with Specialist WIP; the source does not specify their contents count. Troopers can pick up and carry the Tech, with Stun on the pickup Skill, Baggage capacity two and Model-only carriage. A non-Null carrier wholly inside a Neutralization Area at Order or ARO end automatically neutralizes the Tech. The Dig instead starts with six player-placed Techs; Specialist WIP at one of three Consoles marks an analyzed Tech and changes Console ownership, with the opponent selecting an un-analyzed Tech while the active player has fewer than three analyzed or neutralized. Any Trooper can neutralize its own analyzed Tech in Silhouette contact without a Roll; no transport is required. Neutralization scores up to 4 OP per-Tech, 1 for more neutralized, 3 for more controlled Antennas and 2 Classified OP. The Dig scores 2 OP per analyzed-and-neutralized Tech up to 6, 1 for neutralizing in every round, 1 for more marked Consoles and 2 Classified OP; it includes Operational Learning. Neutralization retains bilingual extraction-contact and Marker-state differences; The Dig's Spanish Classified award does not explicitly say per objective. Both end after three rounds or Retreat!.",
       "evidence": [
@@ -21337,7 +21337,7 @@
     },
     "scenario:its-18@2026.09.11:superiority|scenario:n5-core@5.3:domination": {
       "status": "accepted",
-      "fingerprint": "55ba33bff6f8d1797a5fdbea71daa059182c1508059bd13a2636dcde397d211d",
+      "fingerprint": "79a5ec5a94197f22811921bc80cd44df001b8f2985c1066c72b63ce104874f46",
       "reason": "Shared four-quadrant domination and four-Console hacking structure with materially different scoring and control rules.",
       "description": "Core Domination and ITS 18 Superiority both award 2 OP per round for dominating more of four Quadrants and 1 OP per hacked Console at game end, with one Console at each Quadrant center. Domination additionally awards 1 OP for a positive tie, grants Hackers WIP+3 and credits only the last player to hack each Console. Superiority has no tie award, credits both players independently, adds Operational Learning and gives non-Null Baggage Troopers +20 VP for domination. Core uses a game-size minimum surviving VP early-ending threshold; ITS uses Retreat! at turn start. Core's 350-point setup has an unresolved English 6 versus Spanish 7 SWC discrepancy, and its Shasvastii wording matches ITS Spanish rather than ITS English. Both otherwise share rear deployment depths and a three-round limit.",
       "evidence": [
@@ -21381,7 +21381,7 @@
     },
     "scenario:its-18@2026.09.11:cutthroat|scenario:n5-core@5.3:firefight": {
       "status": "accepted",
-      "fingerprint": "16db96e561ad9ca045a409f286f36e6ffd9b4194d5b3807b6f6b76f4be03ff6d",
+      "fingerprint": "87c580e11825342156a656603a2b3be5e5e7ad02b6ee730eb4039ed5177bc339",
       "reason": "Shared comparative elimination and Lieutenant objectives, with different incentives and scenario overlays.",
       "description": "Core Firefight awards 4 OP for killing more Army Points, 3 for killing more Lieutenants, 2 for more surviving Specialists and 1 for killing more Specialists. ITS 18 Cutthroat awards 3 for more Army Points killed, 3 for more Lieutenants killed or 2 for a positive tie, and 4 for more kills by one's Lieutenants. Both use open Lieutenant identity and replacement without Order expenditure, but Cutthroat expressly disables Loss of Lieutenant and includes Isolated State in replacement conditions; Firefight's English text explicitly requires initial Lieutenant deployment while Spanish omits that clause. Firefight provides Designated Landing Area bonuses and enemy-zone Airborne Deployment permission; Cutthroat instead has No Quarter and deeper rear Deployment Zones. Both count Dead, end-game Null and undeployed Troopers as killed; Cutthroat retains residual Key Ops attribution wording despite replacing Key Ops objectives. Firefight has an all-Null early ending; Cutthroat ends after three rounds.",
       "evidence": [
@@ -21423,7 +21423,7 @@
     },
     "scenario:its-18@2026.09.11:provisioning|scenario:n5-core@5.3:supplies": {
       "status": "accepted",
-      "fingerprint": "4997deedaace267048fbd2dbd804d00cb4bf07ea7d7728346f32271792967b39",
+      "fingerprint": "23651eebc1db7ab7166000600aab55c541c509f0ecd090cb272eb9bcb0c6ba0c",
       "reason": "Shared physical Supply Box acquisition, carriage and control with distinct extraction, Safe Area and scoring systems.",
       "description": "Core Supplies starts with three accessible centerline Supply Boxes, awards 2 OP per controlled box, 2 for controlling more and 2 for controlling all. Specialists pick up boxes without a Roll, including from a Null Model or a Normal allied carrier, and may carry only one. ITS 18 Provisioning starts with four boxes inside three diagonal Tech-Coffins; Specialists extract using WIP, ordinary Troopers can pick up accessible boxes, and Baggage permits two. Provisioning awards 1 OP per controlled box, 3 for more in one's own Safe Area (1 for a positive tie), 2 for denying enemy Safe Area control and 1 Classified OP. Its player-placed Safe Areas allow deposited boxes to count without carriers, with Specialist WIP-3 recovery from enemy Safe Areas and a bilingual pickup-scope discrepancy. Both use Model-only carriage and disqualify contested carriers. Core uses opposing rear zones and minimum-VP early ending, whereas ITS uses opposed corner deployments, Operational Learning and Retreat! ending.",
       "evidence": [
@@ -21470,7 +21470,7 @@
     },
     "scenario:its-17@0.2:evacuation|scenario:its-18@2026.09.11:evacuation": {
       "status": "accepted",
-      "fingerprint": "3ce5106aae4ca3395641df97bf3d06d739a4cd4c0814b27f62533b036e96c307",
+      "fingerprint": "8e780c790230ad44552c4812134c38cf801b03e0365ba8a8b9446b80a2d3d9f7",
       "reason": "Independent season sources retain the same Civilian and enemy HVT extraction objectives and Specialist interaction, including unresolved bilingual differences.",
       "description": "Both versions of Evacuation award 1 OP per extracted Civilian and per extracted enemy HVT, with four fixed Civilians, two HVTs deployed by each player and two centerline Extraction Consoles. English awards 2 OP per Classified Objective (up to 4), whereas Spanish names two Classified Objectives and 2 OP without expressly stating per objective. A Specialist in Silhouette contact with a Console while CivEvacing a Civilian or enemy HVT makes a WIP Roll and removes one chosen CivEvaced subject on success. Both English editions forbid this action during the first Game Round; both Spanish editions say first Game Turn and explicitly allow reactivation of a Console previously activated by the opponent. Both retain Operational Learning, 8/12-inch deployment depths, no deployment in Civilian contact, and three-round/Retreat! endings. ITS 17 specifies two Tactical Support options and explicit placement distances; ITS 18 uses the reviewed equivalent maps and explicitly specifies 40 mm Console scenery. The general CivEvac declaration type differs: ITS 17 EN Short Movement Skill and ES Basic Short Skill (curated as Short Skill with Movement Label), versus ITS 18 Basic Short Skill. Extraction remains a separate Short Skill in both.",
       "evidence": [
@@ -21550,7 +21550,7 @@
     },
     "scenario:its-17@0.2:corporate-appropriation|scenario:its-18@2026.09.11:corporate-appropriation": {
       "status": "accepted",
-      "fingerprint": "376c4136b83615e7d61286d5936bd6c46dab2c7440003dd3175a6e95d3b9c11d",
+      "fingerprint": "919434a440c85fe7ad963e76d9f1e7c6234a50409d70d4b6bf05b8d27d554ef6",
       "reason": "Shared asymmetric Prototype ownership, capture and destruction scoring, with current bilingual targeting and defense differences.",
       "description": "Both versions award 2 OP for capturing the enemy Prototype plus 1 for bringing it home, either 3 for destroying one's own Prototype or 1 for keeping it intact and uncaptured, 1 for more Panoply acquisitions and up to 3 Classified OP. Both use two Prototypes and two Panoplies, second-player ownership assignment, ARM/BTS 6 and STR 3, ADS fixed CC Roll 8, Anti-materiel CC or D-Charges damage, first-round protection, no-roll pickup and the Baggage movement exception. Both ITS 17 languages prohibit attacks also affecting other Troopers and all attacker CC Attribute MODs. ITS 18 English omits the collateral clause and retains the all-MOD prohibition; Spanish retains collateral protection but prohibits only positive MODs. ITS 18 English explicitly limits capture-disqualifying enemy contact to non-Null Models, unlike its Spanish wording. Historical Reinforcements suitability differs by language; both ITS 18 languages support it. The reviewed curated Panoply tables agree; no chart change is established from ambiguous historical text extraction.",
       "evidence": [
@@ -21605,7 +21605,7 @@
     },
     "scenario:its-17@0.2:critical-intervention|scenario:its-18@2026.09.11:critical-intervention": {
       "status": "accepted",
-      "fingerprint": "2fcee32810170d9faad72c9557d01df9689d18130ad76d2bab0b3f046d87e5be",
+      "fingerprint": "e0a4068c285eca7c4add0971e1f24f524464ddcf43d6f95030919b55cebffb3f",
       "reason": "Matching role-specific scoring, Server Room geometry and Data Pack/Inhibitor mechanics, with version-specific Turret wording and Profile.",
       "description": "Both versions assign Attacker to first turn and Defender to second, with different objective awards and Army Point kill thresholds for all six game sizes. The printed awards sum to 10 OP for Attacker and 12 for Defender including Classified, although preventing extraction and killing the extractor are incompatible objectives; no unprinted cap is imposed. The Defender may spend an additional Command Token to activate the defense system or deploy up to 65 Army Points in the Server Room. Both retain Specialist WIP-6 extraction (normal WIP if unlocked), Inhibitor unlocking and defense toggling, room domination, INTELCOM and three-round/Retreat! endings. ITS 17 Turrets react to active enemy Models and both languages print STR 1; ITS 18 explicitly names Attacker Models, and its Spanish Profile omits STR while English retains 1. Both preserve bilingual room dimensions, gate access wording, Shasvastii and INTELCOM differences.",
       "evidence": [
@@ -21666,7 +21666,7 @@
     },
     "scenario:its-17@0.2:akial-interference|scenario:its-18@2026.09.11:akial-interference": {
       "status": "accepted",
-      "fingerprint": "f542913f06d0b3c596fa03a59cee997e057f5d01798c5283850f78f743d65bc1",
+      "fingerprint": "a7fbc1e9035129dc838fb0bb1cee075c10d4de4c442d4e185d8cee40d461baab",
       "reason": "Shared round-based public Classified Objectives, protected private objective and central Antenna card interactions.",
       "description": "Both versions award up to 6 OP for completed Common Classified Objectives, 1 for more completed Classified Objectives at game end, 1 total for completing at least one per round even if subsequently canceled, and 2 for the Private Classified Objective. Both use two public Common cards per round, matching-name redundancy, four single-use HVTs per player and a central Akial Antenna. Specialist Emit uses a completed Common card with a matching symbol to cancel an opponent's completed Common objective after a WIP Roll; Filter replaces a current Common card without a Roll. Private objectives cannot fuel or be canceled by interference. Both retain the unresolved once-per-round versus failed-roll retry wording, deployment contact restrictions and three-round/Retreat! endings. ITS 17 explicitly excludes both Secure HVT and Secure Treasure, whereas ITS 18 names Secure HVT only.",
       "evidence": [
@@ -21718,7 +21718,7 @@
     },
     "scenario:its-17@0.2:area-of-interest|scenario:its-18@2026.09.11:area-of-interest": {
       "status": "accepted",
-      "fingerprint": "2e96b1ee68d392c105873af67ce24fb7b5ae7a9acfdb72b3af4392634443a36c",
+      "fingerprint": "cffa3b0f6d5542df957a34e45a79fc3bcd495aae104c81a97f7deab2c635797e",
       "reason": "Matching area domination, contested Antenna activation and INTELCOM scoring across independent season definitions.",
       "description": "Both versions award up to 3 OP for end-game Area domination, 3 for round-end Special Area domination, 3 for round-end Antenna activation and 1 Classified OP. Three player-placed non-overlapping Areas lie outside the corner Deployment Zones; the first player places two, including the Special Area. Specialist activation of the central Antenna is normally automatic but an opposing Hacker in an Area can contest it by Face to Face WIP. Both retain English optional versus Spanish mandatory opposition wording, Shasvastii wording differences and last-round versus third-round INTELCOM timing. ITS 17 explicitly disagrees on Reinforcements (EN yes, ES no); ITS 18 supports them. The 40 mm Antenna is explicit in ITS 18 English and established by the historical token chart for ITS 17.",
       "evidence": [
@@ -21850,7 +21850,7 @@
     },
     "scenario:its-17@0.2:last-launch|scenario:its-18@2026.09.11:last-launch": {
       "status": "accepted",
-      "fingerprint": "7db964d5f4d471b102d37dda1c4816e416b25d73a4d9610eaedfcce9a973d14b",
+      "fingerprint": "1d3fd4e76143f146bafb4b859f689504fe9192406f3e7ffb5cfd2d4380e2a7f9",
       "reason": "Independent season sources retain the same extraction, Specialist elimination and Tower domination structure.",
       "description": "Both Last Launch versions award 2 OP for extracting more Army Points, 2 for extracting more Specialists, 2 for killing more Specialists (1 for equal kills), 1 for Tower domination and up to 3 Classified OP. Two ID Scanners and a central ID Checker support Specialist ID download, allied ID transfer and identified Trooper extraction. Both remove eligible accompanying Peripherals inside the Tower, preserve extracted Troopers' Victory Points, add 20 extracted points for Baggage and apply Loss of Lieutenant if the current Lieutenant is extracted. Both use a central no-deployment Tower, four open Wide Gates, No Quarter and three rounds. English/Spanish differences remain for Tower size (8 inches versus 20 cm), explicit any-Silhouette gate access, Shasvastii states and singular/plural extracted-point wording. ITS 17 specifies two Tactical Support options; ITS 18 explicitly gives 40 mm Scanner and Checker scenery dimensions.",
       "evidence": [
@@ -21905,7 +21905,7 @@
     },
     "scenario:its-17@0.2:b-pong|scenario:its-18@2026.09.11:b-pong": {
       "status": "accepted",
-      "fingerprint": "35fba74a390e23efef93b745bf629a83b0c363fd07aaab8b37bef90f14b62afc",
+      "fingerprint": "c3c8465faa7b7e81ad930451fcbed4f062a86b44c998c5547e792b73da9da057",
       "reason": "Shared mobile Beacon and physical Console control objectives, with source-specific differences in Beacon movement and activation constraints.",
       "description": "Both B-Pong versions award 2 OP for moving the Tracking Beacon into the enemy half at game end, up to 3 each for round-end Beacon control and control of at least one Console, and 2 Classified OP. Both use a central Beacon, two quarter-width Consoles, 12/16-inch deployment depths, an Exclusion Zone and No Quarter. Historical English and Spanish measure relocation from the Beacon's previous position and impose no Trooper contact plus one successful Console activation per Specialist per round. ITS 18 English retains these restrictions; Spanish measures relocation from the acting Trooper and omits the two Console activation restrictions. Its Spanish Beacon control definition says game end despite round-end objectives. The historical 25 mm Beacon footprint is chart-backed; ITS 18 specifies conflicting 40 mm English and 25 mm Spanish scenery diameters. Preserve Magnetize distance and activation terminology differences rather than treating the two current languages as interchangeable.",
       "evidence": [
@@ -21968,7 +21968,7 @@
     },
     "scenario:its-17@0.2:crossing-lines|scenario:its-18@2026.09.11:crossing-lines": {
       "status": "accepted",
-      "fingerprint": "5e98a357be54e6f03b82b6afec5a5473169af2bfbaa95614711bdcbd98fba9df",
+      "fingerprint": "2ceca6883973c5afaa756ae2b0c1746905bf194b41ab37cc7b83cc7f791ea6df",
       "reason": "Same split deployments, Dead Zone domination and reversible Antenna objectives, with a historical HVT deployment distinction.",
       "description": "Both Crossing Lines versions score up to 6 OP for round-end Dead Zone domination, 2 for dominating both at game end and 2 for activated Antennas; neither has Classified Objectives. Each player has a rear Deployment Zone and an exchanged central strip zone limited to 75 Army Points during deployment. Both use the intervening Dead Zones, two centerline Antennas, Specialist WIP activation that can be reversed, Baggage domination bonus, the Superior Deployment prohibition except Impersonation, and three-round/Retreat! endings. ITS 17 excludes Secure HVT and Secure Treasure but does not exempt compulsory HVT Model deployment, so one HVT per player remains; ITS 18 explicitly excludes HVT Models and the Classified Deck. The historical English central-strip width inconsistency is reconciled by the maps and Spanish table. ITS 17 Spanish specifies Console A rather than Transmission Antenna Tokens (both 40 mm); ITS 18 agrees on Transmission Antennas. Both retain bilingual Shasvastii eligibility differences.",
       "evidence": [
@@ -22032,7 +22032,7 @@
     },
     "scenario:its-17@0.2:hardlock|scenario:its-18@2026.09.11:hardlock": {
       "status": "accepted",
-      "fingerprint": "dce28cbc3cd2c0aa423c8395928d9397f5c23fdfa1264fc393bd5203aea2791d",
+      "fingerprint": "5c9fc404547314ef7a7099cc0f013ee0986030ce96d2515ce019206476b47c28",
       "reason": "Independent season sources retain the same owner-specific Beacon pickup, control and reversible Console activation structure.",
       "description": "Both Hardlock versions award up to 3 OP for round-end enemy Beacon control, 1 for denying enemy control of one's own Beacon at game end, 2 for more activated Consoles, up to 3 for activated Consoles and 1 Classified OP. Two owner-specific Beacons begin at the inner Deployment Zone edges; three Consoles lie on the centerline. Picking up the enemy Beacon requires an activated Console and eligible Silhouette contact, but no Roll. Only Models carry Beacons, with Baggage increasing capacity to two; control requires uncontested non-Null Models in contact. Specialist WIP activation is reversible. English requires a friendly transferring carrier in Normal State, whereas Spanish omits this condition and uses Connected Console wording; both differences persist. Both retain deployment contact restrictions and three-round/Retreat! endings; ITS 17 specifies one Tactical Support option.",
       "evidence": [
@@ -22080,7 +22080,7 @@
     },
     "scenario:its-17@0.2:superiority|scenario:its-18@2026.09.11:superiority": {
       "status": "accepted",
-      "fingerprint": "9219b5277651cb2441885f38c0e039087758c8c22d626db4f0f04eb23f4657d6",
+      "fingerprint": "89e2331153fb646b68c45e4de9f161889fcb90f52cff6469135c58d807214380",
       "reason": "Shared four-quadrant area control and bilateral Console hacking; the historical Key Ops point is transferred to the Console scoring maximum.",
       "description": "Both versions of Superiority award 2 OP per round for dominating more of the four Quadrants (up to 6 OP), and 1 OP per Hacked Console at game end. ITS 17 caps Console scoring at 3 OP and awards 1 OP for a non-Null Key Ops in a friendly-dominated Quadrant; ITS 18 removes Key Ops and permits all four Consoles to score. Both players can score the same Console after a successful Specialist WIP Roll in Silhouette contact. Domination, Baggage (+20 VP), Operational Learning, 8/12-inch deployment depths and three-round/Retreat! endings match. Both retain bilingual Shasvastii wording differences; historical English additionally excludes VH from Key Ops eligibility, unlike Spanish.",
       "evidence": [
@@ -22129,7 +22129,7 @@
     },
     "scenario:its-17@0.2:provisioning|scenario:its-18@2026.09.11:provisioning": {
       "status": "accepted",
-      "fingerprint": "6b7d310610ada78734df45058407aea311646f70ed3e640bd0674b53a2ad1a76",
+      "fingerprint": "3a1381da6fd96df36404398773bd43ab61f6f75e0af9a9a7dcfc9c07287b57f4",
       "reason": "Shared four-Box extraction, control and Safe Area scoring, with meaningful source-specific differences in handling and recovery.",
       "description": "Both Provisioning versions use four Supply Boxes in three diagonal Tech-Coffins, opposed corner deployments and two player-placed Safe Areas. End-game scoring is up to 4 OP for controlled Boxes, 3 for more in one's Safe Area (or 1 for a positive tie), 2 for denying the opponent any there, and 1 Classified OP. Both use Specialist extraction, Model-only carrying (two Boxes with Baggage), and three-round/Retreat! endings. ITS 17 explicitly marks emptied Coffins and requires full deposition inside the Safe Area; both historical languages limit Specialist WIP-3 pickup to the enemy Safe Area. ITS 18 English instead removes emptied Coffin Tokens, broadens the pickup wording to a Safe Area and omits the full-inside deposition clause, while Spanish preserves the earlier conditions. Both versions have English base-contact versus Spanish Silhouette-contact extraction wording. ITS 17 specifies one Tactical Support option and Reinforcements suitability; ITS 18 only declares suitability in Spanish.",
       "evidence": [
@@ -22182,7 +22182,7 @@
     },
     "scenario:its-17@0.2:uplink-center|scenario:its-18@2026.09.11:uplink-center": {
       "status": "accepted",
-      "fingerprint": "b691b5047e708ad4aa1ee6f30ff09c3f82bf4373b24810703642dc3e6753b6e7",
+      "fingerprint": "dab9e01523bbf118d1b2cb0e545e22aa5f8be426f2ccbf56ec12561c324db86e",
       "reason": "Independent historical and current source review supports the same objective and interaction structure, with distinct source context and geometry wording.",
       "description": "Both Uplink Center versions award 2 OP per activated Antenna, 1 per controlled Antenna, 3 for controlling the central Tech-Coffin and 1 for an Active Lieutenant at game end. Specialist WIP activation can be reversed by the opponent, while physical control requires uncontested non-Null Models in Silhouette contact; activation and control score separately. Both use the same quarter-width Antenna positions, 12/16-inch deployment depths, no deployment in objective contact, Operational Learning and three-round/Retreat! endings. ITS 17 specifies zero Tactical Support options and gives the Antenna offsets explicitly; its Spanish 350-point omission is resolved by the reviewed maps and English text. ITS 18 references the maps and specifies 40 mm scenery directly. No substantive mission-mechanic change was identified.",
       "evidence": [

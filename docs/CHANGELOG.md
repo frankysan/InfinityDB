@@ -107,7 +107,9 @@ are not retroactively relabeled.
   grouped alongside the applicable definitions.
 - **Data processing + Web frontend:** Extended the reviewed comparison
   projection and shared Compare section to exact Scenario publication versions.
-  Stale comparison reviews remain withheld.
+  Reconciled all 64 Scenario reviews after Specialist Troops consolidation;
+  90 reviewed pairs qualify for publication across 63 Scenario versions.
+  Stale comparison reviews in other domains remain withheld.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

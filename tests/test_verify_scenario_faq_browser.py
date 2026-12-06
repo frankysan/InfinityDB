@@ -4694,10 +4694,10 @@ def test_scenario_compare_uses_shared_section_and_exact_link(
         assert link.get_attribute("href") == its
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         link.click()
+        page.locator("#scenario-description").filter(
+            has_text="ITS Season 18: Overheat · v2026.09.11",
+        ).wait_for(state="visible")
         page.locator("#scenario-content").wait_for(state="visible")
-        assert "ITS Season 18: Overheat · v2026.09.11" in (
-            page.locator("#scenario-description").inner_text()
-        )
         assert compare.count() == 0
     finally:
         page.close()

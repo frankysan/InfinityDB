@@ -174,13 +174,18 @@ Use these links to jump directly to a workstream:
     or unsupported mappings remain unpublished. The pilot publishes 153 pairs
     on 181 pages, with the responsive Related rules / Compare grid on Skills.
   - [x] Extend publication projection and shared Compare rendering to exact
-    Scenario collection/revision/slug identities. The current review permits
-    13 pairs across 10 Scenario versions; 54 of 64 Scenario reviews are stale
-    and need evidence reconciliation before publication.
+    Scenario collection/revision/slug identities.
+  - [x] Reconcile the Specialist Troops consolidation against the prior exact
+    runtime set: all 64 Scenario reviews current, 90 accepted pairs across
+    63 versions; retain the rejected Survival Horror pair.
+  - [x] Rebuild and verify the embedded Scenario comparison projection and
+    representative browser presentation. The published set matches the ledger
+    exactly; all 90 Scenario pairs resolve bidirectionally.
   - [ ] Investigate rebuild-induced comparison review freshness changes. The
-    publication rebuild reopened 177 item and 114 pair reviews; all 329
-    applicability decisions remain current. Verify the changed endpoint
-    evidence before refreshing fingerprints; stale comparisons are withheld.
+    post-consolidation audit leaves 1,039 non-Scenario items and 620 pairs
+    stale; all 329 applicability decisions remain current. Verify changed
+    endpoint evidence before refreshing fingerprints; stale comparisons are
+    withheld. The Scenario reconciliation is complete.
   - [ ] Validate source and endpoint integrity, review freshness, deterministic
     reverse projection and desktop/mobile behavior; reconcile coverage and
     retire bounded audit evidence when dispositioned.

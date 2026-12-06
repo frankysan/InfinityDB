@@ -15,6 +15,7 @@ from wsgiref.util import setup_testing_defaults
 
 import pytest
 
+from infinity_db.catalog_comparison_publication import scenario_comparison_href
 from infinity_db.reference_catalog import RulesRecordCatalog
 from infinity_db.scenario_catalog import ScenarioCatalog
 from infinity_db.specialist_filter import (
@@ -82,6 +83,45 @@ def test_scenario_comparisons_use_resolved_publication_identity(
         status, _, body = request(scenario_app, "/api/scenarios/annihilation", query=query)
         assert status == 200
         assert json.loads(body)["comparisons"] == expected
+
+
+def test_published_scenario_comparisons_are_exact_and_bidirectional(
+    scenario_app: Application,
+) -> None:
+    projected = {
+        href: rows for href, rows in scenario_app.api.catalog_comparisons.items()
+        if href.startswith("/scenarios/")
+    }
+    assert len(projected) == 63
+    assert len({row["id"] for rows in projected.values() for row in rows}) == 90
+    catalog = scenario_app.api.scenario_catalog
+    endpoints = set()
+    for collection in ("n5-core", "its-16", "its-17", "its-18", "casual-scenarios"):
+        for scenario in catalog.list_scenarios(collection=collection):
+            publication = scenario["publication"]
+            href = scenario_comparison_href(
+                scenario["slug"], collection, publication["revision"],
+            )
+            endpoints.add(href)
+            points = scenario["supported_army_points"]
+            query = urlsplit(href).query
+            if points:
+                query += f"&army_points={points[-1]}"
+            status, _, body = request(scenario_app, "/api" + urlsplit(href).path, query=query)
+            assert status == 200, href
+            assert json.loads(body)["comparisons"] == projected.get(href, [])
+            if scenario["slug"] == "survival-horror":
+                assert href not in projected
+    assert set(projected) <= endpoints
+    for href, rows in projected.items():
+        for row in rows:
+            assert row["href"] in endpoints
+            assert row["href"] != href
+            reverse = [other for other in projected[row["href"]] if other["id"] == row["id"]]
+            assert len(reverse) == 1
+            assert reverse[0]["href"] == href
+            assert reverse[0]["description"] == row["description"]
+            assert reverse[0]["evidence"] == row["evidence"]
 
 
 def test_unit_explorer_specialist_menu_contexts_have_same_candidates(

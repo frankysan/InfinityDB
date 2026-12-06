@@ -7156,6 +7156,32 @@ pairs, with all 329 applicability decisions current. No outstanding item
 or candidate reviews remain. Runtime projection and publication are separate
 implementation tasks.
 
+### Scenario publication reconciliation — 2026-12-06
+
+The Specialist Troops consolidation reopened 54 Scenario item reviews and
+70 Scenario pair decisions. Compared every resolved configuration from the
+exact six runtime databases at `d74a2de19e098c4b2bdd302fc367a980c57312e1`
+against the current set; historical fingerprints reproduced all 64 accepted
+item dispositions. The only changed mission evidence was the 46 standard
+Specialist Troops inclusions, their new citations and publication content
+identities. The seven qualifiers, contextual restrictions and original
+source pins were preserved; all other mission facts and FAQ evidence matched.
+Eight additional item reviews reopened through affected comparison neighbors.
+
+Refreshed 70 pair and 54 item fingerprints, preserving every disposition,
+description, rationale and source locator. The 64 Scenario reviews are
+current: 63 with accepted comparisons, one reviewed without a useful
+comparison (Survival Horror). The projection accepts 90 unordered pairs
+across 63 exact Scenario versions. No unrelated review was refreshed.
+The local reconciliation evidence is retained in
+`local/research/catalog-comparisons/scenario-reconciliation-proposal-20261206.json`.
+The rebuilt publication passed the exact embedded-projection audit
+(`local/research/catalog-comparisons/scenario-publication-accepted-20261206.json`),
+including all 90 bidirectional Scenario pairs and 153 existing catalog pairs.
+The Scenario API and shared Compare browser checks passed after correcting
+an asynchronous navigation assertion; eight representative visual capture
+combinations passed. Other stale comparison domains remain separate backlog work.
+
 ## Initial candidate discovery
 
 The following groups were identified from the existing primary and supporting
