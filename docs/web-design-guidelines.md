@@ -879,7 +879,12 @@ card grids and local profiles with decision graphs at catalog width; use reading
 width for ordinary mission prose, end conditions, season rules and citations.
 Present scoring with shared `reference-card` headers and compact surface bodies,
 and place end conditions after objectives or victory conditions, before the
-mission rule definitions. Retain the distinct battlefield and decision graph
+mission rule definitions. Separate Scenario rules from Scenario Skills. Use
+shared prose headings for general mission rules and definition cards for typed
+catalog items. Reference the standard Specialist Troops set by link, retaining
+contextual restrictions and evidence. Embedded mission Skill cards link to their
+detail pages instead of repeating citations; preserve material source notes.
+Retain the distinct battlefield and decision graph
 geometry. Use `section-stack` for
 a shrinkable single-column layout of peer panels, with a default detail
 section gap or a locally scoped `--section-stack-gap`. Use

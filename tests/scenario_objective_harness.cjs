@@ -12,7 +12,14 @@ class Element extends EventTarget {
     this.value = "";
     this.hidden = false;
     this.dataset = {};
-    this.classList = { add() {} };
+    this.classList = {
+      add() {},
+      replace: (oldName, newName) => {
+        this.className = this.className.split(" ").map(
+          (name) => name === oldName ? newName : name
+        ).join(" ");
+      },
+    };
   }
   append(...nodes) { this.children.push(...nodes); }
   replaceChildren(...nodes) { this.children = nodes; }

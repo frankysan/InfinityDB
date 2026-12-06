@@ -90,7 +90,9 @@ are not retroactively relabeled.
   navigation links into Developer mode.
 - **Web frontend:** Refined Scenario detail hierarchy with shared scoring
   cards, reading-width rule sections and end conditions alongside scoring;
-  retained wider maps and local profile decision graphs.
+  retained wider maps and local profile decision graphs. Separated mission rule
+  prose from Skill cards, shortened the standard Specialist Troops reference,
+  and linked to Skill detail pages instead of repeating their citations.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

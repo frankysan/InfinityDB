@@ -760,10 +760,6 @@ svg.scenario-map .label {
   color: var(--color-text-primary);
 }
 
-.scenario-rules .detail-section {
-  width: 100%;
-}
-
 @media (max-width: 760px) {
   .scenario-setup-grid {
     grid-template-columns: 1fr;

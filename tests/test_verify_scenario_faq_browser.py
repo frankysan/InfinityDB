@@ -244,7 +244,7 @@ def test_embedded_skill_cards(
         if path.startswith("/equipment/"):
             references = page.locator("#rule-equipment-medikit")
         else:
-            references = page.locator(".scenario-rules > .skill-reference-entry")
+            references = page.locator(".scenario-skills > .skill-reference-entry")
         references.first.wait_for(state="visible", timeout=30000)
         for reference in references.all():
             card = reference.locator(":scope > .skill-card")
@@ -267,23 +267,32 @@ def test_embedded_skill_cards(
             ).count() == 0
             assert card.evaluate("node => getComputedStyle(node).borderTopWidth") == "2px"
             assert card.evaluate("node => getComputedStyle(node).boxShadow !== 'none'")
-            assert reference.locator(".rules-source-citations a").count() >= 1
-            name = reference.get_attribute("data-rule-name")
-            assert reference.get_by_role(
-                "heading", name=f"Sources — {name}", exact=True
-            ).count() == 1
-            if path.startswith("/scenarios/survival-horror"):
+            if path.startswith("/equipment/"):
+                assert reference.locator(".rules-source-citations a").count() >= 1
+                name = reference.get_attribute("data-rule-name")
+                assert reference.get_by_role(
+                    "heading", name=f"Sources — {name}", exact=True
+                ).count() == 1
+            else:
+                assert reference.locator(".rules-source-citations").count() == 0
+            if path.startswith("/scenarios/"):
                 footer = card.locator(":scope > footer.skill-reference-links")
                 link = footer.get_by_role("link", name="Skill details", exact=True)
                 assert link.count() == 1
-                assert link.get_attribute("href") == "/skills/" + reference.get_attribute("id")[11:]
+                href = link.get_attribute("href")
+                assert href == "/skills/" + reference.get_attribute("id")[11:]
+                status, _, _ = wsgi_response(release_scenario_app, "/api" + href)
+                assert status == 200, href
                 assert footer.evaluate("node => node === node.parentElement.lastElementChild")
                 bounds, link_bounds = footer.bounding_box(), link.bounding_box()
                 assert bounds is not None and link_bounds is not None
                 right_gap = bounds["x"] + bounds["width"] - link_bounds["x"] - link_bounds["width"]
                 assert 0 <= right_gap <= 20
         if path.startswith("/scenarios/"):
-            assert page.locator(".scenario-rules > .detail-section").count() >= 1
+            prose = page.locator(".scenario-rules > :is(.rule-prose, .scenario-inline-rule)")
+            assert prose.count() >= 1
+            assert page.locator(".scenario-rules > .skill-reference-entry").count() == 0
+            assert page.locator(".scenario-rules > .rule-prose.surface").count() == 0
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         assert not errors, errors
     finally:
@@ -3685,14 +3694,15 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             assert objectives.locator(":scope > .surface-body > .scenario-awards").count() == (
                 objective_count
             )
-            assert page.locator(".scenario-rules > article").count() == rule_count
+            rules = page.locator(".scenario-rules > article, .scenario-skills > article")
+            assert rules.count() == rule_count
             assert page.locator(".scenario-rules").locator("..").evaluate(
                 "node => node.classList.contains('reading-width')"
             )
             headings = page.locator("#scenario-content > section > h2").all_inner_texts()
             assert headings.index("Objectives") < headings.index("End of the scenario")
             assert headings.index("End of the scenario") < headings.index(
-                "Scenario rules and Skills"
+                "Scenario rules"
             )
             assert page.locator(".scenario-citations a").count() >= 1
             assert f"p. {source_page}" in page.locator(
@@ -4280,7 +4290,9 @@ def test_specialist_troops_search_leads_to_general_rule_and_scenarios(
         page.wait_for_url(f"{ORIGIN}/scenarios/supplies")
         scoped = page.locator("#rule-rule-specialist-troops-standard")
         scoped.wait_for(state="visible", timeout=60000)
-        assert scoped.get_by_role("heading", name="Qualifying Skills").is_visible()
+        assert scoped.get_by_role("heading", name="Qualifying Skills").count() == 0
+        assert scoped.get_by_role("link", name="standard set of Specialist Troops").is_visible()
+        assert "Non Specialist" in scoped.inner_text()
         assert "p. 154" in scoped.inner_text()
         assert not errors, errors
     finally:

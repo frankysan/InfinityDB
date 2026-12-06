@@ -536,13 +536,11 @@ function objectivesSection(item) {
 
 function inlineScenarioRuleArticle(inclusion) {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle detail-section scenario-inline-rule";
-  const header = document.createElement("header");
-  header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
+  article.className = "detail-group scenario-inline-rule";
   const heading = document.createElement("h3");
+  heading.className = "detail-fact-heading";
   appendMaintainedText(heading, inclusion.name_tokens, inclusion.name);
-  header.append(heading);
-  article.append(header);
+  article.append(heading);
   for (const [index, paragraph] of (inclusion.paragraphs || []).entries()) {
     const text = document.createElement("p");
     text.className = "detail-copy";
@@ -553,26 +551,58 @@ function inlineScenarioRuleArticle(inclusion) {
   return article;
 }
 
-function rulesSection(item) {
-  const cards = [];
-  for (const inclusion of item.special_rules || []) {
-    if (inclusion.rule) cards.push(rulesReferenceArticle(inclusion.rule, { includeApplicability: false }));
-    else if (inclusion.skill) {
-      const detailsLink = document.createElement("a");
-      detailsLink.href = `/skills/${encodeURIComponent(inclusion.skill.id.replace(/^skill:/, ""))}`;
-      detailsLink.textContent = "Skill details";
-      cards.push(rulesReferenceArticle(inclusion.skill, {
-        includeApplicability: false, headerContent: [detailsLink],
-      }));
-    }
-    else cards.push(inlineScenarioRuleArticle(inclusion));
+function scenarioRuleArticle(rule) {
+  if (rule.id === "rule:specialist-troops:standard") {
+    const link = document.createElement("a");
+    link.href = "/rules/specialist-troops-standard";
+    link.textContent = "standard set of Specialist Troops";
+    const text = document.createElement("p");
+    text.className = "detail-copy";
+    text.append("This scenario uses the ", link, ".");
+    // Keep contextual restrictions, supplements and evidence intact.
+    const compact = { ...rule, summary: "", summary_tokens: [], facts: {
+      ...rule.facts, specialists: undefined,
+    } };
+    return rulesReferenceArticle(compact, {
+      presentation: "prose", includeApplicability: false, leadingContent: [text],
+    });
   }
-  for (const skill of item.skills || []) cards.push(rulesReferenceArticle(skill, { includeApplicability: false }));
-  if (!cards.length) return null;
-  const group = document.createElement("div");
-  group.className = "scenario-rules rules-card-stack";
-  group.append(...cards);
-  return section("Scenario rules and Skills", group);
+  const specific = ["skill", "equipment", "weapon", "profile"].includes(rule.kind);
+  return rulesReferenceArticle(rule, {
+    presentation: specific ? "card" : "prose", includeApplicability: false,
+  });
+}
+
+function scenarioSkillArticle(skill) {
+  const detailsLink = document.createElement("a");
+  detailsLink.href = `/skills/${encodeURIComponent(skill.id.replace(/^skill:/, ""))}`;
+  detailsLink.textContent = "Skill details";
+  return rulesReferenceArticle(skill, {
+    includeApplicability: false, includeCitations: false, headerContent: [detailsLink],
+  });
+}
+
+function rulesSections(item) {
+  const rules = [];
+  const skills = [];
+  const appendRule = (rule) => {
+    if (rule.kind === "skill") skills.push(scenarioSkillArticle(rule));
+    else rules.push(scenarioRuleArticle(rule));
+  };
+  for (const inclusion of item.special_rules || []) {
+    if (inclusion.rule) appendRule(inclusion.rule);
+    else if (inclusion.skill) skills.push(scenarioSkillArticle(inclusion.skill));
+    else rules.push(inlineScenarioRuleArticle(inclusion));
+  }
+  for (const skill of item.skills || []) appendRule(skill);
+  return [[rules, "Scenario rules", "scenario-rules"],
+    [skills, "Scenario Skills", "scenario-skills"]].flatMap(([entries, title, className]) => {
+    if (!entries.length) return [];
+    const group = document.createElement("div");
+    group.className = `${className} rules-card-stack`;
+    group.append(...entries);
+    return [section(title, group)];
+  });
 }
 
 function endConditionText(entry) {
@@ -1202,7 +1232,7 @@ function render(item, faqItems, controller) {
     objectivesSection(item),
     victorySection(item),
     endSection(item),
-    rulesSection(item),
+    ...rulesSections(item),
     tacticalSupportSection(item),
     localProfilesSection(item),
     seasonRulesSection(item, controller),

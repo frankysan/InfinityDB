@@ -831,9 +831,10 @@ def test_scenario_browser_routes_are_published_with_shared_navigation(
     assert b'if (source !== "token") setSelectedArmyPoints(requested);' in script
     assert b'summary.supported_army_points.includes(DEFAULT_ARMY_POINTS)' in script
     assert b'setSelectedArmyPoints(DEFAULT_ARMY_POINTS);' in script
-    assert b'rulesReferenceArticle(inclusion.rule, { includeApplicability: false })' in script
-    assert b'rulesReferenceArticle(skill, { includeApplicability: false })' in script
-    assert b'group.className = "scenario-rules rules-card-stack";' in script
+    assert b'appendRule(inclusion.rule)' in script
+    assert b'includeApplicability: false, includeCitations: false' in script
+    assert b'[rules, "Scenario rules", "scenario-rules"]' in script
+    assert b'[skills, "Scenario Skills", "scenario-skills"]' in script
     assert b'new URLSearchParams(window.location.search).get("army_points")' not in script
     assert b'/api/scenarios/${encodeURIComponent(item.slug)}/map.svg?' in script
     assert b'const image = document.createElement("img")' in script
@@ -962,17 +963,13 @@ def test_scenario_main_objective_set_selection_keeps_secondary_scoring_visible()
 
 
 def test_scenario_grid_can_shrink_to_narrow_viewports(scenario_app: Application) -> None:
-    status, _, stylesheet = request(scenario_app, "/static/page-overrides.css")
+    status, _, stylesheet = request(scenario_app, "/static/components.css")
     assert status == 200
-    # Both the catalog cards and objective cards must shrink below 280px
-    # after page gutters/padding are subtracted on narrow mobile screens.
+    # The shared card grid can shrink below its default 280px minimum.
     assert (
-        b"grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));"
+        b"repeat(auto-fit, minmax(min(100%, var(--card-grid-min-width, 280px)), 1fr))"
         in stylesheet
     )
-    assert stylesheet.count(
-        b"grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));"
-    ) == 2
 
 
 @pytest.mark.parametrize(

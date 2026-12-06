@@ -1681,7 +1681,7 @@ details[open] > .disclosure-toggle--ruled {
 
 /* Keep linked rule cards visible below the sticky navigation bar. */
 .rules-reference :is(.detail-section, .skill-reference-entry)[id],
-.scenario-rules .skill-reference-entry[id] {
+.rules-card-stack :is(.detail-section, .skill-reference-entry, .rule-prose)[id] {
   scroll-margin-top: 6rem;
 }
 

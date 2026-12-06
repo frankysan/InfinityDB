@@ -68,7 +68,8 @@ setImmediate(async () => {
   });
   assert.equal(inline.className.includes("scenario-inline-rule"), true);
   assert.deepEqual(inline.children.map((child) => child.children.length), [1, 1, 1]);
-  assert.equal(inline.children[0].children[0].children[0], "Dominate Zone");
+  assert.equal(inline.children[0].className, "detail-fact-heading");
+  assert.equal(inline.children[0].children[0], "Dominate Zone");
   assert.equal(inline.children[1].children[0], "Only eligible Troopers count.");
   assert.equal(inline.children[2].children[0], "Null States do not.");
   assert.equal(inline.children[1]["data-provenance"], "maintained-rule");

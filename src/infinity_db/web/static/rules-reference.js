@@ -467,6 +467,7 @@ function appendRuleDetails(
     relationContainer = container,
     sourceContainer = container,
     citationLabel = "Sources: ",
+    includeCitations = true,
     headingTag = "h4",
   } = {},
 ) {
@@ -536,7 +537,7 @@ function appendRuleDetails(
     sourceContainer.append(context);
   }
 
-  if (rule.citations?.length) {
+  if (includeCitations && rule.citations?.length) {
     sourceContainer.append(rulesCitationList(rule.citations, {
       label: citationLabel, includeLocationDetails,
     }));
@@ -633,14 +634,14 @@ function ruleTitlebar(rule, titleTag, headerContent = []) {
   return header;
 }
 
-function appendRuleSupplements(container, rule, { includeApplicability, includeLocationDetails, headingTag = "h4" }) {
+function appendRuleSupplements(container, rule, { includeApplicability, includeLocationDetails, includeCitations = true, headingTag = "h4" }) {
   for (const supplement of rule.supplements || []) {
     const supplemental = document.createElement("div");
     supplemental.className = "rules-supplement";
     const supplementTitle = document.createElement(headingTag);
     supplementTitle.textContent = "Additional rules";
     supplemental.append(supplementTitle);
-    appendRuleDetails(supplemental, supplement, { includeApplicability, includeLocationDetails });
+    appendRuleDetails(supplemental, supplement, { includeApplicability, includeLocationDetails, includeCitations });
     container.append(supplemental);
   }
 }
@@ -654,6 +655,8 @@ export function rulesReferenceArticle(
     includeApplicability = true,
     includeLocationDetails = false,
     pageTitle = null,
+    presentation = "card",
+    includeCitations = true,
   } = {},
 ) {
   // Use the definition's declared type, not the page it happens to appear on.
@@ -662,14 +665,20 @@ export function rulesReferenceArticle(
     && (rule.skill_types?.length || rule.skill_type))) {
     return skillReferenceArticle(rule, {
       leadingContent, headerContent, beforeRelations, includeApplicability, includeLocationDetails,
-      sourceHeading: `Sources — ${rule.name}`,
+      includeCitations,
+      sourceHeading: includeCitations ? `Sources — ${rule.name}` : `Source notes — ${rule.name}`,
     });
   }
   const article = document.createElement("article");
-  article.className = "surface surface--subtle detail-section";
+  const prose = presentation === "prose";
+  article.className = prose ? "detail-group rule-prose" : "surface surface--subtle detail-section";
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
-  const header = ruleTitlebar(rule, "h3", headerContent);
-  if (rule.name === pageTitle) {
+  const header = prose ? document.createElement("h3") : ruleTitlebar(rule, "h3", headerContent);
+  if (prose) {
+    header.className = "detail-fact-heading";
+    header.textContent = rule.name;
+  }
+  if (!prose && rule.name === pageTitle) {
     // Keep the definition's accessible title and any distinct header badges.
     if (header.childElementCount === 1) header.className = "sr-only";
     else header.firstElementChild.className = "sr-only";
@@ -680,9 +689,10 @@ export function rulesReferenceArticle(
     includeApplicability,
     beforeRelations,
     includeLocationDetails,
+    includeCitations,
   });
 
-  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails });
+  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, includeCitations });
   return article;
 }
 
@@ -791,6 +801,7 @@ export function skillReferenceArticle(rule, {
   comparisons = [],
   currentName = rule.name,
   showDefinition = true,
+  includeCitations = true,
   sourceHeading = "Sources",
 } = {}) {
   const article = document.createElement("article");
@@ -818,6 +829,7 @@ export function skillReferenceArticle(rule, {
     definitionContainer: card,
     sourceContainer: sources,
     citationLabel: "",
+    includeCitations,
     headingTag,
   });
   if (headerContent.length) {
@@ -827,7 +839,7 @@ export function skillReferenceArticle(rule, {
     (showDefinition ? card : article).append(footer);
   }
   if (description.childElementCount) article.prepend(description);
-  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, headingTag });
+  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, includeCitations, headingTag });
   appendComparisons(article, comparisons, headingTag, currentName);
   for (const heading of article.querySelectorAll(
     ":scope > .detail-fact-group > .detail-fact-heading, :scope > .rule-comparison-grid > .detail-fact-group > .detail-fact-heading"
