@@ -36,6 +36,7 @@ def main() -> int:
             "component-gallery-profiles", "unit-general-profile", "unit-army-heading",
             "component-gallery-facts", "scenario-setup", "its-catalog",
             "scenario-objectives", "scenario-rules", "scenario-sources", "scenario-its-rules",
+            "scenario-its-general", "scenario-its-contexts", "scenario-its-extra",
             "scenario-skills", "scenario-objectives-immediate", "scenario-objectives-shared",
             "scenario-objectives-selection",
             "landing-index", "skill-catalog", "glossary-list", "search-list",
@@ -127,6 +128,12 @@ def main() -> int:
             ("/scenarios/domination?army_points=350", ".scenario-citations", "scenario-sources"),
             ("/scenarios/evacuation?collection=its-18&army_points=300",
              "#scenario-season-rules", "scenario-its-rules"),
+            ("/scenarios/evacuation?collection=its-18&army_points=300",
+             '[data-season-context="season"]', "scenario-its-general"),
+            ("/scenarios/evacuation?collection=its-18&army_points=300",
+             '[data-season-context="official-tournament"]', "scenario-its-contexts"),
+            ("/scenarios/evacuation?collection=its-18&army_points=300",
+             '[data-season-context="team-ops-extra"]', "scenario-its-extra"),
             ("/scenarios?collection=its-18", ".scenario-catalog-group", "its-catalog"),
             ("/units/401?army_id=503", ".general-profile", "unit-general-profile"),
             ("/units/401?army_id=503", ".unit-army-profile[open] > summary", "unit-army-heading"),
@@ -184,8 +191,18 @@ def main() -> int:
                           }
                         }""", developer,
                     )
+                    if name in {
+                        "scenario-its-general", "scenario-its-contexts", "scenario-its-extra",
+                    }:
+                        season = page.locator("#scenario-season-rules")
+                        season.locator(":scope > summary").click()
                     target = page.locator(selector).first
                     target.wait_for(state="visible", timeout=30000)
+                    if name == "scenario-its-extra":
+                        target.locator(":scope > summary").click()
+                        target.get_by_role(
+                            "heading", name="Contextual policies", exact=True,
+                        ).wait_for(state="visible", timeout=30000)
                     if name == "unit-explorer":
                         assert page.locator("#results-summary").get_attribute("role") == "status"
                         assert " of " in page.locator("#results-summary").inner_text()

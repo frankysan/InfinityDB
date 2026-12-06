@@ -768,7 +768,9 @@ function tacticalSupportSection(item) {
 
 function seasonPolicyDetails(policy, publication) {
   const details = document.createElement("div");
+  details.className = "detail-group";
   const title = document.createElement("h4");
+  title.className = "detail-fact-heading";
   title.textContent = policy.title;
   const effect = document.createElement("p");
   effect.className = "detail-copy";
@@ -802,57 +804,89 @@ function seasonPolicyDetails(policy, publication) {
   return details;
 }
 
-async function loadSeasonPolicyCards(publication, { signal }, wrapper) {
+function seasonContextLabel(context) {
+  if (context === "season") return "General season rules";
+  if (context === "official-tournament") return "Official tournament rules";
+  if (context === "team-ops-extra") return "TEAM-OPS Extra";
+  if (context === "spec-ops-extra") return "Spec-Ops Extra";
+  return context.replaceAll("-", " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
+}
+
+function seasonContextGroup(context, container) {
+  const panel = document.createElement(context === "season" ? "section" : "details");
+  panel.dataset.seasonContext = context;
+  const body = document.createElement("div");
+  body.className = "rules-card-stack";
+  if (context === "season") {
+    panel.className = "detail-group";
+    const heading = document.createElement("h3");
+    heading.className = "detail-heading";
+    heading.textContent = seasonContextLabel(context);
+    panel.append(heading);
+  } else {
+    panel.className = "surface surface--subtle surface--clipped";
+    const summary = document.createElement("summary");
+    summary.className = "disclosure-toggle disclosure-toggle--panel disclosure-toggle--ruled";
+    const heading = document.createElement("h3");
+    heading.className = "disclosure-title surface-title";
+    heading.textContent = seasonContextLabel(context);
+    summary.append(heading);
+    panel.append(summary);
+    body.classList.add("surface-body");
+  }
+  panel.append(body);
+  container.append(panel);
+  return body;
+}
+
+async function loadSeasonPolicies(publication, { signal }, container, groups) {
   const { collection_id: season, revision } = publication;
   try {
     const { contexts = [] } = await getSeasonPolicies(season, revision, "", signal);
     if (signal.aborted) return;
-    const cards = await Promise.all(contexts.map(async (context) => {
-      const card = document.createElement("article");
-      card.className = "surface surface--subtle surface--clipped";
-      const title = document.createElement("h3");
-      title.className = "surface-titlebar surface-titlebar--subtle";
-      title.textContent = context === "team-ops-extra" ? "TEAM-OPS Extra"
-        : context.replaceAll("-", " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
-      const body = document.createElement("div");
-      body.className = "surface-body";
-      card.append(title, body);
+    const results = await Promise.all(contexts.map(async (context) => {
       try {
         const { items = [] } = await getSeasonPolicies(season, revision, context, signal);
-        if (!items.length) return null;
-        body.append(...items.map((policy) => seasonPolicyDetails(policy, publication)));
+        return { context, items };
       } catch (error) {
-        if (signal.aborted) return null;
-        const message = document.createElement("p");
-        message.className = "detail-copy";
-        message.textContent = "These tournament or Extra rules could not be loaded.";
-        body.append(message);
-        console.error("Could not load ITS play-context rules", error);
+        if (!signal.aborted) console.error("Could not load ITS play-context rules", error);
+        return { context, items: [], failed: true };
       }
-      return card;
     }));
     if (signal.aborted) return;
-    const visibleCards = cards.filter(Boolean);
-    wrapper.append(...visibleCards);
-    wrapper.hidden = !visibleCards.length;
+    for (const { context, items, failed } of results) {
+      if (!items.length && !failed) continue;
+      if (!groups.has(context)) groups.set(context, seasonContextGroup(context, container));
+      const body = groups.get(context);
+      if (failed) {
+        const message = document.createElement("p");
+        message.className = "detail-copy";
+        message.textContent = "Additional rules for this context could not be loaded.";
+        body.append(message);
+      } else {
+        const policies = document.createElement("section");
+        policies.className = "detail-group";
+        const heading = document.createElement("h3");
+        heading.className = "detail-fact-heading";
+        heading.textContent = "Contextual policies";
+        policies.append(heading, ...items.map((policy) => seasonPolicyDetails(policy, publication)));
+        body.append(policies);
+      }
+    }
+    if (!groups.size) {
+      const message = document.createElement("p");
+      message.className = "detail-copy";
+      message.textContent = "No additional season rules or Extras are currently cataloged for this revision.";
+      container.append(message);
+    }
   } catch (error) {
     if (signal.aborted) return;
     const message = document.createElement("p");
     message.className = "detail-copy";
-    message.textContent = "ITS tournament and Extra rules could not be loaded.";
-    wrapper.append(message);
-    wrapper.hidden = false;
+    message.textContent = "ITS tournament and Extra policies could not be loaded.";
+    container.append(message);
     console.error("Could not list ITS play contexts", error);
   }
-}
-
-function seasonPolicySection(item, controller) {
-  const publication = item.publication;
-  if (!publication?.collection_id || publication.collection_id === "n5-core") return null;
-  const wrapper = section("ITS tournament and Extra rules");
-  wrapper.hidden = true;
-  loadSeasonPolicyCards(publication, controller, wrapper);
-  return wrapper;
 }
 
 function resilienceReferenceDetails(rule) {
@@ -922,7 +956,7 @@ function seasonRulesSection(item, controller) {
   body.className = "surface-body rules-card-stack";
   const note = document.createElement("p");
   note.className = "detail-copy";
-  note.textContent = "Rules for this ITS season. Mission-specific rules still apply. Tournament restrictions and optional Extras apply only where specified.";
+  note.textContent = "Tournament rules and optional Extras apply only in their respective play contexts.";
   body.append(note);
   const contexts = new Map();
   for (const rule of item.season_rules || []) {
@@ -935,26 +969,21 @@ function seasonRulesSection(item, controller) {
     (contextOrder.includes(a) ? contextOrder.indexOf(a) : contextOrder.length)
     - (contextOrder.includes(b) ? contextOrder.indexOf(b) : contextOrder.length)
   ));
+  const groups = new Map();
   for (const [context, rules] of orderedContexts) {
-    const label = context === "season" ? "General season rules"
-      : context === "team-ops-extra" ? "TEAM-OPS Extra"
-      : context.replaceAll("-", " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
-    const group = document.createElement("section");
-    group.className = "rules-card-stack";
-    const heading = document.createElement("h3");
-    heading.className = "detail-heading";
-    heading.textContent = label;
-    group.append(heading, ...rules.map((rule) => rulesReferenceArticle(rule, {
+    const group = seasonContextGroup(context, body);
+    groups.set(context, group);
+    group.append(...rules.map((rule) => rulesReferenceArticle(rule, {
+      presentation: rule.kind === "rule" ? "prose" : "card",
+      includeApplicability: false,
       beforeRelations: resilienceReferenceDetails(rule),
     })));
-    body.append(group);
   }
   let policiesRequested = false;
   disclosure.addEventListener("toggle", () => {
     if (!disclosure.open || policiesRequested || controller.signal.aborted) return;
     policiesRequested = true;
-    const policies = seasonPolicySection(item, controller);
-    if (policies) body.append(policies);
+    loadSeasonPolicies(publication, controller, body, groups);
   }, { signal: controller.signal });
   disclosure.append(body);
   return disclosure;

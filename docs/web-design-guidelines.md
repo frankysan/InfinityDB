@@ -896,6 +896,13 @@ restriction label and text only when applicable. Full qualifying Skills, common
 restrictions and citations belong on the General Rule page. Non-standard
 qualifier sets retain their complete definition. Embedded mission Skill cards link to their
 detail pages instead of repeating citations; preserve material source notes.
+Keep inherited Season Rules collapsed by default. Within that disclosure,
+render general rules as prose and typed definitions using their existing cards;
+keep official tournament rules and each optional Extra independently collapsed.
+Group contextual policies and their source evidence with the corresponding
+play context instead of repeating the context in a second set of panels.
+Preserve exact publication-specific definitions, local rule anchors and lazy
+policy loading; expanding reference material does not opt a player into it.
 Retain the distinct battlefield and decision graph
 geometry. Use `section-stack` for
 a shrinkable single-column layout of peer panels, with a default detail

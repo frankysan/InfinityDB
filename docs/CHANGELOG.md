@@ -102,6 +102,9 @@ are not retroactively relabeled.
   Specialist Troops definitions into the General Rule, preserving the ITS-only
   Repeater restriction and source evidence; shortened the Scenario reference
   and linked all applicable mission versions from the General Rule.
+- **Web frontend:** Streamlined inherited Season Rules using shared prose and
+  independent tournament and Extra disclosures, with contextual policies
+  grouped alongside the applicable definitions.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

@@ -40,8 +40,9 @@ const context = vm.createContext({
   }),
   readShareState: () => ({ params: new URLSearchParams(), source: "none" }),
   createPanelSwitcher: () => () => {},
-  rulesReferenceArticle: (rule) => {
+  rulesReferenceArticle: (rule, options) => {
     const card = new Element("article");
+    card.presentation = options.presentation;
     card.textContent = rule.name;
     return card;
   },
@@ -66,10 +67,30 @@ const policy = (title) => ({
 });
 
 async function run() {
-  context.item = item;
   context.controller = new AbortController();
-  const section = vm.runInContext("seasonPolicySection(item, controller)", context);
-  assert.equal(section.hidden, true);
+  context.item = {
+    ...item,
+    season_rules: [
+      { name: "Civilians", kind: "rule", facts: { applicability: { context: "season" } } },
+      { name: "Team-Ops", kind: "rule", facts: { applicability: { context: "team-ops-extra" } } },
+    ],
+  };
+  const disclosure = vm.runInContext("seasonRulesSection(item, controller)", context);
+  assert.equal(disclosure.tag, "details");
+  assert.equal(Boolean(disclosure.open), false);
+  const [summary, body] = disclosure.children;
+  assert.equal(summary.children[0].textContent, "Season Rules");
+  const [, general, extra] = body.children;
+  assert.equal(general.children[0].textContent, "General season rules");
+  assert.equal(general.children[1].children[0].textContent, "Civilians");
+  assert.equal(general.children[1].children[0].presentation, "prose");
+  assert.equal(extra.tag, "details");
+  assert.equal(Boolean(extra.open), false);
+  assert.equal(extra.children[0].children[0].textContent, "TEAM-OPS Extra");
+  assert.equal(extra.children[1].children[0].textContent, "Team-Ops");
+  assert.equal(requests.length, 0, "Collapsed season rules must not fetch policies");
+  disclosure.open = true;
+  disclosure.dispatchEvent(new Event("toggle"));
   assert.equal(requests[0].mode, "");
   requests[0].resolve({ contexts: ["official-tournament", "team-ops-extra", "empty-extra"] });
   await settle();
@@ -80,81 +101,44 @@ async function run() {
     assert.equal(request.revision, "2026.09.11");
     assert.equal(request.signal, context.controller.signal);
   }
-
   requests[1].resolve({ items: [policy("Tournament restriction"), policy("Second tournament rule")] });
   requests[2].resolve({ items: [policy("TEAM-OPS restriction")] });
   requests[3].resolve({ items: [] });
   await settle();
-  assert.equal(section.hidden, false);
-  const [heading, tournament, extra] = section.children;
-  assert.equal(heading.textContent, "ITS tournament and Extra rules");
-  assert.equal(section.children.length, 3, "Only populated contexts get cards");
-  assert.equal(tournament.tag, "article");
-  assert.equal(tournament.children[0].textContent, "Official Tournament");
-  const tournamentBody = tournament.children[1];
-  assert.equal(tournamentBody.className, "surface-body");
-  assert.equal(tournamentBody.children[0].children[0].textContent, "Tournament restriction");
-  assert.equal(tournamentBody.children[1].children[0].textContent, "Second tournament rule");
-  assert.equal(extra.tag, "article");
-  assert.equal(extra.children[0].textContent, "TEAM-OPS Extra");
-  const extraBody = extra.children[1];
-  assert.equal(extraBody.className, "surface-body");
-  const [extraPolicy] = extraBody.children;
+  assert.equal(body.children.length, 4, "No duplicate or empty context panels");
+  const tournament = body.children[3];
+  assert.equal(tournament.tag, "details");
+  assert.equal(tournament.children[0].children[0].textContent, "Official tournament rules");
+  const tournamentPolicies = tournament.children[1].children[0];
+  assert.equal(tournamentPolicies.children[0].textContent, "Contextual policies");
+  assert.equal(tournamentPolicies.children[1].children[0].textContent, "Tournament restriction");
+  assert.equal(tournamentPolicies.children[2].children[0].textContent, "Second tournament rule");
+  const extraPolicy = extra.children[1].children[1].children[1];
   assert.equal(extraPolicy.children[0].textContent, "TEAM-OPS restriction");
   assert.equal(extraPolicy.children[2].children[1].href, "/skills/infinity-spec-ops");
   assert.match(extraPolicy.children[3].children[1].textContent, /p\. 27/);
+  disclosure.open = false;
+  disclosure.dispatchEvent(new Event("toggle"));
+  disclosure.open = true;
+  disclosure.dispatchEvent(new Event("toggle"));
+  assert.equal(requests.length, 4, "Reopening must not duplicate requests");
 
   context.controller = new AbortController();
-  const abandoned = vm.runInContext("seasonPolicySection(item, controller)", context);
+  const abandoned = vm.runInContext("seasonRulesSection(item, controller)", context);
+  abandoned.open = true;
+  abandoned.dispatchEvent(new Event("toggle"));
   requests[4].resolve({ contexts: ["team-ops-extra"] });
   await settle();
   context.controller.abort();
   requests[5].resolve({ items: [policy("Late restriction")] });
   await settle();
-  assert.equal(abandoned.hidden, true);
-  assert.equal(abandoned.children.length, 1);
-  assert.equal(vm.runInContext(
-    "seasonPolicySection({publication:{collection_id:'n5-core'}}, controller)", context,
-  ), null);
-  assert.equal(requests.length, 6);
-
-  context.controller = new AbortController();
-  context.item = {
-    ...item,
-    season_rules: [
-      { name: "Casevac", facts: { applicability: { context: "season" } } },
-      { name: "Team-Ops", facts: { applicability: { context: "team-ops-extra" } } },
-    ],
-  };
-  const disclosure = vm.runInContext("seasonRulesSection(item, controller)", context);
-  assert.equal(disclosure.tag, "details");
-  assert.equal(Boolean(disclosure.open), false);
-  const [summary, body] = disclosure.children;
-  assert.equal(summary.tag, "summary");
-  assert.equal(summary.children[0].textContent, "Season Rules");
-  assert.equal(body.children[1].children[0].textContent, "General season rules");
-  assert.equal(body.children[1].children[1].textContent, "Casevac");
-  assert.equal(body.children[2].children[0].textContent, "TEAM-OPS Extra");
-  assert.equal(body.children[2].children[1].textContent, "Team-Ops");
-  await settle();
-  assert.equal(requests.length, 6, "Collapsed season rules must not fetch policies");
-  disclosure.open = true;
-  disclosure.dispatchEvent(new Event("toggle"));
-  assert.equal(requests.length, 7);
-  assert.equal(requests[6].signal, context.controller.signal);
-  requests[6].resolve({ contexts: [] });
-  await settle();
-  disclosure.open = false;
-  disclosure.dispatchEvent(new Event("toggle"));
-  disclosure.open = true;
-  disclosure.dispatchEvent(new Event("toggle"));
-  assert.equal(requests.length, 7, "Reopening must not duplicate requests");
+  assert.equal(abandoned.children[1].children[2].children[1].children.length, 1);
   context.controller = new AbortController();
   const obsolete = vm.runInContext("seasonRulesSection(item, controller)", context);
   context.controller.abort();
   obsolete.open = true;
   obsolete.dispatchEvent(new Event("toggle"));
-  assert.equal(requests.length, 7, "Aborted disclosures must not start requests");
+  assert.equal(requests.length, 6, "Aborted disclosures must not start requests");
   assert.equal(vm.runInContext(
     "seasonRulesSection({publication:{collection_id:'n5-core'}}, controller)", context,
   ), null);

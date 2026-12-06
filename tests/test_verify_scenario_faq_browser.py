@@ -4697,17 +4697,31 @@ def test_scenario_season_rules_disclosure(
             disclosure = page.locator("#scenario-season-rules")
             disclosure.wait_for(state="visible", timeout=30000)
             assert not disclosure.evaluate("node => node.open")
-            summary = disclosure.locator("summary.disclosure-toggle--panel")
+            summary = disclosure.locator(":scope > summary.disclosure-toggle--panel")
             assert summary.evaluate("node => getComputedStyle(node).borderBottomWidth") == "0px"
             skill = disclosure.locator("#rule-skill-civevac")
             assert not skill.is_visible()
             assert not policy_requests
             with page.expect_request("**/api/season-policies?*", timeout=30000):
-                disclosure.locator("summary").press("Enter")
+                summary.press("Enter")
             skill.wait_for(state="visible", timeout=30000)
             assert skill_type in skill.inner_text()
             assert skill.locator(".rules-source-citations").is_visible()
+            assert disclosure.locator("#rule-rule-civilians.rule-prose").is_visible()
+            contexts = disclosure.locator("details[data-season-context]")
+            assert contexts.count() > 0
+            assert contexts.evaluate_all("nodes => nodes.every(node => !node.open)")
+            assert disclosure.locator(extra).is_hidden()
+            assert disclosure.locator("#rule-rule-tournament-army-lists").is_hidden()
+            for group in contexts.all():
+                group.locator(":scope > summary").press("Enter")
             assert disclosure.locator(extra).is_visible()
+            if season == "its-18":
+                policy = disclosure.locator('[data-season-context="official-tournament"]')
+                policy.get_by_role("heading", name="Contextual policies").wait_for(state="visible")
+                assert "Spec-Ops Tournament Restriction" in policy.inner_text()
+                assert policy.count() == 1
+                assert disclosure.locator('[data-season-context="team-ops-extra"]').count() == 1
             civilian = disclosure.locator("#rule-rule-civilians")
             assert civilian.is_visible()
             assert civilian.locator("a[href='#rule-skill-civevac']").count()
