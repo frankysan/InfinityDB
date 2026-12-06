@@ -949,6 +949,19 @@ def test_component_gallery_respects_developer_mode(
         assert tags.evaluate_all(
             "nodes => nodes.every(node => getComputedStyle(node).fontFamily.includes('Oxanium'))"
         )
+        surfaces = gallery.locator('[aria-labelledby="gallery-surface-heading"]')
+        headers = surfaces.locator(".surface > .surface-titlebar--subtle:first-child")
+        assert headers.count() == 3
+        assert headers.evaluate_all(
+            """nodes => nodes.every(node => {
+                const style = getComputedStyle(node);
+                const parent = getComputedStyle(node.parentElement);
+                return parseFloat(style.borderTopLeftRadius) ===
+                    parseFloat(parent.borderTopLeftRadius) - parseFloat(parent.borderTopWidth)
+                    && style.borderTopLeftRadius === style.borderTopRightRadius
+                    && parent.overflow === 'visible';
+            })"""
+        )
         cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
         assert cards.count() == 2
         first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()

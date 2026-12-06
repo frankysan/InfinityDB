@@ -45,7 +45,7 @@
   --color-range-selection-muted: #4b5a51;
   --color-focus-ring: #79c49e;
   --filter-monochrome-artwork: invert(1);
-  --shadow-card: 0 3px 12px rgb(0 0 0 / 22%);
+  --shadow-card: 0 4px 12px rgb(0 0 0 / 30%);
   --shadow-reference-card: 0 2px 4px rgb(0 0 0 / 40%), 0 7px 16px rgb(0 0 0 / 50%);
   --shadow-surface: 0 3px 8px rgb(0 0 0 / 18%);
   --shadow-logo-hero: 0 14px 22px rgb(0 0 0 / 35%);

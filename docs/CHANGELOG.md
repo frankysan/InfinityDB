@@ -84,6 +84,8 @@ are not retroactively relabeled.
   disclosures, configuration panels and reference stacks now replace repeated
   page-local styling across the major browser domains. Increased shared section
   and fact heading sizes and applied Oxanium to semantic tags and Skill types.
+  Matched surface titlebar corners to the card radius and strengthened raised
+  surface shadows while preserving the stronger reference-card treatment.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.
