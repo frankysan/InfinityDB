@@ -3696,6 +3696,21 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             )
             rules = page.locator(".scenario-rules > article, .scenario-skills > article")
             assert rules.count() == rule_count
+            for prose in page.locator(".scenario-rules > .rule-prose").all():
+                effects = prose.locator(":scope > [data-rule-fact='effects']")
+                if effects.count():
+                    assert effects.locator(".detail-list li").count() > 0
+                    other = prose.locator(
+                        ":scope > [data-rule-fact='requirements'], "
+                        ":scope > [data-rule-fact='restrictions']"
+                    )
+                    assert effects.get_by_role("heading", name="Effects").count() == (
+                        1 if other.count() else 0
+                    )
+            for card in page.locator(".scenario-skills .skill-card").all():
+                effects = card.locator(":scope > [data-rule-fact='effects']")
+                if effects.count():
+                    assert effects.get_by_role("heading", name="Effects").count() == 1
             assert page.locator(".scenario-rules").locator("..").evaluate(
                 "node => node.classList.contains('reading-width')"
             )

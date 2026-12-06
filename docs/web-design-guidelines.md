@@ -881,8 +881,11 @@ Present scoring with shared `reference-card` headers and compact surface bodies,
 and place end conditions after objectives or victory conditions, before the
 mission rule definitions. Separate Scenario rules from Scenario Skills. Use
 shared prose headings for general mission rules and definition cards for typed
-catalog items. Reference the standard Specialist Troops set by link, retaining
-contextual restrictions and evidence. Embedded mission Skill cards link to their
+catalog items. In prose, omit the Effects heading when neither Requirements nor
+Restrictions needs a separate gameplay fact heading; keep the effects themselves
+and preserve the full heading structure in definition cards. Reference the
+standard Specialist Troops set by link, retaining contextual restrictions and
+evidence. Embedded mission Skill cards link to their
 detail pages instead of repeating citations; preserve material source notes.
 Retain the distinct battlefield and decision graph
 geometry. Use `section-stack` for

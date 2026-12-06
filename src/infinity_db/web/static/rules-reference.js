@@ -208,7 +208,10 @@ function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
     list.append(item);
   }
   if (key === "clarifications") group.append(list);
-  else group.append(heading, list);
+  else {
+    if (label) group.append(heading);
+    group.append(list);
+  }
   container.append(group);
 }
 
@@ -468,6 +471,7 @@ function appendRuleDetails(
     sourceContainer = container,
     citationLabel = "Sources: ",
     includeCitations = true,
+    compactProse = false,
     headingTag = "h4",
   } = {},
 ) {
@@ -486,7 +490,11 @@ function appendRuleDetails(
 
   const facts = rule.facts || {};
   appendRuleFactGroup(definitionContainer, rule, "requirements", "Requirements", headingTag);
-  appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag);
+  if (compactProse && !facts.requirements?.length && !facts.restrictions?.length) {
+    appendRuleFactGroup(definitionContainer, rule, "effects", "", headingTag);
+  } else {
+    appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag);
+  }
   appendGameSetupTable(container, rule);
   appendTemplateDimensions(container, rule);
   appendTerrainExamples(container, rule);
@@ -690,6 +698,7 @@ export function rulesReferenceArticle(
     beforeRelations,
     includeLocationDetails,
     includeCitations,
+    compactProse: prose,
   });
 
   appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, includeCitations });
