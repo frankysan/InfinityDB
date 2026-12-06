@@ -37,10 +37,11 @@ function statline(profile) {
     ["S", text(attributes.silhouette)],
   ];
   const list = document.createElement("dl");
-  list.className = "unit-extended-statline";
+  list.className = "fact-list unit-extended-statline";
   for (const [label, value] of stats) {
     const item = document.createElement("div");
     const term = document.createElement("dt");
+    term.className = "data-label";
     term.textContent = label;
     const description = document.createElement("dd");
     const varies = differences.has(label === "STR" ? "VITA" : label);
@@ -86,7 +87,7 @@ function profileAvailability(profile, armiesById) {
 
 function capabilityLines(context) {
   const lines = document.createElement("div");
-  lines.className = "unit-extended-capabilities";
+  lines.className = "section-stack unit-extended-capabilities";
   for (const [key, label, fallback] of [
     ["skills", "Skills", "Skill"],
     ["equipment", "Equipment", "Equipment"],
@@ -105,7 +106,7 @@ function capabilityLines(context) {
 
 function profileCapabilities(profile) {
   const section = document.createElement("div");
-  section.className = "unit-extended-capability-section";
+  section.className = "section-stack unit-extended-capability-section";
   const heading = document.createElement("strong");
   heading.textContent = "Shared by all variants of this profile";
   section.append(heading);
@@ -121,19 +122,19 @@ function extendedProfilesRow(unit, columnCount) {
   const cell = document.createElement("td");
   cell.colSpan = columnCount;
   const surface = document.createElement("div");
-  surface.className = "unit-extended-profiles";
+  surface.className = "section-stack unit-extended-profiles";
   const armiesById = new Map((unit.armies || []).map((army) => [army.id, army]));
 
   for (const profile of unit.general_profiles || []) {
     const profileRow = document.createElement("section");
-    profileRow.className = "unit-extended-profile";
+    profileRow.className = "surface surface--subtle surface-body surface-body--flow unit-extended-profile";
 
     const heading = document.createElement("div");
-    heading.className = "unit-extended-profile-heading";
+    heading.className = "surface-titlebar surface-titlebar--baseline unit-extended-profile-heading";
     const title = document.createElement("strong");
     title.textContent = `General profile — ${profile.display_name || unit.name}`;
     const meta = document.createElement("span");
-    meta.className = "unit-extended-profile-meta";
+    meta.className = "detail-source unit-extended-profile-meta";
     if (profile.type) {
       const troopType = document.createElement("span");
       troopType.className = "unit-profile-troop-type";
@@ -152,7 +153,7 @@ function extendedProfilesRow(unit, columnCount) {
     heading.append(title, meta);
 
     const body = document.createElement("div");
-    body.className = "unit-extended-profile-body";
+    body.className = "section-stack unit-extended-profile-body";
     body.append(statline(profile));
 
     const characteristics = document.createElement("div");
@@ -172,7 +173,7 @@ function extendedProfilesRow(unit, columnCount) {
     profileRow.append(heading, body);
     if (profile.different_stat_labels?.length) {
       const note = document.createElement("div");
-      note.className = "unit-extended-profile-meta";
+      note.className = "detail-source unit-extended-profile-meta";
       note.textContent = "* Attribute varies between profile variants";
       profileRow.append(note);
     }

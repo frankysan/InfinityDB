@@ -65,15 +65,66 @@ the scope of the solution.
   and Light, Dark and Army palettes as appropriate. Scale verification to the
   actual impact; routine adjustments do not require a full browser matrix.
 
+### Standard components and Non-Standard extensions
+
+Non-Standard elements must compose the relevant Standard classes and renderers
+wherever a meaningful base exists. The base owns appearance and behavior;
+the extension declares only the necessary differences. This is class composition
+on the same element (or composition of shared child components), not duplication
+of CSS declarations or reliance on CSS inheritance alone. Sharing theme tokens
+without sharing component rules is insufficient.
+
+For example, use `class="surface surface-body army-card"` when an Army card
+needs the Standard surface and body, and let `.army-card` declare only its
+distinct column geometry. Prefer existing component custom properties for
+supported configuration. Do not copy base padding, borders, typography, focus
+states or breakpoints into extensions. Where a property is intentionally
+overridden, document the reason and preserve all other base behavior.
+
+Independent styles are justified only for genuinely distinct visual or
+interaction geometry without a meaningful base, such as SVG battlefield markings
+or graph connectors. Even there, compose Standard containers, headings, controls
+and notes around the specialized content. Promote recurring deviations into
+Standard modifiers when they represent a coherent reusable role.
+
+Apply this direction incrementally to existing families during consolidation.
+Do not declare an existing exception compliant merely because it has been
+classified or because it uses shared tokens. Verify actual consumer markup and
+CSS declarations when migrating a family, and check that changes to the base
+continue to propagate to non-overridden properties.
+
 ### Component gallery and CSS consolidation
 
-Use the developer-mode **Component gallery** (`/component-gallery`) to compare
-shared typography, surfaces, cards, tags, controls, tables and rule definitions
-under the normal theme and palette settings. Keep examples clearly identified
-as illustrative, and use existing components and renderers rather than gallery
-copies of their CSS. Link to real pages for domain-specific layouts that need
-their complete rendering context. Developer mode is a presentation preference,
-not authentication; gallery examples must contain no private information.
+Use the developer-mode **Component gallery** (`/component-gallery`) as the
+visual inventory of the application. Separate **Standard** reusable elements
+and supported variants from **Non-Standard** domain-specific elements and
+remaining presentation exceptions. Standard is the default for new work;
+Non-Standard is not an approval to retain an avoidable exception.
+
+Each family must explain its purpose and primary use, and describe its visual
+variants. Non-Standard families must also identify the consuming pages and
+source modules, identify the Standard bases (with concrete class names and
+gallery links), and describe the intended override properties separately from
+the reason for the exception. These are the target composition contract, not
+proof that every existing declaration already conforms. If no meaningful base
+exists for a specialized part, state that explicitly. Review
+exceptions for consolidation when the same result can be achieved by a shared
+component. Keep illustrative samples on production CSS and reuse production
+renderers where practical. Link to the actual pages for complete data-dependent
+compositions and interactive states.
+
+The gallery indexes selectors from the served stylesheets, including responsive
+and state selectors. A selector is not necessarily a separate visual element:
+related styles are grouped into families. Unclassified style names are shown
+explicitly and must be assigned a family and reviewed for sample coverage.
+The selector disclosures identify names without matching example markup as a
+review aid. Conditional states, utilities and full-page compositions may
+legitimately have no standalone sample; missing visual variants must not be
+silently treated as covered. Update the visual examples, purpose and usage
+documentation alongside CSS changes; selector classification alone does not
+establish complete visual coverage.
+Developer mode is a presentation preference, not authentication; examples must
+contain no private information.
 
 Shared reading widths and detail-stack spacing are defined by
 `--reference-reading-width`, `--detail-section-gap` and `--detail-end-space`.
@@ -81,8 +132,9 @@ Avoid redefining these per route. Shared components also own responsive profile
 rows, configuration panels, native disclosures, fact lists, divided collections,
 section stacks and inset reference panels. Keep component breakpoints alongside
 their component rules. Preserve distinct geometry only when the information
-requires it, for example native wide statistics tables and maps. The gallery's
-live reference links cover specialized domain layouts that need real data.
+requires it, for example native wide statistics tables and maps. Use the
+Non-Standard gallery entries and their live reference links to review these
+exceptions against the shared components.
 
 ### Global search suggestions
 
@@ -209,8 +261,10 @@ Preserve source order; link Labels with canonical N5 definitions and display
 source-only qualifiers (such as ITS **Scenario**) as plain badges rather than
 inventing a Label route. Do not infer Labels from a Skill category or hide
 them because a Scenario action already has a Short Skill badge. Labels,
-Weapon Traits and Weapon Properties use the same tag geometry, with distinct
-theme-aware border colors for each semantic kind. Preserve the filled colors
+Weapon Traits, Weapon Properties, Army availability classifications and profile
+divisions use the same outlined tag geometry, with distinct theme-aware border
+colors. Availability and division variants retain their semantic color roles
+and use typed Availability or Division previews. Preserve the filled colors
 for individual declaration types. Every rules tag has a hover, keyboard focus
 and touch preview beginning with a bold kind label (Skill type, Label, Trait or
 Weapon Property), followed by its existing canonical description where available.

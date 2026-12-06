@@ -52,7 +52,7 @@ export function faqRulingsSection(items) {
     card.append(source);
     if (ruling.conflicting_citations?.length) {
       const discrepancy = document.createElement("details");
-      discrepancy.className = "faq-source-discrepancy";
+      discrepancy.className = "surface-body surface-body--flow faq-source-discrepancy";
       discrepancy.setAttribute("data-provenance", "source-discrepancy");
       const label = document.createElement("summary");
       label.className = "disclosure-toggle";

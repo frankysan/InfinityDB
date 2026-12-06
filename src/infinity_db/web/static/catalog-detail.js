@@ -226,12 +226,12 @@ function weaponFootnoteRow(profile, weaponRules, weaponSlug) {
   const footnotes = weaponFootnotesForProfile(profile, weaponRules, weaponSlug, catalog);
   if (!footnotes.length) return null;
   const row = document.createElement("div");
-  row.className = "weapon-data-row weapon-source-footnotes";
+  row.className = "data-row weapon-source-footnotes";
   const heading = document.createElement("h5");
-  heading.className = "weapon-data-heading";
+  heading.className = "data-row-heading";
   heading.textContent = "Source footnotes";
   const value = document.createElement("p");
-  value.className = "weapon-data-value";
+  value.className = "data-row-value";
   for (const [index, footnote] of footnotes.entries()) {
     if (index) value.append(" · ");
     value.append(`${footnote.source}: `);
@@ -495,7 +495,7 @@ function weaponChartSources(entries, profileCount) {
 
 function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null, presentation = null) {
   const section = document.createElement("section");
-  section.className = "weapon-variants";
+  section.className = "section-stack weapon-variants";
   if (presentation) {
     section.classList.add("surface", "surface--subtle", "reference-card", "weapon-card");
     const header = document.createElement("header");
@@ -529,11 +529,11 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const relations = presentation
         ? weaponProfileGroup(profileKey, owner, "weapon-mode-relations", showOwner) : card;
       if (presentation) {
-        card.className = "weapon-profile weapon-mode";
+        card.className = "surface-body surface-body--flow weapon-profile weapon-mode";
         card.dataset.weaponProfile = profileKey;
       }
       const title = document.createElement("h4");
-      title.className = showOwner ? "surface-titlebar surface-titlebar--subtle" : "sr-only";
+      title.className = showOwner ? "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled" : "sr-only";
       title.textContent = profileTitle;
       const traitReferences = Array.isArray(profile.trait_references)
         ? profile.trait_references : [];
@@ -560,7 +560,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       if (!showOwner) card.classList.add("weapon-mode--unnamed");
       const tables = presentation ? document.createElement("div") : card;
       if (presentation) {
-        tables.className = "weapon-mode-tables";
+        tables.className = "card-grid weapon-mode-tables";
         card.append(tables);
       }
 
@@ -659,12 +659,12 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
 
       if (profile.profile) {
         const profileRow = document.createElement("div");
-        profileRow.className = "weapon-data-row";
+        profileRow.className = "data-row";
         const profileHeading = document.createElement("h5");
-        profileHeading.className = "weapon-data-heading";
+        profileHeading.className = "data-row-heading";
         profileHeading.textContent = "Profile";
         const profileStats = document.createElement("p");
-        profileStats.className = "weapon-data-value";
+        profileStats.className = "data-row-value";
         profileStats.textContent = profile.profile;
         profileRow.append(profileHeading, profileStats);
         card.append(profileRow);
@@ -673,12 +673,12 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       for (const [heading, properties] of Object.entries(propertyGroups)) {
         if (!properties.length || (presentation && heading === "Traits")) continue;
         const propertiesRow = document.createElement("div");
-        propertiesRow.className = "weapon-data-row";
+        propertiesRow.className = "data-row";
         const propertiesHeading = document.createElement("h5");
-        propertiesHeading.className = "weapon-data-heading";
+        propertiesHeading.className = "data-row-heading";
         propertiesHeading.textContent = heading;
         const propertiesText = document.createElement("p");
-        propertiesText.className = "weapon-data-value";
+        propertiesText.className = "data-row-value";
         propertiesText.append(weaponTraitLinks(properties, heading !== "States"));
         propertiesRow.append(propertiesHeading, propertiesText);
         card.append(propertiesRow);
@@ -703,12 +703,12 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       ));
       if (relatedRules.length) {
         const row = document.createElement("div");
-        row.className = "weapon-data-row";
+        row.className = "data-row";
         const heading = document.createElement("h5");
-        heading.className = "weapon-data-heading";
+        heading.className = "data-row-heading";
         heading.textContent = "Related rules";
         const links = document.createElement("p");
-        links.className = "weapon-data-value";
+        links.className = "data-row-value";
         for (const [index, reference] of relatedRules.entries()) {
           if (index) links.append(" · ");
           const link = document.createElement("a");
@@ -773,7 +773,7 @@ function traitUsageSectionGroup(item) {
   }
   for (const [catalogName, variants] of [...groups.entries()].sort(([left], [right]) => left.localeCompare(right))) {
     const title = document.createElement("h3");
-    title.className = "trait-catalog-heading";
+    title.className = "detail-heading detail-heading--rule trait-catalog-heading";
     title.textContent = catalogName[0].toUpperCase() + catalogName.slice(1);
     group.append(title, ...usageSections({ ...item, variants }));
   }

@@ -119,6 +119,38 @@ Use these links to jump directly to a workstream:
     before adding more route-specific CSS. Consolidate common widths, section
     wrappers, sources/relations presentation and title/metadata markup where
     their roles agree; preserve genuinely different domain content.
+  - [ ] Migrate Non-Standard gallery families to explicit Standard component
+    composition with minimal, justified overrides. Use the gallery base links
+    and intended overrides to guide each review; eliminate duplicated base
+    declarations, promote reusable variants and retain independent geometry
+    only where no meaningful Standard base exists. Check propagation of
+    non-overridden base styles in representative consumers. Availability and
+    division tags migrated to the shared tag renderer. Scenario catalog headings,
+    decision nodes and labels, deployed-object cards, Fireteam reference bodies,
+    Army overview titles, Glossary entries, Unit relationship panels and history
+    date cards, FAQ disclosures and release history now reuse additional Standard
+    primitives. Unit profile titlebars, filtered-state panels, extended rows,
+    custom filter frames and Weapon mode body/grid layout also compose shared
+    primitives. Labeled data rows are now Standard; comparison disclosures,
+    Trait headings, landing cards and editorial panels compose shared primitives.
+    Compact and inline actions, floating count panels, field labels and profile
+    statistic labels also compose Standard components. Count breakdowns and
+    ammunition mechanics share paired fact lists; contextual Skill fields,
+    Scenario size stacks and Fireteam loadout lists use shared layout primitives.
+    Reference and silhouette tooltips now share the raised surface frame;
+    profile differences configure the Standard warning indicator width, and
+    intermediate profile widths no longer repeat the desktop grid definitions.
+    Advanced filter options compose the Standard checkbox control. Decision
+    graphs share horizontal viewport behavior with tables; deployed-object
+    reading width and release-note disclosure insets use shared configuration.
+    Retain domain-specific chart, profile, map and filter geometry. Full-suite
+    validation on 2026-12-06 exposed unrelated Army export-pair and source/ITS
+    baseline failures as well as outdated presentation test contracts. The
+    corrected presentation cohort passed 41 tests, including all 26 targeted
+    failures. The live Unit relationship cohort also passed after aligning its
+    loopback server backlog with the release browser harness. Complete remaining
+    validation and representative manual visual review before closure; do not
+    treat the full-suite result as passing.
   - [x] Extract a reusable, visually identifiable Skill card containing only
     the existing title row (name, labels and Skill types), Requirements,
     Effects and Restrictions. Give the three fact headings distinct,

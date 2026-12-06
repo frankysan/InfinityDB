@@ -196,7 +196,7 @@ export function tagPreview(badge, type, tokens, fallback) {
   if (!badge.href) badge.tabIndex = 0;
   const tooltip = document.createElement("span");
   tooltip.id = `maintained-reference-tooltip-${++tooltipSequence}`;
-  tooltip.className = "maintained-reference-tooltip";
+  tooltip.className = "surface surface--raised maintained-reference-tooltip";
   tooltip.role = "tooltip";
   tooltip.setAttribute("popover", "manual");
   const prefix = document.createElement("strong");
@@ -209,14 +209,19 @@ export function tagPreview(badge, type, tokens, fallback) {
   return wrapper;
 }
 
-export function ruleTag(label, kind, { href = null, tokens = null, description = "" } = {}) {
+export function ruleTag(label, kind, {
+  href = null, tokens = null, description = "", variant = null,
+} = {}) {
   const types = {
     label: "Label",
     trait: "Trait",
     "weapon-property": "Weapon Property",
+    availability: "Availability",
+    division: "Division",
   };
   const badge = document.createElement(href ? "a" : "span");
   badge.className = `rule-tag rule-tag--${kind}`;
+  if (variant) badge.classList.add(`rule-tag--${kind}-${variant}`);
   badge.textContent = label;
   if (href) {
     badge.href = href;
@@ -244,7 +249,7 @@ function referenceNode(token, { interactive = true } = {}) {
     const tooltip = document.createElement("span");
     tooltipSequence += 1;
     tooltip.id = `maintained-reference-tooltip-${tooltipSequence}`;
-    tooltip.className = "maintained-reference-tooltip";
+    tooltip.className = "surface surface--raised maintained-reference-tooltip";
     tooltip.role = "tooltip";
     tooltip.setAttribute("popover", "manual");
     tooltip.append(maintainedTextFragment(token.preview_tokens, "", { interactive: false }));
@@ -287,7 +292,7 @@ function reviewNeededNode(token, { interactive = true } = {}) {
   const tooltip = document.createElement("span");
   tooltipSequence += 1;
   tooltip.id = `maintained-reference-tooltip-${tooltipSequence}`;
-  tooltip.className = "maintained-reference-tooltip";
+  tooltip.className = "surface surface--raised maintained-reference-tooltip";
   tooltip.role = "tooltip";
   tooltip.setAttribute("popover", "manual");
   tooltip.textContent = `Needs verification: ${reviewNeededReason(token.reason)}.`;

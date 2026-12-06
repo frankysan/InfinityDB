@@ -19,11 +19,17 @@
       <div>
         <p class="eyebrow">Developer tools</p>
         <h1 id="page-title">Component gallery<span>.</span></h1>
-        <p class="intro-copy">Live examples of shared InfinityDB components. Change the theme or faction palette in Settings and resize the browser to compare their behavior.</p>
+        <p class="intro-copy">Visual inventory of InfinityDB element styles. Compare standard components and specialized exceptions under the current theme and faction palette.</p>
       </div>
     </section>
     <p id="gallery-disabled" class="detail-copy">Enable Developer mode in Settings to view the component gallery.</p>
     <div id="component-gallery" class="reference-detail-content developer-only" hidden>
+      <nav aria-label="Gallery categories" class="detail-badges"><a class="button button-quiet" href="#gallery-standard-heading">Standard</a><a class="button button-quiet" href="#gallery-non-standard-heading">Non-Standard</a></nav>
+      <label class="field reading-width">Find an element or CSS selector<input id="gallery-filter" type="search" placeholder="Search styles, purpose, usage or selectors…"></label>
+      <p id="gallery-inventory-status" class="detail-source" role="status">Preparing style inventory…</p>
+      <div id="gallery-standard" class="reference-detail-content" aria-labelledby="gallery-standard-heading">
+        <h2 id="gallery-standard-heading" class="detail-heading">Standard</h2>
+        <p class="detail-copy">Canonical reusable elements and supported variants. Prefer these when building or revising pages.</p>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-type-heading">
         <h2 id="gallery-type-heading" class="detail-heading">Typography and section hierarchy</h2>
         <div class="surface">
@@ -43,11 +49,13 @@
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-surface-heading">
         <h2 id="gallery-surface-heading" class="detail-heading">Surfaces and cards</h2>
         <div class="rule-comparison-grid">
-          <article class="surface"><header class="surface-titlebar surface-titlebar--subtle">Default surface</header><div class="surface-body">Shared body inset</div></article>
-          <article class="surface surface--subtle"><header class="surface-titlebar surface-titlebar--subtle">Subtle surface</header><div class="surface-body">Shared body inset</div></article>
-          <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle">Raised surface</header><div class="surface-body">Shared body inset</div></article>
-          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Shared definition outline and shadow</div></article>
+          <article class="surface"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Default surface</header><div class="surface-body">Default container for ordinary content, facts and maps.</div></article>
+          <article class="surface surface--subtle"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Subtle surface</header><div class="surface-body">Low-emphasis container for secondary information.</div></article>
+          <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Raised surface</header><div class="surface-body">Elevated container for prominent peer cards.</div></article>
+          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Definition container for Skills, Weapons and other rules; outline and shadow distinguish the rule itself.</div></article>
         </div>
+        <article class="surface surface--highlighted"><div class="surface-body"><h3 class="surface-title">Highlighted surface</h3><p class="detail-copy">Emphasize important or selected content without using a custom card style.</p></div></article>
+        <article class="surface surface--popover"><div class="surface-body"><h3 class="surface-title">Popover surface</h3><p class="detail-copy">Floating information panels share the ordinary surface frame with a popover shadow. Positioning belongs to the consuming component.</p></div></article>
         <div class="card-grid" id="gallery-catalog-cards">
           <article class="surface surface--subtle surface--raised catalog-card">
             <p class="eyebrow">Catalog card</p><h3 class="detail-heading">Short description</h3>
@@ -76,10 +84,11 @@
       </section>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-tag-heading">
         <h2 id="gallery-tag-heading" class="detail-heading">Tags and reference previews</h2>
-        <p class="detail-copy">Hover or focus each tag to see its typed preview.</p>
+        <p class="detail-copy">Skill types indicate timing; Labels, Traits and Weapon Properties indicate rule semantics. Hover or focus each tag for its typed preview.</p>
         <div class="surface"><div class="surface-body">
           <h3 class="detail-fact-heading">Skill types</h3><div id="gallery-skill-types" class="detail-badges"></div>
           <h3 class="detail-fact-heading">Semantic tags</h3><div id="gallery-tags" class="detail-badges"></div>
+          <h3 class="detail-fact-heading">Availability and division tags</h3><div id="gallery-profile-tags" class="detail-badges"></div>
         </div></div>
       </section>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-controls-heading">
@@ -117,6 +126,7 @@
               <p class="detail-source">Illustrative values only.</p>
             </div>
           </div>
+          <div class="surface surface-body"><h3 class="surface-title">Paired facts</h3><p class="detail-copy">Unboxed label/value pairs for compact counts and explanatory mechanics.</p><dl class="fact-list fact-list--paired"><dt>Matching Units</dt><dd>42</dd><dt>Matching Armies</dt><dd>8</dd></dl></div>
           <div class="filters filters--single" id="gallery-single-filter"><label class="field">Single filter<select><option>Example selection</option></select></label></div>
           <details id="gallery-disclosure"><summary class="disclosure-toggle"><span class="disclosure-title">Disclosure</span><span class="disclosure-hint">Supplementary detail</span></summary><p class="detail-copy">Expanded content.</p></details>
           <div class="section-stack" id="gallery-section-stack">
@@ -139,10 +149,13 @@
             <p class="surface-note surface-note--after">Supplementary note after content.</p>
           </div>
         </div></div>
-        <div class="state-panel"><h3>Empty state</h3><p>No matching entries.</p></div>
+        <div class="rule-comparison-grid"><div class="state-panel"><span class="state-symbol" aria-hidden="true">∅</span><h3>Empty state</h3><p>No matching entries.</p></div><div class="state-panel"><span class="state-symbol" aria-hidden="true">!</span><h3>Error state</h3><p>Explain a failed load and how to recover.</p></div><div class="state-panel"><span class="spinner" aria-hidden="true"></span><h3>Loading state</h3><p>Indicate that content is being retrieved.</p></div><div class="state-panel"><span class="state-symbol" aria-hidden="true">↕</span><h3>Selection required</h3><p>Choose the necessary configuration before displaying results.</p></div></div>
       </section>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-table-heading">
         <h2 id="gallery-table-heading" class="detail-heading">Tables and responsive layout</h2>
+        <h3 class="detail-fact-heading">Labeled data rows</h3>
+        <p class="detail-copy">Structured label/value facts with shaded header cells, used by Weapons and Deployed objects. Compact contexts may configure cell padding.</p>
+        <div class="surface surface--clipped" id="gallery-data-rows"><div class="data-row"><h4 class="data-row-heading">Profile</h4><p class="data-row-value">Illustrative profile details</p></div><div class="data-row"><h4 class="data-row-heading">Properties</h4><p class="data-row-value">Illustrative properties</p></div></div>
         <h3 class="detail-fact-heading">Full-width listing</h3>
         <div class="surface surface--clipped"><div class="table-viewport">
           <table class="data-table--listing"><caption class="sr-only">Sample catalog entries</caption>
@@ -181,6 +194,15 @@
         <div class="surface surface--clipped" id="gallery-unit-usage"></div>
         <p class="detail-copy">The same compact renderer used by Skill and other catalog detail pages, with illustrative data.</p>
       </section>
+      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-definition-heading">
+        <h2 id="gallery-definition-heading" class="detail-heading">Reference detail composition</h2>
+        <p class="detail-copy">Illustrative definition, Compare, Related rules, Uses and Sources using the production renderers.</p>
+        <div id="gallery-definition"></div>
+      </section>
+      </div>
+      <div id="gallery-non-standard" class="reference-detail-content" aria-labelledby="gallery-non-standard-heading">
+        <h2 id="gallery-non-standard-heading" class="detail-heading">Non-Standard</h2>
+        <p class="detail-copy">Domain-specific elements and remaining page-level exceptions. Each entry identifies its Standard bases, intended overrides, consumers and reason for the exception. The base and override descriptions define the consolidation target, not a guarantee of current compliance. An explanation is not an approval to retain an avoidable exception.</p>
       <section class="detail-group reading-width" aria-labelledby="gallery-profile-heading">
         <h2 id="gallery-profile-heading" class="detail-heading">Unit profile composition</h2>
         <div class="detail-group general-profile-group" id="gallery-profile-layout">
@@ -205,14 +227,10 @@
         </div>
         <p class="detail-copy">Illustrative content using the same profile components and responsive layout as Unit detail pages.</p>
       </section>
-      <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-definition-heading">
-        <h2 id="gallery-definition-heading" class="detail-heading">Reference detail composition</h2>
-        <p class="detail-copy">Illustrative definition, Compare, Related rules, Uses and Sources using the production renderers.</p>
-        <div id="gallery-definition"></div>
-      </section>
+      </div>
       <section class="detail-group reading-width rules-reference" aria-labelledby="gallery-live-heading">
         <h2 id="gallery-live-heading" class="detail-heading">Live reference pages</h2>
-        <p class="detail-copy">Use actual domain content for layout cases that require complete page renderers.</p>
+        <p class="detail-copy">Open the original pages to inspect full compositions, interactive states and data-dependent variants.</p>
         <ul class="detail-list">
           <li><a href="/skills/dodge">Skill definition — Dodge</a></li>
           <li><a href="/skills/civevac">Contextual Skill — CivEvac</a></li>

@@ -43,12 +43,13 @@ function renderScenario(item, headingTag = "h3") {
   article.className = "surface surface--subtle surface--raised catalog-card scenario-card";
 
   const header = document.createElement("header");
-  header.className = "scenario-card-header";
+  header.className = "surface-titlebar scenario-card-header";
   const identity = document.createElement("div");
   const eyebrow = document.createElement("p");
   eyebrow.className = "eyebrow";
   eyebrow.textContent = item.publication?.collection_title || "Scenario";
   const title = document.createElement(headingTag);
+  title.className = "detail-heading";
   title.textContent = item.name;
   identity.append(eyebrow, title);
   const revision = document.createElement("span");
@@ -61,7 +62,7 @@ function renderScenario(item, headingTag = "h3") {
   appendMaintainedText(description, item.description_tokens, item.description);
 
   const sizes = document.createElement("div");
-  sizes.className = "scenario-card-sizes";
+  sizes.className = "section-stack scenario-card-sizes";
   const sizesLabel = document.createElement("span");
   sizesLabel.className = "small-label";
   const fixed = !item.supported_army_points?.length;

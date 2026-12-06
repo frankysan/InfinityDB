@@ -386,6 +386,8 @@ def test_live_chromium_contextual_relationship_cohort() -> None:
 
     class ThreadedServer(ThreadingMixIn, WSGIServer):
         daemon_threads = True
+        # Match the release browser harness: allow concurrent asset connections.
+        request_queue_size = 64
 
     class QuietHandler(WSGIRequestHandler):
         def log_message(self, format: str, *args: object) -> None:
@@ -410,11 +412,15 @@ def test_live_chromium_contextual_relationship_cohort() -> None:
             ):
                 pytest.skip(f"Chromium browser unavailable: {exc}")
             raise
-        assert evidence["passed"] == evidence["total"] == 2 * len(slugs), (
-            slugs,
-            [(item["unit"], item["width"], item.get("error"))
-             for item in evidence["results"] if item["status"] != "passed"],
-        )
+        if evidence["passed"] != evidence["total"] or evidence["total"] != 2 * len(slugs):
+            failures = "\n".join(
+                f'{item["unit"]} at {item["width"]}px: {item.get("error")}'
+                for item in evidence["results"] if item["status"] != "passed"
+            )
+            pytest.fail(
+                f'Unit relationship cohort: {evidence["passed"]}/{evidence["total"]} passed '
+                f'(expected {2 * len(slugs)} cases).\n{failures}'
+            )
         totals = {
             key: sum(item["counts"][key] for item in evidence["results"])
             for key in ("includes", "peripherals", "controllerTargets")

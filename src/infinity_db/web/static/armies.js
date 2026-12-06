@@ -84,6 +84,7 @@ function renderArmy(army) {
   kind.className = "eyebrow";
   kind.textContent = roleLabel(army);
   const title = document.createElement("h3");
+  title.className = "surface-title";
   title.textContent = army.name;
   identity.append(kind, title);
   const statuses = armyStatuses(army);

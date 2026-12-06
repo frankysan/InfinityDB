@@ -248,7 +248,15 @@ def test_consolidated_scenario_skill_browser(published_app, width) -> None:
             variants = page.locator(".scenario-skill-variants")
             assert variants.is_visible()
             assert "Hardlock" in variants.inner_text() and "B-Pong" in variants.inner_text()
-            assert "Common mechanics" in page.locator("#skill-content").inner_text()
+            overview = page.locator("#skill-content > .skill-reference")
+            assert overview.locator(".skill-reference-description").is_visible()
+            assert "A Specialist Troop in contact with a Console" in overview.inner_text()
+            assert overview.locator(".skill-card").count() == 0
+            definitions = variants.locator("[data-skill-context]")
+            assert definitions.count() > 1
+            assert variants.locator("[data-skill-context]:visible").count() == 1
+            variants.get_by_label("Rule context").select_option("all")
+            assert variants.locator("[data-skill-context]:visible").count() == definitions.count()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
             page.goto(
                 origin + "/skills/its-18-hardlock-activate-console",

@@ -111,10 +111,11 @@ def test_named_pending_release_retains_version_and_finalizes_without_changing_co
     assert previous.released_on == date(2026, 11, 7)
     rendered = render_release_notes_html((pending,))
     assert 'id="changes-1-0-1"' in rendered
-    assert "<h2>Version 1.0.1</h2>" in rendered
-    assert '<span class="changes-release-date">Unreleased</span>' in rendered
+    assert '<h2 class="detail-heading">Version 1.0.1</h2>' in rendered
+    assert '<span class="detail-source changes-release-date">Unreleased</span>' in rendered
     assert (
-        'class="surface surface--clipped changes-release changes-release--unreleased"'
+        'class="surface surface--clipped changes-release '
+        'surface--highlighted changes-release--unreleased"'
         in rendered
     )
     assert "<time" not in rendered
@@ -251,10 +252,14 @@ def test_release_notes_renderer_escapes_text_and_preserves_supported_inline_mark
     rendered = render_release_notes_html(releases)
 
     assert (
-        '<article class="surface surface--clipped changes-release changes-release--unreleased"'
+        '<article class="surface surface--clipped changes-release '
+        'surface--highlighted changes-release--unreleased"'
         in rendered
     )
-    assert '<section class="changes-player-summary">' in rendered
+    assert (
+        '<section class="surface-body surface-body--inset '
+        'surface-body--flow changes-player-summary">' in rendered
+    )
     assert "<h3>For players</h3>" not in rendered
     assert "<code>safe-code</code>" in rendered
     assert "&lt;script&gt;alert(1)&lt;/script&gt;" in rendered

@@ -69,7 +69,7 @@ function armyLabel(army) {
 
 function slot(side, title) {
   const card = node("section", null, "surface surface--clipped comparison-selector");
-  const heading = node("h2", title, "surface-titlebar surface-titlebar--ruled");
+  const heading = node("h2", title, "surface-title surface-titlebar surface-titlebar--subtle surface-titlebar--ruled");
   const body = node("div", null, "surface-body");
   const form = node("form", null, "field-action-row");
   const search = node("input");
@@ -252,7 +252,7 @@ function listKey(items) {
 
 function itemList(items, catalog, label) {
   if (!items.length) return node("span", "—");
-  const list = node("ul", null, "comparison-items");
+  const list = node("ul", null, "detail-list comparison-items");
   for (const item of items) {
     const text = formatProfileItem(item, label).label;
     const id = String(item.slug || item.id || "");
@@ -309,7 +309,7 @@ function render() {
     if (differs) tr.className = "comparison-different";
     const th = node("th", label, "table-column--primary");
     th.scope = "row";
-    if (differs) th.append(node("span", " · differs", "comparison-difference-label"));
+    if (differs) th.append(node("span", " · differs", "metadata-line comparison-difference-label"));
     tr.append(th);
     for (const value of values) {
       const td = node("td", null, "table-column--descriptor");

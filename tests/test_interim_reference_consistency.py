@@ -135,7 +135,7 @@ def test_fireteam_type_counts_are_creation_only() -> None:
     javascript = (
         ROOT / "src" / "infinity_db" / "web" / "static" / "fireteams.js"
     ).read_text(encoding="utf-8")
-    assert "badge(`Formation ${fireteamTypeLabel(type)}`)" in javascript
+    assert 'badge(`Formation ${fireteamTypeLabel(type)}`, "Fireteam formation",' in javascript
 
 
 def test_kobra_cc_attribute_link_is_not_weapon_trait() -> None:

@@ -33,11 +33,11 @@ export function createUnitMultiSelect(select, label, onChange) {
   }
   if (originalLabel) {
     const caption = document.createElement("span");
-    caption.className = "unit-multi-label";
+    caption.className = "field-label unit-multi-label";
     caption.textContent = originalLabel.textContent;
     const header = document.createElement("div");
-    header.className = "unit-multi-header";
-    modeSwitch.className = "unit-multi-mode";
+    header.className = "surface-titlebar unit-multi-header";
+    modeSwitch.className = "button button--compact button--outlined unit-multi-mode";
     modeSwitch.type = "button";
     setMode(mode);
     header.append(caption, modeSwitch);
@@ -55,10 +55,11 @@ export function createUnitMultiSelect(select, label, onChange) {
   const details = document.createElement("details");
   details.className = "unit-multi-select";
   const summary = document.createElement("summary");
+  summary.className = "field-control";
   const panel = document.createElement("div");
-  panel.className = "unit-multi-panel";
+  panel.className = "surface surface-body surface-body--flow unit-multi-panel";
   const toolbar = document.createElement("div");
-  toolbar.className = "unit-multi-toolbar";
+  toolbar.className = "surface-titlebar unit-multi-toolbar";
   const search = document.createElement("input");
   search.type = "search";
   search.autocomplete = "off";
@@ -67,14 +68,14 @@ export function createUnitMultiSelect(select, label, onChange) {
   const clear = document.createElement("button");
   clear.type = "button";
   clear.textContent = "Clear";
-  clear.className = "unit-multi-clear";
+  clear.className = "button button-quiet button--inline button--compact unit-multi-clear";
   toolbar.append(search, clear);
   const choices = document.createElement("div");
   choices.className = "unit-multi-choices";
   choices.setAttribute("role", "group");
   choices.setAttribute("aria-label", `${label} choices`);
   const notice = document.createElement("p");
-  notice.className = "unit-multi-notice";
+  notice.className = "detail-source unit-multi-notice";
   notice.setAttribute("role", "status");
   notice.setAttribute("aria-live", "polite");
   const chips = document.createElement("div");
@@ -115,7 +116,7 @@ export function createUnitMultiSelect(select, label, onChange) {
     for (const id of [...selected].sort()) {
       const chip = document.createElement("button");
       chip.type = "button";
-      chip.className = "unit-multi-chip";
+      chip.className = "button button--compact button--outlined unit-multi-chip";
       chip.textContent = `${displayName(id)} ×`;
       chip.setAttribute("aria-label", `Remove ${displayName(id)} from ${label}`);
       chip.addEventListener("click", () => {
@@ -137,7 +138,7 @@ export function createUnitMultiSelect(select, label, onChange) {
     choices.replaceChildren();
     for (const item of items) {
       const row = document.createElement("label");
-      row.className = "unit-multi-option";
+      row.className = "checkbox-control unit-multi-option";
       const checkbox = document.createElement("input");
       checkbox.type = "checkbox";
       checkbox.value = item.value;

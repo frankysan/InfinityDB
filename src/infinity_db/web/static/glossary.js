@@ -48,6 +48,7 @@ function entryNode(item) {
   const header = document.createElement("header");
   header.className = "surface-titlebar surface-titlebar--baseline glossary-entry-header";
   const title = document.createElement("h3");
+  title.className = "surface-title";
   if (item.embedded) {
     title.textContent = item.name;
   } else {
@@ -62,7 +63,7 @@ function entryNode(item) {
   header.append(title, domain);
 
   const description = document.createElement("p");
-  description.className = "glossary-description";
+  description.className = "detail-copy glossary-description";
   appendMaintainedText(description, item.description_tokens, item.description);
   article.append(header, description);
 
@@ -109,7 +110,7 @@ function entryNode(item) {
 
   if (item.aliases?.length) {
     const aliases = document.createElement("p");
-    aliases.className = "glossary-aliases";
+    aliases.className = "detail-source glossary-aliases";
     aliases.textContent = `Also: ${item.aliases.join(", ")}`;
     article.append(aliases);
   }

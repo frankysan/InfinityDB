@@ -892,14 +892,14 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     return card.evaluate(
         """card => {
           const groups = Object.fromEntries(
-            [...card.querySelectorAll('.weapon-data-row')].flatMap(row => {
-              const heading = row.querySelector('.weapon-data-heading')?.textContent ?? '';
+            [...card.querySelectorAll('.data-row')].flatMap(row => {
+              const heading = row.querySelector('.data-row-heading')?.textContent ?? '';
               if (!['Traits', 'Labels', 'States', 'Properties'].includes(heading)) {
                 return [];
               }
               return [[
                 heading,
-                row.querySelector('.weapon-data-value')?.innerText
+                row.querySelector('.data-row-value')?.innerText
                   .trim().replace(/\\s+/g, ' ') ?? ''
               ]];
             })
@@ -934,6 +934,145 @@ def test_component_gallery_respects_developer_mode(
         )
         gallery.wait_for(state="visible")
         assert not notice.is_visible()
+        inventory = gallery.locator("#gallery-inventory-status")
+        assert "no unclassified style names" in inventory.inner_text(), (
+            inventory.inner_text(),
+            gallery.locator("#gallery-unclassified").all_text_contents(),
+        )
+        standard = gallery.locator("#gallery-standard")
+        nonstandard = gallery.locator("#gallery-non-standard")
+        assert standard.locator("[data-gallery-category='standard']").count() >= 8
+        exceptions = nonstandard.locator("[data-gallery-category='non-standard']")
+        assert exceptions.count() >= 14
+        assert exceptions.evaluate_all(
+            """nodes => nodes.every(node =>
+                node.textContent.includes('Primary use:') &&
+                node.textContent.includes('Standard bases:') &&
+                node.textContent.includes('Intended overrides:') &&
+                node.textContent.includes('Why non-standard:') &&
+                node.textContent.includes('Used in:') &&
+                [...node.querySelectorAll('a[href^="#gallery-"]')].length > 0 &&
+                [...node.querySelectorAll('a[href^="#gallery-"]')].every(link =>
+                    document.querySelector(link.getAttribute('href'))
+                        ?.closest('[data-gallery-category="standard"]')
+                ) &&
+                node.querySelector('a[href]') &&
+                node.querySelector('details code')
+            )"""
+        )
+        search = gallery.locator("#gallery-filter")
+        search.fill("scenario-decision-edge")
+        assert gallery.locator("[data-gallery-family]:visible").count() == 1
+        assert gallery.locator("[data-gallery-family='decision']").is_visible()
+        search.fill("")
+        # Verify that a change to the actual base rule reaches extensions
+        # without requiring changes to their domain-specific selectors.
+        assert gallery.evaluate(
+            """gallery => {
+                const selectors = [
+                    '[aria-labelledby="gallery-surface-heading"] .rule-comparison-grid > .surface',
+                    '[data-gallery-sample="decision"] .scenario-decision-node',
+                    '[data-gallery-sample="objects"] .deployed-object-entry',
+                    '[data-gallery-sample="unit-context"] .unit-history-date',
+                    '[data-gallery-sample="unit-list"] .unit-extended-profile',
+                    '[data-gallery-sample="unit-filter"] .unit-multi-panel'
+                ];
+                const samples = selectors.map(selector => gallery.querySelector(selector));
+                if (samples.some(node => !node)) return false;
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.surface');
+                if (!base) return false;
+                const original = base.style.getPropertyValue('border-radius');
+                const priority = base.style.getPropertyPriority('border-radius');
+                try {
+                    base.style.setProperty('border-radius', '19px');
+                    return samples.every(node => getComputedStyle(node).borderRadius === '19px');
+                } finally {
+                    base.style.setProperty('border-radius', original, priority);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const controls = [...gallery.querySelectorAll(
+                    '[data-gallery-sample="unit-filter"] .field-control'
+                )];
+                const native = gallery.querySelector('[data-gallery-sample="unit-filter"] select');
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === 'select, input, .field-control');
+                if (!native || !base || controls.length !== 2) return false;
+                const original = base.style.getPropertyValue('border-radius');
+                try {
+                    base.style.setProperty('border-radius', '17px');
+                    return [native, ...controls].every(node =>
+                        getComputedStyle(node).borderRadius === '17px'
+                    );
+                } finally {
+                    base.style.setProperty('border-radius', original);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const selectors = [
+                    '#gallery-data-rows .data-row-heading',
+                    '[data-gallery-sample="weapon"] .data-row-heading',
+                    '[data-gallery-sample="objects"] .data-row-heading'
+                ];
+                const samples = selectors.map(selector => gallery.querySelector(selector));
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.data-row-heading');
+                if (!base || samples.some(node => !node)) return false;
+                const original = base.style.getPropertyValue('font-size');
+                try {
+                    base.style.setProperty('font-size', '19px');
+                    return samples.every(node => getComputedStyle(node).fontSize === '19px');
+                } finally {
+                    base.style.setProperty('font-size', original);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const controls = [...gallery.querySelectorAll(
+                    '[data-gallery-sample="unit-filter"] button.button'
+                )];
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.button');
+                if (!base || controls.length !== 4) return false;
+                const original = base.style.getPropertyValue('font-weight');
+                try {
+                    base.style.setProperty('font-weight', '700');
+                    // Inline actions deliberately inherit the surrounding label's weight.
+                    return controls.filter(node => !node.classList.contains('button--inline'))
+                        .every(node => getComputedStyle(node).fontWeight === '700');
+                } finally {
+                    base.style.setProperty('font-weight', original);
+                }
+            }"""
+        )
+        # Production tag renderers must share the surface frame even while their
+        # tooltips retain a compact radius, stronger border and raised shadow.
+        assert gallery.evaluate(
+            """gallery => {
+                const previews = [...gallery.querySelectorAll(
+                    '#gallery-tags .maintained-reference-tooltip'
+                )];
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.surface');
+                if (!base || previews.length === 0) return false;
+                const original = base.style.getPropertyValue('background');
+                try {
+                    base.style.setProperty('background', 'rgb(17, 34, 51)');
+                    return previews.every(node =>
+                        node.matches('.surface.surface--raised') &&
+                        getComputedStyle(node).backgroundColor === 'rgb(17, 34, 51)'
+                    );
+                } finally {
+                    base.style.setProperty('background', original);
+                }
+            }"""
+        )
         assert gallery.locator(".skill-card.reference-card").count() == 1
         fact_group = gallery.locator(".skill-card .detail-fact-group").first
         assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
@@ -949,6 +1088,36 @@ def test_component_gallery_respects_developer_mode(
         assert tags.evaluate_all(
             "nodes => nodes.every(node => getComputedStyle(node).fontFamily.includes('Oxanium'))"
         )
+        profile_tags = standard.locator("#gallery-profile-tags .rule-tag")
+        assert profile_tags.count() == 7
+        assert profile_tags.evaluate_all(
+            """nodes => {
+                const reference = getComputedStyle(
+                    document.querySelector('#gallery-tags .rule-tag')
+                );
+                const properties = [
+                    'fontFamily', 'fontSize', 'fontWeight', 'minHeight',
+                    'padding', 'borderRadius', 'backgroundColor', 'color'
+                ];
+                return nodes.every(node => {
+                    const style = getComputedStyle(node);
+                    return properties.every(key => style[key] === reference[key]) &&
+                        style.boxShadow.includes('1.5px');
+                });
+            }"""
+        )
+        assert profile_tags.evaluate_all(
+            "nodes => new Set(nodes.map(node => getComputedStyle(node).boxShadow)).size === 7"
+        )
+        for tag, prefix in (
+            (profile_tags.first, "Availability:"),
+            (profile_tags.last, "Division:"),
+        ):
+            tag.focus()
+            tooltip = page.locator("#" + tag.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            assert tooltip.inner_text().startswith(prefix)
+        page.locator("#gallery-filter").focus()
         surfaces = gallery.locator('[aria-labelledby="gallery-surface-heading"]')
         headers = surfaces.locator(".surface > .surface-titlebar--subtle:first-child")
         assert headers.count() == 3
@@ -959,6 +1128,7 @@ def test_component_gallery_respects_developer_mode(
                 return parseFloat(style.borderTopLeftRadius) ===
                     parseFloat(parent.borderTopLeftRadius) - parseFloat(parent.borderTopWidth)
                     && style.borderTopLeftRadius === style.borderTopRightRadius
+                    && style.borderBottomWidth === '1px'
                     && parent.overflow === 'visible';
             })"""
         )
@@ -1120,7 +1290,7 @@ def test_component_gallery_respects_developer_mode(
         assert definition.locator(".reference-source-group").inner_text().endswith(
             "Illustrative rulebook, p. 12"
         )
-        checkbox = gallery.locator('.checkbox-control input[type="checkbox"]')
+        checkbox = gallery.get_by_role("checkbox", name="Checkbox", exact=True)
         assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
         checkbox.check()
         assert checkbox.is_checked()
@@ -1329,13 +1499,13 @@ def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
                   const cell = (label) => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
                   )?.innerText ?? '';
-                  const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
-                    row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
+                  const profileRow = [...card.querySelectorAll('.data-row')].find(
+                    row => row.querySelector('.data-row-heading')?.textContent === 'Profile'
                   );
                   return [
                     card.querySelector('h4')?.textContent ?? '',
                     cell('Ammunition'), cell('B'), cell('PS'), cell('Saving'),
-                    profileRow?.querySelector('.weapon-data-value')?.textContent ?? ''
+                    profileRow?.querySelector('.data-row-value')?.textContent ?? ''
                   ];
                 })"""
             )
@@ -1504,13 +1674,13 @@ def test_all_published_single_profile_weapon_cards_at_mobile_width(
                   const cell = label => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
                   )?.innerText ?? '';
-                  const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
-                    row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
+                  const profileRow = [...card.querySelectorAll('.data-row')].find(
+                    row => row.querySelector('.data-row-heading')?.textContent === 'Profile'
                   );
                   return [
                     card.querySelector('h4')?.textContent ?? '',
                     cell('Ammunition'), cell('B'), cell('PS'), cell('Saving'),
-                    profileRow?.querySelector('.weapon-data-value')?.textContent ?? ''
+                    profileRow?.querySelector('.data-row-value')?.textContent ?? ''
                   ];
                 }"""
             )
@@ -1885,7 +2055,7 @@ def test_all_chart_auxiliary_objects_have_catalog_profile_in_normal_browser(
             )
             assert candidates.count() == 1, (name, mode)
             card = candidates.first
-            profile_rows = card.locator(".weapon-data-row").filter(
+            profile_rows = card.locator(".data-row").filter(
                 has=page.get_by_role("heading", name="Profile", exact=True)
             )
             assert profile_rows.count() == 1, (name, mode)

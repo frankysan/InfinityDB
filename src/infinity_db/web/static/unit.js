@@ -1,6 +1,6 @@
 import { getUnit, getUnitProfileHelp } from "./api.js";
 import { formatSkillDistanceExtra } from "./distance.js";
-import { maintainedTextFragment, tagPreview } from "./maintained-text.js";
+import { maintainedTextFragment, ruleTag, tagPreview } from "./maintained-text.js";
 import { rulesCitationList } from "./rules-reference.js";
 import { silhouetteValuePreview } from "./silhouette-diagrams.js";
 import { readShareState, shareStateHref, writeShareState } from "./share-state.js";
@@ -91,7 +91,7 @@ function attributeStatline(
     const attribute = document.createElement("div");
     if (label === "MOV") attribute.classList.add("movement-attribute");
     const attributeLabel = document.createElement("span");
-    attributeLabel.className = "attribute-label";
+    attributeLabel.className = "data-label attribute-label";
     const attributeValue = document.createElement("span");
     attributeValue.className = "attribute-value";
     const value = displayStatlineValue(read(stats));
@@ -120,7 +120,7 @@ function attributeStatline(
     const attribute = document.createElement("div");
     const attributeLabel = document.createElement("span");
     const attributeValue = document.createElement("span");
-    attributeLabel.className = "attribute-label";
+    attributeLabel.className = "data-label attribute-label";
     attributeValue.className = "attribute-value";
     attributeLabel.append(attributeReferenceLabel("AVA"));
     attributeValue.textContent = text(displayAvailability(stats.ava));
@@ -168,7 +168,12 @@ function table(headers, rows, className = "", captionText = "") {
 
 function heading(label) { const value = document.createElement("h2"); value.textContent = label; return value; }
 
-function subheading(label) { const value = document.createElement("h4"); value.textContent = label; return value; }
+function subheading(label) {
+  const value = document.createElement("h4");
+  value.className = "detail-fact-heading";
+  value.textContent = label;
+  return value;
+}
 
 function profileHelpTargetId(key) {
   return `profile-help-${key}`;
@@ -333,7 +338,7 @@ function generalProfileName(profile) {
 
 function profileTitle(profile, profileSymbols = null) {
   const title = document.createElement("h3");
-  title.className = "profile-title";
+  title.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled profile-title";
   const name = document.createElement("span");
   name.className = "profile-title-name";
   name.append(generalProfileName(profile));
@@ -689,9 +694,9 @@ function renderSourceNotes(unit, armies) {
   section.append(title);
 
   const surface = document.createElement("div");
-  surface.className = "surface surface--clipped content-frame connected-unit-surface source-notes-surface";
+  surface.className = "surface surface--clipped content-frame surface-body surface-body--compact connected-unit-surface source-notes-surface";
   const intro = document.createElement("p");
-  intro.className = "army-relationship-intro developer-only";
+  intro.className = "detail-copy army-relationship-intro developer-only";
   intro.textContent = "Each note applies only to its named source variant and Army context; "
     + "it is not a rule for every profile shown for this Unit.";
   surface.append(intro);
@@ -833,9 +838,9 @@ function renderArmyRelationships(unit, armies) {
   section.append(title);
 
   const surface = document.createElement("div");
-  surface.className = "surface surface--clipped content-frame connected-unit-surface army-relationship-surface";
+  surface.className = "surface surface--clipped content-frame surface-body surface-body--compact connected-unit-surface army-relationship-surface";
   const intro = document.createElement("p");
-  intro.className = "army-relationship-intro";
+  intro.className = "detail-copy army-relationship-intro";
   intro.textContent = "These links identify which Armies use each Reinforcement Section. "
     + "They describe source availability, not a complete Army List validation.";
   surface.append(intro);
@@ -878,7 +883,7 @@ function renderArmyRelationships(unit, armies) {
     diagnostic.className = "developer-only";
     diagnostic.append(subheading("Declared faction membership"));
     const explanation = document.createElement("p");
-    explanation.className = "army-relationship-note";
+    explanation.className = "detail-copy army-relationship-note";
     explanation.textContent = "This source relationship is broader than current Army-list "
       + "availability. Follow a faction link to find other Units with the same declaration.";
     diagnostic.append(explanation);
@@ -925,9 +930,9 @@ function renderSelectionRelationships(unit, armies) {
   section.append(title);
 
   const surface = document.createElement("div");
-  surface.className = "surface surface--clipped content-frame connected-unit-surface selection-relationship-surface";
+  surface.className = "surface surface--clipped content-frame surface-body surface-body--compact connected-unit-surface selection-relationship-surface";
   const intro = document.createElement("p");
-  intro.className = "selection-relationship-intro";
+  intro.className = "detail-copy selection-relationship-intro";
   intro.textContent = "These source-defined relationships explain linked choices only; "
     + "InfinityDB does not validate complete Army Lists.";
   surface.append(intro);
@@ -970,7 +975,7 @@ function renderSelectionRelationships(unit, armies) {
   if (dependencies.length) {
     surface.append(subheading("Profile-group dependencies"));
     const explanation = document.createElement("p");
-    explanation.className = "selection-relationship-note";
+    explanation.className = "detail-copy selection-relationship-note";
     explanation.textContent = "Dependency direction is normalized; source selector parameters are shown "
       + "verbatim where InfinityDB does not yet assign broader list-building semantics.";
     surface.append(explanation);
@@ -992,7 +997,7 @@ function renderSelectionRelationships(unit, armies) {
           const parameters = sourceDependencyParameters(relation, member, target);
           if (parameters.length) {
             const sourceParameters = document.createElement("span");
-            sourceParameters.className = "selection-source-parameters";
+            sourceParameters.className = "detail-source selection-source-parameters";
             sourceParameters.textContent = ` Source parameters: ${parameters.join(" · ")}.`;
             item.append(sourceParameters);
           }
@@ -1020,10 +1025,10 @@ function renderPeripheralRelationships(unit) {
   section.append(title);
 
   const surface = document.createElement("div");
-  surface.className = "surface surface--clipped content-frame connected-unit-surface";
+  surface.className = "surface surface--clipped content-frame surface-body surface-body--compact connected-unit-surface";
   if (types.length) {
     const type = document.createElement("p");
-    type.className = "connected-unit-type";
+    type.className = "detail-fact-heading connected-unit-type";
     type.textContent = `Peripheral type: ${types.map((item) => item.label).join(", ")}`;
     surface.append(type);
   }
@@ -1042,7 +1047,7 @@ function renderPeripheralRelationships(unit) {
       ].filter(Boolean);
       if (context.length) {
         const detail = document.createElement("span");
-        detail.className = "connected-unit-context";
+        detail.className = "detail-copy connected-unit-context";
         detail.textContent = ` — ${context.join(" · ")}`;
         item.append(detail);
       }
@@ -1175,11 +1180,11 @@ function profileNameWithDivisionBadge(profile) {
   )));
   for (const division of ["surface", "deepspace"]) {
     if (!divisions.has(division)) continue;
-    const badge = document.createElement("span");
-    badge.className = `badge division-badge division-badge-${division}`;
-    badge.textContent = division === "surface" ? "Surface" : "Deepspace";
-    title.append(tagPreview(badge, "Division", null,
-      `This profile carries the ${badge.textContent} characteristic in the Army source.`));
+    const label = division === "surface" ? "Surface" : "Deepspace";
+    title.append(ruleTag(label, "division", {
+      variant: division,
+      description: `This profile carries the ${label} characteristic in the Army source.`,
+    }));
   }
   return title;
 }
@@ -1257,11 +1262,10 @@ function availabilityBadges(items = []) {
   const badges = document.createElement("span");
   badges.className = "availability-badges";
   for (const item of items) {
-    const badge = document.createElement("span");
-    badge.className = `badge availability-badge availability-badge-${item.flag}`;
-    badge.textContent = item.label;
-    badges.append(tagPreview(badge, "Availability", null,
-      `This Army occurrence is classified as ${item.label} in the source.`));
+    badges.append(ruleTag(item.label, "availability", {
+      variant: item.flag,
+      description: `This Army occurrence is classified as ${item.label} in the source.`,
+    }));
   }
   return badges;
 }
@@ -1328,7 +1332,9 @@ function compositeOptionTable(options, anchorScope) {
 
 function appendHistorySummary(disclosure, title, contexts) {
   const summary = document.createElement("summary");
-  summary.textContent = title;
+  summary.className = "disclosure-toggle";
+  const content = document.createElement("span");
+  content.textContent = title;
   // Each context renders one post per revision date, even when several
   // categories or scopes changed on that date.
   const updates = contexts.reduce(
@@ -1338,12 +1344,13 @@ function appendHistorySummary(disclosure, title, contexts) {
     (sum, change) => sum + change.actions.length, 0,
   ), 0);
   const countLabel = document.createElement("span");
-  countLabel.className = "unit-history-count";
+  countLabel.className = "detail-source unit-history-count";
   countLabel.textContent = updates
     ? ` · ${updates} ${updates === 1 ? "update" : "updates"} · ${count} ${count === 1 ? "change" : "changes"}`
     : " · No confirmed updates";
   disclosure.classList.toggle("unit-history--empty", !updates);
-  summary.append(countLabel);
+  content.append(countLabel);
+  summary.append(content);
   disclosure.append(summary);
 }
 
@@ -1374,13 +1381,13 @@ function historyBody(changes, general) {
   const body = document.createElement("div");
   body.className = "unit-history-body";
   const note = document.createElement("p");
-  note.className = "unit-history-note";
+  note.className = "detail-source unit-history-note";
   note.textContent = general
     ? "Changes common to this General profile across all Armies and loadouts, including optional availability categories. See each Army's history for individual changes."
     : "Changes to this Army's profiles and loadouts. Skills, Equipment and Weapons listed here belong to the profile or loadout itself, not to attached models.";
   body.append(note);
   const coverage = document.createElement("p");
-  coverage.className = "unit-history-note";
+  coverage.className = "detail-source unit-history-note";
   coverage.textContent = "Dates show when changes first appeared in the available Infinity Army updates. This history is incomplete.";
   body.append(coverage);
   if (!changes.length) {
@@ -1403,8 +1410,9 @@ function historyBody(changes, general) {
     "Availability", "Loadout lifecycle", "Relationships", "Classification", "Other changes"];
   for (const date of [...dates.keys()].sort().reverse()) {
     const article = document.createElement("article");
-    article.className = "unit-history-date";
+    article.className = "surface surface-body surface-body--compact unit-history-date";
     const heading = document.createElement("h3");
+    heading.className = "surface-title";
     const time = document.createElement("time");
     time.dateTime = date;
     time.textContent = date;
@@ -1530,11 +1538,13 @@ function renderArmyProfile(army, generalByIdentity, expanded) {
 
 function filteredProfilesNotice() {
   const notice = document.createElement("section");
-  notice.className = "surface surface--subtle content-frame reading-width unit-filtered-notice";
+  notice.className = "surface surface--subtle surface-body surface-body--inset surface-body--flow content-frame reading-width unit-filtered-notice";
   notice.setAttribute("role", "status");
   const title = document.createElement("h2");
+  title.className = "surface-title";
   title.textContent = "Profiles filtered out";
   const message = document.createElement("p");
+  message.className = "detail-copy";
   message.textContent = "This Unit has profile details, but all of them are hidden by your current optional-unit settings. Enable the relevant optional-unit category in Settings to show them.";
   notice.append(title, message);
   return notice;

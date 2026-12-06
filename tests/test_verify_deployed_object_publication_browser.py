@@ -251,10 +251,10 @@ def test_chromium_reviewed_attributes_delivery_navigation_and_missing_values(
                         heading = card.get_by_role("heading", name=obj["name"], exact=True)
                         assert heading.count() == 1
                         for key, attribute in obj["attributes"].items():
-                            field = card.locator(".weapon-data-row").filter(
+                            field = card.locator(".data-row").filter(
                                 has=page.get_by_role("heading", name=key, exact=True)
                             )
-                            value = field.locator(".weapon-data-value").inner_text()
+                            value = field.locator(".data-row-value").inner_text()
                             if attribute["status"] == "unreported":
                                 assert value == "Not reported", (width, obj["id"], key)
                             elif attribute["status"] == "disputed":

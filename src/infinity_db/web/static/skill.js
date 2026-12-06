@@ -277,7 +277,7 @@ function contextualSkillRules(skill) {
   heading.className = "detail-heading";
   heading.textContent = "Season and scenario definitions";
   const label = document.createElement("label");
-  label.className = "skill-context-choice";
+  label.className = "field skill-context-choice";
   label.textContent = "Rule context";
   const select = document.createElement("select");
   label.append(select);

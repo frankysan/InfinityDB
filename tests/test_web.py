@@ -408,20 +408,24 @@ def test_changes_page_renders_canonical_release_history(app: Callable) -> None:
     assert b'href="/changes" aria-current="page"' in body
     # A named pending release may appear before the dated history.
     assert b'id="changes-1-0-1"' in body
-    assert b"<h2>Version 1.0.1</h2>" in body
+    assert b'<h2 class="detail-heading">Version 1.0.1</h2>' in body
     assert (
-        b'<time class="changes-release-date" datetime="2026-11-09">'
+        b'<time class="detail-source changes-release-date" datetime="2026-11-09">'
         b'November 9, 2026</time>' in body
     )
     assert b"Added the ability to save scenario maps" in body
     assert b'id="changes-1-0-0"' in body
-    assert b"<h2>Version 1.0.0</h2>" in body
+    assert b'<h2 class="detail-heading">Version 1.0.0</h2>' in body
     assert b"Expanded the N5.3 reference" in body
-    assert b'<time class="changes-release-date" datetime="2026-11-07">' in body
+    assert b'<time class="detail-source changes-release-date" datetime="2026-11-07">' in body
     assert b'id="changes-0-10-1"' in body
-    assert b"<h2>Version 0.10.1</h2>" in body
+    assert b'<h2 class="detail-heading">Version 0.10.1</h2>' in body
     assert b'id="changes-0-10-0"' in body
-    assert b'<section class="changes-player-summary">' in body
+    assert (
+        b'<section class="surface-body surface-body--inset '
+        b'surface-body--flow changes-player-summary">'
+        in body
+    )
     assert b"<h3>For players</h3>" not in body
     assert b"The new <strong>What&#x27;s changed</strong> page" in body
     assert b'<details class="changes-details">' in body
@@ -431,12 +435,12 @@ def test_changes_page_renders_canonical_release_history(app: Callable) -> None:
         b"Add a <strong>What&#x27;s changed</strong> page" in body
     )
     assert (
-        b'<time class="changes-release-date" datetime="2026-10-07">'
+        b'<time class="detail-source changes-release-date" datetime="2026-10-07">'
         b"October 7, 2026</time>" in body
     )
     assert b'id="changes-0-9-1"' in body
     assert (
-        b'<time class="changes-release-date" datetime="2026-09-30">'
+        b'<time class="detail-source changes-release-date" datetime="2026-09-30">'
         b"September 30, 2026</time>" in body
     )
 
@@ -747,7 +751,7 @@ def test_army_overview_page_uses_canonical_armies_and_unit_links(app: Callable) 
         {"display": "grid", "grid-template-columns": "64px minmax(0, 1fr)"},
     )
     assert_css_rule(styles, ".army-overview-symbol", {"width": "64px", "height": "64px"})
-    assert_css_rule(styles, ".army-overview-card-heading h3", {"min-height": "2.6em"})
+    assert_css_rule(styles, ".army-overview-card-heading .surface-title", {"min-height": "2.6em"})
     assert_css_rule(
         styles,
         ".status-badge--warning",
@@ -993,7 +997,10 @@ def test_fireteam_chart_page_and_api_use_application_projection(
     )
     assert b'class="section-stack fireteam-list"' in page
     assert b"reading-width fireteam-reference" in page
-    assert b"reading-width section-stack fireteam-chart-summary" in page
+    assert (
+        b"surface surface--subtle surface--raised surface-body surface-body--flow "
+        b"reading-width fireteam-chart-summary" in page
+    )
     assert (
         b"""  .fireteam-reference-table table {
     --table-heading-padding: 9px 8px;
@@ -2543,7 +2550,7 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
     assert b'id="extended-results" type="checkbox"' in body
     assert b'</details><label class="checkbox-control extended-results-control">' in body
     assert b"Include optional units in this view" not in body
-    assert b'id="optional-unit-context" class="optional-unit-view-value"' in body
+    assert b'id="optional-unit-context" class="detail-source optional-unit-view-value"' in body
     assert b"View matches optional-unit Settings in the Settings menu." in body
     for optional_filter in (b"mercs", b"specops", b"teamops", b"reinforcement"):
         assert b'id="unit-' + optional_filter + b'-filter"' not in body
@@ -2552,7 +2559,11 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
         assert b'data-range-filter="' + range_filter + b'"' in body
         assert b'id="' + range_filter + b'-min-filter" class="range-input range-input-min"' in body
         assert b'id="' + range_filter + b'-max-filter" class="range-input range-input-max"' in body
-        assert b'id="' + range_filter + b'-range-reset" class="numeric-range-reset"' in body
+        assert (
+            b'id="' + range_filter
+            + b'-range-reset" class="button button-quiet button--inline numeric-range-reset"'
+            in body
+        )
         assert b'aria-label="Reset ' in body
 
     status, _, script = request(app, "/static/units.js")
@@ -2634,6 +2645,12 @@ def test_homepage_and_referenced_static_assets_are_served(app: Callable) -> None
             "isolation": "isolate",
             "height": "var(--control-height)",
             "overflow": "visible",
+        },
+    )
+    assert_css_rule(
+        styles,
+        "select, input, .field-control",
+        {
             "border": "1px solid var(--color-control-border)",
             "border-radius": "var(--radius-sm)",
             "background": "var(--color-surface-default)",
@@ -3266,7 +3283,9 @@ def test_landing_reference_links_match_primary_navigation_order(app: Callable) -
 
     assert status == 200
     navigation_links = re.findall(rb'<a class="nav-item" href="([^"]+)"', body)
-    landing_links = re.findall(rb'<a class="landing-link" href="([^"]+)"', body)
+    landing_links = re.findall(
+        rb'<a class="surface surface--raised landing-link" href="([^"]+)"', body
+    )
     assert navigation_links[:-1] == landing_links
     assert navigation_links[-1] == b"/about"
 
@@ -3275,7 +3294,7 @@ def test_landing_page_links_to_fireteams(app: Callable) -> None:
     status, _, body = request(app, "/")
 
     assert status == 200
-    assert b'<a class="landing-link" href="/fireteams">' in body
+    assert b'<a class="surface surface--raised landing-link" href="/fireteams">' in body
     assert b"<strong>Fireteams</strong>" in body
 
 
@@ -3371,7 +3390,7 @@ def test_listing_tables_use_semantic_column_layout(app: Callable) -> None:
     assert status == 200
     assert_css_rule(
         styles,
-        ".table-viewport",
+        ".table-viewport, .scroll-viewport",
         {
             "width": "100%",
             "min-width": "0",
@@ -3379,7 +3398,11 @@ def test_listing_tables_use_semantic_column_layout(app: Callable) -> None:
             "overflow-x": "auto",
         },
     )
-    assert_css_rule(styles, ".data-table--listing", {"width": "100%"})
+    assert_css_rule(
+        styles,
+        ".data-table--listing, .data-table--reference, .data-table--profile, .data-table--fixed",
+        {"width": "100%"},
+    )
     assert_css_rule(
         styles,
         ".data-table--listing .table-column--primary",
@@ -3483,7 +3506,7 @@ def test_secondary_tables_use_shared_semantic_layout(app: Callable) -> None:
     assert status == 200
     assert_css_rule(
         styles,
-        ".data-table--reference, .data-table--profile, .data-table--fixed",
+        ".data-table--listing, .data-table--reference, .data-table--profile, .data-table--fixed",
         {"width": "100%"},
     )
     assert_css_rule(
@@ -3648,7 +3671,8 @@ def test_developer_mode_controls_database_id_visibility_in_settings_menu(
         styles,
         (
             'html:not([data-developer-mode="true"]) .developer-only, '
-            'html:not([data-developer-mode="true"]) .id-column'
+            'html:not([data-developer-mode="true"]) .id-column, '
+            'html[data-developer-mode="true"] .developer-mode-notice'
         ),
         {"display": "none"},
     )
@@ -4757,11 +4781,8 @@ def test_unit_details_frontend_explains_when_optional_settings_hide_every_profil
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
-    assert_css_rule(
-        styles,
-        ".unit-filtered-notice",
-        {"padding": "18px 20px"},
-    )
+    assert b"surface-body surface-body--inset surface-body--flow" in body
+    assert b'title.className = "surface-title"' in body
 
 
 def test_unit_details_frontend_pluralizes_general_profile_heading(app: Callable) -> None:
@@ -4799,19 +4820,20 @@ def test_unit_details_frontend_marks_surface_and_deepspace_profiles(app: Callabl
     assert status == 200
     assert b"function profileNameWithDivisionBadge(profile)" in body
     assert b'for (const division of ["surface", "deepspace"])' in body
-    assert b"badge division-badge division-badge-${division}" in body
+    assert b'ruleTag(label, "division", {' in body
+    assert b'ruleTag(item.label, "availability", {' in body
 
     status, _, styles = request(app, "/static/styles.css")
     assert status == 200
     assert_css_rule(
         styles,
-        ".division-badge-surface",
-        {"background": "var(--color-division-surface)"},
+        ".rule-tag--division-surface",
+        {"--rule-tag-outline": "var(--color-division-surface)"},
     )
     assert_css_rule(
         styles,
-        ".division-badge-deepspace",
-        {"background": "var(--color-division-deepspace)"},
+        ".rule-tag--division-deepspace",
+        {"--rule-tag-outline": "var(--color-division-deepspace)"},
     )
 
 
@@ -5048,17 +5070,17 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
     assert (
         b"title.textContent = catalogName[0].toUpperCase() + catalogName.slice(1);" in weapon_detail
     )
-    assert b'title.className = "trait-catalog-heading";' in weapon_detail
+    assert b'detail-heading detail-heading--rule trait-catalog-heading' in weapon_detail
     assert b"ruleReferenceHref(trait.public_reference)" in weapon_detail
     assert b"href = `/traits/${encodeURIComponent(trait.slug)}`;" in weapon_detail
-    assert b".weapon-data-heading" in styles
-    assert b'profileRow.className = "weapon-data-row"' in weapon_detail
-    assert b'profileStats.className = "weapon-data-value"' in weapon_detail
-    assert_css_rule(styles, ".weapon-data-row", {"display": "grid"})
+    assert b".data-row-heading" in styles
+    assert b'profileRow.className = "data-row"' in weapon_detail
+    assert b'profileStats.className = "data-row-value"' in weapon_detail
+    assert_css_rule(styles, ".data-row", {"display": "grid"})
     assert_css_rule(
         styles,
-        ".weapon-data-value",
-        {"border-left": "1px solid var(--color-border-subtle)"},
+        ".data-row-value",
+        {"border-inline-start": "1px solid var(--color-border-subtle)"},
     )
     assert b"--color-surface-data-header: #fafbf8" in styles
     assert_css_rule(
@@ -5088,10 +5110,13 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
 
     status, _, fireteams = request(app, "/fireteams")
     assert status == 200
-    assert b"surface surface--subtle surface--raised reading-width fireteam-reference" in fireteams
     assert (
-        b"surface surface--subtle surface--raised reading-width "
-        b"section-stack fireteam-chart-summary" in fireteams
+        b"surface surface--subtle surface--raised surface-body surface-body--flow "
+        b"reading-width fireteam-reference" in fireteams
+    )
+    assert (
+        b"surface surface--subtle surface--raised surface-body surface-body--flow "
+        b"reading-width fireteam-chart-summary" in fireteams
     )
 
     status, _, fireteam_js = request(app, "/static/fireteams.js")
@@ -5104,15 +5129,18 @@ def test_surfaces_and_table_densities_use_shared_variants(app: Callable) -> None
 
     status, _, rules_js = request(app, "/static/rules-reference.js")
     assert status == 200
-    assert b'article.className = "surface surface--subtle detail-section";' in rules_js
+    assert (
+        b'article.className = prose ? "detail-group rule-prose" : '
+        b'"surface surface--subtle detail-section";' in rules_js
+    )
 
     status, _, body = request(app, "/about")
     assert status == 200
-    assert b"surface surface--highlighted about-callout" in body
-    assert b"surface about-principles" in body
-    assert b"<h3>Connectivity</h3>" in body
-    assert b"<h3>Connected data</h3>" not in body
-    assert b"surface surface--subtle about-disclosure" in body
+    assert b"surface surface--highlighted surface-body surface-body--flow about-callout" in body
+    assert b"surface surface-body surface-body--flow about-principles" in body
+    assert b'<h3 class="surface-title">Connectivity</h3>' in body
+    assert b"Connected data</h3>" not in body
+    assert b"surface surface--subtle surface-body surface-body--flow about-disclosure" in body
 
     assert_css_rule(
         styles,
@@ -5298,7 +5326,7 @@ def test_unit_details_frontend_presents_source_attributed_notes(app: Callable) -
     assert b'heading("Unit notes")' in unit_js
     assert b'heading("Source notes")' not in unit_js
     assert b"it is not a rule for every profile shown for this Unit" in unit_js
-    assert b'intro.className = "army-relationship-intro developer-only";' in unit_js
+    assert b'intro.className = "detail-copy army-relationship-intro developer-only";' in unit_js
     assert b"const appliesToAllShownArmies = shownArmyIds.size > 0" in unit_js
     assert b"if (sourceNote.armies.length && !appliesToAllShownArmies)" in unit_js
     assert b"item.append(armyExplorerLink(army));" in unit_js
@@ -5331,11 +5359,12 @@ def test_unit_details_frontend_presents_selection_relationships(app: Callable) -
     assert_css_rule(
         styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
     )
+    assert b'sourceParameters.className = "detail-source selection-source-parameters";' in unit_js
     assert_css_rule(
         styles,
-        ".selection-source-parameters",
+        ".detail-source",
         {
-            "color": "var(--color-text-secondary)",
+            "color": "var(--color-text-tertiary)",
             "font-size": "var(--font-size-sm)",
         },
     )
@@ -5359,7 +5388,11 @@ def test_unit_details_frontend_presents_peripheral_relationships(app: Callable) 
     assert_css_rule(
         styles, ".reading-width", {"width": "min(var(--reference-reading-width), 100%)"}
     )
-    assert_css_rule(styles, ".connected-unit-surface", {"padding": "14px 16px"})
+    assert (
+        b'surface surface--clipped content-frame surface-body surface-body--compact '
+        b'connected-unit-surface' in unit_js
+    )
+    assert_css_rule(styles, ".surface-body--compact", {"padding": "12px 16px 16px"})
 
 
 @pytest.mark.full_assets
@@ -8347,7 +8380,9 @@ def test_skill_category_presentation_uses_shared_semantic_colors(app: Callable) 
     assert b".skill-category-badge--aro" in body
     assert b"var(--color-skill-category-aro)" in body
     assert b".rules-reference" in body
-    assert b".hacking-program-profile-table" in body
+    assert_css_rule(
+        body, ".table-viewport, .scroll-viewport", {"width": "100%", "overflow-x": "auto"}
+    )
     assert b".detail-card" not in body
     assert b".hacking-program-profile-card" not in body
     assert b".hacking-program-context-row" not in body

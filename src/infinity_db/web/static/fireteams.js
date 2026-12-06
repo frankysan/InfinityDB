@@ -171,7 +171,7 @@ function appendFtoDetails(cell, member) {
   }
   if (loadouts.length) {
     const list = document.createElement("ul");
-    list.className = "fireteam-loadout-list";
+    list.className = "detail-list fireteam-loadout-list";
     for (const loadout of loadouts) {
       const item = document.createElement("li");
       item.textContent = loadout.name;
@@ -385,7 +385,7 @@ function appendReferenceSources(container, records) {
   const heading = document.createElement("h4");
   heading.textContent = "Sources";
   const list = document.createElement("ul");
-  list.className = "fireteam-reference-sources";
+  list.className = "detail-list fireteam-reference-sources";
   for (const source of sources) {
     const item = document.createElement("li");
     const labelParts = [source.source_title || source.source_id || "Source"];
@@ -428,7 +428,7 @@ function renderReference(reference) {
   fragment.append(typeBadges);
 
   const rules = document.createElement("ul");
-  rules.className = "fireteam-reference-rules";
+  rules.className = "detail-list fireteam-reference-rules";
   for (const [index, rule] of (generalFacts.rules || []).entries()) {
     const item = document.createElement("li");
     appendMaintainedText(item, general.fact_tokens?.rules?.[index], rule);
@@ -489,7 +489,7 @@ function renderReference(reference) {
   }
   table.append(caption, head, body);
   const cumulative = document.createElement("p");
-  cumulative.className = "fireteam-reference-note";
+  cumulative.className = "detail-source fireteam-reference-note";
   if (levelFacts.cumulative) cumulative.textContent = "Fireteam Level bonuses are cumulative.";
   fragment.append(
     levelHeading,
@@ -514,17 +514,18 @@ function renderReference(reference) {
     const terminologyHeading = document.createElement("h4");
     terminologyHeading.textContent = "Terminology";
     const terminologyList = document.createElement("div");
-    terminologyList.className = "fireteam-terminology";
+    terminologyList.className = "section-stack fireteam-terminology";
     for (const term of terminology) {
       const item = document.createElement("div");
-      item.className = "fireteam-terminology-item";
+      item.className = "surface-body surface-body--compact fireteam-terminology-item";
       const title = document.createElement("div");
-      title.className = "fireteam-terminology-title";
+      title.className = "surface-titlebar surface-titlebar--baseline fireteam-terminology-title";
       const name = document.createElement("strong");
       name.textContent = term.term;
       title.append(name, badge(provenanceLabel(term.provenance), "Terminology provenance",
         "Identifies the source status of this term; the explanation below supplies its context."));
       const meaning = document.createElement("p");
+      meaning.className = "detail-copy";
       appendMaintainedText(
         meaning,
         general.fact_tokens?.terminology?.[terminologyList.children.length],

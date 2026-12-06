@@ -371,7 +371,7 @@ function appendAmmunitionFacts(container, rule) {
   heading.className = "detail-fact-heading";
   heading.textContent = "Reviewed mechanics";
   const list = document.createElement("dl");
-  list.className = "ammunition-mechanics-list";
+  list.className = "fact-list fact-list--paired ammunition-mechanics-list";
   for (const [label, value, referenceId] of rows) {
     const term = document.createElement("dt");
     const reference = referenceId ? references.get(referenceId) : null;

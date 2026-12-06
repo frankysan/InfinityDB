@@ -100,7 +100,7 @@ for (const record of ammunition) {
   const article = rulesReferenceArticle({ ...record, display_relations: states });
   const facts = descendants(article, (node) => node.className.split(" ").includes("ammunition-mechanics"));
   assert.equal(facts.length, 1, `${record.id} missing reviewed mechanics`);
-  const list = descendants(facts[0], (node) => node.className === "ammunition-mechanics-list");
+  const list = descendants(facts[0], (node) => node.className === "fact-list fact-list--paired ammunition-mechanics-list");
   assert.equal(list.length, 1);
   assert.ok(list[0].children.length >= 4);
   rendered.set(record.id, facts[0]);

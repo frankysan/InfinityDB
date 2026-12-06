@@ -387,7 +387,7 @@ def test_every_current_state_reaches_published_api_and_player_template() -> None
     script = (root / "src/infinity_db/web/static/catalog-detail.js").read_text(
         encoding="utf-8"
     )
-    assert "rulesReferenceSection(rules)" in script
+    assert 'rulesReferenceSection(rules, "Rules reference", {' in script
     assert "content.hidden = false;" in script
     assert 'let visibility = catalog === "states" ? { ids: null } : null;' in script
     assert 'if (catalog === "states") renderVisibleItem();' in script

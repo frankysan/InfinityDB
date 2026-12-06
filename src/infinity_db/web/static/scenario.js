@@ -134,7 +134,7 @@ function refreshScenarioDistances() {
 
 function setupCard(item) {
   const card = document.createElement("section");
-  card.className = "surface surface--subtle surface--clipped scenario-setup-card";
+  card.className = "surface surface--clipped scenario-setup-card";
   if (item.setup?.fixed_setup) card.classList.add("scenario-setup-card--fixed");
   const heading = document.createElement("h3");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
@@ -259,7 +259,7 @@ function setupCard(item) {
 
 function mapCard(item) {
   const figure = document.createElement("figure");
-  figure.className = "surface surface--subtle surface--clipped scenario-map-card";
+  figure.className = "surface surface--clipped scenario-map-card";
   const heading = document.createElement("figcaption");
   heading.className = "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled";
   heading.textContent = "Deployment and scenario map";
@@ -321,7 +321,7 @@ function markerCard(item) {
   const markers = item.placement?.marker_dimensions || [];
   if (!markers.length) return null;
   const card = document.createElement("section");
-  card.className = "surface surface--subtle surface--clipped scenario-marker-dimensions";
+  card.className = "surface surface--clipped scenario-marker-dimensions";
   const dimensions = document.createElement("div");
   dimensions.className = "surface-body surface-body--compact";
   const title = document.createElement("h3");
@@ -1034,11 +1034,11 @@ function decisionTree(title, nodes) {
   const body = document.createElement("div");
   body.className = "surface-body";
   const hint = document.createElement("p");
-  hint.className = "scenario-decision-scroll-hint";
+  hint.className = "detail-source scenario-decision-scroll-hint";
   hint.textContent = "Scroll horizontally to see the full graph.";
   hint.hidden = true;
   const viewport = document.createElement("div");
-  viewport.className = "scenario-decision-viewport";
+  viewport.className = "scroll-viewport scenario-decision-viewport";
   viewport.setAttribute("role", "region");
   viewport.setAttribute("aria-label", title);
   const graph = document.createElement("div");
@@ -1079,7 +1079,7 @@ function decisionTree(title, nodes) {
   }
   for (const node of nodes) {
     const box = document.createElement("div");
-    box.className = `scenario-decision-node scenario-decision-node--${node.kind}`;
+    box.className = `surface surface-body surface-body--flow scenario-decision-node scenario-decision-node--${node.kind}`;
     box.dataset.nodeId = node.id;
     const copy = document.createElement("p");
     copy.className = "detail-copy";
@@ -1087,7 +1087,7 @@ function decisionTree(title, nodes) {
     box.append(copy);
     if (node.spanishReading) {
       const note = document.createElement("p");
-      note.className = "scenario-decision-variant";
+      note.className = "detail-source scenario-decision-variant";
       const label = document.createElement("strong");
       label.textContent = "Spanish source: ";
       note.append(label);
@@ -1107,7 +1107,7 @@ function decisionTree(title, nodes) {
       path.setAttribute("marker-end", `url(#${markerId})`);
       svg.append(path);
       const label = document.createElement("span");
-      label.className = "scenario-decision-edge-label";
+      label.className = "surface surface-body detail-source scenario-decision-edge-label";
       label.textContent = edge.label;
       label.setAttribute("role", "group");
       label.setAttribute("aria-label",
@@ -1255,7 +1255,7 @@ function localProfilesSection(item) {
       body.append(block);
     }
     const trees = document.createElement("div");
-    trees.className = "scenario-decision-trees";
+    trees.className = "section-stack scenario-decision-trees";
     trees.append(
       decisionTree("Active Turn decision tree", profile.activeTree),
       decisionTree("ARO decision tree", profile.reactiveTree),

@@ -4359,7 +4359,11 @@ def test_reference_source_lines_remain_distinct_across_themes(
         assert sources.count() == 1
         assert sources.locator(".rules-provenance-label").inner_text().strip() == "Sources:"
         assert "p. 152" in sources.inner_text()
-        assert card.locator(".rules-provenance-caption").count() == 0
+        caption = card.locator(".rules-provenance-caption")
+        assert caption.count() == 1
+        assert caption.locator("..").get_attribute("data-provenance") == "reviewed-explanation"
+        assert "InfinityDB-reviewed explanation" in caption.inner_text()
+        assert sources.locator(".rules-provenance-caption").count() == 0
 
         page.goto(
             f"{ORIGIN}/scenarios/supplies?army_points=300",
@@ -4451,6 +4455,25 @@ def test_core_scenario_marker_sizes_are_visible_and_physically_fixed(
             assert marker.count() == 1
             assert page.locator(".scenario-map-card .scenario-marker-dimensions").count() == 0
             assert marker.locator("..").locator(".scenario-setup-card").count() == 1
+            panels = page.locator(
+                ".scenario-setup-card, .scenario-marker-dimensions, .scenario-map-card"
+            )
+            assert panels.count() == 3
+            assert panels.evaluate_all(
+                """nodes => nodes.every(node =>
+                    node.classList.contains('surface') &&
+                    !node.classList.contains('surface--subtle') &&
+                    node.firstElementChild.matches(
+                        '.surface-titlebar--subtle.surface-titlebar--ruled'
+                    ) &&
+                    getComputedStyle(node).backgroundColor ===
+                        getComputedStyle(nodes[0]).backgroundColor &&
+                    getComputedStyle(node).boxShadow === getComputedStyle(nodes[0]).boxShadow
+                )"""
+            )
+            assert page.locator("img.scenario-map").evaluate(
+                "node => getComputedStyle(node).backgroundColor === 'rgba(0, 0, 0, 0)'"
+            )
             for unit in ("in", "cm"):
                 page.evaluate(
                     """async (unit) => {

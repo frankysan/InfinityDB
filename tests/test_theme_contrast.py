@@ -47,8 +47,6 @@ DEFAULT_SURFACE_TEXT = (
     "color-text-action-subtle-hover",
     "color-text-rule-heading",
     "color-text-index",
-    "color-text-sort-label",
-    "color-text-sort-direction",
     "color-text-footer",
     "color-text-footer-strong",
     "color-profile-attachment",
