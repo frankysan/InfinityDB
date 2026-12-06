@@ -93,10 +93,12 @@ the source and policy identities. A successful command alone is not acceptance.
    validated batch. Do not equate research acceptance with publication.
 
 Complete database-set builds project current accepted comparisons into the
-Rules database after final catalog and search projection. The initial public
-scope is Skills, Weapons and Equipment: both endpoints must be current,
-directly identified catalog items or uniquely resolved through explicit
-applicability decisions. Stale, unsupported and ambiguous pairs are omitted.
+Rules database after final catalog and search projection. Public scope includes
+Skills, Weapons, Equipment and version-specific Scenarios. Both endpoints must
+be current, directly identified catalog items, uniquely resolved through
+explicit applicability decisions, or exact Scenario collection/revision/slug
+identities. Scenario links retain their publication scope even for identical
+mission names. Stale, unsupported and ambiguous pairs are omitted.
 The audit command reports eligible pairs and pages and whether the embedded
 publication matches the current review. Rebuild after review changes; serving
 never reads the curated comparison policy.

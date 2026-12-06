@@ -66,6 +66,24 @@ def scenario_app() -> Application:
     return create_app_from_database_set(root / "data/generated")
 
 
+def test_scenario_comparisons_use_resolved_publication_identity(
+    scenario_app: Application, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    core = "/scenarios/annihilation?collection=n5-core&revision=5.3"
+    its = "/scenarios/annihilation?collection=its-18&revision=2026.09.11"
+    row = {"id": "test", "name": "Annihilation — ITS 18", "href": its,
+           "scope": "Annihilation", "description": "Reviewed difference.", "evidence": []}
+    monkeypatch.setattr(scenario_app.api, "catalog_comparisons", {core: [row]})
+    for query, expected in (
+        ("army_points=300", [row]),
+        ("army_points=300&collection=n5-core&revision=5.3", [row]),
+        ("army_points=300&collection=its-18&revision=2026.09.11", []),
+    ):
+        status, _, body = request(scenario_app, "/api/scenarios/annihilation", query=query)
+        assert status == 200
+        assert json.loads(body)["comparisons"] == expected
+
+
 def test_unit_explorer_specialist_menu_contexts_have_same_candidates(
     scenario_app: Application,
 ) -> None:

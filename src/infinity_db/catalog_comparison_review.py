@@ -415,7 +415,7 @@ def inventory(directory: Path, publication: dict[str, Any]) -> list[dict[str, An
                     item, details, cited_pins, publication["sha256"], faq_pin,
                 ), layer="scenario",
                 scope={"collection": collection, "revision": revision},
-                slug=item["slug"],
+                publicationTitle=scope["collection_title"], slug=item["slug"],
             ))
     return list(unique_entries(rows).values())
 

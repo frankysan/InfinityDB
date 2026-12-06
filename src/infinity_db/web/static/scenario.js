@@ -1,7 +1,7 @@
 import { getScenario, getScenarios, getSeasonPolicies } from "./api.js";
 import { distanceUnit } from "./preferences.js";
 import { appendMaintainedText, tagPreview } from "./maintained-text.js";
-import { ruleContextRestrictionParagraphs, rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
+import { comparisonSection, ruleContextRestrictionParagraphs, rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { readShareState, writeShareState } from "./share-state.js";
 import { collectionLoadMessage, createPanelSwitcher } from "./view-components.js";
@@ -1307,6 +1307,7 @@ function render(item, faqItems, controller) {
     localProfilesSection(item),
     seasonRulesSection(item, controller),
     faqRulingsSection(faqItems),
+    comparisonSection(item.comparisons, "h2", item.name),
     issuesSection(item),
     sourcesSection(item),
     provenanceSection(item),

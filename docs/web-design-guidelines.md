@@ -903,6 +903,10 @@ Group contextual policies and their source evidence with the corresponding
 play context instead of repeating the context in a second set of panels.
 Preserve exact publication-specific definitions, local rule anchors and lazy
 policy loading; expanding reference material does not opt a player into it.
+Use the shared Compare section after mission rules and FAQ, before sources
+and provenance. Omit empty comparisons and qualify each linked Scenario name
+with its publication and revision. Never treat editorial comparisons as
+mechanical rule relations.
 Retain the distinct battlefield and decision graph
 geometry. Use `section-stack` for
 a shrinkable single-column layout of peer panels, with a default detail

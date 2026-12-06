@@ -173,6 +173,10 @@ Use these links to jump directly to a workstream:
     Initial publication accepts exact, current, uniquely mapped pairs; ambiguous
     or unsupported mappings remain unpublished. The pilot publishes 153 pairs
     on 181 pages, with the responsive Related rules / Compare grid on Skills.
+  - [x] Extend publication projection and shared Compare rendering to exact
+    Scenario collection/revision/slug identities. The current review permits
+    13 pairs across 10 Scenario versions; 54 of 64 Scenario reviews are stale
+    and need evidence reconciliation before publication.
   - [ ] Investigate rebuild-induced comparison review freshness changes. The
     publication rebuild reopened 177 item and 114 pair reviews; all 329
     applicability decisions remain current. Verify the changed endpoint

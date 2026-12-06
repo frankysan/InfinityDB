@@ -73,3 +73,37 @@ def test_direct_catalog_pair_requires_current_supported_endpoints():
     assert len(project_comparisons(report)) == 2
     report["items"][3]["domain"] = "states"
     assert project_comparisons(report) == {}
+
+
+def test_scenario_pairs_keep_exact_collection_and_revision():
+    report = _report()
+    left = "scenario:n5-core@5.3:annihilation"
+    right = "scenario:its-18@2026.09.11:annihilation"
+    report["items"] = [
+        {"id": left, "domain": "scenarios", "layer": "scenario",
+         "name": "Annihilation", "slug": "annihilation",
+         "scope": {"collection": "n5-core", "revision": "5.3"},
+         "publicationTitle": "N5 Core Rules", "status": "reviewed-with-comparisons"},
+        {"id": right, "domain": "scenarios", "layer": "scenario",
+         "name": "Annihilation", "slug": "annihilation",
+         "scope": {"collection": "its-18", "revision": "2026.09.11"},
+         "publicationTitle": "ITS Season 18: Overheat", "status": "reviewed-with-comparisons"},
+    ]
+    report["candidates"][0]["endpoints"] = [left, right]
+    report["applicability"] = []
+    result = project_comparisons(report)
+    core = "/scenarios/annihilation?collection=n5-core&revision=5.3"
+    its = "/scenarios/annihilation?collection=its-18&revision=2026.09.11"
+    assert result[core][0]["href"] == its
+    assert result[its][0]["href"] == core
+    assert result[core][0]["name"] == "Annihilation — ITS Season 18: Overheat (v2026.09.11)"
+    assert result[core][0]["scope"] == "Annihilation"
+    assert result[core][0]["description"] == result[its][0]["description"]
+    report["items"][1]["scope"]["revision"] = "wrong"
+    assert project_comparisons(report) == {}
+    report["items"][1]["scope"]["revision"] = "2026.09.11"
+    report["items"][1]["status"] = "stale"
+    assert project_comparisons(report) == {}
+    report["items"][1]["status"] = "reviewed-with-comparisons"
+    report["candidates"][0]["status"] = "stale"
+    assert project_comparisons(report) == {}

@@ -8,6 +8,7 @@ from collections import defaultdict
 from contextlib import closing
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote, urlencode
 
 from .build_provenance import canonical_bytes
 from .rules_database import RULES_METADATA_TABLE
@@ -15,6 +16,33 @@ from .sqlite_determinism import normalize_sqlite_header, vacuum_deterministic_sq
 
 PUBLIC_DOMAINS = frozenset({"skills", "weapons", "equipment"})
 METADATA_KEY = "catalogComparisons"
+
+
+def scenario_comparison_href(slug: str, collection: str, revision: str) -> str:
+    """Identify a specific mission publication, never an unqualified scenario name."""
+    query = urlencode({"collection": collection, "revision": revision})
+    return f"/scenarios/{quote(slug, safe='')}?{query}"
+
+
+def _scenario_endpoint(item: dict[str, Any]) -> dict[str, Any] | None:
+    if item.get("domain") != "scenarios" or item.get("layer") != "scenario":
+        return None
+    scope = item.get("scope")
+    slug = item.get("slug")
+    if not isinstance(scope, dict) or not isinstance(slug, str) or not slug:
+        return None
+    collection, revision = scope.get("collection"), scope.get("revision")
+    if not all(isinstance(value, str) and value for value in (collection, revision)):
+        return None
+    if item["id"] != f"scenario:{collection}@{revision}:{slug}":
+        return None
+    return {
+        **item,
+        "href": scenario_comparison_href(slug, str(collection), str(revision)),
+        "comparisonName": (
+            f"{item['name']} — {item.get('publicationTitle') or collection} (v{revision})"
+        ),
+    }
 
 
 def project_comparisons(report: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
@@ -27,6 +55,13 @@ def project_comparisons(report: dict[str, Any]) -> dict[str, list[dict[str, Any]
         and item["status"] == "reviewed-with-comparisons"
         and item.get("href", "").startswith(f"/{item['domain']}/")
     }
+    scenarios = {}
+    for key, item in items.items():
+        if item.get("status") != "reviewed-with-comparisons":
+            continue
+        endpoint = _scenario_endpoint(item)
+        if endpoint is not None:
+            scenarios[key] = endpoint
     mappings: dict[tuple[str, str], list[str]] = defaultdict(list)
     for decision in report["applicability"]:
         if (
@@ -43,16 +78,21 @@ def project_comparisons(report: dict[str, Any]) -> dict[str, list[dict[str, Any]
         if pair["status"] != "accepted":
             continue
         endpoints = pair["endpoints"]
-        if all(endpoint in catalog for endpoint in endpoints):
+        if all(endpoint in scenarios for endpoint in endpoints):
             resolved = endpoints
+            public_items = scenarios
+        elif all(endpoint in catalog for endpoint in endpoints):
+            resolved = endpoints
+            public_items = catalog
         elif all(endpoint.startswith("semantic:") for endpoint in endpoints):
             choices = [mappings.get((pair["id"], endpoint), []) for endpoint in endpoints]
             if any(len(matches) != 1 for matches in choices):
                 continue
             resolved = [matches[0] for matches in choices]
+            public_items = catalog
         else:
             continue
-        left, right = (catalog[key] for key in resolved)
+        left, right = (public_items[key] for key in resolved)
         if left["href"] == right["href"]:
             continue
         review = pair["review"]
@@ -62,7 +102,7 @@ def project_comparisons(report: dict[str, Any]) -> dict[str, list[dict[str, Any]
         ):
             result[own["href"]].append({
                 "id": pair["id"],
-                "name": items[other_id]["name"],
+                "name": other.get("comparisonName", items[other_id]["name"]),
                 "href": other["href"],
                 "scope": items[own_id]["name"],
                 "description": review["description"],

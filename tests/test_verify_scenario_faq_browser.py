@@ -4671,6 +4671,38 @@ def test_domination_350_swc_conflict_is_visible_at_its_value_and_scoped(
         page.close()
 
 
+@pytest.mark.parametrize("width", [1440, 390])
+def test_scenario_compare_uses_shared_section_and_exact_link(
+    scenario_app: Any, chrome: Any, width: int, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    core = "/scenarios/annihilation?collection=n5-core&revision=5.3"
+    its = "/scenarios/annihilation?collection=its-18&revision=2026.09.11"
+    row = {"id": "test", "name": "Annihilation — ITS 18", "href": its,
+           "scope": "Annihilation", "description": "Reviewed difference.", "evidence": []}
+    monkeypatch.setattr(scenario_app.api, "catalog_comparisons", {core: [row]})
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, scenario_app, ORIGIN)
+    try:
+        page.goto(f"{ORIGIN}/scenarios/annihilation?army_points=300",
+                  wait_until="domcontentloaded")
+        compare = page.locator(".catalog-comparisons")
+        compare.wait_for(state="visible")
+        assert compare.get_by_role("heading", name="Compare").is_visible()
+        assert compare.locator(".detail-copy").inner_text() == "Reviewed difference."
+        assert compare.locator(".detail-source").count() == 0
+        link = compare.get_by_role("link", name="Annihilation — ITS 18")
+        assert link.get_attribute("href") == its
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        link.click()
+        page.locator("#scenario-content").wait_for(state="visible")
+        assert "ITS Season 18: Overheat · v2026.09.11" in (
+            page.locator("#scenario-description").inner_text()
+        )
+        assert compare.count() == 0
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize(("width", "theme"), [(1440, "light"), (390, "dark")])
 def test_scenario_season_rules_disclosure(
     scenario_app: Callable[..., Any], chrome: Any, width: int, theme: str,

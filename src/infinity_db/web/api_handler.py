@@ -17,6 +17,7 @@ from infinity_db.army_overview import (
     army_overview_out_of_catalog,
 )
 from infinity_db.army_slugs import attach_public_army_slug, enrich_army_references
+from infinity_db.catalog_comparison_publication import scenario_comparison_href
 from infinity_db.catalog_projection import CatalogProjection
 from infinity_db.catalog_rules import CatalogRules
 from infinity_db.catalog_slugs import attach_public_catalog_slug
@@ -1681,6 +1682,10 @@ class ApiHandler:
                             payload,
                         )
                         publication = payload["publication"]
+                        href = scenario_comparison_href(
+                            payload["slug"], publication["collection_id"], publication["revision"],
+                        )
+                        payload["comparisons"] = self.catalog_comparisons.get(href, [])
                         if publication["collection_id"].startswith("its-"):
                             payload["season_rules"] = self._season_rule_cards(
                                 publication["collection_id"], publication["revision"],

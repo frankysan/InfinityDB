@@ -105,6 +105,9 @@ are not retroactively relabeled.
 - **Web frontend:** Streamlined inherited Season Rules using shared prose and
   independent tournament and Extra disclosures, with contextual policies
   grouped alongside the applicable definitions.
+- **Data processing + Web frontend:** Extended the reviewed comparison
+  projection and shared Compare section to exact Scenario publication versions.
+  Stale comparison reviews remain withheld.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.
