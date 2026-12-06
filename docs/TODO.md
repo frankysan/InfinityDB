@@ -69,6 +69,43 @@ Use these links to jump directly to a workstream:
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
 
+### Browser preference persistence
+
+- [ ] **Web frontend + Project infrastructure (v1.4.0):** Preserve remembered
+  browser preferences across releases and harden their lifetime and removal.
+  - Findings (2026-12-06): The maintainer observed a settings reset in one
+    browser around the v1.3.0/v1.3.1 deployments. The cause is unconfirmed.
+    Comparison of the published v1.2.2, v1.3.0 and v1.3.1 tags found no
+    version-dependent invalidation: existing cookie names, values, consent
+    handling and 365-day lifetime were preserved. v1.3.0 added the independent
+    `infinity-db-theme-palette` preference (default `infinitydb`); the
+    System-to-Auto label change retained the stored `system` value.
+    `preferences.js`, `settings.js`, `theme.js` and `theme-startup.js`
+    are unchanged between v1.3.0 and v1.3.1. The accuracy notice uses separate
+    localStorage state. Existing theme harness tests cover legacy theme
+    restoration, but a full cross-release browser upgrade was not exercised.
+  - [ ] Renew the consent cookie when saving persistent preferences with
+    Remember settings enabled; address expiry divergence so otherwise valid
+    preferences are not silently ignored when consent expires. Respect explicit
+    opt-out and do not infer consent from orphaned preference cookies.
+  - [ ] Confirm disabling Remember settings before deleting persistent
+    preferences; cancellation must preserve consent and all existing values.
+    Keep session-only behavior after confirmed opt-out.
+  - [ ] Review static asset versioning/cache behavior at deployment boundaries.
+    Mixed old/new theme bootstrap and module exports could interrupt settings
+    initialization; this is a hypothesis, not a confirmed incident cause.
+  - [ ] Extend the existing theme/preference tests and add a real browser
+    upgrade regression using v1.2.2, v1.3.0, v1.3.1 and the v1.4.0 candidate
+    on the same origin with the same persistent browser profile. Configure
+    non-default preferences, accept consent, close/reopen the browser and
+    retain the cache across upgrades. Verify stored cookies and effective
+    settings, including legacy mode restoration and the new palette default;
+    also cover consent renewal and confirmed/cancelled opt-out.
+  - [ ] Document that application release versions are independent of
+    preference compatibility; migrate compatible saved values when formats
+    change rather than resetting them. Transfer lasting behavior and test
+    contracts to their canonical documentation before retiring this task.
+
 ### Catalog comparisons
 
 - [ ] **Web frontend:** Establish a consistent detail-page presentation before
