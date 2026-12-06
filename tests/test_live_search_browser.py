@@ -120,6 +120,10 @@ def test_mobile_editable_control_font_floor(app: Any, chrome: Any) -> None:
             ("/fireteams", "#fireteam-army"),
         ):
             page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
+            if path == "/orders-aros":
+                page.locator("#developer-mode-toggle").evaluate(
+                    """node => { node.checked = true; node.dispatchEvent(new Event('change')); }"""
+                )
             control = page.locator(selector).first
             control.wait_for(state="attached")
             assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16

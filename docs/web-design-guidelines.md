@@ -1069,6 +1069,11 @@ Technical information should therefore:
 - avoid forcing core data to wrap merely because an identifier was added;
 - use shared developer-only structures rather than page-specific diagnostics markup.
 
+The Orders and AROs declaration matrix (`/orders-aros`) is a developer-only
+reference. Hide its navigation and landing-page links in normal mode, and show
+an enable-Developer-mode notice on direct visits. The linked gameplay rules
+and API remain available independently of this presentation preference.
+
 Where technical detail cannot fit without harming the normal layout, prefer a dedicated metadata area, expandable section, or scrollable table viewport rather than compressing the core presentation.
 
 ## Typography and tokens

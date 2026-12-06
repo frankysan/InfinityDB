@@ -162,6 +162,8 @@ def test_collection_failures_are_player_readable(
     route_browser_page(page, failing_app, ORIGIN)
     errors: list[str] = []
     page.on("pageerror", lambda error: errors.append(str(error)))
+    if path == "/orders-aros":
+        page.add_init_script("sessionStorage.setItem('infinity-db-developer-mode', 'true')")
     try:
         page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
         page.wait_for_function(
@@ -227,6 +229,8 @@ def test_invalid_context_response_has_actionable_copy(
     page = browser.new_page(viewport={"width": 390, "height": 844})
     route_browser_page(page, failing_app, ORIGIN)
     selector = "#matrix-state" if path.startswith("/orders-aros") else "#scenario-error-message"
+    if path.startswith("/orders-aros"):
+        page.add_init_script("sessionStorage.setItem('infinity-db-developer-mode', 'true')")
     try:
         page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
         page.wait_for_function(

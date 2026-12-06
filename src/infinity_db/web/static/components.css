@@ -33,7 +33,8 @@ a {
 }
 
 html:not([data-developer-mode="true"]) .developer-only,
-html:not([data-developer-mode="true"]) .id-column {
+html:not([data-developer-mode="true"]) .id-column,
+html[data-developer-mode="true"] .developer-mode-notice {
   display: none;
 }
 

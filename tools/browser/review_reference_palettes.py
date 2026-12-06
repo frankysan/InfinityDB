@@ -156,7 +156,10 @@ def main() -> int:
                 )
                 for path, selector, name in cases:
                     page.goto(ORIGIN + path, wait_until="domcontentloaded")
-                    developer = name.startswith("component-gallery") or name.endswith("-developer")
+                    developer = (
+                        name.startswith("component-gallery") or name.endswith("-developer")
+                        or path.startswith("/orders-aros")
+                    )
                     page.locator("#developer-mode-toggle").evaluate(
                         """(node, enabled) => {
                           if (node.checked !== enabled) {
