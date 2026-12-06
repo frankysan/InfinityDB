@@ -258,6 +258,11 @@ def _enrich_rule_record(record: dict[str, Any], resolver: _Resolver) -> None:
         values = facts.get(key)
         if isinstance(values, list) and all(isinstance(value, str) for value in values):
             fact_tokens[key] = [resolver.tokens(value) for value in values]
+    context_restrictions = facts.get("contextRestrictions")
+    if isinstance(context_restrictions, list):
+        fact_tokens["contextRestrictions"] = [
+            resolver.tokens(restriction["text"]) for restriction in context_restrictions
+        ]
     specialists = facts.get("specialists")
     if isinstance(specialists, dict):
         fact_tokens["specialists"] = [

@@ -3928,6 +3928,45 @@ def load_curated_document(
             for skill_id in qualifiers:
                 if record_kind_by_id.get(skill_id) != "skill":
                     raise ValueError(f"Unknown Specialist Skill {skill_id!r}")
+        if "contextRestrictions" in facts:
+            restrictions = facts["contextRestrictions"]
+            if (
+                record["kind"] != "rule" or facts.get("category") != "basic-rule"
+                or not isinstance(restrictions, list) or not restrictions
+            ):
+                raise ValueError("Context restrictions require a General Rule and an array")
+            for restriction in restrictions:
+                if not isinstance(restriction, dict) or set(restriction) != {
+                    "collections", "label", "text", "citations",
+                }:
+                    raise ValueError("Invalid contextual restriction")
+                collections = restriction["collections"]
+                if not isinstance(collections, list) or not collections:
+                    raise ValueError("Context restrictions require explicit collections")
+                for collection in collections:
+                    require_domain_slug(collection, context="context restriction collection")
+                if len(set(collections)) != len(collections):
+                    raise ValueError("Duplicate context restriction collection")
+                for key in ("label", "text"):
+                    if not isinstance(restriction[key], str) or not restriction[key].strip():
+                        raise ValueError("Context restrictions require a label and text")
+                pins = restriction["citations"]
+                if not isinstance(pins, list) or not pins:
+                    raise ValueError("Context restrictions require source evidence")
+                for pin in pins:
+                    if (
+                        not isinstance(pin, dict)
+                        or set(pin) != {"collection", "revision", "sourceId", "page"}
+                        or pin["collection"] not in collections
+                        or not isinstance(pin["revision"], str) or not pin["revision"].strip()
+                        or not isinstance(pin["sourceId"], str) or not pin["sourceId"].strip()
+                        or type(pin["page"]) is not int or pin["page"] <= 0
+                    ):
+                        raise ValueError("Invalid contextual restriction source pin")
+                if {pin["collection"] for pin in pins} != set(collections):
+                    raise ValueError(
+                        "Every contextual restriction collection needs source evidence"
+                    )
     if "scenarioComponents" in document:
         for component in document["scenarioComponents"]["definitions"]:
             citation_groups = [

@@ -457,6 +457,19 @@ function hasRedundantRuleSummary(rule) {
       || rule.summary_tokens.every((token) => token?.type === "text"));
 }
 
+export function ruleContextRestrictionParagraphs(rule) {
+  return (rule.facts?.contextRestrictions || [])
+    .map((restriction, index) => {
+      const paragraph = document.createElement("p");
+      paragraph.className = "detail-copy";
+      const label = document.createElement("strong");
+      label.textContent = `${restriction.label}: `;
+      paragraph.append(label);
+      appendMaintainedText(paragraph, rule.fact_tokens?.contextRestrictions?.[index], restriction.text);
+      return paragraph;
+    });
+}
+
 function appendRuleDetails(
   container,
   rule,
@@ -519,6 +532,7 @@ function appendRuleDetails(
   }
 
   appendRuleFactGroup(definitionContainer, rule, "restrictions", "Restrictions", headingTag);
+  definitionContainer.append(...ruleContextRestrictionParagraphs(rule));
   appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples", headingTag);
   appendImmunityCases(container, rule, headingTag);
 

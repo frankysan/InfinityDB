@@ -98,6 +98,10 @@ are not retroactively relabeled.
   marker requirements with table-preparation facts rather than map notes.
   Simplified fixed objective awards and shared scoring timing; corrected the
   displayed timing of immediately scored objectives.
+- **Data processing + Web frontend:** Consolidated all reviewed Core and ITS
+  Specialist Troops definitions into the General Rule, preserving the ITS-only
+  Repeater restriction and source evidence; shortened the Scenario reference
+  and linked all applicable mission versions from the General Rule.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

@@ -891,8 +891,10 @@ shared prose headings for general mission rules and definition cards for typed
 catalog items. In prose, omit the Effects heading when neither Requirements nor
 Restrictions needs a separate gameplay fact heading; keep the effects themselves
 and preserve the full heading structure in definition cards. Reference the
-standard Specialist Troops set by link, retaining contextual restrictions and
-evidence. Embedded mission Skill cards link to their
+standard Specialist Troops set by link alone, adding a bold contextual
+restriction label and text only when applicable. Full qualifying Skills, common
+restrictions and citations belong on the General Rule page. Non-standard
+qualifier sets retain their complete definition. Embedded mission Skill cards link to their
 detail pages instead of repeating citations; preserve material source notes.
 Retain the distinct battlefield and decision graph
 geometry. Use `section-stack` for

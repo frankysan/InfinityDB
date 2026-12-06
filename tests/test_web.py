@@ -6587,13 +6587,14 @@ def test_specialist_troops_general_rule_is_searchable_with_scenario_context(
     assert len(details["rules"][0]["facts"]["specialists"]["anyOfSkills"]) == 7
     assert "each scenario determines" in details["description"]
     assert {cite["page"] for cite in details["rules"][0]["citations"]} == {
-        152, 154, 155,
+        107, 152, 154, 155, 54, 57, 90,
     }
-    assert [(row["name"], row["href"]) for row in details["used_by"]] == [
-        ("Domination", "/scenarios/domination"),
-        ("Firefight", "/scenarios/firefight"),
-        ("Supplies", "/scenarios/supplies"),
-    ]
+    links = {row["href"] for row in details["used_by"]}
+    assert len(links) == 46
+    assert {"/scenarios/domination", "/scenarios/firefight", "/scenarios/supplies"} <= links
+    assert sum("collection=its-16" in href for href in links) == 15
+    assert sum("collection=its-17" in href for href in links) == 12
+    assert sum("collection=its-18" in href for href in links) == 16
 
 
 def test_glossary_frozen_pair_reuses_resolved_payload(monkeypatch: pytest.MonkeyPatch) -> None:

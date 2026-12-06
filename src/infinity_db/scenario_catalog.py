@@ -815,6 +815,18 @@ class ScenarioCatalog:
                         f"Scenario {record['id']!r} is missing composed Rule {definition_id!r}"
                     )
                 item["rule"] = deepcopy(rule)
+                facts = item["rule"]["facts"]
+                if "contextRestrictions" in facts:
+                    facts["contextRestrictions"] = [
+                        restriction for restriction in facts["contextRestrictions"]
+                        if publication["collection"] in restriction["collections"]
+                    ]
+                if definition_id == "rule:specialist-troops:standard":
+                    baseline = rules_database.composed_record(definition_id)
+                    item["standard_specialists"] = (
+                        baseline is not None
+                        and rule["facts"]["specialists"] == baseline["facts"]["specialists"]
+                    )
             special_rules.append(item)
 
         tactical_support = None

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 from typing import Any
+from urllib.parse import urlencode
 
 from infinity_db.application_domains import (
     APPLICATION_DOMAINS,
@@ -15,13 +16,18 @@ from infinity_db.domain_slugs import (
     route_slug_from_qualified_typed_domain_id,
     route_slug_from_typed_domain_id,
 )
+from infinity_db.publication_registry import PublicationRegistry
 from infinity_db.rules_database import RulesDatabase
 
 
 class RulesRecordCatalog:
     """Expose one simple curated rules-record kind as a public catalog."""
 
-    def __init__(self, rules_database: RulesDatabase | None, domain_slug: str) -> None:
+    def __init__(
+        self, rules_database: RulesDatabase | None, domain_slug: str,
+        publication_registry: PublicationRegistry | None = None,
+    ) -> None:
+        self.publication_registry = publication_registry
         domain = application_domain(domain_slug)
         if not domain.catalog or not domain.detail or len(domain.record_kinds) != 1:
             raise ValueError(
@@ -122,7 +128,41 @@ class RulesRecordCatalog:
                 "name": str(scenario["name"]),
                 "href": f"/scenarios/{slug}",
             })
+        if self.publication_registry is not None:
+            for scenario, publication in self.publication_registry.scenario_entries():
+                mission = scenario.get("facts", {}).get("mission", {})
+                if not any(
+                    item.get("definitionId") == record_id
+                    for item in mission.get("rules", [])
+                ):
+                    continue
+                slug = route_slug_from_typed_domain_id(
+                    scenario["id"], expected_domain="scenario",
+                    context="published Scenario reference",
+                )
+                query = urlencode({
+                    "collection": publication["collection"],
+                    "revision": publication["revision"],
+                })
+                users.append({
+                    "catalog": "scenarios",
+                    "catalog_name": "Scenarios",
+                    "name": f"{scenario['name']} — {publication['collection_title']}",
+                    "href": f"/scenarios/{slug}?{query}",
+                })
         return sorted(users, key=lambda item: (item["name"].casefold(), item["href"]))
+
+    def _context_citations(self, record: dict[str, Any]) -> None:
+        if self.publication_registry is None:
+            return
+        for restriction in record.get("facts", {}).get("contextRestrictions", []):
+            for pin in restriction["citations"]:
+                citation = self.publication_registry.source_citation(
+                    season_id=pin["collection"], revision=pin["revision"],
+                    source_id=pin["sourceId"], page=pin["page"],
+                )
+                if citation is not None:
+                    record.setdefault("citations", []).append(citation)
 
     def list_items(self) -> list[dict[str, Any]]:
         """Return the current player-facing identities in stable display order."""
@@ -158,6 +198,7 @@ class RulesRecordCatalog:
                 "description": record["summary"],
                 "rules": [deepcopy(record)],
             }
+            self._context_citations(item["rules"][0])
             facts = record.get("facts")
             category = facts.get("category") if isinstance(facts, dict) else None
             if self.domain.record_categories and isinstance(category, str):

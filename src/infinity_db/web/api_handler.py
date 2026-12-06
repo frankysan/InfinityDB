@@ -629,7 +629,9 @@ class ApiHandler:
         self.hacking_program_catalog = HackingProgramCatalog(database, rules_database)
         self.ammunition_catalog = RulesRecordCatalog(rules_database, "ammunition")
         self.label_catalog = LabelCatalog(rules_database)
-        self.general_rules_catalog = RulesRecordCatalog(rules_database, "rules")
+        self.general_rules_catalog = RulesRecordCatalog(
+            rules_database, "rules", publication_registry,
+        )
         self.glossary_catalog = GlossaryCatalog(database, rules_database)
         self._glossary_items_cache: list[dict[str, Any]] | None = None
         self.army_overview_summaries, self.legacy_armies = database.army_reference_data()

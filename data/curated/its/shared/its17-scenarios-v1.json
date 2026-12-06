@@ -320,10 +320,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] qualify as Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform mission tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "operational-learning",
@@ -1333,10 +1331,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops in Hardlock.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "classified-objective",
@@ -2197,10 +2193,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "operational-learning",
@@ -5795,10 +5789,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved to Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "operational-learning",
@@ -6989,10 +6981,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] qualify as Specialist Troops.",
-                  "Hackers, Doctors and Engineers may not use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "operational-learning",
@@ -7764,10 +7754,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troops with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops.",
-                  "Hackers, Doctors, and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform Specialist-only tasks."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "intelcom",
@@ -8621,10 +8609,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform Specialist-only tasks."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "baggage-extracted",
@@ -9564,10 +9550,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, or Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "no-quarter",
@@ -11018,10 +11002,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, Troopers with Chain of Command, and Specialist Operatives qualify as Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist tasks."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "no-hvt-classified",
@@ -11637,10 +11619,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troops with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist-only tasks."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               }
             ],
             "endConditions": [
@@ -12881,10 +12861,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist-only tasks."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               },
               {
                 "id": "killing",
@@ -14740,10 +14718,8 @@
               {
                 "id": "specialist-troops",
                 "name": "Specialist Troops",
-                "paragraphs": [
-                  "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                  "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for mission tasks reserved for Specialist Troops."
-                ]
+                "paragraphs": [],
+                "definitionId": "rule:specialist-troops:standard"
               }
             ],
             "endConditions": [

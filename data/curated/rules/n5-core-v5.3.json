@@ -28127,6 +28127,21 @@
                     "[[skill:doctor:plural]] and [[skill:engineer:plural]] cannot use [[skill:peripheral:plural]] for tasks reserved for Specialist Troops.",
                     "The Non Specialist variant of [[skill:chain-of-command]] does not grant Specialist status through that Skill. Other qualifying Skills still apply."
                 ],
+                "contextRestrictions": [
+                    {
+                        "collections": ["its-16", "its-17", "its-18"],
+                        "label": "ITS restriction",
+                        "text": "Specialist tasks cannot be performed through [[equipment:repeater:plural]].",
+                        "citations": [
+                            {"collection": "its-16", "revision": "0.2", "sourceId": "its-season-16-v0.2-en-pdf", "page": 54},
+                            {"collection": "its-17", "revision": "0.2", "sourceId": "its-season-17-v0.2-en-pdf", "page": 57},
+                            {"collection": "its-18", "revision": "2026.09.11", "sourceId": "its-season-18-en-pdf", "page": 90}
+                        ]
+                    }
+                ],
+                "clarifications": [
+                    "The Core Rules refer to [[skill:peripheral:plural]] generally; ITS Seasons 16–18 explicitly name [[equipment:repeater:plural]] and [[rule:peripheral-type:servant|Servants]] in the restriction for [[skill:hacker:plural]], [[skill:doctor:plural]] and [[skill:engineer:plural]]. [[rule:peripheral-type:cyberplug|Cyberplugs]] inherit the scenario restrictions of Servants (N5.3 p. 107)."
+                ],
                 "definesSkills": [],
                 "specialists": {
                     "anyOfSkills": [
@@ -28156,6 +28171,11 @@
                     "sourceId": "n5-core-v5.3-pdf",
                     "page": 155,
                     "section": "Firefight — Specialist Troops"
+                },
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 107,
+                    "section": "Peripheral (Cyberplug)"
                 }
             ],
             "review": {

@@ -380,14 +380,22 @@ the standard ITS HVT and Tactical Objective scope sourced to ITS 18
 Specialist Troops uses one **unscoped, InfinityDB-owned General Rules
 presentation** of the shared Rule `rule:specialist-troops:standard`, published
 at `/rules/specialist-troops-standard` and in global search/Glossary.
-Its source citations remain the scenario sections in N5.3, not a claim that
-the official core rules define a universal Specialist Troop attribute.
+Its source citations remain the scenario sections in N5.3 and the reviewed ITS
+16–18 publications, not a claim that the official core rules define a universal
+Specialist Troop attribute. The ITS v1 mission inclusions reference the same
+N5-owned Rule by `definitionId` with no duplicate paragraphs. Collection-specific
+restrictions are maintained once in `facts.contextRestrictions`, with explicit
+collection IDs and exact publication source pins. The Repeater restriction
+applies to ITS 16–18, not the core scenarios. The General Rule explains the
+source wording difference and the N5.3 p. 107 inheritance of Servant mission
+restrictions by Cyberplugs.
 `facts.specialists.anyOfSkills` is the standard qualifier list as complete
 Skill IDs. Scenarios explicitly include the same Rule and author only
 `addSkills` and `removeSkills` differences; only the selected scenario
 determines whether a Trooper qualifies. General Rules details derive
-**Used by** links from actual scenario inclusions, rather than maintaining a
-second relationship list. Resolution rejects unknown, duplicate, conflicting,
+**Used by** links from actual scenario inclusions across registered collections,
+including collection- and revision-qualified links for ITS scenarios, rather
+than maintaining a second relationship list. Resolution rejects unknown, duplicate, conflicting,
 or non-baseline removals and produces an effective qualifier list without changing the baseline.
 Doctor/Engineer Peripheral restrictions and the Chain of Command (Non Specialist) qualification
 exception are maintained once. That exception affects qualification through Chain of Command,

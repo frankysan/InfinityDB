@@ -1,7 +1,7 @@
 import { getScenario, getScenarios, getSeasonPolicies } from "./api.js";
 import { distanceUnit } from "./preferences.js";
 import { appendMaintainedText, tagPreview } from "./maintained-text.js";
-import { rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
+import { ruleContextRestrictionParagraphs, rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { readShareState, writeShareState } from "./share-state.js";
 import { collectionLoadMessage, createPanelSwitcher } from "./view-components.js";
@@ -584,20 +584,18 @@ function inlineScenarioRuleArticle(inclusion) {
   return article;
 }
 
-function scenarioRuleArticle(rule) {
-  if (rule.id === "rule:specialist-troops:standard") {
+function scenarioRuleArticle(rule, standardSpecialists = false) {
+  if (standardSpecialists && rule.id === "rule:specialist-troops:standard") {
     const link = document.createElement("a");
     link.href = "/rules/specialist-troops-standard";
     link.textContent = "standard set of Specialist Troops";
     const text = document.createElement("p");
     text.className = "detail-copy";
     text.append("This scenario uses the ", link, ".");
-    // Keep contextual restrictions, supplements and evidence intact.
-    const compact = { ...rule, summary: "", summary_tokens: [], facts: {
-      ...rule.facts, specialists: undefined,
-    } };
+    const compact = { id: rule.id, name: rule.name, kind: rule.kind };
     return rulesReferenceArticle(compact, {
-      presentation: "prose", includeApplicability: false, leadingContent: [text],
+      presentation: "prose", includeApplicability: false, includeCitations: false,
+      leadingContent: [text, ...ruleContextRestrictionParagraphs(rule)],
     });
   }
   const specific = ["skill", "equipment", "weapon", "profile"].includes(rule.kind);
@@ -618,12 +616,12 @@ function scenarioSkillArticle(skill) {
 function rulesSections(item) {
   const rules = [];
   const skills = [];
-  const appendRule = (rule) => {
+  const appendRule = (rule, standardSpecialists = false) => {
     if (rule.kind === "skill") skills.push(scenarioSkillArticle(rule));
-    else rules.push(scenarioRuleArticle(rule));
+    else rules.push(scenarioRuleArticle(rule, standardSpecialists));
   };
   for (const inclusion of item.special_rules || []) {
-    if (inclusion.rule) appendRule(inclusion.rule);
+    if (inclusion.rule) appendRule(inclusion.rule, inclusion.standard_specialists);
     else if (inclusion.skill) skills.push(scenarioSkillArticle(inclusion.skill));
     else rules.push(inlineScenarioRuleArticle(inclusion));
   }

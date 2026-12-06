@@ -15,6 +15,8 @@ from wsgiref.util import setup_testing_defaults
 
 import pytest
 
+from infinity_db.reference_catalog import RulesRecordCatalog
+from infinity_db.scenario_catalog import ScenarioCatalog
 from infinity_db.specialist_filter import (
     _non_specialist_chain_variant,
     _qualifying_skills,
@@ -283,6 +285,86 @@ def test_scenario_list_api_exposes_current_publications_without_selecting_game_s
     assert lieutenant["label"] == "Lieutenant"
     assert lieutenant["public_reference"] == {"catalog": "skills", "id": "lieutenant"}
     assert lieutenant["preview_tokens"]
+
+
+@pytest.fixture(scope="module")
+def specialist_source_catalogs(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> tuple[ScenarioCatalog, RulesRecordCatalog]:
+    """Exercise current maintained definitions independently of the serving build."""
+    from infinity_db.curated import load_curated_directory
+    from infinity_db.database_set import SEASON_DATABASE_SOURCES, season_shared_library_source
+    from infinity_db.its_season_database import build_its_database
+    from infinity_db.publication_registry import PublicationRegistry
+    from infinity_db.rules_database import RulesDatabase, export_rules_database
+
+    root = Path(__file__).parents[1]
+    destination = tmp_path_factory.mktemp("specialist-sources")
+    rules = destination / "rules_n5.db"
+    export_rules_database(load_curated_directory(root / "data/curated"), rules)
+    seasons = {}
+    for season, (filename, source) in SEASON_DATABASE_SOURCES.items():
+        path = destination / filename
+        shared = season_shared_library_source(season)
+        build_its_database(
+            root / source, path, shared_library=root / shared if shared is not None else None,
+        )
+        seasons[season] = path
+    database = RulesDatabase(rules)
+    registry = PublicationRegistry(database, seasons)
+    return ScenarioCatalog(database, registry), RulesRecordCatalog(database, "rules", registry)
+
+
+@pytest.mark.parametrize(("collection", "expected"), [
+    ("n5-core", 3), ("its-16", 15), ("its-17", 12), ("its-18", 16),
+    ("casual-scenarios", 0),
+])
+def test_specialist_definition_reuse_across_published_scenarios(
+    specialist_source_catalogs: tuple[ScenarioCatalog, RulesRecordCatalog],
+    collection: str, expected: int,
+) -> None:
+    catalog, _ = specialist_source_catalogs
+    count = 0
+    for scenario in catalog.list_scenarios(collection=collection):
+        points = scenario["supported_army_points"]
+        detail = catalog.get_scenario(
+            scenario["slug"], collection=collection, army_points=points[-1] if points else None,
+        )
+        assert detail is not None, (collection, scenario["slug"])
+        inclusions = [
+            rule for rule in detail["special_rules"]
+            if rule["id"] == "specialist-troops"
+        ]
+        if not inclusions:
+            continue
+        assert len(inclusions) == 1
+        inclusion = inclusions[0]
+        assert inclusion["definitionId"] == "rule:specialist-troops:standard"
+        assert inclusion["standard_specialists"] is True
+        assert len(inclusion["rule"]["facts"]["specialists"]["anyOfSkills"]) == 7
+        applicable = inclusion["rule"]["facts"]["contextRestrictions"]
+        assert bool(applicable) == collection.startswith("its-")
+        assert all(collection in restriction["collections"] for restriction in applicable)
+        if collection.startswith("its-"):
+            assert inclusion["paragraphs"] == []
+        count += 1
+    assert count == expected
+
+
+def test_specialist_definition_has_context_evidence_and_all_users(
+    specialist_source_catalogs: tuple[ScenarioCatalog, RulesRecordCatalog],
+) -> None:
+    _, catalog = specialist_source_catalogs
+    payload = catalog.get_item("specialist-troops-standard")
+    assert payload is not None
+    rule = payload["rules"][0]
+    assert len(payload["used_by"]) == 46
+    assert {citation["page"] for citation in rule["citations"]} == {
+        107, 152, 154, 155, 54, 57, 90,
+    }
+    assert rule["facts"]["contextRestrictions"][0]["collections"] == [
+        "its-16", "its-17", "its-18",
+    ]
 
 
 def test_scenario_detail_api_requires_and_projects_exact_army_points(
@@ -831,7 +913,7 @@ def test_scenario_browser_routes_are_published_with_shared_navigation(
     assert b'if (source !== "token") setSelectedArmyPoints(requested);' in script
     assert b'summary.supported_army_points.includes(DEFAULT_ARMY_POINTS)' in script
     assert b'setSelectedArmyPoints(DEFAULT_ARMY_POINTS);' in script
-    assert b'appendRule(inclusion.rule)' in script
+    assert b'appendRule(inclusion.rule, inclusion.standard_specialists)' in script
     assert b'includeApplicability: false, includeCitations: false' in script
     assert b'[rules, "Scenario rules", "scenario-rules"]' in script
     assert b'[skills, "Scenario Skills", "scenario-skills"]' in script

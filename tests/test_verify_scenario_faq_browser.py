@@ -4298,19 +4298,37 @@ def test_specialist_troops_search_leads_to_general_rule_and_scenarios(
         assert "Non Specialist" in card.inner_text()
         assert "p. 152" in card.inner_text()
         links = page.locator('.reference-usage-list a[href^="/scenarios/"]')
-        assert [link.get_attribute("href") for link in links.all()] == [
-            "/scenarios/domination",
-            "/scenarios/firefight",
-            "/scenarios/supplies",
-        ]
+        hrefs = [link.get_attribute("href") or "" for link in links.all()]
+        core_links = {"/scenarios/domination", "/scenarios/firefight", "/scenarios/supplies"}
+        assert core_links <= set(hrefs)
+        assert len(hrefs) == 46
+        assert any("collection=its-16" in href for href in hrefs)
+        assert any("collection=its-17" in href for href in hrefs)
+        assert any("collection=its-18" in href for href in hrefs)
         page.locator('.reference-usage-list a[href="/scenarios/supplies"]').click()
         page.wait_for_url(f"{ORIGIN}/scenarios/supplies")
         scoped = page.locator("#rule-rule-specialist-troops-standard")
         scoped.wait_for(state="visible", timeout=60000)
         assert scoped.get_by_role("heading", name="Qualifying Skills").count() == 0
         assert scoped.get_by_role("link", name="standard set of Specialist Troops").is_visible()
-        assert "Non Specialist" in scoped.inner_text()
-        assert "p. 154" in scoped.inner_text()
+        assert [line for line in scoped.inner_text().splitlines() if line.strip()] == [
+            "Specialist Troops", "This scenario uses the standard set of Specialist Troops.",
+        ]
+        assert scoped.locator(".rules-source-citations").count() == 0
+        for collection, slug in (
+            ("its-16", "supremacy"), ("its-17", "evacuation"), ("its-18", "double-bind"),
+        ):
+            page.goto(
+                f"{ORIGIN}/scenarios/{slug}?collection={collection}&army_points=300",
+                wait_until="domcontentloaded",
+            )
+            scoped.wait_for(state="visible", timeout=60000)
+            assert [line for line in scoped.inner_text().splitlines() if line.strip()] == [
+                "Specialist Troops", "This scenario uses the standard set of Specialist Troops.",
+                "ITS restriction: Specialist tasks cannot be performed through Repeaters.",
+            ]
+            assert scoped.locator("strong").inner_text().strip() == "ITS restriction:"
+            assert scoped.locator(".rules-source-citations").count() == 0
         assert not errors, errors
     finally:
         page.close()
