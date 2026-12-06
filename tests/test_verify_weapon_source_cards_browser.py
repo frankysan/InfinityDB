@@ -938,6 +938,17 @@ def test_component_gallery_respects_developer_mode(
         fact_group = gallery.locator(".skill-card .detail-fact-group").first
         assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
         assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
+        section = gallery.get_by_role("heading", name="Section heading", exact=True)
+        fact = gallery.get_by_role("heading", name="Fact heading", exact=True)
+        assert section.evaluate("node => getComputedStyle(node).fontSize") == "17px"
+        assert fact.evaluate("node => getComputedStyle(node).fontSize") == "15px"
+        tags = gallery.locator(
+            "#gallery-skill-types .skill-category-badge, #gallery-tags .rule-tag"
+        )
+        assert tags.count() == 9
+        assert tags.evaluate_all(
+            "nodes => nodes.every(node => getComputedStyle(node).fontFamily.includes('Oxanium'))"
+        )
         cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
         assert cards.count() == 2
         first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()

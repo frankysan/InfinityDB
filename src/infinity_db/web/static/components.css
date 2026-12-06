@@ -1643,7 +1643,7 @@ details[open] > .disclosure-toggle--ruled {
 .detail-fact-heading {
   margin: 0;
   color: var(--color-text-primary);
-  font-size: var(--font-size-sm);
+  font-size: var(--font-size-base);
   font-weight: 650;
 }
 
@@ -1651,7 +1651,7 @@ details[open] > .disclosure-toggle--ruled {
 .detail-fact-heading--section {
   margin: 0;
   color: var(--color-data-group-emphasis);
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-lg);
   font-weight: 600;
   letter-spacing: -.2px;
 }
@@ -1660,7 +1660,6 @@ details[open] > .disclosure-toggle--ruled {
   padding: 4px 2px 8px;
   border-bottom: 2px solid var(--color-border-strong);
   color: var(--color-text-rule-heading);
-  font-size: var(--font-size-base);
 }
 
 .detail-heading--variant {
@@ -2252,6 +2251,7 @@ details[open] > .disclosure-toggle--ruled {
   min-height: 22px;
   padding: 3px 8px;
   border-radius: 4px;
+  font-family: var(--font-family-display);
   font-size: var(--font-size-xs);
   font-weight: 700;
   line-height: 1.2;

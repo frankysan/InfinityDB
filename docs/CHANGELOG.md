@@ -82,7 +82,8 @@ are not retroactively relabeled.
   spacing, compact focus styling, fact/relation grouping and checkbox geometry.
   Shared responsive table roles, profile layouts, catalog groups, controls,
   disclosures, configuration panels and reference stacks now replace repeated
-  page-local styling across the major browser domains.
+  page-local styling across the major browser domains. Increased shared section
+  and fact heading sizes and applied Oxanium to semantic tags and Skill types.
 - **Web frontend:** Introduced a dedicated Skill definition card on Skill
   detail pages, with consistent title metadata, theme-aware fact headings,
   separate clarifications, source references and Unit usage.

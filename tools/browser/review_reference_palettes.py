@@ -23,7 +23,8 @@ def main() -> int:
             "casevac", "civevac", "activate-antenna", "domination-skill", "medikit",
             "multi-rifle", "monofilament-mine", "plasma-sniper-rifle", "k1-combi-rifle",
             "viral-tactical-bow", "plasma-carbine", "feuerbach", "ap-exp-cc-weapon",
-            "component-gallery", "component-gallery-tables", "component-gallery-fixed-tables",
+            "component-gallery", "component-gallery-typography", "component-gallery-tables",
+            "component-gallery-fixed-tables",
             "component-gallery-definition", "weapon-sections",
             "component-gallery-cards", "component-gallery-controls", "army-catalog",
             "scenario-catalog", "scenario-config", "unit-comparison-controls",
@@ -83,6 +84,10 @@ def main() -> int:
                          "ap-exp-cc-weapon")
         ]
         cases.append(("/component-gallery", "#gallery-tags", "component-gallery"))
+        cases.append((
+            "/component-gallery", '[aria-labelledby="gallery-type-heading"]',
+            "component-gallery-typography",
+        ))
         cases.append(("/units", "#pagination-top:not([hidden])", "unit-explorer"))
         cases.append((
             "/component-gallery", "#gallery-stacked-statistics", "component-gallery-tables",

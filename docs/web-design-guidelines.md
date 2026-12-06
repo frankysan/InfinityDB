@@ -1094,6 +1094,11 @@ files, or move a recurring component rule into page overrides to avoid identifyi
 
 Text hierarchy should communicate function: identity/title, section heading, normal content, compact/tabular content, metadata, and technical identifiers are different semantic roles. Pages should not invent new type sizes or weights merely to make one local element appear important.
 
+Section headings (`detail-heading` and `detail-fact-heading--section`) use
+`--font-size-lg`; ordinary fact headings use `--font-size-base`.
+Skill-type badges and semantic rule tags use the shared
+`--font-family-display` (Oxanium), including within compact tables.
+
 ## Exceptions and evolution
 
 These guidelines define defaults, not a prohibition on specialized design. A deliberate exception is valid when the information has requirements that the shared structure cannot express cleanly.
