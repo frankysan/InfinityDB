@@ -39,6 +39,32 @@ cards retain their local section rhythm unless they are inside the reference
 page stack. Do not introduce a domain-specific title spacing or card shell
 when these shared components express the same role.
 
+### Component-first visual refinement
+
+The consolidated CSS architecture is the baseline for ongoing visual
+refinement, not an invitation to resume independent page styling. Treat a
+reported page or screenshot as the discovery context, not automatically as
+the scope of the solution.
+
+- Identify the semantic role, existing component or token owner, and relevant
+  consumers before editing. Adjust shared typography, spacing, padding,
+  borders, controls and responsive behavior at that owner.
+- Prefer composing existing components, modifiers and semantic tokens.
+  Extend the shared vocabulary only for a meaningful reusable distinction;
+  do not introduce selectors, inline styles or route-specific overrides merely
+  to reproduce existing behavior on one page.
+- Review the impact on other consumers. If the requested change would improve
+  one layout but harm another, identify the conflict and resolve the shared
+  design or discuss the necessary distinction before adding an exception.
+  Genuine domain geometry and explicit compatibility requirements remain valid
+  reasons for narrowly scoped differences.
+- Use the Component gallery as a permanent visual reference. Update its
+  examples when introducing or materially changing reusable variants, using
+  the production components and renderers.
+- Verify representative affected consumers, relevant mobile and desktop widths,
+  and Light, Dark and Army palettes as appropriate. Scale verification to the
+  actual impact; routine adjustments do not require a full browser matrix.
+
 ### Component gallery and CSS consolidation
 
 Use the developer-mode **Component gallery** (`/component-gallery`) to compare

@@ -25,7 +25,15 @@ when dependencies or changed contracts warrant it; never skip a relevant rule.
 
 For browser visual, layout, responsive, interaction, or player-facing copy changes, also read
 `docs/web-design-guidelines.md`; it defines the target UI vocabulary, language, and reusable
-design contract.
+design contract. Follow its component-first visual refinement policy: the page
+where an issue is reported is the discovery context, not necessarily the scope
+of the fix. Identify the existing CSS owner and affected consumers, reuse
+shared components and semantic tokens, and change shared behavior at its
+owner. Do not introduce route-specific overrides for common presentation.
+When an adjustment conflicts with other consumers, surface the conflict before
+adding an exception; reserve exceptions for genuine domain requirements. Keep
+the Component gallery representative and validate affected layouts across
+relevant widths, themes and Army palettes proportionately to the change.
 
 The engineering principles in `docs/architecture.md` are authoritative for
 technical design decisions. Preserve the v1.0 reference baseline defined by the
