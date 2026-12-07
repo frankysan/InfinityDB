@@ -36,7 +36,7 @@ export function faqRulingsSection(items) {
     card.setAttribute("data-provenance", "source-faq");
 
     const question = document.createElement("h3");
-    question.className = "surface-title surface-title--small";
+    question.className = "surface-title";
     question.textContent = ruling.question;
     const answer = document.createElement("p");
     answer.className = "detail-copy";

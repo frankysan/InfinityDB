@@ -1177,7 +1177,22 @@ def test_component_gallery_respects_developer_mode(
                     parseFloat(parent.borderTopLeftRadius) - parseFloat(parent.borderTopWidth)
                     && style.borderTopLeftRadius === style.borderTopRightRadius
                     && style.borderBottomWidth === '1px'
-                    && parent.overflow === 'visible';
+                    && parent.overflow === 'visible'
+                    && style.fontFamily.startsWith('Oxanium')
+                    && style.fontSize === getComputedStyle(document.documentElement).fontSize
+                    && parseFloat(style.fontSize) >= parseFloat(
+                        getComputedStyle(node.nextElementSibling).fontSize
+                    );
+            })"""
+        )
+        assert surfaces.locator(".surface-title").evaluate_all(
+            """nodes => nodes.every(node => {
+                const style = getComputedStyle(node);
+                return style.fontFamily.startsWith("Oxanium") &&
+                    style.fontSize === getComputedStyle(document.documentElement).fontSize &&
+                    parseFloat(style.fontSize) >= parseFloat(
+                        getComputedStyle(node.nextElementSibling).fontSize
+                    );
             })"""
         )
         scenario = gallery.locator('[data-gallery-sample="scenario"]')

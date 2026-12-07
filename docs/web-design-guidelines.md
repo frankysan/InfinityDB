@@ -897,6 +897,12 @@ Section headings, surface titlebars, and detail headings have distinct ownership
 
 Surface titlebars should contain information that applies to the whole surface. For example, a record-wide type/classification belongs naturally with the record title when it does not vary by row. Row-specific values belong in the table or detail structure that owns those rows.
 
+Surface headings use the display font (Oxanium) at the base body-size tier
+(`--font-size-base`). The font family and weight provide visual hierarchy without
+requiring a larger heading. A heading must not appear smaller than the content
+it introduces; do not reduce it to metadata size to fit a layout. Prefer wrapping
+and shared responsive geometry.
+
 Scenario objective cards reserve the upper-right titlebar position for the total
 `x OP max` tag. Every award starts with bold `x OP` followed by an em dash,
 including a single fixed-value award. Each card shows its own scoring timing tag

@@ -685,8 +685,13 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: 12px 18px;
   background: var(--color-surface-subtle);
   color: var(--color-text-heading);
-  font-family: var(--font-family-body);
-  font-size: var(--font-size-sm);
+}
+
+/* Surface headings share one display type hierarchy, independent of the element. */
+.surface-titlebar--subtle,
+.surface-title {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-base);
   font-weight: 600;
 }
 
@@ -739,12 +744,8 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 
 .surface-title {
   margin: 0;
-  font-size: var(--font-size-base);
 }
 
-.surface-title--small {
-  font-size: var(--font-size-sm);
-}
 
 .card-grid {
   display: grid;
@@ -2632,8 +2633,6 @@ a.rule-tag:focus-visible {
   gap: 10px;
   padding: 14px 18px;
   color: var(--color-data-group-emphasis);
-  font-size: var(--font-size-md);
-  font-weight: 400;
 }
 
 .unit-army-profile[open]>.army-profile-title {
@@ -2661,8 +2660,8 @@ a.rule-tag:focus-visible {
   flex: 1 1 140px;
   min-width: 0;
   margin: 0;
-  font-size: var(--font-size-base);
-  font-weight: 600;
+  font-size: inherit;
+  font-weight: inherit;
 }
 
 .usage-disclosure-title > .section-index {
@@ -5287,7 +5286,6 @@ html[data-distance-unit="in"] .unit-extended-statline {
     gap: 10px;
     padding: 7px 12px;
     min-height: 62px;
-    font-size: var(--font-size-base);
   }
 
   .general-profile-symbols {

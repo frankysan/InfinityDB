@@ -138,6 +138,7 @@ const galleryFamilies = [
     "primary": "Ordinary content panels, catalog entries, rule detail sections and responsive card collections.",
     "notes": [
       "Default, Subtle, Raised and Highlighted — choose the appropriate emphasis; clipping is a layout modifier, not another visual card style.",
+      "Surface headings — Oxanium at the shared body-size tier, distinguished by font family and weight. The header must not appear smaller than its content.",
       "Reference card — the canonical rule-definition surface.",
       "Catalog cards — a heading, description and aligned action footer for peer entries. Different content lengths are not separate styles.",
       "Card grid, paired grid, reading width and section stack — reusable geometry for arranging those elements."
@@ -497,7 +498,7 @@ const galleryFamilies = [
         "fireteams.js, faq-rulings.js"
       ]
     ],
-    "sample": "<div class=\"faq-rulings\"><article class=\"surface surface--subtle surface-body surface-body--flow faq-dated-clarification\" data-provenance=\"source-faq\"><h3 class=\"surface-title surface-title--small\">Dated FAQ clarification</h3><p class=\"detail-copy\">Example answer tied to a source publication.</p></article><details class=\"surface-body surface-body--flow faq-source-discrepancy\" data-provenance=\"source-discrepancy\" open><summary class=\"disclosure-toggle\">Example source discrepancy</summary><p class=\"detail-source\">Two illustrative sources disagree.</p></details></div>"
+    "sample": "<div class=\"faq-rulings\"><article class=\"surface surface--subtle surface-body surface-body--flow faq-dated-clarification\" data-provenance=\"source-faq\"><h3 class=\"surface-title\">Dated FAQ clarification</h3><p class=\"detail-copy\">Example answer tied to a source publication.</p></article><details class=\"surface-body surface-body--flow faq-source-discrepancy\" data-provenance=\"source-discrepancy\" open><summary class=\"disclosure-toggle\">Example source discrepancy</summary><p class=\"detail-source\">Two illustrative sources disagree.</p></details></div>"
   },
   {
     "id": "rule-special",
