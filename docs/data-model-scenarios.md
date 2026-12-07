@@ -455,8 +455,13 @@ End conditions preserve check timing versus actual completion timing;
 minimum-VP and all-Null conditions remain distinct.
 
 Source notes/issues target exactly one `objectiveId`, `gameSizeField` (`swc` or
-`minimumVictoryPoints`), or non-empty `geometryElementIds` list and name their applicable Army
-Points. Geometry references must resolve in every applicable configuration. `needs-verification`
+`minimumVictoryPoints`), non-empty `geometryElementIds` list, or `skillFact` and name their applicable Army
+Points. Geometry references must resolve in every applicable configuration. A `skillFact` target
+identifies a local scenario Skill by `ruleId`, a gameplay fact `field` (requirements, effects or
+restrictions), and its zero-based `index`. The referenced fact must exist. Keep the gameplay
+clause in its appropriate fact group and the explanation of uncertainty in the source issue;
+the UI projects a linked source-status tag beside that fact, not a duplicate clarification.
+`needs-verification`
 marks unresolved source uncertainty; `reviewed-resolution` records a maintained interpretation after
 review. Only an objective-scoped `needs-verification` issue may acknowledge an otherwise-invalid
 overlap, while game-size, geometry, and reviewed-resolution notes cannot excuse one. Domination

@@ -158,6 +158,7 @@ class ScenarioSourceIssue:
     status: str = "needs-verification"
     game_size_field: str | None = None
     geometry_element_ids: tuple[str, ...] = ()
+    skill_fact: tuple[str, str, int] | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -991,19 +992,19 @@ def parse_scenario_mission(
         issue = _object(
             item,
             {"id", "armyPoints", "status", "description"},
-            {"objectiveId", "gameSizeField", "geometryElementIds"},
+            {"objectiveId", "gameSizeField", "geometryElementIds", "skillFact"},
             ctx,
         )
         identifier = _slug(issue["id"], f"{ctx}.id")
         _unique(identifier, issue_ids, ctx)
         points = _points(issue["armyPoints"], supported_points, f"{ctx}.armyPoints")
-        if sum(key in issue for key in ("objectiveId", "gameSizeField", "geometryElementIds")) != 1:
-            raise ScenarioMissionError(
-                f"{ctx} must target exactly one objectiveId, gameSizeField, or geometryElementIds"
-            )
+        targets = ("objectiveId", "gameSizeField", "geometryElementIds", "skillFact")
+        if sum(key in issue for key in targets) != 1:
+            raise ScenarioMissionError(f"{ctx} must target exactly one of {targets}")
         objective_id = None
         game_size_field = None
         geometry_ids: tuple[str, ...] = ()
+        skill_fact = None
         if "objectiveId" in issue:
             objective_id = _slug(issue["objectiveId"], f"{ctx}.objectiveId")
             if objective_id not in objective_ids:
@@ -1017,6 +1018,21 @@ def parse_scenario_mission(
                 for size in game_sizes
             ):
                 raise ScenarioMissionError(f"{ctx} references absent minimumVictoryPoints")
+        elif "skillFact" in issue:
+            target = _object(issue["skillFact"], {"ruleId", "field", "index"}, set(), ctx)
+            rule_id = _slug(target["ruleId"], f"{ctx}.skillFact.ruleId")
+            field = _choice(
+                target["field"], {"requirements", "effects", "restrictions"},
+                f"{ctx}.skillFact.field",
+            )
+            fact_index = _integer(target["index"], f"{ctx}.skillFact.index", minimum=0)
+            target_rule = next((entry for entry in rules if entry.id == rule_id), None)
+            if (
+                target_rule is None or target_rule.skill_facts is None
+                or fact_index >= len(target_rule.skill_facts[field])
+            ):
+                raise ScenarioMissionError(f"{ctx}.skillFact references an unknown Skill fact")
+            skill_fact = (rule_id, field, fact_index)
         else:
             for configuration in configurations:
                 if not set(points).intersection(configuration.army_points):
@@ -1039,6 +1055,7 @@ def parse_scenario_mission(
                 status=str(issue["status"]),
                 game_size_field=game_size_field,
                 geometry_element_ids=geometry_ids,
+                skill_fact=skill_fact,
             )
         )
 

@@ -679,6 +679,7 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: 12px 18px;
   background: var(--color-surface-subtle);
   color: var(--color-text-heading);
+  font-family: var(--font-family-body);
   font-size: var(--font-size-sm);
   font-weight: 600;
 }

@@ -218,6 +218,7 @@ export function ruleTag(label, kind, {
     "weapon-property": "Weapon Property",
     availability: "Availability",
     division: "Division",
+    provenance: "Source status",
   };
   const badge = document.createElement(href ? "a" : "span");
   badge.className = `rule-tag rule-tag--${kind}`;

@@ -3,6 +3,7 @@ import { ruleTag } from "./maintained-text.js";
 import { skillCategoryBadge } from "./skill-categories.js";
 import { skillReferenceArticle } from "./rules-reference.js";
 import { unitUsageDisclosure, unitUsageTable } from "./unit-list.js";
+import { setupCard, markerCard } from "./scenario-setup.js";
 
 const gallery = document.getElementById("component-gallery");
 const disabled = document.getElementById("gallery-disabled");
@@ -82,6 +83,10 @@ const definition = skillReferenceArticle({
     record: { name: "Example related rule" },
   }],
   citations: [{ source_title: "Illustrative rulebook", page: 12 }],
+  fact_source_issues: [{
+    field: "restrictions", index: 0, status: "needs-verification",
+    href: "#gallery-example-source-issue",
+  }],
 }, {
   titleTag: "h3",
   comparisons: [{
@@ -100,6 +105,12 @@ usage.append(heading, unitUsageDisclosure(
 ));
 definition.insertBefore(usage, definition.querySelector(":scope > .skill-reference-sources"));
 document.getElementById("gallery-definition").append(definition);
+const exampleSourceIssue = document.createElement("p");
+exampleSourceIssue.id = "gallery-example-source-issue";
+exampleSourceIssue.className = "detail-copy";
+exampleSourceIssue.setAttribute("data-provenance", "source-uncertainty");
+exampleSourceIssue.textContent = "Illustrative source uncertainty linked from the example restriction.";
+document.getElementById("gallery-definition").append(exampleSourceIssue);
 
 // Component families describe visual intent rather than treating every utility,
 // pseudo-state or breakpoint as a separate element. The selector inventory below
@@ -153,6 +164,7 @@ const galleryFamilies = [
       "Semantic tags — distinguish Labels, Traits and Weapon Properties while preserving their reference destinations.",
       "Availability and division tags — identify Army occurrence classifications and profile characteristics using the same outlined tag geometry and typed previews on Unit detail pages.",
       "Status badges — warnings and muted historical information; these are not rule categories.",
+      "Source-status tags — a linked Uncertain or Reviewed tag beside a gameplay fact opens its source note.",
       "Maintained references — dotted links and contextual tooltips; previews compose the Standard raised surface with a compact radius and stronger border for legibility. Review-needed indicators identify unresolved source text."
     ],
     "sample": "<div class=\"surface\"><div class=\"surface-body surface-body--compact\"><div class=\"detail-badges\"><span class=\"skill-category-badge skill-category-badge--unclassified\">Unclassified</span><span class=\"status-badge status-badge--warning\">Warning</span><span class=\"status-badge status-badge--muted\">Historical</span><span class=\"badge\">Generic label</span></div><p class=\"detail-copy\"><a class=\"maintained-reference\" href=\"/skills/dodge\">Linked reference</a> · <span class=\"maintained-review-needed\">Review needed</span> · <span class=\"maintained-distance\">4″</span></p></div></div>"
@@ -401,7 +413,7 @@ const galleryFamilies = [
     "pattern": "scenario-(?!decision-|skill-variants).*|table|deployment-a|deployment-b|scoring|objective|guide|measurement|center-measurement|dimension-label|area-size|label",
     "purpose": "Show mission selection, Army Points configuration, table geometry, objectives and marker placement.",
     "primary": "Scenario catalog and Scenario detail pages.",
-    "reason": "The asymmetric setup grid and scalable map convey physical table geometry; source conflicts need a visible warning. The three setup cards use Standard default surfaces, and catalog card headings use Standard titlebars and headings.",
+    "reason": "The asymmetric setup grid and scalable map convey physical table geometry; source conflicts need a visible warning. The three setup cards use Standard default surfaces and Standard titlebars. The setup and physical-marker examples use the production renderers; only the inline map geometry is illustrative.",
     "bases": [["surface",".surface / .surface-titlebar / .catalog-card"],["controls",".configuration-panel / .fact-list"],["type",".detail-source"]],
     "overrides": "Asymmetric setup grid, map sizing and SVG geometry, source-conflict row accent and scenario catalog metadata.",
     "uses": [
@@ -416,7 +428,8 @@ const galleryFamilies = [
         "scenario.js"
       ]
     ],
-    "sample": "<div class=\"surface surface--clipped\"><header class=\"surface-titlebar surface-titlebar--subtle surface-titlebar--ruled\">Example setup</header><dl class=\"fact-list fact-list--technical fact-list--compact fact-list--wrap-label\"><div class=\"fact-row scenario-fact--source-conflict\"><dt>SWC</dt><dd>6</dd></div></dl><p class=\"surface-note surface-note--after\"><a class=\"scenario-swc-source-conflict\" href=\"/scenarios\">Illustrative source conflict</a></p></div><figure class=\"surface surface--clipped scenario-map-card\"><figcaption class=\"surface-titlebar surface-titlebar--subtle surface-titlebar--ruled\">Illustrative map geometry</figcaption><svg class=\"scenario-map\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"Illustrative square battlefield with two deployment zones, scoring area, marker and measurement\"><rect class=\"table\" x=\"0.2\" y=\"0.2\" width=\"47.6\" height=\"47.6\"/><rect class=\"deployment-a\" x=\"0.2\" y=\"0.2\" width=\"47.6\" height=\"12\"/><rect class=\"deployment-b\" x=\"0.2\" y=\"35.8\" width=\"47.6\" height=\"12\"/><rect class=\"scoring\" x=\"18\" y=\"18\" width=\"12\" height=\"12\"/><line class=\"guide\" x1=\"0\" y1=\"24\" x2=\"48\" y2=\"24\"/><circle class=\"objective\" cx=\"24\" cy=\"24\" r=\"1\"/><line class=\"measurement\" x1=\"44\" y1=\"1\" x2=\"44\" y2=\"12\"/><line class=\"center-measurement\" x1=\"24\" y1=\"24\" x2=\"24\" y2=\"36\"/><text class=\"label\" x=\"24\" y=\"6\" text-anchor=\"middle\">Deployment Zone A</text><text class=\"label\" x=\"24\" y=\"42\" text-anchor=\"middle\">Deployment Zone B</text><text class=\"dimension-label\" x=\"45\" y=\"7\">12″</text><text class=\"area-size\" x=\"24\" y=\"28\" text-anchor=\"middle\">12″</text></svg><p class=\"surface-note surface-note--after\">Uses the inline-map compatibility styling. Actual mission maps are standalone, saveable SVG images.</p></figure>"
+    "sample": "<figure class=\"surface surface--clipped scenario-map-card\"><figcaption class=\"surface-titlebar surface-titlebar--subtle surface-titlebar--ruled\">Illustrative map geometry</figcaption><svg class=\"scenario-map\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"Illustrative square battlefield with two deployment zones, scoring area, marker and measurement\"><rect class=\"table\" x=\"0.2\" y=\"0.2\" width=\"47.6\" height=\"47.6\"/><rect class=\"deployment-a\" x=\"0.2\" y=\"0.2\" width=\"47.6\" height=\"12\"/><rect class=\"deployment-b\" x=\"0.2\" y=\"35.8\" width=\"47.6\" height=\"12\"/><rect class=\"scoring\" x=\"18\" y=\"18\" width=\"12\" height=\"12\"/><line class=\"guide\" x1=\"0\" y1=\"24\" x2=\"48\" y2=\"24\"/><circle class=\"objective\" cx=\"24\" cy=\"24\" r=\"1\"/><line class=\"measurement\" x1=\"44\" y1=\"1\" x2=\"44\" y2=\"12\"/><line class=\"center-measurement\" x1=\"24\" y1=\"24\" x2=\"24\" y2=\"36\"/><text class=\"label\" x=\"24\" y=\"6\" text-anchor=\"middle\">Deployment Zone A</text><text class=\"label\" x=\"24\" y=\"42\" text-anchor=\"middle\">Deployment Zone B</text><text class=\"dimension-label\" x=\"45\" y=\"7\">12″</text><text class=\"area-size\" x=\"24\" y=\"28\" text-anchor=\"middle\">12″</text></svg><p class=\"surface-note surface-note--after\">Uses the inline-map compatibility styling. Actual mission maps are standalone, saveable SVG images.</p></figure>",
+    "renderSample": renderScenarioSetupSample
   },
   {
     "id": "decision",
@@ -693,6 +706,41 @@ function galleryList(items) {
   return list;
 }
 
+// Illustrative data, rendered by the same setup and marker cards as live scenarios.
+function renderScenarioSetupSample(sample) {
+  const item = {
+    selected_army_points: 300,
+    setup: {
+      game_size: { swc: 6 },
+      play_requirements: {
+        classifiedObjectives: 1, sharedClassifiedObjectivesPerRound: 2,
+        tacticalObjectives: 0, hvts: 4,
+      },
+      event_context: { reinforcements: { en: "suitable", es: "suitable" } },
+    },
+    placement: {
+      geometry: { table: { width: 48, height: 48 } },
+      marker_dimensions: [{
+        count: 1, name: "Example Antenna Token", diameter_mm: 40,
+        citation: { source_title: "Illustrative source", page: 18 },
+      }],
+    },
+    source_issues: [{
+      status: "needs-verification", gameSizeField: "swc",
+      armyPoints: [300], id: "gallery-example",
+    }],
+  };
+  const grid = document.createElement("div");
+  grid.className = "scenario-setup-grid";
+  const preparation = document.createElement("div");
+  preparation.className = "section-stack";
+  preparation.append(setupCard(item), markerCard(item));
+  grid.append(preparation, sample.firstElementChild);
+  const note = galleryParagraph("Illustrative source conflict only; these values are not a mission definition.", "detail-source");
+  note.id = "scenario-source-issue-gallery-example";
+  sample.replaceChildren(grid, note);
+}
+
 function galleryFamilySection(family) {
   const category = family.reason ? "non-standard" : "standard";
   const container = document.getElementById("gallery-" + category);
@@ -721,6 +769,7 @@ function galleryFamilySection(family) {
     sample.className = "detail-group";
     sample.dataset.gallerySample = family.id;
     sample.innerHTML = family.sample;
+    family.renderSample?.(sample);
     section.append(sample);
   }
   if (family.reason) {

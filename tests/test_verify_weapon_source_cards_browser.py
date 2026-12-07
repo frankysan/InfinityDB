@@ -1180,6 +1180,36 @@ def test_component_gallery_respects_developer_mode(
                     && parent.overflow === 'visible';
             })"""
         )
+        scenario = gallery.locator('[data-gallery-sample="scenario"]')
+        assert scenario.locator(".scenario-setup-card").get_by_role(
+            "heading", name="Forces and table",
+        ).is_visible()
+        assert scenario.locator(".scenario-marker-dimensions").get_by_role(
+            "heading", name="Physical marker sizes",
+        ).is_visible()
+        assert scenario.locator(".scenario-fact--source-conflict").count() == 1
+        assert "40 mm diameter" in scenario.locator(".scenario-marker-dimensions").inner_text()
+        assert scenario.locator(".scenario-setup-grid > .section-stack > .surface").count() == 2
+        assert scenario.locator(".scenario-setup-grid > .scenario-map-card").count() == 1
+        assert scenario.locator(
+            ".scenario-setup-card, .scenario-marker-dimensions, .scenario-map-card"
+        ).evaluate_all(
+            """nodes => {
+                const base = document.querySelector(
+                    '[aria-labelledby="gallery-surface-heading"] .rule-comparison-grid > .surface'
+                );
+                return nodes.length === 3 && nodes.every(node =>
+                    ['border', 'borderRadius', 'backgroundColor', 'boxShadow'].every(property =>
+                        getComputedStyle(node)[property] === getComputedStyle(base)[property]
+                    ) &&
+                    ['fontFamily', 'fontSize', 'fontWeight', 'lineHeight', 'padding',
+                     'backgroundColor', 'color'].every(property =>
+                        getComputedStyle(node.firstElementChild)[property] ===
+                        getComputedStyle(base.firstElementChild)[property]
+                    )
+                );
+            }"""
+        )
         cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
         assert cards.count() == 2
         first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()

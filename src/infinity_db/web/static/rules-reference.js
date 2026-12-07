@@ -205,6 +205,19 @@ function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
   for (const [index, fact] of facts[key].entries()) {
     const item = document.createElement("li");
     appendMaintainedText(item, rule.fact_tokens?.[key]?.[index], fact);
+    const issues = (rule.fact_source_issues || []).filter(
+      (issue) => issue.field === key && issue.index === index,
+    );
+    for (const issue of issues) {
+      const uncertain = issue.status === "needs-verification";
+      const label = uncertain ? "Uncertain" : "Reviewed";
+      const context = issues.length > 1 ? ` (${issue.collection.toUpperCase().replace("-", " ")})` : "";
+      item.append(" ", ruleTag(label + context, "provenance", {
+        href: issue.href,
+        description: uncertain ? "The source meaning is uncertain. Open the source note."
+          : "Open the reviewed source interpretation.",
+      }));
+    }
     list.append(item);
   }
   if (key === "clarifications") group.append(list);

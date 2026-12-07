@@ -123,7 +123,9 @@ def test_its17_akial_local_rule_and_nested_skill_citation_provenance() -> None:
     assert filtering["skillCitations"] == [
         {"sourceId": EN, "page": 34}, {"sourceId": ES, "page": 62},
     ]
-    assert "once per Game Round" in emit["skillFacts"]["requirements"][2]
+    assert "once per Game Round" in emit["skillFacts"]["restrictions"][2]
+    assert len(emit["skillFacts"]["requirements"]) == 2
+    assert not emit["skillFacts"]["clarifications"]
     assert "repeated" in emit["skillFacts"]["effects"][0] or (
         "retried" in emit["skillFacts"]["effects"][0]
     )
@@ -138,11 +140,30 @@ def test_its17_akial_local_rule_and_nested_skill_citation_provenance() -> None:
     issue = issues[0]
     assert issue["id"] == "its17-akial-interference-emit-retries-per-round"
     assert issue["armyPoints"] == SIZES
-    assert issue["objectiveId"] == "common-classified"
+    assert issue["skillFact"] == {
+        "ruleId": "emit-akial-interference", "field": "restrictions", "index": 2,
+    }
     assert issue["status"] == "needs-verification"
     assert "EN p. 34 and ES p. 61" in issue["description"]
     assert "Normal WIP" in issue["description"]
     assert modern["facts"]["mission"]["sourceIssues"][0]["id"] != issue["id"]
+
+
+def test_akial_source_issue_requires_existing_gameplay_fact() -> None:
+    for invalid in (
+        {"ruleId": "missing-skill", "field": "restrictions", "index": 2},
+        {"ruleId": "emit-akial-interference", "field": "clarifications", "index": 0},
+        {"ruleId": "emit-akial-interference", "field": "restrictions", "index": 3},
+        {"ruleId": "emit-akial-interference", "field": "restrictions", "index": -1},
+    ):
+        historical, _ = records()
+        historical["facts"]["mission"]["sourceIssues"][0]["skillFact"] = invalid
+        try:
+            parse_scenario_definition_record(historical)
+        except ValueError as exc:
+            assert "skillFact" in str(exc)
+        else:
+            raise AssertionError(f"Accepted invalid Skill fact target: {invalid}")
 
 
 def test_its17_akial_skill_source_ids_remain_fail_closed() -> None:

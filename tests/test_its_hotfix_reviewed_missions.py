@@ -837,7 +837,9 @@ def test_akial_interference_classified_scoring_and_center_antenna() -> None:
     assert {i["id"] for i in mission["sourceIssues"]} == {
         "emit-once-per-round-vs-retries",
     }
-    assert mission["sourceIssues"][0]["objectiveId"] == "common-classified"
+    assert mission["sourceIssues"][0]["skillFact"] == {
+        "ruleId": "emit-akial-interference", "field": "restrictions", "index": 1,
+    }
     for key, width, height, depth in (
         ("150-points", 24, 32, 8),
         ("200-250-points", 32, 48, 12),

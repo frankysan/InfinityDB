@@ -902,6 +902,77 @@ def chrome() -> Iterator[Any]:
             browser.close()
 
 
+@pytest.fixture(scope="module")
+def akial_source_issue_app(tmp_path_factory: pytest.TempPathFactory) -> Callable[..., Any]:
+    location = tmp_path_factory.mktemp("akial-source-issues")
+    curated = ROOT / "data/curated/its"
+    season_databases = {}
+    for season in ("17", "18"):
+        output = location / f"its_{season}.db"
+        build_its_database(
+            curated / f"n5-its-season-{season}.json",
+            output,
+            shared_library=curated / "shared/its17-scenarios-v1.json" if season == "17" else None,
+        )
+        season_databases[f"its-{season}"] = output
+    return create_app(
+        ROOT / "data/generated/army.db", ROOT / "data/generated/rules_n5.db",
+        season_databases=season_databases,
+    )
+
+
+@pytest.mark.parametrize("width", [1440, 390])
+def test_akial_restriction_links_to_exact_source_issue(
+    akial_source_issue_app: Callable[..., Any], chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, akial_source_issue_app, ORIGIN)
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        for season, issue_id in (
+            ("17", "its17-akial-interference-emit-retries-per-round"),
+            ("18", "emit-once-per-round-vs-retries"),
+        ):
+            anchor = f"#scenario-source-issue-{issue_id}"
+            path = f"/scenarios/akial-interference?collection=its-{season}&army_points=300"
+            page.goto(ORIGIN + path, wait_until="domcontentloaded")
+            skill = page.locator(".scenario-skills .skill-reference-entry").filter(
+                has=page.get_by_role("heading", name="Emit Akial Interference", exact=True),
+            )
+            skill.wait_for(state="visible", timeout=30000)
+            restrictions = skill.locator('[data-rule-fact="restrictions"]')
+            row = restrictions.locator("li").filter(has_text="only once per Game Round")
+            assert row.count() == 1
+            tag = row.get_by_role("link", name="Uncertain", exact=True)
+            assert tag.get_attribute("href") == anchor
+            assert skill.locator('[data-rule-fact="clarifications"]').count() == 0
+            assert "failed" in skill.locator('[data-rule-fact="effects"]').inner_text().lower()
+            note = page.locator(anchor)
+            assert note.count() == 1
+            assert note.get_attribute("data-provenance") == "source-uncertainty"
+            assert "attempts" in note.inner_text()
+            tag.click()
+            assert page.evaluate("location.hash") == anchor
+            assert note.evaluate("node => node.getBoundingClientRect().top < innerHeight")
+            skill_path = f"/skills/its-{season}-akial-interference-emit-akial-interference"
+            page.goto(ORIGIN + skill_path, wait_until="domcontentloaded")
+            link = page.locator('[data-rule-fact="restrictions"]').get_by_role(
+                "link", name="Uncertain", exact=True,
+            )
+            link.wait_for(state="visible", timeout=30000)
+            assert link.get_attribute("href") == path + anchor
+            link.click()
+            page.locator(anchor).wait_for(state="visible", timeout=30000)
+            assert page.evaluate("location.hash") == anchor
+            assert page.locator(anchor).evaluate(
+                "node => node.getBoundingClientRect().top < innerHeight"
+            )
+        assert not errors, errors
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", [1440, 390])
 def test_rules_content_hierarchy_across_palettes(
     scenario_app: Callable[..., Any], chrome: Any, width: int,
@@ -4468,7 +4539,12 @@ def test_core_scenario_marker_sizes_are_visible_and_physically_fixed(
                     ) &&
                     getComputedStyle(node).backgroundColor ===
                         getComputedStyle(nodes[0]).backgroundColor &&
-                    getComputedStyle(node).boxShadow === getComputedStyle(nodes[0]).boxShadow
+                    getComputedStyle(node).boxShadow === getComputedStyle(nodes[0]).boxShadow &&
+                    ['fontFamily', 'fontSize', 'fontWeight', 'lineHeight', 'padding',
+                     'backgroundColor', 'color'].every(property =>
+                        getComputedStyle(node.firstElementChild)[property] ===
+                        getComputedStyle(nodes[0].firstElementChild)[property]
+                    )
                 )"""
             )
             assert page.locator("img.scenario-map").evaluate(

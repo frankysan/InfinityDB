@@ -10467,11 +10467,10 @@
                   "On success, cancel an opponent's accomplished Common Classified Objective sharing a symbol with one previously accomplished by the player. The opponent no longer counts that completion. If neither player has accomplished the chosen card, discard it."
                 ],
                 "restrictions": [
-                  "Each qualifying completed Common card may be selected only once. Private Classified Objectives are excluded."
+                  "Each qualifying completed Common card may be selected only once. Private Classified Objectives are excluded.",
+                  "Each Specialist Troop may Emit Akial Interference only once per Game Round."
                 ],
-                "clarifications": [
-                  "The source also limits each Specialist Troop to one Emission per Game Round; it is unclear whether that limit counts attempts or successful uses."
-                ],
+                "clarifications": [],
                 "sourceNotes": []
               },
               "skillCitations": [
@@ -10549,7 +10548,7 @@
                 350,
                 400
               ],
-              "objectiveId": "common-classified",
+              "skillFact": {"ruleId": "emit-akial-interference", "field": "restrictions", "index": 1},
               "status": "needs-verification",
               "description": "EN/ES p. 95 both limit each Specialist Troop to Emit Akial Interference once per Game Round while allowing repeated failed WIP attempts. The text does not explicitly establish whether the once-per-round restriction counts attempts or successful emissions."
             }

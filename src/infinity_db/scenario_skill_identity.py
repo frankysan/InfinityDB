@@ -172,6 +172,17 @@ def _combined_rule(
             "skill_types": _common([rule.get("skill_types", []) for rule in rules]),
             "labels": _common([rule.get("labels", []) for rule in rules]),
         }
+    # Preserve issue links when a common fact is retained in the combined card.
+    fact_issues = []
+    for rule in rules:
+        for issue in rule.get("fact_source_issues", []):
+            field = issue["field"]
+            fact = rule["facts"][field][issue["index"]]
+            combined = result["facts"].get(field, [])
+            if fact in combined:
+                fact_issues.append({**issue, "index": combined.index(fact)})
+    if fact_issues:
+        result["fact_source_issues"] = deepcopy(_unique(fact_issues))
     result["id"] = f"skill:{slug}"
     result["name"] = name
     scenarios = _contexts(uses, "scenarios")

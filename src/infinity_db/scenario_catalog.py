@@ -441,6 +441,23 @@ class ScenarioCatalog:
                         **({"sharedSkill": deepcopy(rule["sharedSkill"])}
                            if "sharedSkill" in rule else {}),
                     }
+                    fact_issues = []
+                    for issue in _mission(record)["sourceIssues"]:
+                        target = issue.get("skillFact", {})
+                        if target.get("ruleId") != rule["id"]:
+                            continue
+                        points = issue["armyPoints"]
+                        point = 300 if 300 in points else points[0]
+                        collection = publication["collection"]
+                        fact_issues.append({
+                            "field": target["field"], "index": target["index"],
+                            "id": issue["id"], "status": issue["status"],
+                            "collection": collection, "army_points": points,
+                            "href": (f"/scenarios/{scenario_slug}?collection={collection}"
+                                     f"&army_points={point}#scenario-source-issue-{issue['id']}"),
+                        })
+                    if fact_issues:
+                        skill_rule["fact_source_issues"] = fact_issues
                     items.append({
                         "id": slug,
                         "slug": slug,
@@ -807,6 +824,12 @@ class ScenarioCatalog:
                 if scenario_skill is None:
                     raise ValueError(f"Missing scenario Skill {skill_slug!r}")
                 item["skill"] = deepcopy(scenario_skill["rules"][0])
+                if "fact_source_issues" in item["skill"]:
+                    item["skill"]["fact_source_issues"] = [
+                        {**issue, "href": f"#scenario-source-issue-{issue['id']}"}
+                        for issue in item["skill"]["fact_source_issues"]
+                        if army_points in issue["army_points"]
+                    ]
             definition_id = item.get("definitionId")
             if definition_id is not None:
                 rule = rules_by_id.get(str(definition_id))

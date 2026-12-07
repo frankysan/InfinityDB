@@ -305,6 +305,8 @@ function contextualSkillRules(skill) {
         scenarios: [...new Set(rules.flatMap((entry) => entry.scope?.scenarios || []))],
       },
       applicable_scenarios: variant.scenarios,
+      fact_source_issues: [...new Map(rules.flatMap((entry) => entry.fact_source_issues || [])
+        .map((issue) => [JSON.stringify(issue), issue])).values()],
       citations,
     };
     const context = contexts.join(" · ");
