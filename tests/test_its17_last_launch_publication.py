@@ -126,7 +126,7 @@ def test_its17_last_launch_keeps_historical_diameters_and_bilingual_issues() -> 
     assert "ES p. 77" in old["launching-tower-gates"]["paragraphs"][0]
     assert "ES p. 78" in old["dominate-launching-tower"]["paragraphs"][1]
     extract = old["extract-identified-trooper"]
-    assert "ES p. 79" in extract["skillFacts"]["sourceNotes"][0]
+    assert not extract["skillFacts"]["sourceNotes"]
     assert "Peripheral" in extract["paragraphs"][1]
     issues = {
         issue["id"]: issue
@@ -137,6 +137,11 @@ def test_its17_last_launch_keeps_historical_diameters_and_bilingual_issues() -> 
         "its17-last-launch-gate-access-en-es",
         "its17-last-launch-shasvastii-states-en-es",
         "its17-last-launch-peripheral-points-en-es",
+    }
+    peripheral_issue = issues["its17-last-launch-peripheral-points-en-es"]
+    assert "ES p. 79" in peripheral_issue["description"]
+    assert peripheral_issue["skillFact"] == {
+        "ruleId": "extract-identified-trooper", "field": "effects", "index": 1,
     }
     assert all(issue["status"] == "needs-verification" for issue in issues.values())
     assert all(issue["armyPoints"] == SIZES for issue in issues.values())

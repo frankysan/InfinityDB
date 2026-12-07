@@ -418,8 +418,7 @@ function render(skill) {
     for (const rule of skill.rules || []) {
       // The family overview is not an exact playable definition. Its shared
       // facts are already present in each exact context below.
-      const redundantCitations = !rule.facts?.sourceNotes?.length
-        && (rule.citations || []).every((citation) => exactCitations.has(JSON.stringify(citation)));
+      const redundantCitations = (rule.citations || []).every((citation) => exactCitations.has(JSON.stringify(citation)));
       const reference = skillReferenceArticle(
         redundantCitations ? { ...rule, citations: [] } : rule,
         { titleTag: "h2", showDefinition: false, includeApplicability: false },

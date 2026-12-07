@@ -11,6 +11,7 @@ from copy import deepcopy
 from typing import Any
 
 from .domain_slugs import validate_typed_domain_id
+from .maintained_text import validate_source_note_annotations
 from .scenario_geometry import parse_scenario_geometry
 from .scenario_mission import _choice, _condition, _integer, _text
 
@@ -201,8 +202,10 @@ class ScenarioComponents:
                 _choice(item, {"short-skill", "long-skill"}, "Skill component type")
             facts = _object(
                 result["skillFacts"], {"requirements", "effects"},
-                {"restrictions", "clarifications", "sourceNotes"}, "Skill component facts",
+                {"restrictions", "clarifications", "sourceNotes", "sourceNoteAnnotations"},
+                "Skill component facts",
             )
+            validate_source_note_annotations(facts, "Skill component facts")
             for field in (
                 "requirements", "effects", "restrictions", "clarifications", "sourceNotes"
             ):

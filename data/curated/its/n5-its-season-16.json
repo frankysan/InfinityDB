@@ -8800,12 +8800,14 @@
                 "restrictions": [
                   "Each Specialist Troop may declare this Skill once per Game Round. English also prohibits a player from Activating the same Console again until the opponent has Activated it."
                 ],
-                "clarifications": [
-                  "The same printed Skill also permits retries on failure; the interaction with the once-per-round declaration restriction is unresolved. Spanish expressly permits Activating a Console previously Activated by the opponent, without explicitly stating the English restriction on repeated same-player Activation.",
-                  "Spanish specifies [[distance:15:cm]] toward the center rather than up to that distance in English."
+                "clarifications": [],
+                "sourceNoteAnnotations": [
+                  {"status": "context", "targets": []},
+                  {"status": "needs-verification", "targets": [{"field": "effects", "index": 1}]}
                 ],
                 "sourceNotes": [
-                  "Spanish calls the successful Console 'Conectada' while the Skill is 'Activar Consola'."
+                  "Spanish calls the successful Console 'Conectada' while the Skill is 'Activar Consola'.",
+                  "Spanish specifies [[distance:15:cm]] toward the center rather than up to that distance in English."
                 ]
               },
               "paragraphs": [
@@ -8891,7 +8893,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-any-console",
+              "skillFact": {"ruleId": "activate-console", "field": "restrictions", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 21 and ES p. 23 limit declarations to once per Specialist per round yet allow repeated attempts after failure. The interaction is not explicit."
             },
@@ -8905,7 +8907,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-any-console",
+              "skillFact": {"ruleId": "activate-console", "field": "restrictions", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 21 prohibits same-player reactivation until opponent activation; ES p. 23 permits activating a Console previously activated by the opponent without explicitly imposing the same prohibition."
             },
@@ -10514,9 +10516,7 @@
                   "A Trooper participating in a Coordinated Order cannot declare this Skill."
                 ],
                 "clarifications": [],
-                "sourceNotes": [
-                  "EN p. 42 adds the removed Troopers' points (plural); ES p. 58 refers to the removed Trooper's points (singular). Inclusion of extracted Peripheral points is unresolved."
-                ]
+                "sourceNotes": []
               },
               "paragraphs": [
                 "A Trooper carrying an ID Token and in Silhouette contact with the central ID Checker may declare this Attack, Scenario Short Skill, unless participating in a Coordinated Order. Extraction succeeds without a Roll.",
@@ -10601,7 +10601,7 @@
                 350,
                 400
               ],
-              "objectiveId": "extract-more-army-points",
+              "skillFact": {"ruleId": "extract-identified-trooper", "field": "effects", "index": 1},
               "status": "needs-verification",
               "description": "EN p. 42 adds the removed Troopers' points (plural); ES p. 58 refers to the removed Trooper's points (singular). Inclusion of extracted Peripheral points is unresolved."
             }

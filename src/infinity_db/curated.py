@@ -9,7 +9,10 @@ from typing import Any
 
 from infinity_db.domain_slugs import require_domain_slug, validate_typed_domain_id
 from infinity_db.faq_rulings import validate_faq_ruling_facts
-from infinity_db.maintained_text import validate_maintained_text_syntax
+from infinity_db.maintained_text import (
+    validate_maintained_text_syntax,
+    validate_source_note_annotations,
+)
 from infinity_db.rule_relations import RULE_RELATION_TYPES
 from infinity_db.scenario_definition import (
     ScenarioDefinitionError,
@@ -3357,6 +3360,7 @@ def load_curated_document(
             raise ValueError(f"{context}: 'facts.sourceNotes' must be non-empty strings")
         facts = record.get("facts")
         if isinstance(facts, dict):
+            validate_source_note_annotations(facts, f"{context}.facts")
             if "templateDimensions" in facts:
                 if record["id"] != "rule:template-weapons-and-equipment":
                     raise ValueError(

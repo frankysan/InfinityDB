@@ -9,6 +9,8 @@ import json
 import os
 import shutil
 import sqlite3
+import subprocess
+import sys
 import zipfile
 from contextlib import closing
 from datetime import UTC, date, datetime
@@ -464,6 +466,99 @@ def test_pyproject_metadata_migration_preserves_build_identity(project) -> None:
     path.write_text("[invalid", encoding="utf-8")
     with pytest.raises(ValueError):
         validate_build_input_freshness(root / "current.db", root)
+
+
+def test_history_projection_imports_with_only_src_on_path(tmp_path: Path) -> None:
+    root = RELEASE.parent.parent
+    script = f"""
+import sys
+from pathlib import Path
+root = Path({str(root)!r})
+sys.path.insert(0, str(root / "src"))
+assert root not in [Path(entry).resolve() for entry in sys.path]
+from infinity_db.unit_history_storage import prepare_history_projection
+before = list(sys.path)
+prepare_history_projection()
+assert sys.path == before
+from tools.research.project_army_history import build
+from tools.research.summarize_army_history import build as summarize
+from tools.research.render_player_army_history import history_projection
+assert callable(build) and callable(summarize) and callable(history_projection)
+"""
+    result = subprocess.run(
+        [sys.executable, "-I", "-c", script],
+        cwd=tmp_path, capture_output=True, text=True, timeout=30, check=False,
+    )
+    assert result.returncode == 0, result.stderr
+
+
+def test_history_tools_preflight_precedes_generation(
+    project, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root, args = project
+    args.with_unit_history = True
+
+    def missing_tools() -> None:
+        raise ValueError("Simulated unavailable history tools")
+
+    def unexpected_build(*_args: Any) -> int:
+        pytest.fail("History tool import must precede generation")
+
+    monkeypatch.setattr(builder, "prepare_history_projection", missing_tools)
+    with pytest.raises(ValueError, match="Simulated unavailable history tools"):
+        builder.build_database_set(args, unexpected_build, root=root)
+    assert not (root / "local/work/build").exists()
+    assert not args.db_dir.exists()
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows delete-sharing semantics")
+@pytest.mark.parametrize("filename", ["army.db", "rules_n5.db", "its_18_2026.09.11.db"])
+def test_locked_runtime_output_aborts_before_generation(tmp_path: Path, filename: str) -> None:
+    target = tmp_path / "output"
+    target.mkdir()
+    locked = target / filename
+    args = build_parser().parse_args([
+        "build", str(tmp_path / "not-needed.zip"), "--db-dir", str(target),
+    ])
+
+    def unexpected_build(*_args: Any) -> int:
+        pytest.fail("A locked output must abort before generation")
+
+    with closing(sqlite3.connect(locked)) as connection:
+        connection.execute("CREATE TABLE example (value INTEGER)")
+        connection.commit()
+        before = _digests(target)
+        with pytest.raises(ValueError, match="Runtime output cannot be replaced") as exc:
+            builder.build_database_set(args, unexpected_build, root=tmp_path)
+        assert str(locked) in str(exc.value)
+        assert "Stop the local server" in str(exc.value)
+        assert _digests(target) == before
+        assert not (tmp_path / "local/work/build").exists()
+    builder._check_runtime_outputs_replaceable(target)
+    assert _digests(target) == before
+
+
+def test_runtime_publication_rechecks_before_replacing_any_file(
+    project, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root, args = project
+    args.db_dir.mkdir()
+    for name in COMPLETE_RUNTIME_FILES:
+        (args.db_dir / name).write_bytes(name.encode())
+    before = _digests(args.db_dir)
+    monkeypatch.setattr(builder, "_build_rules_and_publications", _fake_rules)
+    checks: list[Path] = []
+
+    def check(target: Path) -> None:
+        checks.append(target)
+        if len(checks) == 2:
+            raise ValueError("Simulated late destination lock")
+
+    monkeypatch.setattr(builder, "_check_runtime_outputs_replaceable", check)
+    with pytest.raises(ValueError, match="Simulated late destination lock"):
+        builder.build_database_set(args, _fake_army, root=root)
+    assert checks == [args.db_dir, args.db_dir]
+    assert _digests(args.db_dir) == before
 
 
 def test_complete_build_publishes_only_selected_files_and_is_repeatable(

@@ -273,7 +273,7 @@ help without inventing a rules definition. Preserve existing reference routes.
 
 **Separate gameplay rules from editorial provenance.** Keep rules players act on
 at normal body size. Source-history, Army/PDF mismatches, and legacy terminology
-belong in `facts.sourceNotes`, rendered in smaller secondary text; retain their
+belong in `facts.sourceNotes`; retain their
 citations and maintained-text references. Do not use a final summary paragraph as
 an implicit source note. Important unresolved *gameplay* ambiguities remain visible
 in normal mode with an intelligible explanation; developer mode is not a way to
@@ -381,10 +381,16 @@ references, with theme tokens and a second cue beyond color:
   by a compact semibold evidence label before the explanation. Do not classify
   unstructured prose by keyword. A curation review date alone is not an
   official rules effective date.
-- **Source history/context:** label editorial `facts.sourceNotes` as
-  **Source context**, in secondary type with a neutral divider, preserving
-  maintained links. Cite sources as **Sources**, without conflating Wiki
-  evidence, PDFs and official Army data.
+- **Skill source notes:** use the Standard source-note card, including for
+  embedded and contextual Skills. Put gameplay in Requirements, Effects or
+  Restrictions; place the explanation of any uncertainty in **Source notes**.
+  Link the exact affected clause with its status tag (Uncertain, Reviewed or
+  Context). Use a titlebar tag for a note about the entire Skill rather than
+  attributing it to an unrelated fact. Unannotated context is neutral, not
+  automatically uncertain. A mission issue already owning the same explanation
+  remains canonical and is linked rather than repeated. Other source history
+  retains its secondary **Source context** presentation. Cite sources separately
+  without conflating Wiki evidence, PDFs and official Army data.
 - **Dated FAQ/errata:** render an actual source-reviewed FAQ in its own
   **FAQ clarifications** section with selected version and linked citation.
   Show a publication date only when independently established. The current FAQ

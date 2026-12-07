@@ -461,6 +461,9 @@ identifies a local scenario Skill by `ruleId`, a gameplay fact `field` (requirem
 restrictions), and its zero-based `index`. The referenced fact must exist. Keep the gameplay
 clause in its appropriate fact group and the explanation of uncertainty in the source issue;
 the UI projects a linked source-status tag beside that fact, not a duplicate clarification.
+Skill-local `sourceNotes` use the shared `sourceNoteAnnotations` contract described
+in the maintained rule model; mission-level `sourceIssues` remain canonical when
+the same discrepancy is already recorded there.
 `needs-verification`
 marks unresolved source uncertainty; `reviewed-resolution` records a maintained interpretation after
 review. Only an objective-scoped `needs-verification` issue may acknowledge an otherwise-invalid

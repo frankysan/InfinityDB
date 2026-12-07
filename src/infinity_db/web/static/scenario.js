@@ -1,7 +1,7 @@
 import { getScenario, getScenarios, getSeasonPolicies } from "./api.js";
 import { distanceUnit } from "./preferences.js";
-import { appendMaintainedText, tagPreview } from "./maintained-text.js";
-import { comparisonSection, ruleContextRestrictionParagraphs, rulesCitationNode, rulesReferenceArticle } from "./rules-reference.js";
+import { appendMaintainedText } from "./maintained-text.js";
+import { comparisonSection, ruleContextRestrictionParagraphs, rulesCitationNode, rulesReferenceArticle, sourceNoteCard } from "./rules-reference.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
 import { readShareState, writeShareState } from "./share-state.js";
 import { collectionLoadMessage, createPanelSwitcher } from "./view-components.js";
@@ -346,31 +346,12 @@ function endSection(item) {
 
 function issuesSection(item) {
   if (!(item.source_issues || []).length) return null;
-  const cards = item.source_issues.map((issue) => {
-    const card = document.createElement("article");
-    card.className = "surface surface--subtle surface--clipped surface-body surface-body--compact scenario-source-issue";
-    card.id = `scenario-source-issue-${issue.id}`;
-    const heading = document.createElement("div");
-    heading.className = "surface-titlebar scenario-source-issue-heading";
-    const title = document.createElement("h3");
-    const reviewed = issue.status === "reviewed-resolution";
-    card.setAttribute("data-provenance", reviewed ? "reviewed-interpretation" : "source-uncertainty");
-    title.className = "surface-title";
-    title.textContent = reviewed ? "Reviewed interpretation" : "Needs verification";
-    const badge = document.createElement("span");
-    badge.className = "detail-badge rule-tag rule-tag--provenance";
-    badge.textContent = reviewed ? "reviewed" : "uncertain";
-    heading.append(title, tagPreview(badge, "Source status", null, reviewed
-      ? "An InfinityDB-reviewed interpretation of the cited publications."
-      : "The cited source information still requires verification."));
-    const copy = document.createElement("p");
-    copy.className = "detail-copy";
-    appendMaintainedText(copy, issue.description_tokens, issue.description);
-    card.append(heading, copy);
-    return card;
-  });
+  const cards = item.source_issues.map((issue) => sourceNoteCard(issue, {
+    id: `scenario-source-issue-${issue.id}`, className: "scenario-source-issue",
+  }));
   return section("Source notes", ...cards);
 }
+
 
 function sourcesSection(item) {
   if (!(item.citations || []).length) return null;

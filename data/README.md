@@ -502,9 +502,16 @@ The builder validates all
 six runtime databases, cross-domain references and source/build provenance,
 checks that its inputs remain unchanged, then replaces the selected set and
 discards intermediates.
+Unit history publication resolves its checkout-local research modules explicitly,
+including when launched through the installed console entry point. The builder
+checks their availability before generation when Unit history is enabled.
 Generation/validation failure before replacement preserves destination bytes.
-Unrelated destination files are preserved. Stop serving before rebuilding; a
-mid-replacement interruption leaves an invalid mixed set, recovered by rerun.
+Unrelated destination files are preserved. Stop serving before rebuilding.
+On Windows the builder checks delete-sharing access for all existing runtime
+outputs and obsolete files before generation, and repeats the check immediately
+before publication. A blocked file aborts with its path and instructions to close
+applications using it. The check is non-destructive; a lock acquired after the
+final check can still interrupt replacement, leaving a mixed set recovered by rerun.
 
 Normal serving opens only that completed directory. Precedence is explicit
 `serve --db-dir PATH`, `INFINITY_DB_DB_DIR`, then `data/generated/` relative

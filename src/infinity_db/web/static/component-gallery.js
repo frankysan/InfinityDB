@@ -74,7 +74,12 @@ const definition = skillReferenceArticle({
     effects: ["Example effect with **emphasized text**.", "A longer line to demonstrate wrapping on narrow screens."],
     restrictions: ["Example restriction."],
     clarifications: ["An illustrative clarification outside the definition card."],
-    sourceNotes: ["Illustrative source context."],
+    sourceNotes: ["Illustrative source uncertainty linked from the example restriction.", "Illustrative source context.", "Illustrative reviewed interpretation of the example requirement."],
+    sourceNoteAnnotations: [
+      { status: "needs-verification", targets: [{ field: "restrictions", index: 0 }] },
+      { status: "context", targets: [] },
+      { status: "reviewed-resolution", targets: [{ field: "requirements", index: 0 }] },
+    ],
   },
   display_relations: [{
     presentation: {
@@ -84,10 +89,6 @@ const definition = skillReferenceArticle({
     record: { name: "Example related rule" },
   }],
   citations: [{ source_title: "Illustrative rulebook", page: 12 }],
-  fact_source_issues: [{
-    field: "restrictions", index: 0, status: "needs-verification",
-    href: "#gallery-example-source-issue",
-  }],
 }, {
   titleTag: "h3",
   comparisons: [{
@@ -106,12 +107,6 @@ usage.append(heading, unitUsageDisclosure(
 ));
 definition.insertBefore(usage, definition.querySelector(":scope > .skill-reference-sources"));
 document.getElementById("gallery-definition").append(definition);
-const exampleSourceIssue = document.createElement("p");
-exampleSourceIssue.id = "gallery-example-source-issue";
-exampleSourceIssue.className = "detail-copy";
-exampleSourceIssue.setAttribute("data-provenance", "source-uncertainty");
-exampleSourceIssue.textContent = "Illustrative source uncertainty linked from the example restriction.";
-document.getElementById("gallery-definition").append(exampleSourceIssue);
 
 // Component families describe visual intent rather than treating every utility,
 // pseudo-state or breakpoint as a separate element. The selector inventory below
@@ -166,7 +161,7 @@ const galleryFamilies = [
       "Semantic tags — distinguish Labels, Traits and Weapon Properties while preserving their reference destinations.",
       "Availability and division tags — identify Army occurrence classifications and profile characteristics using the same outlined tag geometry and typed previews on Unit detail pages.",
       "Status badges — warnings and muted historical information; these are not rule categories.",
-      "Source-status tags — a linked Uncertain or Reviewed tag beside a gameplay fact opens its source note.",
+      "Source-status tags — a linked Uncertain, Reviewed or Context tag opens the shared source-note card. Fact-specific tags sit beside the affected clause; whole-Skill notes link from the titlebar.",
       "Objective tags — maximum OP in the titlebar, distinct scoring timing and any per-round limit inside the card. See the Scenario objectives examples.",
       "Maintained references — dotted links and contextual tooltips; previews compose the Standard raised surface with a compact radius and stronger border for legibility. Review-needed indicators identify unresolved source text."
     ],
@@ -209,14 +204,14 @@ const galleryFamilies = [
   {
     "id": "definition",
     "title": "Reference detail composition",
-    "pattern": "rules-.*|reference-(?:card|description|source-group)|skill-card|skill-reference-.*|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
+    "pattern": "rules-.*|reference-(?:card|description|source-group)|skill-card|skill-reference-.*|skill-source-notes|source-note-card|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
     "purpose": "Compose a definition with facts, comparison, related rules, Uses and Sources in a common reading order.",
     "primary": "Skill, Equipment, Weapon and other reference detail pages.",
     "notes": [
       "Definition card — the rule's name, tags, description, Requirements, Effects and Restrictions.",
       "Comparison and Related rules — peer supplemental sections that stack on narrow viewports.",
       "Uses — expandable production-rendered links to entities using the definition.",
-      "Sources — provenance and citations at the end of the definition.",
+      "Sources — provenance and citations at the end of the definition. Skill source notes use the same cards as scenario source issues, with exact clause or header links.",
       "Evidence blocks — reviewed explanation, source example, interpretation, FAQ, source discrepancy and uncertainty each have distinct semantic treatment."
     ],
     "sample": "<div class=\"surface-body surface-body--flow\"><div data-provenance=\"reviewed-explanation\"><p class=\"detail-copy\">Reviewed explanation</p><p class=\"rules-provenance-caption\">Interpretive explanation supported by review.</p></div><div data-provenance=\"source-example\"><p class=\"detail-copy\">Source example — illustrative example from a publication.</p></div><div data-provenance=\"reviewed-interpretation\"><p class=\"detail-copy\">Reviewed interpretation — distinguish interpretation from source wording.</p></div><div data-provenance=\"source-faq\"><p class=\"detail-copy\">Source FAQ — official question and answer.</p></div><div data-provenance=\"source-discrepancy\"><p class=\"detail-copy\">Source discrepancy — official sources disagree.</p></div><div data-provenance=\"source-uncertainty\"><p class=\"detail-copy\">Source uncertainty — the evidence is not definitive.</p></div></div>"

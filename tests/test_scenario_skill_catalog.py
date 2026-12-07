@@ -385,8 +385,11 @@ def test_reviewed_action_pins_and_distinct_source_ambiguities(app):
     status, pinned = _get(app, "/api/skills/its-18-data-harvest-extract-data-harvester")
     assert status == 200
     assert {citation["page"] for citation in pinned["rules"][0]["citations"]} == {68}
-    assert any("Silhouette contact" in note
-               for note in pinned["rules"][0]["facts"]["sourceNotes"])
+    rule = pinned["rules"][0]
+    assert not rule["facts"]["sourceNotes"]
+    assert any(issue["id"] == "extract-contact-bilingual"
+               and issue["field"] == "requirements" and issue["index"] == 0
+               for issue in rule["fact_source_issues"])
 
     status, hardlock = _get(app, "/api/skills/its-18-hardlock-activate-console")
     assert status == 200
@@ -397,7 +400,10 @@ def test_reviewed_action_pins_and_distinct_source_ambiguities(app):
     status, b_pong = _get(app, "/api/skills/its-18-b-pong-activate-console")
     assert status == 200
     assert b_pong["rules"][0]["facts"]["restrictions"]
-    assert b_pong["rules"][0]["facts"]["clarifications"]
+    assert not b_pong["rules"][0]["facts"]["clarifications"]
+    assert {issue["id"] for issue in b_pong["rules"][0]["fact_source_issues"]} == {
+        "console-requirements-bilingual", "magnetize-distance-bilingual",
+    }
 
 
 def test_all_its18_scenario_actions_have_exact_bilingual_source_pages(app):
@@ -496,7 +502,10 @@ def test_destroyed_antenna_and_supply_pickup_variants_are_distinct(app, its17_ap
     _, historic = _get(its17_app, "/api/skills/its-17-provisioning-pickup-supply-boxes")
     modern = current["rules"][0]
     old = historic["rules"][0]
-    assert "any Safe Area" in " ".join(modern["facts"]["sourceNotes"])
+    assert not modern["facts"]["sourceNotes"]
+    assert any(issue["id"] == "safe-area-pickup-bilingual-scope"
+               and issue["field"] == "requirements" and issue["index"] == 1
+               for issue in modern["fact_source_issues"])
     assert "enemy's Safe Area" in " ".join(old["facts"]["requirements"])
     assert [(c["source_id"], c["page"]) for c in old["citations"]] == [
         ("its-season-17-v0.2-en-pdf", 74),

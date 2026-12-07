@@ -1749,7 +1749,11 @@ details[open] > .disclosure-toggle--ruled {
   font-style: italic;
 }
 
-.rules-source-note {
+.source-note-card {
+  scroll-margin-top: 6rem;
+}
+
+p.rules-source-note {
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
   line-height: 1.5;

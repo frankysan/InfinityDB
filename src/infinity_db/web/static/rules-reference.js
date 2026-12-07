@@ -183,6 +183,85 @@ function ruleBadgeRow(rule) {
   return badgeRow;
 }
 
+const sourceStatuses = {
+  context: ["Source context", "Context", "Additional source context; open the source note."],
+  "needs-verification": ["Needs verification", "Uncertain", "The source meaning is uncertain. Open the source note."],
+  "reviewed-resolution": ["Reviewed interpretation", "Reviewed", "Open the reviewed source interpretation."],
+};
+
+function sourceStatusTag(issue, suffix = "") {
+  const [, label, description] = sourceStatuses[issue.status] || sourceStatuses.context;
+  return ruleTag(label + suffix, "provenance", { href: issue.href, description });
+}
+
+// All source notes, including mission issues, use the same evidence-card geometry.
+export function sourceNoteCard(issue, { id, className = "" } = {}) {
+  const [title, , description] = sourceStatuses[issue.status] || sourceStatuses.context;
+  const card = document.createElement("article");
+  card.className = `surface surface--subtle surface--clipped surface-body surface-body--compact source-note-card ${className}`.trim();
+  if (id) card.id = id;
+  if (issue.status === "needs-verification") card.setAttribute("data-provenance", "source-uncertainty");
+  else if (issue.status === "reviewed-resolution") card.setAttribute("data-provenance", "reviewed-interpretation");
+  const heading = document.createElement("div");
+  heading.className = "surface-titlebar";
+  const label = document.createElement("h3");
+  label.className = "surface-title";
+  label.textContent = title;
+  heading.append(label, ruleTag(sourceStatuses[issue.status]?.[1] || "Context", "provenance", { description }));
+  const copy = document.createElement("p");
+  copy.className = "detail-copy";
+  appendMaintainedText(copy, issue.description_tokens, issue.description);
+  card.append(heading, copy);
+  return card;
+}
+
+let sourceNoteSequence = 0;
+
+// Notes own their text once. Links are projected for each rendered card instance,
+// so repeated embedded Skills cannot point to the wrong occurrence.
+function prepareSkillSourceNotes(rule) {
+  const cards = [];
+  const general = [];
+  const factIssues = [...(rule.fact_source_issues || [])];
+  for (const [index, note] of (rule.facts?.sourceNotes || []).entries()) {
+    const annotation = rule.facts.sourceNoteAnnotations?.[index];
+    const id = `skill-source-note-${++sourceNoteSequence}`;
+    const issue = {
+      status: annotation?.status || "context",
+      description: note,
+      description_tokens: rule.fact_tokens?.sourceNotes?.[index],
+      href: `#${id}`,
+    };
+    cards.push(sourceNoteCard(issue, { id, className: "rules-source-note" }));
+    const targets = annotation?.targets || [];
+    if (!targets.length) general.push(issue);
+    else for (const target of targets) factIssues.push({ ...target, status: issue.status, href: issue.href });
+  }
+  return { rule: { ...rule, fact_source_issues: factIssues }, cards, general };
+}
+
+function appendGeneralSourceTags(header, issues) {
+  if (!issues.length) return;
+  const tags = header.querySelector(":scope > .detail-badges") || document.createElement("div");
+  tags.className = "detail-badges";
+  for (const [index, issue] of issues.entries()) {
+    const sameStatus = issues.filter((entry) => entry.status === issue.status).length;
+    tags.append(sourceStatusTag(issue, sameStatus > 1 ? ` (${index + 1})` : ""));
+  }
+  if (!tags.parentElement) header.append(tags);
+}
+
+function appendSkillNoteCards(sources, cards, headingTag) {
+  if (!cards.length) return;
+  const notes = document.createElement("section");
+  notes.className = "detail-fact-group skill-source-notes";
+  const heading = document.createElement(headingTag);
+  heading.className = "detail-fact-heading";
+  heading.textContent = "Source notes";
+  notes.append(heading, ...cards);
+  sources.prepend(notes);
+}
+
 function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
   const facts = rule.facts || {};
   if (!Array.isArray(facts[key]) || !facts[key].length) return;
@@ -209,14 +288,9 @@ function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
       (issue) => issue.field === key && issue.index === index,
     );
     for (const issue of issues) {
-      const uncertain = issue.status === "needs-verification";
-      const label = uncertain ? "Uncertain" : "Reviewed";
-      const context = issues.length > 1 ? ` (${issue.collection.toUpperCase().replace("-", " ")})` : "";
-      item.append(" ", ruleTag(label + context, "provenance", {
-        href: issue.href,
-        description: uncertain ? "The source meaning is uncertain. Open the source note."
-          : "Open the reviewed source interpretation.",
-      }));
+      const context = issues.length > 1 && issue.collection
+        ? ` (${issue.collection.toUpperCase().replace("-", " ")})` : "";
+      item.append(" ", sourceStatusTag(issue, context));
     }
     list.append(item);
   }
@@ -499,6 +573,7 @@ function appendRuleDetails(
     includeCitations = true,
     compactProse = false,
     headingTag = "h4",
+    includeSourceNotes = true,
   } = {},
 ) {
   for (const paragraphTokens of (
@@ -552,7 +627,7 @@ function appendRuleDetails(
   container.append(...beforeRelations);
   appendRuleRelations(relationContainer, rule, headingTag);
 
-  for (const [index, note] of (rule.facts?.sourceNotes || []).entries()) {
+  for (const [index, note] of (includeSourceNotes ? rule.facts?.sourceNotes || [] : []).entries()) {
     const paragraph = document.createElement("p");
     paragraph.className = "rules-source-note";
     const label = document.createElement("strong");
@@ -669,14 +744,21 @@ function ruleTitlebar(rule, titleTag, headerContent = []) {
   return header;
 }
 
-function appendRuleSupplements(container, rule, { includeApplicability, includeLocationDetails, includeCitations = true, headingTag = "h4" }) {
+function appendRuleSupplements(container, rule, { includeApplicability, includeLocationDetails, includeCitations = true, headingTag = "h4", skillNotes = null }) {
   for (const supplement of rule.supplements || []) {
     const supplemental = document.createElement("div");
     supplemental.className = "rules-supplement";
     const supplementTitle = document.createElement(headingTag);
     supplementTitle.textContent = "Additional rules";
     supplemental.append(supplementTitle);
-    appendRuleDetails(supplemental, supplement, { includeApplicability, includeLocationDetails, includeCitations });
+    const prepared = skillNotes ? prepareSkillSourceNotes(supplement) : null;
+    if (prepared) {
+      appendGeneralSourceTags(supplemental, prepared.general);
+      skillNotes.push(...prepared.cards);
+    }
+    appendRuleDetails(supplemental, prepared?.rule || supplement, {
+      includeApplicability, includeLocationDetails, includeCitations, includeSourceNotes: !prepared,
+    });
     container.append(supplemental);
   }
 }
@@ -849,18 +931,24 @@ export function skillReferenceArticle(rule, {
   description.className = "reference-description skill-reference-description";
   const card = document.createElement("div");
   card.className = "surface surface--subtle reference-card skill-card";
-  card.append(ruleTitlebar(rule, titleTag));
+  const prepared = showDefinition
+    ? prepareSkillSourceNotes(rule)
+    : { rule: { ...rule, fact_source_issues: [] }, cards: [], general: [] };
+  const header = ruleTitlebar(rule, titleTag);
+  appendGeneralSourceTags(header, prepared.general);
+  card.append(header);
 
   const sources = document.createElement("section");
   sources.className = "skill-reference-sources reference-source-group";
   const headingTag = titleTag === "h2" ? "h3" : "h4";
   if (showDefinition) article.append(card);
   article.append(...leadingContent);
-  appendRuleDetails(article, rule, {
+  appendRuleDetails(article, prepared.rule, {
     includeBadges: false,
     includeApplicability,
     beforeRelations,
     includeLocationDetails,
+    includeSourceNotes: false,
     summaryContainer: description,
     definitionContainer: card,
     sourceContainer: sources,
@@ -875,7 +963,10 @@ export function skillReferenceArticle(rule, {
     (showDefinition ? card : article).append(footer);
   }
   if (description.childElementCount) article.prepend(description);
-  appendRuleSupplements(article, rule, { includeApplicability, includeLocationDetails, includeCitations, headingTag });
+  appendRuleSupplements(article, rule, {
+    includeApplicability, includeLocationDetails, includeCitations, headingTag, skillNotes: prepared.cards,
+  });
+  appendSkillNoteCards(sources, prepared.cards, headingTag);
   appendComparisons(article, comparisons, headingTag, currentName);
   for (const heading of article.querySelectorAll(
     ":scope > .detail-fact-group > .detail-fact-heading, :scope > .rule-comparison-grid > .detail-fact-group > .detail-fact-heading"

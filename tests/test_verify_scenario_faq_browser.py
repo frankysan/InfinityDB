@@ -128,7 +128,15 @@ def test_known_source_disclosures_normal_browser(
         assert note.count() == 1
         assert note.is_visible()
         content = note.inner_text()
-        assert "Source context:" in content
+        if kind == "skill":
+            assert note.locator(".surface-titlebar .rule-tag--provenance").count() == 1
+            assert note.get_attribute("id")
+            tag = card.locator(f'a[href="#{note.get_attribute("id")}"]')
+            assert tag.count() >= 1
+            tag.first.click()
+            assert page.evaluate("location.hash") == f'#{note.get_attribute("id")}'
+        else:
+            assert "Source context:" in content
         assert all(limit in content for limit in limits), content
         assert "[[" not in content
         assert sources.locator(".rules-source-citations").inner_text().strip()
@@ -256,7 +264,7 @@ def test_embedded_skill_cards(
                 badge.focus()
                 tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
                 assert tooltip.is_visible()
-                assert tooltip.inner_text().startswith(("Skill type:", "Label:"))
+                assert tooltip.inner_text().startswith(("Skill type:", "Label:", "Source status:"))
                 assert len(tooltip.inner_text()) > 20
             if path.startswith("/equipment/"):
                 assert types == ["Short Skill"]

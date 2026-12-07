@@ -481,6 +481,18 @@ These notes do not create typed effects or change source-owned occurrence
 parameters. Engineer's bilingual contact note retains the English-backed
 requirement while identifying the omission on Spanish N5.3 p. 98.
 
+For Skill records, `facts.sourceNoteAnnotations` optionally supplies an ordered
+annotation for each existing string in `facts.sourceNotes`. Each annotation has
+`status` (`context`, `needs-verification`, or `reviewed-resolution`) and `targets`,
+an array of exact `{field, index}` references into requirements, effects,
+restrictions, or clarifications. An empty target list applies to the Skill as a
+whole. Missing annotations mean neutral context, not inferred uncertainty.
+The same contract applies to local scenario `skillFacts`. Keep the note text
+only in `sourceNotes`; status and targets are metadata, not copies of the text.
+Validate the number of annotations, allowed statuses, and existing targets. Use
+an existing scenario `sourceIssues` entry for overlapping mission uncertainty
+rather than creating a second local note.
+
 **Source precedence is applicability-first, not newest-first.** Core
 definitions remain authoritative baseline material. Only a ruling explicitly
 reviewed for the requested rules revision, effective date, and applicable

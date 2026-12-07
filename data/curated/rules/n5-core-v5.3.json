@@ -3363,6 +3363,7 @@
                     "If the Unit Profile lists [[skill:super-jump|Super-Jump]] (Jet Propulsion), the Trooper may freely change direction and heading in mid-air as many times as desired along the declared [[skill:jump|Jump]] trajectory. This is a named variant, not a general benefit of [[skill:super-jump|Super-Jump]]; it does not add [[skill:jump|Jump]] distance or remove the once-per-Order limit.",
                     "Declaring [[skill:jump|Jump]] automatically cancels [[state:prone]], including when its declaration is modified by Super-Jump."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"clarifications","index":1}]}],
                 "sourceNotes": [
                     "English N5.3 p. 113 expressly permits repeated mid-air direction and heading changes for [[skill:super-jump|Super-Jump]] (Jet Propulsion). Spanish N5.3 p. 116 retains less explicit before-landing wording, but its p. 117 trajectory example describes freely varying the path. Both require the complete path to be declared in advance for [[trait:aro|ARO]] purposes; the wording difference does not confer additional movement distance."
                 ]
@@ -11163,6 +11164,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":1}]},{"status":"needs-verification","targets":[{"field":"effects","index":2}]}],
                 "sourceNotes": [
                     "**Target allegiance review (REA-038):** The English N5.3 p. 90 and both captured English/Spanish Wiki Skill requirements omit a general Allied-only gate for direct use. That absence does not itself verify a blanket permission to treat enemy, Neutral, Hostile or scenario targets. Enemy contact normally brings [[state:engaged|Engaged State]] if neither Trooper is Immobilized or Null; contact with a [[state:unconscious|Unconscious]] or Immobilized enemy does not necessarily trigger that condition, but legality of non-Allied treatment still depends on applicable target/scenario rules. No scoped current N5 ruling has established universal eligibility.",
                     "**Unresolved Army reroll notation (SRC-029):** Some imported options list ReRoll -3, while the current N5.3 Skill defines ReRoll WIP=X. The signed -3 does not establish a replacement [[attribute:wip|WIP]] value or the scope of a MOD. This reference retains the literal qualifier without converting it into a fixed WIP, a general WIP MOD or an additional reroll."
@@ -11288,6 +11290,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":1}]},{"status":"needs-verification","targets":[{"field":"effects","index":2}]},{"status":"needs-verification","targets":[{"field":"requirements","index":0}]}],
                 "sourceNotes": [
                     "**Target allegiance review (REA-038):** The English N5.3 p. 91 and both captured English/Spanish Wiki Skill requirements omit a general Allied-only gate for direct use. That absence does not itself verify a blanket permission to treat enemy, Neutral, Hostile or scenario targets. Enemy contact normally brings [[state:engaged|Engaged State]] if neither Trooper is Immobilized or Null; contact with a [[state:unconscious|Unconscious]] or Immobilized enemy does not necessarily trigger that condition, but legality of non-Allied treatment still depends on applicable target/scenario rules. No scoped current N5 ruling has established universal eligibility.",
                     "**Unresolved Army reroll notation (SRC-029):** Some imported profiles list ReRoll -3, while the current N5.3 Skill defines ReRoll WIP=X. The signed -3 does not establish a replacement [[attribute:wip|WIP]] value or the scope of a MOD. This reference retains the literal qualifier without converting it into a fixed WIP, a general WIP MOD or an additional reroll.",
@@ -12700,6 +12703,7 @@
                     "**Several Troopers, Reactive Turn:** select only one Trooper or [[term:peripheral|Peripheral]] in Silhouette contact with the target to make the [[skill:cc-attack|CC Attack]] [[trait:aro|ARO]]. It gains +1 Burst for each ally or [[term:peripheral|Peripheral]] in contact with that target who is neither in [[term:null-state|a Null State]] nor Immobilized and has not declared [[skill:dodge|Dodge]], [[skill:idle|Idle]], or [[skill:reset|Reset]]. These situational bonuses do not change the weapon's stored profile.",
                     "**Contact with an ally in close combat:** a Trooper touching an allied Model in [[state:engaged|Engaged State]] may declare only [[skill:cc-attack|CC Attack]], [[skill:dodge|Dodge]], or another Skill permitted in close combat. This contact does not permit [[skill:doctor|Doctor]] or [[skill:engineer|Engineer]] on that ally while this condition applies."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"effects","index":0}]}],
                 "sourceNotes": [
                     "**Unresolved Army Damage notation (SRC-032):** The Reinforcement profiles for Shona Carano and Chaksa Auxiliars retain [[skill:cc-attack|CC Attack]] (+1 Dam). The current N5.3 sources do not establish how that legacy qualifier maps to Possibility of Survival (PS) or Wounds. No increase or decrease to PS, extra Wound or global attack modifier is inferred."
                 ]
@@ -13790,6 +13794,7 @@
                     "**Mixed-activation example:** A [[skill:peripheral|Peripheral]] and its Controller activate in one Order. The Controller uses [[skill:stealth|Stealth]] while declaring [[skill:move|Move]] outside enemy LoF; the other activated Trooper independently generates a [[trait:aro|ARO]]. The enemy may choose the Stealth user as its target, but that reaction becomes [[skill:idle|Idle]] if the Stealth user only declares Skills that do not grant it a reaction. If the Stealth user declares another Skill that does grant a [[trait:aro|ARO]], the enemy may react normally. A [[trait:aro|ARO]] generated by a different active Trooper is not by itself an exception to Stealth.",
                     "**Stealth in Marker form:** A Trooper using [[skill:stealth|Stealth]] while represented by a Marker must announce that it is using the optional Automatic Skill. Such effects that alter Trooper activation or restrict reactions are declared when used in Marker form; the Marker does not silently gain an unannounced Stealth benefit."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":3}]}],
                 "sourceNotes": [
                     "**FAQ question scope (SRC-025):** The selected English FAQ v0.1 p. 2 asks about multiple activations generally; Spanish v0.1 p. 2 specifies a user outside the reactive Trooper's [[trait:zone-of-control-zc|Zone of Control]] or Hacking Area. Both answers make the [[trait:aro|ARO]] [[skill:idle|Idle]] if the user declares no ARO-enabling Skill. The different question contexts do not establish a contradictory answer or new permission inside those areas."
                 ]
@@ -14671,6 +14676,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":3}]},{"status":"needs-verification","targets":[{"field":"effects","index":3}]}],
                 "sourceNotes": [
                     "**Official N5.3 PDF reading:** English p. 75 explicitly says that Dodge (ARM+3) *always* adds +3 ARM to Saving Rolls when Dodge is declared; Spanish p. 75 likewise uses *siempre* for Esquivar (BLI+3). This changes only the listed Trooper's ARM, not the Dodge PH Roll.",
                     "**Unresolved bilingual Wiki discrepancy:** The archived English Wiki (2026-09-26) and Spanish Wiki (2026-10-09; Modificadores revision 4012, dated 2026-09-08) instead limit +3 ARM/BLI to a failed Dodge PH Roll in their May 2026 Mazebreaker update notes. Both official N5.3 PDFs agree against that condition. InfinityDB adopts the PDF-based wording pending official clarification; the Wiki evidence remains visible."
@@ -18970,6 +18976,7 @@
                     "Infiltration cannot be used to deploy inside the enemy Deployment Zone.",
                     "After a failed Infiltration Roll, the attempted deployment cannot remain in Marker or [[state:hidden-deployment]]."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"effects","index":1}]}],
                 "sourceNotes": [
                     "**Unresolved bare Army reroll (SRC-033):** Some Bandit and Dasyus profiles list ReRoll without the PH=X parameter of the N5.3 [[skill:infiltration|Infiltration]] reroll. The generic reroll wording does not establish which interpretation governs these occurrences. No replacement [[attribute:ph|PH]] value or precedence is inferred; the separately reviewed fixed-PH variants retain their stated values."
                 ]
@@ -20647,6 +20654,7 @@
                 "clarifications": [
                     "For the shared [[rule:guts-roll|Guts Roll]], this Skill's automatic pass is obligatory; the optional [[attribute:wip|WIP]] Roll allows applying the failed-Guts movement on success."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[]}],
                 "sourceNotes": [
                     "**Unresolved Army qualifier (SRC-028):** The Confessor Heavy Spec-Ops profile lists [[skill:religious-troop|Religious Troop]] (Total) beside unqualified [[skill:terrain|Terrain]]. Other source profiles suggest that Total may have been attached to the wrong entry, but no official correction is established. The literal assignments are retained without granting an additional effect or transferring the qualifier to [[skill:terrain|Terrain]]."
                 ]
@@ -23322,6 +23330,7 @@
                 "clarifications": [
                     "These MODs apply to the shared [[rule:guts-roll|Guts Roll]]; modifiers from multiple Journalists are not cumulative."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[]}],
                 "sourceNotes": [
                     "**Unresolved Army qualifier (SRC-027):** One Tohaa Diplomatic Delegate option lists [[skill:journalist|Journalist]] (+3). The current N5.3 definition does not establish an additional profile-specific effect for that qualifier. The ordinary Guts and campaign bonuses remain those stated above; the extra does not establish another bonus or an objective-roll modifier."
                 ]
@@ -24716,6 +24725,7 @@
                 "clarifications": [
                     "This is a single SpecBall drop for the Spec-Ops profile change, not [[skill:request-speedball|Request Speedball]], which calls two different Tokens under its own conditions."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":0}]}],
                 "sourceNotes": [
                     "**English printing discrepancy:** The English N5.3 p. 98 says 'Requesting a Speedball' in the SpecBall Effects introduction. Spanish N5.3 p. 98 instead says 'Solicitar un SpecBall.' The procedure that follows concerns one SpecBall, so the two separate Skill procedures must not be conflated."
                 ]

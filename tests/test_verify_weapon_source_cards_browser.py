@@ -1424,6 +1424,16 @@ def test_component_gallery_respects_developer_mode(
         assert definition.locator(".reference-source-group").inner_text().endswith(
             "Illustrative rulebook, p. 12"
         )
+        notes = definition.locator(".skill-source-notes .source-note-card")
+        assert notes.count() == 3
+        assert notes.filter(has_text="Uncertain").count() == 1
+        assert notes.filter(has_text="Reviewed").count() == 1
+        assert notes.filter(has_text="Context").count() == 1
+        links = definition.locator('.skill-card a[href^="#skill-source-note-"]')
+        assert links.count() == 3
+        for link in links.all():
+            href = link.get_attribute("href")
+            assert href and definition.locator(href).count() == 1
         checkbox = gallery.get_by_role("checkbox", name="Checkbox", exact=True)
         assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
         checkbox.check()

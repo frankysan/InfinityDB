@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from typing import TYPE_CHECKING, Any
 
 from .domain_slugs import require_domain_slug, validate_typed_domain_id
+from .maintained_text import validate_source_note_annotations
 from .scenario_geometry import (
     CircleRegionElement,
     MarkerElement,
@@ -839,9 +840,10 @@ def parse_scenario_mission(
                 raise ScenarioMissionError(f"{ctx}.skillFacts requires skillTypeIds")
             fields = _object(
                 rule["skillFacts"], {"requirements", "effects"},
-                {"restrictions", "clarifications", "sourceNotes"},
+                {"restrictions", "clarifications", "sourceNotes", "sourceNoteAnnotations"},
                 f"{ctx}.skillFacts",
             )
+            validate_source_note_annotations(fields, f"{ctx}.skillFacts")
             skill_facts = {
                 field: tuple(
                     _text(entry, f"{ctx}.skillFacts.{field}")
