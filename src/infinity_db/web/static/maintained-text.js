@@ -219,6 +219,8 @@ export function ruleTag(label, kind, {
     availability: "Availability",
     division: "Division",
     provenance: "Source status",
+    "objective-points": "Objective Points",
+    "objective-timing": "Scoring timing",
   };
   const badge = document.createElement(href ? "a" : "span");
   badge.className = `rule-tag rule-tag--${kind}`;

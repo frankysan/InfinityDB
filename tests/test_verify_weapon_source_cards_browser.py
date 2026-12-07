@@ -1210,6 +1210,47 @@ def test_component_gallery_respects_developer_mode(
                 );
             }"""
         )
+        objectives = scenario.locator(".scenario-objective")
+        assert objectives.count() == 3
+        assert objectives.locator("header .rule-tag--objective-points").all_inner_texts() == [
+            "2 OP max", "6 OP max", "3 OP max",
+        ]
+        timing = objectives.locator(".surface-body .rule-tag--objective-timing")
+        assert timing.all_inner_texts() == [
+            "Scored immediately", "End of each Game Round", "End of game",
+        ]
+        round_caps = objectives.locator(".surface-body .rule-tag--objective-points")
+        assert round_caps.all_inner_texts() == ["2 OP max per round"]
+        assert objectives.locator(".scenario-awards li > strong:first-child").all_inner_texts() == [
+            "2 OP", "2 OP", "3 OP", "1 OP",
+        ]
+        assert objectives.evaluate_all(
+            """nodes => nodes.every(node => {
+                const header = node.querySelector('header');
+                const title = header.firstElementChild.getBoundingClientRect();
+                const tag = header.querySelector('.rule-tag').getBoundingClientRect();
+                return tag.left >= title.right - 1 &&
+                    Math.abs(title.top - tag.top) <= 1 &&
+                    tag.right <= header.getBoundingClientRect().right;
+            })"""
+        )
+        assert timing.evaluate_all(
+            """nodes => {
+                const root = document.documentElement;
+                const original = root.dataset.theme;
+                try {
+                    return ['light', 'dark'].every(theme => {
+                        root.dataset.theme = theme;
+                        return new Set(nodes.map(node =>
+                            getComputedStyle(node).backgroundColor
+                        )).size === 3;
+                    });
+                } finally {
+                    if (original === undefined) delete root.dataset.theme;
+                    else root.dataset.theme = original;
+                }
+            }"""
+        )
         cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
         assert cards.count() == 2
         first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()

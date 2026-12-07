@@ -3764,6 +3764,15 @@ def test_all_24_core_scenario_setups_render_source_backed_browser_contract(
             assert len(svg.findall("{http://www.w3.org/2000/svg}rect[@class='table']")) == 1
             objectives = page.locator(".scenario-objective.reference-card")
             assert objectives.count() == objective_count
+            assert objectives.locator("header .rule-tag--objective-points").count() == (
+                objective_count
+            )
+            assert objectives.locator(".surface-body .rule-tag--objective-timing").count() == (
+                objective_count
+            )
+            assert objectives.locator(".scenario-awards li").count() == objectives.locator(
+                ".scenario-awards li > strong:first-child"
+            ).count()
             assert objectives.locator(":scope > .surface-body > .scenario-awards").count() == (
                 objective_count
             )

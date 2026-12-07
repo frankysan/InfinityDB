@@ -897,6 +897,14 @@ Section headings, surface titlebars, and detail headings have distinct ownership
 
 Surface titlebars should contain information that applies to the whole surface. For example, a record-wide type/classification belongs naturally with the record title when it does not vary by row. Row-specific values belong in the table or detail structure that owns those rows.
 
+Scenario objective cards reserve the upper-right titlebar position for the total
+`x OP max` tag. Every award starts with bold `x OP` followed by an em dash,
+including a single fixed-value award. Each card shows its own scoring timing tag
+(immediate, end of round or end of game) in the body, even when all adjacent cards
+share the timing. A per-round cap is a separate body tag when applicable. Use the
+shared tag geometry and distinct, theme-aware timing colors; never promote timing
+to a shared paragraph outside the cards.
+
 Equivalent catalog/detail pages should place equivalent concepts consistently. A user moving from Skills to Hacking Programs or Equipment should not have to relearn where identity, classification, related rules, usage, or technical metadata appear unless the data genuinely differs.
 
 Use `reading-width` on readable detail sections and bounded prose, independently

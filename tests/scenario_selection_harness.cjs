@@ -1,6 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
+const path = require("node:path");
 
 const scriptPath = process.argv[2];
 if (!scriptPath) throw new Error("Expected scenario.js path");
@@ -57,6 +58,8 @@ const context = vm.createContext({
   createPanelSwitcher: () => (panel) => { panels.push(panel); },
 });
 const code = fs.readFileSync(scriptPath, "utf8").replace(/^import .*;$/gm, "");
+const objectiveSource = path.join(path.dirname(scriptPath), "scenario-objectives.js");
+vm.runInContext(fs.readFileSync(objectiveSource, "utf8").replace(/^import .*;$/gm, "").replace(/^export /gm, ""), context);
 vm.runInContext(code, context, { filename: scriptPath });
 context.render = (item) => renders.push(item.selected_army_points);
 

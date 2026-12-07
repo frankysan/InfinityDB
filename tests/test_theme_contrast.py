@@ -77,6 +77,9 @@ TEXT_CONTRAST_PAIRS = (
     ("settings choice text", "color-nav-choice-muted", "color-nav-control-surface"),
     ("primary button", "color-text-on-action", "color-action-primary"),
     ("warning status", "color-status-warning-text", "color-status-warning-surface"),
+    ("immediate scoring", "color-objective-immediate-text", "color-objective-immediate-surface"),
+    ("round scoring", "color-objective-round-text", "color-objective-round-surface"),
+    ("game scoring", "color-objective-game-text", "color-objective-game-surface"),
     ("rules prose", "color-text-primary", "color-surface-subtle"),
     ("rules source context", "color-text-secondary", "color-surface-subtle"),
     (

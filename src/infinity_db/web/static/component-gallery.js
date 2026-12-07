@@ -4,6 +4,7 @@ import { skillCategoryBadge } from "./skill-categories.js";
 import { skillReferenceArticle } from "./rules-reference.js";
 import { unitUsageDisclosure, unitUsageTable } from "./unit-list.js";
 import { setupCard, markerCard } from "./scenario-setup.js";
+import { appendObjectiveGrid } from "./scenario-objectives.js";
 
 const gallery = document.getElementById("component-gallery");
 const disabled = document.getElementById("gallery-disabled");
@@ -165,6 +166,7 @@ const galleryFamilies = [
       "Availability and division tags — identify Army occurrence classifications and profile characteristics using the same outlined tag geometry and typed previews on Unit detail pages.",
       "Status badges — warnings and muted historical information; these are not rule categories.",
       "Source-status tags — a linked Uncertain or Reviewed tag beside a gameplay fact opens its source note.",
+      "Objective tags — maximum OP in the titlebar, distinct scoring timing and any per-round limit inside the card. See the Scenario objectives examples.",
       "Maintained references — dotted links and contextual tooltips; previews compose the Standard raised surface with a compact radius and stronger border for legibility. Review-needed indicators identify unresolved source text."
     ],
     "sample": "<div class=\"surface\"><div class=\"surface-body surface-body--compact\"><div class=\"detail-badges\"><span class=\"skill-category-badge skill-category-badge--unclassified\">Unclassified</span><span class=\"status-badge status-badge--warning\">Warning</span><span class=\"status-badge status-badge--muted\">Historical</span><span class=\"badge\">Generic label</span></div><p class=\"detail-copy\"><a class=\"maintained-reference\" href=\"/skills/dodge\">Linked reference</a> · <span class=\"maintained-review-needed\">Review needed</span> · <span class=\"maintained-distance\">4″</span></p></div></div>"
@@ -413,7 +415,7 @@ const galleryFamilies = [
     "pattern": "scenario-(?!decision-|skill-variants).*|table|deployment-a|deployment-b|scoring|objective|guide|measurement|center-measurement|dimension-label|area-size|label",
     "purpose": "Show mission selection, Army Points configuration, table geometry, objectives and marker placement.",
     "primary": "Scenario catalog and Scenario detail pages.",
-    "reason": "The asymmetric setup grid and scalable map convey physical table geometry; source conflicts need a visible warning. The three setup cards use Standard default surfaces and Standard titlebars. The setup and physical-marker examples use the production renderers; only the inline map geometry is illustrative.",
+    "reason": "The asymmetric setup grid and scalable map convey physical table geometry; source conflicts need a visible warning. Setup, physical-marker and objective examples use production renderers; map geometry and sample data are illustrative.",
     "bases": [["surface",".surface / .surface-titlebar / .catalog-card"],["controls",".configuration-panel / .fact-list"],["type",".detail-source"]],
     "overrides": "Asymmetric setup grid, map sizing and SVG geometry, source-conflict row accent and scenario catalog metadata.",
     "uses": [
@@ -739,6 +741,19 @@ function renderScenarioSetupSample(sample) {
   const note = galleryParagraph("Illustrative source conflict only; these values are not a mission definition.", "detail-source");
   note.id = "scenario-source-issue-gallery-example";
   sample.replaceChildren(grid, note);
+  const heading = document.createElement("h4");
+  heading.className = "detail-fact-heading";
+  heading.textContent = "Scenario objectives (illustrative)";
+  sample.append(heading);
+  appendObjectiveGrid(sample, [
+    { name: "Activate a Console", timing: "immediate", maximumPoints: 2,
+      awards: [{ objectivePoints: 2, condition: { kind: "reviewed-prose", text: "Activate a Console." } }] },
+    { name: "Dominate a Zone", timing: "end-of-round", maximumPoints: 6, maximumPointsPerRound: 2,
+      awards: [{ objectivePoints: 2, condition: { kind: "reviewed-prose", text: "Dominate the Zone." } }] },
+    { name: "Hold the objective", timing: "end-of-game", maximumPoints: 3,
+      awards: [{ objectivePoints: 3, condition: { kind: "reviewed-prose", text: "Control the objective." } },
+        { objectivePoints: 1, condition: { kind: "reviewed-prose", text: "Contest the objective." } }] },
+  ]);
 }
 
 function galleryFamilySection(family) {

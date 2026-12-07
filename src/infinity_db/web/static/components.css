@@ -664,6 +664,12 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   }
 }
 
+.surface-titlebar--fixed-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+}
+
 .surface-titlebar--baseline {
   align-items: baseline;
 }
@@ -2226,6 +2232,27 @@ details[open] > .disclosure-toggle--ruled {
 
 .rule-tag--provenance {
   box-shadow: inset 0 0 0 1.5px var(--color-tag-provenance);
+}
+
+.rule-tag--objective-timing {
+  background: var(--objective-timing-surface);
+  color: var(--objective-timing-text);
+  box-shadow: inset 0 0 0 1.5px var(--objective-timing-text);
+}
+
+.rule-tag--objective-timing-immediate {
+  --objective-timing-surface: var(--color-objective-immediate-surface);
+  --objective-timing-text: var(--color-objective-immediate-text);
+}
+
+.rule-tag--objective-timing-end-of-round {
+  --objective-timing-surface: var(--color-objective-round-surface);
+  --objective-timing-text: var(--color-objective-round-text);
+}
+
+.rule-tag--objective-timing-end-of-game {
+  --objective-timing-surface: var(--color-objective-game-surface);
+  --objective-timing-text: var(--color-objective-game-text);
 }
 
 .rule-tag--availability,
