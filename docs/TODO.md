@@ -148,9 +148,39 @@ Use these links to jump directly to a workstream:
     baseline failures as well as outdated presentation test contracts. The
     corrected presentation cohort passed 41 tests, including all 26 targeted
     failures. The live Unit relationship cohort also passed after aligning its
-    loopback server backlog with the release browser harness. Complete remaining
-    validation and representative manual visual review before closure; do not
-    treat the full-suite result as passing.
+    loopback server backlog with the release browser harness. The separate
+    validation repair restored the pinned Army audit generation using
+    `tools.testing.prepare_source_audit`, corrected stale Scenario and release
+    CI contracts and verified the intended eight-route semantic baseline
+    migration without changing historical evidence. Focused affected families
+    passed. The first asset-inclusive rerun (2026-12-06) passed 7,392 tests
+    with 268 Chromium slot setup errors and no assertion failures. The
+    documented eight-worker Windows browserlanes configuration eliminated
+    all setup errors: 7,659 passed, 1 failed, 49 skipped, 7 subtests passed.
+    The remaining live-search timeout exposed a lifecycle race: initial
+    pageshow dismissed pending input. Regression cases at 768px and 390px
+    reproduced the defect; dismissal on pageshow is now restricted to
+    restored pages. The asset-inclusive focused rerun passed all 14 cases,
+    including both lifecycle regressions and the original failing viewport.
+    The next full run passed 7,661 tests with one Glossary keyboard
+    navigation timeout, 49 skips and seven passing subtests. The debounced
+    filter replaced the focused matching result; deterministic desktop and
+    mobile regression cases reproduced focus loss. Glossary filtering now
+    retains matching nodes in source order without replacing them.
+    All 40 focused asset-inclusive cases passed, including both new
+    regressions, original keyboard navigation, movement and live search.
+    Ruff, Pyright and documentation checks passed.
+    Reports are retained under `local/reports/checks/`:
+    `full-validation-repair-20261206.txt`,
+    `full-validation-repair-browserlanes-20261206.txt`,
+    `validation-repair-live-search-20261206.txt`,
+    `full-validation-repair-final-20261206.txt`,
+    `validation-repair-glossary-20261207.txt` and
+    `full-validation-repair-20261207.txt` (PASS).
+    The final asset-inclusive Windows browserlanes run on 2026-12-07
+    passed 7,664 tests, with 49 expected skips, seven passing subtests,
+    no failures or setup errors, in 1,996.29 seconds.
+    Representative maintainer visual review remains pending.
   - [x] Extract a reusable, visually identifiable Skill card containing only
     the existing title row (name, labels and Skill types), Requirements,
     Effects and Restrictions. Give the three fact headings distinct,

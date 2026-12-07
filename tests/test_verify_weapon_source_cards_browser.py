@@ -423,6 +423,54 @@ def test_equipment_glossary_reaches_cited_detail_with_keyboard(
         page.close()
 
 
+@pytest.mark.parametrize("width", (1440, 390))
+def test_glossary_filter_preserves_focused_matching_link(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(f"{origin}/glossary", wait_until="domcontentloaded")
+        link = page.locator('#equipment-tinbot header a[href="/equipment/tinbot"]')
+        link.wait_for(state="visible")
+        previous_count = page.locator("#glossary-count").inner_text()
+        previous_ids = page.locator("#glossary-list > article").evaluate_all(
+            "nodes => nodes.map(node => node.id)"
+        )
+        # Focus a matching result before the pending debounced render executes.
+        page.evaluate("""() => {
+            const search = document.querySelector("#glossary-search");
+            search.focus();
+            search.value = "TinBot";
+            search.dispatchEvent(new Event("input", { bubbles: true }));
+            document.querySelector('#equipment-tinbot header a').focus();
+        }""")
+        page.wait_for_function(
+            "previous => document.querySelector('#glossary-count').textContent !== previous",
+            arg=previous_count,
+        )
+        assert link.evaluate("node => document.activeElement === node")
+        assert page.locator("#glossary-list > article").count() < len(previous_ids)
+        # Re-expanding must restore source order without moving the retained link.
+        page.evaluate("""() => {
+            const search = document.querySelector("#glossary-search");
+            search.value = "";
+            search.dispatchEvent(new Event("input", { bubbles: true }));
+        }""")
+        page.wait_for_function(
+            "previous => document.querySelector('#glossary-count').textContent === previous",
+            arg=previous_count,
+        )
+        assert page.locator("#glossary-list > article").evaluate_all(
+            "nodes => nodes.map(node => node.id)"
+        ) == previous_ids
+        assert link.evaluate("node => document.activeElement === node")
+        page.keyboard.press("Enter")
+        page.wait_for_url(f"{origin}/equipment/tinbot")
+        page.locator("#rule-equipment-tinbot").wait_for(state="visible")
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", [1440, 390])
 @pytest.mark.parametrize(("slug", "rule_id", "modes", "pages"), CASES)
 def test_pinned_weapon_modes_rules_links_and_citations(

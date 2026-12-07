@@ -426,12 +426,13 @@ def test_pt_endgame_rules_apply_only_to_the_endgame_source_variant(
             reference for reference in profile["trait_references"]
             if reference["label"] == "Technical Weapon"
         )
-        assert alias == {
+        assert {key: value for key, value in alias.items() if key != "preview_tokens"} == {
             "label": "Technical Weapon",
             "name": "BS Weapon (WIP)",
             "slug": "bs-weapon-wip",
             "source_alias": True,
         }
+        assert alias["preview_tokens"]
     assert profiles[203]["burst"] == "1"
 
 

@@ -541,8 +541,8 @@ def test_complete_set_builder_registers_shared_library_source(
     registration = {"its-17": ("its_17.db", season_relative)}
     monkeypatch.setattr(database_set, "SEASON_DATABASE_SOURCES", registration)
     monkeypatch.setattr(database_set_builder, "SEASON_DATABASE_SOURCES", registration)
-    monkeypatch.setitem(
-        database_set.SEASON_SHARED_LIBRARY_SOURCES, "its-17", library_relative,
+    monkeypatch.setattr(
+        database_set, "SEASON_SHARED_LIBRARY_SOURCES", {"its-17": library_relative},
     )
     stage = tmp_path / "stage"
     stage.mkdir()
@@ -604,12 +604,14 @@ def test_library_registration_cannot_activate_an_unregistered_season(
 ) -> None:
     from infinity_db import database_set
 
+    unknown = "its-999"
+    assert unknown not in database_set.SEASON_DATABASE_SOURCES
     monkeypatch.setitem(
-        database_set.SEASON_SHARED_LIBRARY_SOURCES, "its-16",
+        database_set.SEASON_SHARED_LIBRARY_SOURCES, unknown,
         "data/curated/its/shared/synthetic-library.json",
     )
     with pytest.raises(ValueError, match="unknown season"):
-        database_set.season_shared_library_source("its-16")
+        database_set.season_shared_library_source(unknown)
 
 
 def test_shared_component_versions_and_reference_cycles_are_checked() -> None:

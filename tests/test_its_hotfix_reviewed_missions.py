@@ -56,6 +56,13 @@ def _parts(record: dict) -> tuple[dict, dict[str, dict]]:
     return mission, configs
 
 
+def _assert_standard_specialists(mission: dict) -> None:
+    inclusions = [rule for rule in mission["rules"] if rule["id"] == "specialist-troops"]
+    assert len(inclusions) == 1
+    assert inclusions[0]["definitionId"] == "rule:specialist-troops:standard"
+    assert inclusions[0]["paragraphs"] == []
+
+
 def test_crossing_lines_split_deployment_and_hvt_hotfix() -> None:
     record = _records()["scenario:crossing-lines"]
     mission, configs = _parts(record)
@@ -426,7 +433,7 @@ def test_superiority_four_quadrants_four_consoles_and_bilingual_special_rules() 
     assert "40 mm" in rules["consoles"]
     assert "Both players then count" in rules["hack-consoles"]
     assert "Normal WIP Roll" in rules["hack-consoles"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "+3 and +1SD" in rules["operational-learning"]
     assert "resets after success" in rules["operational-learning"]
     assert "Classified Deck" in rules["hvt-and-classified-deck"]
@@ -530,7 +537,7 @@ def test_uplink_center_objectives_activation_control_and_40mm_tokens() -> None:
         assert "not a Marker" in rules[control_id]
         assert "Silhouette contact" in rules[control_id]
         assert "Null State" in rules[control_id]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "+3 and +1SD" in rules["operational-learning"]
     assert "resets after a successful Roll" in rules["operational-learning"]
     assert "Isolated State" in rules["active-lieutenant"]
@@ -636,7 +643,7 @@ def test_hardlock_beacon_control_console_activation_and_map_geometry() -> None:
     assert "Activated Console" in rules["pick-up-beacon"]
     assert "Baggage" in rules["common-rules-of-beacons"]
     assert "previous player's Activated status is removed" in rules["activate-console"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "Classified Deck is used" in rules["classified-objective"]
     assert [e["id"] for e in mission["endConditions"]] == ["round-limit", "retreat"]
     assert {issue["id"] for issue in mission["sourceIssues"]} == {
@@ -733,7 +740,7 @@ def test_b_pong_scoring_geometry_and_source_disagreements() -> None:
     assert "no Roll required" in rules["relocate-tracking-beacon"]
     assert "Magnetize" in rules["activate-console"]
     assert "Retreat!" in rules["no-quarter"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert len(mission["sourceIssues"]) == 5
     assert {i["id"] for i in mission["sourceIssues"]} == {
         "beacon-bilingual-diameter", "relocate-bilingual-origin",
@@ -825,7 +832,7 @@ def test_akial_interference_classified_scoring_and_center_antenna() -> None:
     assert "cross, gear, globe, reticle" in rules["emit-akial-interference"]
     assert "Common Classified Objective" in rules["filter-signal"]
     assert "Private Classified Objective cannot" in rules["private-classified"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert [e["id"] for e in mission["endConditions"]] == ["round-limit", "retreat"]
     assert {i["id"] for i in mission["sourceIssues"]} == {
         "emit-once-per-round-vs-retries",
@@ -895,7 +902,7 @@ def test_evacuation_civilian_console_positions_and_scoring() -> None:
     assert "CivEvacing" in rules["activate-extraction-console"]
     assert "one of the Civilians or enemy HVTs" in rules["activate-extraction-console"]
     assert "Normal WIP Roll" in rules["activate-extraction-console"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "third and subsequent" in rules["operational-learning"]
     assert [e["id"] for e in mission["endConditions"]] == ["round-limit", "retreat"]
     assert {i["id"] for i in mission["sourceIssues"]} == {
@@ -989,7 +996,7 @@ def test_neutralization_score_caps_regions_and_exact_source_geometry() -> None:
     assert "end of an Order or ARO" in rules["neutralization-areas"]
     assert "not a Marker" in rules["neutralizing-antennas"]
     assert "no enemy Trooper" in rules["neutralizing-antennas"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert [condition["id"] for condition in mission["endConditions"]] == [
         "round-limit", "retreat",
     ]
@@ -1096,7 +1103,7 @@ def test_provisioning_safe_area_scoring_and_source_map_geometry() -> None:
     assert "not a Marker" in rules["control-supply-boxes"]
     assert "wholly outside" in rules["safe-areas"]
     assert "player-placed" in rules["safe-areas"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "+1 Success Die" in rules["operational-learning"]
     assert {issue["id"] for issue in mission["sourceIssues"]} == {
         "emptied-coffin-disposition-bilingual",
@@ -1332,7 +1339,7 @@ def test_data_harvest_six_tokens_scoring_placement_and_source_provenance() -> No
         rules["player-placed-designated-zones"]
     )
     assert "none has a fixed" in rules["player-placed-designated-zones"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert [end["id"] for end in mission["endConditions"]] == ["round-limit", "retreat"]
     assert {issue["id"] for issue in mission["sourceIssues"]} == {
         "extract-contact-bilingual", "neutralize-contact-bilingual",
@@ -1565,7 +1572,7 @@ def test_corporate_appropriation_prototype_outcomes_panoplies_and_geometry() -> 
     assert "Booty Troops" in rules["use-panoply"]
     assert "Unloaded State" in rules["use-panoply"]
     assert "20: TAG" in rules["panoply-chart"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert [end["id"] for end in mission["endConditions"]] == [
         "round-limit", "retreat",
     ]
@@ -1815,7 +1822,7 @@ def test_critical_intervention_fixed_roles_scoring_turrets_and_bilingual_sources
     assert "never in a Marker State" in rules["data-pack"]
     assert "40 mm Inhibitor Antenna" in rules["inhibitor-antenna"]
     assert "activate or deactivate" in rules["use-inhibitor-antenna"]
-    assert "Peripheral (Servant)" in rules["specialist-troops"]
+    _assert_standard_specialists(mission)
     assert "INTELCOM" in rules["intelcom-support-control"]
     assert "Private Information" in rules["intelcom-support-control"]
     assert [end["id"] for end in mission["endConditions"]] == [

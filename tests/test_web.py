@@ -4178,7 +4178,8 @@ def test_compact_navigation_is_closed_when_a_page_is_restored(app: Callable) -> 
         in styles
     )
     assert b'window.addEventListener("pageshow", closeMenu)' in navigation
-    assert b'window.addEventListener("pageshow", closeGlobalSearch)' in navigation
+    assert b'window.addEventListener("pageshow", (event) => {' in navigation
+    assert b"if (event.persisted) closeGlobalSearch();" in navigation
 
 
 def test_soft_navigation_preserves_shell_state_and_disposes_page_handlers(

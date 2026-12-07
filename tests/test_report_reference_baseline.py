@@ -462,12 +462,18 @@ def test_frozen_367_records_join_reviewed_evidence_without_rewriting_tiers() -> 
         # Neither that migration nor V1S-083 grants whole-record approval.
         # Eleven glossary additions contribute seven new source locators.
         # Six Fireteam definitions reuse existing locators.
-        "pendingSourceSections": 837,
+        # Shared Specialist Troops adds the N5.3 Cyberplug restriction locator.
+        "pendingSourceSections": 838,
     }
     historical = {row["id"]: row for row in evidence["historicalRecords"]}
     current = {row["id"]: row for row in evidence["currentRecords"]}
     assert len(historical) == 367 and len(current) == 483
     assert current["rule:special-terrain"]["sourceLocatorCount"] == 2
+    assert ("n5-core-v5.3-pdf", "107", "Peripheral (Cyberplug)") in {
+        (row["sourceId"], row["page"], row["heading"])
+        for row in report["sourceSections"]
+        if "rule:specialist-troops:standard" in row["currentRecordIds"]
+    }
     hackable_locators = {
         (row["sourceId"], row["page"], row["heading"])
         for row in report["sourceSections"]

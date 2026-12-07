@@ -36,7 +36,7 @@ remain separate.
 ## P1 migration semantic baseline
 
 ```powershell
-.\.venv\Scripts\python.exe -m tools.runtime_semantic_baseline --check --db-dir data/generated --baseline tests/fixtures/runtime-semantic-baseline-v1.3.1.json
+.\.venv\Scripts\python.exe -m tools.runtime_semantic_baseline --check --db-dir data/generated --baseline tests/fixtures/runtime-semantic-baseline-v1.4.0-dev.json
 ```
 
 Use the default or explicitly appropriate maintained fixture for the target
@@ -46,6 +46,11 @@ additionally requires matching artifact metadata. See
 `tests/test_runtime_semantic_baseline.py` for guardrails and the
 [historical fixture lineage](https://github.com/frankysan/InfinityDB/blob/4774abde079a0e91ea87c9ee417c4ca1e2429403/docs/testing.md#p1-migration-semantic-baseline)
 for the pinned 41-route migration evidence.
+The v1.4 development fixture retains all 41 probes; the eight changed routes
+were reviewed against the v1.3.1 payloads for the ITS 16 and Survival Horror
+additions, contextual Skills, shared Specialists, catalog comparisons and
+Weapon trait previews. Prior release fixtures and historical mission/SVG
+digests remain unchanged.
 A semantic baseline does not replace source, visual or Docker acceptance.
 
 ## Full Army source-archive provenance tests

@@ -64,7 +64,10 @@ if (globalSearch && globalSearchToggle && globalSearchInput) {
 
   document.addEventListener("infinity:beforenavigation", closeGlobalSearch);
   window.addEventListener("pagehide", closeGlobalSearch);
-  window.addEventListener("pageshow", closeGlobalSearch);
+  window.addEventListener("pageshow", (event) => {
+    // Initial load must not dismiss search input entered before pageshow.
+    if (event.persisted) closeGlobalSearch();
+  });
 }
 
 function setMenuOpen(menu, isOpen) {

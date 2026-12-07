@@ -134,8 +134,21 @@ function render({ reveal = false } = {}) {
   const needle = query.toLocaleLowerCase();
   const visible = items.filter((item) => matches(item, needle));
   elements.count.textContent = `${visible.length.toLocaleString()} term${visible.length === 1 ? "" : "s"}`;
+  const visibleIds = new Set(visible.map(anchorId));
+  for (const node of [...elements.list.children]) {
+    if (!visibleIds.has(node.id)) node.remove();
+  }
+  // The source order is stable. Retain matching entries in place so a pending
+  // filter cannot discard a user's focused result before keyboard activation.
+  let next = elements.list.firstElementChild;
+  for (const item of visible) {
+    if (next?.id === anchorId(item)) {
+      next = next.nextElementSibling;
+    } else {
+      elements.list.insertBefore(entryNode(item), next);
+    }
+  }
   if (!visible.length) return show(elements.empty);
-  elements.list.replaceChildren(...visible.map(entryNode));
   show(elements.list);
   if (reveal) requestAnimationFrame(() => {
     if (!controller.signal.aborted && document.activeElement !== elements.search) revealHashTarget();
