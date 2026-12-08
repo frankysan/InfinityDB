@@ -183,6 +183,17 @@ body size, with semantic links, review coverage, and the record's citations
 intact. Keep rule effects in `facts.effects`; do not move binding game
 conditions into example prose.
 
+For State records, optional `facts.stateSections` explicitly assigns existing
+clauses to Activation, Effects, Restrictions, Cancellation or Clarifications.
+Each key is a lowercase section name and its value is a non-empty array of
+`[field, index]` references into requirements, effects, restrictions or
+clarifications, using zero-based indexes. Unassigned requirements display as
+Activation; other unassigned clauses retain their original sections.
+Assignments must refer to existing clauses and cannot repeat a target.
+When editing or reordering the maintained clauses, review these references
+alongside any source-note targets. This presentation metadata does not repeat
+or replace the source-cited rule text.
+
 The audit lists all review-needed markers separately so reviewed uncertainty remains easy to locate
 and cannot disappear into ordinary prose. Resolve each marker to a typed semantic reference, or to
 ordinary text when manual review proves it is not a reference.

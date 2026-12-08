@@ -13,8 +13,10 @@ import {
   referenceComparisonGroup,
   gameplayVariantRules,
   levelEffectsSection,
+  relatedRuleReferences,
   rulesCitationList,
   rulesReferenceSection,
+  stateReferenceArticle,
   weaponRuleParts,
 } from "./rules-reference.js";
 
@@ -702,22 +704,9 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         && !(reference.kind === "trait" && sourceTraitSlugs.has(reference.id.slice(6)))
       ));
       if (relatedRules.length) {
-        const row = document.createElement("div");
-        row.className = "data-row";
-        const heading = document.createElement("h5");
-        heading.className = "data-row-heading";
-        heading.textContent = "Related rules";
-        const links = document.createElement("p");
-        links.className = "data-row-value";
-        for (const [index, reference] of relatedRules.entries()) {
-          if (index) links.append(" · ");
-          const link = document.createElement("a");
-          link.href = ruleReferenceHref(reference.public_reference);
-          link.textContent = reference.name;
-          links.append(link);
-        }
-        row.append(heading, links);
-        relations.append(row);
+        relations.append(relatedRuleReferences(relatedRules, {
+          headingTag: "h5", includeHeading: !presentation,
+        }));
       }
       if (presentation) {
         for (const [group, destination] of [
@@ -837,7 +826,7 @@ function render(item) {
         ? "Equipment"
         : catalog === "weapons"
           ? "Weapon"
-          : "Weapon trait";
+          : catalog === "states" ? "State" : "Weapon trait";
       meta.textContent = `${domain} #${item.id}${categories ? ` · ${categories}` : ""}`;
     }
   }
@@ -879,13 +868,31 @@ function render(item) {
   const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
   const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
   const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
-  const comparisons = comparisonSection(item.comparisons, "h2", item.name);
+  const stateReference = catalog === "states" && rules?.length === 1
+    ? stateReferenceArticle(rules[0], {
+      titleTag: "h2", comparisons: item.comparisons, currentName: item.name,
+    }) : null;
+  let stateSources = null;
+  if (stateReference) {
+    stateReference.classList.add("reading-width");
+    stateSources = stateReference.querySelector(":scope > .state-reference-sources");
+    if (stateSources) {
+      stateSources.remove();
+      stateSources.classList.add("reading-width");
+      const heading = document.createElement("h2");
+      heading.className = "detail-heading";
+      heading.textContent = "Sources";
+      stateSources.firstElementChild.replaceWith(heading);
+    }
+  }
+  const comparisons = stateReference ? null : comparisonSection(item.comparisons, "h2", item.name);
   const comparisonGrid = referenceComparisonGroup(comparisons, modeRelations);
   content.replaceChildren(
     ...(catalog === "weapons" ? [weaponPresentation.description] : []),
     ...(profiles ? [profiles] : []),
     ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
+    ...(stateReference ? [stateReference] : []),
+    ...(!stateReference && catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
       pageTitle: catalog === "weapons" ? item.name : null,
     })] : []),
     ...(modeSupplements ? [modeSupplements] : []),
@@ -907,6 +914,7 @@ function render(item) {
     ...(sections.length ? [catalog === "traits" ? traitUsageSectionGroup(item) : usageSectionGroup(sections)] : []),
     ...(catalog !== "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
     ...(modeSources ? [modeSources] : []),
+    ...(stateSources ? [stateSources] : []),
   );
   content.hidden = false;
   status.hidden = true;

@@ -152,6 +152,81 @@ def test_known_source_disclosures_normal_browser(
         page.close()
 
 
+@pytest.mark.parametrize(("width", "theme"), ((1440, "light"), (390, "dark"), (320, "light")))
+def test_state_definition_card_sections(
+    release_scenario_app: Callable[..., Any], chrome: Any,
+    width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    page.add_init_script(f"sessionStorage.setItem('infinity-db-theme', '{theme}');")
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        # The card owns its spacing even outside a surrounding rules-reference.
+        spacing_script = """card => {
+            const properties = ["marginBlockStart", "marginBlockEnd", "paddingBlockStart",
+                "paddingBlockEnd", "paddingInlineStart", "paddingInlineEnd", "rowGap"];
+            const spacing = node => properties.map(key => getComputedStyle(node)[key]);
+            return [...card.querySelectorAll(
+                ":scope > header, :scope > header .detail-badges, " +
+                ":scope > .detail-fact-group:first-of-type"
+            )].map(spacing);
+        }"""
+        response = page.goto(f"{ORIGIN}/skills/climb")
+        assert response is not None and response.status == 200
+        skill_card = page.locator("#skill-content .skill-card.rule-definition-card").first
+        skill_card.wait_for(state="visible", timeout=30000)
+        skill_spacing = skill_card.evaluate(spacing_script)
+        skill_list = skill_card.locator(":scope > .detail-fact-group > .detail-list").first
+        list_spacing = skill_list.evaluate(
+            "node => [getComputedStyle(node).marginBlockStart, "
+            "getComputedStyle(node).marginBlockEnd, getComputedStyle(node).padding]"
+        )
+        assert list_spacing[:2] == ["0px", "0px"]
+        for slug in ("camouflaged", "casevac", "its-17-casevac"):
+            response = page.goto(f"{ORIGIN}/states/{slug}")
+            assert response is not None and response.status == 200
+            card = page.locator("#item-content .state-card.rule-definition-card")
+            card.wait_for(state="visible", timeout=30000)
+            if slug == "camouflaged":
+                assert card.evaluate(spacing_script) == skill_spacing
+            assert card.locator(":scope > .detail-fact-group > .detail-list").evaluate_all(
+                """nodes => nodes.map(node => {
+                    const style = getComputedStyle(node);
+                    return [style.marginBlockStart, style.marginBlockEnd, style.padding];
+                })"""
+            ) == [list_spacing] * 4
+            headings = card.locator(":scope > [data-rule-fact] > .detail-fact-heading")
+            assert headings.all_inner_texts() == [
+                "Activation", "Effects", "Restrictions", "Cancellation",
+            ]
+            assert len(set(headings.evaluate_all(
+                "nodes => nodes.map(node => getComputedStyle(node).backgroundColor)"
+            ))) == 4
+            cancellation = card.locator('[data-rule-fact="cancellation"]')
+            if slug == "camouflaged":
+                assert "entire declared Order" in cancellation.inner_text()
+                assert cancellation.locator('a[href="/skills/discover"]').count() >= 1
+                assert "Deployment Phase" in card.locator(
+                    '[data-rule-fact="activation"]'
+                ).inner_text()
+            else:
+                assert "Impetuous Phase" in cancellation.inner_text()
+                assert "Impetuous Phase" not in card.locator(
+                    '[data-rule-fact="effects"]'
+                ).inner_text()
+            assert card.locator(".rules-source-citations, .rules-relations").count() == 0
+            sources = page.locator("#item-content > .state-reference-sources")
+            assert sources.locator(".rules-source-citations").count() >= 1
+            assert sources.evaluate("node => node === node.parentElement.lastElementChild")
+            assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        assert not errors, errors
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", (1440, 390, 320))
 @pytest.mark.parametrize("theme", ("light", "dark"))
 def test_dodge_skill_card_definition_and_reference_are_separate(
@@ -352,6 +427,46 @@ def test_contextual_skill_layout(
                 "node => node.compareDocumentPosition("
                 "document.querySelector('.catalog-comparisons')) & Node.DOCUMENT_POSITION_FOLLOWING"
             )
+        assert not errors, errors
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize(("width", "theme"), ((1440, "light"), (390, "dark"), (320, "light")))
+def test_related_rules_share_layout_across_reference_pages(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    page.add_init_script(f"sessionStorage.setItem('infinity-db-theme', '{theme}');")
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        baseline = None
+        for route in ("/skills/climb", "/states/camouflaged", "/equipment/multispectral-visor"):
+            response = page.goto(f"{ORIGIN}{route}")
+            assert response is not None and response.status == 200
+            section = page.locator(".rules-relations").first
+            section.wait_for(state="visible", timeout=30000)
+            signature = section.evaluate("""section => {
+                const props = ["marginBlockStart", "marginBlockEnd", "rowGap",
+                    "paddingInlineStart", "fontSize", "fontWeight", "color", "lineHeight"];
+                return [":scope", ":scope > .detail-fact-heading",
+                    ".rules-relation-group", ".rules-relation-group-heading", ".detail-list"]
+                    .map(selector => {
+                        const node = selector === ":scope"
+                            ? section : section.querySelector(selector);
+                        const style = getComputedStyle(node);
+                        return props.map(key => style[key]);
+                    });
+            }""")
+            assert signature[3][:2] == signature[4][:2] == ["0px", "0px"]
+            if baseline is None:
+                baseline = signature
+            else:
+                assert signature == baseline, route
+            assert section.locator(".rules-relation-group .detail-list a").count() > 0
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         assert not errors, errors
     finally:
         page.close()

@@ -6,7 +6,7 @@ from wsgiref.util import setup_testing_defaults
 
 import pytest
 
-from infinity_db.curated import load_curated_directory
+from infinity_db.curated import _validate_state_sections, load_curated_directory
 from infinity_db.rules_database import RulesDatabase, export_rules_database
 from infinity_db.state_catalog import StateCatalog
 from infinity_db.web import create_app
@@ -38,6 +38,16 @@ def test_state_catalog_exposes_reviewed_states_and_reverse_relations(tmp_path: P
     assert "targeted" in states
     assert "unloaded" in states
     assert states["unconscious"]["name"] == "Unconscious State"
+
+    camouflage = catalog.get_state("camouflaged")
+    assert camouflage is not None
+    facts = camouflage["rules"][0]["facts"]
+    sections = facts["stateSections"]
+    assert sections["activation"] == [["restrictions", 4]]
+    assert sections["cancellation"] == [
+        ["effects", 1], ["clarifications", 0], ["clarifications", 1],
+    ]
+    assert "entire declared Order" in facts["clarifications"][1]
 
     unconscious = catalog.get_state("unconscious")
     assert unconscious is not None
@@ -71,6 +81,20 @@ def test_state_catalog_exposes_reviewed_states_and_reverse_relations(tmp_path: P
     assert ("enters-state", "inbound", "skill:suppressive-fire") in suppressive_relations
     assert ("cancels-state", "inbound", "state:dead") in suppressive_relations
     assert ("cancels-state", "inbound", "state:retreat") in suppressive_relations
+
+
+@pytest.mark.parametrize("assignments", [
+    {"unknown": [["effects", 0]]},
+    {"cancellation": []},
+    {"cancellation": [["effects", 1]]},
+    {"cancellation": [["effects", True]]},
+    {"cancellation": [["effects", 0]], "activation": [["effects", 0]]},
+])
+def test_state_section_assignments_reject_invalid_targets(assignments: dict[str, Any]) -> None:
+    with pytest.raises(ValueError, match="stateSections"):
+        _validate_state_sections(
+            {"effects": ["A clause."], "stateSections": assignments}, "test",
+        )
 
 
 def test_isolated_state_fireteam_and_coordinated_order_navigation_source_boundary(

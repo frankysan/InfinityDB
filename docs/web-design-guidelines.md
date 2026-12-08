@@ -211,6 +211,24 @@ supplemental material outside the card, and label embedded source sections
 with the owning definition's name (Sources — Name). Do not infer a Skill type from
 prose or apply the Skill card to passive Equipment or other rule kinds.
 
+**Related rules:** Render relationship groups with the same shared section
+heading, group headings and compact lists on standalone and embedded references.
+The component owns its list and heading margins; surrounding page wrappers do
+not determine its internal spacing. Weapon profile references use the same list
+presentation, retaining their exact profile ownership without invented
+relationship labels.
+
+**State definition cards:** Compose the same Standard rule-definition card and
+reference stack as Skills. The shared titlebar and fact-list styles own their
+spacing independently of the surrounding page or reference wrapper. Use
+Activation, Effects, optional Restrictions and
+Cancellation, in that order; omit empty sections. Activation uses the Requirements
+accent and Cancellation uses a distinct blue accent. Keep remaining reviewed
+clarifications, related rules and restrictions-chart context outside the card;
+place Sources last. Explicit State section assignments reference original
+maintained fact fields and indexes so citations, inline links and source-note
+targets remain stable. Do not infer cancellation from keyword matches.
+
 **Weapon family cards:** Keep all chart modes visible within one distinct card
 with the Skill card's theme-aware outline and shadow. Render separate mode blocks,
 with aligned statistics and range bands alongside one another when space allows

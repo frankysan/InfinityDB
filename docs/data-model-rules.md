@@ -493,6 +493,12 @@ Validate the number of annotations, allowed statuses, and existing targets. Use
 an existing scenario `sourceIssues` entry for overlapping mission uncertainty
 rather than creating a second local note.
 
+State cards project the existing maintained fact arrays into State-specific
+sections using validated `facts.stateSections` assignments. Original fields and
+indexes remain authoritative for text, semantic tokens, and source-note targets;
+the display assignment does not alter the rule graph or add a new gameplay fact.
+See the [curated authoring contract](../data/curated/README.md).
+
 **Source precedence is applicability-first, not newest-first.** Core
 definitions remain authoritative baseline material. Only a ruling explicitly
 reviewed for the requested rules revision, effective date, and applicable

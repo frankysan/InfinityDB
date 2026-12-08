@@ -2952,6 +2952,33 @@ def _validate_controller_eligibility(value: object, context: str) -> set[str]:
     )
 
 
+def _validate_state_sections(facts: dict[str, Any], context: str) -> None:
+    """Validate presentation assignments without duplicating maintained clauses."""
+    sections = facts["stateSections"]
+    if not isinstance(sections, dict) or not sections or set(sections) - {
+        "activation", "effects", "restrictions", "cancellation", "clarifications",
+    }:
+        raise ValueError(f"{context}.stateSections: invalid section names")
+    seen: set[tuple[str, int]] = set()
+    for section, references in sections.items():
+        if not isinstance(references, list) or not references:
+            raise ValueError(f"{context}.stateSections.{section}: expected fact references")
+        for reference in references:
+            if not isinstance(reference, list) or len(reference) != 2:
+                raise ValueError(f"{context}.stateSections.{section}: invalid fact reference")
+            field, index = reference
+            if (
+                field not in ("requirements", "effects", "restrictions", "clarifications")
+                or type(index) is not int or index < 0
+                or not isinstance(facts.get(field), list)
+                or index >= len(facts[field])
+                or not isinstance(facts[field][index], str)
+                or (field, index) in seen
+            ):
+                raise ValueError(f"{context}.stateSections.{section}: unknown or repeated fact")
+            seen.add((field, index))
+
+
 def _validate_peripheral_type_facts(facts: object, context: str) -> set[str]:
     if not isinstance(facts, dict):
         raise ValueError(f"{context}: Peripheral type 'facts' must be an object")
@@ -3361,6 +3388,10 @@ def load_curated_document(
         facts = record.get("facts")
         if isinstance(facts, dict):
             validate_source_note_annotations(facts, f"{context}.facts")
+            if "stateSections" in facts:
+                if record["kind"] != "state":
+                    raise ValueError(f"{context}.facts.stateSections: only States may own sections")
+                _validate_state_sections(facts, f"{context}.facts")
             if "templateDimensions" in facts:
                 if record["id"] != "rule:template-weapons-and-equipment":
                     raise ValueError(

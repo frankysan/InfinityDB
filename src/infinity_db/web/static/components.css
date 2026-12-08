@@ -1623,8 +1623,9 @@ details[open] > .disclosure-toggle--ruled {
 }
 
 /* Keep linked rule cards visible below the sticky navigation bar. */
-.rules-reference :is(.detail-section, .skill-reference-entry)[id],
-.rules-card-stack :is(.detail-section, .skill-reference-entry, .rule-prose)[id] {
+.rules-reference :is(.detail-section, .rule-definition-entry)[id],
+.rules-card-stack :is(.detail-section, .rule-definition-entry, .rule-prose)[id],
+.rule-definition-entry[id] {
   scroll-margin-top: 6rem;
 }
 
@@ -1777,17 +1778,18 @@ p.rules-source-note {
 }
 
 .rules-card-titlebar .detail-badges {
+  margin: 0;
   flex: 0 1 auto;
   justify-content: flex-end;
 }
 
-.skill-reference-entry {
+.rule-definition-entry {
   display: grid;
   gap: var(--reference-section-gap, var(--space-2));
   min-width: 0;
 }
 
-.skill-reference-links {
+.rule-definition-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
@@ -1865,36 +1867,36 @@ p.rules-source-note {
   font-size: var(--font-size-lg);
 }
 
-.skill-card {
-  --color-skill-requirements: var(--color-status-warning-indicator);
-  --color-skill-effects: var(--color-status-history-addition);
-  --color-skill-restrictions: var(--color-status-history-removal);
-}
-
-.skill-card > .detail-fact-group {
+.rule-definition-card > .detail-fact-group {
   gap: 0;
+  --rule-fact-accent: var(--color-border-strong);
 }
 
-.skill-card > [data-rule-fact="requirements"] {
-  --skill-fact-accent: var(--color-skill-requirements);
+.rule-definition-card > :is([data-rule-fact="requirements"], [data-rule-fact="activation"]) {
+  --rule-fact-accent: var(--color-status-warning-indicator);
 }
 
-.skill-card > [data-rule-fact="effects"] {
-  --skill-fact-accent: var(--color-skill-effects);
+.rule-definition-card > [data-rule-fact="effects"] {
+  --rule-fact-accent: var(--color-status-history-addition);
 }
 
-.skill-card > [data-rule-fact="restrictions"] {
-  --skill-fact-accent: var(--color-skill-restrictions);
+.rule-definition-card > [data-rule-fact="restrictions"] {
+  --rule-fact-accent: var(--color-status-history-removal);
 }
 
-.skill-card > .detail-fact-group > .detail-fact-heading {
+.rule-definition-card > [data-rule-fact="cancellation"] {
+  --rule-fact-accent: var(--color-tag-label);
+}
+
+.rule-definition-card > .detail-fact-group > .detail-fact-heading {
   padding: 6px 12px;
-  border-inline-start: 4px solid var(--skill-fact-accent);
-  background: color-mix(in srgb, var(--color-surface-default) 82%, var(--skill-fact-accent));
+  border-inline-start: 4px solid var(--rule-fact-accent);
+  background: color-mix(in srgb, var(--color-surface-default) 82%, var(--rule-fact-accent));
   color: var(--color-text-primary);
 }
 
-.skill-card > .detail-fact-group > .detail-list {
+.rule-definition-card > .detail-fact-group > .detail-list {
+  margin: 0;
   padding: 10px 16px 12px 34px;
 }
 
@@ -2370,10 +2372,19 @@ a.rule-tag:focus-visible {
 }
 
 .rules-relations {
+  display: grid;
+  align-content: start;
   gap: 8px;
+  min-width: 0;
+}
+
+/* Related rules own their spacing, including outside rules-reference wrappers. */
+.rules-relation-group > .detail-list {
+  margin: 0;
 }
 
 .rules-relation-group-heading {
+  margin: 0;
   color: var(--color-text-tertiary);
   font-size: var(--font-size-xs);
   font-weight: 700;

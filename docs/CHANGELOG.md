@@ -18,6 +18,9 @@ are not retroactively relabeled.
   and ITS Skills display exact definitions through a context selector instead
   of partial overview cards; comparisons follow the definitions. The same Skill
   cards appear within Scenario and Skill-typed Equipment references.
+- **States:** Adopted the shared Skill-style definition cards with Activation,
+  Effects, optional Restrictions and Cancellation sections. Kept reviewed
+  clarifications, related rules and sources separate from the definition.
 - **Weapons:** Grouped Weapon Chart profiles into a recognizable family card,
   with aligned statistics and range modifiers, all modes visible, and
   mode-specific supplementary rules and chart references outside the card.

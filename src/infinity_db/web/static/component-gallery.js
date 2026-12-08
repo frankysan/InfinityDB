@@ -1,7 +1,7 @@
 import { developerModeEnabled } from "./preferences.js";
 import { ruleTag } from "./maintained-text.js";
 import { skillCategoryBadge } from "./skill-categories.js";
-import { skillReferenceArticle } from "./rules-reference.js";
+import { skillReferenceArticle, stateReferenceArticle } from "./rules-reference.js";
 import { unitUsageDisclosure, unitUsageTable } from "./unit-list.js";
 import { setupCard, markerCard } from "./scenario-setup.js";
 import { appendObjectiveGrid } from "./scenario-objectives.js";
@@ -106,7 +106,19 @@ usage.append(heading, unitUsageDisclosure(
   "Example Skill variant", "Sample usage disclosure", "h3",
 ));
 definition.insertBefore(usage, definition.querySelector(":scope > .skill-reference-sources"));
-document.getElementById("gallery-definition").append(definition);
+document.getElementById("gallery-definition").append(definition, stateReferenceArticle({
+  kind: "state",
+  name: "Example State",
+  labels: [{ name: "Example label", description: "Illustrative qualifier." }],
+  summary: "Illustrative State description, not a game rule.",
+  facts: {
+    requirements: ["Example activation condition."],
+    effects: ["Example effect.", "Example cancellation condition."],
+    restrictions: ["Example restriction."],
+    stateSections: { cancellation: [["effects", 1]] },
+  },
+  citations: [{ source_title: "Illustrative rulebook", page: 13 }],
+}, { titleTag: "h3" }));
 
 // Component families describe visual intent rather than treating every utility,
 // pseudo-state or breakpoint as a separate element. The selector inventory below
@@ -204,11 +216,11 @@ const galleryFamilies = [
   {
     "id": "definition",
     "title": "Reference detail composition",
-    "pattern": "rules-.*|reference-(?:card|description|source-group)|skill-card|skill-reference-.*|skill-source-notes|source-note-card|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
+    "pattern": "rules-.*|reference-(?:card|description|source-group)|rule-definition-.*|(?:skill|state)-card|(?:skill|state)-reference-.*|skill-source-notes|source-note-card|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
     "purpose": "Compose a definition with facts, comparison, related rules, Uses and Sources in a common reading order.",
-    "primary": "Skill, Equipment, Weapon and other reference detail pages.",
+    "primary": "Skill, State, Equipment, Weapon and other reference detail pages.",
     "notes": [
-      "Definition card — the rule's name, tags, description, Requirements, Effects and Restrictions.",
+      "Definition card — the rule's name, tags and color-coded facts: Requirements, Effects and Restrictions for Skills; Activation, Effects, Restrictions and Cancellation for States.",
       "Comparison and Related rules — peer supplemental sections that stack on narrow viewports.",
       "Uses — expandable production-rendered links to entities using the definition.",
       "Sources — provenance and citations at the end of the definition. Skill source notes use the same cards as scenario source issues, with exact clause or header links.",

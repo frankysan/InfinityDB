@@ -89,10 +89,12 @@ function relationPresentation(relation) {
 function relationNode(presentation) {
   const { label, record } = presentation;
   const item = document.createElement("li");
-  const relationLabel = document.createElement("span");
-  relationLabel.className = "rules-relation-label";
-  relationLabel.textContent = `${label}: `;
-  item.append(relationLabel);
+  if (label) {
+    const relationLabel = document.createElement("span");
+    relationLabel.className = "rules-relation-label";
+    relationLabel.textContent = `${label}: `;
+    item.append(relationLabel);
+  }
 
   const href = relationHref(record);
   if (href) {
@@ -106,18 +108,46 @@ function relationNode(presentation) {
   return item;
 }
 
+function relatedRulesSection(groups, headingTag, includeHeading = true) {
+  const section = document.createElement("div");
+  section.className = "detail-fact-group rules-relations";
+  if (includeHeading) {
+    const heading = document.createElement(headingTag);
+    heading.className = "detail-fact-heading detail-fact-heading--section";
+    heading.textContent = "Related rules";
+    section.append(heading);
+  }
+  for (const { label, items } of groups) {
+    const group = document.createElement("div");
+    group.className = "rules-relation-group";
+    if (label) {
+      const groupHeading = document.createElement(headingTag === "h3" ? "h4" : "h5");
+      groupHeading.className = "rules-relation-group-heading";
+      groupHeading.textContent = label;
+      group.append(groupHeading);
+    }
+    const list = document.createElement("ul");
+    list.className = "detail-list";
+    list.append(...items.map(relationNode));
+    group.append(list);
+    section.append(group);
+  }
+  return section;
+}
+
+// Profile references have no authored relationship labels. Share the list
+// presentation without inventing a mechanical relationship.
+export function relatedRuleReferences(references, { headingTag = "h4", includeHeading = true } = {}) {
+  return relatedRulesSection(
+    [{ items: references.map((record) => ({ record })) }], headingTag, includeHeading,
+  );
+}
+
 function appendRuleRelations(container, rule, headingTag = "h4") {
   const relations = (rule.display_relations || [])
     .map(relationPresentation)
     .filter(Boolean);
   if (!relations.length) return;
-
-  const group = document.createElement("div");
-  group.className = "detail-fact-group rules-relations";
-  const heading = document.createElement(headingTag);
-  heading.className = "detail-fact-heading";
-  heading.textContent = "Related rules";
-  group.append(heading);
 
   const groups = new Map();
   for (const item of relations) {
@@ -127,27 +157,17 @@ function appendRuleRelations(container, rule, headingTag = "h4") {
     groups.set(id, relationGroup);
   }
 
-  for (const relationGroup of [...groups.values()].sort((left, right) => (
+  const sorted = [...groups.values()].sort((left, right) => (
     left.order - right.order || left.label.localeCompare(right.label)
-  ))) {
-    relationGroup.relations.sort((left, right) => (
+  )).map((group) => ({
+    label: group.label,
+    items: group.relations.sort((left, right) => (
       left.presentation.relation_order - right.presentation.relation_order
       || left.label.localeCompare(right.label)
       || left.record.name.localeCompare(right.record.name, undefined, { numeric: true })
-    ));
-
-    const relationGroupElement = document.createElement("div");
-    relationGroupElement.className = "rules-relation-group";
-    const groupHeading = document.createElement(headingTag === "h3" ? "h4" : "h5");
-    groupHeading.className = "rules-relation-group-heading";
-    groupHeading.textContent = relationGroup.label;
-    const list = document.createElement("ul");
-    list.className = "detail-list";
-    list.append(...relationGroup.relations.map(relationNode));
-    relationGroupElement.append(groupHeading, list);
-    group.append(relationGroupElement);
-  }
-  container.append(group);
+    )),
+  }));
+  container.append(relatedRulesSection(sorted, headingTag));
 }
 
 function ruleBadgeRow(rule) {
@@ -262,9 +282,11 @@ function appendSkillNoteCards(sources, cards, headingTag) {
   sources.prepend(notes);
 }
 
-function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
+function appendRuleFactGroup(container, rule, key, label, headingTag = "h4", entries = null) {
   const facts = rule.facts || {};
-  if (!Array.isArray(facts[key]) || !facts[key].length) return;
+  const rows = entries ?? (Array.isArray(facts[key])
+    ? facts[key].map((_, index) => [key, index]) : []);
+  if (!rows.length) return;
   const group = document.createElement("div");
   group.className = "detail-fact-group";
   group.dataset.ruleFact = key;
@@ -281,11 +303,12 @@ function appendRuleFactGroup(container, rule, key, label, headingTag = "h4") {
   }
   const list = document.createElement("ul");
   list.className = "detail-list";
-  for (const [index, fact] of facts[key].entries()) {
+  for (const [field, index] of rows) {
     const item = document.createElement("li");
-    appendMaintainedText(item, rule.fact_tokens?.[key]?.[index], fact);
+    if (field !== key) item.dataset.sourceFact = `${field}:${index}`;
+    appendMaintainedText(item, rule.fact_tokens?.[field]?.[index], facts[field][index]);
     const issues = (rule.fact_source_issues || []).filter(
-      (issue) => issue.field === key && issue.index === index,
+      (issue) => issue.field === field && issue.index === index,
     );
     for (const issue of issues) {
       const context = issues.length > 1 && issue.collection
@@ -557,6 +580,27 @@ export function ruleContextRestrictionParagraphs(rule) {
     });
 }
 
+// State sections are a presentation projection of the original maintained facts.
+// Keep original field/index identities for reference tokens and source annotations.
+function stateFactSections(facts) {
+  const assignments = new Map();
+  for (const [section, references] of Object.entries(facts.stateSections || {})) {
+    for (const [field, index] of references) assignments.set(`${field}:${index}`, section);
+  }
+  const sections = Object.fromEntries(
+    ["activation", "effects", "restrictions", "cancellation", "clarifications"]
+      .map((key) => [key, []]),
+  );
+  for (const field of ["requirements", "effects", "restrictions", "clarifications"]) {
+    for (const [index] of (facts[field] || []).entries()) {
+      const section = assignments.get(`${field}:${index}`)
+        || (field === "requirements" ? "activation" : field);
+      sections[section].push([field, index]);
+    }
+  }
+  return sections;
+}
+
 function appendRuleDetails(
   container,
   rule,
@@ -590,11 +634,21 @@ function appendRuleDetails(
   if (badgeRow) container.append(badgeRow);
 
   const facts = rule.facts || {};
-  appendRuleFactGroup(definitionContainer, rule, "requirements", "Requirements", headingTag);
-  if (compactProse && !facts.requirements?.length && !facts.restrictions?.length) {
-    appendRuleFactGroup(definitionContainer, rule, "effects", "", headingTag);
+  const stateSections = rule.kind === "state" ? stateFactSections(facts) : null;
+  if (stateSections) {
+    for (const [key, label] of [
+      ["activation", "Activation"], ["effects", "Effects"],
+      ["restrictions", "Restrictions"], ["cancellation", "Cancellation"],
+    ]) {
+      appendRuleFactGroup(definitionContainer, rule, key, label, headingTag, stateSections[key]);
+    }
   } else {
-    appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag);
+    appendRuleFactGroup(definitionContainer, rule, "requirements", "Requirements", headingTag);
+    if (compactProse && !facts.requirements?.length && !facts.restrictions?.length) {
+      appendRuleFactGroup(definitionContainer, rule, "effects", "", headingTag);
+    } else {
+      appendRuleFactGroup(definitionContainer, rule, "effects", "Effects", headingTag);
+    }
   }
   appendGameSetupTable(container, rule);
   appendTemplateDimensions(container, rule);
@@ -619,9 +673,14 @@ function appendRuleDetails(
     container.append(group);
   }
 
-  appendRuleFactGroup(definitionContainer, rule, "restrictions", "Restrictions", headingTag);
+  if (!stateSections) {
+    appendRuleFactGroup(definitionContainer, rule, "restrictions", "Restrictions", headingTag);
+  }
   definitionContainer.append(...ruleContextRestrictionParagraphs(rule));
-  appendRuleFactGroup(container, rule, "clarifications", "Clarifications and examples", headingTag);
+  appendRuleFactGroup(
+    container, rule, "clarifications", "Clarifications and examples", headingTag,
+    stateSections?.clarifications,
+  );
   appendImmunityCases(container, rule, headingTag);
 
   container.append(...beforeRelations);
@@ -777,6 +836,13 @@ export function rulesReferenceArticle(
   } = {},
 ) {
   // Use the definition's declared type, not the page it happens to appear on.
+  if (rule.kind === "state") {
+    return stateReferenceArticle(rule, {
+      leadingContent, headerContent, beforeRelations, includeApplicability, includeLocationDetails,
+      includeCitations,
+      sourceHeading: includeCitations ? `Sources — ${rule.name}` : `Source notes — ${rule.name}`,
+    });
+  }
   // Equipment with a Skill declaration type uses the same action-card grammar.
   if (rule.kind === "skill" || (rule.kind === "equipment"
     && (rule.skill_types?.length || rule.skill_type))) {
@@ -907,9 +973,17 @@ export function weaponRuleParts(rule) {
   return { description, details, relations, sources };
 }
 
-// A Skill definition is a self-contained visual card. Keep the fragment
-// anchor on the complete reference so existing links still reach all evidence.
-export function skillReferenceArticle(rule, {
+// Skills and States share a definition card and keep the fragment anchor on
+// the complete reference, including its supporting evidence.
+export function skillReferenceArticle(rule, options = {}) {
+  return definitionReferenceArticle(rule, "skill", options);
+}
+
+export function stateReferenceArticle(rule, options = {}) {
+  return definitionReferenceArticle(rule, "state", options);
+}
+
+function definitionReferenceArticle(rule, domain, {
   titleTag = "h3",
   leadingContent = [],
   headerContent = [],
@@ -923,14 +997,14 @@ export function skillReferenceArticle(rule, {
   sourceHeading = "Sources",
 } = {}) {
   const article = document.createElement("article");
-  article.className = "skill-reference-entry";
+  article.className = `rule-definition-entry ${domain}-reference-entry`;
   article.dataset.ruleName = rule.name;
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
 
   const description = document.createElement("div");
-  description.className = "reference-description skill-reference-description";
+  description.className = `reference-description ${domain}-reference-description`;
   const card = document.createElement("div");
-  card.className = "surface surface--subtle reference-card skill-card";
+  card.className = `surface surface--subtle reference-card rule-definition-card ${domain}-card`;
   const prepared = showDefinition
     ? prepareSkillSourceNotes(rule)
     : { rule: { ...rule, fact_source_issues: [] }, cards: [], general: [] };
@@ -939,7 +1013,7 @@ export function skillReferenceArticle(rule, {
   card.append(header);
 
   const sources = document.createElement("section");
-  sources.className = "skill-reference-sources reference-source-group";
+  sources.className = `${domain}-reference-sources reference-source-group`;
   const headingTag = titleTag === "h2" ? "h3" : "h4";
   if (showDefinition) article.append(card);
   article.append(...leadingContent);
@@ -958,7 +1032,8 @@ export function skillReferenceArticle(rule, {
   });
   if (headerContent.length) {
     const footer = document.createElement("footer");
-    footer.className = "skill-reference-links";
+    footer.className = "rule-definition-links";
+    if (domain === "skill") footer.classList.add("skill-reference-links");
     footer.append(...headerContent);
     (showDefinition ? card : article).append(footer);
   }

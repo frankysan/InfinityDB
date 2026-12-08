@@ -222,7 +222,7 @@ def _validate_season_state(
     facts = record.get("facts")
     required = {"category", "requirements", "effects", "restrictions", "applicability"}
     if (not isinstance(facts, dict) or required - set(facts)
-            or set(facts) - (required | {"clarifications"})):
+            or set(facts) - (required | {"clarifications", "stateSections"})):
         raise ValueError("ITS season State requires complete typed State facts")
     if facts["category"] != "state":
         raise ValueError("ITS season State must have state category")

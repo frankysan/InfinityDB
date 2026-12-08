@@ -1121,7 +1121,12 @@ def test_component_gallery_respects_developer_mode(
                 }
             }"""
         )
-        assert gallery.locator(".skill-card.reference-card").count() == 1
+        assert gallery.locator(".skill-card.reference-card.rule-definition-card").count() == 1
+        state_card = gallery.locator(".state-card.reference-card.rule-definition-card")
+        assert state_card.count() == 1
+        assert state_card.locator(".detail-fact-heading").all_inner_texts() == [
+            "Activation", "Effects", "Restrictions", "Cancellation",
+        ]
         fact_group = gallery.locator(".skill-card .detail-fact-group").first
         assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
         assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
@@ -1393,7 +1398,7 @@ def test_component_gallery_respects_developer_mode(
         assert usage.locator("caption").text_content() == "Sample Unit usage"
         assert usage.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
         assert usage.locator("tbody th").inner_text() == "Zeros"
-        definition = gallery.locator("#gallery-definition")
+        definition = gallery.locator("#gallery-definition > .skill-reference-entry")
         compare = definition.locator(".catalog-comparisons")
         relations = definition.locator(".rules-relations")
         left, right = compare.bounding_box(), relations.bounding_box()

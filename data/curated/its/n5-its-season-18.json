@@ -20788,6 +20788,26 @@
         "restrictions": [
           "Unless a Scenario Special Rule says otherwise, a carrier cannot carry more than one Immobilized, Stunned or Unconscious Trooper at a time."
         ],
+        "stateSections": {
+          "cancellation": [
+            [
+              "effects",
+              5
+            ],
+            [
+              "effects",
+              6
+            ],
+            [
+              "effects",
+              7
+            ],
+            [
+              "effects",
+              8
+            ]
+          ]
+        },
         "applicability": {
           "context": "season",
           "revision": "2026.09.11"
