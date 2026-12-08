@@ -140,15 +140,15 @@ const galleryFamilies = [
   {
     "id": "surface",
     "title": "Surfaces and cards",
-    "pattern": "surface.*|card-grid|catalog-card.*|content-frame|paired-grid|section-stack|detail-group|reading-width|catalog-width|reference-detail-content|reference-detail-section|catalog-list-(?:body|intro)|catalog-groups?|catalog-category-row|main-detail|results|detail-section",
+    "pattern": "surface.*|card-grid|catalog-card.*|content-frame|paired-grid|section-stack.*|detail-group|reading-width|catalog-width|reference-detail-content|reference-detail-section|catalog-list-(?:body|intro)|catalog-groups?|catalog-category-row|main-detail|results|detail-section",
     "purpose": "Provide canonical containers, spacing, header and body treatments.",
     "primary": "Ordinary content panels, catalog entries, rule detail sections and responsive card collections.",
     "notes": [
       "Default, Subtle, Raised and Highlighted — choose the appropriate emphasis; clipping is a layout modifier, not another visual card style.",
       "Surface headings — Oxanium at the shared body-size tier, distinguished by font family and weight. The header must not appear smaller than its content.",
-      "Reference card — the canonical rule-definition surface.",
+      "Reference card — the canonical rule-definition surface, with the explicit reference title size variant.",
       "Catalog cards — a heading, description and aligned action footer for peer entries. Different content lengths are not separate styles.",
-      "Card grid, paired grid, reading width and section stack — reusable geometry for arranging those elements."
+      "Card grid, paired grid, reading width and section stack — reusable geometry for arranging those elements. The compact section stack explicitly selects a smaller gap; children retain their standard styling."
     ]
   },
   {
@@ -356,7 +356,7 @@ const galleryFamilies = [
     "primary": "Weapon detail pages; shared Weapon data rows also appear on Deployed objects.",
     "reason": "Range band color and native profile-table geometry encode rule mechanics. Mode bodies, mode stacks and responsive table grids now compose Standard layout primitives. Labeled data rows are now Standard.",
     "bases": [["surface",".surface / .surface-titlebar"],["definition",".reference-card"],["table",".data-table--compact / .table-viewport"],["tag",".rule-tag"]],
-    "overrides": "Mode grouping, range-modifier cell colors, profile statistic and compact data-row padding.",
+    "overrides": "Mode grouping, range-modifier cell colors and profile statistics; compact data rows compose the standard compact modifier.",
     "uses": [
       [
         "Multi-mode Weapon",
@@ -374,7 +374,7 @@ const galleryFamilies = [
         "deployed-objects.js"
       ]
     ],
-    "sample": "<article class=\"surface surface--subtle reference-card section-stack weapon-card weapon-variants\"><header class=\"surface-titlebar surface-titlebar--ruled rules-card-titlebar\"><h3>Example Weapon</h3></header><div class=\"detail-group weapon-variant\"><div class=\"surface-body surface-body--flow weapon-profile weapon-mode\"><div class=\"surface-titlebar surface-titlebar--subtle rules-card-titlebar weapon-mode-header\"><h4>Example mode</h4></div><div class=\"card-grid weapon-mode-tables\"><div class=\"table-viewport\"><table class=\"data-table--compact data-table--profile data-table--fixed weapon-statline\"><thead><tr><th>Ammunition</th><th>B</th><th>PS</th><th>Saving</th></tr></thead><tbody><tr><td>Normal</td><td>3</td><td>7</td><td>ARM</td></tr></tbody></table></div><div class=\"table-viewport\"><table class=\"data-table--compact weapon-ranges\"><thead><tr><th>0–8″</th><th>8–16″</th><th>16–24″</th><th>24–32″</th></tr></thead><tbody><tr><td class=\"range-modifier-plus-3\">+3</td><td class=\"range-modifier-0\">0</td><td class=\"range-modifier-minus-3\">−3</td><td class=\"range-modifier-minus-6\">−6</td></tr></tbody></table></div></div><div class=\"data-row\"><h4 class=\"data-row-heading\">Ammunition</h4><p class=\"data-row-value\">Normal</p></div></div></div></article>"
+    "sample": "<article class=\"surface surface--subtle reference-card section-stack weapon-card weapon-variants\"><header class=\"surface-titlebar surface-titlebar--ruled rules-card-titlebar\"><h3 class=\"surface-title surface-title--reference\">Example Weapon</h3></header><div class=\"detail-group weapon-variant\"><div class=\"surface-body surface-body--flow weapon-profile weapon-mode\"><div class=\"surface-titlebar surface-titlebar--subtle rules-card-titlebar weapon-mode-header\"><h4>Example mode</h4></div><div class=\"card-grid weapon-mode-tables\"><div class=\"table-viewport\"><table class=\"data-table--compact data-table--profile data-table--fixed weapon-statline\"><thead><tr><th>Ammunition</th><th>B</th><th>PS</th><th>Saving</th></tr></thead><tbody><tr><td>Normal</td><td>3</td><td>7</td><td>ARM</td></tr></tbody></table></div><div class=\"table-viewport\"><table class=\"data-table--compact weapon-ranges\"><thead><tr><th>0–8″</th><th>8–16″</th><th>16–24″</th><th>24–32″</th></tr></thead><tbody><tr><td class=\"range-modifier-plus-3\">+3</td><td class=\"range-modifier-0\">0</td><td class=\"range-modifier-minus-3\">−3</td><td class=\"range-modifier-minus-6\">−6</td></tr></tbody></table></div></div><div class=\"data-row data-row--compact\"><h4 class=\"data-row-heading\">Ammunition</h4><p class=\"data-row-value\">Normal</p></div></div></div></article>"
   },
   {
     "id": "army",

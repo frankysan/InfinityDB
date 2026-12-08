@@ -52,7 +52,7 @@
           <article class="surface"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Default surface</header><div class="surface-body">Default container for ordinary content, facts and maps.</div></article>
           <article class="surface surface--subtle"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Subtle surface</header><div class="surface-body">Low-emphasis container for secondary information.</div></article>
           <article class="surface surface--raised"><header class="surface-titlebar surface-titlebar--subtle surface-titlebar--ruled">Raised surface</header><div class="surface-body">Elevated container for prominent peer cards.</div></article>
-          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3>Reference card</h3></header><div class="surface-body">Definition container for Skills, Weapons and other rules; outline and shadow distinguish the rule itself.</div></article>
+          <article class="surface surface--subtle reference-card"><header class="surface-titlebar surface-titlebar--ruled rules-card-titlebar"><h3 class="surface-title surface-title--reference">Reference card</h3></header><div class="surface-body">Definition container for Skills, Weapons and other rules; outline and shadow distinguish the rule itself.</div></article>
         </div>
         <article class="surface surface--highlighted"><div class="surface-body"><h3 class="surface-title">Highlighted surface</h3><p class="detail-copy">Emphasize important or selected content without using a custom card style.</p></div></article>
         <article class="surface surface--popover"><div class="surface-body"><h3 class="surface-title">Popover surface</h3><p class="detail-copy">Floating information panels share the ordinary surface frame with a popover shadow. Positioning belongs to the consuming component.</p></div></article>
@@ -137,6 +137,13 @@
               <div class="surface-body">The heading and its metadata stack on narrow screens.</div>
             </section>
             <section class="surface surface--clipped"><div class="surface-body">A peer panel with shared vertical spacing.</div></section>
+          </div>
+          <div class="section-stack section-stack--compact">
+            <h3 class="detail-fact-heading">Compact section stack</h3>
+            <p class="detail-copy">An explicit compact layout variant with the same child components.</p>
+          </div>
+          <div class="surface surface--clipped">
+            <div class="data-row data-row--compact"><h3 class="data-row-heading">Compact data row</h3><p class="data-row-value">A deliberate shared density variant.</p></div>
           </div>
           <section class="surface surface--clipped surface-body surface-body--inset surface-body--flow" id="gallery-inset-panel">
             <h3 class="surface-title">Inset reference panel</h3>

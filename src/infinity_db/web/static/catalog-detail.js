@@ -503,6 +503,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
     const header = document.createElement("header");
     header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
     const title = document.createElement("h2");
+    title.className = "surface-title surface-title--reference";
     title.textContent = presentation.name;
     header.append(title);
     section.append(header);
@@ -661,7 +662,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
 
       if (profile.profile) {
         const profileRow = document.createElement("div");
-        profileRow.className = "data-row";
+        profileRow.className = presentation ? "data-row data-row--compact" : "data-row";
         const profileHeading = document.createElement("h5");
         profileHeading.className = "data-row-heading";
         profileHeading.textContent = "Profile";
@@ -675,7 +676,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       for (const [heading, properties] of Object.entries(propertyGroups)) {
         if (!properties.length || (presentation && heading === "Traits")) continue;
         const propertiesRow = document.createElement("div");
-        propertiesRow.className = "data-row";
+        propertiesRow.className = presentation ? "data-row data-row--compact" : "data-row";
         const propertiesHeading = document.createElement("h5");
         propertiesHeading.className = "data-row-heading";
         propertiesHeading.textContent = heading;

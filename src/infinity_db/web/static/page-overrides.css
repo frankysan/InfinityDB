@@ -54,7 +54,9 @@
 }
 
 /* Fireteam chart browser */
-.fireteam-results {
+.fireteam-landing,
+.fireteam-content,
+.fireteam-list {
   --section-stack-gap: 18px;
 }
 
@@ -611,10 +613,6 @@ svg.scenario-map .label {
   .comparison-table {
     min-width: 520px;
   }
-}
-
-.snapshot-comparison .section-stack {
-  --section-stack-gap: 16px;
 }
 
 .snapshot-pair > div {

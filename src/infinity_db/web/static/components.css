@@ -28,6 +28,23 @@ a {
   color: inherit;
 }
 
+/* Shared text and list roles start without browser margins. Their containing
+   layout owns the external rhythm; explicit component variants may add space. */
+:where(.detail-copy, .detail-source, .detail-list, .detail-badges,
+  .surface-title, .surface-titlebar, .rules-source-note) {
+  margin: 0;
+}
+
+:where(.detail-copy, .detail-list) {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+}
+
+:where(.detail-source, .detail-list, .detail-fact-heading, .detail-heading,
+  .surface-title, .rules-relation-group-heading) {
+  line-height: normal;
+}
+
 [hidden] {
   display: none !important;
 }
@@ -504,11 +521,6 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   margin-top: 22px;
 }
 
-.cookie-consent-actions .button-primary {
-  margin-top: 0;
-  padding: 10px 14px;
-}
-
 .cookie-consent-cancel {
   border-color: var(--color-border-default);
   background: var(--color-surface-default);
@@ -693,6 +705,7 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   font-family: var(--font-family-display);
   font-size: var(--font-size-base);
   font-weight: 600;
+  letter-spacing: -.2px;
 }
 
 /* Match the inner curve without clipping focus rings or floating content. */
@@ -706,6 +719,8 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 }
 
 .surface-body {
+  --surface-body-gap: 12px;
+  --surface-body-padding: 12px 18px 16px;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--surface-body-gap, 12px);
@@ -722,8 +737,7 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
   padding: var(--surface-body-padding, 12px 18px 16px);
 }
 
-.surface-body--compact > :is(h3, h4, p, ul, dl),
-.surface-body--flow > :is(h3, h4, p, ul, dl) {
+:where(.surface-body--compact, .surface-body--flow) > :where(h3, h4, p, ul, dl) {
   margin: 0;
 }
 
@@ -748,6 +762,8 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 
 
 .card-grid {
+  --card-grid-min-width: 280px;
+  --card-grid-gap: 14px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-grid-min-width, 280px)), 1fr));
   gap: var(--card-grid-gap, 14px);
@@ -849,6 +865,8 @@ html[data-distance-unit="in"] .setting-choice>span:last-child {
 
 /* Unboxed label/value pairs for dense facts and explanatory mechanics. */
 .fact-list--paired {
+  --fact-pair-columns: minmax(0, 1fr) auto;
+  --fact-pair-gap: var(--space-1) var(--space-3);
   grid-template-columns: var(--fact-pair-columns, minmax(0, 1fr) auto);
   gap: var(--fact-pair-gap, var(--space-1) var(--space-3));
   font-size: var(--font-size-sm);
@@ -1444,10 +1462,15 @@ h1>span {
 }
 
 .section-stack {
+  --section-stack-gap: var(--detail-section-gap);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   min-width: 0;
   gap: var(--section-stack-gap, var(--detail-section-gap));
+}
+
+.section-stack--compact {
+  --section-stack-gap: var(--space-2);
 }
 
 .detail-group {
@@ -1595,6 +1618,7 @@ details[open] > .disclosure-toggle--ruled {
   color: var(--color-text-primary);
   font-size: var(--font-size-base);
   font-weight: 650;
+  letter-spacing: normal;
 }
 
 .detail-heading,
@@ -1623,14 +1647,8 @@ details[open] > .disclosure-toggle--ruled {
 }
 
 /* Keep linked rule cards visible below the sticky navigation bar. */
-.rules-reference :is(.detail-section, .rule-definition-entry)[id],
-.rules-card-stack :is(.detail-section, .rule-definition-entry, .rule-prose)[id],
-.rule-definition-entry[id] {
+:is(.reference-detail-section, .rule-definition-entry, .rule-prose)[id] {
   scroll-margin-top: 6rem;
-}
-
-.reference-detail-content {
-  --reference-section-gap: var(--detail-section-gap);
 }
 
 .reference-detail-section {
@@ -1656,26 +1674,6 @@ details[open] > .disclosure-toggle--ruled {
   display: grid;
   min-width: 0;
   gap: var(--detail-group-gap);
-}
-
-.rules-reference>.detail-section,
-.rules-card-stack>.detail-section {
-  display: grid;
-  gap: var(--detail-group-gap);
-  padding: var(--space-2);
-}
-
-.rules-reference h3,
-.rules-reference h4,
-.rules-reference h5,
-.rules-reference p,
-.rules-reference ul,
-.rules-card-stack h3,
-.rules-card-stack h4,
-.rules-card-stack h5,
-.rules-card-stack p,
-.rules-card-stack ul {
-  margin: 0;
 }
 
 /* Content hierarchy follows reviewed evidence, never prose heuristics. */
@@ -1774,18 +1772,18 @@ p.rules-source-note {
 }
 
 .rules-card-titlebar :is(h2, h3) {
+  margin: 0;
   flex: 1 1 180px;
 }
 
 .rules-card-titlebar .detail-badges {
-  margin: 0;
   flex: 0 1 auto;
   justify-content: flex-end;
 }
 
 .rule-definition-entry {
   display: grid;
-  gap: var(--reference-section-gap, var(--space-2));
+  gap: var(--detail-section-gap);
   min-width: 0;
 }
 
@@ -1811,10 +1809,6 @@ p.rules-source-note {
   display: grid;
   gap: var(--space-1);
   min-width: 0;
-}
-
-.reference-description > .detail-copy {
-  margin: 0;
 }
 
 .rule-comparison-grid {
@@ -1862,8 +1856,7 @@ p.rules-source-note {
   padding: 12px 16px;
 }
 
-.reference-card > .rules-card-titlebar :is(h2, h3) {
-  margin: 0;
+.surface-title--reference {
   font-size: var(--font-size-lg);
 }
 
@@ -1896,7 +1889,6 @@ p.rules-source-note {
 }
 
 .rule-definition-card > .detail-fact-group > .detail-list {
-  margin: 0;
   padding: 10px 16px 12px 34px;
 }
 
@@ -2378,11 +2370,6 @@ a.rule-tag:focus-visible {
   min-width: 0;
 }
 
-/* Related rules own their spacing, including outside rules-reference wrappers. */
-.rules-relation-group > .detail-list {
-  margin: 0;
-}
-
 .rules-relation-group-heading {
   margin: 0;
   color: var(--color-text-tertiary);
@@ -2789,10 +2776,6 @@ a.rule-tag:focus-visible {
   overflow-wrap: anywhere;
 }
 
-.weapon-card {
-  --data-row-padding: 8px 10px;
-}
-
 .weapon-card .rule-tag {
   max-width: 100%;
   white-space: normal;
@@ -2863,9 +2846,15 @@ a.rule-tag:focus-visible {
 
 /* Label/value rows with distinct data-header cells, for any structured reference. */
 .data-row {
+  --data-row-columns: minmax(105px, 30%) minmax(0, 1fr);
+  --data-row-padding: 12px 18px;
   display: grid;
   grid-template-columns: var(--data-row-columns, minmax(105px, 30%) minmax(0, 1fr));
   border-top: 1px solid var(--color-border-subtle);
+}
+
+.data-row--compact {
+  --data-row-padding: 8px 10px;
 }
 
 .data-row-heading {
@@ -3331,6 +3320,7 @@ h2 {
 }
 
 .field {
+  --field-gap: var(--space-1);
   display: flex;
   flex-direction: column;
   gap: var(--field-gap, var(--space-1));
@@ -3429,6 +3419,9 @@ input::placeholder {
 }
 
 .button {
+  --button-min-height: var(--control-height);
+  --button-font-size: var(--font-size-sm);
+  --button-padding: 10px 14px;
   min-height: var(--button-min-height, var(--control-height));
   border-radius: var(--radius-sm);
   font-size: var(--button-font-size, var(--font-size-sm));
@@ -3494,7 +3487,6 @@ input::placeholder {
 .button-primary {
   background: var(--color-action-primary);
   color: var(--color-text-on-action);
-  margin-top: 15px;
   padding: 11px 20px;
 }
 
@@ -3504,10 +3496,6 @@ input::placeholder {
 
 .results {
   min-height: 310px;
-}
-
-.search-form .button-primary {
-  margin: 0;
 }
 
 .divided-list {
@@ -5025,13 +5013,10 @@ html[data-distance-unit="in"] .unit-extended-statline {
   }
 
   .landing-about {
-    display: block;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
     padding: 27px 22px;
-  }
-
-  .landing-about .button-primary {
-    display: inline-flex;
-    margin-top: 28px;
   }
 
   h1 {

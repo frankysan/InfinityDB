@@ -81,6 +81,7 @@ export function objectiveCard(objective) {
   const header = document.createElement("header");
   header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar surface-titlebar--fixed-meta";
   const title = document.createElement("h3");
+  title.className = "surface-title surface-title--reference";
   appendMaintainedText(title, objective.name_tokens, objective.name);
   header.append(title, ruleTag(`${objective.maximumPoints} OP max`, "objective-points", {
     description: "Maximum Objective Points available from this objective over the game.",

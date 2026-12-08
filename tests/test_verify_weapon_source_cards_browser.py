@@ -964,6 +964,104 @@ def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     )
 
 
+@pytest.mark.parametrize(("width", "theme"), ((1440, "light"), (390, "dark"), (320, "light")))
+def test_standard_components_are_context_independent(
+    origin: str, chrome: Any, width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    page.add_init_script(
+        f"sessionStorage.setItem('infinity-db-theme', '{theme}');"
+        "sessionStorage.setItem('infinity-db-developer-mode', 'true');"
+    )
+    try:
+        page.goto(f"{origin}/component-gallery", wait_until="domcontentloaded")
+        gallery = page.locator("#component-gallery")
+        gallery.wait_for(state="visible")
+        page.locator("#gallery-definition .state-card").wait_for(state="visible")
+        result = page.evaluate("""() => {
+            const properties = [
+                "marginBlockStart", "marginBlockEnd", "marginInlineStart", "marginInlineEnd",
+                "paddingBlockStart", "paddingBlockEnd", "paddingInlineStart", "paddingInlineEnd",
+                "rowGap", "columnGap", "fontFamily", "fontSize", "fontWeight", "lineHeight",
+                "letterSpacing", "color", "backgroundColor", "borderBlockStartWidth",
+                "borderBlockStartColor", "borderRadius"
+            ];
+            const selectors = [
+                "#gallery-definition > .skill-reference-entry",
+                "#gallery-definition > .state-reference-entry",
+                "#gallery-definition .rules-relations",
+                "#gallery-catalog-cards",
+                "#gallery-inset-panel",
+                "#gallery-section-stack",
+                "#gallery-paired-fields",
+                "#gallery-fact-list",
+                ".fact-list--paired",
+                ".data-row--compact",
+                ".detail-badges .button",
+                ".reference-detail-section"
+            ];
+            const host = document.createElement("div");
+            host.style.cssText = "position:absolute;left:0;top:0;width:280px;" +
+                "visibility:hidden;pointer-events:none";
+            document.body.append(host);
+            const wrappers = [
+                "",
+                "rules-reference",
+                "rules-card-stack",
+                "reference-detail-content",
+                "surface-body surface-body--inset section-stack section-stack--compact"
+            ];
+            const snapshot = root => [root, ...root.querySelectorAll(
+                ".rule-definition-card, .rules-card-titlebar, .surface-title, " +
+                ".detail-heading, .detail-fact-heading, .detail-list, .detail-copy, " +
+                ".detail-source, .rules-relations, .rules-relation-group, " +
+                ".rules-relation-group-heading, .reference-source-group, " +
+                ".surface-body, .card-grid, .section-stack, .fact-list--paired, " +
+                ".field, .button, .data-row, .data-row-heading, .data-row-value"
+            )].map(node => properties.map(property => getComputedStyle(node)[property]));
+            const differences = [];
+            let checked = 0;
+            for (const selector of selectors) {
+                const original = document.querySelector(selector);
+                if (!original) continue;
+                let baseline;
+                for (const context of wrappers) {
+                    const wrapper = document.createElement("div");
+                    wrapper.className = context;
+                    if (context) {
+                        for (const token of [
+                            "--surface-body-gap", "--surface-body-padding", "--card-grid-gap",
+                            "--card-grid-min-width", "--section-stack-gap", "--fact-pair-gap",
+                            "--data-row-padding", "--field-gap", "--button-padding",
+                            "--button-min-height", "--reference-section-gap"
+                        ]) wrapper.style.setProperty(token, "99px");
+                    }
+                    const clone = original.cloneNode(true);
+                    wrapper.append(clone);
+                    host.append(wrapper);
+                    const current = snapshot(clone);
+                    if (!baseline) baseline = current;
+                    else for (let i = 0; i < current.length; i++) {
+                        for (let j = 0; j < properties.length; j++) {
+                            if (current[i][j] !== baseline[i][j]) differences.push({
+                                selector, context, element: i, property: properties[j],
+                                expected: baseline[i][j], actual: current[i][j]
+                            });
+                        }
+                    }
+                    wrapper.remove();
+                }
+                checked++;
+            }
+            host.remove();
+            return { checked, differences };
+        }""")
+        assert result["checked"] >= 10, result
+        assert result["differences"] == [], result
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", (1440, 390, 320))
 def test_component_gallery_respects_developer_mode(
     origin: str, chrome: Any, width: int,
@@ -1190,7 +1288,7 @@ def test_component_gallery_respects_developer_mode(
                     );
             })"""
         )
-        assert surfaces.locator(".surface-title").evaluate_all(
+        assert surfaces.locator(".surface-title:not(.surface-title--reference)").evaluate_all(
             """nodes => nodes.every(node => {
                 const style = getComputedStyle(node);
                 return style.fontFamily.startsWith("Oxanium") &&
@@ -1199,6 +1297,16 @@ def test_component_gallery_respects_developer_mode(
                         getComputedStyle(node.nextElementSibling).fontSize
                     );
             })"""
+        )
+        reference_title = surfaces.locator(".surface-title--reference")
+        assert reference_title.evaluate(
+            """node => {
+                const style = getComputedStyle(node);
+                return style.fontFamily.startsWith("Oxanium") &&
+                    parseFloat(style.fontSize) > parseFloat(
+                        getComputedStyle(document.documentElement).fontSize
+                    );
+            }"""
         )
         scenario = gallery.locator('[data-gallery-sample="scenario"]')
         assert scenario.locator(".scenario-setup-card").get_by_role(

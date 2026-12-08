@@ -34,10 +34,11 @@ the following reference content stack instead of the title block. Use
 `reference-detail-content` for the page-level section rhythm and
 `reference-description` for the introductory prose group. Use
 `reference-card` for the strong outline, shadow and titlebar geometry;
-domain classes own only the differing card contents. Embedded definition
-cards retain their local section rhythm unless they are inside the reference
-page stack. Do not introduce a domain-specific title spacing or card shell
-when these shared components express the same role.
+domain classes own only the differing card contents. Definition entries own
+the same internal section rhythm when standalone or embedded. Page stacks own
+the space between independent components, not their internal spacing. Do not
+introduce a domain-specific title spacing or card shell when these shared
+components express the same role.
 
 ### Component-first visual refinement
 
@@ -64,6 +65,24 @@ the scope of the solution.
 - Verify representative affected consumers, relevant mobile and desktop widths,
   and Light, Dark and Army palettes as appropriate. Scale verification to the
   actual impact; routine adjustments do not require a full browser matrix.
+
+### Context-independent component appearance
+
+Standard components must have identical intrinsic appearance wherever rendered
+at the same theme, viewport and explicit variant. A parent may place, size or
+arrange components, but must not silently change their margins, padding,
+typography, colors or internal gaps. Use explicit same-element modifiers for
+meaningful variants. Set component-specific custom property defaults on the
+component itself, not only in `var()` fallbacks, so nested components cannot
+accidentally inherit another instance's configuration. Theme tokens and
+deliberate available-width constraints remain shared.
+
+Shared text and list roles own their margin baseline. Do not rely on broad
+descendant resets in reference wrappers or use specificity to cancel a page's
+browser-default margins. Use explicit component classes on headings, cards and
+lists; the containing layout owns external spacing. Tests should compare
+computed styles of the same role across real routes and nested contexts, not
+just verify that a CSS class exists.
 
 ### Standard components and Non-Standard extensions
 

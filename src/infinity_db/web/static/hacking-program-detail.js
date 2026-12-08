@@ -116,10 +116,11 @@ function baselineDevicesGroup(program) {
 
 function fallbackProfileArticle(program, leadingContent, headerContent, beforeRelations) {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle detail-section";
+  article.className = "surface surface--subtle detail-section reference-detail-section";
   const header = document.createElement("header");
   header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
   const title = document.createElement("h3");
+  title.className = "surface-title";
   title.textContent = program.name;
   header.append(title, ...headerContent);
   article.append(header, ...leadingContent, ...beforeRelations);

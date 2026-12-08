@@ -795,6 +795,7 @@ function ruleTitlebar(rule, titleTag, headerContent = []) {
   const header = document.createElement("header");
   header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
   const title = document.createElement(titleTag);
+  title.className = "surface-title";
   title.textContent = rule.name;
   header.append(title);
   const badgeRow = ruleBadgeRow(rule);
@@ -808,6 +809,7 @@ function appendRuleSupplements(container, rule, { includeApplicability, includeL
     const supplemental = document.createElement("div");
     supplemental.className = "rules-supplement";
     const supplementTitle = document.createElement(headingTag);
+    supplementTitle.className = "detail-fact-heading";
     supplementTitle.textContent = "Additional rules";
     supplemental.append(supplementTitle);
     const prepared = skillNotes ? prepareSkillSourceNotes(supplement) : null;
@@ -854,7 +856,8 @@ export function rulesReferenceArticle(
   }
   const article = document.createElement("article");
   const prose = presentation === "prose";
-  article.className = prose ? "detail-group rule-prose" : "surface surface--subtle detail-section";
+  article.className = prose ? "detail-group rule-prose"
+    : "surface surface--subtle detail-section reference-detail-section";
   if (rule.id) article.id = `rule-${rule.id.replaceAll(":", "-")}`;
   const header = prose ? document.createElement("h3") : ruleTitlebar(rule, "h3", headerContent);
   if (prose) {
@@ -1009,6 +1012,7 @@ function definitionReferenceArticle(rule, domain, {
     ? prepareSkillSourceNotes(rule)
     : { rule: { ...rule, fact_source_issues: [] }, cards: [], general: [] };
   const header = ruleTitlebar(rule, titleTag);
+  header.firstElementChild.classList.add("surface-title--reference");
   appendGeneralSourceTags(header, prepared.general);
   card.append(header);
 
