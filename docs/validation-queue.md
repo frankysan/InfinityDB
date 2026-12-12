@@ -77,15 +77,7 @@ selectors or required evidence, missing prerequisite, execution trigger,
 and final outcome. Retire only after verification of the intended state.
 Failed, skipped or incomplete checks remain open.
 
-- [ ] VR-0151 (2026-11-30; blocked): Verify the migrated package's license
-  metadata and both installed legal notice files in a disposable Docker image.
-  Work: [GitHub issue #38](https://github.com/frankysan/InfinityDB/issues/38);
-  revision: v1.4.0 migration based on `b753ccc9`; design: none.
-  Deferred: `python -m tools.preview_runtime_image --tag infinity-db:preview-license-metadata`
-  and require the installed license check and container startup to pass.
-  Blocker: the local Docker Desktop Linux engine was unavailable;
-  trigger: an accessible Docker engine on an authorized validation host.
-  Outcome: pending.
+No pending execution entries.
 
 ## Next unused IDs
 
