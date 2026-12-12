@@ -60,6 +60,7 @@ ASSETS = {
     "/static/unit.js": ("unit.js", "text/javascript; charset=utf-8"),
     "/static/unit-compare.js": ("unit-compare.js", "text/javascript; charset=utf-8"),
     "/static/snapshot-compare.js": ("snapshot-compare.js", "text/javascript; charset=utf-8"),
+    "/static/component-gallery.js": ("component-gallery.js", "text/javascript; charset=utf-8"),
     "/static/preferences.js": ("preferences.js", "text/javascript; charset=utf-8"),
     "/static/theme-startup.js": ("theme-startup.js", "text/javascript; charset=utf-8"),
     "/static/theme.js": ("theme.js", "text/javascript; charset=utf-8"),
@@ -109,6 +110,8 @@ ASSETS = {
     "/static/live-search.js": ("live-search.js", "text/javascript; charset=utf-8"),
     "/static/scenarios.js": ("scenarios.js", "text/javascript; charset=utf-8"),
     "/static/scenario.js": ("scenario.js", "text/javascript; charset=utf-8"),
+    "/static/scenario-setup.js": ("scenario-setup.js", "text/javascript; charset=utf-8"),
+    "/static/scenario-objectives.js": ("scenario-objectives.js", "text/javascript; charset=utf-8"),
     "/static/glossary.js": ("glossary.js", "text/javascript; charset=utf-8"),
     "/static/hacking-program-detail.js": (
         "hacking-program-detail.js",
@@ -384,6 +387,12 @@ _FIXED_PAGES = {
         "Scenario reference",
         "scenarios",
     ),
+    "/component-gallery": PageSpec(
+        "component-gallery.html",
+        (("InfinityDB", "/"), ("Component gallery", None)),
+        "Developer tools",
+        "component-gallery",
+    ),
     "/snapshot-compare": PageSpec(
         "snapshot-compare.html",
         (("InfinityDB", "/"), ("Army snapshot comparison", None)),
@@ -656,6 +665,7 @@ def _render_page(
         "glossary": "GLOSSARY_CURRENT",
         "changes": "CHANGES_CURRENT",
         "snapshot-compare": "SNAPSHOT_COMPARE_CURRENT",
+        "component-gallery": "COMPONENT_GALLERY_CURRENT",
         "about": "ABOUT_CURRENT",
     }
     for page, marker_name in navigation_markers.items():

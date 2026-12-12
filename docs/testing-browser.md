@@ -49,7 +49,7 @@ matched build/source provenance. A missing or invalid ITS database blocks the
 gate before network/browser work. Changes to the local selected set or static
 fingerprint during the check also block acceptance.
 
-Use one `--db-dir` containing the four runtime databases; its default is the
+Use one `--db-dir` containing the six runtime databases; its default is the
 checkout's `data/generated/`. The former individual `--army-db`/`--rules-db`
 selectors and two-path Python API are retired for this gate. Other research
 tools and explicit low-level fixture APIs retain their independently documented

@@ -8,6 +8,149 @@ meaningful release outcomes rather than detailed implementation history. New or 
 entries use the project-domain labels defined in `docs/project-domains.md`; historical release notes
 are not retroactively relabeled.
 
+## [1.4.0] - Unreleased
+
+### Player summary
+
+- **Skills:** Separated the Skill description and supplementary references from
+  the definition card. Color-coded Requirements, Effects and Restrictions
+  improve scanning in light/dark mode and faction themes. Consolidated Scenario
+  and ITS Skills display exact definitions through a context selector instead
+  of partial overview cards; comparisons follow the definitions. The same Skill
+  cards appear within Scenario and Skill-typed Equipment references.
+- **States:** Adopted the shared Skill-style definition cards with Activation,
+  Effects, optional Restrictions and Cancellation sections. Kept reviewed
+  clarifications, related rules and sources separate from the definition.
+- **Weapons:** Grouped Weapon Chart profiles into a recognizable family card,
+  with aligned statistics and range modifiers, all modes visible, and
+  mode-specific supplementary rules and chart references outside the card.
+  Omitted redundant name headings for unambiguous single-profile Weapons.
+  Moved Weapon Properties and Traits into their owning card or mode header
+  as linked badges, and improved spacing between detail sections.
+- **Weapons:** Replaced repeated shared Ammunition rule sections with canonical
+  previews on individual Ammunition statline links. Consolidated identical
+  Weapon Chart citations across modes while preserving distinct source ownership.
+  Placed Weapon introductions above the family card, and separated additional
+  rules, related rules and source context into the page-level sections.
+  Matched reference title-to-description spacing to catalog indexes and
+  consolidated Skill/Weapon page spacing and card shell styling.
+- **Rules tags:** Distinguished Skill types, Labels, Traits and Weapon Properties
+  with colored outlines and consistently labelled reference previews.
+- **Catalog references:** Added reviewed comparisons between Skills, Weapons
+  and Equipment, with links in both directions. Skill pages display Compare
+  before Related rules, side by side where space permits.
+- **Scenarios:**
+  - Added all 23 ITS Season 16, Part II: Uncharted Horizons (V0.2) missions,
+    including five Direct Action missions, with six Army Points choices,
+    scoring, scenario rules, battlefield maps and source citations.
+  - Added Survival Horror in a separate Casual Scenarios collection, with
+    fixed setup, cooperative Survivor and Slasher roles, scenario-specific
+    profiles, victory conditions and Active Turn and ARO decision graphs.
+  - Standardized ITS season titles and improved battlefield diagrams,
+    including placement rulers, Heating Unit markers, gates and plague areas.
+  - Consolidated equivalent ITS 16 actions into existing Scenario Skill pages
+    while retaining contextual rules and citations. Corrected the ITS 17
+    CivEvac and Casevac Skill classification.
+
+### Added
+
+- **Web frontend:** Added a developer-mode Component gallery using existing
+  shared styles and rule renderers for visual review across theme palettes.
+  Includes compact native and responsive statistics, fixed-column comparisons
+  and shared Unit usage tables, plus a complete reference detail composition,
+  peer catalog cards, responsive form controls, supplementary disclosures and
+  reusable Unit profile layouts, grouped catalogs, configuration panels and
+  technical fact lists, divided search/reference collections, panel stacks and
+  inset reference panels. Links to live pages cover specialized domain layouts.
+- **Data processing + Web backend + Web frontend:** Projected current accepted
+  catalog comparisons into the Rules database, requiring explicit applicability
+  and unambiguous endpoints for semantic comparisons. The catalog detail APIs
+  expose reciprocal descriptions and evidence without loading curated files.
+- **Data processing + Web backend + Web frontend:** Added the independently
+  selectable ITS 16 Part II V0.2 publication with 18 standard missions and
+  five Direct Action missions. Its 69 battlefield configurations cover six
+  Army Points choices. Retained version-specific mechanics, scoring and
+  source discrepancies. ITS 16 is presented alongside current N5.3 rules;
+  this is not a declaration of historical N5.1 rules equivalence.
+- **Data processing + Web backend + Web frontend:** Added the official 2026
+  Halloween scenario, Survival Horror, as an independent casual publication.
+  It includes a fixed 48-inch battlefield without an Army Points selector,
+  role-specific setup and victory conditions without Objective Points, three
+  scenario-local Slasher profiles and expandable, labelled decision graphs.
+  Player-selected marker positions and divergent source readings remain explicit.
+
+### Changed
+
+- **Web frontend:** Consolidated shared reference reading widths, detail-stack
+  spacing, compact focus styling, fact/relation grouping and checkbox geometry.
+  Shared responsive table roles, profile layouts, catalog groups, controls,
+  disclosures, configuration panels and reference stacks now replace repeated
+  page-local styling across the major browser domains. Increased shared section
+  and fact heading sizes and applied Oxanium to semantic tags and Skill types.
+  Matched surface titlebar corners to the card radius and strengthened raised
+  surface shadows while preserving the stronger reference-card treatment.
+- **Web frontend:** Moved the Orders and AROs declaration matrix and its
+  navigation links into Developer mode.
+- **Web frontend:** Refined Scenario detail hierarchy with shared scoring
+  cards, reading-width rule sections and end conditions alongside scoring;
+  retained wider maps and local profile decision graphs. Separated mission rule
+  prose from Skill cards, shortened the standard Specialist Troops reference,
+  and linked to Skill detail pages instead of repeating their citations.
+  Omitted redundant Effects headings from ordinary mission rule prose.
+  Integrated the game-size selector into the Setup heading and grouped physical
+  marker requirements with table-preparation facts rather than map notes.
+  Simplified fixed objective awards and shared scoring timing; corrected the
+  displayed timing of immediately scored objectives.
+- **Data processing + Web frontend:** Consolidated all reviewed Core and ITS
+  Specialist Troops definitions into the General Rule, preserving the ITS-only
+  Repeater restriction and source evidence; shortened the Scenario reference
+  and linked all applicable mission versions from the General Rule.
+- **Web frontend:** Streamlined inherited Season Rules using shared prose and
+  independent tournament and Extra disclosures, with contextual policies
+  grouped alongside the applicable definitions.
+- **Data processing + Web frontend:** Extended the reviewed comparison
+  projection and shared Compare section to exact Scenario publication versions.
+  Reconciled all 64 Scenario reviews after Specialist Troops consolidation;
+  90 reviewed pairs qualify for publication across 63 Scenario versions.
+  Stale comparison reviews in other domains remain withheld.
+- **Web frontend:** Introduced a dedicated Skill definition card on Skill
+  detail pages, with consistent title metadata, theme-aware fact headings,
+  separate clarifications, source references and Unit usage.
+- **Data processing + Web frontend:** Standardized season display titles:
+  ITS Season 16, Part II: Uncharted Horizons; ITS Season 17: Seekers; and
+  ITS Season 18: Overheat. Collection IDs and source revisions remain separate.
+- **Data processing + Web frontend:** Expanded battlefield map geometry and
+  visual guidance for ITS 16, including Heating Unit markers, schematic gates,
+  contiguous Panic Room plague bands and centreline-based Exclusion Zone
+  measurements.
+- **Data processing + Deployment:** Expanded the matched runtime database set
+  from four to six files, adding independent ITS 16 and Casual Scenarios
+  databases. Local serving and container deployments use the same complete set.
+- **Data processing:** Updated build provenance so descriptive package metadata
+  edits no longer invalidate database freshness after rebuilding with the new
+  manifest format. Build-relevant settings and source pins remain checked;
+  existing manifests retain their original validation rules.
+
+### Fixed
+
+- **Web frontend:** Kept the Unit explorer result-count live status attached
+  to the document while removing the obsolete hidden results toolbar.
+- **Data processing + Web backend:** Consolidated reviewed ITS 16 Scenario Skill
+  occurrences into existing Core/ITS canonical identities, retaining scoped
+  routes, contextual rules and citations. Distinct actions remain separate.
+- **Data processing:** Corrected the ITS 17 CivEvac and Casevac catalog types
+  to Short Skill with the Movement Label, retaining the English/Spanish
+  source wording as a disclosed interpretation.
+- **Project infrastructure + Deployment:** Migrated Python package license
+  metadata to the supported setuptools format and included the MIT license
+  and third-party notices in the package and container build configuration.
+
+### Upgrade notes
+
+- **Deployment:** Upgrade the complete matched six-file database set together;
+  do not combine the new application with a four-file v1.3.1 database set.
+  See the [deployment guide](deployment.md).
+
 ## [1.3.1] - 2026-11-30
 
 ### Player summary

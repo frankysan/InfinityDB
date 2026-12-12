@@ -6,6 +6,7 @@ class Node {
     this.tag = tag;
     this.children = [];
     this.className = "";
+    this.dataset = {};
     this.value = text;
   }
   append(...children) {
@@ -196,7 +197,7 @@ assert.ok(carried.children.some((node) => (
 assert.ok(!carried.textContent.includes("first documented"));
 const conflicted = FAQ.children.filter((node) => node.tag === "article")[1];
 const warning = conflicted.children.find((node) => (
-  node.className === "faq-source-discrepancy"
+  node.className.split(/\s+/).includes("faq-source-discrepancy")
 ));
 assert.ok(warning);
 assert.equal(warning["data-provenance"], "source-discrepancy");

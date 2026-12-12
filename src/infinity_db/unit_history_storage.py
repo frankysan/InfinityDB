@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import importlib
 import json
 import re
 import sqlite3
+import sys
 from contextlib import closing
 from pathlib import Path
 from typing import Any
@@ -125,10 +127,40 @@ def write_unit_history(army: Path, projection: dict[str, Any]) -> None:
     normalize_sqlite_header(army)
 
 
+def prepare_history_projection() -> None:
+    """Load checkout-local history tools independently of the CLI's import path."""
+    root = Path(__file__).resolve().parents[2]
+    modules = (
+        "tools.research.project_army_history",
+        "tools.research.summarize_army_history",
+        "tools.research.render_player_army_history",
+    )
+    # The complete builder requires the source checkout. Its console entry point
+    # only exposes installed packages, while python -m and pytest expose the root.
+    # Restrict the extra import path to this operation.
+    sys.path.insert(0, str(root))
+    try:
+        for name in modules:
+            expected = root.joinpath(*name.split(".")).with_suffix(".py")
+            if not expected.is_file():
+                raise ValueError(f"Required Unit history tool is missing: {expected}")
+            module = importlib.import_module(name)
+            if module.__file__ is None or Path(module.__file__).resolve() != expected.resolve():
+                raise ValueError(f"Unit history tool is not loaded from the checkout: {name}")
+    except ImportError as exc:
+        raise ValueError(
+            f"Cannot load Unit history tools from {root}: {exc}. "
+            "Run the complete build from the editable project checkout."
+        ) from exc
+    finally:
+        sys.path.remove(str(root))
+
+
 def project_unit_history(
     army: Path, archive: Path, history: Path, pins: dict[str, str], *, rules_directory: Path,
 ) -> dict[str, Any]:
     """Compose a projection without altering the selected Army or history files."""
+    prepare_history_projection()
     from tools.research.project_army_history import build as project
     from tools.research.project_army_history import read_only
     from tools.research.render_player_army_history import (

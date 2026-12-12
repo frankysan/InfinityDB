@@ -102,7 +102,6 @@ const numericRangeControls = {
   },
 };
 
-document.querySelector(".results-toolbar").remove();
 elements.sortButton = document.createElement("button");
 elements.sortButton.className = "unit-sort-button";
 elements.sortButton.type = "button";

@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from typing import TYPE_CHECKING, Any
 
 from .domain_slugs import require_domain_slug, validate_typed_domain_id
+from .maintained_text import validate_source_note_annotations
 from .scenario_geometry import (
     CircleRegionElement,
     MarkerElement,
@@ -158,6 +159,7 @@ class ScenarioSourceIssue:
     status: str = "needs-verification"
     game_size_field: str | None = None
     geometry_element_ids: tuple[str, ...] = ()
+    skill_fact: tuple[str, str, int] | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -176,6 +178,61 @@ class ScenarioObjectiveSelection:
 
 
 @dataclass(frozen=True, slots=True)
+class FixedSideDeployment:
+    side_id: str
+    description: str
+    combined_swc_cap: float | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class FixedScenarioSetup:
+    configuration_id: str
+    deployments: tuple[FixedSideDeployment, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class ScenarioVictoryCondition:
+    id: str
+    side_id: str
+    check_at: str
+    condition: ProseCondition
+    round: int | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class ScenarioDecisionEdge:
+    label: str
+    target: str
+
+
+@dataclass(frozen=True, slots=True)
+class ScenarioDecisionNode:
+    id: str
+    kind: str
+    text: str
+    edges: tuple[ScenarioDecisionEdge, ...]
+    spanish_reading: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class ScenarioLocalProfile:
+    id: str
+    name: str
+    side_id: str
+    movement_inches: tuple[int, ...]
+    movement_cm: tuple[int, ...]
+    attributes: dict[str, int]
+    health_labels: dict[str, str]
+    characteristics: tuple[str, ...]
+    skills: tuple[str, ...]
+    weapons: tuple[str, ...]
+    notes: tuple[str, ...]
+    active_tree: tuple[ScenarioDecisionNode, ...]
+    reactive_tree: tuple[ScenarioDecisionNode, ...]
+    citations: tuple[tuple[str, int], ...]
+
+
+@dataclass(frozen=True, slots=True)
 class ScenarioMission:
     sides: tuple[ScenarioSide, ...]
     game_sizes: tuple[ScenarioGameSize, ...]
@@ -185,6 +242,9 @@ class ScenarioMission:
     source_issues: tuple[ScenarioSourceIssue, ...]
     skill_ids: tuple[str, ...] = ()
     objective_selection: ScenarioObjectiveSelection | None = None
+    fixed_setup: FixedScenarioSetup | None = None
+    victory_conditions: tuple[ScenarioVictoryCondition, ...] = ()
+    local_profiles: tuple[ScenarioLocalProfile, ...] = ()
 
 
 def _object(value: Any, required: set[str], optional: set[str], context: str) -> dict[str, Any]:
@@ -387,16 +447,107 @@ def _validate_score_geometry(
                 )
 
 
+def _decision_tree(value: Any, context: str) -> tuple[ScenarioDecisionNode, ...]:
+    """Validate an ordered acyclic reference graph, not executable behaviour."""
+    nodes: list[ScenarioDecisionNode] = []
+    identifiers: set[str] = set()
+    for index, item in enumerate(_array(value, context)):
+        ctx = f"{context}[{index}]"
+        raw = _object(item, {"id", "kind", "text", "edges"}, {"spanishReading"}, ctx)
+        identifier = _slug(raw["id"], f"{ctx}.id")
+        _unique(identifier, identifiers, ctx)
+        kind = _choice(raw["kind"], {"decision", "action"}, f"{ctx}.kind")
+        edges: list[ScenarioDecisionEdge] = []
+        labels: set[str] = set()
+        for edge in _array(raw["edges"], f"{ctx}.edges", allow_empty=True):
+            edge = _object(edge, {"label", "target"}, set(), f"{ctx}.edge")
+            label = _text(edge["label"], f"{ctx}.edge.label")
+            _unique(label, labels, ctx)
+            edges.append(ScenarioDecisionEdge(label, _slug(edge["target"], ctx)))
+        if (kind == "decision" and len(edges) < 2) or (kind == "action" and len(edges) > 1):
+            raise ScenarioMissionError(f"{ctx} has invalid branch count for {kind}")
+        nodes.append(ScenarioDecisionNode(
+            identifier, kind, _text(raw["text"], f"{ctx}.text"), tuple(edges),
+            _text(raw["spanishReading"], f"{ctx}.spanishReading")
+            if "spanishReading" in raw else None,
+        ))
+    positions = {node.id: index for index, node in enumerate(nodes)}
+    reached = {nodes[0].id}
+    for index, node in enumerate(nodes):
+        if node.id not in reached:
+            raise ScenarioMissionError(f"{context}: unreachable node {node.id!r}")
+        for edge in node.edges:
+            if positions.get(edge.target, -1) <= index:
+                raise ScenarioMissionError(f"{context}: unknown or backward target {edge.target!r}")
+            reached.add(edge.target)
+    return tuple(nodes)
+
+
+def _local_profiles(
+    value: Any, side_ids: set[str], context: str,
+) -> tuple[ScenarioLocalProfile, ...]:
+    result: list[ScenarioLocalProfile] = []
+    identifiers: set[str] = set()
+    fields = {
+        "id", "name", "sideId", "movementInches", "movementCm", "attributes",
+        "healthLabels", "characteristics", "skills", "weapons", "notes",
+        "activeTree", "reactiveTree", "citations",
+    }
+    for index, item in enumerate(_array(value, context)):
+        ctx = f"{context}[{index}]"
+        raw = _object(item, fields, set(), ctx)
+        identifier = _slug(raw["id"], f"{ctx}.id")
+        _unique(identifier, identifiers, ctx)
+        side_id = _slug(raw["sideId"], f"{ctx}.sideId")
+        if side_id not in side_ids:
+            raise ScenarioMissionError(f"{ctx} references unknown side {side_id!r}")
+        movements = []
+        for field in ("movementInches", "movementCm"):
+            movement = tuple(_integer(v, f"{ctx}.{field}", minimum=0)
+                             for v in _array(raw[field], f"{ctx}.{field}"))
+            if len(movement) != 2:
+                raise ScenarioMissionError(f"{ctx}.{field} requires two movement values")
+            movements.append(movement)
+        attrs = _object(
+            raw["attributes"], {"CC", "BS", "PH", "WIP", "ARM", "BTS", "health", "AVA", "S"},
+            set(), f"{ctx}.attributes",
+        )
+        attributes = {key: _integer(v, f"{ctx}.{key}", minimum=0) for key, v in attrs.items()}
+        labels = _object(raw["healthLabels"], {"en", "es"}, set(), f"{ctx}.healthLabels")
+        health_labels = {key: _text(v, f"{ctx}.healthLabels.{key}") for key, v in labels.items()}
+        groups = [
+            tuple(_text(v, f"{ctx}.{field}") for v in
+                  _array(raw[field], f"{ctx}.{field}", allow_empty=field == "notes"))
+            for field in ("characteristics", "skills", "weapons", "notes")
+        ]
+        pins = []
+        for item in _array(raw["citations"], f"{ctx}.citations"):
+            pin = _object(item, {"sourceId", "page"}, set(), f"{ctx}.citation")
+            pins.append((_source_identifier(pin["sourceId"], ctx), _integer(pin["page"], ctx)))
+        if len(set(pins)) != len(pins):
+            raise ScenarioMissionError(f"{ctx} has duplicate citations")
+        result.append(ScenarioLocalProfile(
+            identifier, _text(raw["name"], f"{ctx}.name"), side_id,
+            movements[0], movements[1], attributes, health_labels,
+            groups[0], groups[1], groups[2], groups[3],
+            _decision_tree(raw["activeTree"], f"{ctx}.activeTree"),
+            _decision_tree(raw["reactiveTree"], f"{ctx}.reactiveTree"), tuple(pins),
+        ))
+    return tuple(result)
+
+
 def parse_scenario_mission(
     value: Any, configurations: tuple[ScenarioConfiguration, ...]
 ) -> ScenarioMission:
     """Validate the optional reference component of a maintained scenario definition."""
 
     context = "scenario record.facts.mission"
+    fixed = len(configurations) == 1 and configurations[0].fixed
+    common = {"sides", "rules", "endConditions", "sourceIssues"}
     raw = _object(
         value,
-        {"sides", "gameSizes", "objectives", "rules", "endConditions", "sourceIssues"},
-        {"skills", "objectiveSelection"},
+        common | ({"fixedSetup", "victoryConditions"} if fixed else {"gameSizes", "objectives"}),
+        {"skills", "localProfiles"} if fixed else {"skills", "objectiveSelection"},
         context,
     )
     side_ids: set[str] = set()
@@ -408,11 +559,76 @@ def parse_scenario_mission(
         _unique(identifier, side_ids, ctx)
         sides.append(ScenarioSide(identifier, _text(side["name"], f"{ctx}.name")))
 
+    fixed_setup = None
+    victory_conditions: list[ScenarioVictoryCondition] = []
+    if fixed:
+        ctx = f"{context}.fixedSetup"
+        setup = _object(raw["fixedSetup"], {"configurationId", "deployments"}, set(), ctx)
+        config_id = _slug(setup["configurationId"], f"{ctx}.configurationId")
+        if config_id != configurations[0].id:
+            raise ScenarioMissionError(f"{ctx} must reference the fixed configuration")
+        fixed_deployments: list[FixedSideDeployment] = []
+        deployed: set[str] = set()
+        for index, item in enumerate(_array(setup["deployments"], f"{ctx}.deployments")):
+            dep_ctx = f"{ctx}.deployments[{index}]"
+            dep = _object(item, {"sideId", "description"}, {"combinedSwcCap"}, dep_ctx)
+            side_id = _slug(dep["sideId"], f"{dep_ctx}.sideId")
+            if side_id not in side_ids:
+                raise ScenarioMissionError(f"{dep_ctx} references unknown side {side_id!r}")
+            _unique(side_id, deployed, dep_ctx)
+            cap = None
+            if "combinedSwcCap" in dep:
+                cap = dep["combinedSwcCap"]
+                if type(cap) not in (int, float) or not math.isfinite(cap) or cap < 0:
+                    raise ScenarioMissionError(
+                        f"{dep_ctx}.combinedSwcCap must be a finite non-negative number"
+                    )
+            fixed_deployments.append(FixedSideDeployment(
+                side_id, _text(dep["description"], f"{dep_ctx}.description"), cap,
+            ))
+        if deployed != side_ids:
+            raise ScenarioMissionError(f"{ctx} must define deployment for every side")
+        fixed_setup = FixedScenarioSetup(config_id, tuple(fixed_deployments))
+
+        victory_ids: set[str] = set()
+        winning_sides: set[str] = set()
+        for index, item in enumerate(
+            _array(raw["victoryConditions"], f"{context}.victoryConditions")
+        ):
+            ctx = f"{context}.victoryConditions[{index}]"
+            victory = _object(item, {"id", "sideId", "checkAt", "condition"}, {"round"}, ctx)
+            identifier = _slug(victory["id"], f"{ctx}.id")
+            _unique(identifier, victory_ids, ctx)
+            side_id = _slug(victory["sideId"], f"{ctx}.sideId")
+            if side_id not in side_ids:
+                raise ScenarioMissionError(f"{ctx} references unknown side {side_id!r}")
+            winning_sides.add(side_id)
+            check_at = _choice(
+                victory["checkAt"],
+                {"immediate", "end-of-player-turn", "end-of-round", "end-of-game"},
+                f"{ctx}.checkAt",
+            )
+            round_number = None
+            if "round" in victory:
+                if check_at != "end-of-round":
+                    raise ScenarioMissionError(f"{ctx}.round requires end-of-round timing")
+                round_number = _integer(victory["round"], f"{ctx}.round")
+            condition = _condition(victory["condition"], f"{ctx}.condition")
+            if not isinstance(condition, ProseCondition):
+                raise ScenarioMissionError(f"{ctx} requires a reviewed-prose victory condition")
+            victory_conditions.append(ScenarioVictoryCondition(
+                identifier, side_id, check_at, condition, round_number,
+            ))
+        if winning_sides != side_ids:
+            raise ScenarioMissionError(f"{context}.victoryConditions must cover every side")
+
     configs = {config.id: config for config in configurations}
     supported_points = {point for config in configurations for point in config.army_points}
     seen_points: set[int] = set()
     game_sizes: list[ScenarioGameSize] = []
-    for index, item in enumerate(_array(raw["gameSizes"], f"{context}.gameSizes")):
+    for index, item in enumerate(
+        _array(raw.get("gameSizes", []), f"{context}.gameSizes", allow_empty=fixed)
+    ):
         ctx = f"{context}.gameSizes[{index}]"
         size = _object(
             item,
@@ -472,7 +688,9 @@ def parse_scenario_mission(
 
     objectives: list[ScenarioObjective] = []
     objective_ids: set[str] = set()
-    for index, item in enumerate(_array(raw["objectives"], f"{context}.objectives")):
+    for index, item in enumerate(
+        _array(raw.get("objectives", []), f"{context}.objectives", allow_empty=fixed)
+    ):
         ctx = f"{context}.objectives[{index}]"
         objective = _object(
             item,
@@ -599,7 +817,7 @@ def parse_scenario_mission(
             for value in _array(specialists.get("anyOfSkills", []), ctx, allow_empty=True)
         )
         skill_types = tuple(
-            _choice(value, {"short-skill", "long-skill"}, f"{ctx}.skillTypeIds")
+            _choice(value, {"short-skill", "long-skill", "automatic"}, f"{ctx}.skillTypeIds")
             for value in _array(
                 rule.get("skillTypeIds", []), f"{ctx}.skillTypeIds", allow_empty=True
             )
@@ -622,9 +840,10 @@ def parse_scenario_mission(
                 raise ScenarioMissionError(f"{ctx}.skillFacts requires skillTypeIds")
             fields = _object(
                 rule["skillFacts"], {"requirements", "effects"},
-                {"restrictions", "clarifications", "sourceNotes"},
+                {"restrictions", "clarifications", "sourceNotes", "sourceNoteAnnotations"},
                 f"{ctx}.skillFacts",
             )
+            validate_source_note_annotations(fields, f"{ctx}.skillFacts")
             skill_facts = {
                 field: tuple(
                     _text(entry, f"{ctx}.skillFacts.{field}")
@@ -732,7 +951,7 @@ def parse_scenario_mission(
             description = None
         elif isinstance(condition, dict) and condition.get("kind") == "minimum-victory-points":
             condition = _object(condition, {"kind", "text"}, set(), f"{ctx}.condition")
-            if any(size.minimum_victory_points is None for size in game_sizes):
+            if fixed or any(size.minimum_victory_points is None for size in game_sizes):
                 raise ScenarioMissionError(
                     f"{ctx} requires minimumVictoryPoints for every game size"
                 )
@@ -760,22 +979,34 @@ def parse_scenario_mission(
         _array(raw["sourceIssues"], f"{context}.sourceIssues", allow_empty=True)
     ):
         ctx = f"{context}.sourceIssues[{index}]"
+        if fixed:
+            issue = _object(item, {"id", "status", "description"}, set(), ctx)
+            identifier = _slug(issue["id"], f"{ctx}.id")
+            _unique(identifier, issue_ids, ctx)
+            status = _choice(
+                issue["status"], {"needs-verification", "reviewed-resolution"}, f"{ctx}.status",
+            )
+            issues.append(ScenarioSourceIssue(
+                identifier, (), None, _text(issue["description"], f"{ctx}.description"),
+                status=status,
+            ))
+            continue
         issue = _object(
             item,
             {"id", "armyPoints", "status", "description"},
-            {"objectiveId", "gameSizeField", "geometryElementIds"},
+            {"objectiveId", "gameSizeField", "geometryElementIds", "skillFact"},
             ctx,
         )
         identifier = _slug(issue["id"], f"{ctx}.id")
         _unique(identifier, issue_ids, ctx)
         points = _points(issue["armyPoints"], supported_points, f"{ctx}.armyPoints")
-        if sum(key in issue for key in ("objectiveId", "gameSizeField", "geometryElementIds")) != 1:
-            raise ScenarioMissionError(
-                f"{ctx} must target exactly one objectiveId, gameSizeField, or geometryElementIds"
-            )
+        targets = ("objectiveId", "gameSizeField", "geometryElementIds", "skillFact")
+        if sum(key in issue for key in targets) != 1:
+            raise ScenarioMissionError(f"{ctx} must target exactly one of {targets}")
         objective_id = None
         game_size_field = None
         geometry_ids: tuple[str, ...] = ()
+        skill_fact = None
         if "objectiveId" in issue:
             objective_id = _slug(issue["objectiveId"], f"{ctx}.objectiveId")
             if objective_id not in objective_ids:
@@ -789,6 +1020,21 @@ def parse_scenario_mission(
                 for size in game_sizes
             ):
                 raise ScenarioMissionError(f"{ctx} references absent minimumVictoryPoints")
+        elif "skillFact" in issue:
+            target = _object(issue["skillFact"], {"ruleId", "field", "index"}, set(), ctx)
+            rule_id = _slug(target["ruleId"], f"{ctx}.skillFact.ruleId")
+            field = _choice(
+                target["field"], {"requirements", "effects", "restrictions"},
+                f"{ctx}.skillFact.field",
+            )
+            fact_index = _integer(target["index"], f"{ctx}.skillFact.index", minimum=0)
+            target_rule = next((entry for entry in rules if entry.id == rule_id), None)
+            if (
+                target_rule is None or target_rule.skill_facts is None
+                or fact_index >= len(target_rule.skill_facts[field])
+            ):
+                raise ScenarioMissionError(f"{ctx}.skillFact references an unknown Skill fact")
+            skill_fact = (rule_id, field, fact_index)
         else:
             for configuration in configurations:
                 if not set(points).intersection(configuration.army_points):
@@ -811,6 +1057,7 @@ def parse_scenario_mission(
                 status=str(issue["status"]),
                 game_size_field=game_size_field,
                 geometry_element_ids=geometry_ids,
+                skill_fact=skill_fact,
             )
         )
 
@@ -861,4 +1108,8 @@ def parse_scenario_mission(
         tuple(issues),
         skill_ids,
         objective_selection,
+        fixed_setup,
+        tuple(victory_conditions),
+        _local_profiles(raw["localProfiles"], side_ids, f"{context}.localProfiles")
+        if "localProfiles" in raw else (),
     )

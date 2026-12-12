@@ -356,6 +356,29 @@ def test_curated_source_notes_reject_empty_or_invalid_entries(
         load_curated_document(path)
 
 
+@pytest.mark.parametrize("annotation", [
+    None,
+    [],
+    [{"status": "invalid", "targets": []}],
+    [{"status": "needs-verification", "targets": [{"field": "effects", "index": -1}]}],
+    [{"status": "needs-verification", "targets": [{"field": "effects", "index": True}]}],
+    [{"status": "needs-verification", "targets": [{"field": "effects", "index": 1}]}],
+    [{"status": "context", "targets": [{"field": "unknown", "index": 0}]}],
+])
+def test_curated_source_note_annotations_reject_invalid_targets(
+    tmp_path: Path, annotation: object,
+) -> None:
+    document = valid_document()
+    facts = document["records"][0]["facts"]
+    facts["sourceNotes"] = ["Example source context."]
+    facts["effects"] = ["Example effect."]
+    facts["sourceNoteAnnotations"] = annotation
+    path = tmp_path / "rules.json"
+    path.write_text(json.dumps(document), encoding="utf-8")
+    with pytest.raises(ValueError, match="sourceNoteAnnotations"):
+        load_curated_document(path)
+
+
 @pytest.mark.parametrize("clarifications", [[], [""], [None], "not a list"])
 def test_curated_clarifications_reject_empty_or_invalid_entries(
     tmp_path: Path, clarifications: object,

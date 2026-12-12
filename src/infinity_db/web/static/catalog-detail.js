@@ -1,19 +1,24 @@
 import { DISTANCE_CENTIMETERS_PER_INCH } from "./distance.js";
 import { distanceUnit, optionalUnitFilters } from "./preferences.js";
 import { getCatalogItem, getRestrictionsReference, observeVisibleUnitIds } from "./api.js";
-import { appendMaintainedText } from "./maintained-text.js";
+import { appendMaintainedText, ruleTag } from "./maintained-text.js";
 import { faqRulingsSection, fetchReviewedFaqRulings } from "./faq-rulings.js";
-import { renderUnitRows } from "./unit-list.js";
+import { unitUsageDisclosure } from "./unit-list.js";
 import { restrictionsContextSection } from "./restrictions-reference.js";
 import { referenceLoadMessage, tableViewport } from "./view-components.js";
 import { exactVariantUsageSection, loadExactVariantUsage } from "./variant-usage.js";
 import { weaponFootnotesForProfile, withoutWeaponFootnotes } from "./weapon-footnotes.js";
 import {
+  comparisonSection,
+  equipmentReferenceArticle,
+  referenceComparisonGroup,
   gameplayVariantRules,
   levelEffectsSection,
+  relatedRuleReferences,
   rulesCitationList,
-  rulesCitationNode,
   rulesReferenceSection,
+  stateReferenceArticle,
+  weaponRuleParts,
 } from "./rules-reference.js";
 
 const catalog = document.body.dataset.catalog;
@@ -60,17 +65,6 @@ function label(item, variant) {
     : variantName;
 }
 
-function sourceVariantLabel(variant) {
-  const semantics = variant.source_variant;
-  if (!semantics) return null;
-  if (semantics.kind === "level") return `Level ${semantics.value}`;
-  if (semantics.kind === "named") return semantics.label;
-  if (semantics.kind === "attribute-replacement") {
-    return `${semantics.attribute} = ${semantics.value}`;
-  }
-  return null;
-}
-
 function text(value) {
   return value === null || value === undefined || value === "" ? "—" : String(value);
 }
@@ -98,108 +92,52 @@ function appendWeaponAmmunition(cell, profile, fallbackReference) {
     cell.textContent = "--";
     return;
   }
+  function appendPart(label, reference) {
+    const href = ruleReferenceHref(reference);
+    if (!href) {
+      cell.append(label);
+      return;
+    }
+    const effect = (profile.ammunition_effects || []).find((item) =>
+      ruleReferenceHref(item.public_reference) === href
+    );
+    const previewTokens = effect ? [
+      { type: "text", text: `**Ammunition:** ${effect.name} — ` },
+      ...(effect.summary_tokens?.length ? effect.summary_tokens
+        : [{ type: "text", text: effect.summary }]),
+    ] : [{ type: "text", text: "**Ammunition:** See the linked reference for its rules." }];
+    appendMaintainedText(cell, [{
+      type: "reference",
+      target: effect?.record_id,
+      label,
+      public_reference: reference,
+      preview_tokens: previewTokens,
+    }]);
+  }
   if (Array.isArray(profile.ammunition_parts)) {
     // All parts come from reviewed metadata IDs, never parsed from display notation.
     for (const part of profile.ammunition_parts) {
-      const href = ruleReferenceHref(part.public_reference);
-      if (href) {
-        const link = document.createElement("a");
-        link.href = href;
-        link.textContent = part.text;
-        cell.append(link);
-      } else {
-        cell.append(part.text);
-      }
+      appendPart(part.text, part.public_reference);
     }
     return;
   }
-  const href = ruleReferenceHref(fallbackReference);
-  if (href) {
-    const link = document.createElement("a");
-    link.href = href;
-    link.textContent = text(profile.ammunition);
-    cell.append(link);
+  if (ruleReferenceHref(fallbackReference)) {
+    appendPart(text(profile.ammunition), fallbackReference);
   } else {
     cell.textContent = text(profile.ammunition);
   }
 }
 
 function weaponPropertyLinks(profile) {
-  if (!profile.weapon_properties?.length) return null;
-  const row = document.createElement("div");
-  row.className = "weapon-data-row";
-  const heading = document.createElement("h5");
-  heading.className = "weapon-data-heading";
-  heading.textContent = "Weapon Properties";
-  const value = document.createElement("p");
-  value.className = "weapon-data-value";
-  for (const [index, property] of profile.weapon_properties.entries()) {
-    if (index) value.append(" · ");
-    const href = ruleReferenceHref(property.public_reference);
-    if (href) {
-      appendMaintainedText(value, [{
-        type: "reference",
-        target: property.id,
-        label: property.name,
-        public_reference: property.public_reference,
-        preview_tokens: [{ type: "text", text: property.summary }],
-      }]);
-    } else {
-      value.append(property.name);
-    }
+  const badges = document.createDocumentFragment();
+  for (const property of profile.weapon_properties || []) {
+    badges.append(ruleTag(property.name, "weapon-property", {
+      href: ruleReferenceHref(property.public_reference),
+      tokens: property.summary_tokens,
+      description: property.summary,
+    }));
   }
-  row.append(heading, value);
-  return row;
-}
-
-function weaponAmmunitionEffects(profile) {
-  const effects = profile.ammunition_effects;
-  if (!Array.isArray(effects) || !effects.length) return null;
-  // These descriptions and citations are copied from canonical Ammunition
-  // records by the API. Do not interpret combined rolls or target effects here.
-  const details = document.createElement("details");
-  details.className = "detail-fact-group weapon-ammunition-effects";
-  const heading = document.createElement("summary");
-  heading.textContent = "Ammunition effects (shared rules)";
-  const list = document.createElement("div");
-  list.className = "weapon-ammunition-effect-list";
-  for (const effect of effects) {
-    const item = document.createElement("div");
-    item.className = "weapon-ammunition-effect";
-    const title = document.createElement("h5");
-    const href = ruleReferenceHref(effect.public_reference);
-    if (href) {
-      // Use the standard reference preview/touch navigation contract.
-      appendMaintainedText(title, [{
-        type: "reference",
-        target: effect.record_id,
-        label: effect.name,
-        public_reference: effect.public_reference,
-        preview_tokens: effect.summary_tokens || [{ type: "text", text: effect.summary }],
-      }]);
-    } else {
-      title.textContent = effect.name;
-    }
-    const description = document.createElement("p");
-    description.className = "detail-copy";
-    appendMaintainedText(description, effect.summary_tokens, effect.summary);
-    item.append(title, description);
-    if (effect.citations?.length) {
-      const citations = document.createElement("p");
-      citations.className = "detail-source";
-      for (const [index, citation] of effect.citations.entries()) {
-        if (index) citations.append(" · ");
-        citations.append(rulesCitationNode(citation));
-      }
-      item.append(citations);
-    }
-    list.append(item);
-  }
-  const caveat = document.createElement("p");
-  caveat.className = "detail-source";
-  caveat.textContent = "Shared components only. Follow the printed Weapon profile and any specific rules for modes, Saving Rolls, target conditions, and exceptions.";
-  details.append(heading, list, caveat);
-  return details;
+  return badges;
 }
 
 function groupWeaponProperties(references) {
@@ -226,7 +164,7 @@ function groupWeaponProperties(references) {
   return groups;
 }
 
-function weaponTraitLinks(traits, showStatePrefix = true) {
+function weaponTraitLinks(traits, showStatePrefix = true, asBadges = false) {
   const fragment = document.createDocumentFragment();
   const canonicalSlugs = new Set(traits
     .filter((trait) => trait.slug && !trait.source_alias)
@@ -242,7 +180,7 @@ function weaponTraitLinks(traits, showStatePrefix = true) {
     trait.source_alias && canonicalSlugs.has(trait.slug)
   ));
   for (const [index, trait] of visibleTraits.entries()) {
-    if (index) fragment.append(" · ");
+    if (index && !asBadges) fragment.append(" · ");
     const label = (trait.source_alias ? trait.name : trait.label) || trait.name || "";
     let href = ruleReferenceHref(trait.public_reference);
     if (!href && trait.slug && !label.startsWith("State:")) {
@@ -262,6 +200,11 @@ function weaponTraitLinks(traits, showStatePrefix = true) {
           fragment.append(state.label);
         }
       }
+    } else if (href?.startsWith("/labels/") || href?.startsWith("/traits/") || asBadges) {
+      fragment.append(ruleTag(label, href?.startsWith("/labels/") ? "label" : "trait", {
+        href,
+        tokens: trait.preview_tokens,
+      }));
     } else if (href) {
       const link = document.createElement("a");
       link.href = href;
@@ -286,12 +229,12 @@ function weaponFootnoteRow(profile, weaponRules, weaponSlug) {
   const footnotes = weaponFootnotesForProfile(profile, weaponRules, weaponSlug, catalog);
   if (!footnotes.length) return null;
   const row = document.createElement("div");
-  row.className = "weapon-data-row weapon-source-footnotes";
+  row.className = "data-row weapon-source-footnotes";
   const heading = document.createElement("h5");
-  heading.className = "weapon-data-heading";
+  heading.className = "data-row-heading";
   heading.textContent = "Source footnotes";
   const value = document.createElement("p");
-  value.className = "weapon-data-value";
+  value.className = "data-row-value";
   for (const [index, footnote] of footnotes.entries()) {
     if (index) value.append(" · ");
     value.append(`${footnote.source}: `);
@@ -366,13 +309,14 @@ function specialWeaponProfile(profile) {
 
   const statTable = document.createElement("table");
   statTable.className =
-    "data-table--compact data-table--profile weapon-statline special-weapon-statline";
+    "data-table--compact data-table--profile weapon-statline special-weapon-statline data-table--stacked";
   const caption = document.createElement("caption");
   caption.className = "sr-only";
   caption.textContent = "Armed Turret profile attributes";
   const header = document.createElement("thead");
   const headerRow = document.createElement("tr");
   const valueRow = document.createElement("tr");
+  valueRow.className = "table-row--stacked";
   for (const [statLabel, value] of profile.stats) {
     const heading = document.createElement("th");
     heading.scope = "col";
@@ -405,9 +349,169 @@ function specialWeaponProfile(profile) {
   return card;
 }
 
-function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null) {
+function weaponProfileGroup(profileKey, title, className, showOwner = true) {
   const section = document.createElement("section");
-  section.className = "weapon-variants";
+  section.className = `detail-fact-group ${className}`;
+  section.dataset.weaponProfile = profileKey;
+  const heading = document.createElement("h3");
+  heading.className = showOwner ? "detail-fact-heading" : "sr-only";
+  heading.textContent = title;
+  section.append(heading);
+  return section;
+}
+
+function weaponPageSection(title, className, groups) {
+  if (!groups.length) return null;
+  const section = document.createElement("section");
+  section.className = `detail-group reading-width ${className}`;
+  const heading = document.createElement("h2");
+  heading.className = "detail-heading";
+  heading.textContent = title;
+  section.append(heading, ...groups);
+  return section;
+}
+
+// Keep generated descriptions factual and limited to the exact published
+// profile data. Maintained rule summaries take precedence.
+function weaponProfileDescription(item) {
+  const profiles = item.profiles || [];
+  const descriptions = profiles.map((profile) => {
+    const ammunition = profile.ammunition_effects?.map((effect) => effect.name) || [];
+    const ammo = ammunition.length ? ammunition.join(" + ")
+      : profile.ammunition && !["-", "--"].includes(String(profile.ammunition))
+        ? String(profile.ammunition) + " Ammunition" : "";
+    const properties = [...new Set((profile.weapon_properties || []).map((property) => property.name))];
+    const groups = groupWeaponProperties(profile.trait_references || []);
+    const traits = [...new Set(groups.Traits.map((trait) => trait.name || trait.label).filter(Boolean))];
+    return { ammo, properties, traits, name: profile.mode || profile.name || item.name };
+  });
+  const paragraph = document.createElement("p");
+  paragraph.className = "detail-copy";
+  paragraph.dataset.provenance = "weapon-chart-description";
+  const list = (items) => new Intl.ListFormat("en").format(items);
+  const featureText = (values, kind) => values.length
+    ? `the ${list(values)} ${kind}${values.length === 1 ? "" : "s"}` : "";
+  if (descriptions.length === 1) {
+    const { ammo, properties, traits } = descriptions[0];
+    const features = [featureText(properties, "Weapon Property"), featureText(traits, "Trait")]
+      .filter(Boolean);
+    paragraph.textContent = ammo
+      ? `${item.name} uses ${ammo}${features.length ? `, with ${list(features)}` : ""}.`
+      : features.length ? `${item.name} has ${list(features)}.`
+        : `${item.name} has a published Weapon Chart profile; see the statistics below.`;
+  } else if (descriptions.length) {
+    const names = [...new Set(descriptions.map((profile) => profile.name))];
+    const allAmmo = [...new Set(descriptions.map((profile) => profile.ammo).filter(Boolean))];
+    const named = names.length > 1 && names.length <= 5 ? ` (${list(names)})` : "";
+    const shared = (key) => descriptions[0][key].filter((value) =>
+      descriptions.every((profile) => profile[key].includes(value)));
+    const features = [featureText(shared("properties"), "Weapon Property"),
+      featureText(shared("traits"), "Trait")].filter(Boolean);
+    const commonAmmo = allAmmo.length === 1 && descriptions.every((profile) => profile.ammo);
+    paragraph.textContent = `${item.name} has ${descriptions.length} profiles${named}.`
+      + (commonAmmo ? ` All use ${allAmmo[0]}.` : allAmmo.length
+        ? ` The profiles list ${list(allAmmo)}.` : "")
+      + (features.length ? ` They share ${list(features)}.` : "");
+  } else {
+    paragraph.textContent = `${item.name} has no standard Weapon Chart profile.`;
+  }
+  return paragraph;
+}
+
+function appendWeaponRule(rule, presentation, { primary = false, owner = rule.name, destination = null } = {}) {
+  const identity = rule.id ? `rule-${rule.id.replaceAll(":", "-")}` : null;
+  if (identity && presentation.ruleIds.has(identity)) return;
+  if (identity) presentation.ruleIds.add(identity);
+  const { description, details, relations, sources } = weaponRuleParts(rule);
+  // Only the first paragraph of the exact family definition introduces the
+  // Weapon. Shared definitions and mode/variant summaries stay scoped below it.
+  if (primary && description.firstElementChild) {
+    const intro = document.createElement("article");
+    intro.className = "reference-description reading-width weapon-description";
+    if (identity) intro.id = identity;
+    intro.append(description.firstElementChild);
+    presentation.description = intro;
+  }
+  details.prepend(...description.children);
+  const heading = (group) => {
+    const title = document.createElement("h3");
+    title.className = "detail-fact-heading";
+    title.textContent = owner;
+    group.prepend(title);
+  };
+  const identify = (group, attribute) => {
+    if (identity) group.dataset[attribute] = identity;
+  };
+  if (details.childElementCount) {
+    if (!destination && (!primary || owner !== presentation.name)) heading(details);
+    identify(details, "ruleDetailsFor");
+    if (identity && presentation.description?.id !== identity) {
+      details.id = identity;
+    }
+    if (destination) destination.append(details);
+    else presentation.supplements.push(details);
+  }
+  if (relations.childElementCount) {
+    for (const group of relations.children) group.firstElementChild?.remove();
+    identify(relations, "ruleRelationFor");
+    if (!primary) heading(relations);
+    presentation.relations.push(relations);
+  }
+  if (sources.childElementCount) {
+    identify(sources, "ruleSourceFor");
+    if (!primary) heading(sources);
+    presentation.sources.push(sources);
+  }
+  // Source-only records still need a visible, unique fragment target.
+  if (identity && !details.id && presentation.description?.id !== identity) {
+    if (relations.childElementCount) relations.id = identity;
+    else if (sources.childElementCount) sources.id = identity;
+    else {
+      heading(details);
+      details.id = identity;
+      if (destination) destination.append(details);
+      else presentation.supplements.push(details);
+    }
+  }
+}
+
+// Consolidate identical source locations without losing the exact owning profiles.
+function weaponChartSources(entries, profileCount) {
+  const groups = new Map();
+  for (const { citation, key, owner } of entries) {
+    const identity = citation ? JSON.stringify(
+      Object.entries(citation).sort(([a], [b]) => a.localeCompare(b))
+    ) : null;
+    if (!groups.has(identity)) groups.set(identity, { citation, owners: new Map() });
+    groups.get(identity).owners.set(key, owner);
+  }
+  return [...groups.values()].map(({ citation, owners }) => {
+    const shared = owners.size === profileCount;
+    const label = shared ? "Weapon Chart: "
+      : `Weapon Chart (${[...owners.values()].join("; ")}): `;
+    const row = rulesCitationList(citation ? [citation] : [], { label });
+    row.classList.add("weapon-chart-source");
+    row.dataset.weaponProfiles = [...owners.keys()].join(" ");
+    return row;
+  });
+}
+
+function weaponVariants(variants, profileCitationsAvailable = null, weaponRules = [], weaponSlug = null, presentation = null) {
+  const section = document.createElement("section");
+  section.className = "section-stack weapon-variants";
+  if (presentation) {
+    section.classList.add("surface", "surface--subtle", "reference-card", "weapon-card");
+    const header = document.createElement("header");
+    header.className = "surface-titlebar surface-titlebar--ruled rules-card-titlebar";
+    const title = document.createElement("h2");
+    title.className = "surface-title surface-title--reference";
+    title.textContent = presentation.name;
+    header.append(title);
+    section.append(header);
+  }
+  let profileIndex = 0;
+  const chartEntries = [];
+  const singleProfile = variants.reduce((count, variant) => count + variant.profiles.length, 0) === 1;
   const rangeBands = canonicalWeaponRangeBands;
 
   for (const variant of variants) {
@@ -418,19 +522,66 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const card = document.createElement("section");
       card.className = "surface surface--clipped content-frame weapon-profile";
       const profileTitle = profile.mode || profile.name || variant.name;
+      const profileKey = String(profileIndex++);
+      const owner = profileTitle === variant.name ? profileTitle : `${variant.name} — ${profileTitle}`;
+      // The card and page already identify an unambiguous single profile.
+      const showOwner = !presentation || !singleProfile || owner !== presentation.name;
+      const supplements = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-supplement", showOwner) : card;
+      const sources = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-sources", showOwner) : card;
+      const relations = presentation
+        ? weaponProfileGroup(profileKey, owner, "weapon-mode-relations", showOwner) : card;
+      if (presentation) {
+        card.className = "surface-body surface-body--flow weapon-profile weapon-mode";
+        card.dataset.weaponProfile = profileKey;
+      }
       const title = document.createElement("h4");
-      title.className = "surface-titlebar surface-titlebar--subtle";
+      title.className = showOwner ? "surface-titlebar surface-titlebar--subtle surface-titlebar--ruled" : "sr-only";
       title.textContent = profileTitle;
-      card.append(title);
+      const traitReferences = Array.isArray(profile.trait_references)
+        ? profile.trait_references : [];
+      const propertyGroups = groupWeaponProperties(traitReferences);
+      if (presentation && showOwner) {
+        const modeHeader = document.createElement("header");
+        modeHeader.className = "surface-titlebar surface-titlebar--subtle rules-card-titlebar weapon-mode-header";
+        title.className = "";
+        modeHeader.append(title);
+        card.append(modeHeader);
+      } else {
+        card.append(title);
+      }
+      if (presentation) {
+        const badges = document.createElement("div");
+        badges.className = "detail-badges weapon-header-badges";
+        badges.dataset.weaponProfile = profileKey;
+        badges.append(weaponPropertyLinks(profile), weaponTraitLinks(propertyGroups.Traits, true, true));
+        if (badges.childElementCount) {
+          const header = singleProfile ? section.firstElementChild : card.firstElementChild;
+          header.append(badges);
+        }
+      }
+      if (!showOwner) card.classList.add("weapon-mode--unnamed");
+      const tables = presentation ? document.createElement("div") : card;
+      if (presentation) {
+        tables.className = "card-grid weapon-mode-tables";
+        card.append(tables);
+      }
 
       const statTable = document.createElement("table");
       statTable.className = "data-table--compact data-table--profile weapon-statline";
       const statCaption = document.createElement("caption");
       statCaption.className = "sr-only";
       statCaption.textContent = `${profileTitle} statistics`;
-      statTable.innerHTML = "<thead><tr><th class=\"table-column--descriptor\" scope=\"col\">Ammunition</th><th class=\"table-column--metric\" scope=\"col\">B</th><th class=\"table-column--metric\" scope=\"col\">PS</th><th class=\"table-column--metric\" scope=\"col\">Saving</th></tr></thead>";
+      statTable.innerHTML = "<thead><tr><th class=\"table-column--descriptor\" scope=\"col\">Ammunition</th><th class=\"table-column--metric\" scope=\"col\">B</th><th class=\"table-column--metric\" scope=\"col\">PS</th><th class=\"table-column--metric weapon-saving-column\" scope=\"col\">Saving</th></tr></thead>";
       statTable.prepend(statCaption);
       const statRow = document.createElement("tr");
+      if (presentation) {
+        statTable.classList.add("data-table--fixed");
+      } else {
+        statTable.classList.add("data-table--stacked");
+        statRow.classList.add("table-row--stacked");
+      }
       const ruleReferences = Array.isArray(profile.rule_references)
         ? profile.rule_references : [];
       const ammunitionRule = ruleReferences.find((reference) => (
@@ -445,6 +596,7 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       ]) {
         const cell = document.createElement("td");
         cell.className = `table-column--${role}`;
+        if (statLabel === "Saving") cell.classList.add("weapon-saving-column");
         cell.dataset.label = statLabel;
         if (statLabel === "Ammunition") {
           appendWeaponAmmunition(cell, profile, ammunitionRule?.public_reference);
@@ -456,23 +608,30 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
       const statBody = document.createElement("tbody");
       statBody.append(statRow);
       statTable.append(statBody);
-      card.append(tableViewport(statTable));
+      tables.append(tableViewport(statTable));
       if (catalog === "weapons") {
         if (profile.profile_citations?.length || profileCitationsAvailable === false) {
-          card.append(rulesCitationList(profile.profile_citations || [], {
-            label: "Weapon Chart: ",
-          }));
+          const citations = profile.profile_citations?.length ? profile.profile_citations : [null];
+          if (presentation) {
+            for (const citation of citations) {
+              chartEntries.push({
+                citation, key: profileKey,
+                owner: variant.name === presentation.name ? profileTitle : owner,
+              });
+            }
+          } else {
+            sources.append(rulesCitationList(profile.profile_citations || [], {
+              label: "Weapon Chart: ",
+            }));
+          }
         }
-        const properties = weaponPropertyLinks(profile);
-        if (properties) card.append(properties);
-        const sharedEffects = weaponAmmunitionEffects(profile);
-        if (sharedEffects) card.append(sharedEffects);
       }
 
       const modifiers = rangeBands.map((maximum) => rangeModifier(profile.ranges, maximum));
       if (modifiers.some(Boolean)) {
         const rangeTable = document.createElement("table");
         rangeTable.className = "data-table--compact weapon-ranges";
+        if (presentation) rangeTable.classList.add("data-table--fixed");
         const rangeCaption = document.createElement("caption");
         rangeCaption.className = "sr-only";
         rangeCaption.textContent = `${profileTitle} range modifiers`;
@@ -499,44 +658,47 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         }
         rangeBody.append(rangeRow);
         rangeTable.append(rangeCaption, rangeHeader, rangeBody);
-        card.append(tableViewport(rangeTable));
+        tables.append(tableViewport(rangeTable));
       }
 
       if (profile.profile) {
         const profileRow = document.createElement("div");
-        profileRow.className = "weapon-data-row";
+        profileRow.className = presentation ? "data-row data-row--compact" : "data-row";
         const profileHeading = document.createElement("h5");
-        profileHeading.className = "weapon-data-heading";
+        profileHeading.className = "data-row-heading";
         profileHeading.textContent = "Profile";
         const profileStats = document.createElement("p");
-        profileStats.className = "weapon-data-value";
+        profileStats.className = "data-row-value";
         profileStats.textContent = profile.profile;
         profileRow.append(profileHeading, profileStats);
         card.append(profileRow);
       }
 
-      const traitReferences = Array.isArray(profile.trait_references)
-        ? profile.trait_references
-        : [];
-      for (const [heading, properties] of Object.entries(groupWeaponProperties(traitReferences))) {
-        if (!properties.length) continue;
+      for (const [heading, properties] of Object.entries(propertyGroups)) {
+        if (!properties.length || (presentation && heading === "Traits")) continue;
         const propertiesRow = document.createElement("div");
-        propertiesRow.className = "weapon-data-row";
+        propertiesRow.className = presentation ? "data-row data-row--compact" : "data-row";
         const propertiesHeading = document.createElement("h5");
-        propertiesHeading.className = "weapon-data-heading";
+        propertiesHeading.className = "data-row-heading";
         propertiesHeading.textContent = heading;
         const propertiesText = document.createElement("p");
-        propertiesText.className = "weapon-data-value";
+        propertiesText.className = "data-row-value";
         propertiesText.append(weaponTraitLinks(properties, heading !== "States"));
         propertiesRow.append(propertiesHeading, propertiesText);
         card.append(propertiesRow);
       }
       if (catalog === "weapons" || catalog === "equipment") {
         const footnotes = weaponFootnoteRow(profile, weaponRules, weaponSlug);
-        if (footnotes) card.append(footnotes);
+        if (footnotes) sources.append(footnotes);
       }
       if (profile.rules?.length) {
-        card.append(rulesReferenceSection(profile.rules, "Mode rules"));
+        if (presentation) {
+          for (const rule of profile.rules) {
+            appendWeaponRule(rule, presentation, { owner, destination: supplements });
+          }
+        } else {
+          supplements.append(rulesReferenceSection(profile.rules, "Mode rules"));
+        }
       }
       const sourceTraitSlugs = new Set(traitReferences.map((trait) => trait.slug));
       const relatedRules = ruleReferences.filter((reference) => (
@@ -544,26 +706,25 @@ function weaponVariants(variants, profileCitationsAvailable = null, weaponRules 
         && !(reference.kind === "trait" && sourceTraitSlugs.has(reference.id.slice(6)))
       ));
       if (relatedRules.length) {
-        const row = document.createElement("div");
-        row.className = "weapon-data-row";
-        const heading = document.createElement("h5");
-        heading.className = "weapon-data-heading";
-        heading.textContent = "Related rules";
-        const links = document.createElement("p");
-        links.className = "weapon-data-value";
-        for (const [index, reference] of relatedRules.entries()) {
-          if (index) links.append(" · ");
-          const link = document.createElement("a");
-          link.href = ruleReferenceHref(reference.public_reference);
-          link.textContent = reference.name;
-          links.append(link);
+        relations.append(relatedRuleReferences(relatedRules, {
+          headingTag: "h5", includeHeading: !presentation,
+        }));
+      }
+      if (presentation) {
+        for (const [group, destination] of [
+          [supplements, presentation.supplements],
+          [sources, presentation.sources],
+          [relations, presentation.relations],
+        ]) {
+          if (group.childElementCount > 1) destination.push(group);
         }
-        row.append(heading, links);
-        card.append(row);
       }
       variantSection.append(card);
     }
     section.append(variantSection);
+  }
+  if (presentation) {
+    presentation.sources.unshift(...weaponChartSources(chartEntries, profileIndex));
   }
   return section;
 }
@@ -572,45 +733,29 @@ function usageSections(item) {
   return [...(item.variants || [])]
     .sort((a, b) => label(item, a).localeCompare(label(item, b), undefined, { numeric: true }))
     .map((variant) => {
-      const section = document.createElement("details");
-      section.className = "surface surface--clipped content-frame army-profile";
-      const summary = document.createElement("summary");
-      summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
-      const title = document.createElement("h2");
-      title.textContent = label(item, variant);
-      const count = document.createElement("span");
-      count.className = "section-index";
-      const semanticLabel = sourceVariantLabel(variant);
-      const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
-      const summaryParts = [semanticLabel, unitCount].filter(Boolean);
-      count.textContent = summaryParts.join(" · ");
-      summary.append(title, count);
-      section.append(summary);
-      section.addEventListener("toggle", () => {
-        if (!section.open || section.dataset.loaded) return;
-        const table = document.createElement("table");
-        table.className = "data-table--compact data-table--listing data-table--unit-list data-table--unit-usage data-table--interactive";
-        table.innerHTML = "<caption class=\"sr-only\">Units using this variant</caption><thead><tr><th class=\"table-column--primary\" scope=\"col\">Unit</th><th class=\"table-column--descriptor\" scope=\"col\">Armies</th><th class=\"id-column table-column--technical\" scope=\"col\">ID</th></tr></thead>";
-        const body = document.createElement("tbody");
-        renderUnitRows(body, variant.units);
-        table.append(body);
-        section.append(tableViewport(table));
-        section.dataset.loaded = "true";
-      });
-      return section;
+      const variantTitle = label(item, variant);
+      const title = catalog === "weapons" && variantTitle === item.name
+        ? (item.variants.length === 1 ? "Uses" : "Base variant") : variantTitle;
+      return unitUsageDisclosure(variant, title, "Units using this variant", "h2");
     });
 }
 
 function usageSectionGroup(sections) {
   const group = document.createElement("section");
-  group.className = "detail-group usage-section-group";
+  group.className = "detail-group reading-width usage-section-group";
+  if (catalog === "weapons" && sections.length > 1) {
+    const heading = document.createElement("h2");
+    heading.className = "detail-heading";
+    heading.textContent = "Uses";
+    group.append(heading);
+  }
   group.append(...sections);
   return group;
 }
 
 function traitUsageSectionGroup(item) {
   const group = document.createElement("section");
-  group.className = "detail-group usage-section-group";
+  group.className = "detail-group reading-width usage-section-group";
   const groups = new Map();
   for (const variant of item.variants) {
     const catalogName = variant.catalog || "other";
@@ -619,7 +764,7 @@ function traitUsageSectionGroup(item) {
   }
   for (const [catalogName, variants] of [...groups.entries()].sort(([left], [right]) => left.localeCompare(right))) {
     const title = document.createElement("h3");
-    title.className = "trait-catalog-heading";
+    title.className = "detail-heading detail-heading--rule trait-catalog-heading";
     title.textContent = catalogName[0].toUpperCase() + catalogName.slice(1);
     group.append(title, ...usageSections({ ...item, variants }));
   }
@@ -683,7 +828,7 @@ function render(item) {
         ? "Equipment"
         : catalog === "weapons"
           ? "Weapon"
-          : "Weapon trait";
+          : catalog === "states" ? "State" : "Weapon trait";
       meta.textContent = `${domain} #${item.id}${categories ? ` · ${categories}` : ""}`;
     }
   }
@@ -695,8 +840,11 @@ function render(item) {
     includeSourceSummaries: catalog === "equipment",
   });
   const levelEffects = levelEffectsSection(item.rules);
+  const weaponPresentation = {
+    name: item.name, description: null, supplements: [], sources: [], relations: [], ruleIds: new Set(),
+  };
   const profiles = catalog === "weapons" && item.weapon_variants?.length
-    ? weaponVariants(item.weapon_variants, item.profile_citations_available, item.rules || [], item.slug) : null;
+    ? weaponVariants(item.weapon_variants, item.profile_citations_available, item.rules || [], item.slug, weaponPresentation) : null;
   // Named Mines need their specific Weapon Chart profile before the long
   // shared family reference. Chest Mine does not use that family rule.
   const mineFamily = catalog === "weapons"
@@ -704,26 +852,79 @@ function render(item) {
   const rules = mineFamily
     ? [...item.rules].sort((a, b) => Number(a.id === "weapon:mines") - Number(b.id === "weapon:mines"))
     : item.rules;
+  if (catalog === "weapons") {
+    const primary = (rules || []).find((rule) => rule.id === `weapon:${item.slug}`)
+      || (rules || []).find((rule) => rule.name === item.name);
+    if (primary) appendWeaponRule(primary, weaponPresentation, { primary: true });
+    if (!weaponPresentation.description) {
+      const description = document.createElement("div");
+      description.className = "reference-description reading-width weapon-description";
+      description.append(weaponProfileDescription(item));
+      weaponPresentation.description = description;
+    }
+    for (const rule of rules || []) {
+      if (rule !== primary) appendWeaponRule(rule, weaponPresentation);
+    }
+    for (const rule of variantRules) appendWeaponRule(rule, weaponPresentation);
+  }
+  const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
+  const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
+  const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
+  const definitionRenderer = catalog === "states" ? stateReferenceArticle
+    : catalog === "equipment" && rules?.[0]?.kind === "equipment" ? equipmentReferenceArticle : null;
+  const primaryReference = definitionRenderer && rules?.length === 1
+    ? definitionRenderer(rules[0], {
+      titleTag: "h2", comparisons: item.comparisons, currentName: item.name,
+      sourceHeading: `Sources — ${rules[0].name}`,
+    }) : null;
+  let primarySources = null;
+  if (primaryReference) {
+    primaryReference.classList.add("reading-width");
+    // Keep family/variant evidence with its exact definition when multiple
+    // separate rules are presented. A standalone definition uses page-end sources.
+    if (catalog === "states" || (!variantRules.length && !item.reference_only_variants?.length)) {
+      primarySources = primaryReference.querySelector(":scope > .reference-source-group");
+      if (primarySources) {
+        primarySources.dataset.ruleSourceFor = primaryReference.id;
+        primarySources.remove();
+        primarySources.classList.add("reading-width");
+        const heading = document.createElement("h2");
+        heading.className = "detail-heading";
+        heading.textContent = "Sources";
+        primarySources.firstElementChild.replaceWith(heading);
+      }
+    }
+  }
+  const comparisons = primaryReference ? null : comparisonSection(item.comparisons, "h2", item.name);
+  const comparisonGrid = referenceComparisonGroup(comparisons, modeRelations);
   content.replaceChildren(
-    ...(mineFamily && profiles ? [profiles] : []),
-    ...(rules?.length ? [rulesReferenceSection(rules)] : []),
+    ...(catalog === "weapons" ? [weaponPresentation.description] : []),
+    ...(profiles ? [profiles] : []),
+    ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
+    ...(primaryReference ? [primaryReference] : []),
+    ...(!primaryReference && catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
+      pageTitle: catalog === "weapons" ? item.name : null,
+    })] : []),
+    ...(modeSupplements ? [modeSupplements] : []),
+    ...(catalog === "weapons" && comparisonGrid ? [comparisonGrid] : comparisons ? [comparisons] : []),
     ...(context ? [context] : []),
     ...(levelEffects ? [levelEffects] : []),
-    ...(variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),
+    ...(catalog !== "weapons" && variantRules.length ? [rulesReferenceSection(variantRules, "Variant rules")] : []),
     ...(catalog === "equipment" && item.reference_only_variants?.length
       ? [referenceOnlyVariantsSection(item.reference_only_variants)] : []),
     ...(catalog === "traits" && item.description && !item.rules?.length
       ? [traitDescription(item.description)] : []),
-    ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(!mineFamily && profiles ? [profiles] : []),
     ...(catalog === "equipment" && item.profiles?.length
       ? [weaponVariants([{ id: item.id, name: item.name, profiles: item.profiles }], null, item.rules || [], item.slug)] : []),
     ...(catalog === "equipment" && item.hacking_programs?.length
       ? [hackingProgramsSection(item.hacking_programs)] : []),
     ...(catalog === "equipment" && exactUsage
       ? [exactVariantUsageSection(exactUsage, currentItem || item)].filter(Boolean) : []),
+    ...(catalog === "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
     ...(sections.length ? [catalog === "traits" ? traitUsageSectionGroup(item) : usageSectionGroup(sections)] : []),
-    ...(faqItems.length ? [faqRulingsSection(faqItems)] : []),
+    ...(catalog !== "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
+    ...(modeSources ? [modeSources] : []),
+    ...(primarySources ? [primarySources] : []),
   );
   content.hidden = false;
   status.hidden = true;

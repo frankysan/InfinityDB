@@ -130,12 +130,12 @@ function recordedBlock(value) {
 }
 function detailBlock(label, value) {
   const details = node("details");
-  details.append(node("summary", label), jsonBlock(value));
+  details.append(node("summary", label, "disclosure-toggle"), jsonBlock(value));
   return details;
 }
 function endpointCard(label, endpoint) {
   const card = node("div");
-  card.append(node("h3", label), node("p", endpoint.archiveName),
+  card.append(node("h3", label, "surface-title"), node("p", endpoint.archiveName, "detail-copy"),
     node("p", "Acquired: " + endpoint.acquiredAt, "detail-copy"),
     node("p", "Language: " + endpoint.source.language, "detail-copy"),
     node("p", "Revisions: " + Object.entries(endpoint.sourceRevisions)
@@ -144,20 +144,22 @@ function endpointCard(label, endpoint) {
   return card;
 }
 function rowCard(row) {
-  const details = node("details", undefined, "snapshot-change");
-  const summary = node("summary");
-  summary.append(node("strong", kindLabels[row.kind] + " · " + row.title),
+  const details = node("details", undefined, "surface-body surface-body--flow surface-body--ruled snapshot-change");
+  const summary = node("summary", undefined, "disclosure-toggle");
+  const heading = node("span", undefined, "disclosure-title");
+  heading.append(node("strong", kindLabels[row.kind] + " · " + row.title),
     node("span", row.member + " · " + readable(row.category) + " · " + classificationLabels[row.classification],
-      "detail-copy snapshot-change-meta"));
+      "metadata-line snapshot-change-meta"));
+  summary.append(heading);
   details.append(summary);
   // Build large before/after payloads only when a row is opened.
   details.addEventListener("toggle", () => {
     if (!details.open || details.children.length > 1) return;
     if (row.pair) {
-      const pair = node("div", undefined, "snapshot-pair");
+      const pair = node("div", undefined, "paired-grid snapshot-pair");
       for (const [label, value] of [["Before", row.detail.before], ["After", row.detail.after]]) {
         const side = node("div");
-        side.append(node("h4", label), recordedBlock(value));
+        side.append(node("h4", label, "detail-fact-heading"), recordedBlock(value));
         pair.append(side);
       }
       details.append(pair);
@@ -171,11 +173,11 @@ function rowCard(row) {
       } else if (row.detail.category === "effectiveOccurrenceEquivalent") {
         details.append(node("p", "Effective occurrences equivalent in this compared context. Catalog definition changes are separate."));
       } else {
-        const pair = node("div", undefined, "snapshot-pair");
+        const pair = node("div", undefined, "paired-grid snapshot-pair");
         for (const [label, values] of [["Lost occurrences", row.detail.lost], ["Gained occurrences", row.detail.gained]]) {
           const side = node("div");
-          side.append(node("h4", label + " (" + values.length + ")"));
-          const list = node("ul");
+          side.append(node("h4", label + " (" + values.length + ")", "detail-fact-heading"));
+          const list = node("ul", undefined, "detail-list");
           for (const value of values) {
             list.append(node("li", value?.filter?.name ?? JSON.stringify(value)));
           }

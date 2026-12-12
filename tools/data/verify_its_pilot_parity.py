@@ -12,7 +12,12 @@ from copy import deepcopy
 from pathlib import Path
 from typing import Any, cast
 
+from infinity_db.catalog_comparison_publication import (
+    load_catalog_comparisons,
+    scenario_comparison_href,
+)
 from infinity_db.database import Database
+from infinity_db.database_set import validate_database_set
 from infinity_db.its_season_database import build_its_database, select_its_scenario
 from infinity_db.rules_database import RulesDatabase
 from infinity_db.scenario_catalog import ScenarioCatalog
@@ -148,6 +153,14 @@ def verify_pilot(
             season_databases={SEASON: output},
         )
         expected_season_rules = independent_app.api._season_rule_cards(SEASON, REVISION)
+        # Comparison descriptions bind the complete database set, not the
+        # independently compiled season alone. Read the verified publication
+        # separately and retain full HTTP payload parity.
+        fingerprints = validate_database_set(database_set, require_complete=True)["sha256"]
+        comparisons = load_catalog_comparisons(database_set / "rules_n5.db", fingerprints)
+        expected_comparisons = comparisons.get(
+            scenario_comparison_href("battleground", SEASON, REVISION), [],
+        )
         geometry_count = 0
         svg_count = 0
         for points in POINTS:
@@ -165,6 +178,7 @@ def verify_pilot(
                 army_database, rules_database, candidate_detail,
             )
             enriched_candidate["season_rules"] = expected_season_rules
+            enriched_candidate["comparisons"] = expected_comparisons
             if status != 200 or json.loads(body) != enriched_candidate:
                 raise ValueError(f"ITS HTTP JSON differs for {points} points")
             geometry_count += 1

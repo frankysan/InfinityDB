@@ -40,14 +40,15 @@ function matches(item, needle) {
 
 function entryNode(item) {
   const article = document.createElement("article");
-  article.className = "glossary-entry";
+  article.className = "divided-list-item glossary-entry";
   article.id = anchorId(item);
   article.tabIndex = -1;
   article.dataset.kind = item.kind;
 
   const header = document.createElement("header");
-  header.className = "glossary-entry-header";
+  header.className = "surface-titlebar surface-titlebar--baseline glossary-entry-header";
   const title = document.createElement("h3");
+  title.className = "surface-title";
   if (item.embedded) {
     title.textContent = item.name;
   } else {
@@ -62,7 +63,7 @@ function entryNode(item) {
   header.append(title, domain);
 
   const description = document.createElement("p");
-  description.className = "glossary-description";
+  description.className = "detail-copy glossary-description";
   appendMaintainedText(description, item.description_tokens, item.description);
   article.append(header, description);
 
@@ -109,7 +110,7 @@ function entryNode(item) {
 
   if (item.aliases?.length) {
     const aliases = document.createElement("p");
-    aliases.className = "glossary-aliases";
+    aliases.className = "detail-source glossary-aliases";
     aliases.textContent = `Also: ${item.aliases.join(", ")}`;
     article.append(aliases);
   }
@@ -133,8 +134,21 @@ function render({ reveal = false } = {}) {
   const needle = query.toLocaleLowerCase();
   const visible = items.filter((item) => matches(item, needle));
   elements.count.textContent = `${visible.length.toLocaleString()} term${visible.length === 1 ? "" : "s"}`;
+  const visibleIds = new Set(visible.map(anchorId));
+  for (const node of [...elements.list.children]) {
+    if (!visibleIds.has(node.id)) node.remove();
+  }
+  // The source order is stable. Retain matching entries in place so a pending
+  // filter cannot discard a user's focused result before keyboard activation.
+  let next = elements.list.firstElementChild;
+  for (const item of visible) {
+    if (next?.id === anchorId(item)) {
+      next = next.nextElementSibling;
+    } else {
+      elements.list.insertBefore(entryNode(item), next);
+    }
+  }
   if (!visible.length) return show(elements.empty);
-  elements.list.replaceChildren(...visible.map(entryNode));
   show(elements.list);
   if (reveal) requestAnimationFrame(() => {
     if (!controller.signal.aborted && document.activeElement !== elements.search) revealHashTarget();

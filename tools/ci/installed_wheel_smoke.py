@@ -9,13 +9,59 @@ import os
 import shutil
 import subprocess
 import sys
+import tarfile
 import tempfile
 import tomllib
+import zipfile
 from contextlib import contextmanager, nullcontext
+from email.parser import BytesParser
 from pathlib import Path
 from typing import Any
 
 SYMBOL_DIRECTORIES = ("armies", "characteristics", "orders", "peripherals", "units")
+LICENSE_FILES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
+
+
+def verify_license_metadata(data: bytes) -> None:
+    metadata = BytesParser().parsebytes(data)
+    if metadata.get("License-Expression") != "MIT":
+        raise ValueError("Distribution must declare the MIT license expression")
+    if sorted(metadata.get_all("License-File", [])) != sorted(LICENSE_FILES):
+        raise ValueError("Distribution must declare both required license files")
+
+
+def verify_distribution_licenses(wheel: Path, source: Path, sdist: Path | None = None) -> None:
+    expected = {name: (source / name).read_bytes() for name in LICENSE_FILES}
+    with zipfile.ZipFile(wheel) as archive:
+        metadata = [name for name in archive.namelist() if name.endswith(".dist-info/METADATA")]
+        if len(metadata) != 1:
+            raise ValueError("Expected exactly one wheel METADATA file")
+        verify_license_metadata(archive.read(metadata[0]))
+        root = metadata[0].removesuffix("METADATA")
+        for name, content in expected.items():
+            member = f"{root}licenses/{name}"
+            if member not in archive.namelist() or archive.read(member) != content:
+                raise ValueError(f"Wheel license file missing or changed: {name}")
+    if sdist is not None:
+        with tarfile.open(sdist, "r:gz") as archive:
+            roots = {member.name.split("/", 1)[0] for member in archive.getmembers()}
+            if len(roots) != 1:
+                raise ValueError("Expected exactly one sdist root")
+            root = roots.pop()
+            for name in ("PKG-INFO", *LICENSE_FILES):
+                try:
+                    stream = archive.extractfile(f"{root}/{name}")
+                except KeyError as exc:
+                    raise ValueError(f"Source distribution file missing: {name}") from exc
+                if stream is None:
+                    raise ValueError(f"Source distribution file missing: {name}")
+                with stream:
+                    content = stream.read()
+                if name == "PKG-INFO":
+                    verify_license_metadata(content)
+                elif content != expected[name]:
+                    raise ValueError(f"Source distribution license file changed: {name}")
+    print("Distribution license metadata and files: PASS", flush=True)
 
 
 def clean_environment() -> dict[str, str]:
@@ -138,12 +184,15 @@ def verify_runtime(work: Path, *, asset_free: bool, require_assets: bool) -> Non
     print("Installed wheel normal runtime: PASS", flush=True)
 
 
-def smoke_wheel(wheel: Path, source: Path, work: Path, *, require_assets: bool) -> None:
+def smoke_wheel(
+    wheel: Path, source: Path, work: Path, *, require_assets: bool, sdist: Path | None = None,
+) -> None:
     wheel, source, work = wheel.resolve(), source.resolve(), work.resolve()
     if work.is_relative_to(source) or source.is_relative_to(work):
         raise ValueError("Wheel smoke workspace must be separate from the source checkout")
     if work.exists() and any(work.iterdir()):
         raise ValueError("Wheel smoke workspace must be empty")
+    verify_distribution_licenses(wheel, source, sdist)
     work.mkdir(parents=True, exist_ok=True)
     env = clean_environment()
 
@@ -216,16 +265,62 @@ def smoke_wheel(wheel: Path, source: Path, work: Path, *, require_assets: bool) 
         ], inputs)
 
 
+def build_and_smoke(source: Path, *, require_assets: bool) -> None:
+    """Build both distributions in isolation and test the installed wheel."""
+    source = source.resolve()
+    with tempfile.TemporaryDirectory(prefix="infinitydb-package-smoke-") as directory:
+        work = Path(directory)
+        distributions = work / "distributions"
+        frontend = work / "frontend"
+        env = clean_environment()
+        subprocess.run([sys.executable, "-m", "venv", str(frontend)], env=env, check=True)
+        scripts = frontend / ("Scripts" if os.name == "nt" else "bin")
+        python = str(scripts / ("python.exe" if os.name == "nt" else "python"))
+        subprocess.run([python, "-I", "-m", "pip", "install", "build"], env=env, check=True)
+        result = subprocess.run(
+            [python, "-I", "-m", "build", "--sdist", "--wheel", "--outdir",
+             str(distributions), str(source)],
+            cwd=source, env=env, stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT, text=True, errors="replace", check=False,
+        )
+        if result.returncode:
+            print(result.stdout, flush=True)
+            raise ValueError(f"Distribution build failed (exit {result.returncode})")
+        for line in result.stdout.splitlines():
+            if "warning" in line.lower() or "Successfully built" in line:
+                print(line, flush=True)
+        if "tool.setuptools.license-files" in result.stdout:
+            raise ValueError("Deprecated setuptools license-files configuration warning remains")
+        wheels = list(distributions.glob("*.whl"))
+        sdists = list(distributions.glob("*.tar.gz"))
+        if len(wheels) != 1 or len(sdists) != 1:
+            raise ValueError("Expected exactly one wheel and one source distribution")
+        smoke_wheel(
+            wheels[0], source, work / "installed", require_assets=require_assets, sdist=sdists[0],
+        )
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--wheel", type=Path)
-    parser.add_argument("--work-dir", type=Path, required=True)
+    parser.add_argument("--sdist", type=Path)
+    parser.add_argument("--work-dir", type=Path)
+    parser.add_argument(
+        "--build", action="store_true", help="build and smoke in a temporary workspace",
+    )
     parser.add_argument("--source-root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--assets", choices=("off", "required"), default="required")
     parser.add_argument("--verify-runtime", choices=("normal", "asset-free"))
     args = parser.parse_args(argv)
+    if args.build:
+        if args.wheel or args.sdist or args.work_dir or args.verify_runtime:
+            parser.error("--build uses its own distributions and temporary workspace")
+    elif args.work_dir is None:
+        parser.error("--work-dir is required unless --build is selected")
     try:
-        if args.verify_runtime:
+        if args.build:
+            build_and_smoke(args.source_root, require_assets=args.assets == "required")
+        elif args.verify_runtime:
             verify_runtime(
                 args.work_dir, asset_free=args.verify_runtime == "asset-free",
                 require_assets=args.assets == "required",
@@ -235,9 +330,10 @@ def main(argv: list[str] | None = None) -> int:
         else:
             smoke_wheel(
                 args.wheel, args.source_root, args.work_dir,
-                require_assets=args.assets == "required",
+                require_assets=args.assets == "required", sdist=args.sdist,
             )
-    except (OSError, ValueError, AssertionError, subprocess.CalledProcessError) as exc:
+    except (OSError, ValueError, AssertionError, subprocess.CalledProcessError,
+            zipfile.BadZipFile, tarfile.TarError) as exc:
         print(f"Installed wheel smoke FAILED: {exc}", file=sys.stderr)
         return 1
     return 0

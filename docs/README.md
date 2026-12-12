@@ -22,9 +22,9 @@ Use these documents when deciding how the project works now:
   FAQ, restrictions and derived reference projections.
 - [data-model-weapons.md](data-model-weapons.md) — exact Weapon profiles,
   source citations, Ammunition, Properties and deployed objects.
-- [data-model-scenarios.md](data-model-scenarios.md) — shared Core/ITS scenario
+- [data-model-scenarios.md](data-model-scenarios.md) — shared Core, ITS and casual scenario
   definition, configuration, scoring, geometry and authoring boundaries.
-- [its-season-database.md](its-season-database.md) — ITS Season 17/18 schema,
+- [its-season-database.md](its-season-database.md) — ITS Season 16–18 schema,
   season-source binding, builder and selected publication contract.
 - [season-publication-ownership.md](season-publication-ownership.md) — current
   N5/FAQ/ITS authority boundary, cross-domain references and version selection.
@@ -85,6 +85,9 @@ These files intentionally retain reviewed evidence that is useful beyond one rel
 - `rules-research.md` — verified source findings retained for possible future product/model work.
 - [search-vocabulary-audit.md](search-vocabulary-audit.md) — bounded search coverage evidence
   supporting open Glossary/search work; retire after the findings are dispositioned.
+- [catalog-comparison-audit.md](catalog-comparison-audit.md) — bounded
+  comparison candidate discovery and review evidence; retire after findings
+  are dispositioned and the lasting contract is transferred to its owners.
 - [official-source-clarifications.md](official-source-clarifications.md) — canonical,
   stable-ID register of unresolved and locally reconciled rules, Army, Wiki, FAQ
   and scenario discrepancies requiring possible official rulings or source

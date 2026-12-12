@@ -122,6 +122,71 @@ def test_named_annotations_do_not_invent_counts_as_rules(
 
 
 @pytest.mark.parametrize("width,theme", VIEWPORTS)
+def test_fireteam_tables_preserve_width_policy(
+    app: Any, chrome: Any, width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900}, color_scheme=theme)
+    route_browser_page(page, app, ORIGIN)
+    try:
+        page.goto(f"{ORIGIN}/fireteams", wait_until="domcontentloaded")
+        reference = page.locator(".fireteam-reference-table table")
+        reference.wait_for(state="visible")
+        panel = page.locator("#fireteam-reference.reading-width")
+        assert panel.evaluate("node => node.offsetWidth <= 820")
+        assert page.locator("#fireteam-reference-content").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "12px"
+        assert reference.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
+        assert reference.evaluate("node => getComputedStyle(node).minWidth") == (
+            "0px" if width <= 600 else "560px"
+        )
+        assert reference.locator("thead .table-column--metric").evaluate(
+            "node => Math.round(node.getBoundingClientRect().width)"
+        ) == (52 if width <= 600 else 64)
+        chart = _chart(app, 105)
+        page.goto(
+            f"{ORIGIN}/fireteams?army={chart['army']['public_slug']}",
+            wait_until="domcontentloaded",
+        )
+        members = page.locator(".fireteam-member-table table").first
+        members.wait_for(state="visible")
+        card = page.locator(".fireteam-card.reading-width").first
+        assert card.evaluate("node => node.offsetWidth <= 640")
+        assert page.locator("#fireteam-list").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "18px"
+        assert card.locator(".fireteam-card-titlebar").evaluate(
+            "node => getComputedStyle(node).flexDirection"
+        ) == ("column" if width <= 600 else "row")
+        assert members.locator("tbody td").first.evaluate(
+            "node => getComputedStyle(node).verticalAlign"
+        ) == "top"
+        for developer in (False, True):
+            page.locator("#developer-mode-toggle").evaluate(
+                """(node, enabled) => {
+                    node.checked = enabled;
+                    node.dispatchEvent(new Event('change'));
+                }""", developer,
+            )
+            assert members.evaluate("node => getComputedStyle(node).tableLayout") == (
+                "auto" if developer else "fixed"
+            )
+            assert members.locator("thead .developer-only").first.is_visible() == developer
+            if developer:
+                assert members.evaluate("node => node.offsetWidth >= 760")
+                assert members.evaluate(
+                    "node => node.parentElement.scrollWidth > node.parentElement.clientWidth"
+                )
+            else:
+                assert members.evaluate(
+                    "node => node.offsetWidth <= node.parentElement.clientWidth + 1"
+                )
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width,theme", VIEWPORTS)
 @pytest.mark.parametrize("has_reference", (True, False))
 def test_fireteam_rules_landing_is_independent_of_army_charts(
     app: Any, chrome: Any, width: int, theme: str, has_reference: bool,

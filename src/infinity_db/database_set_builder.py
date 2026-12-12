@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import os
+import sys
 import tempfile
 import zipfile
 from collections.abc import Callable
@@ -19,12 +20,14 @@ from .army_snapshot_source import verify_pinned_army_build_source
 from .build_provenance import (
     FAMILIES,
     MANIFEST_FORMAT,
+    MANIFEST_VERSION,
     build_input_fingerprints,
     build_record,
     build_set_id,
     canonical_bytes,
     file_sha256,
 )
+from .catalog_comparison_publication import publish_catalog_comparisons
 from .curated import load_curated_directory
 from .database.normalized_source import attest_normalized_source, verified_normalized_generation
 from .database_set import (
@@ -42,7 +45,12 @@ from .skill_classification_storage import publish_skill_classifications
 from .symbol_path_storage import publish_symbol_paths
 from .trait_wiki_references import load_trait_wiki_references
 from .unit_filter_storage import publish_unit_filter_semantics
-from .unit_history_storage import history_input_identity, history_inputs, publish_unit_history
+from .unit_history_storage import (
+    history_input_identity,
+    history_inputs,
+    prepare_history_projection,
+    publish_unit_history,
+)
 from .unit_input_storage import publish_filter_contexts
 from .variant_usage import build_variant_usage_from_normalized
 from .variant_usage_reference import publication_from_candidate
@@ -52,6 +60,47 @@ from .weapon_profile_builder import build_publication
 from .weapon_properties import load_weapon_properties
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+OBSOLETE_RUNTIME_FILES = (
+    "variant-usage.json", "weapon-profile-sources.json", "its_18_2026.09.11.db",
+)
+
+
+def _check_runtime_outputs_replaceable(target: Path) -> None:
+    """Detect Windows delete-sharing conflicts without touching destination bytes."""
+    if sys.platform != "win32":
+        # POSIX permits replacing an open file; advisory SQLite locks do not
+        # prevent rename. Serving must still be stopped before publication.
+        return
+
+    import ctypes
+    from ctypes import wintypes
+
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    open_file = kernel.CreateFileW
+    open_file.argtypes = [
+        wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD, wintypes.LPVOID,
+        wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE,
+    ]
+    open_file.restype = wintypes.HANDLE
+    close_handle = kernel.CloseHandle
+    close_handle.argtypes = [wintypes.HANDLE]
+    close_handle.restype = wintypes.BOOL
+    invalid_handle = ctypes.c_void_p(-1).value
+    for name in sorted((*COMPLETE_RUNTIME_FILES, *OBSOLETE_RUNTIME_FILES)):
+        output = target / name
+        if not (output.is_file() or output.is_symlink()):
+            continue
+        # DELETE access is required for replacement, not merely read/write
+        # access. Share all access, and open the reparse point itself if present.
+        handle = open_file(str(output), 0x00010000, 0x7, None, 3, 0x00200000, None)
+        if handle == invalid_handle:
+            error = ctypes.WinError(ctypes.get_last_error())
+            raise ValueError(
+                f"Runtime output cannot be replaced: {output} ({error}). "
+                "Stop the local server and close other applications using the databases, "
+                "or choose a different --db-dir, then retry."
+            ) from error
+        close_handle(handle)
 
 
 def collect_build_manifest(
@@ -73,7 +122,7 @@ def collect_build_manifest(
     code_digests = {name: digest for name, digest in inputs.items()
                     if name.startswith("src/") and name.endswith(".py")}
     manifest = {
-        "format": MANIFEST_FORMAT, "formatVersion": 1, "families": list(FAMILIES),
+        "format": MANIFEST_FORMAT, "formatVersion": MANIFEST_VERSION, "families": list(FAMILIES),
         "builderRevision": hashlib.sha256(canonical_bytes(code_digests)).hexdigest(),
         "source": {
             "archiveName": source.name, "archiveSha256": file_sha256(source),
@@ -177,6 +226,10 @@ def build_database_set(
     if args.no_verify:
         raise ValueError("Complete runtime builds cannot use --no-verify")
     root = root.resolve()
+    target = args.db_dir.resolve()
+    if target.exists() and not target.is_dir():
+        raise ValueError("Runtime output must be a directory")
+    _check_runtime_outputs_replaceable(target)
     for season in SEASON_DATABASE_SOURCES:
         season_shared_library_source(season)
     selected_manifest: Path | None = getattr(args, "snapshot_manifest", None)
@@ -193,9 +246,10 @@ def build_database_set(
                 f"Default Army source needs matching snapshot provenance: {selected_manifest}"
             )
     selected_manifest = selected_manifest.resolve() if selected_manifest is not None else None
-    target = args.db_dir.resolve()
     history_root = (root / "local/data/history" if getattr(args, "with_unit_history", True)
                     else None)
+    if history_root is not None:
+        prepare_history_projection()
     manifest = collect_build_manifest(
         root, source, args.metadata, snapshot_manifest=selected_manifest,
         history_root=history_root,
@@ -203,8 +257,6 @@ def build_database_set(
     selected_manifest_sha256 = (
         file_sha256(selected_manifest) if selected_manifest is not None else None
     )
-    if target.exists() and not target.is_dir():
-        raise ValueError("Runtime output must be a directory")
     protected = {source, *(root / name for name in manifest["inputs"])}
     if args.metadata is not None:
         protected.add(args.metadata.resolve())
@@ -271,6 +323,10 @@ def build_database_set(
             {season: stage / filename for season, (filename, _) in SEASON_DATABASE_SOURCES.items()},
         )
         result = validate_database_set(stage, require_complete=True)
+        comparison_policy = root / "data/curated/catalog-comparisons/reviews.json"
+        if comparison_policy.is_file():
+            publish_catalog_comparisons(stage, result, comparison_policy)
+            result = validate_database_set(stage, require_complete=True)
         if result["buildProvenance"].get("buildSetId") != build_set_id(manifest):
             raise ValueError("Built runtime set does not match the selected build inputs")
         if (
@@ -287,12 +343,14 @@ def build_database_set(
                 "Build inputs changed during generation; selected outputs were retained"
             )
         target.mkdir(parents=True, exist_ok=True)
+        # Recheck the entire set before changing any output: a new lock may
+        # have appeared while generation was in progress.
+        _check_runtime_outputs_replaceable(target)
         # Stop serving this directory before rebuilding. Individual replacements
         # are atomic; interruption leaves an invalid mixed set, recovered by rerun.
         for name in sorted(COMPLETE_RUNTIME_FILES):
             os.replace(stage / name, target / name)
-        for name in ("variant-usage.json", "weapon-profile-sources.json",
-                     "its_18_2026.09.11.db"):
+        for name in OBSOLETE_RUNTIME_FILES:
             obsolete = target / name
             if obsolete.is_file() or obsolete.is_symlink():
                 obsolete.unlink()

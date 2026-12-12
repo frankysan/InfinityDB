@@ -47,8 +47,6 @@ DEFAULT_SURFACE_TEXT = (
     "color-text-action-subtle-hover",
     "color-text-rule-heading",
     "color-text-index",
-    "color-text-sort-label",
-    "color-text-sort-direction",
     "color-text-footer",
     "color-text-footer-strong",
     "color-profile-attachment",
@@ -79,6 +77,9 @@ TEXT_CONTRAST_PAIRS = (
     ("settings choice text", "color-nav-choice-muted", "color-nav-control-surface"),
     ("primary button", "color-text-on-action", "color-action-primary"),
     ("warning status", "color-status-warning-text", "color-status-warning-surface"),
+    ("immediate scoring", "color-objective-immediate-text", "color-objective-immediate-surface"),
+    ("round scoring", "color-objective-round-text", "color-objective-round-surface"),
+    ("game scoring", "color-objective-game-text", "color-objective-game-surface"),
     ("rules prose", "color-text-primary", "color-surface-subtle"),
     ("rules source context", "color-text-secondary", "color-surface-subtle"),
     (

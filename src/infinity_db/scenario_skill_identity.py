@@ -10,7 +10,7 @@ from collections import defaultdict
 from copy import deepcopy
 from typing import Any
 
-# Same objective/action in both reviewed ITS seasons, unless noted otherwise.
+# Same objective/action in the reviewed ITS publications, unless noted otherwise.
 # Target-specific acquisition, extraction, neutralization and scoring actions
 # are not merged merely because they have similar declaration mechanics.
 _FAMILIES = (
@@ -37,7 +37,8 @@ _FAMILIES = (
      "A Specialist Troop attempts to Extract a Supply Box from a Tech-Coffin.",
      (("provisioning", "extract-supply-boxes"),)),
     ("scenario-pick-up-beacon", "Pick Up Beacon",
-     "Pick up the Enemy Beacon after satisfying the Console and contact requirements.",
+     "Pick up the Enemy Beacon after satisfying the scenario's eligibility "
+     "and contact requirements.",
      (("hardlock", "pick-up-beacon"),)),
     ("scenario-relocate-tracking-beacon", "Relocate the Tracking Beacon",
      "A Specialist Troop in contact with the Tracking Beacon relocates it without a Roll.",
@@ -93,6 +94,37 @@ _REVIEWED["hack-consoles"] = _REVIEWED["its-18-superiority-hack-consoles"]
 _REVIEWED["pick-up-supply-boxes"] = _REVIEWED["its-18-provisioning-pickup-supply-boxes"]
 
 
+# ITS 16 Part II V0.2: explicitly reviewed against the Core/ITS 17/18
+# families. Mission and action IDs can differ even when the function matches.
+# Connect Console (Heating Units), Open the Armory Gates and Data Erasure
+# remain distinct scoped actions, not generic Console/attack aliases.
+_ITS16_MEMBERS = {
+    "scenario-hack-consoles": (
+        ("supremacy", "hack-consoles"), ("superiority", "hack-consoles"),
+    ),
+    "scenario-activate-antenna": (
+        ("acquisition", "activate-communication-antenna"),
+        ("uplink-center", "activate-communication-antenna"),
+    ),
+    "scenario-activate-console": (
+        ("b-pong", "activate-console"), ("mindwipe", "activate-console"),
+        ("unmasking", "activate-console"),
+    ),
+    "scenario-relocate-tracking-beacon": (("b-pong", "relocate-tracking-beacon"),),
+    "scenario-activate-extraction-console": (("evacuation", "activate-extraction-console"),),
+    "scenario-download-id": (("last-launch", "download-id"),),
+    "scenario-swap-id": (("last-launch", "swap-id"),),
+    "scenario-extract-identified-trooper": (("last-launch", "extract-identified-trooper"),),
+    "scenario-use-panoply": (("firefight", "use-panoply"), ("the-armory", "use-panoply")),
+    "scenario-extract-supply-boxes": (("supplies", "extract-supply-boxes"),),
+    "scenario-pick-up-supply-boxes": (("supplies", "pickup-supply-boxes"),),
+    "scenario-pick-up-beacon": (("capture-and-protect", "pickup-beacon"),),
+}
+for _slug, _name, _summary, _ in _FAMILIES:
+    for _scenario, _action in _ITS16_MEMBERS.get(_slug, ()):
+        _REVIEWED[f"its-16-{_scenario}-{_action}"] = (_slug, _name, _summary)
+
+
 def _mechanics(rule: dict[str, Any]) -> dict[str, Any]:
     facts = {key: value for key, value in rule["facts"].items() if key != "applicability"}
     return {
@@ -140,6 +172,17 @@ def _combined_rule(
             "skill_types": _common([rule.get("skill_types", []) for rule in rules]),
             "labels": _common([rule.get("labels", []) for rule in rules]),
         }
+    # Preserve issue links when a common fact is retained in the combined card.
+    fact_issues = []
+    for rule in rules:
+        for issue in rule.get("fact_source_issues", []):
+            field = issue["field"]
+            fact = rule["facts"][field][issue["index"]]
+            combined = result["facts"].get(field, [])
+            if fact in combined:
+                fact_issues.append({**issue, "index": combined.index(fact)})
+    if fact_issues:
+        result["fact_source_issues"] = deepcopy(_unique(fact_issues))
     result["id"] = f"skill:{slug}"
     result["name"] = name
     scenarios = _contexts(uses, "scenarios")

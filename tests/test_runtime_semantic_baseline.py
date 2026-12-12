@@ -252,6 +252,9 @@ def test_v130_unit_detail_preserves_v122_current_semantics() -> None:
     assert old_rows.keys() == new_rows.keys()
     scenario_path = "/api/scenarios/battleground?army_points=300&collection=its-18"
     scenario = _json(app, scenario_path)
+    # Catalog comparisons are independently checked in the current full baseline.
+    # Preserve the exact pre-comparison mission and season-rule contract.
+    assert scenario.pop("comparisons")
     scenario_digest = _digest(semantic_payload(scenario))
     assert scenario.pop("season_rules")
     assert _digest(semantic_payload(scenario)) == old_rows[scenario_path]["semanticSha256"]
@@ -274,11 +277,28 @@ def test_released_data_matches_pinned_current_its_semantic_baseline() -> None:
     previous = json.loads(
         (ROOT / "tests/fixtures/runtime-semantic-baseline-v1.3.0.json").read_text(encoding="utf-8")
     )
+    released = json.loads(
+        (ROOT / "tests/fixtures/runtime-semantic-baseline-v1.3.1.json").read_text(encoding="utf-8")
+    )
     old_probes = {row["path"]: row for row in previous["probes"]}
+    released_probes = {row["path"]: row for row in released["probes"]}
     new_probes = {row["path"]: row for row in fixture["probes"]}
-    assert old_probes.keys() == new_probes.keys()
-    assert {path for path in old_probes if old_probes[path] != new_probes[path]} == {
+    assert old_probes.keys() == released_probes.keys() == new_probes.keys()
+    assert {path for path in old_probes if old_probes[path] != released_probes[path]} == {
         "/api/fireteams", "/api/glossary", "/api/scenarios?collection=its-18",
+    }
+    # Reviewed v1.4 development changes: ITS 16 and Survival Horror,
+    # contextual Scenario Skills, shared Specialists, catalog comparisons,
+    # and additive Weapon trait previews. All other probes remain exact.
+    assert {path for path in released_probes if released_probes[path] != new_probes[path]} == {
+        "/api/skills",
+        "/api/scenarios",
+        "/api/scenarios?collection=its-18",
+        "/api/scenarios/domination?army_points=300",
+        "/api/scenarios/battleground?army_points=300&collection=its-18",
+        "/api/skills/aerial",
+        "/api/equipment/360o-visor",
+        "/api/weapons/akrylat-kanone",
     }
     assert len(paths) == 41
     assert "/api/scenarios?collection=its-18" in paths

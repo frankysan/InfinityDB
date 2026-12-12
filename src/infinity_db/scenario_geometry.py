@@ -34,6 +34,7 @@ _CANONICAL_MARKER_DIAMETER_MM_BY_TYPE = {
     "prototype": 40.0,
     "panoply": 40.0,
     "objective": 40.0,
+    "heating-unit": 40.0,  # ITS 16 Objective Token (p. 9).
     "player-a-b": 25.0,
     "data-pack": 25.0,
     "defensive-turret": 25.0,

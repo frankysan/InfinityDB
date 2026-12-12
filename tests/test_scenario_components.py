@@ -561,7 +561,8 @@ def test_scoped_skills_and_specialist_arrays_use_the_existing_detail_renderer(
     assert "Domination" not in rendered["skills"][0]
     assert "Pick Up Supply Boxes" in rendered["skills"][1]
     assert "Supplies" not in rendered["skills"][1]
-    assert "Sources:" in rendered["skills"][0] and "Sources:" in rendered["skills"][1]
+    assert "Sources" in rendered["skills"][0] and "p. 151" in rendered["skills"][0]
+    assert "Sources" in rendered["skills"][1] and "p. 153" in rendered["skills"][1]
     assert "Domination" in rendered["uncitedSkills"][0]
     assert "Supplies" in rendered["uncitedSkills"][1]
     assert "Restrictions" in rendered["skills"][1]
@@ -576,4 +577,7 @@ def test_scoped_skills_and_specialist_arrays_use_the_existing_detail_renderer(
     assert "Firefight" not in rendered["embeddedSpecialist"]
     assert "Doctor" in rendered["specialist"] and "Chain of Command" in rendered["specialist"]
     assert "Non Specialist" in rendered["specialist"]
+    assert "ITS restriction: Specialist tasks cannot be performed through Repeaters." in (
+        rendered["specialist"]
+    )
     assert "[[" not in rendered["specialist"] and "[[" not in "".join(rendered["skills"])

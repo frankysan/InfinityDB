@@ -15,6 +15,9 @@ from wsgiref.util import setup_testing_defaults
 
 import pytest
 
+from infinity_db.catalog_comparison_publication import scenario_comparison_href
+from infinity_db.reference_catalog import RulesRecordCatalog
+from infinity_db.scenario_catalog import ScenarioCatalog
 from infinity_db.specialist_filter import (
     _non_specialist_chain_variant,
     _qualifying_skills,
@@ -62,6 +65,63 @@ def request(
 def scenario_app() -> Application:
     root = Path(__file__).parents[1]
     return create_app_from_database_set(root / "data/generated")
+
+
+def test_scenario_comparisons_use_resolved_publication_identity(
+    scenario_app: Application, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    core = "/scenarios/annihilation?collection=n5-core&revision=5.3"
+    its = "/scenarios/annihilation?collection=its-18&revision=2026.09.11"
+    row = {"id": "test", "name": "Annihilation — ITS 18", "href": its,
+           "scope": "Annihilation", "description": "Reviewed difference.", "evidence": []}
+    monkeypatch.setattr(scenario_app.api, "catalog_comparisons", {core: [row]})
+    for query, expected in (
+        ("army_points=300", [row]),
+        ("army_points=300&collection=n5-core&revision=5.3", [row]),
+        ("army_points=300&collection=its-18&revision=2026.09.11", []),
+    ):
+        status, _, body = request(scenario_app, "/api/scenarios/annihilation", query=query)
+        assert status == 200
+        assert json.loads(body)["comparisons"] == expected
+
+
+def test_published_scenario_comparisons_are_exact_and_bidirectional(
+    scenario_app: Application,
+) -> None:
+    projected = {
+        href: rows for href, rows in scenario_app.api.catalog_comparisons.items()
+        if href.startswith("/scenarios/")
+    }
+    assert len(projected) == 63
+    assert len({row["id"] for rows in projected.values() for row in rows}) == 90
+    catalog = scenario_app.api.scenario_catalog
+    endpoints = set()
+    for collection in ("n5-core", "its-16", "its-17", "its-18", "casual-scenarios"):
+        for scenario in catalog.list_scenarios(collection=collection):
+            publication = scenario["publication"]
+            href = scenario_comparison_href(
+                scenario["slug"], collection, publication["revision"],
+            )
+            endpoints.add(href)
+            points = scenario["supported_army_points"]
+            query = urlsplit(href).query
+            if points:
+                query += f"&army_points={points[-1]}"
+            status, _, body = request(scenario_app, "/api" + urlsplit(href).path, query=query)
+            assert status == 200, href
+            assert json.loads(body)["comparisons"] == projected.get(href, [])
+            if scenario["slug"] == "survival-horror":
+                assert href not in projected
+    assert set(projected) <= endpoints
+    for href, rows in projected.items():
+        for row in rows:
+            assert row["href"] in endpoints
+            assert row["href"] != href
+            reverse = [other for other in projected[row["href"]] if other["id"] == row["id"]]
+            assert len(reverse) == 1
+            assert reverse[0]["href"] == href
+            assert reverse[0]["description"] == row["description"]
+            assert reverse[0]["evidence"] == row["evidence"]
 
 
 def test_unit_explorer_specialist_menu_contexts_have_same_candidates(
@@ -244,8 +304,16 @@ def test_scenario_list_api_exposes_current_publications_without_selecting_game_s
     assert payload["collections"] == [
         {"id": "n5-core", "revision": "5.3", "title": "N5 Core Scenarios", "scenario_count": 4},
         {
+            "id": "casual-scenarios", "revision": "2026.10.29",
+            "title": "Casual Scenarios", "scenario_count": 1,
+        },
+        {
+            "id": "its-16", "revision": "0.2",
+            "title": "ITS Season 16, Part II: Uncharted Horizons", "scenario_count": 23,
+        },
+        {
             "id": "its-17", "revision": "0.2",
-            "title": "ITS Season 17 Seekers", "scenario_count": 16,
+            "title": "ITS Season 17: Seekers", "scenario_count": 16,
         },
         {
             "id": "its-18", "revision": "2026.09.11",
@@ -275,6 +343,86 @@ def test_scenario_list_api_exposes_current_publications_without_selecting_game_s
     assert lieutenant["label"] == "Lieutenant"
     assert lieutenant["public_reference"] == {"catalog": "skills", "id": "lieutenant"}
     assert lieutenant["preview_tokens"]
+
+
+@pytest.fixture(scope="module")
+def specialist_source_catalogs(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> tuple[ScenarioCatalog, RulesRecordCatalog]:
+    """Exercise current maintained definitions independently of the serving build."""
+    from infinity_db.curated import load_curated_directory
+    from infinity_db.database_set import SEASON_DATABASE_SOURCES, season_shared_library_source
+    from infinity_db.its_season_database import build_its_database
+    from infinity_db.publication_registry import PublicationRegistry
+    from infinity_db.rules_database import RulesDatabase, export_rules_database
+
+    root = Path(__file__).parents[1]
+    destination = tmp_path_factory.mktemp("specialist-sources")
+    rules = destination / "rules_n5.db"
+    export_rules_database(load_curated_directory(root / "data/curated"), rules)
+    seasons = {}
+    for season, (filename, source) in SEASON_DATABASE_SOURCES.items():
+        path = destination / filename
+        shared = season_shared_library_source(season)
+        build_its_database(
+            root / source, path, shared_library=root / shared if shared is not None else None,
+        )
+        seasons[season] = path
+    database = RulesDatabase(rules)
+    registry = PublicationRegistry(database, seasons)
+    return ScenarioCatalog(database, registry), RulesRecordCatalog(database, "rules", registry)
+
+
+@pytest.mark.parametrize(("collection", "expected"), [
+    ("n5-core", 3), ("its-16", 15), ("its-17", 12), ("its-18", 16),
+    ("casual-scenarios", 0),
+])
+def test_specialist_definition_reuse_across_published_scenarios(
+    specialist_source_catalogs: tuple[ScenarioCatalog, RulesRecordCatalog],
+    collection: str, expected: int,
+) -> None:
+    catalog, _ = specialist_source_catalogs
+    count = 0
+    for scenario in catalog.list_scenarios(collection=collection):
+        points = scenario["supported_army_points"]
+        detail = catalog.get_scenario(
+            scenario["slug"], collection=collection, army_points=points[-1] if points else None,
+        )
+        assert detail is not None, (collection, scenario["slug"])
+        inclusions = [
+            rule for rule in detail["special_rules"]
+            if rule["id"] == "specialist-troops"
+        ]
+        if not inclusions:
+            continue
+        assert len(inclusions) == 1
+        inclusion = inclusions[0]
+        assert inclusion["definitionId"] == "rule:specialist-troops:standard"
+        assert inclusion["standard_specialists"] is True
+        assert len(inclusion["rule"]["facts"]["specialists"]["anyOfSkills"]) == 7
+        applicable = inclusion["rule"]["facts"]["contextRestrictions"]
+        assert bool(applicable) == collection.startswith("its-")
+        assert all(collection in restriction["collections"] for restriction in applicable)
+        if collection.startswith("its-"):
+            assert inclusion["paragraphs"] == []
+        count += 1
+    assert count == expected
+
+
+def test_specialist_definition_has_context_evidence_and_all_users(
+    specialist_source_catalogs: tuple[ScenarioCatalog, RulesRecordCatalog],
+) -> None:
+    _, catalog = specialist_source_catalogs
+    payload = catalog.get_item("specialist-troops-standard")
+    assert payload is not None
+    rule = payload["rules"][0]
+    assert len(payload["used_by"]) == 46
+    assert {citation["page"] for citation in rule["citations"]} == {
+        107, 152, 154, 155, 54, 57, 90,
+    }
+    assert rule["facts"]["contextRestrictions"][0]["collections"] == [
+        "its-16", "its-17", "its-18",
+    ]
 
 
 def test_scenario_detail_api_requires_and_projects_exact_army_points(
@@ -788,7 +936,7 @@ def test_browser_api_module_owns_scenario_endpoint_shapes(
     )
     assert b'getJson(`/api/scenarios${query ? `?${query}` : ""}`, signal)' in script
     assert b"export function getScenario(scenarioId, armyPoints, signal, " in script
-    assert b'new URLSearchParams({ army_points: String(armyPoints) })' in script
+    assert b'if (armyPoints != null) params.set("army_points", String(armyPoints));' in script
     assert b'if (collection) params.set("collection", collection);' in script
     assert b'if (revision) params.set("revision", revision);' in script
     assert (
@@ -823,9 +971,10 @@ def test_scenario_browser_routes_are_published_with_shared_navigation(
     assert b'if (source !== "token") setSelectedArmyPoints(requested);' in script
     assert b'summary.supported_army_points.includes(DEFAULT_ARMY_POINTS)' in script
     assert b'setSelectedArmyPoints(DEFAULT_ARMY_POINTS);' in script
-    assert b'rulesReferenceArticle(inclusion.rule, { includeApplicability: false })' in script
-    assert b'rulesReferenceArticle(skill, { includeApplicability: false })' in script
-    assert b'group.className = "scenario-rules rules-card-stack";' in script
+    assert b'appendRule(inclusion.rule, inclusion.standard_specialists)' in script
+    assert b'includeApplicability: false, includeCitations: false' in script
+    assert b'[rules, "Scenario rules", "scenario-rules"]' in script
+    assert b'[skills, "Scenario Skills", "scenario-skills"]' in script
     assert b'new URLSearchParams(window.location.search).get("army_points")' not in script
     assert b'/api/scenarios/${encodeURIComponent(item.slug)}/map.svg?' in script
     assert b'const image = document.createElement("img")' in script
@@ -954,17 +1103,13 @@ def test_scenario_main_objective_set_selection_keeps_secondary_scoring_visible()
 
 
 def test_scenario_grid_can_shrink_to_narrow_viewports(scenario_app: Application) -> None:
-    status, _, stylesheet = request(scenario_app, "/static/page-overrides.css")
+    status, _, stylesheet = request(scenario_app, "/static/components.css")
     assert status == 200
-    # Both the catalog cards and objective cards must shrink below 280px
-    # after page gutters/padding are subtracted on narrow mobile screens.
+    # The shared card grid can shrink below its default 280px minimum.
     assert (
-        b"grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));"
+        b"repeat(auto-fit, minmax(min(100%, var(--card-grid-min-width, 280px)), 1fr))"
         in stylesheet
     )
-    assert stylesheet.count(
-        b"grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));"
-    ) == 2
 
 
 @pytest.mark.parametrize(
@@ -1198,7 +1343,8 @@ def test_scenario_api_accepts_explicit_collection_revision_without_implicit_its_
     assert len(season_payload["items"]) == 20
     assert any(item["slug"] == "battleground" for item in season_payload["items"])
     assert {(row["id"], row["revision"]) for row in season_payload["collections"]} == {
-        ("n5-core", "5.3"), ("its-17", "0.2"), ("its-18", "2026.09.11"),
+        ("n5-core", "5.3"), ("its-16", "0.2"), ("its-17", "0.2"), ("its-18", "2026.09.11"),
+        ("casual-scenarios", "2026.10.29"),
     }
     for query in (
         "collection=its-17&revision=2025.09.01",
@@ -1451,3 +1597,72 @@ def test_scenario_faq_requires_explicit_matching_context_and_client_supplies_it(
     assert b"fetchReviewedFaqRulings(`scenario:${slug}`" in javascript
     assert b"scenarioId: `scenario:${slug}`" in javascript
     assert b"seasonRevision: selectedPublication.collection" in javascript
+
+
+@pytest.fixture(scope="module")
+def casual_scenario_app(tmp_path_factory: pytest.TempPathFactory) -> Application:
+    from infinity_db.its_season_database import build_its_database
+
+    root = Path(__file__).parents[1]
+    output = tmp_path_factory.mktemp("casual-publication") / "casual.db"
+    build_its_database(root / "data/curated/scenarios/survival-horror-2026.json", output)
+    return Application(
+        root / "data/generated/army.db", root / "data/generated/rules_n5.db",
+        season_databases={"casual-scenarios": output},
+    )
+
+
+def test_casual_scenario_api_uses_explicit_owner_and_fixed_setup(
+    casual_scenario_app: Application,
+) -> None:
+    query = "collection=casual-scenarios"
+    status, _, body = request(casual_scenario_app, "/api/scenarios", query=query)
+    assert status == 200
+    payload = json.loads(body)
+    assert {"id": "casual-scenarios", "revision": "2026.10.29",
+            "title": "Casual Scenarios", "scenario_count": 1} in payload["collections"]
+    item, = payload["items"]
+    assert item["slug"] == "survival-horror"
+    assert item["supported_army_points"] == []
+    status, _, body = request(
+        casual_scenario_app, "/api/scenarios/survival-horror", query=query,
+    )
+    assert status == 200, body
+    item = json.loads(body)
+    assert item["selected_army_points"] is None
+    assert item["publication"]["collection_id"] == "casual-scenarios"
+    assert "game_size" not in item["setup"]
+    assert item["setup"]["fixed_setup"]["deployments"][0]["combinedSwcCap"] == 2
+    assert len(item["victory_conditions"]) == 3
+    assert item["victory_conditions"][0]["condition"]["text_tokens"]
+    assert len(item["local_profiles"]) == 3
+    assert item["local_profiles"][0]["activeTree"][0]["text_tokens"]
+    assert item["objectives"] == []
+    assert len(item["source_issues"]) == 12
+    box = next(rule for rule in item["special_rules"] if rule["id"] == "open-spec-box")
+    assert box["skill"]["skill_types"] == [{"id": "automatic", "name": "Automatic Skill"}]
+    assert "season_rules" not in item
+
+
+@pytest.mark.parametrize("suffix", ["", "/map.svg"])
+def test_casual_scenario_api_rejects_points_and_wrong_revision(
+    casual_scenario_app: Application, suffix: str,
+) -> None:
+    path = "/api/scenarios/survival-horror" + suffix
+    assert request(casual_scenario_app, path, query="army_points=300")[0] == 404
+    assert request(
+        casual_scenario_app, path, query="collection=casual-scenarios&army_points=300",
+    )[0] == 400
+    assert request(
+        casual_scenario_app, path, query="collection=casual-scenarios&revision=2026.10.30",
+    )[0] == 404
+
+
+def test_casual_scenario_map_renders_without_points(casual_scenario_app: Application) -> None:
+    status, headers, body = request(
+        casual_scenario_app, "/api/scenarios/survival-horror/map.svg",
+        query="collection=casual-scenarios&revision=2026.10.29",
+    )
+    assert status == 200, body
+    assert headers["content-type"].startswith("image/svg+xml")
+    assert b"Slasher start (table center)" in body

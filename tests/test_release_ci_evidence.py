@@ -145,7 +145,7 @@ def test_core_workflows_reuse_only_on_main_push(filename) -> None:
 
 @pytest.mark.parametrize(("requirement", "build_steps"), [
     (release_ci.REQUIRED_WORKFLOWS[1], (
-        "Build wheel", "Validate installed wheel outside checkout",
+        "Build distributions and validate installed wheel outside checkout",
     )),
     (release_ci.REQUIRED_WORKFLOWS[2], (
         "Verify embedded deployed objects in the tracked database set",
@@ -336,7 +336,8 @@ def _core_job_payload(
         jobs = _source_jobs(source_id)
         return {"jobs": jobs, "total_count": len(jobs)}
     for run_id, name, step in (
-        (wheel_id, "installed-wheel", "Validate installed wheel outside checkout"),
+        (wheel_id, "installed-wheel",
+         "Build distributions and validate installed wheel outside checkout"),
         (deploy_id, "deployment-smoke", "Validate image and production startup"),
     ):
         if url == release_ci.cross_browser_jobs_url(REPOSITORY, run_id):

@@ -11,6 +11,7 @@ from copy import deepcopy
 from typing import Any
 
 from .domain_slugs import validate_typed_domain_id
+from .maintained_text import validate_source_note_annotations
 from .scenario_geometry import parse_scenario_geometry
 from .scenario_mission import _choice, _condition, _integer, _text
 
@@ -89,8 +90,10 @@ class ScenarioComponents:
             ):
                 raise ValueError(f"Invalid scenario component version for {identifier!r}")
             if "origin" in entry or "review" in entry:
-                if kind != "skill" or not {"version", "origin", "review"} <= entry.keys():
-                    raise ValueError("Only versioned Skills may carry imported provenance")
+                if kind not in {"skill", "objective", "end-condition"} or not {
+                    "version", "origin", "review",
+                } <= entry.keys():
+                    raise ValueError("Imported provenance requires a supported versioned component")
                 _object(
                     entry["origin"],
                     {"sourceCollectionId", "seasonId", "revision", "sourceIds"},
@@ -199,8 +202,10 @@ class ScenarioComponents:
                 _choice(item, {"short-skill", "long-skill"}, "Skill component type")
             facts = _object(
                 result["skillFacts"], {"requirements", "effects"},
-                {"restrictions", "clarifications", "sourceNotes"}, "Skill component facts",
+                {"restrictions", "clarifications", "sourceNotes", "sourceNoteAnnotations"},
+                "Skill component facts",
             )
+            validate_source_note_annotations(facts, "Skill component facts")
             for field in (
                 "requirements", "effects", "restrictions", "clarifications", "sourceNotes"
             ):
@@ -338,6 +343,16 @@ class ScenarioComponents:
             result = deepcopy(record)
             if result.get("facts", {}).get("definitionVersion") == 1:
                 self.used.clear()
+                mission = result["facts"].get("mission", {})
+                for field, kind in (
+                    ("objectives", "objective"), ("endConditions", "end-condition"),
+                ):
+                    if isinstance(mission.get(field), list):
+                        mission[field] = [
+                            self.resolve(item, kind, result["id"])
+                            if isinstance(item, dict) and "ref" in item else item
+                            for item in mission[field]
+                        ]
                 self._compose_skill_references(result)
                 if self.used:
                     result["facts"]["componentSources"] = self._used_component_sources(

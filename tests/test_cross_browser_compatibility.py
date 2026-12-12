@@ -147,7 +147,9 @@ def _exercise(page: Any, origin: str, journey: str) -> None:
         page.goto(f"{origin}/skills/stealth", wait_until="domcontentloaded")
         card = page.locator("#rule-skill-stealth")
         card.wait_for(state="visible")
-        assert card.locator(".rules-source-citations a").count() >= 1
+        assert page.locator(
+            '[data-rule-source-for="rule-skill-stealth"] .rules-source-citations a'
+        ).count() >= 1
     elif journey == "fragment":
         page.goto(
             f"{origin}/weapons/ap-mine#rule-weapon-mines",

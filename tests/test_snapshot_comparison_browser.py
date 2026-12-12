@@ -63,7 +63,7 @@ def report(tmp_path: Path) -> dict:
     return compare_snapshots(a, am, b, bm)
 
 
-@pytest.mark.parametrize("width", [1440, 390])
+@pytest.mark.parametrize("width", [1440, 390, 320])
 def test_review_local_report(
     app: Any, chrome: Any, report: dict, width: int,
 ) -> None:
@@ -75,6 +75,8 @@ def test_review_local_report(
     page.on("request", lambda request: requests.append((request.method, request.url)))
     try:
         page.goto(f"{ORIGIN}/snapshot-compare", wait_until="domcontentloaded")
+        command_copy = page.locator('[aria-labelledby="snapshot-input-heading"] .detail-copy')
+        assert command_copy.evaluate("node => node.scrollWidth <= node.clientWidth + 1")
         assert page.locator("#snapshot-review").is_hidden()
         assert page.locator('a[href="/snapshot-compare"]').get_attribute("aria-current") == "page"
         assert page.locator('a[href="/snapshot-compare"]').is_hidden()
@@ -83,6 +85,16 @@ def test_review_local_report(
             "buffer": json.dumps(report).encode(),
         })
         page.locator("#snapshot-review").wait_for(state="visible")
+        assert page.locator("#snapshot-review").evaluate(
+            "node => getComputedStyle(node).rowGap"
+        ) == "16px"
+        assert page.locator("#snapshot-endpoints").evaluate(
+            "node => getComputedStyle(node).gridTemplateColumns.split(' ').length"
+        ) == (2 if width > 760 else 1)
+        assert page.locator(".snapshot-change pre").count() == 0
+        assert "▸" in page.locator(".snapshot-change > summary").first.evaluate(
+            "node => getComputedStyle(node, '::before').content"
+        )
         assert "before.zip" in page.locator("#snapshot-endpoints").inner_text()
         assert "after.zip" in page.locator("#snapshot-endpoints").inner_text()
         assert page.locator(".snapshot-change").count() == 30
@@ -95,8 +107,12 @@ def test_review_local_report(
         assert "102-removed.json" in page.locator("#snapshot-results").inner_text()
         page.locator("#snapshot-kind").select_option("updated")
         page.locator("#snapshot-search").fill("notes")
-        page.locator(".snapshot-change > summary").click()
+        row_summary = page.locator(".snapshot-change > summary")
+        row_summary.press("Enter")
         page.locator(".snapshot-change pre").first.wait_for(state="visible")
+        assert "▾" in row_summary.evaluate(
+            "node => getComputedStyle(node, '::before').content"
+        )
         assert "Not present" in page.locator(".snapshot-change").inner_text()
         assert page.locator(".snapshot-change pre").first.inner_text() == "null"
         page.locator("#snapshot-search").fill("options / 1 / name")

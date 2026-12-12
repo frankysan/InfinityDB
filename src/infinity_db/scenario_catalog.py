@@ -57,7 +57,10 @@ def _configurations(record: dict[str, Any]) -> list[dict[str, Any]]:
 
 
 def _supported_army_points(record: dict[str, Any]) -> list[int]:
-    game_sizes = _mission(record).get("gameSizes")
+    mission = _mission(record)
+    if "fixedSetup" in mission:
+        return []
+    game_sizes = mission.get("gameSizes")
     if not isinstance(game_sizes, list) or not game_sizes:
         raise ValueError(f"Scenario {record.get('id')!r} has no game-size rows")
     points: list[int] = []
@@ -98,6 +101,7 @@ _MARKER_LABELS = {
     "civilian": "Civilian Model or Token",
     "defensive-turret": "Defensive Turret Token or S2 Model",
     "objective": "Objective Token",
+    "heating-unit": "Heating Unit (Objective Token)",
     "player-a-b": "Player A/B Token",
     "data-pack": "Data Pack Token",
     "civevac": "CivEvac Token",
@@ -164,7 +168,9 @@ class ScenarioCatalog:
                 # Synthetic/historical fixtures predate this source-verified
                 # publication; do not fabricate a V0.2 source citation.
                 return dict(_MARKER_SIZE_CITATION)
-            if season_id == "its-17":
+            if season_id == "its-16":
+                chart_page, source_id = 9, "its-season-16-v0.2-en-pdf"
+            elif season_id == "its-17":
                 chart_page, source_id = 13, "its-season-17-v0.2-en-pdf"
             else:
                 # ITS 18 hotfix moved the chart from p.17 to p.18.
@@ -397,8 +403,15 @@ class ScenarioCatalog:
                                 source["section"] = f"{record['name']}, pp. {page_range}"
                             citations.append(source)
                     categories = [
-                        {"id": category, "name": "Short Skill" if category == "short-skill"
-                         else "Long Skill", "source": None, "page": None}
+                        {
+                            "id": category,
+                            "name": {
+                                "short-skill": "Short Skill",
+                                "long-skill": "Long Skill",
+                                "automatic": "Automatic Skill",
+                            }[category],
+                            "source": None, "page": None,
+                        }
                         for category in skill_types
                     ]
                     skill_rule = {
@@ -428,6 +441,23 @@ class ScenarioCatalog:
                         **({"sharedSkill": deepcopy(rule["sharedSkill"])}
                            if "sharedSkill" in rule else {}),
                     }
+                    fact_issues = []
+                    for issue in _mission(record)["sourceIssues"]:
+                        target = issue.get("skillFact", {})
+                        if target.get("ruleId") != rule["id"]:
+                            continue
+                        points = issue["armyPoints"]
+                        point = 300 if 300 in points else points[0]
+                        collection = publication["collection"]
+                        fact_issues.append({
+                            "field": target["field"], "index": target["index"],
+                            "id": issue["id"], "status": issue["status"],
+                            "collection": collection, "army_points": points,
+                            "href": (f"/scenarios/{scenario_slug}?collection={collection}"
+                                     f"&army_points={point}#scenario-source-issue-{issue['id']}"),
+                        })
+                    if fact_issues:
+                        skill_rule["fact_source_issues"] = fact_issues
                     items.append({
                         "id": slug,
                         "slug": slug,
@@ -694,7 +724,7 @@ class ScenarioCatalog:
         ]
 
     def get_scenario(
-        self, slug: str, *, army_points: int,
+        self, slug: str, *, army_points: int | None = None,
         collection: str | None = None, revision: str | None = None,
     ) -> dict[str, Any] | None:
         """Return one current scenario projected to one exact supported Army Points value."""
@@ -712,30 +742,36 @@ class ScenarioCatalog:
                 break
         if selected is None:
             return None
-        if type(army_points) is not int or army_points <= 0:
-            raise ValueError("scenario army_points must be a positive integer")
-
         record, publication = selected
+        mission = _mission(record)
+        fixed = "fixedSetup" in mission
         supported = _supported_army_points(record)
-        if army_points not in supported:
+        if fixed and army_points is not None:
+            raise ValueError("Fixed scenario does not accept Army Points")
+        if not fixed and (type(army_points) is not int or army_points <= 0):
+            raise ValueError("scenario army_points must be a positive integer")
+        if not fixed and army_points not in supported:
             raise ValueError(
                 f"Scenario {record['id']!r} does not support {army_points} Army Points; "
                 f"supported values: {supported}"
             )
 
-        mission = _mission(record)
-        game_size_rows = [
-            row
-            for row in mission["gameSizes"]
-            if isinstance(row, dict) and row.get("armyPoints") == army_points
-        ]
-        if len(game_size_rows) != 1:
-            raise ValueError(
-                f"Scenario {record['id']!r} does not have exactly one game-size row for "
-                f"{army_points} Army Points"
-            )
-        game_size = deepcopy(game_size_rows[0])
-        configuration_id = game_size.get("configurationId")
+        game_size = None
+        if fixed:
+            configuration_id = mission["fixedSetup"]["configurationId"]
+        else:
+            game_size_rows = [
+                row
+                for row in mission["gameSizes"]
+                if isinstance(row, dict) and row.get("armyPoints") == army_points
+            ]
+            if len(game_size_rows) != 1:
+                raise ValueError(
+                    f"Scenario {record['id']!r} does not have exactly one game-size row for "
+                    f"{army_points} Army Points"
+                )
+            game_size = deepcopy(game_size_rows[0])
+            configuration_id = game_size.get("configurationId")
 
         configurations = [
             configuration
@@ -748,15 +784,17 @@ class ScenarioCatalog:
                 f"{configuration_id!r}"
             )
         configuration = configurations[0]
-        configuration_points = configuration.get("armyPoints")
-        if not isinstance(configuration_points, list) or army_points not in configuration_points:
+        configuration_points = configuration.get("armyPoints", [])
+        if not fixed and (
+            not isinstance(configuration_points, list) or army_points not in configuration_points
+        ):
             raise ValueError(
                 f"Scenario {record['id']!r} configuration {configuration_id!r} does not cover "
                 f"{army_points} Army Points"
             )
 
         objectives: list[dict[str, Any]] = []
-        for objective in mission["objectives"]:
+        for objective in mission.get("objectives", []):
             item = deepcopy(objective)
             item["awards"] = [
                 deepcopy(award)
@@ -786,6 +824,12 @@ class ScenarioCatalog:
                 if scenario_skill is None:
                     raise ValueError(f"Missing scenario Skill {skill_slug!r}")
                 item["skill"] = deepcopy(scenario_skill["rules"][0])
+                if "fact_source_issues" in item["skill"]:
+                    item["skill"]["fact_source_issues"] = [
+                        {**issue, "href": f"#scenario-source-issue-{issue['id']}"}
+                        for issue in item["skill"]["fact_source_issues"]
+                        if army_points in issue["army_points"]
+                    ]
             definition_id = item.get("definitionId")
             if definition_id is not None:
                 rule = rules_by_id.get(str(definition_id))
@@ -794,6 +838,18 @@ class ScenarioCatalog:
                         f"Scenario {record['id']!r} is missing composed Rule {definition_id!r}"
                     )
                 item["rule"] = deepcopy(rule)
+                facts = item["rule"]["facts"]
+                if "contextRestrictions" in facts:
+                    facts["contextRestrictions"] = [
+                        restriction for restriction in facts["contextRestrictions"]
+                        if publication["collection"] in restriction["collections"]
+                    ]
+                if definition_id == "rule:specialist-troops:standard":
+                    baseline = rules_database.composed_record(definition_id)
+                    item["standard_specialists"] = (
+                        baseline is not None
+                        and rule["facts"]["specialists"] == baseline["facts"]["specialists"]
+                    )
             special_rules.append(item)
 
         tactical_support = None
@@ -820,7 +876,7 @@ class ScenarioCatalog:
         source_issues = [
             deepcopy(issue)
             for issue in mission["sourceIssues"]
-            if army_points in issue["armyPoints"]
+            if fixed or army_points in issue["armyPoints"]
         ]
 
         return {
@@ -833,7 +889,8 @@ class ScenarioCatalog:
             "publication": _publication_model(publication),
             "setup": {
                 "sides": deepcopy(mission["sides"]),
-                "game_size": game_size,
+                **({"fixed_setup": deepcopy(mission["fixedSetup"])} if fixed
+                   else {"game_size": game_size}),
                 **({"play_requirements": deepcopy(record["facts"]["playRequirements"])}
                    if "playRequirements" in record["facts"] else {}),
                 **({"event_context": deepcopy(record["facts"]["eventContext"])}
@@ -852,19 +909,22 @@ class ScenarioCatalog:
                     and element.get("radius") == CIRCULAR_TEMPLATE_RADIUS_INCHES
                     for element in configuration["geometry"]["elements"]
                 ) else {}),
-                "marker_dimensions": _marker_dimensions(
+                "marker_dimensions": [] if fixed else _marker_dimensions(
                     configuration["geometry"],
                     self._marker_size_source(
                         season_id=(publication["collection"]
-                                   if publication["collection"] in {"its-17", "its-18"}
+                                   if publication["collection"] in {"its-16", "its-17", "its-18"}
                                    else "its-18"),
                         revision=(str(publication["revision"])
-                                  if publication["collection"] in {"its-17", "its-18"}
+                                  if publication["collection"] in {"its-16", "its-17", "its-18"}
                                   else None),
                     ),
                 ),
             },
             "objectives": objectives,
+            **({"victory_conditions": deepcopy(mission["victoryConditions"]),
+                "local_profiles": deepcopy(mission.get("localProfiles", []))}
+               if fixed else {}),
             **({"tactical_support": tactical_support} if tactical_support else {}),
             **({"objective_selection": deepcopy(mission["objectiveSelection"])}
                if "objectiveSelection" in mission else {}),

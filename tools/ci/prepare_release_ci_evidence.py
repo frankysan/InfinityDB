@@ -246,7 +246,7 @@ def verify_smoke_job(
 ) -> None:
     """Require actual smoke execution, not a main-push reuse acknowledgment."""
     job_name, step_name = (
-        ("installed-wheel", "Validate installed wheel outside checkout")
+        ("installed-wheel", "Build distributions and validate installed wheel outside checkout")
         if evidence.workflow_file == "installed-wheel.yml"
         else ("deployment-smoke", "Validate image and production startup")
     )

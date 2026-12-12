@@ -3045,7 +3045,7 @@
                     "A Camouflaged Marker may carry the user's [[skill:mimetism]] MOD and has 360-degree Line of Fire."
                 ],
                 "requirements": [
-                    "The game element has the [[skill:camouflage]] Special Skill."
+                    "A game element with the [[skill:camouflage]] Special Skill may deploy in [[state:camouflaged|this State]] during the Deployment Phase."
                 ],
                 "restrictions": [
                     "Enemy Troopers cannot declare Attacks against a Camouflaged Marker unless another rule allows it; the Marker must normally be Discovered first.",
@@ -3055,11 +3055,33 @@
                     "During the Active Turn, a [[skill:camouflage]] user may regain this State only with the required Long Skill while outside the LoF of enemy Models and Markers."
                 ],
                 "clarifications": [
-                    "Cancellation: a Camouflaged Marker is revealed when it declares an Attack, [[skill:look-out|Look Out!]], or another Skill requiring a Roll; declares a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; enters Silhouette contact with an enemy Model; is [[skill:discover|Discovered]]; or must make a Saving Roll.",
+                    "A Camouflaged Marker is revealed when it declares an Attack, [[skill:look-out|Look Out!]], or another Skill requiring a Roll; declares a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; enters Silhouette contact with an enemy Model; is [[skill:discover|Discovered]]; or must make a Saving Roll.",
                     "The condition also ends if the Trooper becomes [[skill:impetuous|Impetuous]] or enters [[state:retreat|Retreat!]]. Reveal the Model and its public information. Cancellation applies to the entire declared Order, even if the revealing Skill is declared second.",
                     "Against an unrevealed Camouflaged Marker, the only permitted AROs are [[skill:discover|Discover]], [[skill:dodge|Dodge]], [[skill:look-out|Look Out!]], and [[skill:reset|Reset]]. A delayed reaction is lost if the Marker does not reveal itself in the second half of its Order.",
                     "A reactive Trooper may delay declaring an [[trait:aro|ARO]] against an activated [[state:camouflaged|Camouflaged Marker]] until the second half of the Order. If the Marker reveals itself then, the Trooper may declare an eligible [[trait:aro|ARO]] against the revealed Model; otherwise the delayed reaction is lost. When revelation cancels the Camouflaged condition, cancellation applies to the entire declared Order, including its first Skill."
-                ]
+                ],
+                "stateSections": {
+                    "activation": [
+                        [
+                            "restrictions",
+                            4
+                        ]
+                    ],
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ]
+                    ]
+                }
             },
             "citations": [
                 {
@@ -3363,6 +3385,7 @@
                     "If the Unit Profile lists [[skill:super-jump|Super-Jump]] (Jet Propulsion), the Trooper may freely change direction and heading in mid-air as many times as desired along the declared [[skill:jump|Jump]] trajectory. This is a named variant, not a general benefit of [[skill:super-jump|Super-Jump]]; it does not add [[skill:jump|Jump]] distance or remove the once-per-Order limit.",
                     "Declaring [[skill:jump|Jump]] automatically cancels [[state:prone]], including when its declaration is modified by Super-Jump."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"clarifications","index":1}]}],
                 "sourceNotes": [
                     "English N5.3 p. 113 expressly permits repeated mid-air direction and heading changes for [[skill:super-jump|Super-Jump]] (Jet Propulsion). Spanish N5.3 p. 116 retains less explicit before-landing wording, but its p. 117 trajectory example describes freely varying the path. Both require the complete path to be declared in advance for [[trait:aro|ARO]] purposes; the wording difference does not confer additional movement distance."
                 ]
@@ -11163,6 +11186,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":1}]},{"status":"needs-verification","targets":[{"field":"effects","index":2}]}],
                 "sourceNotes": [
                     "**Target allegiance review (REA-038):** The English N5.3 p. 90 and both captured English/Spanish Wiki Skill requirements omit a general Allied-only gate for direct use. That absence does not itself verify a blanket permission to treat enemy, Neutral, Hostile or scenario targets. Enemy contact normally brings [[state:engaged|Engaged State]] if neither Trooper is Immobilized or Null; contact with a [[state:unconscious|Unconscious]] or Immobilized enemy does not necessarily trigger that condition, but legality of non-Allied treatment still depends on applicable target/scenario rules. No scoped current N5 ruling has established universal eligibility.",
                     "**Unresolved Army reroll notation (SRC-029):** Some imported options list ReRoll -3, while the current N5.3 Skill defines ReRoll WIP=X. The signed -3 does not establish a replacement [[attribute:wip|WIP]] value or the scope of a MOD. This reference retains the literal qualifier without converting it into a fixed WIP, a general WIP MOD or an additional reroll."
@@ -11288,6 +11312,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":1}]},{"status":"needs-verification","targets":[{"field":"effects","index":2}]},{"status":"needs-verification","targets":[{"field":"requirements","index":0}]}],
                 "sourceNotes": [
                     "**Target allegiance review (REA-038):** The English N5.3 p. 91 and both captured English/Spanish Wiki Skill requirements omit a general Allied-only gate for direct use. That absence does not itself verify a blanket permission to treat enemy, Neutral, Hostile or scenario targets. Enemy contact normally brings [[state:engaged|Engaged State]] if neither Trooper is Immobilized or Null; contact with a [[state:unconscious|Unconscious]] or Immobilized enemy does not necessarily trigger that condition, but legality of non-Allied treatment still depends on applicable target/scenario rules. No scoped current N5 ruling has established universal eligibility.",
                     "**Unresolved Army reroll notation (SRC-029):** Some imported profiles list ReRoll -3, while the current N5.3 Skill defines ReRoll WIP=X. The signed -3 does not establish a replacement [[attribute:wip|WIP]] value or the scope of a MOD. This reference retains the literal qualifier without converting it into a fixed WIP, a general WIP MOD or an additional reroll.",
@@ -12700,6 +12725,7 @@
                     "**Several Troopers, Reactive Turn:** select only one Trooper or [[term:peripheral|Peripheral]] in Silhouette contact with the target to make the [[skill:cc-attack|CC Attack]] [[trait:aro|ARO]]. It gains +1 Burst for each ally or [[term:peripheral|Peripheral]] in contact with that target who is neither in [[term:null-state|a Null State]] nor Immobilized and has not declared [[skill:dodge|Dodge]], [[skill:idle|Idle]], or [[skill:reset|Reset]]. These situational bonuses do not change the weapon's stored profile.",
                     "**Contact with an ally in close combat:** a Trooper touching an allied Model in [[state:engaged|Engaged State]] may declare only [[skill:cc-attack|CC Attack]], [[skill:dodge|Dodge]], or another Skill permitted in close combat. This contact does not permit [[skill:doctor|Doctor]] or [[skill:engineer|Engineer]] on that ally while this condition applies."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"effects","index":0}]}],
                 "sourceNotes": [
                     "**Unresolved Army Damage notation (SRC-032):** The Reinforcement profiles for Shona Carano and Chaksa Auxiliars retain [[skill:cc-attack|CC Attack]] (+1 Dam). The current N5.3 sources do not establish how that legacy qualifier maps to Possibility of Survival (PS) or Wounds. No increase or decrease to PS, extra Wound or global attack modifier is inferred."
                 ]
@@ -13790,6 +13816,7 @@
                     "**Mixed-activation example:** A [[skill:peripheral|Peripheral]] and its Controller activate in one Order. The Controller uses [[skill:stealth|Stealth]] while declaring [[skill:move|Move]] outside enemy LoF; the other activated Trooper independently generates a [[trait:aro|ARO]]. The enemy may choose the Stealth user as its target, but that reaction becomes [[skill:idle|Idle]] if the Stealth user only declares Skills that do not grant it a reaction. If the Stealth user declares another Skill that does grant a [[trait:aro|ARO]], the enemy may react normally. A [[trait:aro|ARO]] generated by a different active Trooper is not by itself an exception to Stealth.",
                     "**Stealth in Marker form:** A Trooper using [[skill:stealth|Stealth]] while represented by a Marker must announce that it is using the optional Automatic Skill. Such effects that alter Trooper activation or restrict reactions are declared when used in Marker form; the Marker does not silently gain an unannounced Stealth benefit."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":3}]}],
                 "sourceNotes": [
                     "**FAQ question scope (SRC-025):** The selected English FAQ v0.1 p. 2 asks about multiple activations generally; Spanish v0.1 p. 2 specifies a user outside the reactive Trooper's [[trait:zone-of-control-zc|Zone of Control]] or Hacking Area. Both answers make the [[trait:aro|ARO]] [[skill:idle|Idle]] if the user declares no ARO-enabling Skill. The different question contexts do not establish a contradictory answer or new permission inside those areas."
                 ]
@@ -13960,7 +13987,27 @@
                     "The hidden Trooper is revealed when the Trooper declares an Order or ARO, is found by a rule that explicitly reveals a hidden Trooper (such as [[skill:sensor|Sensor]]), becomes [[skill:impetuous|Impetuous]], or enters [[state:retreat|Retreat!]]. The recorded Model or Marker is placed on the table and its Open Information disclosed.",
                     "If the Trooper also has another Marker status, that condition can survive revealing the hidden Trooper when declaring [[skill:cautious-movement|Cautious Movement]], an eligible Basic Short Skill not requiring a Roll (except [[skill:look-out|Look Out!]]), delaying an ARO against a Marker, or preventing an enemy from regaining another Marker status. Other declarations reveal the Model as well.",
                     "If another Model or Marker occupies the recorded position when the hidden Trooper declares an Order or ARO, place the revealed Trooper as close as possible without Silhouette contact."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            2
+                        ]
+                    ]
+                }
             },
             "citations": [
                 {
@@ -14671,6 +14718,7 @@
                 ]
             },
             "facts": {
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":3}]},{"status":"needs-verification","targets":[{"field":"effects","index":3}]}],
                 "sourceNotes": [
                     "**Official N5.3 PDF reading:** English p. 75 explicitly says that Dodge (ARM+3) *always* adds +3 ARM to Saving Rolls when Dodge is declared; Spanish p. 75 likewise uses *siempre* for Esquivar (BLI+3). This changes only the listed Trooper's ARM, not the Dodge PH Roll.",
                     "**Unresolved bilingual Wiki discrepancy:** The archived English Wiki (2026-09-26) and Spanish Wiki (2026-10-09; Modificadores revision 4012, dated 2026-09-08) instead limit +3 ARM/BLI to a failed Dodge PH Roll in their May 2026 Mazebreaker update notes. Both official N5.3 PDFs agree against that condition. InfinityDB adopts the PDF-based wording pending official clarification; the Wiki evidence remains visible."
@@ -15913,7 +15961,15 @@
                     "Removing a Wound so the Trooper has fewer Wounds than its VITA or STR value cancels the state."
                 ],
                 "requirements": [],
-                "restrictions": []
+                "restrictions": [],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "null"
@@ -15970,7 +16026,27 @@
                     "If the cause was a failed Coherency Check, passing a Coherency Check at the end of an Order or ARO automatically cancels Disconnected. If the cause was an Attack, scenery or scenario rule applied to the [[skill:peripheral|Peripheral]], [[skill:engineer|Engineer]] (or an equivalent Skill) can cancel it with the required contact and successful Roll. These are separate recovery routes.",
                     "[[rule:peripheral-type:synchronized|Synchronized]] and [[rule:peripheral-type:control|Control]] [[skill:peripheral|Peripherals]] can reconnect after their subtype's Coherency Check. A [[rule:peripheral-type:cyberplug|Cyberplug]] whose Controller enters [[state:isolated|Isolated]] or a Null condition changes to Autonomous instead of becoming [[state:disconnected|Disconnected]].",
                     "[[rule:fireteam-general|Fireteam General Rules]] allow an [[rule:peripheral-type:ancillary|Ancillary]] Controller to retain Fireteam membership while its Ancillary is undeployed, [[state:disconnected|Disconnected]], or Null. This exception ends when the Ancillary deploys or that Disconnected/Null condition is canceled; the Controller then leaves, and a departing Team Leader cancels the Fireteam. Other [[skill:peripheral|Peripheral]] Controllers do not gain this exception."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "null"
@@ -16045,7 +16121,15 @@
                 "restrictions": [],
                 "clarifications": [
                     "**Recovery and re-infliction in one Order:** A successful [[skill:engineer|Engineer]] WIP Roll can remove this condition before a simultaneous [[ammunition:para|PARA Ammunition]] Saving Roll. If that PH-6 Saving Roll fails, the Trooper enters [[state:immobilized-a|IMM-A]] again; if it succeeds, the original cancellation remains effective. This is the positive-before-negative sequence in the [[rule:order-expenditure-sequence|Order Expenditure Sequence]], not protection granted by recovery (N5.3 p. 15)."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -16105,7 +16189,15 @@
                     "A successful qualifying [[skill:reset]] or an [[skill:engineer]] WIP Roll can cancel the state."
                 ],
                 "requirements": [],
-                "restrictions": []
+                "restrictions": [],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -16157,7 +16249,15 @@
                 "requirements": [],
                 "restrictions": [
                     "An Isolated Trooper cannot belong to a [[rule:fireteam-general|Fireteam]] or participate in a [[rule:coordinated-orders|Coordinated Order]]. For Fireteams, the Leader entering Isolated cancels the whole team; an ordinary member entering Isolated leaves without necessarily canceling the team."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -16226,7 +16326,19 @@
                     "The state also cancels automatically at the start of the States Phase of the Player Turn in which it was caused."
                 ],
                 "requirements": [],
-                "restrictions": []
+                "restrictions": [],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ],
+                        [
+                            "effects",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -16270,7 +16382,15 @@
                 "requirements": [],
                 "restrictions": [
                     "The Trooper cannot declare [[skill:cautious-movement]] or use the [[skill:stealth]] Special Skill."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -16340,7 +16460,15 @@
                     "Reloading cancels the state and restores the item's uses unless a rule such as [[trait:non-reloadable|Non-Reloadable]] says otherwise."
                 ],
                 "requirements": [],
-                "restrictions": []
+                "restrictions": [],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -18970,6 +19098,7 @@
                     "Infiltration cannot be used to deploy inside the enemy Deployment Zone.",
                     "After a failed Infiltration Roll, the attempted deployment cannot remain in Marker or [[state:hidden-deployment]]."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"effects","index":1}]}],
                 "sourceNotes": [
                     "**Unresolved bare Army reroll (SRC-033):** Some Bandit and Dasyus profiles list ReRoll without the PH=X parameter of the N5.3 [[skill:infiltration|Infiltration]] reroll. The generic reroll wording does not establish which interpretation governs these occurrences. No replacement [[attribute:ph|PH]] value or precedence is inferred; the separately reviewed fixed-PH variants retain their stated values."
                 ]
@@ -19377,7 +19506,19 @@
                 "restrictions": [
                     "A Trooper using [[skill:decoy]] cannot remain part of a Fireteam or participate in a Coordinated Order.",
                     "The real user is revealed by the State's listed revealing declarations, failed deployment Rolls, enemy Silhouette contact, or forced Saving Rolls."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ],
+                        [
+                            "restrictions",
+                            1
+                        ]
+                    ]
+                }
             },
             "citations": [
                 {
@@ -19436,7 +19577,19 @@
                     "A successful [[skill:discover|Discover]] against [[state:impersonation-1|IMP-1]] applies a -3 WIP MOD and reduces it to [[state:impersonation-2|IMP-2]]; it does not directly expose the Model. Multiple successful [[skill:discover|Discover]] Rolls in the same Order still reduce [[state:impersonation-1|IMP-1]] only to [[state:impersonation-2|IMP-2]].",
                     "This disguise ends when the Marker declares an Attack or another Skill requiring a Roll; declares a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; enters enemy Silhouette contact; becomes [[skill:impetuous|Impetuous]]; or enters [[state:retreat|Retreat!]]. Its cancellation applies to the entire declared Order.",
                     "Only [[skill:discover|Discover]], [[skill:dodge|Dodge]], [[skill:look-out|Look Out!]], or [[skill:reset|Reset]] can be declared as AROs against a disguised Marker. A reaction delayed against it is lost unless it reveals itself with the second half of the Order."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ]
+                    ]
+                }
             },
             "citations": [
                 {
@@ -19518,7 +19671,19 @@
                     "Unlike [[state:impersonation-1|IMP-1]], a successful [[skill:discover|Discover]] against IMP-2 reveals the actual Model without the [[state:impersonation-1|IMP-1]] -3 WIP penalty. Apply ordinary Range, Cover, [[skill:mimetism|Mimetism]], and other applicable MODs to that Roll. An ordinary successful [[skill:discover|Discover]] against [[state:impersonation-1|IMP-1]] only changes it to IMP-2, even if several such Rolls succeed in the same Order; [[equipment:biometric-visor|Biometric Visor]] has an explicit exception.",
                     "The Marker is also removed when it declares an Attack or another Skill requiring a Roll; declares a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; enters enemy Silhouette contact; becomes [[skill:impetuous|Impetuous]]; or enters [[state:retreat|Retreat!]]. Cancellation applies to the entire Order.",
                     "Disguised Markers count as Allied to enemies, so ordinary Attacks and [[skill:intuitive-attack|Intuitive Attacks]] are prohibited until revelation. Permitted and delayed AROs follow the same restrictions as [[state:impersonation-1|IMP-1]]."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ]
+                    ]
+                }
             },
             "citations": [
                 {
@@ -19591,7 +19756,19 @@
                 "restrictions": [
                     "Entering [[state:prone]] cancels Foxhole State.",
                     "In the Active Turn, declaring a Movement-labelled Skill or beginning a [[skill:dodge]] move can cancel Foxhole State before that movement."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ],
+                        [
+                            "restrictions",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -20647,6 +20824,7 @@
                 "clarifications": [
                     "For the shared [[rule:guts-roll|Guts Roll]], this Skill's automatic pass is obligatory; the optional [[attribute:wip|WIP]] Roll allows applying the failed-Guts movement on success."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[]}],
                 "sourceNotes": [
                     "**Unresolved Army qualifier (SRC-028):** The Confessor Heavy Spec-Ops profile lists [[skill:religious-troop|Religious Troop]] (Total) beside unqualified [[skill:terrain|Terrain]]. Other source profiles suggest that Total may have been attached to the wrong entry, but no official correction is established. The literal assignments are retained without granting an additional effect or transferring the qualifier to [[skill:terrain|Terrain]]."
                 ]
@@ -20702,7 +20880,15 @@
                 ],
                 "restrictions": [
                     "Dead State is irreversible unless a mission or scenario rule explicitly provides a cancellation procedure."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "null"
@@ -20754,7 +20940,15 @@
                 "restrictions": [],
                 "clarifications": [
                     "Passing [[skill:dodge|Dodge]] alone does not cancel Engaged. During the Effects step, the Trooper must reach a valid position outside Silhouette contact with every enemy; without such a position, it stays Engaged and does not relocate."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "clarifications",
+                            0
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "relations": [
@@ -20818,7 +21012,27 @@
                     "The real bearer loses this Marker condition when declaring an Attack, [[skill:look-out|Look Out!]], or another Skill requiring a Roll; declaring a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; entering enemy Silhouette contact; making a forced Saving Roll; being [[skill:discover|Discovered]]; becoming [[skill:impetuous|Impetuous]]; entering [[state:retreat|Retreat!]]; losing Coherency with the other holographic duplicates; or having all holographic duplicates Discovered.",
                     "A holographic duplicate disappears separately when Discovered, entering enemy Silhouette contact, being hit by a successful Attack (no Saving Roll), or breaking Coherency. If the real bearer loses Holoecho, all remaining holographic duplicates are removed.",
                     "Cancellation of the real bearer normally takes effect over the entire Order, with Models replaced at the end. Exception: failing Coherency at the start of an Order removes all holographic duplicates immediately, before measuring movement."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "marker",
@@ -20890,7 +21104,27 @@
                 "clarifications": [
                     "The disguise ends when the disguised Trooper declares an Attack, [[skill:look-out|Look Out!]], or another Skill requiring a Roll; declares a Long Skill other than [[skill:cautious-movement|Cautious Movement]]; enters enemy Silhouette contact; is forced to make a Saving Roll; or is [[skill:discover|Discovered]]. Becoming [[skill:impetuous|Impetuous]] or entering [[state:retreat|Retreat!]] also cancels it.",
                     "Once canceled, replace the imitated Model with the real Model at the end of that Order, keeping its facing and revealing its complete Public Information. This does not grant the same timing or exceptions as [[state:holoecho|Holoecho]] or [[skill:camouflage|Camouflage]]."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "effects",
+                            2
+                        ],
+                        [
+                            "restrictions",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "private-information"
@@ -20944,7 +21178,15 @@
                 ],
                 "restrictions": [
                     "Normal State is canceled when the Trooper enters a Null State or another rule explicitly says so."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -20992,7 +21234,15 @@
                     "Entering [[state:unconscious|Unconscious]] normally also causes Prone, except for Troopers unable to enter it. When [[state:unconscious|Unconscious]] is canceled, that Trooper’s Prone condition is automatically canceled as well.",
                     "During the [[skill:impetuous|Impetuous]] Phase, a Trooper declaring [[skill:move|Move]], [[skill:jump|Jump]], or [[skill:climb|Climb]] must leave Prone, use its full applicable MOV value, and cannot return to Prone at the end of that movement. [[skill:impetuous|Impetuous]] Troopers also cannot end the Order Prone.",
                     "A failed [[rule:guts-roll|Guts Roll]] may require the Trooper to enter Prone; moving while Prone halves the movement distance."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "clarifications",
+                            1
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "relations": [
@@ -21071,7 +21321,15 @@
                 ],
                 "restrictions": [
                     "The owning player may cancel Possessed State with a Command Token in the specified Tactical Phase step, and [[hacking-program:total-control]] can also cancel it."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ]
+                    ]
+                }
             },
             "labelIds": [
                 "null"
@@ -21131,7 +21389,15 @@
                     "[[state:retreat|Retreat! State]] ends when the army leaves the [[rule:army-retreat|Retreat!]] situation at the beginning of its Player Turn. Alternatively, spending a Command Token cancels Retreat! for one Trooper; that Trooper ignores the condition for the rest of the game.",
                     "Entering Retreat! removes Marker conditions, [[state:holoecho|Holoecho]], and [[state:holomask|HoloMask]]; this is not the same as permitting one Trooper to ignore Retreat! by spending a Command Token.",
                     "Under [[rule:fireteam-general|Fireteam General Rules]], Retreat! also cancels a Fireteam. This is a team-level consequence, distinct from a Command Token exception that cancels [[state:retreat|Retreat! State]] for one Trooper."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "clarifications",
+                            0
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "relations": [
@@ -21272,7 +21538,27 @@
                     "This condition ends when the Trooper declares an Order; declares an ARO other than [[skill:bs-attack|BS Attack]] with its SF Mode weapon; uses a weapon without the [[trait:suppressive-fire|Suppressive Fire]] Trait; or fails a Guts Roll.",
                     "It also ends if the Trooper enters [[state:engaged|Engaged]], [[state:isolated|Isolated]], [[state:retreat|Retreat!]], a Null or Immobilized condition, or another condition that cancels this condition; if its army enters Loss of [[skill:lieutenant|Lieutenant]]; or if the Trooper joins a [[rule:fireteam-general|Fireteam]].",
                     "Failing a [[rule:guts-roll|Guts Roll]] cancels this condition."
-                ]
+                ],
+                "stateSections": {
+                    "cancellation": [
+                        [
+                            "restrictions",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            0
+                        ],
+                        [
+                            "clarifications",
+                            1
+                        ],
+                        [
+                            "clarifications",
+                            2
+                        ]
+                    ]
+                }
             },
             "labelIds": [],
             "citations": [
@@ -23322,6 +23608,7 @@
                 "clarifications": [
                     "These MODs apply to the shared [[rule:guts-roll|Guts Roll]]; modifiers from multiple Journalists are not cumulative."
                 ],
+                "sourceNoteAnnotations": [{"status":"needs-verification","targets":[]}],
                 "sourceNotes": [
                     "**Unresolved Army qualifier (SRC-027):** One Tohaa Diplomatic Delegate option lists [[skill:journalist|Journalist]] (+3). The current N5.3 definition does not establish an additional profile-specific effect for that qualifier. The ordinary Guts and campaign bonuses remain those stated above; the extra does not establish another bonus or an objective-roll modifier."
                 ]
@@ -24716,6 +25003,7 @@
                 "clarifications": [
                     "This is a single SpecBall drop for the Spec-Ops profile change, not [[skill:request-speedball|Request Speedball]], which calls two different Tokens under its own conditions."
                 ],
+                "sourceNoteAnnotations": [{"status":"reviewed-resolution","targets":[{"field":"effects","index":0}]}],
                 "sourceNotes": [
                     "**English printing discrepancy:** The English N5.3 p. 98 says 'Requesting a Speedball' in the SpecBall Effects introduction. Spanish N5.3 p. 98 instead says 'Solicitar un SpecBall.' The procedure that follows concerns one SpecBall, so the two separate Skill procedures must not be conflated."
                 ]
@@ -28127,6 +28415,21 @@
                     "[[skill:doctor:plural]] and [[skill:engineer:plural]] cannot use [[skill:peripheral:plural]] for tasks reserved for Specialist Troops.",
                     "The Non Specialist variant of [[skill:chain-of-command]] does not grant Specialist status through that Skill. Other qualifying Skills still apply."
                 ],
+                "contextRestrictions": [
+                    {
+                        "collections": ["its-16", "its-17", "its-18"],
+                        "label": "ITS restriction",
+                        "text": "Specialist tasks cannot be performed through [[equipment:repeater:plural]].",
+                        "citations": [
+                            {"collection": "its-16", "revision": "0.2", "sourceId": "its-season-16-v0.2-en-pdf", "page": 54},
+                            {"collection": "its-17", "revision": "0.2", "sourceId": "its-season-17-v0.2-en-pdf", "page": 57},
+                            {"collection": "its-18", "revision": "2026.09.11", "sourceId": "its-season-18-en-pdf", "page": 90}
+                        ]
+                    }
+                ],
+                "clarifications": [
+                    "The Core Rules refer to [[skill:peripheral:plural]] generally; ITS Seasons 16–18 explicitly name [[equipment:repeater:plural]] and [[rule:peripheral-type:servant|Servants]] in the restriction for [[skill:hacker:plural]], [[skill:doctor:plural]] and [[skill:engineer:plural]]. [[rule:peripheral-type:cyberplug|Cyberplugs]] inherit the scenario restrictions of Servants (N5.3 p. 107)."
+                ],
                 "definesSkills": [],
                 "specialists": {
                     "anyOfSkills": [
@@ -28156,6 +28459,11 @@
                     "sourceId": "n5-core-v5.3-pdf",
                     "page": 155,
                     "section": "Firefight — Specialist Troops"
+                },
+                {
+                    "sourceId": "n5-core-v5.3-pdf",
+                    "page": 107,
+                    "section": "Peripheral (Cyberplug)"
                 }
             ],
             "review": {

@@ -422,6 +422,9 @@ def test_registered_its_matches_current_reviewed_json_and_svg_bytes(
         assert status == 200
         detail = json.loads(body)
         season_rules = detail.pop("season_rules")
+        # This registry has no complete-set comparison publication. Keep the
+        # reviewed pre-comparison JSON/SVG digest exact.
+        assert detail.pop("comparisons") == []
         assert {rule["id"] for rule in season_rules} >= {
             "rule:civilians", "rule:classified-objectives", "rule:high-value-target",
         }

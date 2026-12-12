@@ -231,19 +231,19 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
 
     rendered: list[str] = []
     for release in releases:
-        classes = "surface changes-release"
+        classes = "surface surface--clipped changes-release"
         heading = "Unreleased" if release.version is None else f"Version {release.version}"
         if release.released_on is None:
-            classes += " changes-release--unreleased"
+            classes += " surface--highlighted changes-release--unreleased"
             status = "Next release" if release.version is None else "Unreleased"
-            date_markup = f'<span class="changes-release-date">{status}</span>'
+            date_markup = f'<span class="detail-source changes-release-date">{status}</span>'
         else:
             date_text = (
                 f"{release.released_on:%B} {release.released_on.day}, "
                 f"{release.released_on.year}"
             )
             date_markup = (
-                f'<time class="changes-release-date" '
+                f'<time class="detail-source changes-release-date" '
                 f'datetime="{release.released_on.isoformat()}">{escape(date_text)}</time>'
             )
 
@@ -252,9 +252,10 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
         for section in release.detail_sections:
             items = _render_section_items(section)
             detail_sections.append(
-                '<section class="changes-category">'
-                f"<h3>{escape(section.heading)}</h3>"
-                f"<ul>{items}</ul>"
+                '<section class="surface-body surface-body--ruled '
+                'surface-body--flow changes-category">'
+                f'<h3 class="detail-fact-heading">{escape(section.heading)}</h3>'
+                f'<ul class="detail-list">{items}</ul>'
                 "</section>"
             )
 
@@ -262,8 +263,10 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
         if detail_sections:
             details_markup = (
                 '<details class="changes-details">'
-                '<summary><span class="changes-details-title">Detailed changes</span>'
-                '<span class="changes-details-hint">Full release notes</span>'
+                '<summary class="disclosure-toggle disclosure-toggle--panel '
+                'disclosure-toggle--ruled">'
+                '<span class="disclosure-title changes-details-title">Detailed changes</span>'
+                '<span class="disclosure-hint changes-details-hint">Full release notes</span>'
                 "</summary>"
                 f'<div class="changes-details-body">{"".join(detail_sections)}</div>'
                 "</details>"
@@ -273,11 +276,12 @@ def render_release_notes_html(releases: tuple[ReleaseNote, ...]) -> str:
             f'<article class="{classes}" id="{_release_anchor(release)}">'
             '<header class="surface-titlebar surface-titlebar--subtle '
             'surface-titlebar--ruled changes-release-header">'
-            f"<h2>{escape(heading)}</h2>{date_markup}"
+            f'<h2 class="detail-heading">{escape(heading)}</h2>{date_markup}'
             "</header>"
             '<div class="changes-release-body">'
-            '<section class="changes-player-summary">'
-            f"<ul>{summary_items}</ul>"
+            '<section class="surface-body surface-body--inset '
+            'surface-body--flow changes-player-summary">'
+            f'<ul class="detail-list">{summary_items}</ul>'
             "</section>"
             f"{details_markup}"
             "</div>"

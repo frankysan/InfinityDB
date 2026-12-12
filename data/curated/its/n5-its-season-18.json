@@ -2019,10 +2019,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, Troopers with Chain of Command, and Specialist Operatives qualify as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "no-hvt-classified",
@@ -3064,10 +3062,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, Troopers with Chain of Command, and Specialist Operatives qualify as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "killing",
@@ -3814,10 +3810,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, Troopers with Chain of Command, and Specialist Operatives qualify as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "operational-learning",
@@ -6760,10 +6754,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved to Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "operational-learning",
@@ -7847,10 +7839,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "operational-learning",
@@ -8645,9 +8635,7 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
-                "sourceNotes": [
-                  "The Spanish source calls the prerequisite a Connected Console rather than an Activated Console; it is unclear whether a different condition is intended."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 50},
@@ -8702,10 +8690,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops in Hardlock.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "classified-objective",
@@ -8746,7 +8732,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-enemy-beacon",
+              "skillFact": {"ruleId": "pick-up-beacon", "field": "requirements", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 50 requires an Activated Console to Pick Up Beacon. ES p. 128 says 'Consola Conectada', while its activation procedure on p. 129 calls the condition both Conectada and Activada. Treat Connected/Activated as a terminology discrepancy rather than inventing an additional Console state."
             },
@@ -8760,7 +8746,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-enemy-beacon",
+              "skillFact": {"ruleId": "pick-up-beacon", "field": "requirements", "index": 1},
               "status": "needs-verification",
               "description": "EN p. 50 requires the friendly Trooper carrying the Enemy Beacon to be in a Normal State for transfer by Pick Up Beacon; ES p. 128 omits this Normal State qualification. The transfer requirement differs between the two versions."
             }
@@ -9522,9 +9508,7 @@
                 "restrictions": [
                   "A Specialist Troop may declare this Skill only once per Game Round."
                 ],
-                "clarifications": [
-                  "The Spanish source instead measures [[distance:10:cm]] from the declaring Trooper rather than the Beacon's previous position."
-                ],
+                "clarifications": [],
                 "sourceNotes": []
               },
               "skillCitations": [
@@ -9560,9 +9544,7 @@
                 "restrictions": [
                   "The English source requires the Tracking Beacon not to be in Silhouette contact with a Trooper and limits each Specialist Troop to one successful Activation per Game Round."
                 ],
-                "clarifications": [
-                  "The Spanish Activation entry omits those qualifiers and describes the centerward movement as [[distance:15:cm]] toward the center, rather than up to that distance."
-                ],
+                "clarifications": [],
                 "sourceNotes": []
               },
               "skillCitations": [
@@ -9586,10 +9568,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics, or Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "no-quarter",
@@ -9642,7 +9622,7 @@
                 350,
                 400
               ],
-              "objectiveId": "beacon-in-enemy-half",
+              "skillFact": {"ruleId": "relocate-tracking-beacon", "field": "effects", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 60 permits placing the Beacon within [[distance:4:inch]] of its previous position; ES p. 59 measures [[distance:10:cm]] from the Specialist Trooper declaring the Order. The relocation measurement origin differs."
             },
@@ -9670,7 +9650,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-any-console",
+              "skillFact": {"ruleId": "activate-console", "field": "restrictions", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 61 requires that the Tracking Beacon not touch a Trooper and limits each Specialist Troop to one successful Console activation per round; ES p. 61 omits both restrictions."
             },
@@ -9684,7 +9664,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-any-console",
+              "skillFact": {"ruleId": "activate-console", "field": "effects", "index": 1},
               "status": "needs-verification",
               "description": "EN p. 61 allows placing the Beacon within [[distance:6:inch]] of its present position toward the center, without crossing the center; ES p. 61 says to move it [[distance:15:cm]] toward the center. The source wording differs on whether the move is a maximum or fixed distance."
             }
@@ -10481,11 +10461,10 @@
                   "On success, cancel an opponent's accomplished Common Classified Objective sharing a symbol with one previously accomplished by the player. The opponent no longer counts that completion. If neither player has accomplished the chosen card, discard it."
                 ],
                 "restrictions": [
-                  "Each qualifying completed Common card may be selected only once. Private Classified Objectives are excluded."
+                  "Each qualifying completed Common card may be selected only once. Private Classified Objectives are excluded.",
+                  "Each Specialist Troop may Emit Akial Interference only once per Game Round."
                 ],
-                "clarifications": [
-                  "The source also limits each Specialist Troop to one Emission per Game Round; it is unclear whether that limit counts attempts or successful uses."
-                ],
+                "clarifications": [],
                 "sourceNotes": []
               },
               "skillCitations": [
@@ -10528,10 +10507,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for mission tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             }
           ],
           "endConditions": [
@@ -10565,7 +10542,7 @@
                 350,
                 400
               ],
-              "objectiveId": "common-classified",
+              "skillFact": {"ruleId": "emit-akial-interference", "field": "restrictions", "index": 1},
               "status": "needs-verification",
               "description": "EN/ES p. 95 both limit each Specialist Troop to Emit Akial Interference once per Game Round while allowing repeated failed WIP attempts. The text does not explicitly establish whether the once-per-round restriction counts attempts or successful emissions."
             }
@@ -11213,10 +11190,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] qualify as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform mission tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "operational-learning",
@@ -12124,9 +12099,9 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
+                "sourceNoteAnnotations": [{"status": "needs-verification", "targets": [{"field": "requirements", "index": 0}]}],
                 "sourceNotes": [
-                  "English p. 106 requires base contact; Spanish p. 107 requires Silhouette contact.",
-                  "Neither source specifies a per-Box extraction limit or depletion procedure."
+                  "English p. 106 requires base contact; Spanish p. 107 requires Silhouette contact."
                 ]
               },
               "skillCitations": [
@@ -12194,10 +12169,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] qualify as Specialist Troops for this mission.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform mission tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             }
           ],
           "endConditions": [
@@ -12231,7 +12204,7 @@
                 350,
                 400
               ],
-              "objectiveId": "neutralize-hyperthermal-techs",
+              "skillFact": {"ruleId": "extract-hyperthermal-tech", "field": "effects", "index": 0},
               "status": "needs-verification",
               "description": "EN pp. 105–106 / ES pp. 105–107 specify two Hyperthermal Tech Boxes and an objective cap of four Neutralized Techs, but do not define the number of Techs a Box can yield or a depletion/removal rule. The number of Techs available from each Box is unspecified."
             },
@@ -13215,9 +13188,7 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
-                "sourceNotes": [
-                  "English removes an emptied Tech-Coffin Token or marks retained scenery with a Player Token; Spanish instructs placing a Player Token on the emptied Tech-Coffin."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 112},
@@ -13246,9 +13217,7 @@
                   "Follow the Common Supply Box Rules."
                 ],
                 "clarifications": [],
-                "sourceNotes": [
-                  "English p. 112 applies the Specialist and WIP-3 requirements to any Safe Area; Spanish p. 112 names the opponent's Safe Area."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 112},
@@ -13287,10 +13256,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] qualify as Specialist Troops.",
-                "Hackers, Doctors and Engineers may not use Repeaters or Peripheral (Servant) Models for tasks reserved for Specialist Troops."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "operational-learning",
@@ -13332,7 +13299,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-supply-boxes",
+              "skillFact": {"ruleId": "extract-supply-boxes", "field": "effects", "index": 1},
               "status": "needs-verification",
               "description": "EN p. 112 removes an emptied Tech-Coffin Token (or marks a retained scenery piece with a Player Token); ES p. 112 instructs placing a Player Token beside the Tech-Coffin after all Supplies are extracted. The treatment of an empty Tech-Coffin differs between the two versions."
             },
@@ -13346,7 +13313,7 @@
                 350,
                 400
               ],
-              "objectiveId": "control-supply-boxes",
+              "skillFact": {"ruleId": "pickup-supply-boxes", "field": "requirements", "index": 1},
               "status": "needs-verification",
               "description": "EN p. 112 says a Box in a Safe Area requires a Specialist and Normal WIP-3 Roll; ES p. 112 specifically requires WIP-3 in the opponent's Safe Area. EN p. 113 and ES pp. 113–114 agree enemy Safe Area recovery is Specialist-only. Other-area pickup wording remains unresolved."
             },
@@ -13374,7 +13341,7 @@
             {
               "id": "extract-contact-bilingual",
               "armyPoints": [150, 200, 250, 300, 350, 400],
-              "objectiveId": "control-supply-boxes",
+              "skillFact": {"ruleId": "extract-supply-boxes", "field": "requirements", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 112 requires base contact with a Tech-Coffin to Extract; ES p. 112 uses Silhouette contact (contacto de Silueta). The required type of contact differs between the two versions."
             }
@@ -14049,9 +14016,7 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
-                "sourceNotes": [
-                  "The Spanish text requires choosing one enemy Hacker, whereas English says that one can declare the ARO."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 122},
@@ -14085,10 +14050,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics, and Troops with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops.",
-                "Hackers, Doctors, and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform Specialist-only tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "intelcom",
@@ -14131,7 +14094,7 @@
                 350,
                 400
               ],
-              "objectiveId": "activate-antenna",
+              "skillFact": {"ruleId": "activate-communication-antenna", "field": "effects", "index": 0},
               "status": "needs-verification",
               "description": "EN p. 122 says an enemy Hacker in any Area of Interest can declare an opposing ARO; ES p. 123 says the enemy must choose one Hacker for the ARO. Whether this is optional or mandatory differs between the languages."
             },
@@ -14768,9 +14731,7 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
-                "sourceNotes": [
-                  "English p. 68 requires base contact; Spanish p. 68 specifies Silhouette contact."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 68},
@@ -14828,9 +14789,7 @@
                 ],
                 "restrictions": [],
                 "clarifications": [],
-                "sourceNotes": [
-                  "English p. 70 requires base contact, while Spanish p. 70 requires Silhouette contact."
-                ]
+                "sourceNotes": []
               },
               "skillCitations": [
                 {"sourceId": "its-season-18-en-pdf", "page": 70},
@@ -14852,10 +14811,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform Specialist-only tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             }
           ],
           "endConditions": [
@@ -14889,7 +14846,7 @@
                 350,
                 400
               ],
-              "objectiveId": "active-inside-enemy-deployment",
+              "skillFact": {"ruleId": "extract-data-harvester", "field": "requirements", "index": 0},
               "status": "needs-verification",
               "description": "English p. 68 requires base contact to Extract an Inactive Data-Harvester from a Tech-Coffin; Spanish p. 68 says Silhouette contact. Both retain the Specialist-only WIP Roll."
             },
@@ -14903,7 +14860,7 @@
                 350,
                 400
               ],
-              "objectiveId": "prevent-enemy-active",
+              "skillFact": {"ruleId": "neutralize-data-harvester", "field": "requirements", "index": 0},
               "status": "needs-verification",
               "description": "English p. 70 requires base contact to Neutralize an Active Data-Harvester; Spanish p. 70 says Silhouette contact. Both allow Engineer, Hacker or Deactivator and require a WIP Roll."
             }
@@ -15729,10 +15686,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models to perform Specialist-only tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "baggage-extracted",
@@ -16707,10 +16662,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Only Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troops with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] are Specialist Troops.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist-only tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             }
           ],
           "endConditions": [
@@ -18682,10 +18635,8 @@
             {
               "id": "specialist-troops",
               "name": "Specialist Troops",
-              "paragraphs": [
-                "Hackers, Doctors, Engineers, Forward Observers, Paramedics and Troopers with [[skill:chain-of-command|Chain of Command]] or [[skill:specialist-operative|Specialist Operative]] count as Specialist Troops.",
-                "Hackers, Doctors and Engineers cannot use Repeaters or Peripheral (Servant) Models for Specialist-only tasks."
-              ]
+              "paragraphs": [],
+              "definitionId": "rule:specialist-troops:standard"
             },
             {
               "id": "killing",
@@ -20837,6 +20788,26 @@
         "restrictions": [
           "Unless a Scenario Special Rule says otherwise, a carrier cannot carry more than one Immobilized, Stunned or Unconscious Trooper at a time."
         ],
+        "stateSections": {
+          "cancellation": [
+            [
+              "effects",
+              5
+            ],
+            [
+              "effects",
+              6
+            ],
+            [
+              "effects",
+              7
+            ],
+            [
+              "effects",
+              8
+            ]
+          ]
+        },
         "applicability": {
           "context": "season",
           "revision": "2026.09.11"

@@ -189,6 +189,51 @@ function distanceNode(token) {
   return node;
 }
 
+// Share the maintained-reference popover lifecycle with semantic badges.
+export function tagPreview(badge, type, tokens, fallback) {
+  const wrapper = document.createElement("span");
+  wrapper.className = "maintained-reference-wrap rule-tag-wrap";
+  if (!badge.href) badge.tabIndex = 0;
+  const tooltip = document.createElement("span");
+  tooltip.id = `maintained-reference-tooltip-${++tooltipSequence}`;
+  tooltip.className = "surface surface--raised maintained-reference-tooltip";
+  tooltip.role = "tooltip";
+  tooltip.setAttribute("popover", "manual");
+  const prefix = document.createElement("strong");
+  prefix.textContent = `${type}:`;
+  tooltip.append(prefix, " ", maintainedTextFragment(
+    tokens?.length ? tokens : null, fallback, { interactive: false },
+  ));
+  wrapper.append(badge, tooltip);
+  attachReferencePreview(badge, tooltip);
+  return wrapper;
+}
+
+export function ruleTag(label, kind, {
+  href = null, tokens = null, description = "", variant = null,
+} = {}) {
+  const types = {
+    label: "Label",
+    trait: "Trait",
+    "weapon-property": "Weapon Property",
+    availability: "Availability",
+    division: "Division",
+    provenance: "Source status",
+    "objective-points": "Objective Points",
+    "objective-timing": "Scoring timing",
+  };
+  const badge = document.createElement(href ? "a" : "span");
+  badge.className = `rule-tag rule-tag--${kind}`;
+  if (variant) badge.classList.add(`rule-tag--${kind}-${variant}`);
+  badge.textContent = label;
+  if (href) {
+    badge.href = href;
+    badge.classList.add("maintained-reference");
+  }
+  return tagPreview(badge, types[kind], tokens, description ||
+    `${label} is listed in the source; no separate definition is available.`);
+}
+
 function referenceNode(token, { interactive = true } = {}) {
   const href = referenceHref(token);
   if (!interactive || !href || !token.label) {
@@ -207,7 +252,7 @@ function referenceNode(token, { interactive = true } = {}) {
     const tooltip = document.createElement("span");
     tooltipSequence += 1;
     tooltip.id = `maintained-reference-tooltip-${tooltipSequence}`;
-    tooltip.className = "maintained-reference-tooltip";
+    tooltip.className = "surface surface--raised maintained-reference-tooltip";
     tooltip.role = "tooltip";
     tooltip.setAttribute("popover", "manual");
     tooltip.append(maintainedTextFragment(token.preview_tokens, "", { interactive: false }));
@@ -250,7 +295,7 @@ function reviewNeededNode(token, { interactive = true } = {}) {
   const tooltip = document.createElement("span");
   tooltipSequence += 1;
   tooltip.id = `maintained-reference-tooltip-${tooltipSequence}`;
-  tooltip.className = "maintained-reference-tooltip";
+  tooltip.className = "surface surface--raised maintained-reference-tooltip";
   tooltip.role = "tooltip";
   tooltip.setAttribute("popover", "manual");
   tooltip.textContent = `Needs verification: ${reviewNeededReason(token.reason)}.`;

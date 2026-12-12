@@ -8,7 +8,6 @@
   --color-surface-highlight: var(--color-surface-accent);
   --color-surface-data-header: #1a241f;
   --color-surface-interactive-hover: #202d26;
-  --color-surface-toolbar: #19241e;
   --color-surface-control-hover: #233229;
   --color-surface-inverse: #0b1411;
   --color-text-primary: #dce6df;
@@ -46,7 +45,8 @@
   --color-range-selection-muted: #4b5a51;
   --color-focus-ring: #79c49e;
   --filter-monochrome-artwork: invert(1);
-  --shadow-card: 0 3px 12px rgb(0 0 0 / 22%);
+  --shadow-card: 0 4px 12px rgb(0 0 0 / 30%);
+  --shadow-reference-card: 0 2px 4px rgb(0 0 0 / 40%), 0 7px 16px rgb(0 0 0 / 50%);
   --shadow-surface: 0 3px 8px rgb(0 0 0 / 18%);
   --shadow-logo-hero: 0 14px 22px rgb(0 0 0 / 35%);
   --shadow-logo-about: 0 12px 18px rgb(0 0 0 / 30%);
@@ -113,8 +113,6 @@
   --color-border-profile-divider: #2e3b34;
   --color-text-on-caution: #17221f;
   --color-text-index: #9eada3;
-  --color-text-sort-label: #a2b0a7;
-  --color-text-sort-direction: #b0c09f;
   --color-text-footer: #95a49a;
   --color-text-footer-strong: #adbbb1;
   --color-state-symbol-surface: #243229;
@@ -210,6 +208,19 @@
   --color-faction-o-12-secondary: #4a446f;
   --color-faction-jsa-primary: #dff1ef;
   --color-faction-jsa-secondary: #68bdb7;
+  --color-tag-label: #69bce2;
+  --color-tag-trait: #79c995;
+  --color-tag-weapon-property: #cf98e0;
+  --color-tag-skill-type: #f0c780;
+  --color-tag-fireteam: #ef9c80;
+  --color-tag-provenance: #aeb9d0;
+  --color-objective-immediate-surface: #1c402c;
+  --color-objective-immediate-text: #a7e2b9;
+  --color-objective-round-surface: #49351c;
+  --color-objective-round-text: #f5d18a;
+  --color-objective-game-surface: #243c5c;
+  --color-objective-game-text: #b6d6ff;
+  --color-tag-division: #7bd4d0;
   --color-skill-category-automatic: #252a28;
   --color-skill-category-deployment: #6d2ba0;
   --color-skill-category-basic-short: #2f6da8;

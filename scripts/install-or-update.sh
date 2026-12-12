@@ -117,6 +117,8 @@ prepare_tracked_release_file data/generated/army.db
 prepare_tracked_release_file data/generated/rules_n5.db
 prepare_tracked_release_file data/generated/its_18.db
 prepare_tracked_release_file data/generated/its_17.db
+prepare_tracked_release_file data/generated/its_16.db
+prepare_tracked_release_file data/generated/casual_scenarios.db
 
 echo "Checking out $release_tag..."
 git checkout --detach "$release_tag"
@@ -137,6 +139,10 @@ echo "Installing application dependencies..."
   "release $release_tag does not contain tracked data/generated/its_18.db."
 [ -f data/generated/its_17.db ] || fail \
   "release $release_tag does not contain tracked data/generated/its_17.db."
+[ -f data/generated/its_16.db ] || fail \
+  "release $release_tag does not contain tracked data/generated/its_16.db."
+[ -f data/generated/casual_scenarios.db ] || fail \
+  "release $release_tag does not contain tracked data/generated/casual_scenarios.db."
 
 echo "Deploying tracked release artifacts as image app-$release_tag..."
 DOMAIN="$domain" IMAGE_TAG="app-$release_tag" RETAIN_APP_IMAGES="$retain" \

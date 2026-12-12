@@ -2,6 +2,7 @@ import { distanceUnit } from "./preferences.js";
 import { shareStateHref } from "./share-state.js";
 import { staticSymbolPath, unitSymbol } from "./unit-symbols.js";
 import { formatMovement, formatProfileItem } from "./unit-presentation.js";
+import { tableViewport } from "./view-components.js";
 
 function displayArmies(armies) {
   return [...armies].sort((left, right) => left.id - right.id);
@@ -36,10 +37,11 @@ function statline(profile) {
     ["S", text(attributes.silhouette)],
   ];
   const list = document.createElement("dl");
-  list.className = "unit-extended-statline";
+  list.className = "fact-list unit-extended-statline";
   for (const [label, value] of stats) {
     const item = document.createElement("div");
     const term = document.createElement("dt");
+    term.className = "data-label";
     term.textContent = label;
     const description = document.createElement("dd");
     const varies = differences.has(label === "STR" ? "VITA" : label);
@@ -85,7 +87,7 @@ function profileAvailability(profile, armiesById) {
 
 function capabilityLines(context) {
   const lines = document.createElement("div");
-  lines.className = "unit-extended-capabilities";
+  lines.className = "section-stack unit-extended-capabilities";
   for (const [key, label, fallback] of [
     ["skills", "Skills", "Skill"],
     ["equipment", "Equipment", "Equipment"],
@@ -104,7 +106,7 @@ function capabilityLines(context) {
 
 function profileCapabilities(profile) {
   const section = document.createElement("div");
-  section.className = "unit-extended-capability-section";
+  section.className = "section-stack unit-extended-capability-section";
   const heading = document.createElement("strong");
   heading.textContent = "Shared by all variants of this profile";
   section.append(heading);
@@ -120,19 +122,19 @@ function extendedProfilesRow(unit, columnCount) {
   const cell = document.createElement("td");
   cell.colSpan = columnCount;
   const surface = document.createElement("div");
-  surface.className = "unit-extended-profiles";
+  surface.className = "section-stack unit-extended-profiles";
   const armiesById = new Map((unit.armies || []).map((army) => [army.id, army]));
 
   for (const profile of unit.general_profiles || []) {
     const profileRow = document.createElement("section");
-    profileRow.className = "unit-extended-profile";
+    profileRow.className = "surface surface--subtle surface-body surface-body--flow unit-extended-profile";
 
     const heading = document.createElement("div");
-    heading.className = "unit-extended-profile-heading";
+    heading.className = "surface-titlebar surface-titlebar--baseline unit-extended-profile-heading";
     const title = document.createElement("strong");
     title.textContent = `General profile — ${profile.display_name || unit.name}`;
     const meta = document.createElement("span");
-    meta.className = "unit-extended-profile-meta";
+    meta.className = "detail-source unit-extended-profile-meta";
     if (profile.type) {
       const troopType = document.createElement("span");
       troopType.className = "unit-profile-troop-type";
@@ -151,7 +153,7 @@ function extendedProfilesRow(unit, columnCount) {
     heading.append(title, meta);
 
     const body = document.createElement("div");
-    body.className = "unit-extended-profile-body";
+    body.className = "section-stack unit-extended-profile-body";
     body.append(statline(profile));
 
     const characteristics = document.createElement("div");
@@ -171,7 +173,7 @@ function extendedProfilesRow(unit, columnCount) {
     profileRow.append(heading, body);
     if (profile.different_stat_labels?.length) {
       const note = document.createElement("div");
-      note.className = "unit-extended-profile-meta";
+      note.className = "detail-source unit-extended-profile-meta";
       note.textContent = "* Attribute varies between profile variants";
       profileRow.append(note);
     }
@@ -244,6 +246,67 @@ function matchingContexts(unit) {
   }
   details.append(list);
   return details;
+}
+
+function sourceVariantLabel(variant) {
+  const semantics = variant.source_variant;
+  if (!semantics) return null;
+  if (semantics.kind === "level") return `Level ${semantics.value}`;
+  if (semantics.kind === "named") return semantics.label;
+  if (semantics.kind === "attribute-replacement") {
+    return `${semantics.attribute} = ${semantics.value}`;
+  }
+  return null;
+}
+
+/** Render a lazy catalog usage disclosure with a consistent heading and count. */
+export function unitUsageDisclosure(variant, titleText, captionText, headingTag = "h3") {
+  const section = document.createElement("details");
+  section.className = "surface surface--clipped content-frame army-profile";
+  const summary = document.createElement("summary");
+  summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title disclosure-toggle usage-disclosure-title";
+  const title = document.createElement(headingTag);
+  title.textContent = titleText;
+  const count = document.createElement("span");
+  count.className = "section-index";
+  const semanticLabel = sourceVariantLabel(variant);
+  const unitCount = `${variant.units.length} ${variant.units.length === 1 ? "unit" : "units"}`;
+  const summaryParts = [semanticLabel, unitCount].filter(Boolean);
+  count.textContent = summaryParts.join(" · ");
+  summary.append(title, count);
+  section.append(summary);
+  section.addEventListener("toggle", () => {
+    if (!section.open || section.dataset.loaded) return;
+    section.append(unitUsageTable(variant.units, captionText));
+    section.dataset.loaded = "true";
+  });
+  return section;
+}
+
+/** Render the shared, compact Unit usage table for reference pages. */
+export function unitUsageTable(units, captionText) {
+  const table = document.createElement("table");
+  table.className = "data-table--compact data-table--listing data-table--unit-list data-table--top-aligned data-table--interactive";
+  const caption = document.createElement("caption");
+  caption.className = "sr-only";
+  caption.textContent = captionText;
+  const head = document.createElement("thead");
+  const header = document.createElement("tr");
+  for (const [label, role, extra] of [
+    ["Unit", "primary", ""], ["Armies", "descriptor", ""], ["ID", "technical", "id-column"],
+  ]) {
+    const cell = document.createElement("th");
+    cell.scope = "col";
+    cell.className = `table-column--${role}`;
+    if (extra) cell.classList.add(extra);
+    cell.textContent = label;
+    header.append(cell);
+  }
+  head.append(header);
+  const body = document.createElement("tbody");
+  renderUnitRows(body, units);
+  table.append(caption, head, body);
+  return tableViewport(table);
 }
 
 /** Render catalog unit records with the shared Unit explorer presentation. */

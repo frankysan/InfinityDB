@@ -8,6 +8,7 @@ class Node {
     this.value = value;
     this.children = [];
     this.className = "";
+    this.dataset = {};
     this.href = "";
   }
   append(...items) {
@@ -23,6 +24,31 @@ class Node {
       : this.children.map((child) => child.textContent).join("");
   }
   setAttribute(name, value) { this[name] = value; }
+  prepend(...items) {
+    this.children.unshift(...items);
+  }
+  get childElementCount() {
+    return this.children.filter((child) => !child.tag.startsWith("#")).length;
+  }
+  get classList() {
+    return {
+      add: (...names) => {
+        this.className = [...new Set([...this.className.split(/\s+/).filter(Boolean), ...names])].join(" ");
+      },
+    };
+  }
+  querySelectorAll(selector) {
+    return selector.split(",").flatMap((branch) => {
+      const [scope, ...classes] = branch.trim().split(/\s*>\s*/);
+      assert.equal(scope, ":scope");
+      return classes.reduce((nodes, name) => {
+        assert.match(name, /^\.[\w-]+$/);
+        return nodes.flatMap((node) => node.children.filter(
+          (child) => child.className.split(/\s+/).includes(name.slice(1))
+        ));
+      }, [this]);
+    });
+  }
   addEventListener() {}
 }
 globalThis.window = {
@@ -47,17 +73,17 @@ function descendants(node, predicate) {
   ]);
 }
 const article = rulesReferenceArticle(immunity);
-const headings = descendants(article, (node) => node.className === "detail-fact-heading")
+const headings = descendants(article, (node) => node.className.split(" ").includes("detail-fact-heading"))
   .map((node) => node.textContent);
 assert.deepEqual(headings.slice(0, 5), [
   "Requirements", "Effects", "Restrictions", "Clarifications and examples", "Reviewed interactions",
 ]);
 const allGroups = descendants(article, (node) => node.className === "detail-fact-group");
-const effects = allGroups.find((node) => descendants(node, (c) => c.className === "detail-fact-heading")
+const effects = allGroups.find((node) => descendants(node, (c) => c.className.split(" ").includes("detail-fact-heading"))
   .some((heading) => heading.textContent === "Effects"));
 assert.ok(effects);
 assert.doesNotMatch(effects.textContent, /Printed Example 2|The printed Flash Pulse example/);
-const clarifications = allGroups.find((node) => descendants(node, (c) => c.className === "detail-fact-heading")
+const clarifications = allGroups.find((node) => descendants(node, (c) => c.className.split(" ").includes("detail-fact-heading"))
   .some((heading) => heading.textContent === "Clarifications and examples"));
 assert.ok(clarifications);
 assert.equal(descendants(clarifications, (node) => node.tag === "li").length, 4);
@@ -233,7 +259,7 @@ assert.equal(descendants(other, (node) => node.className === "detail-fact-group 
 const generic = rulesReferenceArticle({ id: "skill:example", name: "Example",
   facts: { requirements: ["A requirement"], effects: ["An effect"],
     restrictions: ["A restriction"], clarifications: ["An illustrated case"] } });
-assert.deepEqual(descendants(generic, (node) => node.className === "detail-fact-heading")
+assert.deepEqual(descendants(generic, (node) => node.className.split(" ").includes("detail-fact-heading"))
   .map((node) => node.textContent), [
   "Requirements", "Effects", "Restrictions", "Clarifications and examples",
 ]);

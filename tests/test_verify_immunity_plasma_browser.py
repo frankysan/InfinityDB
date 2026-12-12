@@ -58,8 +58,14 @@ def test_silent_immunity_scope_is_visible_without_adopting_a_ruling(
     try:
         response = page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
         assert response.status == 200
-        page.get_by_text("Unresolved timing question:", exact=True).wait_for()
-        group = page.locator(".detail-fact-group").filter(has_text="Unresolved timing question")
+        question = page.get_by_text("Unresolved timing question:", exact=True)
+        question.wait_for()
+        # Weapon profile sections can contain nested fact groups; select the
+        # closest group owning the question, not every ancestor with that text.
+        group = question.locator(
+            "xpath=ancestor::*[contains(concat(' ', normalize-space(@class), ' '), "
+            "' detail-fact-group ')][1]"
+        )
         assert group.count() == 1 and group.is_visible()
         assert group.locator('a[href="/traits/silent-x"]').count() >= 1
         assert "Saving Roll examples" in group.inner_text()

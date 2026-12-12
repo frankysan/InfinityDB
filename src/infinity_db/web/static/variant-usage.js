@@ -143,7 +143,7 @@ export function exactVariantUsageSection(payload, item) {
       .map((unit) => [unit.id, unit]),
   );
   const section = document.createElement("section");
-  section.className = "detail-group usage-section-group exact-variant-usage developer-only";
+  section.className = "detail-group reading-width usage-section-group exact-variant-usage developer-only";
   const heading = document.createElement("h2");
   heading.className = "detail-heading";
   heading.textContent = "Exact reviewed source occurrences";
@@ -156,7 +156,7 @@ export function exactVariantUsageSection(payload, item) {
     const details = document.createElement("details");
     details.className = "surface surface--clipped content-frame army-profile exact-variant-group";
     const summary = document.createElement("summary");
-    summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title";
+    summary.className = "surface-titlebar surface-titlebar--subtle army-profile-title disclosure-toggle usage-disclosure-title";
     const label = document.createElement("strong");
     label.textContent = signatureLabel(group.variant?.effect);
     const count = document.createElement("span");

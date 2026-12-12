@@ -1,9 +1,9 @@
-# ITS Season 17 and 18 SQLite databases
+# ITS Season 16, 17 and 18 SQLite databases
 
 **Project domain:** Data processing
 
-Schema v2 participates in the complete four-file build and serving set:
-Army, Rules, ITS Season 18 and ITS Season 17. This page owns the ITS
+Schema v2 participates in the complete six-file build and serving set:
+Army, Rules, ITS Seasons 16–18 and Casual Scenarios. This page owns the ITS
 database format, selection and build contract; release acceptance belongs in
 [releasing](releasing.md).
 
@@ -13,7 +13,20 @@ artifact created from reviewed curated ITS facts. The implementation lives in
 `src/infinity_db/its_source_family.py`, with the developer entry point in
 `tools/data/build_its_season.py`.
 
+Use `ITS Season <number>: <subtitle>` for player-facing season titles, inserting
+`, Part <Roman numeral>` after the number where applicable. The canonical titles
+are ITS Season 16, Part II: Uncharted Horizons; ITS Season 17: Seekers; and
+ITS Season 18: Overheat. Keep revision labels, stable IDs and original source
+titles separate from the season display title.
+
 ## Current source and scope
+
+The development branch registers three independent ITS publications:
+ITS 16 Part II V0.2 (23 missions), ITS 17 V0.2 (16 missions) and ITS 18
+2026.09.11 (20 missions). ITS 16 is presented with N5.3; historical rules
+compatibility and season-wide scope review remain outstanding. See the
+[ITS 16 integration evidence](#initial-its-16-part-ii-cross-season-comparison).
+The following details describe the existing ITS 17/18 baseline.
 
 - **Input:** `data/curated/its/n5-its-season-18.json`, one maintained
   source-family file with explicit per-fact revision tags and field-level
@@ -31,11 +44,11 @@ artifact created from reviewed curated ITS facts. The implementation lives in
   six Army Points configurations per mission, and three ITS-owned event policies
   for Spec-Ops, TEAM-OPS and optional Reinforcements. These policies are
   **not** new N5 core Rule definitions. There is no ITS-authored FAQ publication.
-- **Public selection:** Choose ITS Season 18 or 17 by season in Scenarios.
-  Their current authored revisions (2026.09.11 and 0.2, respectively) resolve
+- **Public selection:** Choose ITS Season 16, 17 or 18 by season in Scenarios.
+  Their current authored revisions (0.2, 0.2 and 2026.09.11, respectively) resolve
   automatically; explicit older revision links still fail closed without
   silently displaying replacement facts. Historical revision browsing remains deferred.
-- **Event context:** All 36 published missions carry `eventContext` with separate
+- **Event context:** All 36 ITS 17/18 missions carry `eventContext` with separate
   English and Spanish Reinforcements declarations (`suitable`, `not-suitable`,
   or `not-declared`). ITS 17 also records `tacticalSupportOptions` per player
   (including explicit zeroes), distinct from Tactical Objectives. The ITS 17
@@ -118,6 +131,9 @@ catalog and Search, with explicit scenario/season applicability. Reviewed
 contextual overrides and distinct pinned versions may share that identity,
 while legacy season/scenario Skill routes and cards continue to work.
 Conflicting unmodified facts for the same pinned version still fail closed.
+Every new or revised publication must follow the
+[Scenario Skill identity review](data-model-scenarios.md#scenario-skill-identity-review-when-adding-scenarios)
+before catalog acceptance.
 
 **Season-wide ITS Skills (implemented):** ITS 18 2026.09.11 publishes
 CivEvac (Common Basic Short Skill, pp. 22–23), Casevac (Common Short
@@ -152,6 +168,326 @@ facts match. Each season's compiled SQLite still serves independently.
 No published ITS 18 Skill has yet been migrated into a shared library;
 real ITS 17 reuse requires independently reviewed source equivalence.
 
+### Initial ITS 16 Part II cross-season comparison
+
+The 2026-12-04 first-pass comparison uses the locally pinned bilingual
+V0.2 sources in the [data lifecycle](../data/README.md), the reviewed ITS 17
+shared library and ITS 18 curated facts. It is an import-priority and
+component-reuse assessment, not completed bilingual diagram acceptance or
+an authorization to reuse an entire definition. The source index establishes
+23 missions: 18 standard and five Direct Action.
+
+Eight identities already occur in both later seasons. Compare these first:
+
+- **Annihilation** (EN pp. 61–62, ES pp. 60–61): numerical scoring bands,
+  Killing, No Quarter, no HVT/Classified Deck, six setup rows and three-round
+  ending are strong reuse candidates. Both ITS 16 languages give 1/3/4 OP
+  for surviving VP, unlike the ITS 17 bilingual award discrepancy. Both
+  preserve the 350-point 275-value gap for killed and surviving points.
+  The mission header does not declare Reinforcements suitability.
+- **Battleground** (EN pp. 63–64, ES pp. 62–63): reuse candidates are
+  the ITS 17 sector model, 1/3/4 OP sector awards and exclusive 2/1 OP
+  Kill/Threaten Key Ops objective. ITS 18 instead uses 2/3/5 OP sectors
+  without that objective. ITS 16 EN specifies Shasvastii-Embryo or non-Null,
+  not the later English Unconscious wording; preserve language differences.
+- **Cutthroat** (EN pp. 65–66, ES pp. 64–65): ITS 17 provides the closest
+  scoring and Reinforced Tactical Link baseline. ITS 16 Key Ops kill credit
+  and Lieutenant history are distinct from ITS 18 Lieutenant-led kills.
+  The ITS 16 Spanish Key Ops restriction includes both REM and VH, unlike
+  the later ITS 17 Spanish omission. Do not copy its later source notes.
+- **Superiority** (EN pp. 67–68, ES pp. 66–67): ITS 17's quadrant scoring,
+  Console cap of 3 OP and Dominant Key Ops award are the closest baseline.
+  ITS 18 instead permits 4 Console OP and has no Key Ops objective.
+  ITS 16 Hacker Bonus is a fixed +3 WIP and two-roll rule, not Operational
+  Learning. Both EN p. 68 and ES p. 67 retain the Retreat ending.
+- **Uplink Center** (EN pp. 69–70, ES pp. 68–69): the four objective
+  categories and awards match both later seasons. ITS 16 specifies the
+  150-point Antenna offset as 4 inches/10 cm, unlike the existing later
+  curated 6-inch position. Review both diagrams before accepting geometry.
+  Engineer/Hacker bonus replaces later Operational Learning; the ITS 16
+  header does not declare Reinforcements suitability.
+- **B-Pong** (EN pp. 20–21, ES pp. 22–23): scoring, tracking beacon and
+  console mechanics are promising. ITS 16 measures relocation from the
+  declaring Trooper in both languages; the ITS 18 English rule measures
+  from the previous Beacon position. EN setup depths are 12/16/16 inches
+  across the three size groups, ES prints 20/30/30 cm. Review both maps
+  and retain the discrepancy rather than copying the later geometry.
+- **Evacuation** (EN pp. 30–31, ES pp. 40–41): reuse candidates are
+  the civilian/extraction layout, two HVTs per player and the extraction
+  action. ITS 16 scores 2 OP per extracted enemy HVT and 1 per Classified
+  Objective, unlike the later 1 and 2 respectively. Forward Observer
+  Bonus replaces Operational Learning.
+- **Last Launch** (EN pp. 41–43, ES pp. 57–59): scoring and the ID
+  download/swap/extraction sequence are strong reuse candidates. EN
+  deployment depths are 8/12/12 inches, ES prints 30/40/40 cm. The later
+  curated layouts follow the former depths; do not assume the ITS 16 maps
+  resolve this discrepancy without reviewing them.
+
+The remaining 15 missions have no matching ITS 17/18 identity. The initial
+English source screen suggests the following narrower comparisons (not
+approved equivalent definitions):
+
+- Acquisition (p. 18): Uplink Center, common Antenna/Tech-Coffin geometry,
+  activation, control and bonus; additional QAZ Creatures and Classified
+  Objective distinguish the mission.
+- Biotechvore (p. 22): Annihilation survival bands and Kill/compare scoring;
+  the hazardous zone is a separate mechanic.
+- Capture and Protect (p. 24): Hardlock Beacon pickup/control, plus
+  Corporate Appropriation capture and return-to-deployment objectives.
+- Countermeasures (p. 26) and Highly Classified (p. 39): Akial Interference
+  shared Classified Objective procedures, with distinct replacement,
+  award and selection rules.
+- Decapitation (p. 28): Cutthroat Lieutenant and Army Points scoring;
+  preserve distinct Lieutenant kill timing and hostile Designated Targets.
+- Firefight (p. 32): Core Firefight, Cutthroat killing and Corporate
+  Appropriation Panoply mechanics.
+- Frostbyte (p. 34): Crossing Lines Dead Zone/exclusion geometry and
+  domination vocabulary; Heating Units and Hazmat Ops remain local.
+- Frontline (p. 37): Battleground sector geometry/domination; 1/2/3 OP
+  and four Classified Objectives instead of Direct Action awards.
+- Mindwipe (p. 44): Double Bind destruction/activation and Critical
+  Intervention server-related objects; secret Rogue AI and server
+  destruction remain independently authored.
+- Panic Room (p. 47): Last Launch central room/gates and domination,
+  with Essential Personnel and distinct scoring.
+- Supplies (p. 50): Provisioning and Core Supplies extraction, pickup,
+  possession and Baggage exceptions; retain ITS 16 scoring and setup.
+- Supremacy (p. 53): Superiority quadrant/Console mechanics; distinct tie
+  awards and Classified Objective instead of Dominant Key Ops.
+- The Armory (p. 55): central room domination and Corporate Appropriation
+  Panoply mechanics; gate-opening and timing require separate review.
+- Unmasking (p. 58): console activation and hostile HVT concepts, but
+  hidden target designation and revelation require their own definitions.
+
+Prioritize shared components with stable meanings: six-size deployment
+layouts, Killing, No Quarter, round limits, no HVT/Classified Deck,
+domination eligibility, scenario actions and recurring marker geometry.
+Keep exact source citations and scenario memberships independent.
+CivEvac on ITS 16 EN/ES p. 11 is a Basic Short Skill, matching the ITS 18
+type rather than ITS 17's normalized Short Skill with Movement Label;
+its requirements and
+cancellation clauses still require version-specific comparison. Do not
+copy later state eligibility or season-level Tactical Support by name.
+Use the existing pinned shared-library composer where it can express the
+reviewed reuse, and add narrowly typed component versions only for real
+differences. Complete bilingual text/diagram and marker-size review before
+promoting any geometry or marker candidate to an accepted shared definition.
+
+**Annihilation pilot:** the unregistered `n5-its-season-16.json` source
+binds three objective payloads and the three-round ending to
+`shared/its-cross-season-components-v1.json`. Their ITS 17 origin and
+version remain pinned; the pilot owns the V0.2 EN/ES citations and review.
+A standalone component binding is limited to objective/end-condition
+references with exact version, scenario applicability and local citations;
+it does not import an entire later-season scenario. Existing ITS 17/18
+authoring inputs remain unchanged until migration is justified by further
+reuse. The pilot uses 5.1 as the isolated historical core revision target
+(April 2025 update), not the active 5.3 core publication. Geometry is
+provisional pending visual comparison of the source diagrams; the two
+language tables agree on all six setup rows.
+
+**Sector missions pilot:** Battleground and Frontline now reuse the
+three-round ending and both 1 OP nearest-sector objectives. Battleground
+also pins the central/far-sector and Kill-or-Threaten Key Ops awards
+from ITS 17. Frontline retains its own 2/3 OP central/far awards,
+four Classified Objectives, one HVT per player, INTELCOM Support and
+Control, and player-placed QAZ rules. Both missions preserve the
+EN/ES Shasvastii eligibility difference. Frontline's QAZ rule records
+the Spanish crossing wording explicitly; it is not an objective source
+issue. Their provisional map positions follow the bilingual dimensions,
+with distinct OP labels and no fabricated fixed QAZ positions.
+
+**Quadrant missions pilot:** Superiority and Supremacy share the
+three-point Console cap, three-round ending and Retreat ending.
+Superiority retains the 2 OP per round majority award and Dominant Key
+Ops objective. Supremacy allows 1 OP for a nonzero tie instead of the
+majority award; it has one Classified Objective and the capped INTELCOM
+Provisions bonus. QAZ Creatures are placed by players rather than fixed
+on the map. Both retain the fixed Hacker Bonus instead of Operational
+Learning. Supremacy records the conflicting Spanish Move-only sentence
+and the additional Spanish QAZ ARO wording. Both source charts on p. 9
+confirm 40 mm Console Tokens; the API cites ITS 16 rather than ITS 18.
+Quadrant geometry follows the later central-area layout provisionally
+pending comparison with the actual ITS 16 diagrams.
+
+**Antenna missions pilot:** Acquisition and Uplink Center share the
+4/2/3 OP Antenna activation, Antenna control and Tech-Coffin awards.
+Both languages specify 4/8/12-inch Antenna offsets by size group;
+the 150-point map uses 4 inches rather than the later 6 inches.
+Both preserve the fixed Engineer and Hacker Bonus and Retreat ending.
+Acquisition adds one Classified Objective, one HVT per player,
+one Tactical Support option and QAZ Creatures placed at least 4 inches
+outside the enemy Deployment Zone; Uplink Center instead awards 1 OP
+for an Active Lieutenant. The ITS 16 Tactical Support rule records all
+twelve options from EN/ES pp. 16–17, including the differing enemy
+support cancellation timing and Specialist reroll scope. Validation
+admits ITS 16 and ITS 17 season-local Tactical Support records only,
+with existing revision, scope and review requirements unchanged.
+Map diagram comparison remains outstanding.
+
+**Lieutenant missions pilot:** Cutthroat pins all five ITS 17 objective
+payloads with ITS 16 citations, and retains the three-round ending.
+Both ITS 16 languages exclude REM and VH Key Ops and count former
+Lieutenants under the Killing rule. The Spanish explicit minimum of
+one Lieutenant for the majority award is implied by a greater count.
+Decapitation shares the Army Points comparison but retains local
+Lieutenant awards because the Reinforced Tactical Link timing is
+ambiguous in both languages. It adds two hostile Designated Targets per
+player, their bilingual profile, QAZ and Hazmat Ops. The English ending
+omits the round count; the local three-round ending follows the explicit
+Spanish p. 37 wording, with a source note. Both missions retain No
+Quarter and Reinforcements suitability. Diagram comparison is pending.
+
+**Beacon and extraction missions pilot:** B-Pong pins all four ITS 17
+objective payloads and the three-round ending. ITS 16 measures
+Relocate from the declaring Trooper, with differing EN/ES path wording.
+The English deployment depths are provisional because Spanish lists
+smaller depths and omits the 350-point row. Preserve the declaration
+limit versus retry wording, activation ownership restriction, and
+Magnetize distance discrepancy. Evacuation shares the Civilian award
+and B-Pong's two one-point Classified awards, retaining its own
+two-point enemy HVT award. Both languages prohibit extraction in the
+first Game Round. The Forward Observer Bonus and ITS 16 Basic Short
+Skill CivEvac wording are retained. The civilian placement descriptions
+are equivalent when measured from the respective table edges or
+centerline. Both missions require two Tactical Support options and
+retain Reinforcements suitability. Diagram comparison remains pending.
+
+**Central-room missions pilot:** Last Launch pins all five ITS 17
+objective payloads and the three-round ending. ITS 16 retains the
+ID Scanner, ID transfer, extraction and Baggage mechanics. Its English
+deployment depths are provisional because the Spanish table specifies
+larger depths. The Spanish Wide Gate access clause and the bilingual
+Peripheral points ambiguity remain documented. Panic Room uses its
+own round-based domination and Essential Personnel awards, surviving
+Victory Points comparison and single Classified Objective. Its
+shallower deployment zones, central room and four protective Antennas
+are represented in geometry, including the four open Wide Gates and
+three progressive plague bands from all four table edges. EN/ES p. 49
+confirm 2/4/6 inches at 150 points and 4/8/12 inches at larger sizes.
+Confused Deployment, EVO Hacker Bonus, Joint Command, and bilingual
+Shasvastii wording are retained. The Last Launch diagrams still require
+visual verification. All eight direct ITS 17/18 mission counterparts are now
+represented in the ITS 16 pilot.
+
+**Environmental missions pilot:** Biotechvore (EN pp. 22–23, ES
+pp. 24–25) uses fixed Plague Areas, rather than Panic Room's progressive
+hazard and protective Antennas. Its surviving Victory Points bands award
+1/2/3 OP, preserving the shared bilingual 275-VP gap at 350 Army Points.
+It also awards 2 OP each for more kills and more Classified Objectives.
+Frostbyte (EN pp. 34–36, ES pp. 31–33) retains its exclusion and dead
+zones, four Heating Units, three Consoles, Connect Console Skill, ADS,
+Killer Cold and Hazmat Ops. The 250-point English deployment width
+conflicts with the Spanish table; the preview follows the table width.
+EN p. 36 and ES p. 33 confirm centrally aligned Heating Units on all
+three table sizes, including the narrower 200–250-point board; the
+conflicting written offsets remain recorded. Heating Units use yellow
+40 mm Objective Tokens with red outlines. The Shasvastii wording differs, and Spanish explicitly limits
+the Hazmat Order to its bearer outside the Order Pool. Both missions pin
+the shared three-round ending; Frostbyte also pins the two Classified
+Objective awards. Biotechvore's original diagrams still require a
+complete visual review.
+
+**Panoply missions pilot:** Firefight (EN pp. 32–33, ES pp. 55–56)
+and The Armory (EN pp. 55–57, ES pp. 42–44) retain identical
+Use Panoply Skill facts and reward charts, with independent action citations.
+Unlike ITS 17 Corporate Appropriation, neither adds a direct D-Charges
+acquisition option. Firefight pins the three Classified Objective awards
+and three-round ending, while retaining elimination comparisons, No
+Quarter, Designated Landing Area and QAZ. Its 150-point English
+deployment width is inconsistent with the table; the preview uses the
+Spanish width. The Armory awards two OP per dominated round and one OP
+at game end, with a separate Retreat! ending. Closed Narrow Gates and
+the Spanish S 2 access restriction are documented. EN p. 57 confirms
+four closed Narrow Gates and Panoplies in opposite interior corners;
+their exact inset remains schematic. EN p. 33 confirms Firefight's
+edge-touching 150-point Panoplies. Preserve bilingual
+Shasvastii wording and INTELCOM timing/metric differences. No new
+shared library definitions are required for these two missions.
+
+**Recoverable-objective missions pilot:** Supplies (EN/ES pp. 50–52)
+uses three single-box Tech-Coffins on the centreline, without the later
+Provisioning Safe Areas. Its extraction and pickup Skills retain the
+Doctor/Paramedic bonus, Baggage carrying limit, QAZ Creatures and
+Counterespionage. The bilingual emptied-coffin Token wording and QAZ
+Creature reaction timing differ. Capture and Protect (EN pp. 24–25,
+ES pp. 29–30) scores exclusive eligible contact with the enemy Beacon,
+not merely carrying it. It retains Baggage, Hazmat Ops without the
+Frostbyte special Order, QAZ, no HVT and INTELCOM Provisions capped at
+10 OP. EN requires the allied Beacon carrier to be in Normal State;
+ES omits that condition. Both missions pin the existing three-round
+and Retreat! endings; Supplies also pins the two Classified awards.
+The extracted text omits the printed INTELCOM symbols; their identities
+and original battlefield diagrams still require visual verification.
+
+**Classified missions pilot:** Highly Classified (EN pp. 39–40,
+ES pp. 20–21) uses four distinct shared Main Classified Objectives and
+one private Secondary Classified Objective per player. Secure HVT can
+replace only the secondary; High Difficulty Mode removes the choice
+between two cards. Retain Hazmat Ops and Joint Command.
+Countermeasures (EN pp. 26–27, ES pp. 34–35) uses a single shared
+deck with a replenished pool of three Current Mission Objectives,
+eight-point completion cap, nonzero comparison awards, three HVTs
+per player removed after use, no Secure HVT, QAZ Creatures and EVO
+Hacker Bonus. The bilingual QAZ reaction and tie wording remain
+documented. Both missions pin the shared three-round and Retreat!
+endings. Setup metadata distinguishes fixed shared objectives
+(`sharedClassifiedObjectives`) from a replenished pool
+(`sharedClassifiedObjectivesPool`); neither is a per-round allowance.
+Existing per-round setup metadata remains unchanged.
+
+**Target-identification missions pilot:** Mindwipe (EN pp. 44–46,
+ES pp. 26–28) uses six Servers and two exclusive Consoles. Preserve
+the Rogue AI D20 selection, round-one and pre-activation attack
+restrictions, Server profile, transferable Data Pack, exclusive
+Überhacker Order, Data Erasure and Hacker Bonus. EN p. 46 and ES p. 28
+confirm Server labels C–B–A in Deployment Zone A and A–B–C in
+Deployment Zone B. The sources do not explicitly resolve
+the own Rogue AI protection award if no Console was activated by the
+opponent. Unmasking (EN pp. 58–60, ES pp. 38–39) uses three Consoles
+with transferable ownership, three HVTs per player with privately
+recorded target identity, and delayed hostile profile activation at the
+end of the revealing Order. Preserve the Designated Target profile
+(EN/ES p. 12), distinct decoy scoring and no Classified Deck.
+Both missions pin the shared three-round and Retreat! endings.
+This completes the 18 standard missions and five Direct Action
+missions of the Part II V0.2 inventory. All 23 missions are registered
+in the integrated development build. Remaining diagram and source acceptance,
+historical rules compatibility, season-wide rules and event scope are tracked
+in the [backlog](TODO.md#its-scenarios-and-game-tools).
+
+The scenario overview groups the five Direct Action missions separately,
+using the existing ITS 17/18 presentation. All three battlefield sizes
+of the nine refined missions have curated placement rulers. Exclusion
+Zone depth rulers measure from the centreline; Firefight's 150-point
+outer Panoply uses a zero edge-to-edge measurement rather than an
+invented centre offset. Gate widths are schematic, not rules-defined
+measurements. The progressive plague bands are static round boundaries,
+not a dynamic game-round selector.
+
+For historical research only, build the N5.1 pilot outside the serving set:
+
+```powershell
+python -m tools.data.build_its_season --source data/curated/its/n5-its-season-16.json --shared-library data/curated/its/shared/its-cross-season-components-v1.json --output local/work/its/its_16_pilot.db --core-revision 5.1
+```
+
+For routine local testing, the standard integrated build registers
+`data/generated/its_16.db` against the current N5.3 core alongside the
+other collections. This is a presentation pairing, not a claim of
+historical N5.1 rules equivalence. Separate databases remain useful only
+for explicit historical research and isolated tests.
+
+```powershell
+infinity-db build --compact
+infinity-db serve
+```
+
+Open <http://127.0.0.1:8000/scenarios?collection=its-16>. The focused
+Chromium regression checks overview navigation, all six Army Points
+selections, rendered map dimensions and the 350-point source issues.
+Historical compatibility and season-wide scope review remain release
+considerations.
+
 **Initial ITS 17/18 source comparison (2026-11-18; not an ITS 17 import):**
 The official [ITS 17 English PDF v1.0.2](https://downloads.corvusbelli.com/infinity/organized-play/its-rules-season-17-en-v1.0.2.pdf)
 (labels itself V0.2 and includes Outbreak in its changelog) calls CivEvac
@@ -160,10 +496,12 @@ The pinned ITS 18 2026.09.11 English PDF calls CivEvac a **Basic Short
 Skill** (p. 23) and Casevac a **Short Skill** (p. 25). Matching
 Requirements/Effects prose is therefore insufficient for one shared
 Skill definition/version; the declared type is part of its semantics.
-The ITS season Skill validator and catalog now support the historical
-`short-movement-skill` designation, displaying "Short Movement Skill"
-without adding it to the current N5 core declaration matrix. Synthetic
-cross-season tests verify its independent API presentation. When one
+The reviewed ITS 17 presentation normalizes both Skills to `short-skill`
+with the canonical Movement Label. The English wording and conflicting
+Spanish Basic Short Skill classification remain explicit in each Skill's
+clarification; this is a maintainer-approved interpretation, not publisher
+errata. Legacy declaration support remains for compatible historical data.
+When one
 canonical Skill has distinct, explicitly pinned definition versions from
 the same reviewed library origin, the unqualified `/skills/<slug>` route
 presents the common mechanics and contextual definitions. Season-qualified
@@ -551,10 +889,10 @@ adds `skill:civevac`, `skill:casevac` and `state:casevac` to the
 historical season's own `records`, without modifying the 16-member
 scenario library or registering ITS 17 for serving. Both English
 Skills are declared **Short Movement Skills**; both Spanish Skills
-are **Habilidades Cortas Básicas**. The original English classification
-is retained in the historical typed facts, with the different Spanish
-classification recorded rather than silently treated as equivalent
-to ITS 18's distinct Basic Short / Short Skill types. EN p. 20 permits
+are **Habilidades Cortas Básicas**. The current reviewed presentation
+uses Short Skill with Movement Label for both ITS 17 Skills, while their
+clarifications preserve both original classifications. ITS 18 remains
+independent. EN p. 20 permits
 Casevac State to continue for the specified Cautious Movement, Climb,
 Dodge, Jump, Reset or **Short Movement Skill** declarations; ES p. 22
 instead uses **Habilidad Corta Básica** for its general permitted class.
@@ -869,9 +1207,10 @@ serves independently without an on-disk authoring library. New libraries must
 retain byte-stable LF source text across systems, matching the repository
 `.gitattributes` policy and exact library SHA-256 pins.
 
-**Current registration:** ITS 18 remains source-local, while ITS 17 is
-registered with its pinned `its17-scenarios-v1.json` shared authoring library.
-Both compile to separate tracked SQLite files in the four-file runtime bundle;
+**Current registration:** ITS 18 remains source-local. ITS 17 uses its pinned
+`its17-scenarios-v1.json` authoring library; ITS 16 uses the pinned
+`its-cross-season-components-v1.json` library. Each compiles to a separate
+SQLite file in the six-file runtime bundle;
 source and library hashes, exact season/revision membership and independent
 citations are checked during build, application startup and deployment validation.
 
@@ -1394,8 +1733,8 @@ From the repository root, with the project virtual environment:
 The standalone developer tool still defaults to the ignored
 `local/work/its/its_18.db` and cannot overwrite the tracked runtime artifact.
 Use `infinity-db build --compact` to regenerate the complete
-`army.db` / `rules_n5.db` / `its_17.db` / `its_18.db` set. The builder validates
-all four outputs and their cross-publication references, then replaces the
+`army.db` / `rules_n5.db` / `its_16.db` / `its_17.db` / `its_18.db` /
+`casual_scenarios.db` set. The builder validates all six outputs and their cross-publication references, then replaces the
 selected files. A changed or invalid source before replacement preserves
 the previous outputs. Identical builds produce byte-identical SQLite data.
 
@@ -1420,11 +1759,11 @@ only for an exact season, revision and explicit play context. The validated
 manifest exposes publication identity and SHA, not physical paths.
 
 `ScenarioCatalog` uses the registry for ITS-owned publications, while
-N5 core missions continue to use Rules. The complete-set factory registers both
-`its-18` and `its-17` from their independent databases, validates the
-four-file set, and resolves each ITS season to its sole published revision.
-Both local `serve` and production WSGI/Docker use this same factory;
-the runtime cache fingerprint includes all four exact file hashes.
+N5 core missions continue to use Rules. The complete-set factory registers
+ITS Seasons 16–18 and Casual Scenarios from their independent databases,
+validates the six-file set, and resolves each collection to its sole
+published revision. Both local `serve` and production WSGI/Docker use this
+same factory; the runtime cache fingerprint includes all six exact file hashes.
 The HTTP API accepts season-only selection by default and may validate an
 explicit revision in an older link; unregistered revisions never fall back
 to core or silently show current facts. The internal explicit
@@ -1443,9 +1782,9 @@ by their registered season and revision, not by slug alone. An absent or
 mismatched owner, missing N5 target, stale revision, unregistered source
 or altered source/geometry fails closed.
 
-**The release bundle contains four files:**
-`army.db`, `rules_n5.db`, `its_18.db` and `its_17.db`. The selected set
-does not autodiscover additional files. ITS 17's 16 source-reviewed scenarios
+**The complete runtime bundle contains six files:**
+`army.db`, `rules_n5.db`, `its_16.db`, `its_17.db`, `its_18.db` and
+`casual_scenarios.db`. The selected set does not autodiscover additional files. ITS 17's 16 source-reviewed scenarios
 are explicitly registered at V0.2 using the pinned shared authoring library;
 ITS 18 remains at its hotfix revision. The historical V0.0/V0.1 ITS 17
 revisions remain internal evidence and are not selectable.
@@ -1454,7 +1793,7 @@ revisions remain internal evidence and are not selectable.
 
 The Rules exporter excludes ITS-owned curated collections. Each ITS season
 owns its own Battleground scenario membership and source citations in
-`its_17.db` or `its_18.db`; the four-file runtime exposes each only under
+its corresponding independent database; the runtime exposes each only under
 its selected season. Earlier source-family revisions remain internal
 historical facts, not independently selectable publications. N5 core
 scenario facts, attribution and the shared renderer remain unchanged.
@@ -1482,7 +1821,7 @@ reused scenario ID, while rules-wide N5 FAQ applies to a valid selected
 season. Exact season/revision/mission selection fails closed when unregistered.
 No ITS-authored FAQ is inferred. Changing maintained `src/` or curated files
 changes the complete build fingerprint;
-regenerate the four-file release set before source-bound deployment
+regenerate the complete runtime set before source-bound deployment
 checks or merge.
 
 For the ownership and scope exceptions (Spec-Ops, TEAM-OPS,

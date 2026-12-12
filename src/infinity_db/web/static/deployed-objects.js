@@ -21,12 +21,12 @@ function labelledLink(label, href) {
 
 function attributeRow(label, attribute) {
   const item = document.createElement("div");
-  item.className = "weapon-data-row";
+  item.className = "data-row";
   const heading = document.createElement("h4");
-  heading.className = "weapon-data-heading";
+  heading.className = "data-row-heading";
   heading.textContent = label;
   const value = document.createElement("p");
-  value.className = "weapon-data-value";
+  value.className = "data-row-value";
   if (attribute.status === "unreported") {
     value.textContent = "Not reported";
   } else if (attribute.status === "disputed") {
@@ -50,17 +50,17 @@ function attributeRow(label, attribute) {
 
 function entry(object) {
   const section = document.createElement("article");
-  section.className = "surface surface--subtle deployed-object-entry";
+  section.className = "surface surface--subtle surface-body surface-body--inset surface-body--flow deployed-object-entry";
   section.id = object.id;
   section.tabIndex = -1;
 
   const title = document.createElement("h3");
-  title.className = "detail-section-heading";
+  title.className = "detail-heading";
   title.append(labelledLink(object.name, `#${object.id}`));
   section.append(title);
 
   const values = document.createElement("div");
-  values.className = "deployed-object-attributes";
+  values.className = "surface surface--clipped deployed-object-attributes";
   for (const key of ["ARM", "BTS", "STR", "S"]) {
     values.append(attributeRow(key, object.attributes[key]));
   }
@@ -102,10 +102,11 @@ function entry(object) {
 
   if (object.deliverySources.length) {
     const heading = document.createElement("h4");
-    heading.className = "weapon-data-heading";
+    heading.className = "data-row-heading";
     heading.textContent = "Delivery methods";
     section.append(heading);
     const uses = document.createElement("ul");
+    uses.className = "detail-list";
     for (const delivery of object.deliverySources) {
       const [domain, slug] = delivery.recordId.split(":", 2);
       const li = document.createElement("li");
@@ -136,8 +137,9 @@ function armyUsesSection(object) {
     return note;
   }
   const details = document.createElement("details");
-  details.className = "deployed-object-unit-uses";
+  details.className = "surface-body surface-body--ruled surface-body--flow deployed-object-unit-uses";
   const summary = document.createElement("summary");
+  summary.className = "disclosure-toggle";
   summary.textContent = `Unit uses (${uses.length} listed)`;
   details.append(summary);
   const description = document.createElement("p");
@@ -149,6 +151,7 @@ function armyUsesSection(object) {
   details.addEventListener("toggle", () => {
     if (!details.open || details.querySelector("ul")) return;
     const list = document.createElement("ul");
+    list.className = "detail-list";
     for (const use of uses) {
       const item = document.createElement("li");
       if (use.unitSlug) {

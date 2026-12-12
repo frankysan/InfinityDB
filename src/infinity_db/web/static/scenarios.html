@@ -21,12 +21,12 @@
           <p class="intro-copy">Choose a rules set or ITS season, then open a scenario to see its setup, objectives, special rules, and deployment map for your game size.</p>
         </div>
       </section>
-      <section class="surface surface--clipped content-frame scenario-catalog" aria-labelledby="scenario-list-heading">
+      <section class="surface surface--clipped content-frame catalog-width scenario-catalog" aria-labelledby="scenario-list-heading">
         <div class="section-heading">
           <h2 id="scenario-list-heading">Current scenarios</h2>
           <span id="scenario-count" class="section-index">Loading…</span>
         </div>
-        <div class="scenario-collection-controls">
+        <div class="filters filters--single scenario-collection-controls">
           <div class="field scenario-collection-field">
             <label for="scenario-collection">Rules set / ITS season</label>
             <select id="scenario-collection" disabled><option>Loading rules sets and seasons</option></select>
@@ -36,7 +36,7 @@
           <div id="scenario-loading" class="state-panel"><span class="spinner" aria-hidden="true"></span><h3>Loading scenarios</h3><p>Loading current scenario information.</p></div>
           <div id="scenario-error" class="state-panel" role="alert" hidden><span class="state-symbol" aria-hidden="true">!</span><h3>Scenarios could not be loaded</h3><p id="scenario-error-message">Please try again.</p></div>
           <div id="scenario-empty" class="state-panel" hidden><span class="state-symbol" aria-hidden="true">⌕</span><h3>No scenarios available</h3><p>No scenarios are available for the selected rules set or season.</p></div>
-          <div id="scenario-grid" class="scenario-list" hidden></div>
+          <div id="scenario-grid" class="catalog-list-body catalog-groups scenario-list" hidden></div>
         </div>
       </section>
       <!-- page-footer -->

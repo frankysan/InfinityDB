@@ -2,10 +2,10 @@ import { getScenarios } from "./api.js";
 import { appendMaintainedText } from "./maintained-text.js";
 import { collectionLoadMessage, createPanelSwitcher } from "./view-components.js";
 
-// Source-reviewed overview grouping: ITS 17 V0.2 contents (p. 2) and
-// ITS 18 2026.09.11 contents (p. 4) list the same five Direct Action missions.
+// ITS 16 Part II, ITS 17 V0.2 contents (p. 2) and ITS 18 2026.09.11
+// contents (p. 4) share the same five Direct Action missions.
 // Keep the classification season-scoped: Core Annihilation is not Direct Action.
-const GROUPED_ITS_COLLECTIONS = new Set(["its-17", "its-18"]);
+const GROUPED_ITS_COLLECTIONS = new Set(["its-16", "its-17", "its-18"]);
 const DIRECT_ACTION_SCENARIOS = new Set([
   "annihilation", "battleground", "cutthroat", "superiority", "uplink-center",
 ]);
@@ -40,15 +40,16 @@ function supportedPointsLabel(points) {
 
 function renderScenario(item, headingTag = "h3") {
   const article = document.createElement("article");
-  article.className = "surface surface--subtle surface--raised scenario-card";
+  article.className = "surface surface--subtle surface--raised catalog-card scenario-card";
 
   const header = document.createElement("header");
-  header.className = "scenario-card-header";
+  header.className = "surface-titlebar scenario-card-header";
   const identity = document.createElement("div");
   const eyebrow = document.createElement("p");
   eyebrow.className = "eyebrow";
   eyebrow.textContent = item.publication?.collection_title || "Scenario";
   const title = document.createElement(headingTag);
+  title.className = "detail-heading";
   title.textContent = item.name;
   identity.append(eyebrow, title);
   const revision = document.createElement("span");
@@ -57,20 +58,21 @@ function renderScenario(item, headingTag = "h3") {
   header.append(identity, revision);
 
   const description = document.createElement("p");
-  description.className = "detail-copy scenario-card-description";
+  description.className = "detail-copy catalog-card-description scenario-card-description";
   appendMaintainedText(description, item.description_tokens, item.description);
 
   const sizes = document.createElement("div");
-  sizes.className = "scenario-card-sizes";
+  sizes.className = "section-stack scenario-card-sizes";
   const sizesLabel = document.createElement("span");
   sizesLabel.className = "small-label";
-  sizesLabel.textContent = "Army Points";
+  const fixed = !item.supported_army_points?.length;
+  sizesLabel.textContent = fixed ? "Setup" : "Army Points";
   const sizesValue = document.createElement("strong");
-  sizesValue.textContent = supportedPointsLabel(item.supported_army_points);
+  sizesValue.textContent = fixed ? "Fixed battlefield" : supportedPointsLabel(item.supported_army_points);
   sizes.append(sizesLabel, sizesValue);
 
   const footer = document.createElement("footer");
-  footer.className = "scenario-card-footer";
+  footer.className = "catalog-card-actions scenario-card-footer";
   const source = document.createElement("span");
   source.className = "detail-source";
   source.textContent = item.publication?.source_title || "Current rules";
@@ -90,7 +92,7 @@ function renderScenario(item, headingTag = "h3") {
 
 function scenarioGrid(items, headingTag = "h3") {
   const grid = document.createElement("div");
-  grid.className = "scenario-grid";
+  grid.className = "card-grid scenario-grid";
   grid.append(...items.map((item) => renderScenario(item, headingTag)));
   return grid;
 }
@@ -108,7 +110,7 @@ function scenarioSections(items) {
   ];
   return groups.filter(([, , members]) => members.length).map(([id, title, members]) => {
     const section = document.createElement("section");
-    section.className = "scenario-catalog-group";
+    section.className = "catalog-group scenario-catalog-group";
     const heading = document.createElement("h3");
     heading.id = `scenario-group-${id}`;
     heading.className = "detail-heading";

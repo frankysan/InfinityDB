@@ -28,6 +28,133 @@ Recurring UI behavior should be represented by shared primitives with explicit s
 
 Page-specific CSS and markup remain appropriate for genuinely unique content, but they should not redefine common concepts such as surfaces, table geometry, badges, headers, controls, spacing, responsive behavior, or developer-only presentation.
 
+**Reference page layout:** Index and detail title blocks share the responsive
+`--intro-copy-gap`. Use `intro--reference-detail` when the description is in
+the following reference content stack instead of the title block. Use
+`reference-detail-content` for the page-level section rhythm and
+`reference-description` for the introductory prose group. Use
+`reference-card` for the strong outline, shadow and titlebar geometry;
+domain classes own only the differing card contents. Definition entries own
+the same internal section rhythm when standalone or embedded. Page stacks own
+the space between independent components, not their internal spacing. Do not
+introduce a domain-specific title spacing or card shell when these shared
+components express the same role.
+
+### Component-first visual refinement
+
+The consolidated CSS architecture is the baseline for ongoing visual
+refinement, not an invitation to resume independent page styling. Treat a
+reported page or screenshot as the discovery context, not automatically as
+the scope of the solution.
+
+- Identify the semantic role, existing component or token owner, and relevant
+  consumers before editing. Adjust shared typography, spacing, padding,
+  borders, controls and responsive behavior at that owner.
+- Prefer composing existing components, modifiers and semantic tokens.
+  Extend the shared vocabulary only for a meaningful reusable distinction;
+  do not introduce selectors, inline styles or route-specific overrides merely
+  to reproduce existing behavior on one page.
+- Review the impact on other consumers. If the requested change would improve
+  one layout but harm another, identify the conflict and resolve the shared
+  design or discuss the necessary distinction before adding an exception.
+  Genuine domain geometry and explicit compatibility requirements remain valid
+  reasons for narrowly scoped differences.
+- Use the Component gallery as a permanent visual reference. Update its
+  examples when introducing or materially changing reusable variants, using
+  the production components and renderers.
+- Verify representative affected consumers, relevant mobile and desktop widths,
+  and Light, Dark and Army palettes as appropriate. Scale verification to the
+  actual impact; routine adjustments do not require a full browser matrix.
+
+### Context-independent component appearance
+
+Standard components must have identical intrinsic appearance wherever rendered
+at the same theme, viewport and explicit variant. A parent may place, size or
+arrange components, but must not silently change their margins, padding,
+typography, colors or internal gaps. Use explicit same-element modifiers for
+meaningful variants. Set component-specific custom property defaults on the
+component itself, not only in `var()` fallbacks, so nested components cannot
+accidentally inherit another instance's configuration. Theme tokens and
+deliberate available-width constraints remain shared.
+
+Shared text and list roles own their margin baseline. Do not rely on broad
+descendant resets in reference wrappers or use specificity to cancel a page's
+browser-default margins. Use explicit component classes on headings, cards and
+lists; the containing layout owns external spacing. Tests should compare
+computed styles of the same role across real routes and nested contexts, not
+just verify that a CSS class exists.
+
+### Standard components and Non-Standard extensions
+
+Non-Standard elements must compose the relevant Standard classes and renderers
+wherever a meaningful base exists. The base owns appearance and behavior;
+the extension declares only the necessary differences. This is class composition
+on the same element (or composition of shared child components), not duplication
+of CSS declarations or reliance on CSS inheritance alone. Sharing theme tokens
+without sharing component rules is insufficient.
+
+For example, use `class="surface surface-body army-card"` when an Army card
+needs the Standard surface and body, and let `.army-card` declare only its
+distinct column geometry. Prefer existing component custom properties for
+supported configuration. Do not copy base padding, borders, typography, focus
+states or breakpoints into extensions. Where a property is intentionally
+overridden, document the reason and preserve all other base behavior.
+
+Independent styles are justified only for genuinely distinct visual or
+interaction geometry without a meaningful base, such as SVG battlefield markings
+or graph connectors. Even there, compose Standard containers, headings, controls
+and notes around the specialized content. Promote recurring deviations into
+Standard modifiers when they represent a coherent reusable role.
+
+Apply this direction incrementally to existing families during consolidation.
+Do not declare an existing exception compliant merely because it has been
+classified or because it uses shared tokens. Verify actual consumer markup and
+CSS declarations when migrating a family, and check that changes to the base
+continue to propagate to non-overridden properties.
+
+### Component gallery and CSS consolidation
+
+Use the developer-mode **Component gallery** (`/component-gallery`) as the
+visual inventory of the application. Separate **Standard** reusable elements
+and supported variants from **Non-Standard** domain-specific elements and
+remaining presentation exceptions. Standard is the default for new work;
+Non-Standard is not an approval to retain an avoidable exception.
+
+Each family must explain its purpose and primary use, and describe its visual
+variants. Non-Standard families must also identify the consuming pages and
+source modules, identify the Standard bases (with concrete class names and
+gallery links), and describe the intended override properties separately from
+the reason for the exception. These are the target composition contract, not
+proof that every existing declaration already conforms. If no meaningful base
+exists for a specialized part, state that explicitly. Review
+exceptions for consolidation when the same result can be achieved by a shared
+component. Keep illustrative samples on production CSS and reuse production
+renderers where practical. Link to the actual pages for complete data-dependent
+compositions and interactive states.
+
+The gallery indexes selectors from the served stylesheets, including responsive
+and state selectors. A selector is not necessarily a separate visual element:
+related styles are grouped into families. Unclassified style names are shown
+explicitly and must be assigned a family and reviewed for sample coverage.
+The selector disclosures identify names without matching example markup as a
+review aid. Conditional states, utilities and full-page compositions may
+legitimately have no standalone sample; missing visual variants must not be
+silently treated as covered. Update the visual examples, purpose and usage
+documentation alongside CSS changes; selector classification alone does not
+establish complete visual coverage.
+Developer mode is a presentation preference, not authentication; examples must
+contain no private information.
+
+Shared reading widths and detail-stack spacing are defined by
+`--reference-reading-width`, `--detail-section-gap` and `--detail-end-space`.
+Avoid redefining these per route. Shared components also own responsive profile
+rows, configuration panels, native disclosures, fact lists, divided collections,
+section stacks and inset reference panels. Keep component breakpoints alongside
+their component rules. Preserve distinct geometry only when the information
+requires it, for example native wide statistics tables and maps. Use the
+Non-Standard gallery entries and their live reference links to review these
+exceptions against the shared components.
+
 ### Global search suggestions
 
 The navigation search offers a bounded list of live suggestions from the same
@@ -77,23 +204,121 @@ Restrictions. Put explanatory examples and clarifying interpretations in a separ
 **Clarifications and examples** section after Restrictions, not in Effects.
 When reviewed, condition-scoped interaction cases are available, display
 **Reviewed interactions** after those clarifications, retaining their evidence
-labels. Do not infer new interactions from presentation markup; all these
-sections use the same shared rules-card renderer. In a reference card, omit
+labels. Do not infer new interactions from presentation markup. Use the shared
+rule renderers rather than duplicating content. In a reference card, omit
 a summary that only repeats its title as `Rules for Title` (with optional
 final period). Preserve the maintained source value, meaningful summaries,
 linked summary text, facts, source notes, applicability and citations.
 Apply this in the shared renderer, not by deleting source data.
+
+**Skill definition cards:** On Skill detail pages, render the description above
+a distinct Skill card without a redundant Rules reference heading. The card
+contains only the name, declaration types, Labels, Requirements, Effects and
+Restrictions. The three fact headings use semantic amber, green and red
+accents mixed with the active theme's surface colors; retain text labels
+and readable contrast. Clarifications, reviewed interactions, Related rules,
+source notes, citations and additional contextual material remain outside the
+card and retain their semantic markup and fragment navigation. On Skill detail
+pages, place one Sources section last, after Unit usage, grouping evidence by
+exact definition and context where necessary. Omit empty
+groups. Use a stronger two-pixel outline and the shared theme-aware reference
+card shadow to distinguish the definition from surrounding reference material.
+Use the same renderer for embedded Skill definitions on Scenario and other
+reference pages, and Equipment definitions with an explicit Skill type. Place
+an existing Skill details link in a compact, right-aligned card footer. Keep
+supplemental material outside the card, and label embedded source sections
+with the owning definition's name (Sources — Name). Do not infer a Skill type from
+prose or apply the Skill card to passive Equipment or other rule kinds.
+
+**Related rules:** Render relationship groups with the same shared section
+heading, group headings and compact lists on standalone and embedded references.
+The component owns its list and heading margins; surrounding page wrappers do
+not determine its internal spacing. Weapon profile references use the same list
+presentation, retaining their exact profile ownership without invented
+relationship labels.
+
+**Equipment definition cards:** Active and passive Equipment compose the same
+Standard rule-definition renderer as Skills, using Requirements, Effects and
+Restrictions where those maintained clauses exist. Summary-only variants show
+their authored prose inside the card without inventing sections. Level tables,
+Weapon Chart profiles, Hacking Programs and usage remain separate shared
+components. Standalone definitions place Sources last; distinct family and
+variant definitions retain their individually attributable sources.
+
+**State definition cards:** Compose the same Standard rule-definition card and
+reference stack as Skills. The shared titlebar and fact-list styles own their
+spacing independently of the surrounding page or reference wrapper. Use
+Activation, Effects, optional Restrictions and
+Cancellation, in that order; omit empty sections. Activation uses the Requirements
+accent and Cancellation uses a distinct blue accent. Keep remaining reviewed
+clarifications, related rules and restrictions-chart context outside the card;
+place Sources last. Explicit State section assignments reference original
+maintained fact fields and indexes so citations, inline links and source-note
+targets remain stable. Do not infer cancellation from keyword matches.
+
+**Weapon family cards:** Keep all chart modes visible within one distinct card
+with the Skill card's theme-aware outline and shadow. Render separate mode blocks,
+with aligned statistics and range bands alongside one another when space allows
+and stacked otherwise. Preserve native table semantics and narrow-width readability.
+Keep Weapon Properties and Traits in a shared outlined badge row in the family
+header for a single profile, or the corresponding mode header for multiple
+profiles. Keep Labels, States, unresolved Army properties and object statistics
+in the exact mode body. Preserve semantic reference links and previews, wrap
+badges on narrow screens, and do not duplicate them in the body. Use the same
+detail-page section spacing as Skill pages. Show shared Ammunition summaries
+as typed previews on the statline links rather than duplicate supplementary
+sections. Group mode rules and footnotes outside the card under explicit owning
+profile names where needed. Consolidate identical Weapon Chart citations into
+one Sources entry; omit mode names when the citation covers every profile,
+and identify the exact owning profiles when only a subset shares a source.
+Keep mode-specific footnotes separate.
+Do not repeat the card title as a mode heading for an identically named single
+profile, or repeat the page title in its supplementary rule or source headings.
+Use the heading Uses for a sole identically named Unit usage variant. With
+multiple usage variants, use a Uses section and label the identically named
+variant Base variant; retain distinct variant labels.
+Retain accessible profile identity and distinguish genuinely different modes
+and definitions. Place the exact family rule's first summary paragraph before
+the Weapon card; provide a factual profile-derived introduction if none exists.
+Place remaining rule text and facts under Additional rules, rule relations beside
+Compare, and citations and source context after Uses. Keep shared family,
+mode and variant rule anchors and source ownership intact. Special profiles
+and passive Equipment remain follow-up work.
+
+**Compare and Related rules:** Keep mechanical relationships distinct from
+editorial comparisons. On single-definition Skill pages, place both sections
+in a responsive grid, using two equal columns when each has at least 320px
+and stacking them otherwise. Compare comes first, to the left on wide screens
+and above Related rules on narrow screens. Multi-definition pages retain
+individual rule contexts and a single catalog-level Compare section. For
+consolidated Scenario/ITS Skills, show the family overview as text, not a
+partial Skill card. Provide a rule-context selector with exact definition
+cards and an All definitions option; place Compare after the definitions,
+applicable contexts after Compare and Sources last. Do not duplicate the
+synthetic overview's citations when all exact contextual citations cover them
+and the overview has no source notes. Omit empty sections;
+show the exact reviewed endpoint name and scope where it differs from the
+catalog family. Do not copy comparison prose into frontend code.
 
 **Show every source-declared Skill Label.** Standard Skill and Scenario Skill
 cards use the same badge row for declaration types and applicable Labels.
 Preserve source order; link Labels with canonical N5 definitions and display
 source-only qualifiers (such as ITS **Scenario**) as plain badges rather than
 inventing a Label route. Do not infer Labels from a Skill category or hide
-them because a Scenario action already has a Short Skill badge.
+them because a Scenario action already has a Short Skill badge. Labels,
+Weapon Traits, Weapon Properties, Army availability classifications and profile
+divisions use the same outlined tag geometry, with distinct theme-aware border
+colors. Availability and division variants retain their semantic color roles
+and use typed Availability or Division previews. Preserve the filled colors
+for individual declaration types. Every rules tag has a hover, keyboard focus
+and touch preview beginning with a bold kind label (Skill type, Label, Trait or
+Weapon Property), followed by its existing canonical description where available.
+Unlinked source-only qualifiers retain their identity and provide contextual
+help without inventing a rules definition. Preserve existing reference routes.
 
 **Separate gameplay rules from editorial provenance.** Keep rules players act on
 at normal body size. Source-history, Army/PDF mismatches, and legacy terminology
-belong in `facts.sourceNotes`, rendered in smaller secondary text; retain their
+belong in `facts.sourceNotes`; retain their
 citations and maintained-text references. Do not use a final summary paragraph as
 an implicit source note. Important unresolved *gameplay* ambiguities remain visible
 in normal mode with an intelligible explanation; developer mode is not a way to
@@ -120,9 +345,10 @@ Resolve each through its canonical domain (`/traits`, `/labels`, `/states`),
 without inventing a Trait route for a Label. A property naming multiple States
 should link each resolved State individually. Preserve source spelling in the
 API and, when it differs from canonical wording, in Developer Mode. Unknown
-references must remain unlinked rather than opening an unrelated rule. For Weapon profiles, group the resolved properties
-under their actual rules-domain headings (**Traits**, **Labels**, and **States**)
-rather than presenting every Army property as a Trait. Keep unknown properties
+references must remain unlinked rather than opening an unrelated rule. For
+Weapon profiles, show resolved Traits in the exact profile's card header and
+group the other resolved properties under their actual rules-domain headings
+(**Labels** and **States**) rather than presenting every Army property as a Trait. Keep unknown properties
 visible under **Properties** without assigning an unverified domain. Preserve
 source order within each heading and avoid duplicating a `State:` prefix under a
 States heading.
@@ -200,10 +426,16 @@ references, with theme tokens and a second cue beyond color:
   by a compact semibold evidence label before the explanation. Do not classify
   unstructured prose by keyword. A curation review date alone is not an
   official rules effective date.
-- **Source history/context:** label editorial `facts.sourceNotes` as
-  **Source context**, in secondary type with a neutral divider, preserving
-  maintained links. Cite sources as **Sources**, without conflating Wiki
-  evidence, PDFs and official Army data.
+- **Skill source notes:** use the Standard source-note card, including for
+  embedded and contextual Skills. Put gameplay in Requirements, Effects or
+  Restrictions; place the explanation of any uncertainty in **Source notes**.
+  Link the exact affected clause with its status tag (Uncertain, Reviewed or
+  Context). Use a titlebar tag for a note about the entire Skill rather than
+  attributing it to an unrelated fact. Unannotated context is neutral, not
+  automatically uncertain. A mission issue already owning the same explanation
+  remains canonical and is linked rather than repeated. Other source history
+  retains its secondary **Source context** presentation. Cite sources separately
+  without conflating Wiki evidence, PDFs and official Army data.
 - **Dated FAQ/errata:** render an actual source-reviewed FAQ in its own
   **FAQ clarifications** section with selected version and linked citation.
   Show a publication date only when independently established. The current FAQ
@@ -313,7 +545,11 @@ metadata; keep operators such as `+` as literal text. Do not split names in
 JavaScript, treat a `/` as a generic composition operator, or infer Ammunition
 components from Saving Roll notation such as `ARM/2 × 2`. If the server has no
 reviewed component reference, leave the source name readable without fabricating
-a destination. The Ammunition detail page remains the canonical semantic owner.
+a destination. Each linked component previews its canonical name and summary
+under a bold Ammunition prefix, using the existing hover, focus and touch
+contract. The Ammunition detail page remains the canonical semantic owner,
+including its complete rules and citations. Do not duplicate these descriptions
+as shared-effects sections on Weapon pages.
 
 ### Weapon Properties and their rules origins
 
@@ -712,7 +948,119 @@ Section headings, surface titlebars, and detail headings have distinct ownership
 
 Surface titlebars should contain information that applies to the whole surface. For example, a record-wide type/classification belongs naturally with the record title when it does not vary by row. Row-specific values belong in the table or detail structure that owns those rows.
 
+Surface headings use the display font (Oxanium) at the base body-size tier
+(`--font-size-base`). The font family and weight provide visual hierarchy without
+requiring a larger heading. A heading must not appear smaller than the content
+it introduces; do not reduce it to metadata size to fit a layout. Prefer wrapping
+and shared responsive geometry.
+
+Scenario objective cards reserve the upper-right titlebar position for the total
+`x OP max` tag. Every award starts with bold `x OP` followed by an em dash,
+including a single fixed-value award. Each card shows its own scoring timing tag
+(immediate, end of round or end of game) in the body, even when all adjacent cards
+share the timing. A per-round cap is a separate body tag when applicable. Use the
+shared tag geometry and distinct, theme-aware timing colors; never promote timing
+to a shared paragraph outside the cards.
+
 Equivalent catalog/detail pages should place equivalent concepts consistently. A user moving from Skills to Hacking Programs or Equipment should not have to relearn where identity, classification, related rules, usage, or technical metadata appear unless the data genuinely differs.
+
+Use `reading-width` on readable detail sections and bounded prose, independently
+of surface styling. Use `detail-group` and the shared `--detail-group-gap` for
+subsection flow, and `detail-fact-heading--section` for a fact heading that
+introduces a peer reference section rather than a fact inside a definition.
+`referenceComparisonGroup()` composes Compare before Related rules, only using a
+two-column grid when both exist and space allows. `reference-source-group` owns
+the spacing of grouped evidence. Use `unitUsageDisclosure()` for lazy catalog
+usage sections; it owns the shared title, typed variant label, count and table.
+
+Use `catalog-width` for the shared wider catalog region, `card-grid` for peer
+cards that wrap according to available width, and `catalog-card` with
+`catalog-card-description` and `catalog-card-actions` for entries whose actions
+align at the bottom. Set `--card-grid-min-width` and `--card-grid-gap` when
+the content requires wider cards or a different gap. Use `catalog-list-body`
+for responsive catalog insets. Use `divided-list` and `divided-list-item`
+for border-separated reference records; `divided-list--tiles` allows compact
+search results to wrap into columns. Reuse `surface-titlebar--baseline` for
+record headings with adjacent metadata; the header wraps on narrow screens.
+Plain inputs use standard insets; only inputs in `search-input` reserve
+leading icon space. A lone field fills the mobile filter region.
+Use `filters--stacked` for multiple full-width mobile controls and
+`section-heading--stacked` where a long heading and count need separate rows.
+Use `paired-grid` for equal-width comparison regions that stack at 760px,
+`field` for both explicit and wrapping labels, and `field-action-row` for a
+field and its adjacent action. These patterns should not require page-specific
+control colors or geometry. `catalog-groups` and `catalog-group` own grouped
+catalog rhythm; `catalog-list-intro` aligns introductory content to the list.
+Use `configuration-panel` with a `configuration-copy` and a shared `field`
+for described selections that stack at 760px. Use `configuration-panel--inline`
+for a persistent selection alongside a section heading without a surrounding
+card or repeated introduction. Scenario detail flow uses the shared
+`reference-detail-content` section spacing. Keep the game-size selector above
+the setup results during loading and group physical marker requirements with
+forces and table facts, leaving map-specific notes with the battlefield. Keep setup maps, objective
+card grids and local profiles with decision graphs at catalog width; use reading
+width for ordinary mission prose, end conditions, season rules and citations.
+Present scoring with shared `reference-card` headers and compact surface bodies.
+Display identical scoring timing once per objective grid; retain separate timing
+for mixed grids. A single exclusive award equal to its total cap can show its
+score once in the header, except for recurring round scoring. Keep cumulative,
+tiered and per-round scoring limits explicit. Place end conditions after
+objectives or victory conditions, before the mission rule definitions. Separate Scenario rules from Scenario Skills. Use
+shared prose headings for general mission rules and definition cards for typed
+catalog items. In prose, omit the Effects heading when neither Requirements nor
+Restrictions needs a separate gameplay fact heading; keep the effects themselves
+and preserve the full heading structure in definition cards. Reference the
+standard Specialist Troops set by link alone, adding a bold contextual
+restriction label and text only when applicable. Full qualifying Skills, common
+restrictions and citations belong on the General Rule page. Non-standard
+qualifier sets retain their complete definition. Embedded mission Skill cards link to their
+detail pages instead of repeating citations; preserve material source notes.
+Keep inherited Season Rules collapsed by default. Within that disclosure,
+render general rules as prose and typed definitions using their existing cards;
+keep official tournament rules and each optional Extra independently collapsed.
+Group contextual policies and their source evidence with the corresponding
+play context instead of repeating the context in a second set of panels.
+Preserve exact publication-specific definitions, local rule anchors and lazy
+policy loading; expanding reference material does not opt a player into it.
+Use the shared Compare section after mission rules and FAQ, before sources
+and provenance. Omit empty comparisons and qualify each linked Scenario name
+with its publication and revision. Never treat editorial comparisons as
+mechanical rule relations.
+Retain the distinct battlefield and decision graph
+geometry. Use `section-stack` for
+a shrinkable single-column layout of peer panels, with a default detail
+section gap or a locally scoped `--section-stack-gap`. Use
+`surface-titlebar--stacked` where a panel heading and adjacent metadata
+should stack at 600px. Fireteam cards retain their intentionally bounded
+reading widths and specialized table column proportions.
+
+Use `fact-list` and `fact-row` for semantic definition lists of label/value
+facts, with `fact-list--technical` for monospaced values,
+`fact-list--compact` for short fixed-size metrics and
+`fact-list--statistics` for a wrapping grid of centered attributes.
+Use `surface-body--compact` for tight supplementary content panels,
+`surface-body--ruled` for a leading divider, and `surface-title` for a
+heading inside a surface. `disclosure-toggle--panel` supplies shared panel
+insets; `disclosure-toggle--ruled` adds an open-state divider. Use
+`surface-body--flow` for direct content without default paragraph margins,
+and `surface-body--inset` for a padded standalone reference surface. Override
+`--surface-body-gap`, `--surface-body-padding` or
+`--disclosure-panel-inset` locally when content requires distinct geometry.
+Source discrepancies retain provenance colors when using shared disclosures.
+
+Use `disclosure-toggle` on native summary elements for shared open/closed
+indicators and focus treatment, with `disclosure-title` and `disclosure-hint`
+for structured labels. Use `surface-note` and its before/after modifiers for
+supplementary text separated from the primary surface contents; use
+`metadata-line` for secondary record context. Single-field filter bars use
+`filters filters--single` with a bounded `field`.
+
+Unit profile cards retain distinct faction emphasis and cost/attribute geometry.
+Use `unit-army-profile` for actual Army profile disclosures (not reverse Unit
+usage) and `data-table--profile-detail` for General, Army profile and loadout
+tables that stack detail label/value rows at 400px. The profile component owns
+its styling independently of the containing Unit route; preserve the loadout
+cost summary grid and General profile insets.
 
 ## Table design contract
 
@@ -767,11 +1115,34 @@ Compact tables may reduce padding or type size, but compact density must not imp
 
 Do not use a density modifier as a substitute for defining proper column behavior.
 
+Use `data-table--fixed` when the entire table fills its viewport and
+column geometry must not depend on the longest cell. Domain components
+retain their meaningful column proportions and minimum widths; in particular
+Fireteam member tables switch to automatic layout for the additional developer
+columns, and Unit comparison tables scroll when too narrow. Use
+`data-table--top-aligned` for multi-line comparative or usage rows that should
+align at the top. Assign semantic roles to headings as well as data cells.
+Use the shared `unitUsageTable()` renderer for catalog Unit usage tables
+rather than recreating the table header, body and viewport per domain.
+
+A surface body is a single-column grid with a shrinkable track
+(`minmax(0, 1fr)`), so nested table viewports remain within the surface
+rather than expanding the track to a table's minimum content width.
+
 ### The table viewport owns overflow
 
 Cells should not individually solve insufficient horizontal space through arbitrary clipping or emergency wrapping. The table viewport decides whether the table may overflow horizontally, and the table's responsive policy decides whether a structural transformation is warranted.
 
 Long unbreakable source strings may use defensive overflow handling, but `overflow-wrap: anywhere` should not be a general solution for ordinary names or labels.
+
+Use `table-row--stacked` for explicitly selected statistics rows that become
+a labelled grid at 600px and below. Supply each data cell's original column
+heading as `data-label`; the shared component owns label typography and grid
+geometry. Use `data-table--stacked` when the entire table adopts this
+responsive policy. Keep native table markup, captions and column headings.
+Native tables, including Weapon family statistics and range bands, do not
+opt in: their viewport owns any necessary horizontal overflow. Unit loadout
+and composite option rows retain their distinct column and grouping behavior.
 
 ### Group rows span the active table
 
@@ -851,6 +1222,11 @@ Technical information should therefore:
 - avoid forcing core data to wrap merely because an identifier was added;
 - use shared developer-only structures rather than page-specific diagnostics markup.
 
+The Orders and AROs declaration matrix (`/orders-aros`) is a developer-only
+reference. Hide its navigation and landing-page links in normal mode, and show
+an enable-Developer-mode notice on direct visits. The linked gameplay rules
+and API remain available independently of this presentation preference.
+
 Where technical detail cannot fit without harming the normal layout, prefer a dedicated metadata area, expandable section, or scrollable table viewport rather than compressing the core presentation.
 
 ## Typography and tokens
@@ -865,14 +1241,21 @@ Each theme should therefore replace semantic token values, not duplicate compone
 
 CSS source ownership mirrors that contract. Foundational font/geometry/typography tokens live in
 `foundation.css`; each explicit theme owns one complete semantic palette in `themes/<theme>.css`;
-established reusable layout and component rules live in `components.css`; and late route-specific
-deltas that should not become shared primitives live in `page-overrides.css`. The browser continues
+`themes/army.css` supplies Army palette variations; established reusable layout and
+component rules live in `components.css`, including their responsive behavior;
+late route-specific deltas and explicitly supported compatibility geometry live in
+`page-overrides.css`. The browser continues
 to request the single `/static/styles.css` entry point, which composes those sources in order. A new
 theme should be added as a new palette file rather than appended to another theme's file. Do not
 bypass the stable entry point from templates, introduce a CSS build step merely to concatenate the
 files, or move a recurring component rule into page overrides to avoid identifying its shared role.
 
 Text hierarchy should communicate function: identity/title, section heading, normal content, compact/tabular content, metadata, and technical identifiers are different semantic roles. Pages should not invent new type sizes or weights merely to make one local element appear important.
+
+Section headings (`detail-heading` and `detail-fact-heading--section`) use
+`--font-size-lg`; ordinary fact headings use `--font-size-base`.
+Skill-type badges and semantic rule tags use the shared
+`--font-family-display` (Oxanium), including within compact tables.
 
 ## Exceptions and evolution
 

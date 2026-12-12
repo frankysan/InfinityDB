@@ -13,6 +13,42 @@ from infinity_db.template_dimensions import (
     CIRCULAR_TEMPLATE_DIAMETER_INCH_LABEL,
 )
 
+
+def validate_source_note_annotations(facts: dict[str, Any], context: str) -> None:
+    """Validate explicit evidence status and exact fact targets, not source prose."""
+    if "sourceNoteAnnotations" not in facts:
+        return
+    annotations = facts["sourceNoteAnnotations"]
+    notes = facts.get("sourceNotes", [])
+    if (
+        not isinstance(annotations, list) or not annotations
+        or not isinstance(notes, list) or len(annotations) != len(notes)
+    ):
+        raise ValueError(f"{context}.sourceNoteAnnotations must match sourceNotes")
+    for annotation in annotations:
+        if (
+            not isinstance(annotation, dict) or set(annotation) != {"status", "targets"}
+            or annotation["status"] not in ("context", "needs-verification", "reviewed-resolution")
+            or not isinstance(annotation["targets"], list)
+        ):
+            raise ValueError(f"{context}.sourceNoteAnnotations has an invalid annotation")
+        seen: set[tuple[str, int]] = set()
+        for target in annotation["targets"]:
+            if not isinstance(target, dict) or set(target) != {"field", "index"}:
+                raise ValueError(f"{context}.sourceNoteAnnotations has an invalid target")
+            field, index = target["field"], target["index"]
+            if (
+                field not in ("requirements", "effects", "restrictions", "clarifications")
+                or type(index) is not int or index < 0
+                or not isinstance(facts.get(field), list)
+                or index >= len(facts[field])
+                or not isinstance(facts[field][index], str)
+                or (field, index) in seen
+            ):
+                raise ValueError(f"{context}.sourceNoteAnnotations has an unknown fact target")
+            seen.add((field, index))
+
+
 MAINTAINED_REFERENCE_KINDS = frozenset(
     {
         "skill",
@@ -273,7 +309,35 @@ def maintained_text_fields(document: dict[str, Any]) -> Iterator[tuple[str, str]
                 yield f"records[{index}].facts.sourceNotes[{note_index}]", note
         mission = facts.get("mission") if record.get("kind") == "scenario" else None
         if isinstance(mission, dict):
-            for key in ("sides", "objectives", "rules", "endConditions", "sourceIssues"):
+            fixed_setup = mission.get("fixedSetup")
+            if isinstance(fixed_setup, dict):
+                for dep_index, deployment in enumerate(fixed_setup.get("deployments", [])):
+                    if isinstance(deployment, dict) and isinstance(
+                        deployment.get("description"), str
+                    ):
+                        yield (
+                            f"records[{index}].facts.mission.fixedSetup.deployments"
+                            f"[{dep_index}].description",
+                            deployment["description"],
+                        )
+            for profile_index, profile in enumerate(mission.get("localProfiles", [])):
+                if not isinstance(profile, dict):
+                    continue
+                base = f"records[{index}].facts.mission.localProfiles[{profile_index}]"
+                for field in ("skills", "weapons", "characteristics", "notes"):
+                    for text_index, text in enumerate(profile.get(field, [])):
+                        if isinstance(text, str):
+                            yield f"{base}.{field}[{text_index}]", text
+                for field in ("activeTree", "reactiveTree"):
+                    for node_index, node in enumerate(profile.get(field, [])):
+                        if isinstance(node, dict):
+                            for key in ("text", "spanishReading"):
+                                if isinstance(node.get(key), str):
+                                    yield f"{base}.{field}[{node_index}].{key}", node[key]
+            for key in (
+                "sides", "objectives", "rules", "endConditions", "sourceIssues",
+                "victoryConditions",
+            ):
                 components = mission.get(key)
                 if not isinstance(components, list):
                     continue

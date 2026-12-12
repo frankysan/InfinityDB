@@ -1,6 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
+const path = require("node:path");
 
 const scriptPath = process.argv[2];
 if (!scriptPath) throw new Error("Expected scenario.js path");
@@ -57,6 +58,8 @@ const context = vm.createContext({
   createPanelSwitcher: () => (panel) => { panels.push(panel); },
 });
 const code = fs.readFileSync(scriptPath, "utf8").replace(/^import .*;$/gm, "");
+const objectiveSource = path.join(path.dirname(scriptPath), "scenario-objectives.js");
+vm.runInContext(fs.readFileSync(objectiveSource, "utf8").replace(/^import .*;$/gm, "").replace(/^export /gm, ""), context);
 vm.runInContext(code, context, { filename: scriptPath });
 context.render = (item) => renders.push(item.selected_army_points);
 
@@ -68,7 +71,8 @@ setImmediate(async () => {
   });
   assert.equal(inline.className.includes("scenario-inline-rule"), true);
   assert.deepEqual(inline.children.map((child) => child.children.length), [1, 1, 1]);
-  assert.equal(inline.children[0].children[0].children[0], "Dominate Zone");
+  assert.equal(inline.children[0].className, "detail-fact-heading");
+  assert.equal(inline.children[0].children[0], "Dominate Zone");
   assert.equal(inline.children[1].children[0], "Only eligible Troopers count.");
   assert.equal(inline.children[2].children[0], "Null States do not.");
   assert.equal(inline.children[1]["data-provenance"], "maintained-rule");

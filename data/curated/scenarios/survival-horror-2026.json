@@ -1,0 +1,1106 @@
+{
+  "format": "InfinityDB curated reference",
+  "formatVersion": 23,
+  "collection": {
+    "id": "casual-scenarios-2026.10.29",
+    "title": "Survival Horror — Halloween 2026",
+    "domain": "casual-scenarios",
+    "status": "current",
+    "effectiveFrom": "2026-10-29",
+    "authority": "primary"
+  },
+  "scenarioCollection": {
+    "id": "casual-scenarios",
+    "title": "Casual Scenarios",
+    "revision": "2026.10.29",
+    "members": [
+      {
+        "scenarioId": "scenario:survival-horror"
+      }
+    ]
+  },
+  "vocabularySources": {
+    "skillTypes": [],
+    "labels": []
+  },
+  "skillTypes": [],
+  "labels": [],
+  "sources": [
+    {
+      "id": "survival-horror-en-pdf",
+      "kind": "pdf",
+      "title": "Survival Horror (English)",
+      "version": "2026.10.29",
+      "publishedDate": "2026-10-29",
+      "authority": "primary",
+      "pageCount": 12,
+      "localPath": "data/pdf/scenarios/infinity-survival-horror-halloween-en.pdf",
+      "sha256": "61219740cbdb1906161395e688b6f791976fd3dbc3362123ac53867193e56561",
+      "url": "https://infinityuniverse.com/en/news/survival-horror"
+    },
+    {
+      "id": "survival-horror-es-pdf",
+      "kind": "pdf",
+      "title": "Survival Horror (Spanish)",
+      "version": "2026.10.29",
+      "publishedDate": "2026-10-29",
+      "authority": "primary",
+      "pageCount": 12,
+      "localPath": "data/pdf/scenarios/infinity-survival-horror-halloween-es.pdf",
+      "sha256": "c20216fab148f391e833c265374e5182ca2e2eb32e00b42024ae8537e0f984d5",
+      "url": "https://infinityuniverse.com/es/news/survival-horror"
+    }
+  ],
+  "records": [
+    {
+      "id": "scenario:survival-horror",
+      "kind": "scenario",
+      "name": "Survival Horror",
+      "summary": "Cooperate to activate four Extraction Antennas and return to the Extraction Zone before the end of Round 10 while an autonomous or player-controlled Slasher pursues the Spec-Ops.",
+      "composition": {
+        "role": "definition"
+      },
+      "scope": {
+        "game": "N5",
+        "seasons": [
+          "casual-scenarios"
+        ]
+      },
+      "facts": {
+        "definitionVersion": 1,
+        "configurations": [
+          {
+            "id": "fixed-table",
+            "selection": "fixed",
+            "geometry": {
+              "format": "InfinityDB scenario geometry",
+              "formatVersion": 1,
+              "title": "Survival Horror",
+              "table": {
+                "width": 48,
+                "height": 48,
+                "unit": "in"
+              },
+              "elements": [
+                {
+                  "id": "slasher-start",
+                  "kind": "label",
+                  "style": "label",
+                  "x": 24,
+                  "y": 24,
+                  "text": "Slasher start (table center)"
+                }
+              ]
+            }
+          }
+        ],
+        "mission": {
+          "sides": [
+            {
+              "id": "survivors",
+              "name": "Spec-Ops Survivors"
+            },
+            {
+              "id": "slasher",
+              "name": "Slasher"
+            }
+          ],
+          "fixedSetup": {
+            "configurationId": "fixed-table",
+            "deployments": [
+              {
+                "sideId": "survivors",
+                "description": "Deploy each Spec-Ops completely inside the player-positioned Extraction Zone.",
+                "combinedSwcCap": 2
+              },
+              {
+                "sideId": "slasher",
+                "description": "Choose a Slasher after Survivor deployment and place it at the center on the ground or an accessible surface."
+              }
+            ]
+          },
+          "victoryConditions": [
+            {
+              "id": "escape",
+              "sideId": "survivors",
+              "checkAt": "end-of-round",
+              "round": 10,
+              "condition": {
+                "kind": "reviewed-prose",
+                "text": "All four Extraction Antennas are active and all Spec-Ops are completely inside the Extraction Zone."
+              }
+            },
+            {
+              "id": "all-unconscious",
+              "sideId": "slasher",
+              "checkAt": "end-of-round",
+              "condition": {
+                "kind": "reviewed-prose",
+                "text": "All Spec-Ops are Unconscious."
+              }
+            },
+            {
+              "id": "prevent-extraction",
+              "sideId": "slasher",
+              "checkAt": "end-of-round",
+              "round": 10,
+              "condition": {
+                "kind": "reviewed-prose",
+                "text": "The Survivors have failed to satisfy their victory condition."
+              }
+            }
+          ],
+          "rules": [
+            {
+              "id": "survival-engagement",
+              "name": "Survival Engagement",
+              "paragraphs": [
+                "The mission is intended for four Survivor players, each controlling one Spec-Ops from any faction or Sectorial. Fewer players may share control or field fewer Spec-Ops. An optional additional player controls the Slasher; otherwise use its autonomous decision tree.",
+                "The Survivors have Initiative and deploy first. Lieutenant, Initiative Roll, Combat Group and Command Token rules do not apply. Once a Spec-Ops is activated, spend all of its available Orders."
+              ]
+            },
+            {
+              "id": "survivor-progression",
+              "name": "Spec-Ops Survivors",
+              "paragraphs": [
+                "Start with the selected base loadout and no initial Spec-Ops chart upgrades. Each Survivor has two Regular Orders in its Turn. Request a Specball is unavailable until acquired from a Spec-Box and may be used only once per Spec-Ops per game.",
+                "Dead State automatically reverts to Unconscious. Once per player per game, an Unconscious Spec-Ops can be removed during the Survivor Turn and returned to the Extraction Zone at the beginning of the next Survivor Turn, clearing Wounds and chart selections."
+              ]
+            },
+            {
+              "id": "slasher-common",
+              "name": "Slasher Common Rules",
+              "paragraphs": [
+                "The Slasher has two Regular Orders plus any Impetuous or Tactical Orders it possesses. At the start of each Order, choose the closest Spec-Ops in LoS; if none is visible, the closest HI Spec-Ops; otherwise the closest Spec-Ops."
+              ]
+            },
+            {
+              "id": "extraction-zone",
+              "name": "Extraction Zone",
+              "paragraphs": [
+                "Place a Circular Template before Deployment. English requires at least [[distance:4:inch]] from every edge; Spanish specifies at most [[distance:10:cm]] from an edge. This placement restriction is unresolved."
+              ]
+            },
+            {
+              "id": "extraction-antennas",
+              "name": "Extraction Antennas",
+              "paragraphs": [
+                "After extraction, the Survivors place four Transmission Antenna Tokens or equivalent 40 mm scenery pieces. The antennas must be separated from extraction and one another by [[distance:16:inch]] (Spanish: more than [[distance:40:cm]]).",
+                "An antenna becomes active after three successful repairs, by one or several Troopers. Tokens may track repairs."
+              ]
+            },
+            {
+              "id": "repair-extraction-antenna",
+              "name": "Repair Extraction Antenna",
+              "paragraphs": [],
+              "skillTypeIds": [
+                "short-skill"
+              ],
+              "sourceLabels": [
+                "Attack",
+                "Scenario"
+              ],
+              "skillFacts": {
+                "requirements": [
+                  "The Trooper or Peripheral is in Silhouette contact with an Extraction Antenna."
+                ],
+                "effects": [
+                  "Make a Normal WIP-3 Roll to repair the antenna; if an allied Trooper is also in Silhouette contact with it, use a Normal WIP+3 Roll instead.",
+                  "A failed repair can be retried by spending another Short Skill."
+                ]
+              },
+              "skillCitations": [
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 7
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 7
+                }
+              ]
+            },
+            {
+              "id": "spec-boxes",
+              "name": "Spec-Boxes",
+              "paragraphs": [
+                "After placing antennas, Survivors place 25 mm Spec-Box Tokens. Both deployment summaries and the Spanish rule specify four per Spec-Ops; the English detailed rule specifies five. Keep each box at least [[distance:8:inch]] from each antenna and other box (Spanish: more than [[distance:20:cm]])."
+              ]
+            },
+            {
+              "id": "open-spec-box",
+              "name": "Open Spec-Box",
+              "paragraphs": [],
+              "skillTypeIds": [
+                "automatic"
+              ],
+              "sourceLabels": [
+                "Attack",
+                "Scenario"
+              ],
+              "skillFacts": {
+                "requirements": [
+                  "The Trooper is in Silhouette contact with a Spec-Box."
+                ],
+                "effects": [
+                  "Open the box without an Order or success roll. Then roll with +3 for each box that Trooper has previously opened. A result of 20 or less allows one previously unselected Spec-Ops chart option; a result above 20 grants Request a Specball.",
+                  "Remove the opened box. Its token can track the number opened by that Trooper."
+                ]
+              },
+              "skillCitations": [
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 8
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 8
+                }
+              ]
+            },
+            {
+              "id": "deployment-sequence",
+              "name": "Deployment Sequence",
+              "paragraphs": [
+                "Place extraction, then antennas, then Spec-Boxes. Deploy Survivors, then choose and deploy the Slasher."
+              ]
+            },
+            {
+              "id": "mission-continuation",
+              "name": "Slasher Death",
+              "paragraphs": [
+                "The Slasher entering Dead State does not itself end the mission."
+              ]
+            }
+          ],
+          "endConditions": [
+            {
+              "id": "round-limit",
+              "checkAt": "end-of-round",
+              "finishAt": "end-of-round",
+              "condition": {
+                "kind": "round-limit",
+                "rounds": 10
+              }
+            },
+            {
+              "id": "all-unconscious",
+              "checkAt": "immediate",
+              "finishAt": "end-of-player-turn",
+              "condition": {
+                "kind": "reviewed-prose",
+                "text": "English p. 8 ends the mission at the end of the Turn if all Spec-Ops are Unconscious; Spanish p. 8 ends it immediately. Both p. 3 victory conditions check at round end. Timing remains disputed."
+              }
+            }
+          ],
+          "sourceIssues": [
+            {
+              "id": "extraction-distance",
+              "status": "needs-verification",
+              "description": "Both p. 5: English minimum [[distance:4:inch]] from every edge; Spanish maximum [[distance:10:cm]] from an edge."
+            },
+            {
+              "id": "spec-box-count",
+              "status": "needs-verification",
+              "description": "Both p. 3 and Spanish p. 7: four per Spec-Ops. English p. 7: five."
+            },
+            {
+              "id": "placement-boundaries",
+              "status": "needs-verification",
+              "description": "Both pp. 6–7: Spanish requires strictly more than [[distance:40:cm]] for antennas and [[distance:20:cm]] for boxes; English uses [[distance:16:inch]] away and at least [[distance:8:inch]] respectively."
+            },
+            {
+              "id": "early-ending",
+              "status": "needs-verification",
+              "description": "Both pp. 3 and 8: victory timing at round end versus English turn-end termination and Spanish immediate termination."
+            },
+            {
+              "id": "health-labels",
+              "status": "needs-verification",
+              "description": "Both pp. 9–10: English STR versus Spanish VITA for Dog-Warrior and Morat Hunter."
+            },
+            {
+              "id": "dog-warrior-smoke-dodge",
+              "status": "needs-verification",
+              "description": "Both p. 9: Spanish smoke check specifies this Turn; English omits a time scope. English Dodge prints +2′ versus Spanish [[distance:+5:cm]]."
+            },
+            {
+              "id": "morat-movement",
+              "status": "needs-verification",
+              "description": "Both p. 10: English Move versus Spanish Super-Jump; neither profile lists Super-Jump."
+            },
+            {
+              "id": "morat-vorpal",
+              "status": "needs-verification",
+              "description": "Both p. 10: the tree specifies BS Attack with Vorpal, although the loadout lists a Vorpal CC Weapon."
+            },
+            {
+              "id": "triphammer-movement",
+              "status": "needs-verification",
+              "description": "Both p. 12: English Move versus Spanish Super-Jump; neither profile lists Super-Jump."
+            },
+            {
+              "id": "triphammer-roll-timing",
+              "status": "needs-verification",
+              "description": "Both pp. 11–12: prose rolls at Order start, but the decision tree rolls after advance and Engaged recheck."
+            },
+            {
+              "id": "triphammer-flamethrower",
+              "status": "needs-verification",
+              "description": "Both p. 11: English loadout omits +1B while Spanish loadout and both weapon tables include it."
+            },
+            {
+              "id": "triphammer-smoke",
+              "status": "needs-verification",
+              "description": "Both p. 12: English specifies two grenades; Spanish does not specify a count."
+            }
+          ],
+          "localProfiles": [
+            {
+              "id": "terrifying-dog-warrior",
+              "name": "Terrifying Dog-Warrior",
+              "sideId": "slasher",
+              "movementInches": [
+                6,
+                4
+              ],
+              "movementCm": [
+                15,
+                10
+              ],
+              "attributes": {
+                "CC": 25,
+                "BS": 5,
+                "PH": 16,
+                "WIP": 5,
+                "ARM": 5,
+                "BTS": 6,
+                "health": 5,
+                "AVA": 1,
+                "S": 6
+              },
+              "healthLabels": {
+                "en": "STR",
+                "es": "VITA"
+              },
+              "characteristics": [
+                "Regular",
+                "Not Impetuous"
+              ],
+              "skills": [
+                "BangBomb (+4)",
+                "Berserk",
+                "CC Attack (+1B)",
+                "Dodge (+2′)",
+                "Frenzy",
+                "Immunity (ARM)",
+                "Immunity (Criticals)",
+                "Natural Born Warrior",
+                "No Cover",
+                "Regeneration",
+                "Super-Jump"
+              ],
+              "weapons": [
+                "Smoke Grenades (+1B)",
+                "CC Weapon (PS=5)"
+              ],
+              "notes": [
+                "English prints a single prime for Dodge; Spanish specifies [[distance:+5:cm]].",
+                "The health column differs between languages."
+              ],
+              "activeTree": [
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "advance"
+                    }
+                  ]
+                },
+                {
+                  "id": "advance",
+                  "kind": "action",
+                  "text": "First half: Super-Jump toward the next victim.",
+                  "edges": [
+                    {
+                      "label": "Then",
+                      "target": "engaged-after"
+                    }
+                  ]
+                },
+                {
+                  "id": "engaged-after",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "smoke-check"
+                    }
+                  ]
+                },
+                {
+                  "id": "smoke-check",
+                  "kind": "decision",
+                  "text": "Has the Slasher thrown smoke?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "dodge"
+                    },
+                    {
+                      "label": "No",
+                      "target": "smoke"
+                    }
+                  ],
+                  "spanishReading": "Has it thrown smoke during this Turn?"
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "dodge",
+                  "kind": "action",
+                  "text": "Dodge toward the next victim.",
+                  "edges": []
+                },
+                {
+                  "id": "smoke",
+                  "kind": "action",
+                  "text": "Throw a Smoke Grenade toward the next victim, within ZoC.",
+                  "edges": []
+                }
+              ],
+              "reactiveTree": [
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "dodge"
+                    }
+                  ]
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "dodge",
+                  "kind": "action",
+                  "text": "Dodge toward the next victim.",
+                  "edges": []
+                }
+              ],
+              "citations": [
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 9
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 9
+                }
+              ]
+            },
+            {
+              "id": "terrifying-morat-hunter",
+              "name": "Terrifying Morat Hunter",
+              "sideId": "slasher",
+              "movementInches": [
+                6,
+                2
+              ],
+              "movementCm": [
+                15,
+                5
+              ],
+              "attributes": {
+                "CC": 23,
+                "BS": 14,
+                "PH": 14,
+                "WIP": 14,
+                "ARM": 3,
+                "BTS": 9,
+                "health": 3,
+                "AVA": 1,
+                "S": 2
+              },
+              "healthLabels": {
+                "en": "STR",
+                "es": "VITA"
+              },
+              "characteristics": [
+                "Regular",
+                "Not Impetuous"
+              ],
+              "skills": [
+                "BS Attack (+1SD)",
+                "Climbing Plus",
+                "Courage",
+                "Dodge ([[distance:+2:inch]])",
+                "Marksmanship",
+                "Martial Arts L3",
+                "Mimetism (-6)",
+                "Multispectral Visor L1",
+                "Stealth",
+                "Triangulated Attack"
+              ],
+              "weapons": [
+                "Viral Tactical Bow (+1SD)",
+                "Drop Bears",
+                "Vorpal CC Weapon"
+              ],
+              "notes": [
+                "Unlimited Drop Bears.",
+                "Both decision trees specify a BS Attack with the Vorpal CC Weapon; no correction is inferred."
+              ],
+              "activeTree": [
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "advance"
+                    }
+                  ]
+                },
+                {
+                  "id": "advance",
+                  "kind": "action",
+                  "text": "First half: Move toward the next victim.",
+                  "edges": [
+                    {
+                      "label": "Then",
+                      "target": "engaged-after"
+                    }
+                  ],
+                  "spanishReading": "First half: Super-Jump toward the next victim."
+                },
+                {
+                  "id": "engaged-after",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "location"
+                    }
+                  ]
+                },
+                {
+                  "id": "location",
+                  "kind": "decision",
+                  "text": "Where is the next victim?",
+                  "edges": [
+                    {
+                      "label": "Outside LoS, outside ZoC",
+                      "target": "move-again"
+                    },
+                    {
+                      "label": "Outside LoS, inside ZoC",
+                      "target": "move-again"
+                    },
+                    {
+                      "label": "Inside LoS, outside ZoC",
+                      "target": "bow"
+                    },
+                    {
+                      "label": "Inside LoS, inside ZoC",
+                      "target": "vorpal"
+                    }
+                  ]
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "move-again",
+                  "kind": "action",
+                  "text": "Second half: Move toward the next victim.",
+                  "edges": []
+                },
+                {
+                  "id": "bow",
+                  "kind": "action",
+                  "text": "Second half: BS Attack with the Tactical Bow.",
+                  "edges": []
+                },
+                {
+                  "id": "vorpal",
+                  "kind": "action",
+                  "text": "Second half: BS Attack with Vorpal (as printed).",
+                  "edges": []
+                }
+              ],
+              "reactiveTree": [
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "visible"
+                    }
+                  ]
+                },
+                {
+                  "id": "visible",
+                  "kind": "decision",
+                  "text": "Active Trooper in LoS?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "bow"
+                    },
+                    {
+                      "label": "No",
+                      "target": "dodge"
+                    }
+                  ]
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "bow",
+                  "kind": "action",
+                  "text": "BS Attack with Tactical Bow.",
+                  "edges": []
+                },
+                {
+                  "id": "dodge",
+                  "kind": "action",
+                  "text": "Dodge toward the next victim.",
+                  "edges": []
+                }
+              ],
+              "citations": [
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 10
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 10
+                }
+              ]
+            },
+            {
+              "id": "terrifying-triphammer",
+              "name": "Terrifying Triphammer",
+              "sideId": "slasher",
+              "movementInches": [
+                4,
+                4
+              ],
+              "movementCm": [
+                10,
+                10
+              ],
+              "attributes": {
+                "CC": 18,
+                "BS": 14,
+                "PH": 16,
+                "WIP": 13,
+                "ARM": 9,
+                "BTS": 9,
+                "health": 5,
+                "AVA": 1,
+                "S": 7
+              },
+              "healthLabels": {
+                "en": "STR",
+                "es": "EST"
+              },
+              "characteristics": [
+                "Regular",
+                "Not Impetuous",
+                "Hackable",
+                "Firewall (-3)"
+              ],
+              "skills": [
+                "BS Attack (AP)",
+                "Dodge (PH=10)",
+                "Hacker [UPGRADE: Trinity (+1SD)]",
+                "Immunity (AP)",
+                "Immunity (Isolated)",
+                "Immunity (Possessed)",
+                "Tactical Awareness"
+              ],
+              "weapons": [
+                "Drop Bears",
+                "Heavy Shotgun (+1SD)",
+                "Heavy Flamethrower",
+                "PARA Mines Dispenser",
+                "Smoke Grenade Launcher",
+                "T2 CC Weapon (PS=6)"
+              ],
+              "notes": [
+                "Unlimited Drop Bears and PARA Mines.",
+                "At each Order start, the prose requires a d20 roll to select the only available weapon in addition to the T2 CC Weapon. The tree places that roll later.",
+                "The Spanish profile and both d20 tables give Heavy Flamethrower (+1B); the English profile omits the modifier."
+              ],
+              "activeTree": [
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "advance"
+                    }
+                  ]
+                },
+                {
+                  "id": "advance",
+                  "kind": "action",
+                  "text": "First half: Move toward the next victim.",
+                  "edges": [
+                    {
+                      "label": "Then",
+                      "target": "engaged-after"
+                    }
+                  ],
+                  "spanishReading": "First half: Super-Jump toward the next victim."
+                },
+                {
+                  "id": "engaged-after",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "weapon-roll"
+                    }
+                  ]
+                },
+                {
+                  "id": "weapon-roll",
+                  "kind": "decision",
+                  "text": "Roll a d20.",
+                  "edges": [
+                    {
+                      "label": "1–4 · Drop Bears",
+                      "target": "drop-bears"
+                    },
+                    {
+                      "label": "5–8 · PARA Mines Dispenser",
+                      "target": "mines"
+                    },
+                    {
+                      "label": "9–12 · Smoke Grenade Launcher",
+                      "target": "smoke"
+                    },
+                    {
+                      "label": "13–16 · Heavy Shotgun (+1SD)",
+                      "target": "shotgun"
+                    },
+                    {
+                      "label": "17–20 · Heavy Flamethrower (+1B)",
+                      "target": "flamethrower"
+                    }
+                  ]
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "drop-bears",
+                  "kind": "action",
+                  "text": "Second half: Throw a Drop Bear toward the next victim within ZoC.",
+                  "edges": []
+                },
+                {
+                  "id": "mines",
+                  "kind": "action",
+                  "text": "Second half: Shoot two PARA Mines toward the next victim, at most [[distance:16:inch]] away.",
+                  "edges": []
+                },
+                {
+                  "id": "smoke",
+                  "kind": "action",
+                  "text": "Second half: Shoot two Smoke Grenades toward the next victim, at most [[distance:16:inch]] away.",
+                  "edges": [],
+                  "spanishReading": "Second half: Fire the Smoke Grenade Launcher toward the next victim, at most [[distance:40:cm]] away; the number of grenades is unspecified."
+                },
+                {
+                  "id": "shotgun",
+                  "kind": "action",
+                  "text": "Second half: BS Attack with Heavy Shotgun; Idle if the next victim is outside LoS.",
+                  "edges": []
+                },
+                {
+                  "id": "flamethrower",
+                  "kind": "action",
+                  "text": "Second half: BS Attack with Heavy Flamethrower; Idle if the next victim is outside LoS.",
+                  "edges": []
+                }
+              ],
+              "reactiveTree": [
+                {
+                  "id": "hacker",
+                  "kind": "decision",
+                  "text": "Active Trooper is a Hacker within ZoC?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "trinity"
+                    },
+                    {
+                      "label": "No",
+                      "target": "engaged"
+                    }
+                  ]
+                },
+                {
+                  "id": "engaged",
+                  "kind": "decision",
+                  "text": "Engaged?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "cc"
+                    },
+                    {
+                      "label": "No",
+                      "target": "visible"
+                    }
+                  ]
+                },
+                {
+                  "id": "visible",
+                  "kind": "decision",
+                  "text": "Active Trooper in LoS?",
+                  "edges": [
+                    {
+                      "label": "Yes",
+                      "target": "shotgun"
+                    },
+                    {
+                      "label": "No",
+                      "target": "dodge"
+                    }
+                  ]
+                },
+                {
+                  "id": "trinity",
+                  "kind": "action",
+                  "text": "Trinity",
+                  "edges": []
+                },
+                {
+                  "id": "cc",
+                  "kind": "action",
+                  "text": "CC Attack",
+                  "edges": []
+                },
+                {
+                  "id": "shotgun",
+                  "kind": "action",
+                  "text": "BS Attack with Heavy Shotgun.",
+                  "edges": []
+                },
+                {
+                  "id": "dodge",
+                  "kind": "action",
+                  "text": "Dodge toward the next victim.",
+                  "edges": []
+                }
+              ],
+              "citations": [
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 11
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 11
+                },
+                {
+                  "sourceId": "survival-horror-en-pdf",
+                  "page": 12
+                },
+                {
+                  "sourceId": "survival-horror-es-pdf",
+                  "page": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "citations": [
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 2,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 2,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 3,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 3,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 4,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 4,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 5,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 5,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 6,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 6,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 7,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 7,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 8,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 8,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 9,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 9,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 10,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 10,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 11,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 11,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-en-pdf",
+          "page": 12,
+          "section": "Survival Horror"
+        },
+        {
+          "sourceId": "survival-horror-es-pdf",
+          "page": 12,
+          "section": "Survival Horror"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewedOn": "2026-12-04"
+      }
+    }
+  ]
+}

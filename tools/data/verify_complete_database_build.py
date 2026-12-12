@@ -62,7 +62,7 @@ def verify(source: Path, expected_sha256: str) -> dict:
             )
             result = build_database_set(args, _build_army)
             report = validate_database_set(destination, require_complete=True)
-            expected_layout = f"v{COMPLETE_RULES_SCHEMA_VERSION}-four-file"
+            expected_layout = f"v{COMPLETE_RULES_SCHEMA_VERSION}-six-file"
             if report != result or report["layout"] != expected_layout:
                 raise ValueError("Complete-build database health disagrees with publication")
             if set(report["sha256"]) != COMPLETE_RUNTIME_FILES:

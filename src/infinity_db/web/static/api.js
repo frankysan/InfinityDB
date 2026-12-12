@@ -130,7 +130,8 @@ export function getScenarios(signal, { collection = "", revision = "" } = {}) {
 }
 
 export function getScenario(scenarioId, armyPoints, signal, { collection = "", revision = "" } = {}) {
-  const params = new URLSearchParams({ army_points: String(armyPoints) });
+  const params = new URLSearchParams();
+  if (armyPoints != null) params.set("army_points", String(armyPoints));
   if (collection) params.set("collection", collection);
   if (revision) params.set("revision", revision);
   return getJson(`/api/scenarios/${encodeURIComponent(scenarioId)}?${params}`, signal);

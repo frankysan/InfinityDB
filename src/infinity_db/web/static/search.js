@@ -32,7 +32,7 @@ function render(items) {
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     const result = document.createElement("li");
-    result.className = "search-result";
+    result.className = "divided-list-item surface-titlebar surface-titlebar--baseline search-result";
     const link = document.createElement("a");
     link.href = item.share_state
       ? shareStateHref(item.href, item.share_state.schema, item.share_state.values)

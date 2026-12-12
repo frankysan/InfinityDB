@@ -107,6 +107,37 @@ def test_live_search_navigation(app: Any, chrome: Any, width: int, has_touch: bo
         page.close()
 
 
+@pytest.mark.parametrize("width", (768, 390))
+def test_initial_pageshow_preserves_active_search(app: Any, chrome: Any, width: int) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, app, ORIGIN)
+    try:
+        page.goto(f"{ORIGIN}/rules")
+        toggle = page.locator(".global-search-toggle")
+        if toggle.is_visible():
+            toggle.click()
+        query = page.locator("#global-search-query")
+        panel = page.locator("#global-search-panel")
+        # Simulate input just before the initial pageshow, in the same event loop turn.
+        query.evaluate("""node => {
+            node.focus();
+            node.value = "Saturation";
+            node.dispatchEvent(new Event("input", { bubbles: true }));
+            window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: false }));
+        }""")
+        panel.locator('a[href="/rules/saturation"]').wait_for(state="visible")
+        assert query.get_attribute("aria-expanded") == "true"
+        window_state = page.evaluate("""() => {
+            window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+            return document.querySelector("[data-global-search]").dataset.open;
+        }""")
+        assert window_state == "false"
+        assert not panel.is_visible()
+        assert query.get_attribute("aria-expanded") == "false"
+    finally:
+        page.close()
+
+
 def test_mobile_editable_control_font_floor(app: Any, chrome: Any) -> None:
     page = chrome.new_page(viewport={"width": 390, "height": 844}, has_touch=True)
     route_browser_page(page, app, ORIGIN)
@@ -120,6 +151,10 @@ def test_mobile_editable_control_font_floor(app: Any, chrome: Any) -> None:
             ("/fireteams", "#fireteam-army"),
         ):
             page.goto(f"{ORIGIN}{path}", wait_until="domcontentloaded")
+            if path == "/orders-aros":
+                page.locator("#developer-mode-toggle").evaluate(
+                    """node => { node.checked = true; node.dispatchEvent(new Event('change')); }"""
+                )
             control = page.locator(selector).first
             control.wait_for(state="attached")
             assert control.evaluate("node => parseFloat(getComputedStyle(node).fontSize)") >= 16

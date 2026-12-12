@@ -86,6 +86,54 @@ def chrome(weapon_app: Any, origin: str, pooled_chromium_browser: Any) -> Iterat
             browser.close()
 
 
+@pytest.mark.parametrize("width", (320, 390, 1440))
+def test_catalog_index_shared_layouts(origin: str, chrome: Any, width: int) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        for path, selector in (
+            ("/", ".landing-link-grid.paired-grid"),
+            ("/skills", "#catalog-table-container"),
+            ("/glossary?q=dodge", "#glossary-list.divided-list"),
+            ("/search?q=dodge", "#search-list.divided-list"),
+            ("/deployed-objects", "#deployed-list.card-grid"),
+        ):
+            page.goto(origin + path, wait_until="domcontentloaded")
+            layout = page.locator(selector)
+            layout.wait_for(state="visible", timeout=30000)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), path
+            if path == "/":
+                assert layout.evaluate(
+                    "node => getComputedStyle(node).gridTemplateColumns.split(' ').length"
+                ) == (2 if width > 760 else 1)
+            elif path == "/skills":
+                field = page.locator("#catalog-search")
+                assert field.evaluate("node => getComputedStyle(node).paddingInlineStart") == "12px"
+                if width <= 390:
+                    assert field.evaluate(
+                        "node => getComputedStyle(node.parentElement).gridColumn"
+                    ) == "1 / -1"
+            elif path.startswith("/search"):
+                assert page.locator("#search-query").evaluate(
+                    "node => getComputedStyle(node).paddingInlineStart"
+                ) == "37px"
+                assert layout.locator(".divided-list-item").count() > 0
+            elif path.startswith("/glossary"):
+                assert layout.locator(".divided-list-item").count() > 0
+            else:
+                assert layout.evaluate(
+                    "node => getComputedStyle(node)"
+                    ".getPropertyValue('--card-grid-min-width').trim()"
+                ) == "360px"
+                summary = layout.locator(".deployed-object-unit-uses summary").first
+                assert "▸" in summary.evaluate(
+                    "node => getComputedStyle(node, '::before').content"
+                )
+                summary.press("Enter")
+                assert summary.evaluate("node => node.parentElement.open")
+    finally:
+        page.close()
+
+
 CASES = (
     ("d-charges", "weapon:d-charges", {"CC Mode", "Demolition Mode"}, {70, 186}),
     ("disco-baller", "weapon:disco-baller", {None, "Disco Ball"}, {71, 186}),
@@ -115,9 +163,15 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
     try:
         page.goto(f"{origin}/weapons/breaker-marksman-rifle", wait_until="domcontentloaded")
         property_link = page.locator(
-            '.weapon-profile a[href="/glossary#weapon-property-breaker"]'
+            '.weapon-card header a.rule-tag--weapon-property'
+            '[href="/glossary#weapon-property-breaker"]'
         ).first
         property_link.wait_for(state="visible", timeout=30000)
+        property_link.hover()
+        tooltip = page.locator("#" + property_link.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.locator("strong").first.inner_text() == "Weapon Property:"
+        assert len(tooltip.inner_text()) > len("Weapon Property:") + 10
         property_link.focus()
         property_link.press("Enter")
         page.wait_for_url(f"{origin}/glossary#weapon-property-breaker", timeout=30000)
@@ -144,7 +198,7 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
         example.press("Enter")
         page.wait_for_url(f"{origin}/weapons/breaker-marksman-rifle", timeout=30000)
         citation = page.locator(
-            "#rule-weapon-breaker-marksman-rifle .rules-source-citations"
+            '[data-rule-source-for="rule-weapon-breaker-marksman-rifle"] .rules-source-citations'
         )
         citation.wait_for(state="visible", timeout=30000)
         source = citation.locator("a").filter(has_text="N5 Core Rules v5.3, p. 180")
@@ -155,7 +209,8 @@ def test_weapon_property_origins_reach_sources_in_normal_browser(
 
         page.goto(f"{origin}/weapons/ap-t2-cc-weapon", wait_until="domcontentloaded")
         property_link = page.locator(
-            '.weapon-profile a[href="/glossary#weapon-property-ap-t2"]'
+            '.weapon-card header a.rule-tag--weapon-property'
+            '[href="/glossary#weapon-property-ap-t2"]'
         ).first
         property_link.wait_for(state="visible", timeout=30000)
         property_link.focus()
@@ -190,26 +245,35 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         assert {card.locator("h4").inner_text() for card in cards.all()} == {
             "Blast Mode", "Hit Mode",
         }
-        for card in cards.all():
-            citation = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
-            assert citation.count() == 1
-            assert "N5 Core Rules v5.3, p. 188" in citation.inner_text()
-            link = citation.locator("a")
-            assert link.get_attribute("href") == (
-                "https://experience.corvusbelli.com/en/infinity/resources"
-            )
-            assert link.get_attribute("target") == "_blank"
-            assert link.get_attribute("rel") == "noopener noreferrer"
+        assert cards.locator(".rules-source-citations").count() == 0
+        citation = page.locator(".weapon-sources > .weapon-chart-source")
+        assert citation.count() == 1
+        assert citation.get_attribute("data-weapon-profiles").split() == [
+            card.get_attribute("data-weapon-profile") for card in cards.all()
+        ]
+        assert citation.inner_text() == "Weapon Chart: N5 Core Rules v5.3, p. 188"
+        assert page.locator(".weapon-sources h3:visible").count() == 0
+        link = citation.locator("a")
+        assert link.get_attribute("href") == (
+            "https://experience.corvusbelli.com/en/infinity/resources"
+        )
+        assert link.get_attribute("target") == "_blank"
+        assert link.get_attribute("rel") == "noopener noreferrer"
 
         page.goto(f"{origin}/weapons/rifle", wait_until="domcontentloaded")
         card = page.locator(".weapon-variant .weapon-profile").first
         card.wait_for(state="visible", timeout=30000)
-        chart = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+        key = card.get_attribute("data-weapon-profile")
+        chart = page.locator(f'.weapon-chart-source[data-weapon-profiles="{key}"]')
         assert "N5 Core Rules v5.3, p. 183" in chart.inner_text()
-        ammunition = card.locator(".weapon-ammunition-effects")
-        ammunition.locator("summary").click()
-        assert ammunition.locator(".weapon-ammunition-effect .detail-source a").count() > 0
-        assert "Weapon Chart:" not in ammunition.inner_text()
+        assert page.locator(".weapon-ammunition-effects").count() == 0
+        ammunition = card.locator('td[data-label="Ammunition"] a')
+        ammunition.hover()
+        tooltip = page.locator("#" + ammunition.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.inner_text().startswith("Ammunition: Normal")
+        assert "Weapon Chart:" not in tooltip.inner_text()
+        page.mouse.move(0, 0)
         assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")
         link = chart.locator("a")
         link.focus()
@@ -227,6 +291,39 @@ def test_reviewed_weapon_chart_sources_reach_exact_modes_in_browser(
         page.close()
 
 
+def test_distinct_weapon_chart_sources_preserve_profile_ownership(
+    origin: str, chrome: Any, weapon_app: Any,
+) -> None:
+    # Simulate one different published location without modifying the database.
+    citations = weapon_app.api.weapon_profile_citations
+    keys = [key for key in citations if key[2] == "Blast Mode"]
+    assert keys
+    revised = dict(citations)
+    for key in keys:
+        revised[key] = {**revised[key], "page": 999}
+    with patch.object(weapon_app.api, "weapon_profile_citations", revised):
+        page = chrome.new_page(viewport={"width": 320, "height": 900})
+        try:
+            page.goto(f"{origin}/weapons/uragan-mrl", wait_until="domcontentloaded")
+            rows = page.locator(".weapon-chart-source")
+            rows.first.wait_for()
+            assert rows.count() == 2
+            blast = rows.filter(has_text="Blast Mode")
+            hit = rows.filter(has_text="Hit Mode")
+            assert "p. 999" in blast.inner_text()
+            assert "p. 188" in hit.inner_text()
+            for mode, row in [("Blast Mode", blast), ("Hit Mode", hit)]:
+                card = page.locator(".weapon-profile").filter(
+                    has=page.locator("h4", has_text=mode)
+                )
+                assert row.get_attribute("data-weapon-profiles") == card.get_attribute(
+                    "data-weapon-profile"
+                )
+            assert page.evaluate("() => document.documentElement.scrollWidth <= innerWidth + 1")
+        finally:
+            page.close()
+
+
 def test_missing_weapon_chart_publication_is_visible_in_browser(
     origin: str, chrome: Any, weapon_app: Any,
 ) -> None:
@@ -236,7 +333,9 @@ def test_missing_weapon_chart_publication_is_visible_in_browser(
             page.goto(f"{origin}/weapons/rifle", wait_until="domcontentloaded")
             card = page.locator(".weapon-variant .weapon-profile").first
             card.wait_for(state="visible", timeout=30000)
-            citation = card.locator(".rules-source-citations").filter(has_text="Weapon Chart:")
+            key = card.get_attribute("data-weapon-profile")
+            assert card.locator(".rules-source-citations").count() == 0
+            citation = page.locator(f'.weapon-chart-source[data-weapon-profiles="{key}"]')
             assert citation.inner_text() == "Weapon Chart: Unavailable."
             assert citation.locator("a").count() == 0
         finally:
@@ -324,6 +423,54 @@ def test_equipment_glossary_reaches_cited_detail_with_keyboard(
         page.close()
 
 
+@pytest.mark.parametrize("width", (1440, 390))
+def test_glossary_filter_preserves_focused_matching_link(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(f"{origin}/glossary", wait_until="domcontentloaded")
+        link = page.locator('#equipment-tinbot header a[href="/equipment/tinbot"]')
+        link.wait_for(state="visible")
+        previous_count = page.locator("#glossary-count").inner_text()
+        previous_ids = page.locator("#glossary-list > article").evaluate_all(
+            "nodes => nodes.map(node => node.id)"
+        )
+        # Focus a matching result before the pending debounced render executes.
+        page.evaluate("""() => {
+            const search = document.querySelector("#glossary-search");
+            search.focus();
+            search.value = "TinBot";
+            search.dispatchEvent(new Event("input", { bubbles: true }));
+            document.querySelector('#equipment-tinbot header a').focus();
+        }""")
+        page.wait_for_function(
+            "previous => document.querySelector('#glossary-count').textContent !== previous",
+            arg=previous_count,
+        )
+        assert link.evaluate("node => document.activeElement === node")
+        assert page.locator("#glossary-list > article").count() < len(previous_ids)
+        # Re-expanding must restore source order without moving the retained link.
+        page.evaluate("""() => {
+            const search = document.querySelector("#glossary-search");
+            search.value = "";
+            search.dispatchEvent(new Event("input", { bubbles: true }));
+        }""")
+        page.wait_for_function(
+            "previous => document.querySelector('#glossary-count').textContent === previous",
+            arg=previous_count,
+        )
+        assert page.locator("#glossary-list > article").evaluate_all(
+            "nodes => nodes.map(node => node.id)"
+        ) == previous_ids
+        assert link.evaluate("node => document.activeElement === node")
+        page.keyboard.press("Enter")
+        page.wait_for_url(f"{origin}/equipment/tinbot")
+        page.locator("#rule-equipment-tinbot").wait_for(state="visible")
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", [1440, 390])
 @pytest.mark.parametrize(("slug", "rule_id", "modes", "pages"), CASES)
 def test_pinned_weapon_modes_rules_links_and_citations(
@@ -373,9 +520,11 @@ def test_pinned_weapon_modes_rules_links_and_citations(
         article = page.locator(f'[id="rule-{rule_id.replace(":", "-")}"]')
         article.wait_for(state="visible", timeout=10000)
         assert article.count() == 1
-        visible_text = article.inner_text()
-        assert all(f"p. {number}" in visible_text for number in pages)
-        assert "[[" not in visible_text  # Maintained semantic links must render as UI.
+        identity = f"rule-{rule_id.replace(':', '-')}"
+        sources = page.locator(f'[data-rule-source-for="{identity}"]')
+        relations = page.locator(f'[data-rule-relation-for="{identity}"]')
+        assert all(f"p. {number}" in sources.inner_text() for number in pages)
+        assert "[[" not in page.locator("#item-content").inner_text()
         for relation in rule.get("display_relations", []):
             if not relation.get("presentation"):
                 continue
@@ -384,7 +533,7 @@ def test_pinned_weapon_modes_rules_links_and_citations(
             if not href and reference.get("catalog") and reference.get("id"):
                 href = f"/{reference['catalog']}/{reference['id']}"
             if href:
-                assert article.locator(".rules-relations a").evaluate_all(
+                assert relations.locator(".rules-relations a").evaluate_all(
                     "(links, href) => links.some(link => link.getAttribute('href') === href)",
                     href,
                 ), (slug, width, relation["record"]["id"], href)
@@ -462,6 +611,16 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
         cards = page.locator(".weapon-variant .weapon-profile")
         cards.first.wait_for(state="visible", timeout=30000)
         assert cards.count() == len(modes), (slug, width)
+        family = page.locator(".weapon-card")
+        assert family.count() == 1
+        assert family.locator(".weapon-mode").count() == len(modes)
+        assert family.locator(".weapon-mode-header > h4").count() == len(modes)
+        assert family.locator(".weapon-ammunition-effects, .rules-source-citations").count() == 0
+        assert family.evaluate(
+            """card => [...card.querySelectorAll('.table-viewport')].every(
+                table => table.scrollWidth <= table.clientWidth + 1
+            )"""
+        ), (slug, width)
         for card, (name, ammo, burst, ps, saving, required, forbidden) in zip(
             cards.all(), modes, strict=True,
         ):
@@ -474,14 +633,14 @@ def test_multi_weapon_modes_stay_separate_in_normal_browser(
             if required is not None:
                 assert required in text, (slug, width, name, required)
             else:
-                assert not card.locator(".weapon-data-heading").filter(
-                    has_text="Traits"
-                ).count(), (slug, width, name)
+                assert not card.locator(".weapon-mode-header .rule-tag--trait").count(), (
+                    slug, width, name
+                )
             assert forbidden not in text, (slug, width, name, forbidden)
         rule = page.locator(f'#rule-weapon-{slug}')
         rule.wait_for(state="visible", timeout=30000)
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -558,8 +717,8 @@ def test_blast_and_hit_weapon_modes_keep_effects_separate_in_browser(
                 ), (slug, mode)
         rule = page.locator(f"#rule-weapon-{slug}")
         rule.wait_for(state="visible", timeout=30000)
-        assert f"p. {page_number}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {page_number}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -601,6 +760,15 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
         profile = page.locator(".weapon-variant .weapon-profile")
         profile.wait_for(state="visible", timeout=30000)
         assert profile.count() == 1, (slug, width)
+        assert profile.locator("h4.sr-only").count() == 1
+        card_title = page.locator(".weapon-card > header h2").inner_text()
+        repeated_headings = page.locator("#item-content :is(h2,h3,h4)").evaluate_all(
+            """(headings, title) => headings.filter(heading =>
+                heading.textContent === title && !heading.closest('.sr-only')
+            ).map(heading => heading.outerHTML + " in " + heading.parentElement.className)""",
+            card_title,
+        )
+        assert len(repeated_headings) == 1, (slug, width, repeated_headings)
         statline = profile.locator(".weapon-statline tbody tr").first
         expected = {
             "Ammunition": "N",
@@ -612,19 +780,35 @@ def test_k1_weapon_profiles_keep_normal_ammunition_and_arm_zero_in_browser(
             assert statline.locator(
                 f'td[data-label="{label}"]'
             ).inner_text() == value, (slug, width, label)
-        traits = profile.locator(".weapon-data-row").filter(
-            has=page.locator(".weapon-data-heading", has_text="Traits")
+        badges = page.locator(".weapon-card > header .weapon-header-badges")
+        traits = badges.locator(".rule-tag--trait").all_text_contents()
+        assert "Anti-materiel" in traits
+        assert any("Suppressive Fire" in trait for trait in traits) is suppressive, (slug, width)
+        trait = badges.locator(".rule-tag--trait").filter(has_text="Anti-materiel")
+        trait.hover()
+        tooltip = page.locator("#" + trait.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.locator("strong").first.inner_text() == "Trait:"
+        assert "no separate definition" not in tooltip.inner_text()
+        assert len(tooltip.inner_text()) > len("Trait:") + 10
+        colors = badges.locator(".rule-tag").evaluate_all(
+            "nodes => nodes.map(node => getComputedStyle(node).boxShadow)"
         )
-        assert "Anti-materiel" in profile.inner_text()
-        assert ("Suppressive Fire" in traits.inner_text()
-                if traits.count() else False) is suppressive, (slug, width)
+        assert len(set(colors)) == 2, (slug, width, colors)
+        assert not profile.locator(".rule-tag--trait, .rule-tag--weapon-property").count()
+        assert badges.locator(
+            'a.rule-tag--weapon-property[href="/glossary#weapon-property-k1"]'
+        ).count() == 1
+        assert page.locator("#item-content").evaluate(
+            "node => parseFloat(getComputedStyle(node).rowGap) >= 20"
+        ), (slug, width)
         rule = page.locator(f"#rule-weapon-{slug}")
         rule.wait_for(state="visible", timeout=30000)
         summary = rule.inner_text()
         assert "not a separate K1 Ammunition" in summary, (slug, width)
         assert "ARM/2" in summary, (slug, width)
-        assert f"p. {source_page}" in rule.locator(
-            ".rules-source-citations"
+        assert f"p. {source_page}" in page.locator(
+            f'[data-rule-source-for="rule-weapon-{slug}"] .rules-source-citations'
         ).inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
@@ -754,20 +938,793 @@ def _expected_weapon_trait_groups(profile: dict[str, Any]) -> dict[str, str]:
 
 def _rendered_weapon_trait_groups(card: Any) -> dict[str, str]:
     return card.evaluate(
-        """card => Object.fromEntries(
-          [...card.querySelectorAll('.weapon-data-row')]
-            .flatMap(row => {
-              const heading = row.querySelector('.weapon-data-heading')?.textContent ?? '';
+        """card => {
+          const groups = Object.fromEntries(
+            [...card.querySelectorAll('.data-row')].flatMap(row => {
+              const heading = row.querySelector('.data-row-heading')?.textContent ?? '';
               if (!['Traits', 'Labels', 'States', 'Properties'].includes(heading)) {
                 return [];
               }
               return [[
                 heading,
-                row.querySelector('.weapon-data-value')?.innerText.trim() ?? ''
+                row.querySelector('.data-row-value')?.innerText
+                  .trim().replace(/\\s+/g, ' ') ?? ''
               ]];
             })
-        )"""
+          );
+          const family = card.closest('.weapon-card');
+          const header = family?.querySelector(
+            '.weapon-header-badges[data-weapon-profile="' + card.dataset.weaponProfile + '"]'
+          );
+          const traits = [...(header?.querySelectorAll('.rule-tag--trait') ?? [])]
+            .map(badge => badge.textContent);
+          if (traits.length) groups.Traits = traits.join(' · ');
+          return groups;
+        }"""
     )
+
+
+@pytest.mark.parametrize(("width", "theme"), ((1440, "light"), (390, "dark"), (320, "light")))
+def test_standard_components_are_context_independent(
+    origin: str, chrome: Any, width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    page.add_init_script(
+        f"sessionStorage.setItem('infinity-db-theme', '{theme}');"
+        "sessionStorage.setItem('infinity-db-developer-mode', 'true');"
+    )
+    try:
+        page.goto(f"{origin}/component-gallery", wait_until="domcontentloaded")
+        gallery = page.locator("#component-gallery")
+        gallery.wait_for(state="visible")
+        page.locator("#gallery-definition .state-card").wait_for(state="visible")
+        result = page.evaluate("""() => {
+            const properties = [
+                "marginBlockStart", "marginBlockEnd", "marginInlineStart", "marginInlineEnd",
+                "paddingBlockStart", "paddingBlockEnd", "paddingInlineStart", "paddingInlineEnd",
+                "rowGap", "columnGap", "fontFamily", "fontSize", "fontWeight", "lineHeight",
+                "letterSpacing", "color", "backgroundColor", "borderBlockStartWidth",
+                "borderBlockStartColor", "borderRadius"
+            ];
+            const selectors = [
+                "#gallery-definition > .skill-reference-entry",
+                "#gallery-definition > .state-reference-entry",
+                "#gallery-definition > .equipment-reference-entry",
+                "#gallery-definition .rules-relations",
+                "#gallery-catalog-cards",
+                "#gallery-inset-panel",
+                "#gallery-section-stack",
+                "#gallery-paired-fields",
+                "#gallery-fact-list",
+                ".fact-list--paired",
+                ".data-row--compact",
+                ".detail-badges .button",
+                ".reference-detail-section"
+            ];
+            const host = document.createElement("div");
+            host.style.cssText = "position:absolute;left:0;top:0;width:280px;" +
+                "visibility:hidden;pointer-events:none";
+            document.body.append(host);
+            const wrappers = [
+                "",
+                "rules-reference",
+                "rules-card-stack",
+                "reference-detail-content",
+                "surface-body surface-body--inset section-stack section-stack--compact"
+            ];
+            const snapshot = root => [root, ...root.querySelectorAll(
+                ".rule-definition-card, .rules-card-titlebar, .surface-title, " +
+                ".detail-heading, .detail-fact-heading, .detail-list, .detail-copy, " +
+                ".detail-source, .rules-relations, .rules-relation-group, " +
+                ".rules-relation-group-heading, .reference-source-group, " +
+                ".surface-body, .card-grid, .section-stack, .fact-list--paired, " +
+                ".field, .button, .data-row, .data-row-heading, .data-row-value"
+            )].map(node => properties.map(property => getComputedStyle(node)[property]));
+            const differences = [];
+            let checked = 0;
+            for (const selector of selectors) {
+                const original = document.querySelector(selector);
+                if (!original) continue;
+                let baseline;
+                for (const context of wrappers) {
+                    const wrapper = document.createElement("div");
+                    wrapper.className = context;
+                    if (context) {
+                        for (const token of [
+                            "--surface-body-gap", "--surface-body-padding", "--card-grid-gap",
+                            "--card-grid-min-width", "--section-stack-gap", "--fact-pair-gap",
+                            "--data-row-padding", "--field-gap", "--button-padding",
+                            "--button-min-height", "--reference-section-gap"
+                        ]) wrapper.style.setProperty(token, "99px");
+                    }
+                    const clone = original.cloneNode(true);
+                    wrapper.append(clone);
+                    host.append(wrapper);
+                    const current = snapshot(clone);
+                    if (!baseline) baseline = current;
+                    else for (let i = 0; i < current.length; i++) {
+                        for (let j = 0; j < properties.length; j++) {
+                            if (current[i][j] !== baseline[i][j]) differences.push({
+                                selector, context, element: i, property: properties[j],
+                                expected: baseline[i][j], actual: current[i][j]
+                            });
+                        }
+                    }
+                    wrapper.remove();
+                }
+                checked++;
+            }
+            host.remove();
+            return { checked, differences };
+        }""")
+        assert result["checked"] >= 10, result
+        assert result["differences"] == [], result
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 390, 320))
+def test_component_gallery_respects_developer_mode(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(f"{origin}/component-gallery", wait_until="domcontentloaded")
+        gallery = page.locator("#component-gallery")
+        notice = page.locator("#gallery-disabled")
+        link = page.locator('nav a[href="/component-gallery"]')
+        assert not gallery.is_visible()
+        assert notice.is_visible()
+        assert not link.is_visible()
+        page.locator("#developer-mode-toggle").evaluate(
+            """node => { node.checked = true; node.dispatchEvent(new Event('change')); }"""
+        )
+        gallery.wait_for(state="visible")
+        assert not notice.is_visible()
+        inventory = gallery.locator("#gallery-inventory-status")
+        assert "no unclassified style names" in inventory.inner_text(), (
+            inventory.inner_text(),
+            gallery.locator("#gallery-unclassified").all_text_contents(),
+        )
+        standard = gallery.locator("#gallery-standard")
+        nonstandard = gallery.locator("#gallery-non-standard")
+        assert standard.locator("[data-gallery-category='standard']").count() >= 8
+        exceptions = nonstandard.locator("[data-gallery-category='non-standard']")
+        assert exceptions.count() >= 14
+        assert exceptions.evaluate_all(
+            """nodes => nodes.every(node =>
+                node.textContent.includes('Primary use:') &&
+                node.textContent.includes('Standard bases:') &&
+                node.textContent.includes('Intended overrides:') &&
+                node.textContent.includes('Why non-standard:') &&
+                node.textContent.includes('Used in:') &&
+                [...node.querySelectorAll('a[href^="#gallery-"]')].length > 0 &&
+                [...node.querySelectorAll('a[href^="#gallery-"]')].every(link =>
+                    document.querySelector(link.getAttribute('href'))
+                        ?.closest('[data-gallery-category="standard"]')
+                ) &&
+                node.querySelector('a[href]') &&
+                node.querySelector('details code')
+            )"""
+        )
+        search = gallery.locator("#gallery-filter")
+        search.fill("scenario-decision-edge")
+        assert gallery.locator("[data-gallery-family]:visible").count() == 1
+        assert gallery.locator("[data-gallery-family='decision']").is_visible()
+        search.fill("")
+        # Verify that a change to the actual base rule reaches extensions
+        # without requiring changes to their domain-specific selectors.
+        assert gallery.evaluate(
+            """gallery => {
+                const selectors = [
+                    '[aria-labelledby="gallery-surface-heading"] .rule-comparison-grid > .surface',
+                    '[data-gallery-sample="decision"] .scenario-decision-node',
+                    '[data-gallery-sample="objects"] .deployed-object-entry',
+                    '[data-gallery-sample="unit-context"] .unit-history-date',
+                    '[data-gallery-sample="unit-list"] .unit-extended-profile',
+                    '[data-gallery-sample="unit-filter"] .unit-multi-panel'
+                ];
+                const samples = selectors.map(selector => gallery.querySelector(selector));
+                if (samples.some(node => !node)) return false;
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.surface');
+                if (!base) return false;
+                const original = base.style.getPropertyValue('border-radius');
+                const priority = base.style.getPropertyPriority('border-radius');
+                try {
+                    base.style.setProperty('border-radius', '19px');
+                    return samples.every(node => getComputedStyle(node).borderRadius === '19px');
+                } finally {
+                    base.style.setProperty('border-radius', original, priority);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const controls = [...gallery.querySelectorAll(
+                    '[data-gallery-sample="unit-filter"] .field-control'
+                )];
+                const native = gallery.querySelector('[data-gallery-sample="unit-filter"] select');
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === 'select, input, .field-control');
+                if (!native || !base || controls.length !== 2) return false;
+                const original = base.style.getPropertyValue('border-radius');
+                try {
+                    base.style.setProperty('border-radius', '17px');
+                    return [native, ...controls].every(node =>
+                        getComputedStyle(node).borderRadius === '17px'
+                    );
+                } finally {
+                    base.style.setProperty('border-radius', original);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const selectors = [
+                    '#gallery-data-rows .data-row-heading',
+                    '[data-gallery-sample="weapon"] .data-row-heading',
+                    '[data-gallery-sample="objects"] .data-row-heading'
+                ];
+                const samples = selectors.map(selector => gallery.querySelector(selector));
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.data-row-heading');
+                if (!base || samples.some(node => !node)) return false;
+                const original = base.style.getPropertyValue('font-size');
+                try {
+                    base.style.setProperty('font-size', '19px');
+                    return samples.every(node => getComputedStyle(node).fontSize === '19px');
+                } finally {
+                    base.style.setProperty('font-size', original);
+                }
+            }"""
+        )
+        assert gallery.evaluate(
+            """gallery => {
+                const controls = [...gallery.querySelectorAll(
+                    '[data-gallery-sample="unit-filter"] button.button'
+                )];
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.button');
+                if (!base || controls.length !== 4) return false;
+                const original = base.style.getPropertyValue('font-weight');
+                try {
+                    base.style.setProperty('font-weight', '700');
+                    // Inline actions deliberately inherit the surrounding label's weight.
+                    return controls.filter(node => !node.classList.contains('button--inline'))
+                        .every(node => getComputedStyle(node).fontWeight === '700');
+                } finally {
+                    base.style.setProperty('font-weight', original);
+                }
+            }"""
+        )
+        # Production tag renderers must share the surface frame even while their
+        # tooltips retain a compact radius, stronger border and raised shadow.
+        assert gallery.evaluate(
+            """gallery => {
+                const previews = [...gallery.querySelectorAll(
+                    '#gallery-tags .maintained-reference-tooltip'
+                )];
+                const base = [...document.styleSheets].flatMap(sheet => [...sheet.cssRules])
+                    .find(rule => rule.selectorText === '.surface');
+                if (!base || previews.length === 0) return false;
+                const original = base.style.getPropertyValue('background');
+                try {
+                    base.style.setProperty('background', 'rgb(17, 34, 51)');
+                    return previews.every(node =>
+                        node.matches('.surface.surface--raised') &&
+                        getComputedStyle(node).backgroundColor === 'rgb(17, 34, 51)'
+                    );
+                } finally {
+                    base.style.setProperty('background', original);
+                }
+            }"""
+        )
+        assert gallery.locator(".skill-card.reference-card.rule-definition-card").count() == 1
+        state_card = gallery.locator(".state-card.reference-card.rule-definition-card")
+        assert state_card.count() == 1
+        assert state_card.locator(".detail-fact-heading").all_inner_texts() == [
+            "Activation", "Effects", "Restrictions", "Cancellation",
+        ]
+        fact_group = gallery.locator(".skill-card .detail-fact-group").first
+        assert fact_group.evaluate("node => getComputedStyle(node).display") == "grid"
+        assert gallery.locator("#gallery-skill-types .skill-category-badge").count() == 6
+        section = gallery.get_by_role("heading", name="Section heading", exact=True)
+        fact = gallery.get_by_role("heading", name="Fact heading", exact=True)
+        assert section.evaluate("node => getComputedStyle(node).fontSize") == "17px"
+        assert fact.evaluate("node => getComputedStyle(node).fontSize") == "15px"
+        tags = gallery.locator(
+            "#gallery-skill-types .skill-category-badge, #gallery-tags .rule-tag"
+        )
+        assert tags.count() == 9
+        assert tags.evaluate_all(
+            "nodes => nodes.every(node => getComputedStyle(node).fontFamily.includes('Oxanium'))"
+        )
+        profile_tags = standard.locator("#gallery-profile-tags .rule-tag")
+        assert profile_tags.count() == 7
+        assert profile_tags.evaluate_all(
+            """nodes => {
+                const reference = getComputedStyle(
+                    document.querySelector('#gallery-tags .rule-tag')
+                );
+                const properties = [
+                    'fontFamily', 'fontSize', 'fontWeight', 'minHeight',
+                    'padding', 'borderRadius', 'backgroundColor', 'color'
+                ];
+                return nodes.every(node => {
+                    const style = getComputedStyle(node);
+                    return properties.every(key => style[key] === reference[key]) &&
+                        style.boxShadow.includes('1.5px');
+                });
+            }"""
+        )
+        assert profile_tags.evaluate_all(
+            "nodes => new Set(nodes.map(node => getComputedStyle(node).boxShadow)).size === 7"
+        )
+        for tag, prefix in (
+            (profile_tags.first, "Availability:"),
+            (profile_tags.last, "Division:"),
+        ):
+            tag.focus()
+            tooltip = page.locator("#" + tag.get_attribute("aria-describedby"))
+            assert tooltip.is_visible()
+            assert tooltip.inner_text().startswith(prefix)
+        page.locator("#gallery-filter").focus()
+        surfaces = gallery.locator('[aria-labelledby="gallery-surface-heading"]')
+        headers = surfaces.locator(".surface > .surface-titlebar--subtle:first-child")
+        assert headers.count() == 3
+        assert headers.evaluate_all(
+            """nodes => nodes.every(node => {
+                const style = getComputedStyle(node);
+                const parent = getComputedStyle(node.parentElement);
+                return parseFloat(style.borderTopLeftRadius) ===
+                    parseFloat(parent.borderTopLeftRadius) - parseFloat(parent.borderTopWidth)
+                    && style.borderTopLeftRadius === style.borderTopRightRadius
+                    && style.borderBottomWidth === '1px'
+                    && parent.overflow === 'visible'
+                    && style.fontFamily.startsWith('Oxanium')
+                    && style.fontSize === getComputedStyle(document.documentElement).fontSize
+                    && parseFloat(style.fontSize) >= parseFloat(
+                        getComputedStyle(node.nextElementSibling).fontSize
+                    );
+            })"""
+        )
+        assert surfaces.locator(".surface-title:not(.surface-title--reference)").evaluate_all(
+            """nodes => nodes.every(node => {
+                const style = getComputedStyle(node);
+                return style.fontFamily.startsWith("Oxanium") &&
+                    style.fontSize === getComputedStyle(document.documentElement).fontSize &&
+                    parseFloat(style.fontSize) >= parseFloat(
+                        getComputedStyle(node.nextElementSibling).fontSize
+                    );
+            })"""
+        )
+        reference_title = surfaces.locator(".surface-title--reference")
+        assert reference_title.evaluate(
+            """node => {
+                const style = getComputedStyle(node);
+                return style.fontFamily.startsWith("Oxanium") &&
+                    parseFloat(style.fontSize) > parseFloat(
+                        getComputedStyle(document.documentElement).fontSize
+                    );
+            }"""
+        )
+        scenario = gallery.locator('[data-gallery-sample="scenario"]')
+        assert scenario.locator(".scenario-setup-card").get_by_role(
+            "heading", name="Forces and table",
+        ).is_visible()
+        assert scenario.locator(".scenario-marker-dimensions").get_by_role(
+            "heading", name="Physical marker sizes",
+        ).is_visible()
+        assert scenario.locator(".scenario-fact--source-conflict").count() == 1
+        assert "40 mm diameter" in scenario.locator(".scenario-marker-dimensions").inner_text()
+        assert scenario.locator(".scenario-setup-grid > .section-stack > .surface").count() == 2
+        assert scenario.locator(".scenario-setup-grid > .scenario-map-card").count() == 1
+        assert scenario.locator(
+            ".scenario-setup-card, .scenario-marker-dimensions, .scenario-map-card"
+        ).evaluate_all(
+            """nodes => {
+                const base = document.querySelector(
+                    '[aria-labelledby="gallery-surface-heading"] .rule-comparison-grid > .surface'
+                );
+                return nodes.length === 3 && nodes.every(node =>
+                    ['border', 'borderRadius', 'backgroundColor', 'boxShadow'].every(property =>
+                        getComputedStyle(node)[property] === getComputedStyle(base)[property]
+                    ) &&
+                    ['fontFamily', 'fontSize', 'fontWeight', 'lineHeight', 'padding',
+                     'backgroundColor', 'color'].every(property =>
+                        getComputedStyle(node.firstElementChild)[property] ===
+                        getComputedStyle(base.firstElementChild)[property]
+                    )
+                );
+            }"""
+        )
+        objectives = scenario.locator(".scenario-objective")
+        assert objectives.count() == 3
+        assert objectives.locator("header .rule-tag--objective-points").all_inner_texts() == [
+            "2 OP max", "6 OP max", "3 OP max",
+        ]
+        timing = objectives.locator(".surface-body .rule-tag--objective-timing")
+        assert timing.all_inner_texts() == [
+            "Scored immediately", "End of each Game Round", "End of game",
+        ]
+        round_caps = objectives.locator(".surface-body .rule-tag--objective-points")
+        assert round_caps.all_inner_texts() == ["2 OP max per round"]
+        assert objectives.locator(".scenario-awards li > strong:first-child").all_inner_texts() == [
+            "2 OP", "2 OP", "3 OP", "1 OP",
+        ]
+        assert objectives.evaluate_all(
+            """nodes => nodes.every(node => {
+                const header = node.querySelector('header');
+                const title = header.firstElementChild.getBoundingClientRect();
+                const tag = header.querySelector('.rule-tag').getBoundingClientRect();
+                return tag.left >= title.right - 1 &&
+                    Math.abs(title.top - tag.top) <= 1 &&
+                    tag.right <= header.getBoundingClientRect().right;
+            })"""
+        )
+        assert timing.evaluate_all(
+            """nodes => {
+                const root = document.documentElement;
+                const original = root.dataset.theme;
+                try {
+                    return ['light', 'dark'].every(theme => {
+                        root.dataset.theme = theme;
+                        return new Set(nodes.map(node =>
+                            getComputedStyle(node).backgroundColor
+                        )).size === 3;
+                    });
+                } finally {
+                    if (original === undefined) delete root.dataset.theme;
+                    else root.dataset.theme = original;
+                }
+            }"""
+        )
+        cards = gallery.locator("#gallery-catalog-cards > .catalog-card")
+        assert cards.count() == 2
+        first, second = cards.nth(0).bounding_box(), cards.nth(1).bounding_box()
+        assert first is not None and second is not None
+        actions = gallery.locator("#gallery-catalog-cards .catalog-card-actions")
+        if width == 1440:
+            assert abs(first["y"] - second["y"]) <= 1
+            assert second["x"] >= first["x"] + first["width"]
+            assert actions.evaluate_all(
+                "nodes => Math.abs(nodes[0].getBoundingClientRect().bottom - "
+                "nodes[1].getBoundingClientRect().bottom) <= 1"
+            )
+        else:
+            assert second["y"] >= first["y"] + first["height"]
+            assert actions.first.evaluate(
+                "node => getComputedStyle(node).flexDirection"
+            ) == "column"
+        fields = gallery.locator("#gallery-paired-fields > .field")
+        assert fields.count() == 2
+        labels = gallery.locator("#gallery-paired-fields label")
+        assert labels.evaluate_all(
+            "nodes => getComputedStyle(nodes[0]).fontSize === getComputedStyle(nodes[1]).fontSize"
+        )
+        first_field, second_field = fields.nth(0).bounding_box(), fields.nth(1).bounding_box()
+        assert first_field is not None and second_field is not None
+        if width == 1440:
+            assert abs(first_field["y"] - second_field["y"]) <= 1
+        else:
+            assert second_field["y"] >= first_field["y"] + first_field["height"]
+        divided = gallery.locator("#gallery-divided-list .divided-list").first
+        assert divided.evaluate("node => getComputedStyle(node).gap") == "1px"
+        tiles = gallery.locator("#gallery-result-tiles")
+        assert tiles.evaluate("node => node.scrollWidth <= node.clientWidth + 1")
+        assert tiles.locator(".divided-list-item").first.evaluate(
+            "node => getComputedStyle(node).flexWrap"
+        ) == "wrap"
+        configuration = gallery.locator("#gallery-configuration")
+        assert configuration.evaluate("node => getComputedStyle(node).flexDirection") == (
+            "row" if width > 760 else "column"
+        )
+        facts = gallery.locator("#gallery-fact-list")
+        assert facts.locator(".fact-list--compact .fact-row").count() == 2
+        assert facts.locator(".fact-list--statistics .fact-row").count() == 4
+        assert facts.locator(".fact-list--statistics dd").first.evaluate(
+            "node => getComputedStyle(node).textAlign"
+        ) == "center"
+        assert facts.locator(".surface-body--ruled").evaluate(
+            "node => getComputedStyle(node).borderTopWidth"
+        ) == "1px"
+        disclosure_example = gallery.locator("#gallery-disclosure")
+        toggle = disclosure_example.locator("summary")
+        assert "▸" in toggle.evaluate("node => getComputedStyle(node, '::before').content")
+        toggle.focus()
+        assert toggle.evaluate("node => node.matches(':focus-visible')")
+        toggle.press("Enter")
+        assert disclosure_example.evaluate("node => node.open")
+        assert "▾" in toggle.evaluate("node => getComputedStyle(node, '::before').content")
+        toggle.press("Space")
+        assert not disclosure_example.evaluate("node => node.open")
+        stack = gallery.locator("#gallery-section-stack")
+        assert stack.evaluate("node => getComputedStyle(node).rowGap") == "20px"
+        assert stack.locator(".surface-titlebar").evaluate(
+            "node => getComputedStyle(node).flexDirection"
+        ) == ("column" if width <= 600 else "row")
+        inset = gallery.locator("#gallery-inset-panel")
+        assert inset.evaluate("node => getComputedStyle(node).paddingLeft") == (
+            "24px" if width > 700 else "16px"
+        )
+        assert inset.evaluate("node => getComputedStyle(node).rowGap") == "16px"
+        assert inset.locator("p.detail-copy").evaluate(
+            "node => getComputedStyle(node).marginTop"
+        ) == "0px"
+        note = gallery.locator("#gallery-supplementary")
+        assert note.locator(".surface-note--before").evaluate(
+            "node => getComputedStyle(node).borderBottomWidth"
+        ) == "1px"
+        assert note.locator(".surface-note--after").evaluate(
+            "node => getComputedStyle(node).borderTopWidth"
+        ) == "1px"
+        single = gallery.locator("#gallery-single-filter .field")
+        assert single.evaluate("node => node.offsetWidth <= 420")
+        assert single.evaluate("node => node.offsetWidth <= node.parentElement.clientWidth")
+        profile_layout = gallery.locator("#gallery-profile-layout")
+        assert profile_layout.locator(".unit-army-profile").evaluate(
+            "node => node.closest('.unit-detail') === null"
+        )
+        profile_tables = profile_layout.locator(".data-table--profile-detail")
+        assert profile_tables.count() == 2
+        for profile_table in profile_tables.all():
+            detail_row = profile_table.locator("tbody tr:not(.profile-summary)").first
+            if width > 600 or width <= 400:
+                assert detail_row.evaluate("node => getComputedStyle(node).display") == (
+                    "grid" if width <= 400 else "table-row"
+                )
+            if width <= 400:
+                label = detail_row.locator("th").bounding_box()
+                value = detail_row.locator("td").bounding_box()
+                assert label is not None and value is not None
+                assert value["y"] >= label["y"] + label["height"] - 1
+        army_summary = profile_layout.locator(".unit-army-profile > summary")
+        assert "▾" in army_summary.evaluate("node => getComputedStyle(node, '::before').content")
+        army_summary.press("Enter")
+        assert not profile_layout.locator(".unit-army-profile").evaluate("node => node.open")
+        army_summary.press("Enter")
+        assert profile_layout.locator(".unit-army-profile").evaluate("node => node.open")
+        native = gallery.locator("#gallery-native-statistics")
+        stacked = gallery.locator("#gallery-stacked-statistics")
+        assert native.locator("tbody tr").evaluate(
+            "node => getComputedStyle(node).display"
+        ) == "table-row"
+        assert stacked.locator("tbody tr").evaluate(
+            "node => getComputedStyle(node).display"
+        ) == ("grid" if width <= 600 else "table-row")
+        assert stacked.locator("thead").is_visible() == (width > 600)
+        assert stacked.locator("td").first.evaluate(
+            "node => getComputedStyle(node, '::before').content"
+        ) == ('"Ammunition"' if width <= 600 else "none")
+        assert native.evaluate("node => node.parentElement.scrollWidth >= node.offsetWidth")
+        fixed = gallery.locator("#gallery-fixed-comparison")
+        assert fixed.evaluate("node => getComputedStyle(node).tableLayout") == "fixed"
+        assert fixed.locator("tbody td").first.evaluate(
+            "node => getComputedStyle(node).verticalAlign"
+        ) == "top"
+        usage = gallery.locator("#gallery-unit-usage .table-viewport table")
+        assert usage.locator("caption").text_content() == "Sample Unit usage"
+        assert usage.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
+        assert usage.locator("tbody th").inner_text() == "Zeros"
+        definition = gallery.locator("#gallery-definition > .skill-reference-entry")
+        compare = definition.locator(".catalog-comparisons")
+        relations = definition.locator(".rules-relations")
+        left, right = compare.bounding_box(), relations.bounding_box()
+        assert left is not None and right is not None
+        if width == 1440:
+            assert abs(left["y"] - right["y"]) <= 1
+            assert right["x"] >= left["x"] + left["width"]
+        else:
+            assert right["y"] >= left["y"] + left["height"]
+        assert compare.locator(".detail-fact-heading--section").count() == 1
+        assert relations.locator(".detail-fact-heading--section").count() == 1
+        headings = definition.locator(
+            ".catalog-comparisons > .detail-fact-heading, "
+            ".rules-relations > .detail-fact-heading, "
+            ".usage-section-group > .detail-heading, "
+            ".reference-source-group > .detail-fact-heading"
+        )
+        assert headings.count() == 4
+        assert len(set(headings.evaluate_all(
+            "nodes => nodes.map(node => getComputedStyle(node).fontSize)"
+        ))) == 1
+        disclosure = definition.locator(".usage-section-group details")
+        assert "Illustrative variant · 1 unit" in disclosure.locator("summary").inner_text()
+        assert disclosure.locator("table").count() == 0
+        disclosure.locator("summary").click()
+        disclosure.locator("table").wait_for(state="visible")
+        assert disclosure.locator("caption").text_content() == "Sample usage disclosure"
+        assert definition.locator(".reference-source-group").inner_text().endswith(
+            "Illustrative rulebook, p. 12"
+        )
+        notes = definition.locator(".skill-source-notes .source-note-card")
+        assert notes.count() == 3
+        assert notes.filter(has_text="Uncertain").count() == 1
+        assert notes.filter(has_text="Reviewed").count() == 1
+        assert notes.filter(has_text="Context").count() == 1
+        links = definition.locator('.skill-card a[href^="#skill-source-note-"]')
+        assert links.count() == 3
+        for link in links.all():
+            href = link.get_attribute("href")
+            assert href and definition.locator(href).count() == 1
+        checkbox = gallery.get_by_role("checkbox", name="Checkbox", exact=True)
+        assert checkbox.evaluate("node => node.getBoundingClientRect().width") == 16
+        checkbox.check()
+        assert checkbox.is_checked()
+        badge = gallery.locator(".rule-tag--weapon-property").first
+        badge.hover()
+        tooltip = page.locator("#" + badge.get_attribute("aria-describedby"))
+        assert tooltip.is_visible()
+        assert tooltip.inner_text().startswith("Weapon Property:")
+        page.mouse.move(0, 0)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        page.reload(wait_until="domcontentloaded")
+        gallery.wait_for(state="visible")
+        page.locator("#developer-mode-toggle").evaluate(
+            """node => { node.checked = false; node.dispatchEvent(new Event('change')); }"""
+        )
+        assert not gallery.is_visible()
+        assert notice.is_visible()
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 320))
+def test_reference_pages_use_shared_unit_usage_table(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        for path, caption in (
+            ("/skills/dodge", "Units using this skill variant"),
+            ("/weapons/plasma-carbine", "Units using this variant"),
+        ):
+            page.goto(origin + path, wait_until="domcontentloaded")
+            section = page.locator(".usage-section-group details.army-profile").first
+            section.wait_for(state="visible")
+            assert section.locator(".usage-disclosure-title").count() == 1
+            assert section.locator("table").count() == 0
+            assert section.evaluate(
+                "node => node.parentElement.classList.contains('reading-width')"
+            )
+            section.evaluate("node => { node.open = true; }")
+            table = section.locator(".table-viewport > table")
+            table.wait_for(state="visible")
+            assert table.locator("caption").text_content() == caption
+            assert table.locator("thead th").all_text_contents() == ["Unit", "Armies", "ID"]
+            assert table.locator("tbody th.table-column--primary").count() > 0
+            assert table.locator("tbody td").first.evaluate(
+                "node => getComputedStyle(node).verticalAlign"
+            ) == "top"
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (601, 600, 320))
+def test_responsive_statistics_use_explicit_layout_policy(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        cases = (
+            ("/weapons/plasma-carbine", ".weapon-card .weapon-statline tbody tr", False),
+            ("/weapons/plasma-carbine", ".weapon-card .weapon-ranges tbody tr", False),
+            ("/weapons/armed-turret", ".special-weapon-statline tbody tr", True),
+            ("/units/401?army_id=503", ".army-profile[open] .loadout-table .profile-summary", True),
+        )
+        for path, selector, stacks in cases:
+            page.goto(origin + path, wait_until="domcontentloaded")
+            row = page.locator(selector).first
+            row.wait_for(state="visible")
+            expected = "grid" if stacks and width <= 600 else "table-row"
+            assert row.evaluate("node => getComputedStyle(node).display") == expected
+            cell = row.locator("td[data-label]").first
+            label = cell.get_attribute("data-label")
+            assert cell.evaluate("node => getComputedStyle(node, '::before').content") == (
+                json.dumps(label) if expected == "grid" else "none"
+            )
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 601, 600, 400, 390, 320))
+def test_unit_profile_detail_rows_and_movement_geometry(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        page.goto(origin + "/units/401?army_id=503", wait_until="domcontentloaded")
+        general = page.locator(".general-profile .data-table--profile-detail").first
+        general.wait_for(state="visible")
+        opened = page.locator(".unit-army-profile[open]").first
+        opened.wait_for(state="visible")
+        army_index = opened.evaluate(
+            "node => [...document.querySelectorAll('.unit-army-profile')].indexOf(node)"
+        )
+        army = page.locator(".unit-army-profile").nth(army_index)
+        for table in (general, army.locator(".profile-details-table").first,
+                      army.locator(".loadout-table").first):
+            assert table.evaluate("node => node.classList.contains('data-table--profile-detail')")
+            row = table.locator("tbody tr:not(.profile-summary)").first
+            if width <= 400:
+                assert row.evaluate("node => getComputedStyle(node).display") == "grid"
+                assert row.evaluate("""node => {
+                  const cells = node.children;
+                  return cells[1].getBoundingClientRect().top
+                    >= cells[0].getBoundingClientRect().bottom - 1;
+                }""")
+        summary = army.locator(":scope > summary")
+        assert "▾" in summary.evaluate("node => getComputedStyle(node, '::before').content")
+        summary.press("Space")
+        assert not army.evaluate("node => node.open")
+        summary.press("Space")
+        assert army.evaluate("node => node.open")
+        for distance in ("cm", "in"):
+            page.evaluate("unit => document.documentElement.dataset.distanceUnit = unit", distance)
+            assert general.locator(".attribute-statline").evaluate(
+                "node => getComputedStyle(node).gridTemplateColumns.split(' ')[0]"
+            ) == ("76px" if distance == "cm" else "56px")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        page.close()
+
+
+@pytest.mark.parametrize("width", (1440, 900, 390, 320))
+def test_reference_description_spacing_matches_index(
+    origin: str, chrome: Any, width: int,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    try:
+        geometry = []
+        for catalog, slugs in (
+            ("weapons", ("plasma-carbine", "ap-exp-cc-weapon")),
+            ("skills", ("dodge", "stealth")),
+        ):
+            page.goto(f"{origin}/{catalog}", wait_until="domcontentloaded")
+            index_gap = page.locator(".intro-copy").first.evaluate(
+                "node => node.getBoundingClientRect().top "
+                "- document.querySelector('.intro h1').getBoundingClientRect().bottom"
+            )
+            for slug in slugs:
+                page.goto(f"{origin}/{catalog}/{slug}", wait_until="domcontentloaded")
+                description = page.locator(".reference-description > .detail-copy").first
+                description.wait_for(state="visible")
+                detail_gap = description.evaluate(
+                    "node => node.getBoundingClientRect().top "
+                    "- document.querySelector('.intro h1').getBoundingClientRect().bottom"
+                )
+                assert abs(detail_gap - index_gap) <= 1, (width, slug, index_gap, detail_gap)
+                card = page.locator(".reference-card").first
+                card.wait_for(state="visible")
+                geometry.append(card.evaluate("""node => {
+                  const style = getComputedStyle(node);
+                  const header = getComputedStyle(node.querySelector('.rules-card-titlebar'));
+                  return [style.borderTopWidth, style.boxShadow,
+                          header.paddingTop, header.paddingLeft];
+                }"""))
+                gap = card.evaluate("""node => node.getBoundingClientRect().top
+                  - document.querySelector('.reference-description').getBoundingClientRect().bottom
+                """)
+                assert abs(gap - 20) <= 1, (width, slug, gap)
+        assert all(style == geometry[0] for style in geometry), (width, geometry)
+    finally:
+        page.close()
+
+
+def _assert_weapon_page_hierarchy(page: Any, slug: str) -> None:
+    intro = page.locator("#item-content > .weapon-description")
+    assert intro.count() == 1, slug
+    assert intro.inner_text().strip(), slug
+    assert intro.evaluate("node => node === node.parentElement.firstElementChild"), slug
+    assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0, slug
+    sources = page.locator("#item-content > .weapon-sources")
+    if sources.count():
+        assert sources.evaluate("node => node === node.parentElement.lastElementChild"), slug
+    assert page.locator(".weapon-description .rules-source-citations").count() == 0, slug
+    assert page.locator(".weapon-description .rules-relations").count() == 0, slug
 
 
 def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
@@ -794,18 +1751,19 @@ def test_all_published_multi_profile_weapon_statlines_render_on_mobile(
             ]
             page.goto(f"{origin}/weapons/{slug}", wait_until="domcontentloaded")
             page.locator("#item-content").wait_for(state="visible", timeout=15000)
+            _assert_weapon_page_hierarchy(page, slug)
             actual = page.locator(".weapon-variant .weapon-profile").evaluate_all(
                 """(cards) => cards.map((card) => {
                   const cell = (label) => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
-                  )?.textContent ?? '';
-                  const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
-                    row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
+                  )?.innerText ?? '';
+                  const profileRow = [...card.querySelectorAll('.data-row')].find(
+                    row => row.querySelector('.data-row-heading')?.textContent === 'Profile'
                   );
                   return [
                     card.querySelector('h4')?.textContent ?? '',
                     cell('Ammunition'), cell('B'), cell('PS'), cell('Saving'),
-                    profileRow?.querySelector('.weapon-data-value')?.textContent ?? ''
+                    profileRow?.querySelector('.data-row-value')?.textContent ?? ''
                   ];
                 })"""
             )
@@ -965,6 +1923,7 @@ def test_all_published_single_profile_weapon_cards_at_mobile_width(
             (profile,) = variant["profiles"]
             page.goto(f"{origin}/weapons/{slug}", wait_until="domcontentloaded")
             page.locator("#item-content").wait_for(state="visible", timeout=15000)
+            _assert_weapon_page_hierarchy(page, slug)
             cards = page.locator(".weapon-variant .weapon-profile")
             assert cards.count() == 1, slug
             card = cards.first
@@ -972,14 +1931,14 @@ def test_all_published_single_profile_weapon_cards_at_mobile_width(
                 """(card) => {
                   const cell = label => card.querySelector(
                     '.weapon-statline tbody td[data-label="' + label + '"]'
-                  )?.textContent ?? '';
-                  const profileRow = [...card.querySelectorAll('.weapon-data-row')].find(
-                    row => row.querySelector('.weapon-data-heading')?.textContent === 'Profile'
+                  )?.innerText ?? '';
+                  const profileRow = [...card.querySelectorAll('.data-row')].find(
+                    row => row.querySelector('.data-row-heading')?.textContent === 'Profile'
                   );
                   return [
                     card.querySelector('h4')?.textContent ?? '',
                     cell('Ammunition'), cell('B'), cell('PS'), cell('Saving'),
-                    profileRow?.querySelector('.weapon-data-value')?.textContent ?? ''
+                    profileRow?.querySelector('.data-row-value')?.textContent ?? ''
                   ];
                 }"""
             )
@@ -1075,13 +2034,13 @@ def test_pheroware_chart_citations_and_variant_scope_in_normal_browser(
         family = page.locator("#rule-weapon-pt")
         family.wait_for(state="visible", timeout=30000)
         assert page.locator("html").get_attribute("data-theme") == theme
-        variant_section = page.locator("section.rules-reference").filter(
-            has=page.get_by_role("heading", name="Variant rules", exact=True),
-        )
+        variant_section = page.locator(".weapon-supplements")
         assert variant_section.locator("#rule-weapon-pt-endgame").count() == 1
 
         for identity in ("weapon-pt", "weapon-pt-endgame"):
-            citations = page.locator(f"#rule-{identity} .rules-source-citations")
+            citations = page.locator(
+                f'[data-rule-source-for="rule-{identity}"] .rules-source-citations'
+            )
             citations.wait_for(state="visible", timeout=30000)
             assert "p. 182" in citations.inner_text()
             assert "p. 181" not in citations.inner_text()
@@ -1125,17 +2084,22 @@ def test_kobra_conflicting_sources_stay_visible_on_cc_mode_only(
             has=page.get_by_role("heading", name="CC Mode", exact=True)
         )
         assert bs.count() == cc.count() == 1
-        assert bs.locator('[id="rule-weapon-kobra-pistol-cc"]').count() == 0
+        bs_key = bs.get_attribute("data-weapon-profile")
+        cc_key = cc.get_attribute("data-weapon-profile")
+        bs_supplement = page.locator(f'.weapon-mode-supplement[data-weapon-profile="{bs_key}"]')
+        cc_supplement = page.locator(f'.weapon-mode-supplement[data-weapon-profile="{cc_key}"]')
+        assert bs_supplement.locator('[id="rule-weapon-kobra-pistol-cc"]').count() == 0
         assert bs.locator('td[data-label="Ammunition"]').inner_text() == "Shock"
         assert cc.locator('td[data-label="Saving"]').inner_text() == "ARM × 2"
-        card = cc.locator('[id="rule-weapon-kobra-pistol-cc"]')
+        card = cc_supplement.locator('[id="rule-weapon-kobra-pistol-cc"]')
         card.wait_for(state="visible")
-        notes = card.locator(".rules-source-note").all_inner_texts()
+        sources = page.locator('[data-rule-source-for="rule-weapon-kobra-pistol-cc"]')
+        notes = sources.locator(".rules-source-note").all_inner_texts()
         assert len(notes) == 2
         assert "Saving Rolls" in notes[0]
         assert "publication conflict unresolved" in notes[1]
         assert "Anti-materiel" in notes[1]
-        assert "p. 182" in card.inner_text()
+        assert "p. 182" in sources.inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= window.innerWidth + 1"
         ), width
@@ -1206,7 +2170,9 @@ def test_mine_object_silhouette_sources_remain_disclosed(
                 f"content hidden={content_hidden}; API responses={api_responses!r}; "
                 f"page errors={errors!r}; failed requests={failed_requests!r}"
             ) from exc
-        note = rule.locator(".rules-source-note").first
+        note = page.locator(
+            '[data-rule-source-for="rule-weapon-mines"] .rules-source-note'
+        ).first
         assert note.is_visible()
         content = note.inner_text()
         assert "S0" in content and "S1" in content
@@ -1347,7 +2313,7 @@ def test_all_chart_auxiliary_objects_have_catalog_profile_in_normal_browser(
             )
             assert candidates.count() == 1, (name, mode)
             card = candidates.first
-            profile_rows = card.locator(".weapon-data-row").filter(
+            profile_rows = card.locator(".data-row").filter(
                 has=page.get_by_role("heading", name="Profile", exact=True)
             )
             assert profile_rows.count() == 1, (name, mode)
@@ -1410,7 +2376,9 @@ def test_armed_turret_curated_object_profile_keeps_source_conflict_visible(
 
         rule = page.locator('[id="rule-weapon-armed-turret"]')
         rule.wait_for(state="visible", timeout=15000)
-        notes = rule.locator(".rules-source-note").all_inner_texts()
+        notes = page.locator(
+            '[data-rule-source-for="rule-weapon-armed-turret"] .rules-source-note'
+        ).all_inner_texts()
         assert len(notes) >= 2
         assert "S1" in notes[0] and "S2" in notes[0]
         assert "Unresolved Silhouette conflict" in notes[0]

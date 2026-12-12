@@ -498,13 +498,21 @@ Do not recycle or delete accepted historical reports to reuse a path.
 
 ## Installed wheel smoke
 
-`.github/workflows/installed-wheel.yml` builds a wheel, installs it in a fresh virtual environment,
+`.github/workflows/installed-wheel.yml` builds a source distribution and wheel using the declared
+setuptools backend (77.0.3 or later), verifies the MIT license expression and both legal notice
+files against the source bytes, rejects the obsolete license-files warning, and installs the
+wheel in a fresh virtual environment,
 stages controlled Army/rules fixtures outside the repository checkout, and exercises the installed
 contract. Both the workflow and isolated preflight call
 `tools/ci/installed_wheel_smoke.py`, keeping CLI, configuration, runtime-route and
 asset-free acceptance in one implementation. The installed wheel has no developer
 dependencies or editable import path; runtime probes use Python's isolated mode
 and reject application imports outside that environment.
+
+To reproduce this distribution build and smoke locally, run
+`python -m tools.ci.installed_wheel_smoke --build` from the project virtual environment.
+The helper uses separate disposable build-frontend and installed-wheel environments outside
+the checkout; package installation and build isolation may access package indexes.
 
 The job verifies:
 
@@ -529,12 +537,14 @@ images still require the complete tracked publication through deployment-smoke v
 ## Deployment smoke
 
 `.github/workflows/deployment-smoke.yml` builds the production container directly from the tracked
-`army.db`, `rules_n5.db`, `its_17.db` and `its_18.db` set plus processed SVG assets, then runs
+six-file runtime set plus processed SVG assets, then runs
 `scripts/verify-container-image.sh` with published-asset validation. The
 source/release gate requires the strict current schemas, shared provenance and
 recorded build-input freshness. Exact variants and reviewed Weapon citations are
 validated from embedded tables and exercised through the API. The container
 verifies symbol bytes against embedded hashes without installed source manifests.
+The container verifier also checks the installed MIT license expression and both license-file
+metadata entries and compares their installed bytes with the files copied into the image.
 The separate source matrix validates the same tracked database set without raw archives.
 
 It does not rebuild the tracked release databases and is not a substitute for the source or

@@ -14,7 +14,6 @@
   --color-surface-highlight: var(--color-surface-accent);
   --color-surface-data-header: #fafbf8;
   --color-surface-interactive-hover: #f8f9f3;
-  --color-surface-toolbar: #f4f6ef;
   --color-surface-control-hover: #f1f6eb;
   --color-surface-inverse: #203b35;
   --color-text-primary: #203b35;
@@ -51,7 +50,8 @@
   --color-control-disabled-muted: #9aa398;
   --color-range-selection-muted: #cbd4c8;
   --color-focus-ring: #438e71;
-  --shadow-card: 0 3px 12px rgb(32 59 53 / 4%);
+  --shadow-card: 0 4px 12px rgb(32 59 53 / 8%);
+  --shadow-reference-card: 0 2px 4px rgb(0 0 0 / 12%), 0 7px 16px rgb(0 0 0 / 16%);
   --shadow-surface: 0 3px 6px #203b3503;
   --shadow-logo-hero: 0 14px 22px rgb(27 63 47 / 18%);
   --shadow-logo-about: 0 12px 18px rgb(27 63 47 / 16%);
@@ -122,8 +122,6 @@
   --color-border-profile-divider: #dfe5dc;
   --color-text-on-caution: #263a38;
   --color-text-index: #62725e;
-  --color-text-sort-label: #64745c;
-  --color-text-sort-direction: #647455;
   --color-text-footer: #65715e;
   --color-text-footer-strong: #64725d;
   --color-state-symbol-surface: #edf1e6;
@@ -259,6 +257,19 @@
   --appearance-jsa-surface: #839e9f;
   --appearance-jsa-chrome: #577579;
   /* Skill category colors used by infinitythewiki.com. */
+  --color-tag-label: #176f96;
+  --color-tag-trait: #297c47;
+  --color-tag-weapon-property: #9253a1;
+  --color-tag-skill-type: #88591b;
+  --color-tag-fireteam: #a64b34;
+  --color-tag-provenance: #61728b;
+  --color-objective-immediate-surface: #d8efdf;
+  --color-objective-immediate-text: #215b35;
+  --color-objective-round-surface: #ffedca;
+  --color-objective-round-text: #754500;
+  --color-objective-game-surface: #dceafa;
+  --color-objective-game-text: #254d83;
+  --color-tag-division: #107f7b;
   --color-skill-category-automatic: #000000;
   --color-skill-category-deployment: #4b0082;
   --color-skill-category-basic-short: #3278bd;

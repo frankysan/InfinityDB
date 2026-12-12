@@ -157,6 +157,7 @@ def test_its17_annihilation_build_and_exact_publication_selection(tmp_path: Path
         output, season_id="its-17", revision="0.2", scenario_id="scenario:annihilation",
     )
     assert selected is not None
+    assert selected["publication"]["title"] == "ITS Season 17: Seekers"
     old, _ = records()
     assert selected["record"] == old
     assert [source["id"] for source in selected["publication"]["sources"]] == [EN, ES]

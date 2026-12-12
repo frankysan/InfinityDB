@@ -22,7 +22,7 @@ export function fetchReviewedFaqRulings(
 export function faqRulingsSection(items) {
   if (!items?.length) return null;
   const group = document.createElement("section");
-  group.className = "detail-group faq-rulings";
+  group.className = "detail-group reading-width faq-rulings";
   group.setAttribute("aria-label", "FAQ clarifications");
 
   const heading = document.createElement("h2");
@@ -32,11 +32,11 @@ export function faqRulingsSection(items) {
 
   for (const ruling of items) {
     const card = document.createElement("article");
-    card.className = "surface surface--subtle detail-section faq-ruling faq-dated-clarification";
+    card.className = "surface surface--subtle surface-body surface-body--flow detail-section faq-ruling faq-dated-clarification";
     card.setAttribute("data-provenance", "source-faq");
 
     const question = document.createElement("h3");
-    question.className = "surface-titlebar surface-titlebar--subtle";
+    question.className = "surface-title";
     question.textContent = ruling.question;
     const answer = document.createElement("p");
     answer.className = "detail-copy";
@@ -52,9 +52,10 @@ export function faqRulingsSection(items) {
     card.append(source);
     if (ruling.conflicting_citations?.length) {
       const discrepancy = document.createElement("details");
-      discrepancy.className = "faq-source-discrepancy";
+      discrepancy.className = "surface-body surface-body--flow faq-source-discrepancy";
       discrepancy.setAttribute("data-provenance", "source-discrepancy");
       const label = document.createElement("summary");
+      label.className = "disclosure-toggle";
       label.textContent = "Source discrepancy — cited publications differ";
       const explanation = document.createElement("p");
       explanation.className = "detail-source";

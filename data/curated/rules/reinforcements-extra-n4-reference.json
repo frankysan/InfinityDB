@@ -179,6 +179,7 @@
         "restrictions": [
           "Only relevant when playing the optional [[rule:reinforcements-extra|Reinforcements Extra]]; these N4-origin procedures are not verified as a revised N5 edition."
         ],
+        "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":0}]}],
         "sourceNotes": [
           "N5.3 and ITS Season 18 reference the optional mode, while the official Wiki still labels the Commlink procedure N4. This record reflects that continuing published reference, not a claim of an N5-specific Commlink revision."
         ]
@@ -271,6 +272,7 @@
           "This is **not** an ordinary Order declaration or [[trait:aro|ARO]] and must not be added to the unscoped N5 Orders/[[trait:aro|AROs]] matrix.",
           "Detailed DropPod placement and thresholds are N4-era annex procedures, not independently verified N5 changes. Agree the applicable annex/scenario rules before using this optional Extra."
         ],
+        "sourceNoteAnnotations": [{"status":"needs-verification","targets":[{"field":"restrictions","index":1}]}],
         "sourceNotes": [
           "[[skill:commlink|Commlink]] and the [[rule:reinforcements-extra|Reinforcements Extra]] provide the applicable context. The source status remains N4 Annex on the official Wiki; the current N5/ITS references do not explicitly verify every procedural clause."
         ]

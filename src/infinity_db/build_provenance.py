@@ -6,12 +6,14 @@ import hashlib
 import json
 import re
 import sqlite3
+import tomllib
 from contextlib import closing
 from pathlib import Path
 from typing import Any
 
 BUILD_PROVENANCE_KEY = "database_set_build"
 MANIFEST_FORMAT = "InfinityDB database-set build inputs"
+MANIFEST_VERSION = 2
 FAMILIES = ("army", "rules-n5")
 _SHA256 = re.compile(r"[0-9a-f]{64}")
 
@@ -34,8 +36,45 @@ def file_sha256(path: Path) -> str:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def build_input_fingerprints(root: Path, *, unit_history: bool = False) -> dict[str, str]:
+# Only reviewed descriptive metadata is irrelevant to database generation.
+# Retain dependencies, package identity/version, resource mappings, build
+# backend configuration and every unrecognized setting by default.
+_PROJECT_DESCRIPTION_FIELDS = frozenset({
+    "description", "readme", "license", "license-files", "authors",
+    "maintainers", "keywords", "classifiers", "urls",
+})
+
+
+def _pyproject_build_digest(data: bytes) -> str:
+    project = tomllib.loads(data.decode("utf-8"))
+    tool = project.get("tool")
+    for table, fields in (
+        (project.get("project"), _PROJECT_DESCRIPTION_FIELDS),
+        (tool.get("setuptools") if isinstance(tool, dict) else None, {"license-files"}),
+    ):
+        if isinstance(table, dict):
+            for field in fields:
+                table.pop(field, None)
+    # A legacy table containing only license-files may disappear after migration.
+    if isinstance(tool, dict) and tool.get("setuptools") == {}:
+        tool.pop("setuptools")
+    if tool == {}:
+        project.pop("tool")
+    if project.get("project") == {}:
+        project.pop("project")
+    try:
+        content = canonical_bytes(project)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("Unsupported database-build pyproject configuration") from exc
+    return hashlib.sha256(b"InfinityDB pyproject build inputs v1\0" + content).hexdigest()
+
+
+def build_input_fingerprints(
+    root: Path, *, unit_history: bool = False, manifest_version: int = MANIFEST_VERSION,
+) -> dict[str, str]:
     """Hash the maintained input envelope without requiring upstream archives."""
+    if manifest_version not in (1, MANIFEST_VERSION):
+        raise ValueError("Unsupported database-set input manifest version")
     paths = [
         path for directory in (
             "config/catalogs", "config/identity", "config/validation", "config/symbols",
@@ -66,7 +105,10 @@ def build_input_fingerprints(root: Path, *, unit_history: bool = False) -> dict[
         # The envelope consists exclusively of maintained text inputs. Normalize
         # checkout line endings for the same identity on Windows and Unix.
         data = path.read_bytes().replace(b"\r\n", b"\n")
-        result[name] = hashlib.sha256(data).hexdigest()
+        result[name] = (
+            _pyproject_build_digest(data) if name == "pyproject.toml" and manifest_version >= 2
+            else hashlib.sha256(data).hexdigest()
+        )
     return dict(sorted(result.items()))
 
 
@@ -80,7 +122,8 @@ def _validate_manifest(manifest: Any) -> None:
         or set(manifest) - {"history"} != {"format", "formatVersion", "families",
                                           "builderRevision", "source", "inputs"}
         or manifest["format"] != MANIFEST_FORMAT
-        or type(manifest["formatVersion"]) is not int or manifest["formatVersion"] != 1
+        or type(manifest["formatVersion"]) is not int
+        or manifest["formatVersion"] not in (1, MANIFEST_VERSION)
         or manifest["families"] != list(FAMILIES)
         or not _is_digest(manifest["builderRevision"])
         or not isinstance(manifest["inputs"], dict) or not manifest["inputs"]
@@ -116,7 +159,8 @@ def _validate_manifest(manifest: Any) -> None:
 def build_set_id(manifest: dict[str, Any]) -> str:
     """Hash inputs before writing any output; never include final database hashes."""
     _validate_manifest(manifest)
-    content = b"InfinityDB database-set build v1\0" + canonical_bytes(manifest)
+    prefix = f"InfinityDB database-set build v{manifest['formatVersion']}\0".encode("ascii")
+    content = prefix + canonical_bytes(manifest)
     return hashlib.sha256(content).hexdigest()
 
 
@@ -209,7 +253,10 @@ def validate_build_input_freshness(army: Path, root: Path) -> None:
     record = validate_build_record(_metadata(army).get(BUILD_PROVENANCE_KEY), "army")
     root = root.resolve()
     expected = record["manifest"]["inputs"]
-    actual = build_input_fingerprints(root, unit_history="history" in record["manifest"])
+    actual = build_input_fingerprints(
+        root, unit_history="history" in record["manifest"],
+        manifest_version=record["manifest"]["formatVersion"],
+    )
     changed = sorted(name for name in expected.keys() | actual.keys()
                      if expected.get(name) != actual.get(name))
     if changed:

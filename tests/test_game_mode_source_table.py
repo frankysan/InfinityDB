@@ -785,6 +785,13 @@ def test_restrictions_chart_normal_chromium_at_three_widths(
                     )
                     section = page.locator("#restrictions")
                     section.wait_for(state="visible", timeout=15000)
+                    assert section.evaluate("node => getComputedStyle(node).paddingLeft") == (
+                        "24px" if width > 700 else "16px"
+                    )
+                    assert section.evaluate("node => getComputedStyle(node).rowGap") == "16px"
+                    assert section.locator(".restrictions-subject").first.evaluate(
+                        "node => getComputedStyle(node).rowGap"
+                    ) == "8px"
                     for theme in ("light", "dark"):
                         page.evaluate(
                             "(value) => document.documentElement.dataset.theme = value",

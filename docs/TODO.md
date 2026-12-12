@@ -60,6 +60,189 @@ Use these links to jump directly to a workstream:
     native keyboard, recording viewport scale and visibility before and after
     focus, selection and navigation; desktop emulation is supplementary only.
 
+### Browser preference persistence
+
+- [ ] **Web frontend + Project infrastructure (v1.4.0):** Preserve remembered
+  browser preferences across releases and harden their lifetime and removal.
+  - Findings (2026-12-06): The maintainer observed a settings reset in one
+    browser around the v1.3.0/v1.3.1 deployments. The cause is unconfirmed.
+    Comparison of the published v1.2.2, v1.3.0 and v1.3.1 tags found no
+    version-dependent invalidation: existing cookie names, values, consent
+    handling and 365-day lifetime were preserved. v1.3.0 added the independent
+    `infinity-db-theme-palette` preference (default `infinitydb`); the
+    System-to-Auto label change retained the stored `system` value.
+    `preferences.js`, `settings.js`, `theme.js` and `theme-startup.js`
+    are unchanged between v1.3.0 and v1.3.1. The accuracy notice uses separate
+    localStorage state. Existing theme harness tests cover legacy theme
+    restoration, but a full cross-release browser upgrade was not exercised.
+  - [ ] Renew the consent cookie when saving persistent preferences with
+    Remember settings enabled; address expiry divergence so otherwise valid
+    preferences are not silently ignored when consent expires. Respect explicit
+    opt-out and do not infer consent from orphaned preference cookies.
+  - [ ] Confirm disabling Remember settings before deleting persistent
+    preferences; cancellation must preserve consent and all existing values.
+    Keep session-only behavior after confirmed opt-out.
+  - [ ] Review static asset versioning/cache behavior at deployment boundaries.
+    Mixed old/new theme bootstrap and module exports could interrupt settings
+    initialization; this is a hypothesis, not a confirmed incident cause.
+  - [ ] Extend the existing theme/preference tests and add a real browser
+    upgrade regression using v1.2.2, v1.3.0, v1.3.1 and the v1.4.0 candidate
+    on the same origin with the same persistent browser profile. Configure
+    non-default preferences, accept consent, close/reopen the browser and
+    retain the cache across upgrades. Verify stored cookies and effective
+    settings, including legacy mode restoration and the new palette default;
+    also cover consent renewal and confirmed/cancelled opt-out.
+  - [ ] Document that application release versions are independent of
+    preference compatibility; migrate compatible saved values when formats
+    change rather than resetting them. Transfer lasting behavior and test
+    contracts to their canonical documentation before retiring this task.
+
+### Catalog comparisons
+
+- [ ] **Web frontend:** Establish a consistent detail-page presentation before
+  publishing catalog comparisons. Use Dodge as the first Skill card pilot.
+  - [ ] Review current desktop/mobile layouts for Dodge, Immunity, Martial
+    Arts, MULTI Rifle, Hacking Device Plus and MediKit; identify redundant
+    wrappers, inconsistent typography, spacing and section ordering.
+    Dodge and Immunity reviewed in the Skill pilot. Shared Skill/Weapon title,
+    description, section rhythm and card shell consolidated. Review other
+    reference, Unit, Army, Scenario and listing layouts for shared primitives
+    before adding more route-specific CSS. Consolidate common widths, section
+    wrappers, sources/relations presentation and title/metadata markup where
+    their roles agree; preserve genuinely different domain content.
+  - [ ] Migrate Non-Standard gallery families to explicit Standard component
+    composition with minimal, justified overrides. Use the gallery base links
+    and intended overrides to guide each review; eliminate duplicated base
+    declarations, promote reusable variants and retain independent geometry
+    only where no meaningful Standard base exists. Check propagation of
+    non-overridden base styles in representative consumers. Availability and
+    division tags migrated to the shared tag renderer. Scenario catalog headings,
+    decision nodes and labels, deployed-object cards, Fireteam reference bodies,
+    Army overview titles, Glossary entries, Unit relationship panels and history
+    date cards, FAQ disclosures and release history now reuse additional Standard
+    primitives. Unit profile titlebars, filtered-state panels, extended rows,
+    custom filter frames and Weapon mode body/grid layout also compose shared
+    primitives. Labeled data rows are now Standard; comparison disclosures,
+    Trait headings, landing cards and editorial panels compose shared primitives.
+    Compact and inline actions, floating count panels, field labels and profile
+    statistic labels also compose Standard components. Count breakdowns and
+    ammunition mechanics share paired fact lists; contextual Skill fields,
+    Scenario size stacks and Fireteam loadout lists use shared layout primitives.
+    Reference and silhouette tooltips now share the raised surface frame;
+    profile differences configure the Standard warning indicator width, and
+    intermediate profile widths no longer repeat the desktop grid definitions.
+    Advanced filter options compose the Standard checkbox control. Decision
+    graphs share horizontal viewport behavior with tables; deployed-object
+    reading width and release-note disclosure insets use shared configuration.
+    Retain domain-specific chart, profile, map and filter geometry. Full-suite
+    validation on 2026-12-06 exposed unrelated Army export-pair and source/ITS
+    baseline failures as well as outdated presentation test contracts. The
+    corrected presentation cohort passed 41 tests, including all 26 targeted
+    failures. The live Unit relationship cohort also passed after aligning its
+    loopback server backlog with the release browser harness. The separate
+    validation repair restored the pinned Army audit generation using
+    `tools.testing.prepare_source_audit`, corrected stale Scenario and release
+    CI contracts and verified the intended eight-route semantic baseline
+    migration without changing historical evidence. Focused affected families
+    passed. The first asset-inclusive rerun (2026-12-06) passed 7,392 tests
+    with 268 Chromium slot setup errors and no assertion failures. The
+    documented eight-worker Windows browserlanes configuration eliminated
+    all setup errors: 7,659 passed, 1 failed, 49 skipped, 7 subtests passed.
+    The remaining live-search timeout exposed a lifecycle race: initial
+    pageshow dismissed pending input. Regression cases at 768px and 390px
+    reproduced the defect; dismissal on pageshow is now restricted to
+    restored pages. The asset-inclusive focused rerun passed all 14 cases,
+    including both lifecycle regressions and the original failing viewport.
+    The next full run passed 7,661 tests with one Glossary keyboard
+    navigation timeout, 49 skips and seven passing subtests. The debounced
+    filter replaced the focused matching result; deterministic desktop and
+    mobile regression cases reproduced focus loss. Glossary filtering now
+    retains matching nodes in source order without replacing them.
+    All 40 focused asset-inclusive cases passed, including both new
+    regressions, original keyboard navigation, movement and live search.
+    Ruff, Pyright and documentation checks passed.
+    Reports are retained under `local/reports/checks/`:
+    `full-validation-repair-20261206.txt`,
+    `full-validation-repair-browserlanes-20261206.txt`,
+    `validation-repair-live-search-20261206.txt`,
+    `full-validation-repair-final-20261206.txt`,
+    `validation-repair-glossary-20261207.txt` and
+    `full-validation-repair-20261207.txt` (PASS).
+    The final asset-inclusive Windows browserlanes run on 2026-12-07
+    passed 7,664 tests, with 49 expected skips, seven passing subtests,
+    no failures or setup errors, in 1,996.29 seconds.
+    Representative maintainer visual review remains pending.
+  - [x] Extract a reusable, visually identifiable Skill card containing only
+    the existing title row (name, labels and Skill types), Requirements,
+    Effects and Restrictions. Give the three fact headings distinct,
+    theme-aware amber, green and red treatments inspired by the official Wiki.
+    Preserve heading text and contrast in light/dark mode and faction palettes.
+    Place the Skill description above the card without a redundant Rules
+    reference heading. The maintainer accepted the basic Skill layout after
+    the Compare/Related rules ordering and final Sources placement refinements.
+  - [ ] Render clarifications/examples, reviewed interactions, FAQ, Related
+    rules, sources/source discrepancies and Unit usage outside the card.
+    Skill detail pages now separate these from the definition card, with
+    Sources after Unit usage.
+    Extend consistent hierarchy and ordering to Weapon and Equipment pages;
+    keep provenance, uncertainty, contextual links and developer-only boundaries.
+    Preserve the distinct Compare section for editorial comparisons.
+    Contextual Skill pages have an accepted exact-definition selector.
+  - [x] Reuse the same Skill card on Scenario pages and other applicable
+    references, preserving exact contextual definitions and existing links.
+    Typed Equipment definitions also use the shared card.
+  - [ ] Establish recognizable Weapon and Equipment card presentations using
+    the same surrounding detail-page conventions and appropriate profile tables.
+    The initial Weapon family-card pilot groups visible modes, aligns statistics
+    and range bands, and separates mode-specific supplementary rules and chart
+    sources. Description placement and rule-level Sources and Related rules
+    have been implemented; review the new layout and replace profile-derived
+    introductions with individually reviewed prose where useful. Refine special/
+    profileless Weapon layouts before extending the design to passive Equipment.
+  - [ ] Validate the representative pages at desktop/mobile widths, in light
+    and dark themes and representative faction palettes; inspect card
+    recognition, readability, alignment, overflow and navigation.
+
+- [ ] **Data processing + Web backend + Web frontend:** Audit related and
+  functionally similar catalog items and publish short comparative descriptions.
+  See the [catalog comparison audit](catalog-comparison-audit.md).
+  - [x] Generate the current canonical catalog inventory and comparison-review
+    coverage ledger; classify functional facets and cross-domain candidates.
+  - [x] Review the 24 new Scenarios and five newly distinct Scenario Skills
+    against relevant counterparts, refreshing affected prior endpoints and
+    discovering meaningful new comparisons for the expanded Skill families.
+    The pre-publication audit verified 1,728 item reviews, 1,008 pair
+    dispositions and 329 applicability decisions. Maintain them using the
+    [incremental comparison workflow](../data/curated/README.md#incremental-catalog-comparison-review).
+  - [x] Review candidate groups against pinned sources and applicable FAQ;
+    record accepted, rejected, no-comparison and blocked dispositions, including
+    exact variant, weapon-profile and publication scope.
+  - [ ] After the detail-page redesign pilot, prioritize publication on Skills,
+    Weapons and Equipment, including comparisons between these domains.
+    Preserve exact family/profile and variant applicability; defer other
+    catalog domains until the initial presentation is accepted.
+  - [x] Select the validated comparison data model and implement shared
+    database/API projections and concise bidirectional detail-page presentation.
+    Initial publication accepts exact, current, uniquely mapped pairs; ambiguous
+    or unsupported mappings remain unpublished. The pilot publishes 153 pairs
+    on 181 pages, with the responsive Related rules / Compare grid on Skills.
+  - [x] Extend publication projection and shared Compare rendering to exact
+    Scenario collection/revision/slug identities.
+  - [x] Reconcile the Specialist Troops consolidation against the prior exact
+    runtime set: all 64 Scenario reviews current, 90 accepted pairs across
+    63 versions; retain the rejected Survival Horror pair.
+  - [x] Rebuild and verify the embedded Scenario comparison projection and
+    representative browser presentation. The published set matches the ledger
+    exactly; all 90 Scenario pairs resolve bidirectionally.
+  - [ ] Investigate rebuild-induced comparison review freshness changes. The
+    post-consolidation audit leaves 1,039 non-Scenario items and 620 pairs
+    stale; all 329 applicability decisions remain current. Verify changed
+    endpoint evidence before refreshing fingerprints; stale comparisons are
+    withheld. The Scenario reconciliation is complete.
+  - [ ] Validate source and endpoint integrity, review freshness, deterministic
+    reverse projection and desktop/mobile behavior; reconcile coverage and
+    retire bounded audit evidence when dispositioned.
+
 ### External source clarifications
 
 **Project domain:** Data processing
@@ -265,7 +448,9 @@ diagram and focused browser acceptance. All 36 season-mission definitions
 (216 setups) have been reviewed; known source discrepancies remain disclosed.
 See [release browser acceptance](its-season-database.md#release-browser-acceptance).
 Final-candidate acceptance is governed by [the release checklist](releasing.md).
-Season 16 Part II remains later scope.
+ITS 16 Part II and Survival Horror are implemented and registered in the
+development build; outstanding acceptance and source-scope work is below.
+The pinned source inventory is in the [data lifecycle](../data/README.md).
 
 - [ ] Extend the versioned ITS reference library to remaining archived seasons
   and historical revision browsing as appropriate. ITS 17 V0.2 and ITS 18
@@ -285,12 +470,22 @@ Season 16 Part II remains later scope.
     bilingual discrepancies, optional Extras and reusable components as
     justified by further publication or historical replay. All six original
     PDFs are pinned; do not infer cross-revision or cross-season equivalence.
-  - [ ] Add ITS Season 16 Part II (N5-compatible revision), keeping original
-    N4-era Season 16 distinct. Curate cited scoring, objectives, setup,
-    geometry, token sizes, classified and tactical support options, scenario
-    rules and applicable season references. Reuse the existing component
-    and renderer contracts; consider season-wide rules and FAQ coverage
-    after the scenario baseline.
+  - [ ] Complete ITS 16 Part II V0.2 source and diagram acceptance.
+    All 23 missions, six Army Points choices, independent registration and
+    comparison inventory are implemented. Establish historical N5 compatibility
+    without implying N5.3 equivalence, keeping the original N4-era Season 16
+    distinct. Finish reviewing season-wide rules and event scope, including
+    Resilience Operations as a tournament format and Stealth Operations as
+    a mid-season event rule, not additional missions. Retain the bilingual
+    discrepancies and remaining diagram checks identified in the
+    [ITS 16 integration evidence](its-season-database.md#initial-its-16-part-ii-cross-season-comparison).
+  - [ ] Complete Survival Horror visual and source-aware acceptance against the
+    pinned bilingual PDFs. Its independent casual publication, fixed setup,
+    victory conditions, scenario-local profiles, decision graphs, scoped Skills
+    and comparison inventory are implemented. Preserve unresolved source
+    discrepancies and verify the final presentation, including labelled
+    decision branches, without treating player-selected placements as fixed
+    official coordinates. See the [scenario data model](data-model-scenarios.md#fixed-battlefield-reference-contract-implemented-validation).
 
 - [ ] **Data processing + Web frontend:** Extend the shared scenario geometry
   model and SVG renderer only when later seasonal content or the scenario

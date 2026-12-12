@@ -111,7 +111,7 @@ export function silhouetteValuePreview(value) {
   const tooltip = document.createElement("span");
   tooltipSequence += 1;
   tooltip.id = "silhouette-preview-tooltip-" + tooltipSequence;
-  tooltip.className = "maintained-reference-tooltip silhouette-preview-tooltip";
+  tooltip.className = "surface surface--raised maintained-reference-tooltip silhouette-preview-tooltip";
   tooltip.role = "tooltip";
   tooltip.setAttribute("popover", "manual");
 

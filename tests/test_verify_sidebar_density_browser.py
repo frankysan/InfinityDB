@@ -18,7 +18,8 @@ ORIGIN = "http://infinitydb-navigation-browser.test"
 DESTINATIONS = [
     "/armies", "/units", "/unit-compare", "/skills", "/orders-aros", "/equipment", "/weapons",
     "/ammunition", "/traits", "/labels", "/states", "/hacking-programs",
-    "/fireteams", "/rules", "/scenarios", "/glossary", "/changes", "/snapshot-compare", "/about",
+    "/fireteams", "/rules", "/scenarios", "/glossary", "/changes", "/snapshot-compare",
+    "/component-gallery", "/about",
 ]
 
 
@@ -125,6 +126,10 @@ def test_desktop_sidebar_compacts_without_hiding_destinations(
         links = nav.locator("a.nav-item")
         assert links.count() == len(DESTINATIONS)
         assert [link.get_attribute("href") for link in links.all()] == DESTINATIONS
+        assert [link.get_attribute("href") for link in nav.locator("a.nav-item:visible").all()] == [
+            path for path in DESTINATIONS
+            if path not in {"/orders-aros", "/snapshot-compare", "/component-gallery"}
+        ]
         assert nav.bounding_box()["height"] < 680, width
         assert 32 <= links.first.bounding_box()["height"] <= 44
         assert page.locator(".nav-item[aria-current='page']").get_attribute("href") == "/units"
@@ -179,6 +184,11 @@ def test_compact_navigation_uses_scrollable_keyboard_and_touch_menu(
         assert button.get_attribute("aria-expanded") == "true"
         assert panel.is_visible()
         assert [link.get_attribute("href") for link in links.all()] == DESTINATIONS
+        visible_links = panel.locator("a.nav-item:visible")
+        assert [link.get_attribute("href") for link in visible_links.all()] == [
+            path for path in DESTINATIONS
+            if path not in {"/orders-aros", "/snapshot-compare", "/component-gallery"}
+        ]
         assert panel.bounding_box()["height"] <= height - 90
         assert panel.evaluate("(el) => el.scrollHeight > el.clientHeight")
         last = links.last

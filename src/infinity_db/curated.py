@@ -9,7 +9,10 @@ from typing import Any
 
 from infinity_db.domain_slugs import require_domain_slug, validate_typed_domain_id
 from infinity_db.faq_rulings import validate_faq_ruling_facts
-from infinity_db.maintained_text import validate_maintained_text_syntax
+from infinity_db.maintained_text import (
+    validate_maintained_text_syntax,
+    validate_source_note_annotations,
+)
 from infinity_db.rule_relations import RULE_RELATION_TYPES
 from infinity_db.scenario_definition import (
     ScenarioDefinitionError,
@@ -2949,6 +2952,33 @@ def _validate_controller_eligibility(value: object, context: str) -> set[str]:
     )
 
 
+def _validate_state_sections(facts: dict[str, Any], context: str) -> None:
+    """Validate presentation assignments without duplicating maintained clauses."""
+    sections = facts["stateSections"]
+    if not isinstance(sections, dict) or not sections or set(sections) - {
+        "activation", "effects", "restrictions", "cancellation", "clarifications",
+    }:
+        raise ValueError(f"{context}.stateSections: invalid section names")
+    seen: set[tuple[str, int]] = set()
+    for section, references in sections.items():
+        if not isinstance(references, list) or not references:
+            raise ValueError(f"{context}.stateSections.{section}: expected fact references")
+        for reference in references:
+            if not isinstance(reference, list) or len(reference) != 2:
+                raise ValueError(f"{context}.stateSections.{section}: invalid fact reference")
+            field, index = reference
+            if (
+                field not in ("requirements", "effects", "restrictions", "clarifications")
+                or type(index) is not int or index < 0
+                or not isinstance(facts.get(field), list)
+                or index >= len(facts[field])
+                or not isinstance(facts[field][index], str)
+                or (field, index) in seen
+            ):
+                raise ValueError(f"{context}.stateSections.{section}: unknown or repeated fact")
+            seen.add((field, index))
+
+
 def _validate_peripheral_type_facts(facts: object, context: str) -> set[str]:
     if not isinstance(facts, dict):
         raise ValueError(f"{context}: Peripheral type 'facts' must be an object")
@@ -3357,6 +3387,11 @@ def load_curated_document(
             raise ValueError(f"{context}: 'facts.sourceNotes' must be non-empty strings")
         facts = record.get("facts")
         if isinstance(facts, dict):
+            validate_source_note_annotations(facts, f"{context}.facts")
+            if "stateSections" in facts:
+                if record["kind"] != "state":
+                    raise ValueError(f"{context}.facts.stateSections: only States may own sections")
+                _validate_state_sections(facts, f"{context}.facts")
             if "templateDimensions" in facts:
                 if record["id"] != "rule:template-weapons-and-equipment":
                     raise ValueError(
@@ -3928,15 +3963,63 @@ def load_curated_document(
             for skill_id in qualifiers:
                 if record_kind_by_id.get(skill_id) != "skill":
                     raise ValueError(f"Unknown Specialist Skill {skill_id!r}")
+        if "contextRestrictions" in facts:
+            restrictions = facts["contextRestrictions"]
+            if (
+                record["kind"] != "rule" or facts.get("category") != "basic-rule"
+                or not isinstance(restrictions, list) or not restrictions
+            ):
+                raise ValueError("Context restrictions require a General Rule and an array")
+            for restriction in restrictions:
+                if not isinstance(restriction, dict) or set(restriction) != {
+                    "collections", "label", "text", "citations",
+                }:
+                    raise ValueError("Invalid contextual restriction")
+                collections = restriction["collections"]
+                if not isinstance(collections, list) or not collections:
+                    raise ValueError("Context restrictions require explicit collections")
+                for collection in collections:
+                    require_domain_slug(collection, context="context restriction collection")
+                if len(set(collections)) != len(collections):
+                    raise ValueError("Duplicate context restriction collection")
+                for key in ("label", "text"):
+                    if not isinstance(restriction[key], str) or not restriction[key].strip():
+                        raise ValueError("Context restrictions require a label and text")
+                pins = restriction["citations"]
+                if not isinstance(pins, list) or not pins:
+                    raise ValueError("Context restrictions require source evidence")
+                for pin in pins:
+                    if (
+                        not isinstance(pin, dict)
+                        or set(pin) != {"collection", "revision", "sourceId", "page"}
+                        or pin["collection"] not in collections
+                        or not isinstance(pin["revision"], str) or not pin["revision"].strip()
+                        or not isinstance(pin["sourceId"], str) or not pin["sourceId"].strip()
+                        or type(pin["page"]) is not int or pin["page"] <= 0
+                    ):
+                        raise ValueError("Invalid contextual restriction source pin")
+                if {pin["collection"] for pin in pins} != set(collections):
+                    raise ValueError(
+                        "Every contextual restriction collection needs source evidence"
+                    )
     if "scenarioComponents" in document:
         for component in document["scenarioComponents"]["definitions"]:
-            for citation in component["citations"]:
-                source_id = citation.get("sourceId")
-                if source_id not in source_by_id:
-                    raise ValueError(f"Unknown component citation source {source_id!r}")
-                _validate_reference(
-                    citation, source_by_id[source_id], "scenario component citation"
-                )
+            citation_groups = [
+                component["citations"], *component.get("scenarioCitations", {}).values(),
+            ]
+            for citations in citation_groups:
+                for citation in citations:
+                    source_id = citation.get("sourceId")
+                    if source_id not in source_by_id:
+                        raise ValueError(f"Unknown component citation source {source_id!r}")
+                    source = source_by_id[source_id]
+                    _validate_reference(citation, source, "scenario component citation")
+                    if (
+                        component["kind"] in {"objective", "end-condition"}
+                        and "origin" in component and source["kind"] == "pdf"
+                        and citation["page"] > source["pageCount"]
+                    ):
+                        raise ValueError("Standalone component citation exceeds PDF page count")
 
     validate_maintained_text_syntax(document)
 
