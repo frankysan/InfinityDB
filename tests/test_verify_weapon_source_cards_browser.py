@@ -989,6 +989,7 @@ def test_standard_components_are_context_independent(
             const selectors = [
                 "#gallery-definition > .skill-reference-entry",
                 "#gallery-definition > .state-reference-entry",
+                "#gallery-definition > .equipment-reference-entry",
                 "#gallery-definition .rules-relations",
                 "#gallery-catalog-cards",
                 "#gallery-inset-panel",

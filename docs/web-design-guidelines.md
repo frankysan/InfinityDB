@@ -237,6 +237,14 @@ not determine its internal spacing. Weapon profile references use the same list
 presentation, retaining their exact profile ownership without invented
 relationship labels.
 
+**Equipment definition cards:** Active and passive Equipment compose the same
+Standard rule-definition renderer as Skills, using Requirements, Effects and
+Restrictions where those maintained clauses exist. Summary-only variants show
+their authored prose inside the card without inventing sections. Level tables,
+Weapon Chart profiles, Hacking Programs and usage remain separate shared
+components. Standalone definitions place Sources last; distinct family and
+variant definitions retain their individually attributable sources.
+
 **State definition cards:** Compose the same Standard rule-definition card and
 reference stack as Skills. The shared titlebar and fact-list styles own their
 spacing independently of the surrounding page or reference wrapper. Use

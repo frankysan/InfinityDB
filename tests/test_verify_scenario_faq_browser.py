@@ -227,6 +227,56 @@ def test_state_definition_card_sections(
         page.close()
 
 
+@pytest.mark.parametrize(("width", "theme"), ((1440, "light"), (390, "dark"), (320, "light")))
+def test_equipment_definition_cards_share_standard_layout(
+    release_scenario_app: Callable[..., Any], chrome: Any, width: int, theme: str,
+) -> None:
+    page = chrome.new_page(viewport={"width": width, "height": 900})
+    route_browser_page(page, release_scenario_app, ORIGIN)
+    page.add_init_script(f"sessionStorage.setItem('infinity-db-theme', '{theme}');")
+    errors: list[str] = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        baseline = None
+        for path, anchor in (
+            ("/skills/climb", "rule-skill-climb"),
+            ("/equipment/medikit", "rule-equipment-medikit"),
+            ("/equipment/firewall", "rule-equipment-firewall"),
+            ("/equipment/multispectral-visor", "rule-equipment-multispectral-visor"),
+        ):
+            response = page.goto(ORIGIN + path)
+            assert response is not None and response.status == 200
+            reference = page.locator("#" + anchor)
+            card = reference.locator(":scope > .rule-definition-card.reference-card")
+            card.wait_for(state="visible", timeout=30000)
+            signature = card.evaluate("""card => {
+                const props = ["paddingBlockStart", "paddingBlockEnd", "paddingInlineStart",
+                    "paddingInlineEnd", "marginBlockStart", "marginBlockEnd", "fontSize",
+                    "fontWeight", "lineHeight", "borderRadius", "backgroundColor", "rowGap"];
+                return [card, card.querySelector("header"),
+                    card.querySelector("header .surface-title"),
+                    card.querySelector('[data-rule-fact="effects"] .detail-fact-heading'),
+                    card.querySelector('[data-rule-fact="effects"] .detail-list')]
+                    .map(node => props.map(prop => getComputedStyle(node)[prop]));
+            }""")
+            if baseline is None:
+                baseline = signature
+            else:
+                assert signature == baseline, path
+            assert not card.locator(".rules-relations, .rules-source-citations").count()
+            if path.startswith("/equipment/"):
+                assert page.get_by_role("heading", name="Rules reference", exact=True).count() == 0
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        page.goto(ORIGIN + "/equipment/tinbot")
+        summary_card = page.locator("#rule-equipment-tinbot-neurocinetics > .equipment-card")
+        summary_card.wait_for(state="visible", timeout=30000)
+        assert summary_card.locator(".reference-description .detail-copy").count() > 0
+        assert summary_card.locator("[data-rule-fact]").count() == 0
+        assert not errors, errors
+    finally:
+        page.close()
+
+
 @pytest.mark.parametrize("width", (1440, 390, 320))
 @pytest.mark.parametrize("theme", ("light", "dark"))
 def test_dodge_skill_card_definition_and_reference_are_separate(
@@ -351,11 +401,12 @@ def test_embedded_skill_cards(
             assert card.evaluate("node => getComputedStyle(node).borderTopWidth") == "2px"
             assert card.evaluate("node => getComputedStyle(node).boxShadow !== 'none'")
             if path.startswith("/equipment/"):
-                assert reference.locator(".rules-source-citations a").count() >= 1
-                name = reference.get_attribute("data-rule-name")
-                assert reference.get_by_role(
-                    "heading", name=f"Sources — {name}", exact=True
-                ).count() == 1
+                sources = page.locator(
+                    f'[data-rule-source-for="{reference.get_attribute("id")}"]'
+                )
+                assert sources.locator(".rules-source-citations a").count() >= 1
+                assert sources.get_by_role("heading", name="Sources", exact=True).count() == 1
+                assert sources.evaluate("node => node === node.parentElement.lastElementChild")
             else:
                 assert reference.locator(".rules-source-citations").count() == 0
             if path.startswith("/scenarios/"):
@@ -1556,7 +1607,8 @@ def test_added_equipment_firewall_normal_browser(
         visible = card.inner_text()
         for phrase in ("Comms Attack", "+3", "-3", "-6", "only one", "Isolated"):
             assert phrase in visible, (width, phrase)
-        assert "p. 55" in card.locator(".rules-source-citations").inner_text()
+        sources = page.locator('[data-rule-source-for="rule-equipment-firewall"]')
+        assert "p. 55" in sources.locator(".rules-source-citations").inner_text()
         assert page.evaluate(
             "() => document.documentElement.scrollWidth <= innerWidth + 1"
         ), width
@@ -4315,13 +4367,14 @@ def test_esx03_msv3_targeting_does_not_conflate_marker_revelation(
         assert "merely declaring the attack does not reveal the Marker" in body
         assert "must make a Saving Roll" in body
         assert "neither a Reactive Turn attack permission" in body
-        note = card.locator(".rules-source-note")
+        sources = page.locator('[data-rule-source-for="rule-equipment-multispectral-visor"]')
+        note = sources.locator(".rules-source-note")
         assert note.count() == 1
         assert "rest of the army" in note.inner_text()
         assert "historical Spanish wording change remains unverified" in (
             note.inner_text()
         )
-        citations = card.locator(".rules-source-citations").inner_text()
+        citations = sources.locator(".rules-source-citations").inner_text()
         assert "p. 125" in citations and "p. 131" in citations
         assert card.locator('a[href="/states/camouflaged"]').count() >= 1
         assert page.evaluate(

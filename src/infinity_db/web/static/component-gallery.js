@@ -1,7 +1,7 @@
 import { developerModeEnabled } from "./preferences.js";
 import { ruleTag } from "./maintained-text.js";
 import { skillCategoryBadge } from "./skill-categories.js";
-import { skillReferenceArticle, stateReferenceArticle } from "./rules-reference.js";
+import { equipmentReferenceArticle, skillReferenceArticle, stateReferenceArticle } from "./rules-reference.js";
 import { unitUsageDisclosure, unitUsageTable } from "./unit-list.js";
 import { setupCard, markerCard } from "./scenario-setup.js";
 import { appendObjectiveGrid } from "./scenario-objectives.js";
@@ -118,6 +118,15 @@ document.getElementById("gallery-definition").append(definition, stateReferenceA
     stateSections: { cancellation: [["effects", 1]] },
   },
   citations: [{ source_title: "Illustrative rulebook", page: 13 }],
+}, { titleTag: "h3" }), equipmentReferenceArticle({
+  kind: "equipment",
+  name: "Example Equipment",
+  summary: "Illustrative passive Equipment description, not a game rule.",
+  facts: {
+    effects: ["Example effect."],
+    restrictions: ["Example restriction."],
+  },
+  citations: [{ source_title: "Illustrative rulebook", page: 14 }],
 }, { titleTag: "h3" }));
 
 // Component families describe visual intent rather than treating every utility,
@@ -216,7 +225,7 @@ const galleryFamilies = [
   {
     "id": "definition",
     "title": "Reference detail composition",
-    "pattern": "rules-.*|reference-(?:card|description|source-group)|rule-definition-.*|(?:skill|state)-card|(?:skill|state)-reference-.*|skill-source-notes|source-note-card|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
+    "pattern": "rules-.*|reference-(?:card|description|source-group)|rule-definition-.*|(?:skill|state|equipment)-card|(?:skill|state|equipment)-reference-.*|skill-source-notes|source-note-card|detail-fact-group|rule-comparison-grid|catalog-comparisons|comparison-entry-list|level-effects-list",
     "purpose": "Compose a definition with facts, comparison, related rules, Uses and Sources in a common reading order.",
     "primary": "Skill, State, Equipment, Weapon and other reference detail pages.",
     "notes": [

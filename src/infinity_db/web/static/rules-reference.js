@@ -845,10 +845,9 @@ export function rulesReferenceArticle(
       sourceHeading: includeCitations ? `Sources — ${rule.name}` : `Source notes — ${rule.name}`,
     });
   }
-  // Equipment with a Skill declaration type uses the same action-card grammar.
-  if (rule.kind === "skill" || (rule.kind === "equipment"
-    && (rule.skill_types?.length || rule.skill_type))) {
-    return skillReferenceArticle(rule, {
+  if (rule.kind === "skill" || rule.kind === "equipment") {
+    const renderDefinition = rule.kind === "equipment" ? equipmentReferenceArticle : skillReferenceArticle;
+    return renderDefinition(rule, {
       leadingContent, headerContent, beforeRelations, includeApplicability, includeLocationDetails,
       includeCitations,
       sourceHeading: includeCitations ? `Sources — ${rule.name}` : `Source notes — ${rule.name}`,
@@ -976,14 +975,20 @@ export function weaponRuleParts(rule) {
   return { description, details, relations, sources };
 }
 
-// Skills and States share a definition card and keep the fragment anchor on
-// the complete reference, including its supporting evidence.
+// Skills, States and Equipment share a definition card and keep the fragment
+// anchor on the complete reference, including its supporting evidence.
 export function skillReferenceArticle(rule, options = {}) {
   return definitionReferenceArticle(rule, "skill", options);
 }
 
 export function stateReferenceArticle(rule, options = {}) {
   return definitionReferenceArticle(rule, "state", options);
+}
+
+export function equipmentReferenceArticle(rule, options = {}) {
+  // Active Equipment retains the established Skill presentation and aliases.
+  return definitionReferenceArticle(rule, rule.skill_types?.length || rule.skill_type
+    ? "skill" : "equipment", options);
 }
 
 function definitionReferenceArticle(rule, domain, {
@@ -1034,6 +1039,14 @@ function definitionReferenceArticle(rule, domain, {
     includeCitations,
     headingTag,
   });
+  // Some source-reviewed Equipment variants have only an authored summary.
+  // Show that definition as prose within the standard card, not an empty shell
+  // or a fabricated Requirements/Effects classification.
+  if (showDefinition && domain === "equipment" && card.childElementCount === 1
+    && description.childElementCount) {
+    description.classList.add("surface-body", "surface-body--compact");
+    card.append(description);
+  }
   if (headerContent.length) {
     const footer = document.createElement("footer");
     footer.className = "rule-definition-links";
@@ -1041,7 +1054,7 @@ function definitionReferenceArticle(rule, domain, {
     footer.append(...headerContent);
     (showDefinition ? card : article).append(footer);
   }
-  if (description.childElementCount) article.prepend(description);
+  if (description.childElementCount && !description.parentElement) article.prepend(description);
   appendRuleSupplements(article, rule, {
     includeApplicability, includeLocationDetails, includeCitations, headingTag, skillNotes: prepared.cards,
   });

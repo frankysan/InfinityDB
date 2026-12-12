@@ -10,6 +10,7 @@ import { exactVariantUsageSection, loadExactVariantUsage } from "./variant-usage
 import { weaponFootnotesForProfile, withoutWeaponFootnotes } from "./weapon-footnotes.js";
 import {
   comparisonSection,
+  equipmentReferenceArticle,
   referenceComparisonGroup,
   gameplayVariantRules,
   levelEffectsSection,
@@ -869,31 +870,39 @@ function render(item) {
   const modeSupplements = weaponPageSection("Additional rules", "weapon-supplements", weaponPresentation.supplements);
   const modeSources = weaponPageSection("Sources", "weapon-sources", weaponPresentation.sources);
   const modeRelations = weaponPageSection("Related rules", "weapon-relations", weaponPresentation.relations);
-  const stateReference = catalog === "states" && rules?.length === 1
-    ? stateReferenceArticle(rules[0], {
+  const definitionRenderer = catalog === "states" ? stateReferenceArticle
+    : catalog === "equipment" && rules?.[0]?.kind === "equipment" ? equipmentReferenceArticle : null;
+  const primaryReference = definitionRenderer && rules?.length === 1
+    ? definitionRenderer(rules[0], {
       titleTag: "h2", comparisons: item.comparisons, currentName: item.name,
+      sourceHeading: `Sources — ${rules[0].name}`,
     }) : null;
-  let stateSources = null;
-  if (stateReference) {
-    stateReference.classList.add("reading-width");
-    stateSources = stateReference.querySelector(":scope > .state-reference-sources");
-    if (stateSources) {
-      stateSources.remove();
-      stateSources.classList.add("reading-width");
-      const heading = document.createElement("h2");
-      heading.className = "detail-heading";
-      heading.textContent = "Sources";
-      stateSources.firstElementChild.replaceWith(heading);
+  let primarySources = null;
+  if (primaryReference) {
+    primaryReference.classList.add("reading-width");
+    // Keep family/variant evidence with its exact definition when multiple
+    // separate rules are presented. A standalone definition uses page-end sources.
+    if (catalog === "states" || (!variantRules.length && !item.reference_only_variants?.length)) {
+      primarySources = primaryReference.querySelector(":scope > .reference-source-group");
+      if (primarySources) {
+        primarySources.dataset.ruleSourceFor = primaryReference.id;
+        primarySources.remove();
+        primarySources.classList.add("reading-width");
+        const heading = document.createElement("h2");
+        heading.className = "detail-heading";
+        heading.textContent = "Sources";
+        primarySources.firstElementChild.replaceWith(heading);
+      }
     }
   }
-  const comparisons = stateReference ? null : comparisonSection(item.comparisons, "h2", item.name);
+  const comparisons = primaryReference ? null : comparisonSection(item.comparisons, "h2", item.name);
   const comparisonGrid = referenceComparisonGroup(comparisons, modeRelations);
   content.replaceChildren(
     ...(catalog === "weapons" ? [weaponPresentation.description] : []),
     ...(profiles ? [profiles] : []),
     ...(catalog === "weapons" && item.special_profile ? [specialWeaponProfile(item.special_profile)] : []),
-    ...(stateReference ? [stateReference] : []),
-    ...(!stateReference && catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
+    ...(primaryReference ? [primaryReference] : []),
+    ...(!primaryReference && catalog !== "weapons" && rules?.length ? [rulesReferenceSection(rules, "Rules reference", {
       pageTitle: catalog === "weapons" ? item.name : null,
     })] : []),
     ...(modeSupplements ? [modeSupplements] : []),
@@ -915,7 +924,7 @@ function render(item) {
     ...(sections.length ? [catalog === "traits" ? traitUsageSectionGroup(item) : usageSectionGroup(sections)] : []),
     ...(catalog !== "weapons" && faqItems.length ? [faqRulingsSection(faqItems)] : []),
     ...(modeSources ? [modeSources] : []),
-    ...(stateSources ? [stateSources] : []),
+    ...(primarySources ? [primarySources] : []),
   );
   content.hidden = false;
   status.hidden = true;
